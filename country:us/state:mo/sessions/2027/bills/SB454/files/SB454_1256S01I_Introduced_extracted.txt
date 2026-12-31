@@ -1,0 +1,325 @@
+Title: 
+Official Title: 
+Source: versions - 1256S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 454
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+1256S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 557, RSMo, by adding thereto five new sections relating to sentence departures
+due to domestic abuse, with an effective date.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 557, RSMo, is amended by adding thereto
+2 five new sections, to be known as sections 557.600, 557.602,
+3 557.604, 557.606, and 557.608, to read as follows:
+1 557.600. Sections 557.600 to 557.608 shall be known
+2 and may be cited as the "Missouri Survivors' Justice Act".
+1 557.602. As used in sections 557.600 to 557.608, the
+2 following terms mean:
+3 (1) "Coercion", any scheme, plan, or pattern intended
+4 to cause a person to believe that failure to perform an act
+5 would result in physical or psychological harm to that
+6 person, or any of the person's family or household;
+7 (2) "Covered relationship", a relationship between a
+8 defendant and a spouse or former spouse of the defendant,
+9 person with a continuing social relationship of a romantic
+10 or intimate nature, person with a child in common, current
+11 or former cohabitating person, relative, friend, the
+12 traffickers of the defendant, or any person seeking to use
+13 the defendant for financial gain;
+14 (3) "Domestic abuse", any act of physical harm or the
+15 threat of imminent physical harm which is committed by an
+
+SB 454 2
+16 adult, emancipated minor, or minor child sixteen years of
+17 age or older against another adult, emancipated minor, or
+18 minor child who currently has or previously had a covered
+19 relationship with the person;
+20 (4) "Physical abuse", any real or threatened physical
+21 injury or damage to the body that is not accidental;
+22 (5) "Posttraumatic stress disorder", the same as such
+23 term is defined in the most recent Diagnostic and
+24 Statistical Manual of Mental Disorders and occurred as a
+25 result of the victimization of a survivor of domestic abuse;
+26 (6) "Psychological abuse", a pattern of real or
+27 threatened mental intimidation, threats, coercive control,
+28 economic or financial control, or humiliation that provokes
+29 fear of harm;
+30 (7) "Sentencing hearing", a postconviction hearing in
+31 which the defendant is brought before the court for
+32 imposition of a sentence;
+33 (8) "Significant contributing factor", an element or
+34 situation that plays an important role in bringing about a
+35 specific result.
+1 557.604. 1. During a hearing before the trier to:
+2 (1) Sentence a person; or
+3 (2) Accept a plea of guilty for a person who claims to
+4 be a survivor of domestic abuse and has been charged with an
+5 offense, the trier shall determine whether the defendant
+6 claims to be a survivor, and if so, the trier shall consider
+7 as a mitigating factor that the person has been abused
+8 physically, sexually, or psychologically or has been coerced
+9 by the person's covered relationship. If the trier is a
+10 jury, the jury shall be instructed as to the law.
+11 2. The defendant shall provide to the court evidence
+12 including, but not limited to:
+
+SB 454 3
+13 (1) Documentary evidence corroborating that, at the
+14 time of the offense or within five years prior to the
+15 commission of the offense, the defendant claims to have been
+16 a survivor of domestic abuse, including evidence to show
+17 prior misconduct toward the defendant by the defendant's
+18 covered relationship if logically relevant to show motive,
+19 intent, absence of mistake or accident, or otherwise
+20 establish a pattern of abuse or coercion; and
+21 (2) At least one piece of documentary evidence that is
+22 a court record, presentence report, social services record,
+23 hospital record, sworn statement or affidavit from a witness
+24 to the domestic abuse who is not the defendant, law
+25 enforcement record, domestic incident report, or order of
+26 protection.
+27 Other evidence may include, but not be limited to, local
+28 jail records or records of the department of corrections,
+29 documentation prepared at or near the time of the commission
+30 of the offense or the prosecution thereof or documents in
+31 the possession or control of a prosecuting office tending to
+32 support the claims of the defendant, or verification of
+33 consultation with a licensed medical care provider or mental
+34 health care provider, employee of a court acting within the
+35 scope of his or her employment, member of the clergy,
+36 attorney, social worker, or rape crisis counselor, or other
+37 advocate acting on behalf of an agency that assists victims
+38 of domestic abuse. Expert testimony from a psychiatrist,
+39 psychologist, or mental health professional showing that the
+40 defendant has been clinically diagnosed with posttraumatic
+41 stress disorder may also be submitted to the court as
+42 evidence.
+
+SB 454 4
+43 3. If the trier finds by a preponderance of the
+44 evidence that the defendant is a survivor of domestic abuse,
+45 or was subjected to physical, sexual, psychological abuse or
+46 coercion, at the time of the offense or within five years
+47 prior to the date of the offense and that such abuse or
+48 coercion was a significant contributing factor to the
+49 defendant's criminal liability, the trier shall impose a
+50 sentence from the applicable sentence to the ranges provided
+51 as follows:
+52 (1) Class A felonies shall be sentenced as class B
+53 felonies;
+54 (2) Class B felonies shall be sentenced as class C
+55 felonies;
+56 (3) Class C felonies shall be sentenced as class D
+57 felonies;
+58 (4) Class D felonies shall be sentenced as class E
+59 felonies; and
+60 (5) Class E felonies shall be sentenced within the
+61 class A misdemeanor range.
+62 The new sentence shall not be longer than the original
+63 sentence.
+64 4. Nothing shall hinder, delay, or otherwise affect an
+65 applicant's eligibility or consideration for parole. An
+66 application for a reduced sentence under this section shall
+67 not delay or prevent an applicant's consideration for parole
+68 in accordance with otherwise applicable law.
+1 557.606. 1. Where a court has imposed a criminal
+2 judgment and sentence upon a defendant other than for an
+3 offense that would require such defendant to register as a
+4 sexual offender under sections 589.400 to 589.425, an
+5 attempt or conspiracy to commit any such offense, or any
+
+SB 454 5
+6 offense for which the defendant has been sentenced to death
+7 and the defendant is serving a sentence in the custody of
+8 the department of corrections, the court shall impose a new,
+9 lesser sentence upon a determination following a hearing in
+10 accordance with section 557.608 that:
+11 (1) At the time of or within five years of the offense
+12 for which the sentence is being served, the defendant claims
+13 to have been a survivor of domestic abuse or subjected to
+14 physical, sexual, or psychological abuse or coercion
+15 inflicted by a covered relationship; and
+16 (2) Such abuse was a significant contributing factor
+17 in causing the defendant to commit the offense for which he
+18 or she is presently in custody or to the criminal behavior
+19 of the defendant.
+20 2. At the hearing to determine whether the defendant
+21 shall receive a reduced sentence under this section, the
+22 court shall consider oral and written arguments, take
+23 testimony from witnesses offered by either party, and
+24 consider all relevant evidence to assist in making its
+25 determination. The court may determine that such abuse
+26 constitutes a significant contributing factor to the offense
+27 regardless of whether the defendant raised an affirmative
+28 defense.
+1 557.608. 1. Any person who is:
+2 (1) Confined in an institution under the custody and
+3 control of the department of corrections;
+4 (2) Serving a sentence for a class A, B, C, D, or E
+5 felony; and
+6 (3) Eligible for a reduced sentence under the
+7 provisions of section 557.604, may submit to the judge who
+8 imposed the original sentence a request to apply for a
+9 reduced sentence in accordance with the provisions of
+
+SB 454 6
+10 section 557.604. Such person shall include in the request
+11 documentation showing that he or she is confined in an
+12 institution under the custody and control of the department
+13 of corrections and is serving a sentence for a class A, B,
+14 C, D, or E felony. The person shall also declare that he or
+15 she is eligible for a reduced sentence under the provisions
+16 of section 557.604.
+17 2. At the time of the request to apply for sentence
+18 reduction, if the original sentencing judge is a judge of a
+19 court of competent jurisdiction but such court is not the
+20 court in which the original sentence was imposed, the
+21 request shall be randomly assigned to another judge of the
+22 court in which the original sentence was imposed. If the
+23 original sentencing judge is no longer a judge of a court of
+24 competent jurisdiction, the request shall be randomly
+25 assigned to another judge of the appropriate court.
+26 3. (1) If the court finds that such person has
+27 grounds to apply for a reduced sentence as provided in
+28 subsection 1 of this section, the court shall provide notice
+29 to the person that he or she may submit an application for a
+30 reduced sentence.
+31 (2) If the court finds that such person has not met
+32 the requirements to apply for a reduced sentence as provided
+33 for in subsection 1 of this section, the court shall notify
+34 the person and dismiss his or her request without prejudice.
+35 4. Upon the receipt of an application for a reduced
+36 sentence, the court clerk shall promptly notify the
+37 appropriate prosecuting attorney and provide such
+38 prosecuting attorney with a copy of the application.
+39 5. If the judge who received the application is not
+40 the judge who originally sentenced the applicant, the
+41 application may be referred to the original sentencing judge
+
+SB 454 7
+42 provided that he or she is a judge of a court of competent
+43 jurisdiction and the applicant and the prosecuting attorney
+44 agree that the application should be referred.
+45 6. An application for resentencing under this section
+46 shall include evidence corroborating the claim of the
+47 applicant that he or she was, within five years prior to or
+48 at the time of the offense, a victim of domestic abuse or
+49 subjected to significant physical, sexual, or psychological
+50 abuse or coercion inflicted by a covered relationship. At
+51 least one piece of evidence shall be a court record,
+52 presentence report, social services record, hospital record,
+53 sworn statement or affidavit from a witness to the domestic
+54 abuse or coercion who is not the applicant, law enforcement
+55 record, domestic incident report, or order of protection.
+56 Other evidence may include, but not be limited to, local
+57 jail records or records of the department of corrections,
+58 documentation prepared at or near the time of the commission
+59 of the offense or the prosecution thereof or documents in
+60 the possession or control of a prosecuting office tending to
+61 support the claims of the applicant, or verification of
+62 consultation with a licensed medical care provider or mental
+63 health care provider, employee of a court acting within the
+64 scope of his or her employment, member of the clergy,
+65 attorney, social worker, or rape crisis counselor, or other
+66 advocate acting on behalf of an agency that assists victims
+67 of domestic abuse. Expert testimony from a psychiatrist,
+68 psychologist, or mental health professional showing that the
+69 applicant has been clinically diagnosed with posttraumatic
+70 stress disorder may also be submitted to the court as
+71 evidence.
+
+SB 454 8
+72 7. (1) If the court finds that the applicant has not
+73 complied with the provisions of subsection 6 of this
+74 section, the court shall dismiss the application.
+75 (2) If the court finds that the applicant has complied
+76 with the provisions of subsection 6 of this section, the
+77 court shall conduct a hearing to aid in making its
+78 determination of whether the applicant should receive a
+79 reduced sentence in accordance with section 557.604. At the
+80 hearing, the court shall determine any controverted issues
+81 of fact relevant to the issue of sentencing. The court may
+82 consider any facts or circumstances relevant to the
+83 imposition of a reduced sentence submitted by the applicant
+84 or the prosecuting attorney and may consider the
+85 institutional record of confinement of such person;
+86 provided, however, the institutional record shall not be
+87 solely dispositive as to whether an applicant receives a
+88 reduced sentence. The court shall not order a new
+89 presentence investigation and report or entertain any matter
+90 challenging the underlying basis of the subject conviction.
+91 Consideration of the institutional record of confinement of
+92 an applicant by the court shall include, but not be limited
+93 to, the participation or willingness of the applicant to
+94 participate in programming such as domestic abuse,
+95 parenting, and substance abuse treatment while incarcerated
+96 and the disciplinary history of the applicant. The fact
+97 that the applicant may have been unable to participate in
+98 treatment or other programming while incarcerated despite
+99 the willingness of the applicant to do so shall not be
+100 considered a negative factor when the court is making its
+101 determination.
+102 8. If the court determines that the applicant should
+103 not receive a reduced sentence in accordance with section
+
+SB 454 9
+104 557.604, the court shall inform such applicant of its
+105 decision and shall enter an order to that effect. Any order
+106 issued by a court under this subsection shall include
+107 written findings of fact and the reasons for such order.
+108 9. If the court determines that the applicant should
+109 receive a reduced sentence in accordance with section
+110 557.604, the court shall notify the applicant that, unless
+111 he or she withdraws the application for resentencing or
+112 appeals the order of the court, the court shall enter an
+113 order vacating the sentence originally imposed and shall
+114 impose a new, reduced sentence upon a determination
+115 following a hearing, as authorized by section 557.604. Any
+116 order issued by a court under this section shall include
+117 written findings of fact and the reasons for such order.
+118 Sentences modified under the provisions of this section
+119 shall be reduced in the following manner:
+120 (1) Sentences for class A felonies shall be reduced in
+121 accordance with the class B felony range;
+122 (2) Sentences for class B felonies shall be reduced in
+123 accordance with the class C felony range;
+124 (3) Sentences for class C felonies shall be reduced in
+125 accordance with the class D felony range;
+126 (4) Sentences for class D felonies shall be reduced in
+127 accordance with the class E felony range; and
+128 (5) Sentences for class E felonies shall be reduced in
+129 accordance with the class A misdemeanor range.
+130 The new sentence shall not be longer than the original
+131 sentence.
+132 10. An appeal to the court of appeals may be taken as
+133 of right in accordance with the applicable provisions
+134 provided for by law from:
+
+SB 454 10
+135 (1) An order denying sentence reduction; or
+136 (2) A new sentence imposed under the provisions of
+137 this section.
+138 11. When calculating the reduced sentence to be served
+139 by the applicant under section 557.604, such applicant shall
+140 be credited for any time served in a county jail and any
+141 period of incarceration served under the custody and control
+142 of the department of corrections toward the sentence
+143 originally imposed.
+144 12. Nothing in sections 557.600 to 507.608 shall
+145 hinder, delay, or otherwise affect an applicant's
+146 eligibility for or consideration for parole. An application
+147 for a reduced sentence under this section shall not delay or
+148 prevent an applicant's consideration for parole in
+149 accordance with otherwise applicable law.
+1 Section B. Section A of this act shall become
+2 effective January 1, 2028.
+✓

@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - 1627S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 237
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR AVERY.
+1627S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 538.220, RSMo, and to enact in lieu thereof one new section relating to damages
+for claims against a health care provider.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 538.220, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 538.220,
+3 to read as follows:
+1 538.220. 1. In any action against a health care
+2 provider for damages for personal injury or death arising
+3 out of the rendering of or the failure to render health care
+4 services, past damages shall be payable in a lump sum.
+5 2. At the request of any party to such action made
+6 prior to the entry of judgment, the court shall include in
+7 the judgment a requirement that future damages be paid in
+8 whole or in part in periodic or installment payments if the
+9 total award of damages in the action exceeds one hundred
+10 thousand dollars. Any judgment ordering such periodic or
+11 installment payments shall specify a future medical periodic
+12 payment schedule, which shall include the recipient, the
+13 amount of each payment, the interval between payments, and
+14 the number of payments. The duration of the future medical
+15 payment schedule shall be for a period of time equal to the
+16 life expectancy of the person to whom such services were
+17 rendered, as determined by the court, based solely on the
+
+SB 237 2
+18 evidence of such life expectancy presented by the plaintiff
+19 at trial. The amount of each of the future medical periodic
+20 payments shall be determined by dividing the total amount of
+21 future medical damages by the number of future medical
+22 periodic payments. The court shall apply interest on such
+23 future periodic payments at a per annum interest rate no
+24 greater than the coupon issue yield equivalent, as
+25 determined by the Federal Reserve Board, of the average
+26 accepted auction price for the last auction of fifty-two-
+27 week United States Treasury bills settled immediately prior
+28 to the date of the judgment. The judgment shall state the
+29 applicable interest rate. The parties shall be afforded the
+30 opportunity to agree on the manner of payment of future
+31 damages, including the rate of interest, if any, to be
+32 applied, subject to court approval. However, in the event
+33 the parties cannot agree, the unresolved issues shall be
+34 submitted to the court for resolution, either with or
+35 without a post-trial evidentiary hearing which may be called
+36 at the request of any party or the court. If a defendant
+37 makes the request for payment pursuant to this section, such
+38 request shall be binding only as to such defendant and shall
+39 not apply to or bind any other defendant.
+40 3. As a condition to authorizing periodic payments of
+41 future damages, the court may require a judgment debtor who
+42 is not adequately insured to post security or purchase an
+43 annuity adequate to assure full payment of such damages
+44 awarded by the judgment. Upon termination of periodic
+45 payments of future damages, the court shall order the return
+46 of this security or so much as remains to the judgment
+47 debtor.
+48 4. If a plaintiff and his attorney have agreed that
+49 attorney's fees shall be paid from the award, as part of a
+
+SB 237 3
+50 contingent fee arrangement, it shall be presumed that the
+51 fee will be paid at the time the judgment becomes final. If
+52 the attorney elects to receive part or all of such fees in
+53 periodic or installment payments from future damages, the
+54 method of payment and all incidents thereto shall be a
+55 matter between such attorney and the plaintiff and not
+56 subject to the terms of the payment of future damages,
+57 whether agreed to by the parties or determined by the court.
+58 5. Upon the death of a judgment creditor, the right to
+59 receive payments of future damages, other than future
+60 medical damages, being paid by installments or periodic
+61 payments will pass in accordance with the Missouri probate
+62 code unless otherwise transferred or alienated prior to
+63 death. Payment of future medical damages will continue to
+64 the estate of the judgment creditor only for as long as
+65 necessary to enable the estate to satisfy medical expenses
+66 of the judgment creditor that were due and owing at the time
+67 of death, which resulted directly from the injury for which
+68 damages were awarded, and do not exceed the dollar amount of
+69 the total payments for such future medical damages
+70 outstanding at the time of death.
+71 6. (1) Nothing in this section shall prevent the
+72 parties from contracting and agreeing to settle and resolve
+73 the claim for future damages. If such an agreement is
+74 reached by the parties, the future periodic payment schedule
+75 shall not apply.
+76 (2) If an offer to settle a claim in an action against
+77 a health care provider for damages for personal injury or
+78 death arising out of the rendering of or the failure to
+79 render health care services was made and the offer to settle
+80 was within the policy limits of the liability insurance of
+81 the health care provider but was rejected by the insurance
+
+SB 237 4
+82 carrier, and a subsequent final judgment on the claim
+83 included an award of damages in an amount exceeding the
+84 settlement offer, the insurance carrier is responsible for
+85 the entirety of the damages. This provision shall apply to
+86 all claims filed on or after August 28, 2027.
+✓

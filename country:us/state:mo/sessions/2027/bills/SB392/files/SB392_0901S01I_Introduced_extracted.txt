@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - 0901S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 392
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+0901S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 376, RSMo, by adding thereto one new section relating to insurance coverage
+of prescription drugs for advanced, metastatic cancer.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 376, RSMo, is amended by adding thereto
+2 one new section, to be known as section 376.2040, to read as
+3 follows:
+1 376.2040. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Advanced, metastatic cancer", cancer that has
+4 spread from the primary or original site of the cancer to
+5 nearby tissues, lymph nodes, or other areas or parts of the
+6 body;
+7 (2) "Associated condition", any symptom or side effect
+8 that is associated with advanced, metastatic cancer or its
+9 treatment and that, in the judgment of the health care
+10 practitioner, further jeopardizes the health of a patient if
+11 left untreated;
+12 (3) "Enrollee", the same meaning given to the term in
+13 section 376.1350;
+14 (4) "Health benefit plan", the same meaning given to
+15 the term in section 376.1350. The term "health benefit
+16 plan" shall also include MO HealthNet.
+
+SB 392 2
+17 2. A health benefit plan that provides coverage for
+18 advanced, metastatic cancer and associated conditions shall
+19 not require, before the health benefit plan provides
+20 coverage of a prescription drug for advanced, metastatic
+21 cancer or an associated condition, that the enrollee:
+22 (1) Fail to successfully respond to a different drug;
+23 or
+24 (2) Prove a history of failure of a different drug.
+25 3. This section applies only to a drug the use of
+26 which is:
+27 (1) Consistent with best practices for the treatment
+28 of advanced, metastatic cancer or an associated condition;
+29 (2) Supported by peer-reviewed, evidence-based
+30 literature; and
+31 (3) Approved by the United States Food and Drug
+32 Administration.
+✓

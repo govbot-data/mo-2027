@@ -1,0 +1,147 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 68
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE OVERCAST.
+0385H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 67.306, RSMo, and to enact in lieu thereof two new sections relating to
+ticket resale practices, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 67.306, RSMo, is repealed and two new sections enacted in lieu
+2 thereof, to be known as sections 67.306 and 407.3010, to read as follows:
+67.306. 1. No regulation or ordinance of any city, county, or other political
+2 subdivision shall prohibit the sale or resale of an admission ticket to any legal event at any
+3 price or prohibit the charging of any fee in connection with such sale or resale except that
+4 nothing in this section shall be construed to prevent the enforcement of any regulation or
+5 ordinance relating to criminal activity, consumer fraud, false advertising, or other deceptive
+6 business practices.
+7 2. Notwithstanding any other provision of law, any city, county, or other political
+8 subdivision is prohibited from enacting or enforcing any order, ordinance, or other local
+9 law or regulation conflicting with, or preempted by, the provisions of section 407.3010.
+407.3010. 1. As used in this section, the following terms mean:
+2 (1) "Admission ticket" or "ticket", any physical or electronic evidence of a right
+3 to attend an entertainment event, including a ticket for a single event, a season ticket, or
+4 a ticket package. The term "ticket" excludes a ticket for passenger transportation or a
+5 ticket issued without charge;
+6 (2) "Bot", any automated software program or other device that replicates
+7 human activity online and performs repetitive tasks to purchase tickets or circumvent a
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 68 2
+8 ticket issuer's security, access control, queue, waiting period, presale code, or purchase
+9 limit;
+10 (3) "Entertainment event", a concert, theatrical performance, sporting event,
+11 exhibition, show, fair, or other scheduled event that:
+12 (a) Is open to the public;
+13 (b) Requires payment of an admission fee to attend; and
+14 (c) Is held at a venue in this state;
+15 (4) "Initial total price", the total amount paid or required to be paid to the ticket
+16 issuer for a ticket at the initial sale, including mandatory fees and charges. The term
+17 "initial total price" excludes taxes imposed by law and optional goods or services not
+18 required to obtain admission;
+19 (5) "Mandatory fee", a fee or charge required as part of the advertised price of a
+20 ticket including, but not limited to, a service fee or convenience fee;
+21 (6) "Resale marketplace", a person or entity that, for compensation, provides an
+22 online or in-person service through which a ticket is offered or sold for resale;
+23 (7) "Service fee", an additional fee added to the total price of a ticket to pay for
+24 administrative costs including, but not limited to, ticket software, credit card processing,
+25 and venue fees;
+26 (8) "Speculative ticket", a ticket that the reseller does not own or have actual or
+27 constructive possession of, or a binding contractual right to obtain, when the ticket is
+28 listed or offered for resale;
+29 (9) "Ticket issuer", a person or entity that first offers a ticket for sale, including
+30 an event organizer, venue operator, promoter, sports team, or an agent authorized to sell
+31 tickets on the issuer's behalf;
+32 (10) "Ticket reseller", a person or entity that offers or sells a ticket for resale
+33 and is not the ticket issuer acting in its capacity as the original seller.
+34 2. This section applies to the initial sale and resale of a ticket for an
+35 entertainment event held in this state, regardless of the location of the ticket issuer,
+36 ticket reseller, resale marketplace, or purchaser.
+37 3. A ticket reseller or resale marketplace shall not sell, offer for sale, or facilitate
+38 the resale of a ticket for a total price greater than one hundred twenty-five percent of
+39 the initial total price. The total resale price shall include all mandatory fees, charges,
+40 and commissions paid by the purchaser in connection with the purchase of the ticket.
+41 Taxes imposed by law and the actual cost of delivery requested by the purchaser may be
+42 added to the total resale price.
+43 4. A resale marketplace shall not charge a service fee to the purchaser or reseller
+44 in excess of ten percent of the initial total price. A service fee shall be included in the
+
+HB 68 3
+45 initial ticket price and shall not be in addition to the maximum total resale price under
+46 subsection 3 of this section.
+47 5. A ticket issuer, ticket reseller, or resale marketplace advertising, listing,
+48 offering, or selling a ticket shall:
+49 (1) Clearly and conspicuously disclose the total price, including all mandatory
+50 fees and charges, whenever a price is displayed to a purchaser;
+51 (2) Display the total price more prominently than other pricing information such
+52 as component price or fees;
+53 (3) Disclose whether the ticket is being offered by the ticket issuer for initial sale
+54 or by a ticket reseller for resale;
+55 (4) Disclose the initial total price and the total resale price, and itemize each
+56 mandatory fee or charge;
+57 (5) Clearly and conspicuously disclose the seat location, including section and
+58 row, if assigned, or disclose that the ticket is for general admission; and
+59 (6) Disclose the identity of the ticket reseller and whether the resale marketplace
+60 is affiliated with or authorized by the ticket issuer.
+61 6. A ticket reseller or resale marketplace shall not:
+62 (1) Sell or offer for sale a speculative ticket;
+63 (2) Sell or offer to sell more than one copy of the same ticket to an entertainment
+64 event;
+65 (3) Use a bot to purchase tickets in excess of a limit imposed by a ticket issuer or
+66 to circumvent or disable a queue, waiting period, presale code, purchase limit, security
+67 measure, or access control system;
+68 (4) Use a website address, advertisement, or other representation that falsely
+69 implies the reseller or resale marketplace is the ticket issuer or is affiliated with or
+70 endorsed by the event organizer or venue; or
+71 (5) Misrepresent the availability, location, price, or original sale status of a
+72 ticket.
+73 7. Upon request of the purchaser, a ticket reseller or resale marketplace shall
+74 provide a full refund of all amounts paid, including fees, within ten business days after
+75 the request, if:
+76 (1) The entertainment event is canceled and no substitute date is offered;
+77 (2) The purchaser is denied admission because the ticket is counterfeit, invalid,
+78 duplicated, canceled, or not recognized as valid by the venue, unless the denial results
+79 from an act or omission of the purchaser;
+80 (3) The ticket is not delivered in time for the purchaser to attend the event; or
+81 (4) The ticket materially differs from its description at the time of sale.
+
+HB 68 4
+82 8. This section does not prohibit a ticket issuer from setting or changing the price
+83 of a ticket before the initial sale, offering a ticket through an authorized primary
+84 marketplace, or establishing a limit on the number of tickets available for initial
+85 purchase.
+86 9. This section does not prohibit a purchaser from transferring a ticket without
+87 compensation or selling a ticket for no more than the initial total price.
+88 10. The provisions of this section shall not be construed to limit the authority of
+89 an event organizer to adopt reasonable standards governing admission, ticket transfer,
+90 or event safety, except that the standards adopted shall be in accordance with this
+91 section and rules promulgated by the office of the attorney general.
+92 11. A violation of this section is an unlawful practice under section 407.020. The
+93 attorney general shall have all powers, rights, and duties as are provided in sections
+94 407.010 to 407.145 to investigate and enforce the provisions of this section, to seek
+95 penalties, remedies, and procedures that are provided sections 407.010 to 407.145.
+96 12. A purchaser who suffers a loss as a result of a violation under this section
+97 may pursue the remedies available under section 407.025.
+98 13. The attorney general shall have the authority to promulgate, in accordance
+99 with the provisions of chapter 536, all rules necessary for the administration and
+100 enforcement of the provisions of this section. Any rule or portion of a rule, as that term
+101 is defined in section 536.010, that is created under the authority delegated in this section
+102 shall become effective only if it complies with and is subject to all of the provisions of
+103 chapter 536 and, if applicable, section 536.028. This section and chapter 536 are
+104 nonseverable and if any of the powers vested with the general assembly pursuant to
+105 chapter 536 to review, to delay the effective date, or to disapprove and annul a rule are
+106 subsequently held unconstitutional, then the grant of rulemaking authority and any rule
+107 proposed or adopted after August 28, 2027, shall be invalid and void.
+108 14. The provisions of this section shall become effective January 1, 2028, and
+109 shall apply to tickets offered for sale or resale on or after the effective date.
+�
