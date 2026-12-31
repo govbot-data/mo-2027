@@ -1,0 +1,26 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 423
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE FOX.
+1684H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 67.5122, RSMo, relating to small wireless facilities.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 67.5122, RSMo, is repealed, to read as follows:
+[67.5122. Sections 67.5110 to 67.5122 shall expire on December 31,
+2 2029, except that for small wireless facilities already permitted or collocated
+3 on authority poles prior to such date, the rate set forth in section 67.5116 for
+4 collocation of small wireless facilities on authority poles shall remain effective
+5 for the duration of the permit authorizing the collocation.]
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

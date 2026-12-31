@@ -1,0 +1,92 @@
+Title: 
+Official Title: 
+Source: versions - 0636S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 519
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR LEWIS.
+0636S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 281, RSMo, by adding thereto one new section relating to regulation of paraquat,
+with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 281, RSMo, is amended by adding thereto
+2 one new section, to be known as section 281.130, to read as
+3 follows:
+1 281.130. 1. This section shall be known as and may be
+2 cited as the "Paraquat Ban and Environmental Research Act of
+3 2027".
+4 2. As used in this section, the following terms mean:
+5 (1) "Department", the department of agriculture;
+6 (2) "Paraquat", any herbicide product containing
+7 paraquat dichloride or any other chemical form of paraquat;
+8 (3) "Person", any individual, firm, entity,
+9 partnership, exchange, association, trustee, receiver,
+10 corporation or any other business organization, and any
+11 member, officer, or employee thereof;
+12 (4) "Use", the application, distribution, sale, or
+13 handling of paraquat within this state.
+14 3. (1) Beginning January 1, 2028, except as provided
+15 under subdivision (2) of this subsection, the use of
+16 paraquat is prohibited in this state.
+
+SB 519 2
+17 (2) The department of agriculture, in consultation
+18 with the department of natural resources, may, by rule,
+19 allow the limited use of paraquat for research purposes only
+20 when such research is conducted under strict safety and
+21 reporting protocols established by the department of
+22 agriculture.
+23 4. (1) Before January 1, 2028, all persons that
+24 currently use, distribute, or sell paraquat in this state
+25 shall submit a detailed report or reports to the department
+26 including, but not limited to, the:
+27 (a) Quantity of paraquat used, sold, or distributed in
+28 the preceding year;
+29 (b) Geographic areas where paraquat is used;
+30 (c) Types of crops or applications for which paraquat
+31 is used; and
+32 (d) Any other information that the department shall
+33 require by rule or regulation.
+34 (2) The department shall compile and publish these
+35 reports, including the publication of a statewide paraquat
+36 use report, including usage by county and by type of crop,
+37 on the department's internet website that is accessible to
+38 the public and the general assembly. The department shall
+39 publish such reports within a reasonable time but no later
+40 than March 31, 2028, and every year thereafter.
+41 5. Any person who violates the provisions of
+42 subsection 3 of this section shall be subject to a fine or
+43 penalty in the amount of two hundred fifty dollars for the
+44 first violation and no more than five hundred dollars for
+45 each subsequent violation. The department shall determine
+46 the method and procedure for collecting the fines for any
+47 violation or violations committed by a person including, but
+48 not limited to, any enforcement action that is warranted
+
+SB 519 3
+49 against the person. The department may coordinate with the
+50 attorney general's office as needed to enforce the
+51 provisions of subsection 3 of this section.
+52 6. The department shall promulgate all necessary rules
+53 and regulations for the administration of this section
+54 including, but not limited to, fines and penalties. Any
+55 rule or portion of a rule, as that term is defined in
+56 section 536.010, that is created under the authority
+57 delegated in this section shall become effective only if it
+58 complies with and is subject to all of the provisions of
+59 chapter 536 and, if applicable, section 536.028. This
+60 section and chapter 536 are nonseverable and if any of the
+61 powers vested with the general assembly pursuant to chapter
+62 536 to review, to delay the effective date, or to disapprove
+63 and annul a rule are subsequently held unconstitutional,
+64 then the grant of rulemaking authority and any rule proposed
+65 or adopted after August 28, 2027, shall be invalid and void.
+✓

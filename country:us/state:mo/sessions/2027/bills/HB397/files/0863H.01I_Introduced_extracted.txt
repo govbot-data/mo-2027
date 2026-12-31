@@ -1,0 +1,1592 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 397
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE DOLAN.
+0863H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 144.020, 195.010, 195.015, 195.017, and 195.022, RSMo, and to enact in
+lieu thereof six new sections relating to controlled substances, with penalty
+provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 144.020, 195.010, 195.015, 195.017, and 195.022, RSMo, are
+2 repealed and six new sections enacted in lieu thereof, to be known as sections 144.020,
+3 195.010, 195.015, 195.017, 195.022, and 195.199, to read as follows:
+144.020. 1. A tax is hereby levied and imposed for the privilege of titling new and
+2 used motor vehicles, trailers, boats, and outboard motors purchased or acquired for use on the
+3 highways or waters of this state which are required to be titled under the laws of the state of
+4 Missouri and, except as provided in subdivision (9) of this subsection, upon all sellers for the
+5 privilege of engaging in the business of selling tangible personal property or rendering
+6 taxable service at retail in this state. The rate of tax shall be as follows:
+7 (1) Upon every retail sale in this state of tangible personal property, excluding motor
+8 vehicles, trailers, motorcycles, mopeds, motortricycles, boats and outboard motors required to
+9 be titled under the laws of the state of Missouri and subject to tax under subdivision (9) of this
+10 subsection, a tax equivalent to four percent of the purchase price paid or charged, or in case
+11 such sale involves the exchange of property, a tax equivalent to four percent of the
+12 consideration paid or charged, including the fair market value of the property exchanged at
+13 the time and place of the exchange, except as otherwise provided in section 144.025;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 397 2
+14 (2) A tax equivalent to four percent of the amount paid for admission and seating
+15 accommodations, or fees paid to, or in any place of amusement, entertainment or recreation,
+16 games and athletic events, except amounts paid for any instructional class;
+17 (3) A tax equivalent to four percent of the basic rate paid or charged on all sales of
+18 electricity or electrical current, water and gas, natural or artificial, to domestic, commercial or
+19 industrial consumers;
+20 (4) (a) A tax equivalent to four percent on the basic rate paid or charged on all sales
+21 of local and long distance telecommunications service to telecommunications subscribers and
+22 to others through equipment of telecommunications subscribers for the transmission of
+23 messages and conversations and upon the sale, rental or leasing of all equipment or services
+24 pertaining or incidental thereto; except that, the payment made by telecommunications
+25 subscribers or others, pursuant to section 144.060, and any amounts paid for access to the
+26 internet or interactive computer services shall not be considered as amounts paid for
+27 telecommunications services;
+28 (b) If local and long distance telecommunications services subject to tax under this
+29 subdivision are aggregated with and not separately stated from charges for
+30 telecommunications service or other services not subject to tax under this subdivision,
+31 including, but not limited to, interstate or international telecommunications services, then the
+32 charges for nontaxable services may be subject to taxation unless the telecommunications
+33 provider can identify by reasonable and verifiable standards such portion of the charges not
+34 subject to such tax from its books and records that are kept in the regular course of business,
+35 including, but not limited to, financial statement, general ledgers, invoice and billing systems
+36 and reports, and reports for regulatory tariffs and other regulatory matters;
+37 (c) A telecommunications provider shall notify the director of revenue of its intention
+38 to utilize the standards described in paragraph (b) of this subdivision to determine the charges
+39 that are subject to sales tax under this subdivision. Such notification shall be in writing and
+40 shall meet standardized criteria established by the department regarding the form and format
+41 of such notice;
+42 (d) The director of revenue may promulgate and enforce reasonable rules and
+43 regulations for the administration and enforcement of the provisions of this subdivision. Any
+44 rule or portion of a rule, as that term is defined in section 536.010, that is created under the
+45 authority delegated in this section shall become effective only if it complies with and is
+46 subject to all of the provisions of chapter 536 and, if applicable, section 536.028. This section
+47 and chapter 536 are nonseverable and if any of the powers vested with the general assembly
+48 pursuant to chapter 536 to review, to delay the effective date, or to disapprove and annul a
+49 rule are subsequently held unconstitutional, then the grant of rulemaking authority and any
+50 rule proposed or adopted after August 28, 2019, shall be invalid and void;
+
+HB 397 3
+51 (5) A tax equivalent to four percent of the basic rate paid or charged for all sales of
+52 services for transmission of messages of telegraph companies;
+53 (6) A tax equivalent to four percent on the amount of sales or charges for all rooms,
+54 meals and drinks furnished at any hotel, motel, tavern, inn, restaurant, eating house,
+55 drugstore, dining car, tourist cabin, tourist camp or other place in which rooms, meals or
+56 drinks are regularly served to the public. The tax imposed under this subdivision shall not
+57 apply to any automatic mandatory gratuity for a large group imposed by a restaurant when
+58 such gratuity is reported as employee tip income and the restaurant withholds income tax
+59 under section 143.191 on such gratuity;
+60 (7) A tax equivalent to four percent of the amount paid or charged for intrastate
+61 tickets by every person operating a railroad, sleeping car, dining car, express car, boat,
+62 airplane and such buses and trucks as are licensed by the division of motor carrier and railroad
+63 safety of the department of economic development of Missouri, engaged in the transportation
+64 of persons for hire;
+65 (8) A tax equivalent to four percent of the amount paid or charged for rental or lease
+66 of tangible personal property, provided that if the lessor or renter of any tangible personal
+67 property had previously purchased the property under the conditions of sale at retail or leased
+68 or rented the property and the tax was paid at the time of purchase, lease or rental, the lessor,
+69 sublessor, renter or subrenter shall not apply or collect the tax on the subsequent lease,
+70 sublease, rental or subrental receipts from that property. The purchase, rental or lease of
+71 motor vehicles, trailers, motorcycles, mopeds, motortricycles, boats, and outboard motors
+72 shall be taxed and the tax paid as provided in this section and section 144.070. In no event
+73 shall the rental or lease of boats and outboard motors be considered a sale, charge, or fee to,
+74 for or in places of amusement, entertainment or recreation nor shall any such rental or lease
+75 be subject to any tax imposed to, for, or in such places of amusement, entertainment or
+76 recreation. Rental and leased boats or outboard motors shall be taxed under the provisions of
+77 the sales tax laws as provided under such laws for motor vehicles and trailers. Tangible
+78 personal property which is exempt from the sales or use tax under section 144.030 upon a sale
+79 thereof is likewise exempt from the sales or use tax upon the lease or rental thereof;
+80 (9) A tax equivalent to four percent of the purchase price, as defined in section
+81 144.070, of new and used motor vehicles, trailers, boats, and outboard motors purchased or
+82 acquired for use on the highways or waters of this state which are required to be registered
+83 under the laws of the state of Missouri. This tax is imposed on the person titling such
+84 property, and shall be paid according to the procedures in section 144.070 or 144.440;
+85 (10) A tax equivalent to ten percent of the amount paid or charged for kratom
+86 sold under section 195.199.
+
+HB 397 4
+87 2. All tickets sold which are sold under the provisions of this chapter which are
+88 subject to the sales tax shall have printed, stamped or otherwise endorsed thereon, the words
+89 "This ticket is subject to a sales tax.".
+195.010. The following words and phrases as used in this chapter and chapter 579,
+2 unless the context otherwise requires, mean:
+3 (1) "Acute pain", pain, whether resulting from disease, accidental or intentional
+4 trauma, or other causes, that the practitioner reasonably expects to last only a short period of
+5 time. Acute pain shall not include chronic pain, pain being treated as part of cancer care,
+6 hospice or other end-of-life care, or medication-assisted treatment for substance use
+7 disorders;
+8 (2) "Addict", a person who habitually uses one or more controlled substances to such
+9 an extent as to create a tolerance for such drugs, and who does not have a medical need for
+10 such drugs, or who is so far addicted to the use of such drugs as to have lost the power of self-
+11 control with reference to his or her addiction;
+12 (3) "Administer", to apply a controlled substance, whether by injection, inhalation,
+13 ingestion, or any other means, directly to the body of a patient or research subject by:
+14 (a) A practitioner (or, in his or her presence, by his or her authorized agent); or
+15 (b) The patient or research subject at the direction and in the presence of the
+16 practitioner;
+17 (4) "Agent", an authorized person who acts on behalf of or at the direction of a
+18 manufacturer, distributor, or dispenser. The term does not include a common or contract
+19 carrier, public warehouseman, or employee of the carrier or warehouseman while acting in the
+20 usual and lawful course of the carrier's or warehouseman's business;
+21 (5) "Attorney for the state", any prosecuting attorney, circuit attorney, or attorney
+22 general authorized to investigate, commence and prosecute an action under this chapter;
+23 (6) "Controlled substance", a drug, substance, or immediate precursor in Schedules I
+24 through V listed in this chapter;
+25 (7) "Controlled substance analogue", a substance [the chemical structure of which is
+26 substantially similar to the chemical structure of a controlled substance in Schedule I or II
+27 and]:
+28 (a) Which has a stimulant, depressant, or hallucinogenic effect on the central nervous
+29 system substantially similar to the stimulant, depressant, or hallucinogenic effect on the
+30 central nervous system of a controlled substance included in Schedule I or II; or
+31 (b) With respect to a particular individual, which that individual represents or intends
+32 to have a stimulant, depressant, or hallucinogenic effect on the central nervous system
+33 substantially similar to the stimulant, depressant, or hallucinogenic effect on the central
+34 nervous system of a controlled substance included in Schedule I or II. The term does not
+
+HB 397 5
+35 include a controlled substance; any substance for which there is an approved new drug
+36 application; any substance for which an exemption is in effect for investigational use, for a
+37 particular person, under Section 505 of the federal Food, Drug and Cosmetic Act (21 U.S.C.
+38 Section 355) to the extent conduct with respect to the substance is pursuant to the exemption;
+39 or any substance to the extent not intended for human consumption before such an exemption
+40 takes effect with respect to the substance;
+41 (8) "Counterfeit substance", a controlled substance which, or the container or labeling
+42 of which, without authorization, bears the trademark, trade name, or other identifying mark,
+43 imprint, number or device, or any likeness thereof, of a manufacturer, distributor, or dispenser
+44 other than the person who in fact manufactured, distributed, or dispensed the substance;
+45 (9) "Deliver" or "delivery", the actual, constructive, or attempted transfer from one
+46 person to another of drug paraphernalia or of a controlled substance, or an imitation
+47 controlled substance, whether or not there is an agency relationship, and includes a sale;
+48 (10) "Dentist", a person authorized by law to practice dentistry in this state;
+49 (11) "Depressant or stimulant substance":
+50 (a) A drug containing any quantity of barbituric acid or any of the salts of barbituric
+51 acid or any derivative of barbituric acid which has been designated by the United States
+52 Secretary of Health and Human Services as habit forming under 21 U.S.C. Section 352(d);
+53 (b) A drug containing any quantity of:
+54 a. Amphetamine or any of its isomers;
+55 b. Any salt of amphetamine or any salt of an isomer of amphetamine; or
+56 c. Any substance the United States Attorney General, after investigation, has found to
+57 be, and by regulation designated as, habit forming because of its stimulant effect on the
+58 central nervous system;
+59 (c) Lysergic acid diethylamide; or
+60 (d) Any drug containing any quantity of a substance that the United States Attorney
+61 General, after investigation, has found to have, and by regulation designated as having, a
+62 potential for abuse because of its depressant or stimulant effect on the central nervous system
+63 or its hallucinogenic effect;
+64 (12) "Dispense", to deliver a narcotic or controlled dangerous drug to an ultimate user
+65 or research subject by or pursuant to the lawful order of a practitioner including the
+66 prescribing, administering, packaging, labeling, or compounding necessary to prepare the
+67 substance for such delivery. "Dispenser" means a practitioner who dispenses;
+68 (13) "Distribute", to deliver other than by administering or dispensing a controlled
+69 substance;
+70 (14) "Distributor", a person who distributes;
+71 (15) "Drug":
+
+HB 397 6
+72 (a) Substances recognized as drugs in the official United States Pharmacopoeia,
+73 Official Homeopathic Pharmacopoeia of the United States, or Official National Formulary, or
+74 any supplement to any of them;
+75 (b) Substances intended for use in the diagnosis, cure, mitigation, treatment or
+76 prevention of disease in humans or animals;
+77 (c) Substances, other than food, intended to affect the structure or any function of the
+78 body of humans or animals; and
+79 (d) Substances intended for use as a component of any article specified in this
+80 subdivision. It does not include devices or their components, parts or accessories;
+81 (16) "Drug-dependent person", a person who is using a controlled substance and who
+82 is in a state of psychic or physical dependence, or both, arising from the use of such substance
+83 on a continuous basis. Drug dependence is characterized by behavioral and other responses
+84 which include a strong compulsion to take the substance on a continuous basis in order to
+85 experience its psychic effects or to avoid the discomfort caused by its absence;
+86 (17) "Drug enforcement agency", the Drug Enforcement Administration in the United
+87 States Department of Justice, or its successor agency;
+88 (18) "Drug paraphernalia", all equipment, products, substances and materials of any
+89 kind which are used, intended for use, or designed for use, in planting, propagating,
+90 cultivating, growing, harvesting, manufacturing, compounding, converting, producing,
+91 processing, preparing, storing, containing, concealing, injecting, ingesting, inhaling, or
+92 otherwise introducing into the human body a controlled substance or an imitation controlled
+93 substance in violation of this chapter or chapter 579. It includes, but is not limited to:
+94 (a) Kits used, intended for use, or designed for use in planting, propagating,
+95 cultivating, growing or harvesting of any species of plant which is a controlled substance or
+96 from which a controlled substance can be derived;
+97 (b) Kits used, intended for use, or designed for use in manufacturing, compounding,
+98 converting, producing, processing, or preparing controlled substances or imitation controlled
+99 substances;
+100 (c) Isomerization devices used, intended for use, or designed for use in increasing the
+101 potency of any species of plant which is a controlled substance or an imitation controlled
+102 substance;
+103 (d) Testing equipment used, intended for use, or designed for use in identifying, or in
+104 analyzing the strength, effectiveness or purity of controlled substances or imitation controlled
+105 substances;
+106 (e) Scales and balances used, intended for use, or designed for use in weighing or
+107 measuring controlled substances or imitation controlled substances;
+
+HB 397 7
+108 (f) Dilutents and adulterants, such as quinine hydrochloride, mannitol, mannite,
+109 dextrose and lactose, used, intended for use, or designed for use in cutting controlled
+110 substances or imitation controlled substances;
+111 (g) Separation gins and sifters used, intended for use, or designed for use in removing
+112 twigs and seeds from, or in otherwise cleaning or refining, marijuana;
+113 (h) Blenders, bowls, containers, spoons and mixing devices used, intended for use, or
+114 designed for use in compounding controlled substances or imitation controlled substances;
+115 (i) Capsules, balloons, envelopes and other containers used, intended for use, or
+116 designed for use in packaging small quantities of controlled substances or imitation controlled
+117 substances;
+118 (j) Containers and other objects used, intended for use, or designed for use in storing
+119 or concealing controlled substances or imitation controlled substances;
+120 (k) Hypodermic syringes, needles and other objects used, intended for use, or
+121 designed for use in parenterally injecting controlled substances or imitation controlled
+122 substances into the human body;
+123 (l) Objects used, intended for use, or designed for use in ingesting, inhaling, or
+124 otherwise introducing marijuana, cocaine, hashish, or hashish oil into the human body, such
+125 as:
+126 a. Metal, wooden, acrylic, glass, stone, plastic, or ceramic pipes with or without
+127 screens, permanent screens, hashish heads, or punctured metal bowls;
+128 b. Water pipes;
+129 c. Carburetion tubes and devices;
+130 d. Smoking and carburetion masks;
+131 e. Roach clips meaning objects used to hold burning material, such as a marijuana
+132 cigarette, that has become too small or too short to be held in the hand;
+133 f. Miniature cocaine spoons and cocaine vials;
+134 g. Chamber pipes;
+135 h. Carburetor pipes;
+136 i. Electric pipes;
+137 j. Air-driven pipes;
+138 k. Chillums;
+139 l. Bongs;
+140 m. Ice pipes or chillers;
+141 (m) Substances used, intended for use, or designed for use in the manufacture of a
+142 controlled substance.
+143
+
+HB 397 8
+144 In determining whether an object, product, substance or material is drug paraphernalia, a
+145 court or other authority should consider, in addition to all other logically relevant factors, the
+146 following:
+147 a. Statements by an owner or by anyone in control of the object concerning its use;
+148 b. Prior convictions, if any, of an owner, or of anyone in control of the object, under
+149 any state or federal law relating to any controlled substance or imitation controlled substance;
+150 c. The proximity of the object, in time and space, to a direct violation of this chapter
+151 or chapter 579;
+152 d. The proximity of the object to controlled substances or imitation controlled
+153 substances;
+154 e. The existence of any residue of controlled substances or imitation controlled
+155 substances on the object;
+156 f. Direct or circumstantial evidence of the intent of an owner, or of anyone in control
+157 of the object, to deliver it to persons who he or she knows, or should reasonably know, intend
+158 to use the object to facilitate a violation of this chapter or chapter 579; the innocence of an
+159 owner, or of anyone in control of the object, as to direct violation of this chapter or chapter
+160 579 shall not prevent a finding that the object is intended for use, or designed for use as drug
+161 paraphernalia;
+162 g. Instructions, oral or written, provided with the object concerning its use;
+163 h. Descriptive materials accompanying the object which explain or depict its use;
+164 i. National or local advertising concerning its use;
+165 j. The manner in which the object is displayed for sale;
+166 k. Whether the owner, or anyone in control of the object, is a legitimate supplier of
+167 like or related items to the community, such as a licensed distributor or dealer of tobacco
+168 products;
+169 l. Direct or circumstantial evidence of the ratio of sales of the object to the total sales
+170 of the business enterprise;
+171 m. The existence and scope of legitimate uses for the object in the community;
+172 n. Expert testimony concerning its use;
+173 o. The quantity, form or packaging of the product, substance or material in relation to
+174 the quantity, form or packaging associated with any legitimate use for the product, substance
+175 or material;
+176 (19) "Federal narcotic laws", the laws of the United States relating to controlled
+177 substances;
+178 (20) "Hemp", the same meaning given to the term in section 195.900;
+179 (21) "Hospital", a place devoted primarily to the maintenance and operation of
+180 facilities for the diagnosis, treatment or care, for not less than twenty-four hours in any week,
+
+HB 397 9
+181 of three or more nonrelated individuals suffering from illness, disease, injury, deformity or
+182 other abnormal physical conditions; or a place devoted primarily to provide, for not less than
+183 twenty-four consecutive hours in any week, medical or nursing care for three or more
+184 nonrelated individuals. The term hospital does not include convalescent, nursing, shelter or
+185 boarding homes as defined in chapter 198;
+186 (22) "Immediate precursor", a substance which:
+187 (a) The state department of health and senior services has found to be and by rule
+188 designates as being the principal compound commonly used or produced primarily for use in
+189 the manufacture of a controlled substance;
+190 (b) Is an immediate chemical intermediary used or likely to be used in the
+191 manufacture of a controlled substance; and
+192 (c) The control of which is necessary to prevent, curtail or limit the manufacture of
+193 the controlled substance;
+194 (23) "Imitation controlled substance", a substance that is not a controlled substance,
+195 which by dosage unit appearance (including color, shape, size and markings), or by
+196 representations made, would lead a reasonable person to believe that the substance is a
+197 controlled substance. In determining whether the substance is an imitation controlled
+198 substance the court or authority concerned should consider, in addition to all other logically
+199 relevant factors, the following:
+200 (a) Whether the substance was approved by the federal Food and Drug
+201 Administration for over-the-counter (nonprescription or nonlegend) sales and was sold in
+202 the federal Food and Drug Administration-approved package, with the federal Food and Drug
+203 Administration-approved labeling information;
+204 (b) Statements made by an owner or by anyone else in control of the substance
+205 concerning the nature of the substance, or its use or effect;
+206 (c) Whether the substance is packaged in a manner normally used for illicit controlled
+207 substances;
+208 (d) Prior convictions, if any, of an owner, or anyone in control of the object, under
+209 state or federal law related to controlled substances or fraud;
+210 (e) The proximity of the substances to controlled substances;
+211 (f) Whether the consideration tendered in exchange for the noncontrolled substance
+212 substantially exceeds the reasonable value of the substance considering the actual chemical
+213 composition of the substance and, where applicable, the price at which over-the-counter
+214 substances of like chemical composition sell. An imitation controlled substance does not
+215 include a placebo or registered investigational drug either of which was manufactured,
+216 distributed, possessed or delivered in the ordinary course of professional practice or research;
+217 (24) "Industrial hemp", the same meaning given to the term in section 195.900;
+
+HB 397 10
+218 (25) "Initial prescription", a prescription issued to a patient who has never previously
+219 been issued a prescription for the drug or its pharmaceutical equivalent or who was previously
+220 issued a prescription for the drug or its pharmaceutical equivalent, but the date on which the
+221 current prescription is being issued is more than five months after the date the patient last
+222 used or was administered the drug or its equivalent;
+223 (26) "Kratom", the plant Mitragyna speciosa, and products derived therefrom,
+224 including its harvested leaves, powdered leaf material, extracts, and tinctures;
+225 (27) "Kratom product", kratom and any product derived from kratom;
+226 provided, that it is intended for human consumption or packaged as a food or in the
+227 form of a pill, capsule, or tablet;
+228 (28) "Laboratory", a laboratory approved by the department of health and senior
+229 services as proper to be entrusted with the custody of controlled substances but does not
+230 include a pharmacist who compounds controlled substances to be sold or dispensed on
+231 prescriptions;
+232 [(27)] (29) "Manufacture", the production, preparation, propagation, compounding or
+233 processing of drug paraphernalia or of a controlled substance, or an imitation controlled
+234 substance, either directly or by extraction from substances of natural origin, or independently
+235 by means of chemical synthesis, or by a combination of extraction and chemical synthesis,
+236 and includes any packaging or repackaging of the substance or labeling or relabeling of its
+237 container. This term does not include the preparation or compounding of a controlled
+238 substance or an imitation controlled substance or the preparation, compounding, packaging or
+239 labeling of a narcotic or dangerous drug:
+240 (a) By a practitioner as an incident to his or her administering or dispensing of a
+241 controlled substance or an imitation controlled substance in the course of his or her
+242 professional practice; or
+243 (b) By a practitioner or his or her authorized agent under his or her supervision, for
+244 the purpose of, or as an incident to, research, teaching or chemical analysis and not for sale;
+245 [(28)] (30) "Marijuana", all parts of the plant genus Cannabis in any species or form
+246 thereof, including, but not limited to Cannabis Sativa L., except industrial hemp, Cannabis
+247 Indica, Cannabis Americana, Cannabis Ruderalis, and Cannabis Gigantea, whether growing
+248 or not, the seeds thereof, the resin extracted from any part of the plant; and every compound,
+249 manufacture, salt, derivative, mixture, or preparation of the plant, its seeds or resin. It does
+250 not include the mature stalks of the plant, fiber produced from the stalks, oil or cake made
+251 from the seeds of the plant, any other compound, manufacture, salt, derivative, mixture or
+252 preparation of the mature stalks (except the resin extracted therefrom), fiber, oil or cake, or
+253 the sterilized seed of the plant which is incapable of germination;
+
+HB 397 11
+254 [(29)] (31) "Methamphetamine precursor drug", any drug containing ephedrine,
+255 pseudoephedrine, phenylpropanolamine, or any of their salts, optical isomers, or salts of
+256 optical isomers;
+257 [(30)] (32) "Narcotic drug", any of the following, whether produced directly or
+258 indirectly by extraction from substances of vegetable origin, or independently by means of
+259 chemical synthesis, or by a combination of extraction and chemical analysis:
+260 (a) Opium, opiate, and any derivative, of opium or opiate, including their isomers,
+261 esters, ethers, salts, and salts of isomers, esters, and ethers, whenever the existence of the
+262 isomers, esters, ethers, and salts is possible within the specific chemical designation. The
+263 term does not include the isoquinoline alkaloids of opium;
+264 (b) Coca leaves, but not including extracts of coca leaves from which cocaine,
+265 ecgonine, and derivatives of ecgonine or their salts have been removed;
+266 (c) Cocaine or any salt, isomer, or salt of isomer thereof;
+267 (d) Ecgonine, or any derivative, salt, isomer, or salt of isomer thereof;
+268 (e) Any compound, mixture, or preparation containing any quantity of any substance
+269 referred to in paragraphs (a) to (d) of this subdivision;
+270 [(31)] (33) "Official written order", an order written on a form provided for that
+271 purpose by the United States Commissioner of Narcotics, under any laws of the United States
+272 making provision therefor, if such order forms are authorized and required by federal law, and
+273 if no such order form is provided, then on an official form provided for that purpose by the
+274 department of health and senior services;
+275 [(32)] (34) "Opiate" [or "opioid"], any substance having an addiction-forming or
+276 addiction-sustaining liability similar to morphine or being capable of conversion into a drug
+277 having addiction-forming or addiction-sustaining liability. The term includes its racemic and
+278 levorotatory forms. It does not include, unless specifically controlled under section 195.017,
+279 the dextrorotatory isomer of 3-methoxy-n-methyl-morphinan and its salts
+280 (dextromethorphan);
+281 [(33)] (35) "Opioid", any compound that is an agonist of the opioid receptors in
+282 the human brain, and which is reasonably capable of inducing sedative, euphoric, or
+283 analgesic effects in human beings, and any immediate precursor of such an agonist;
+284 (36) "Opium poppy", the plant of the species Papaver somniferum L., except its
+285 seeds;
+286 [(34)] (37) "Over-the-counter sale", a retail sale licensed pursuant to chapter 144 of a
+287 drug other than a controlled substance;
+288 [(35)] (38) "Person", an individual, corporation, government or governmental
+289 subdivision or agency, business trust, estate, trust, partnership, joint venture, association, or
+290 any other legal or commercial entity;
+
+HB 397 12
+291 [(36)] (39) "Pharmacist", a licensed pharmacist as defined by the laws of this state,
+292 and where the context so requires, the owner of a store or other place of business where
+293 controlled substances are compounded or dispensed by a licensed pharmacist; but nothing in
+294 this chapter shall be construed as conferring on a person who is not registered nor licensed as
+295 a pharmacist any authority, right or privilege that is not granted to him by the pharmacy laws
+296 of this state;
+297 [(37)] (40) "Poppy straw", all parts, except the seeds, of the opium poppy, after
+298 mowing;
+299 [(38)] (41) "Possessed" or "possessing a controlled substance", a person, with the
+300 knowledge of the presence and nature of a substance, has actual or constructive possession of
+301 the substance. A person has actual possession if he has the substance on his or her person or
+302 within easy reach and convenient control. A person who, although not in actual possession,
+303 has the power and the intention at a given time to exercise dominion or control over the
+304 substance either directly or through another person or persons is in constructive possession of
+305 it. Possession may also be sole or joint. If one person alone has possession of a substance
+306 possession is sole. If two or more persons share possession of a substance, possession is
+307 joint;
+308 [(39)] (42) "Practitioner", a physician, dentist, optometrist, podiatrist, veterinarian,
+309 scientific investigator, pharmacy, hospital or other person licensed, registered or otherwise
+310 permitted by this state to distribute, dispense, conduct research with respect to or administer
+311 or to use in teaching or chemical analysis, a controlled substance in the course of professional
+312 practice or research in this state, or a pharmacy, hospital or other institution licensed,
+313 registered, or otherwise permitted to distribute, dispense, conduct research with respect to or
+314 administer a controlled substance in the course of professional practice or research;
+315 [(40)] (43) "Production", includes the manufacture, planting, cultivation, growing, or
+316 harvesting of drug paraphernalia or of a controlled substance or an imitation controlled
+317 substance;
+318 [(41)] (44) "Registry number", the number assigned to each person registered under
+319 the federal controlled substances laws;
+320 [(42)] (45) "Sale", includes barter, exchange, or gift, or offer therefor, and each such
+321 transaction made by any person, whether as principal, proprietor, agent, servant or employee;
+322 [(43)] (46) "State" when applied to a part of the United States, includes any state,
+323 district, commonwealth, territory, insular possession thereof, and any area subject to the legal
+324 authority of the United States of America;
+325 [(44)] (47) "Synthetic cannabinoid", includes unless specifically excepted or unless
+326 listed in another schedule, any natural or synthetic material, compound, mixture, or
+327 preparation that contains any quantity of a substance that is a cannabinoid receptor agonist,
+
+HB 397 13
+328 including but not limited to any substance listed in paragraph (ll) of subdivision (4) of
+329 subsection 2 of section 195.017 and any analogues; homologues; isomers, whether optical,
+330 positional, or geometric; esters; ethers; salts; and salts of isomers, esters, and ethers,
+331 whenever the existence of the isomers, esters, ethers, or salts is possible within the specific
+332 chemical designation, however, it shall not include any approved pharmaceutical authorized
+333 by the United States Food and Drug Administration;
+334 [(45)] (48) "Ultimate user", a person who lawfully possesses a controlled substance or
+335 an imitation controlled substance for his or her own use or for the use of a member of his or
+336 her household or immediate family, regardless of whether they live in the same household, or
+337 for administering to an animal owned by him or by a member of his or her household. For
+338 purposes of this section, the phrase "immediate family" means a husband, wife, parent, child,
+339 sibling, stepparent, stepchild, stepbrother, stepsister, grandparent, or grandchild;
+340 [(46)] (49) "Wholesaler", a person who supplies drug paraphernalia or controlled
+341 substances or imitation controlled substances that he himself has not produced or prepared, on
+342 official written orders, but not on prescriptions.
+195.015. 1. The department of health and senior services shall administer this chapter
+2 and may add substances to the schedules after public notice and hearing. In making a
+3 determination regarding a substance, the department of health and senior services shall
+4 consider the following:
+5 (1) The actual or relative potential for abuse;
+6 (2) The scientific evidence of its pharmacological effect, if known;
+7 (3) The state of current scientific knowledge regarding the substance;
+8 (4) The history and current pattern of abuse;
+9 (5) The scope, duration, and significance of abuse;
+10 (6) The risk to the public health;
+11 (7) The potential of the substance to produce psychic or physiological dependence
+12 liability; and
+13 (8) Whether the substance is an immediate precursor of a substance already
+14 controlled under this chapter.
+15 2. After considering the factors enumerated in subsection 1 of this section the
+16 department of health and senior services shall make findings with respect thereto and issue a
+17 rule controlling the substance if it finds the substance has a potential for abuse.
+18 3. If the department of health and senior services designates a substance as an
+19 immediate precursor, substances which are precursors of the controlled precursor shall not be
+20 subject to control solely because they are precursors of the controlled precursor.
+21 4. If any substance is designated, rescheduled, or deleted as a controlled substance
+22 under federal law and notice thereof is given to the department of health and senior services,
+
+HB 397 14
+23 the department of health and senior services shall similarly control the substance under this
+24 chapter and shall submit emergency rules to the secretary of state under section 536.025
+25 within thirty days of publication in the federal register of a final order designating a substance
+26 as a controlled substance or rescheduling or deleting a substance, unless within that thirty-day
+27 period, the department of health and senior services objects to inclusion, rescheduling, or
+28 deletion. In that case, the department of health and senior services shall publish the reasons
+29 for objection and afford all interested parties an opportunity to be heard. At the conclusion of
+30 the hearing, the department of health and senior services shall publish its decision, which
+31 shall be final unless altered by statute. Upon publication of objection to inclusion,
+32 rescheduling or deletion under this chapter by the department of health and senior services,
+33 control under this chapter is stayed as to the substance in question until the department of
+34 health and senior services publishes its decision. If the department promulgates emergency
+35 rules under this subsection, such rules may, notwithstanding the provisions of subsection 7 of
+36 section 536.025, remain in effect until the general assembly concludes its next regular session
+37 following the imposition of any such rules. The department shall clearly state if the rules
+38 shall be in effect pursuant to this subsection or subsection 7 of section 536.025 in the
+39 emergency statement filed with the secretary of state.
+40 5. The department of health and senior services shall exclude any nonnarcotic
+41 substance from a schedule if such substance may, under the federal Food, Drug, and Cosmetic
+42 Act and the law of this state, be lawfully sold over the counter without a prescription.
+43 6. The department of health and senior services shall prepare a list of all drugs falling
+44 within the purview of controlled substances. Upon preparation, a copy of the list shall be
+45 filed in the office of the secretary of state.
+46 7. Notwithstanding any other provision of law to the contrary, the department of
+47 health and senior services may, after public notice and a hearing, specifically exclude
+48 any opioid not specifically listed in the schedules from inclusion therein. In making a
+49 determination regarding such a substance, the department of health and senior services
+50 shall consider the following:
+51 (1) The actual or relative potential for abuse;
+52 (2) The scientific evidence of its pharmacological effect, if known;
+53 (3) The state of current scientific knowledge regarding the substance;
+54 (4) The history and current pattern of abuse;
+55 (5) The scope, duration, and significance of abuse;
+56 (6) The risk to the public health;
+57 (7) The potential of the substance to produce psychic or physiological
+58 dependence liability;
+
+HB 397 15
+59 (8) Whether the substance is an immediate precursor of a substance already
+60 controlled under this chapter; and
+61 (9) Whether the substance has an accepted medical use in the United States and
+62 has accepted safety for use in treatment under medical supervision.
+63 8. After considering the factors enumerated in subsection 7 of this section, the
+64 department of health and senior services shall make findings with respect thereto and
+65 issue a rule excluding the substance from control if it finds the substance does not meet
+66 the criteria for inclusion in the schedule of controlled substances.
+195.017. 1. The department of health and senior services shall place a substance in
+2 Schedule I if it finds that the substance:
+3 (1) Has high potential for abuse; and
+4 (2) Has no accepted medical use in treatment in the United States or lacks accepted
+5 safety for use in treatment under medical supervision.
+6 2. Schedule I:
+7 (1) The controlled substances listed in this subsection are included in Schedule I;
+8 (2) Any of the following opiates, including their isomers, esters, ethers, salts, and
+9 salts of isomers, esters, and ethers, unless specifically excepted, whenever the existence of
+10 these isomers, esters, ethers and salts is possible within the specific chemical designation:
+11 (a) Acetyl-alpha-methylfentanyl (N-(1-(1-methyl-2-phenethyl)-4-piperidinyl)-N-
+12 phenylacetamide);
+13 (b) Acetylmethadol;
+14 (c) Acetyl fentanyl (N-(1-phenethylpiperidin-4-yl)-N-phenylacetamide);
+15 (d) Acryl fentanyl (-(1-phenethylpiperidin-4-yl)-N-phenylacrylamide);
+16 (e) AH-7921(3,4-dichloro-N-[(1-dimethylamino) cyclohexylmethyl] benzamide);
+17 (f) Allylprodine;
+18 (g) Alphacetylmethadol (except levoalphacetylmethadol, also known as levo-alpha-
+19 acetylmethadol levothadyl acetate or LAAM);
+20 (h) Alphameprodine;
+21 (i) Alphamethadol;
+22 (j) Alpha-methylfentanyl (N-1-(alphamethyl-beta-phenyl) ethyl-4-piperidyl)
+23 propionanilide; 1-(1-methyl-2-phenylethyl)-4 ((N-propanilido) piperidine);
+24 (k) Alpha-methylthiofentanyl (N-(1-methyl-2-(2-thienyl) ethyl-4-piperidinyl)-N-
+25 phenylpropanamide);
+26 (l) Benzethidine;
+27 (m) Betacetylmethadol;
+28 (n) Beta-hydroxyfentanyl (N-(1-(2-hydroxy-2-phenethyl)-4-piperidinyl)-N-
+29 phenylpropanamide);
+
+HB 397 16
+30 (o) Beta-hydroxy-3-methylfentanyl (N-(1-(2-hydroxy-2-phenethyl)-3-methyl-4-
+31 piperidinyl)-N-phenylpropanamide);
+32 (p) Betameprodine;
+33 (q) Betamethadol;
+34 (r) Betaprodine;
+35 (s) Clonitazene;
+36 (t) Dextromoramide;
+37 (u) Diampromide;
+38 (v) Cyclopropyl fentanyl;
+39 (w) Diethylthiambutene;
+40 (x) Difenoxin;
+41 (y) Dimenoxadol;
+42 (z) Dimepheptanol;
+43 (aa) Dimethylthiambutene;
+44 (bb) Dioxaphetyl butyrate;
+45 (cc) Dipipanone;
+46 (dd) Ethylmethylthiambutene;
+47 (ee) Etonitazene;
+48 (ff) Etoxeridine;
+49 (gg) 4-fluoroisobutyryl fentanyl -(4-fluorophenyl)-N-(1-phenethylpiperidin-4-yl)
+50 isobutyramide;
+51 (hh) Furanyl fentanyl -(1-phenethylpiperidin-4-yl)-N-phenylfuran-2-carboxamide;
+52 (ii) Furethidine;
+53 (jj) Hydroxypethidine;
+54 (kk) Ketobemidone;
+55 (ll) Levomoramide;
+56 (mm) Levophenacylmorphan;
+57 (nn) 3-Methylfentanyl (N-(3-methyl-1-(2-phenylethyl)-4-piperidyl)-N-
+58 phenylproanamide), its optical and geometric isomers, salts, and salts of isomers;
+59 (oo) 3-Methylthiofentanyl (N-((3-methyl-1-(2-thienyl)ethyl-4-piperidinyl)-N-
+60 phenylpropanamide);
+61 (pp) Methoxyacetyl fentanyl (2-methoxy-N-(1-phenethylpiperidin-4-yl)-N-
+62 phenylacetamide);
+63 (qq) Morpheridine;
+64 (rr) MPPP (1-methyl-4-phenyl-4-propionoxypiperidine);
+65 (ss) MT-45(1-cyclohexyl-4-(1,2-diphenylethyl) piperazine);
+66 (tt) Noracymethadol;
+
+HB 397 17
+67 (uu) Norlevorphanol;
+68 (vv) Normethadone;
+69 (ww) Norpipanone;
+70 (xx) Ocfentanil N-(2-fluorophenyl)-2-methoxy-N-(1-phenethylpiperidin-4-yl)
+71 acetamide;
+72 (yy) Ortho-fluorofentanyl (N-2-(1-phenethylpiperidin-yl)propionamide); other name
+73 2-fluorofentanyl;
+74 (zz) para-fluorobutyryl fentanyl (N-4-fluorophenyl)-N-(1-phenethylpiperidin-4-yl)
+75 butyramide;
+76 (aaa) Para-fluorofentanyl (N-(4-fluorophenyl)-N-(1-(2-phenethyl)-4-piperidinyl)
+77 propanamide;
+78 (bbb) PEPAP (1-(2-phenethyl)-4-phenyl-4-acetoxypiperidine);
+79 (ccc) Phenadoxone;
+80 (ddd) Phenampromide;
+81 (eee) Phenomorphan;
+82 (fff) Phenoperidine;
+83 (ggg) Piritramide;
+84 (hhh) Proheptazine;
+85 (iii) Properidine;
+86 (jjj) Propiram;
+87 (kkk) Racemoramide;
+88 (lll) Tetrahydrofuranyl fentanyl (N-(1-phenethylpiperidin-4-yl)-N-
+89 phenyltetrahydrofuran-2-carboxamide);
+90 (mmm) Thiofentanyl (-phenyl-N-(1-(2-thienyl)ethyl-4-piperidinyl)-propanamide;
+91 (nnn) Tilidine;
+92 (ooo) Trimeperidine;
+93 (3) Any of the following opium derivatives, their salts, isomers and salts of isomers
+94 unless specifically excepted, whenever the existence of these salts, isomers and salts of
+95 isomers is possible within the specific chemical designation:
+96 (a) Acetorphine;
+97 (b) Acetyldihydrocodeine;
+98 (c) Benzylmorphine;
+99 (d) Codeine methylbromide;
+100 (e) Codeine-N-Oxide;
+101 (f) Cyprenorphine;
+102 (g) Desomorphine;
+103 (h) Dihydromorphine;
+
+HB 397 18
+104 (i) Drotebanol;
+105 (j) Etorphine (except hydrochloride salt);
+106 (k) Heroin;
+107 (l) Hydromorphinol;
+108 (m) Methyldesorphine;
+109 (n) Methyldihydromorphine;
+110 (o) Morphine methylbromide;
+111 (p) Morphine methylsulfonate;
+112 (q) Morphine-N-Oxide;
+113 (r) Myrophine;
+114 (s) Nicocodeine;
+115 (t) Nicomorphine;
+116 (u) Normorphine;
+117 (v) Pholcodine;
+118 (w) Thebacon;
+119 (4) Any of the following opiate similar synthetic substances scheduled by the U.S.
+120 Drug Enforcement Administration as substances that share a pharmacological profile similar
+121 to fentanyl, morphine, and other synthetic opioids, unless specifically excepted or unless
+122 listed in another schedule:
+123 (a) Butyryl fentanyl (N-(1-phenethylpiperidin-4-yl)-N-phenylbutyramide);
+124 (b) U-47700 (3,4-Dichloro-N-[2-(dimethylamino) cyclohexyl]–methyl benzamide).
+125 (5) Any material, compound, mixture or preparation which contains any quantity of
+126 the following hallucinogenic substances, their salts, isomers and salts of isomers, unless
+127 specifically excepted, whenever the existence of these salts, isomers, and salts of isomers is
+128 possible within the specific chemical designation:
+129 (a) Alpha-ethyltryptamine;
+130 (b) 4-bromo-2,5-dimethoxyamphetamine;
+131 (c) 4-bromo-2,5-dimethoxyphenethylamine;
+132 (d) 2,5-dimethoxyamphetamine;
+133 (e) 2,5-dimethoxy-4-ethylamphetamine;
+134 (f) 2,5-dimethoxy-4-(n)-propylthiophenethylamine;
+135 (g) 2-(2,5-Dimethoxy-4-(n)-propylphenyl) ethanamine;
+136 (h) 2-(2,5-Dimethoxy-4-ethylphenyl) ethanamine;
+137 (i) 2-(2,5-Dimethoxy-4-methylphenyl) ethanamine;
+138 (j) 2-(2,5-Dimethoxy-4-nitro-phenyl) ethanamine;
+139 (k) 2-(2,5-Dimethoxyphenyl) ethanamine;
+140 (l) 2-(4-Chloro-2,5-dimethoxyphenyl) ethanamine;
+
+HB 397 19
+141 (m) 2-(4-Ethylthio-2,5-dimethoxyphenyl) ethanamine;
+142 (n) 2-(4-Iodo-2,5-dimethoxyphenyl) ethanamine;
+143 (o) 2-(4-Isopropylthio)-2,5-dimethoxyphenyl) ethanamine;
+144 (p) 4-methoxyamphetamine;
+145 (q) 5-methoxy-3,4-methylenedioxyamphetamine;
+146 (r) 4-methyl-2, 5-dimethoxyamphetamine;
+147 (s) 3,4-methylenedioxyamphetamine;
+148 (t) 3,4-methylenedioxymethamphetamine;
+149 (u) 3,4-methylenedioxy-N-ethylamphetamine;
+150 (v) N-hydroxy-3, 4-methylenedioxyamphetamine;
+151 (w) 3,4,5-trimethoxyamphetamine;
+152 (x) 5-MeO-DMT or 5-methoxy-N,N-dimethyltryptamine;
+153 (y) Alpha-methyltryptamine;
+154 (z) Bufotenine;
+155 (aa) Diethyltryptamine;
+156 (bb) Dimethyltryptamine;
+157 (cc) 5-methoxy-N,N-diisopropyltryptamine;
+158 (dd) Ibogaine;
+159 (ee) Lysergic acid diethylamide;
+160 (ff) Marijuana or marihuana, except industrial hemp;
+161 (gg) Mescaline;
+162 (hh) Parahexyl;
+163 (ii) Peyote, to include all parts of the plant presently classified botanically as
+164 Lophophora williamsii Lemaire, whether growing or not; the seeds thereof; any extract from
+165 any part of such plant; and every compound, manufacture, salt, derivative, mixture or
+166 preparation of the plant, its seed or extracts;
+167 (jj) N-ethyl-3-piperidyl benzilate;
+168 (kk) N-methyl-3-piperidyl benzilate;
+169 (ll) Psilocybin;
+170 (mm) Psilocyn;
+171 (nn) Tetrahydrocannabinols naturally contained in a plant of the genus Cannabis
+172 (cannabis plant), except industrial hemp, as well as synthetic equivalents of the substances
+173 contained in the cannabis plant, or in the resinous extractives of such plant, or synthetic
+174 substances, derivatives and their isomers, or both, with similar chemical structure and
+175 pharmacological activity to those substances contained in the plant, such as the following:
+176 a. 1 cis or trans tetrahydrocannabinol and their optical isomers;
+177 b. 6 cis or trans tetrahydrocannabinol and their optical isomers;
+
+HB 397 20
+178 c. 3,4 cis or trans tetrahydrocannabinol and their optical isomers;
+179 d. Any compounds of these structures, regardless of numerical designation of atomic
+180 positions covered;
+181 (oo) Ethylamine analog of phencyclidine;
+182 (pp) Pyrrolidine analog of phencyclidine;
+183 (qq) Thiophene analog of phencyclidine;
+184 (rr) 1-[1-(2-thienyl)cyclohexyl]pyrrolidine;
+185 (ss) Salvia divinorum;
+186 (tt) Salvinorin A;
+187 (uu) Synthetic cannabinoids:
+188 a. Any compound structurally derived from 3-(1-naphthoyl)indole or 1H-indol-3-yl-
+189 (1-naphthyl)methane by substitution at the nitrogen atom of the indole ring by alkyl,
+190 haloalkyl, alkenyl, cycloalkylmethyl, cycloalkylethyl, 1-(N-methyl-2-piperidinyl)methyl or 2-
+191 (4-morpholinyl)ethyl group, whether or not further substituted in the indole ring to any extent,
+192 whether or not substituted in the naphthyl ring to any extent. Including, but not limited to:
+193 (i) AM2201, or 1-(5-fluoropentyl)-3-(1-naphthoyl)indole;
+194 (ii) JWH-007, or 1-pentyl-2-methyl-3-(1-naphthoyl)indole;
+195 (iii) JWH-015, or 1-propyl-2-methyl-3-(1-naphthoyl)indole;
+196 (iv) JWH-018, or 1-pentyl-3-(1-naphthoyl)indole;
+197 (v) JWH-019, or 1-hexyl-3-(1-naphthoyl)indole;
+198 (vi) JWH-073, or 1-butyl-3-(1-naphthoyl)indole;
+199 (vii) JWH-081, or 1-pentyl-3-(4-methoxy-1-naphthoyl)indole;
+200 (viii) JWH-098, or 1-pentyl-2-methyl-3-(4-methoxy-1-naphthoyl)indole;
+201 (ix) JWH-122, or 1-pentyl-3-(4-methyl-1-naphthoyl)indole;
+202 (x) JWH-164, or 1-pentyl-3-(7-methoxy-1-naphthoyl)indole;
+203 (xi) JWH-200, or 1-(2-(4-(morpholinyl)ethyl))-3-(1-naphthoyl)indole;
+204 (xii) JWH-210, or 1-pentyl-3-(4-ethyl-1-naphthoyl)indole;
+205 (xiii) JWH-398, or 1-pentyl-3-(4-chloro-1-naphthoyl)indole;
+206 b. Any compound structurally derived from 3-(1-naphthoyl)pyrrole by substitution at
+207 the nitrogen atom of the pyrrole ring by alkyl, haloalkyl, alkenyl, cycloalkylmethyl,
+208 cycloalkylethyl, 1-(N-methyl-2-piperidinyl)methyl or 2-(4-morpholinyl)ethyl group, whether
+209 or not further substituted in the pyrrole ring to any extent, whether or not substituted in the
+210 naphthyl ring to any extent;
+211 c. Any compound structurally derived from 1-(1-naphthylmethyl)indene by
+212 substitution at the 3-position of the indene ring by alkyl, haloalkyl, alkenyl,
+213 cycloalkylmethyl, cycloalkylethyl, 1-(N-methyl-2-piperidinyl)methyl or 2-(4-morpholinyl)
+
+HB 397 21
+214 ethyl group, whether or not further substituted in the indene ring to any extent, whether or not
+215 substituted in the naphthyl ring to any extent;
+216 d. Any compound structurally derived from 3-phenylacetylindole by substitution at
+217 the nitrogen atom of the indole ring with alkyl, haloalkyl, alkenyl, cycloalkylmethyl,
+218 cycloalkylethyl, 1-(N-methyl-2-piperidinyl)methyl or 2-(4-morpholinyl)ethyl group, whether
+219 or not further substituted in the indole ring to any extent, whether or not substituted in the
+220 phenyl ring to any extent. Including, but not limited to:
+221 (i) JWH-201, or 1-pentyl-3-(4-methoxyphenylacetyl)indole;
+222 (ii) JWH-203, or 1-pentyl-3-(2-chlorophenylacetyl)indole;
+223 (iii) JWH-250, or 1-pentyl-3-(2-methoxyphenylacetyl)indole;
+224 (iv) JWH-251, or 1-pentyl-3-(2-methylphenylacetyl)indole;
+225 (v) RCS-8, or 1-(2-cyclohexylethyl)-3-(2-methoxyphenylacetyl)indole;
+226 e. Any compound structurally derived from 2-(3-hydroxycyclohexyl)phenol by
+227 substitution at the 5-position of the phenolic ring by alkyl, haloalkyl, alkenyl,
+228 cycloalkylmethyl, cycloalkylethyl, 1-(N-methyl-2-piperidinyl)methyl or 2-(4-morpholinyl)
+229 ethyl group, whether or not substituted in the cyclohexyl ring to any extent. Including, but
+230 not limited to CP 47, 497 and homologues, or 2-[(1R,3S)-3-hydroxycyclohexyl]-5-(2-
+231 methyloctan-2-yl)phenol, where side chain n=5, and homologues where side chain n-4,6, or
+232 7;
+233 f. Any compound containing a 3-(benzoyl)indole structure with substitution at the
+234 nitrogen atom of the indole ring by alkyl, haloalkyl, alkenyl, cycloalkylmethyl,
+235 cycloalkylethyl, 1-(N-methyl-2-piperidinyl)methyl or 2-(4-morpholinyl)ethyl group,
+236 whether or not further substituted in the indole ring to any extent and whether or not
+237 substituted in the phenyl ring to any extent. Including, but not limited to:
+238 (i) AM-694, or 1-(5-fluoropentyl)-3-(2-iodobenzoyl)indole;
+239 (ii) RCS-4, or 1-pentyl-3-(4-methoxybenzoyl)indole (SR-19 and RCS-4);
+240 g. CP 50,556-1, or [(6S,6aR,9R,10aR)-9-hydroxy-6-methyl-3-[(2R)-5-phenylpentan-
+241 2-yl] oxy-5,6,6a,7,8,9,10,10a-octahydrophenanthridin-1-yl] acetate;
+242 h. HU-210, or (6aR,10aR)-9-(hydroxymethyl)-6,6-dimethyl-3-(2-methyloctan-2-yl)-
+243 6a,7,10,10a-tetrahydrobenzo[c]chromen-1-ol;
+244 i. HU-211, or Dexanabinol,(6aS,10aS)-9-(hydroxymethyl)-6,6-dimethyl-3-(2-
+245 methyloctan-2-yl)-6a,7,10,10a-tetrahydrobenzo[c]chromen-1-ol;
+246 j. Dimethylheptylpyran, or DMHP;
+247 (6) Any material, compound, mixture or preparation containing any quantity of the
+248 following substances having a depressant effect on the central nervous system, including their
+249 salts, isomers and salts of isomers whenever the existence of these salts, isomers and salts of
+250 isomers is possible within the specific chemical designation:
+
+HB 397 22
+251 (a) Gamma-hydroxybutyric acid;
+252 (b) Mecloqualone;
+253 (c) Methaqualone;
+254 (7) Any material, compound, mixture or preparation containing any quantity of the
+255 following substances having a stimulant effect on the central nervous system, including their
+256 salts, isomers and salts of isomers:
+257 (a) Aminorex;
+258 (b) N-benzylpiperazine;
+259 (c) Cathinone;
+260 (d) Fenethylline;
+261 (e) 3-Fluoromethcathinone;
+262 (f) 4-Fluoromethcathinone;
+263 (g) Mephedrone, or 4-methylmethcathinone;
+264 (h) Methcathinone;
+265 (i) 4-methoxymethcathinone;
+266 (j) (+,-)cis-4-methylaminorex ((+,-)cis-4,5-dihydro-4-methyl-5-phenyl-2-
+267 oxazolamine);
+268 (k) Methylenedioxypyrovalerone, MDPV, or 1-(1,3-Benzodioxol-5-yl)-2-(1-
+269 pyrrolidinyl)-1-pentanone;
+270 (l) Methylone, or 3,4-Methylenedioxymethcathinone;
+271 (m) 4-Methyl-alpha-pyrrolidinobutiophenone, or MPBP;
+272 (n) N-ethylamphetamine;
+273 (o) N,N-dimethylamphetamine;
+274 (p) Quinolin-8-yl 1-pentyl-1H-indole-3-carboxylate (PB-22; QUPIC);
+275 (q) Quinolin-8-yl 1-(5-fluoropentyl)-1H-indole-3-carboxylate (5-fluoro-PB-22; 5F-
+276 PB-22);
+277 (r) N-(1-amino-3-methyl-1-oxobutan-2-yl)-1-(4-fluorobenzyl)-1H-indazole-3-
+278 carboxamide (AB-FUBINACA);
+279 (s) N-(1-amino-3, 3-dimethyl-1-oxobutan-2-yl)-1-pentyl-1H-indazole-3-carboxamide
+280 (ADB-PINACA);
+281 (8) A temporary listing of substances subject to emergency scheduling under federal
+282 law shall include any material, compound, mixture or preparation which contains any
+283 quantity of the following substances:
+284 (a) (1-pentyl-1H-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl)methanone, its optical,
+285 positional, and geometric isomers, salts, and salts of isomers;
+286 (b) [1-(5-fluoro-pentyl)-1H-indol-3-yl](2,2,3,3-tetramethylcyclopropyl)methanone,
+287 its optical, positional, and geometric isomers, salts, and salts of isomers;
+
+HB 397 23
+288 (c) N-(1-adamantyl)-1-pentyl-1H-indazole-3-carboxamide, its optical, positional, and
+289 geometric isomers, salts, and salts of isomers;
+290 (d) 2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine, its optical,
+291 positional, and geometric isomers, salts, and salts of isomers;
+292 (e) 2-(4-chloro-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine, its optical,
+293 positional, and geometric isomers, salts, and salts of isomers;
+294 (f) 2-(4-bromo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine, its optical,
+295 positional, and geometric isomers, salts, and salts of isomers;
+296 (g) 4-methyl-N-ethylcathinone, its optical, positional, and geometric isomers, salts,
+297 and salts of isomers;
+298 (h) 4-methyl-alpha-pyrrolidinopropiophenone, its optical, positional, and geometric
+299 isomers, salts, and salts of isomers;
+300 (i) Alpha-pyrrolidinopentiophenone, its optical, positional, and geometric isomers,
+301 salts, and salts of isomers;
+302 (j) Butylone, its optical, positional, and geometric isomers, salts, and salts of isomers;
+303 (k) Pentedrone, its optical, positional, and geometric isomers, salts, and salts of
+304 isomers;
+305 (l) Pentylone, its optical, positional, and geometric isomers, salts, and salts of
+306 isomers;
+307 (m) Naphyrone, its optical, positional, and geometric isomers, salts, and salts of
+308 isomers;
+309 (n) Alpha-pyrrolidinobutiophenone, its optical, positional, and geometric isomers,
+310 salts, and salts of isomers;
+311 (o) N-(1-amino-3-methyl-1-oxobutan-2-yl)-1-(cyclohexylmethyl)-1H-indazole-3-
+312 carboxamide, its optical, positional, and geometric isomers, salts, and salts of isomers;
+313 (p) N-(1-amino-3-methyl-1-oxobutan-2-yl)-1-pentyl-1H-indazole-3-carboxamide, its
+314 optical, positional, and geometric isomers, salts, and salts of isomers;
+315 (q) [1-(5-fluoropentyl)-1H-indazole-3-yl](naphthalen-1-yl)methanone, its optical,
+316 positional, and geometric isomers, salts, and salts of isomers;
+317 (r) N-[1-[2-hydroxy-2-(thiophen-2-yl) ethyl]piperidin-4-yl]-N-phenylpropionamide,
+318 its isomers, esters, ethers, salts, and salts of isomers, esters, and ethers;
+319 (s) N-(1-phenethylpiperidin-4-yl)-N-phenylacetamide, its optical, positional, and
+320 geometric isomers, salts, and salts of isomers;
+321 (t) N-(1-amino-3,3-dimethyl-1-oxobutan-2-yl)-1-(cyclohexylmethyl)-1H-indazole-3-
+322 carboxamide, its optical, positional, and geometric isomers, salts, and salts of isomers;
+323 (u) methyl 2-(1-(5-fluoropentyl)-1H-indazole-3-carboxamido)-3,3-
+324 dimethylbutanoate, its optical, positional, and geometric isomers, salts, and salts of isomers;
+
+HB 397 24
+325 (v) methyl 2-(1-(5-fluoropentyl)-1H-indazole-3-carboxamido)-3-methylbutanoate, its
+326 optical, positional, and geometric isomers, salts, and salts of isomers;
+327 (w) N-(adamantan-1-yl)-1-(5-fluoropentyl)-1H-indazole-3-carboxamide, its optical,
+328 positional, and geometric isomers, salts, and salts of isomers;
+329 (x) N-(1-amino-3,3-dimethyl-1-oxobutan-2-yl)-1-(4-fluorobenzyl)-1H-indazole-3-
+330 carboxamide, its optical, positional, and geometric isomers, salts, and salts of isomers;
+331 (y) methyl 2-(1-(cyclohexylmethyl)-1H-indole-3-carboxamido)-3,3-
+332 dimethylbutanoate, its optical, positional, and geometric isomers, salts, and salts of isomers;
+333 (z) methyl 2-(1-(4-fluorobenzyl)-1H-indazole-3-carboxamido)-3,3-
+334 dimethylbutanoate, its optical, positional, and geometric isomers, salts, and salts of isomers;
+335 (aa) N-(2-fluorophenyl)-N-(1-phenethylpiperidin-4-yl)propionamide, its isomers,
+336 esters, ethers, salts, and salts of isomers, esters, and ethers;
+337 (bb) methyl 2-(1-(4-fluorobenzyl)-1H-indazole-3-carboxamido)-3-methylbutanoate,
+338 its optical, positional, and geometric isomers, salts, and salts of isomers;
+339 (cc) N-(1-phenethylpiperidin-4-yl)-N-phenylcyclopropanecarboxamide, its isomers,
+340 esters, ethers, salts, and salts of isomers, esters, and ethers;
+341 (dd) N-(1-phenethylpiperidin-4-yl)-N-phenylpentanamide, its isomers, esters, ethers,
+342 salts, and salts of isomers, esters, and ethers;
+343 (ee) N-(4-fluorophenyl)-N-(1-phenethylpiperidin-4-yl)butyramide, its isomers, esters,
+344 ethers, salts, and salts of isomers, esters, and ethers;
+345 (ff) N-(4-methoxyphenyl)-N-(1-phenethylpiperidin-4-yl)butyramide, its isomers,
+346 esters, ethers, salts, and salts of isomers, esters, and ethers;
+347 (gg) N-(4-chlorophenyl)-N-(1-phenethylpiperidin-4-yl)isobutyramide, its isomers,
+348 esters, ethers, salts, and salts of isomers, esters, and ethers;
+349 (hh) N-(1-phenethylpiperidin-4-yl)-N-phenylisobutyramide, its isomers, esters,
+350 ethers, salts, and salts of isomers, esters, and ethers;
+351 (ii) N-(1-phenethylpiperidin-4-yl)-N-phenylcyclopentanecarboxamide, its isomers,
+352 esters, ethers, salts, and salts of isomers, esters, and ethers;
+353 (jj) Fentanyl-related substances, their isomers, esters, ethers, salts, and salts of
+354 isomers, esters, and ethers. Fentanyl-related substance shall mean any substance not
+355 otherwise listed under another Drug Enforcement Administration Controlled Substance Code
+356 Number, and for which no exemption or approval is in effect under section 505 of the Federal
+357 Food, Drug, and Cosmetic Act, 21 U.S.C. Section 355, that is structurally related to fentanyl
+358 by one or more of the following modifications:
+359 a. Replacement of the phenyl portion of the phenethyl group by any monocycle,
+360 whether or not further substituted in or on the monocycle;
+
+HB 397 25
+361 b. Substitution in or on the phenethyl group with alkyl, alkenyl, alkoxyl, hydroxyl,
+362 halo, haloalkyl, amino or nitro groups;
+363 c. Substitution in or on the piperidine ring with alkyl, alkenyl, alkoxyl, ester, ether,
+364 hydroxyl, amino or nitro groups;
+365 d. Replacement of the aniline ring with any aromatic monocycle, whether or not
+366 further substituted in or on the aromatic monocycle; or
+367 e. Replacement of the N-propionyl group by another acyl group;
+368 (kk) Naphthalen-1-yl 1-(5-fluoropentyl)-1H-indole-3-carboxylate, its optical,
+369 positional, and geometric isomers, salts, and salts of isomers (NM2201; CBL2201);
+370 (ll) N-(1-amino-3-methyl-1-oxobutan-2-yl)-1-(5-fluoropentyl)-1H-indazole-3-
+371 carboxamide, its optical, positional, and geometric isomers, salts, and salts of isomers (5F-
+372 AB-PINACA);
+373 (mm) 1-(4-cyanobutyl)-N-(2-phenylpropan-2-yl)-1H-indazole-3-carboxamide, its
+374 optical, positional, and geometric isomers, salts, and salts of isomers (4-CN-CUMYL-
+375 BUTINACA; 4-cyano-CUMYL-BUTINACA; 4-CN-CUMYLBINACA; CUMYL-4CN-
+376 BINACA; SGT-78);
+377 (nn) methyl 2-(1-(cyclohexylmethyl)-1H-indole-3-carboxamido)-3-methylbutanoate,
+378 its optical, positional, and geometric isomers, salts, and salts of isomers (MMB-CHMICA,
+379 AMB-CHMICA);
+380 (oo) 1-(5-fluoropentyl)-N-(2-phenylpropan-2-yl)-1H-pyrrolo[2,3-b]pyridine-3-
+381 carboxamide, its optical, positional, and geometric isomers, salts, and salts of isomers (5F-
+382 CUMYL-P7AICA);
+383 (pp) N-ethylpentylone, its optical, positional, and geometric isomers, salts, and salts
+384 of isomers (ephylone, 1-(1,3-benzodioxol-5-yl)-2-(ethylamino)-pentan-1-one;
+385 (qq) ethyl 2-(1-(5-fluoropentyl)-1H-indazole-3-carboxamido)-3,3-dimethylbutanoate,
+386 its optical, positional, and geometric isomers, salts, and salts of isomers (trivial name: 5F-
+387 EDMB-PINACA);
+388 (rr) methyl 2-(1-(5-fluoropentyl)-1H-indole-3-carboxamido)-3,3-dimethylbutanoate,
+389 its optical, positional, and geometric isomers, salts, and salts of isomers (trivial name: 5F-
+390 MDMB-PICA);
+391 (ss) N-(adamantan-1-yl)-1-(4-fluorobenzyl)-1H-indazole-3-carboxamide, its optical,
+392 positional, and geometric isomers, salts, and salts of isomers (trivial names: FUB-AKB48;
+393 FUB-APINACA; AKB48 N-(4-FLUOROBENZYL));
+394 (tt) 1-(5-fluoropentyl)-N-(2-phenylpropan-2-yl)-1H-indazole-3-carboxamide, its
+395 optical, positional, and geometric isomers, salts, and salts of isomers (trivial names: 5F-
+396 CUMYL-PINACA; SGT-25);
+
+HB 397 26
+397 (uu) (1-(4-fluorobenzyl)-1H-indol-3-yl)(2,2,3,3-tetramethylcyclopropyl) methanone,
+398 its optical, positional, and geometric isomers, salts, and salts of isomers (trivial name: FUB-
+399 144);
+400 (vv) N-ethylhexedrone, its optical, positional, and geometric isomers, salts, and salts
+401 of isomers (Other name: 2-(ethylamino)-1-phenylhexan-1-one);
+402 (ww) alpha-pyrrolidinohexanophenone, its optical, positional, and geometric isomers,
+403 salts, and salts of isomers (Other names: α-PHP; alpha-pyrrolidinohexiophenone; 1-phenyl-2-
+404 (pyrrolidin-1-yl)hexan-1-one);
+405 (xx) 4-methyl-alpha-ethylaminopentiophenone, its optical, positional, and geometric
+406 isomers, salts, and salts of isomers; (Other names: 4-MEAP; 2-(ethylamino)-1-(4-
+407 methylphenyl)pentan-1-one);
+408 (yy) 4'-methyl-alpha-pyrrolidinohexiophenone, its optical, positional, and geometric
+409 isomers, salts, and salts of isomers (Other names: MPHP; 4'-methyl-alpha-
+410 pyrrolidinohexanophenone; 1-(4-methylphenyl)-2-(pyrrolidin-1-yl)hexan-1-one);
+411 (zz) alpha-pyrrolidinoheptaphenone, its optical, positional, and geometric isomers,
+412 salts, and salts of isomers (Other names: PV8; 1-phenyl-2-(pyrrolidin-1-yl)heptan-1-one);
+413 (aaa) 4'-chloro-alpha-pyrrolidinovalerophenone, its optical, positional, and geometric
+414 isomers, salts, and salts of isomers (Other names: 4-chloro-α-PVP; 4'-chloro-alpha-
+415 pyrrolidinopentiophenone; 1-(4-chlorophenyl)-2-(pyrrolidin-1-yl)pentan-1-one);
+416 (bbb) Mitragynine pseudoindoxyl, Methyl (E)-2-((1'S,6'S,7'S)-6'-ethyl-4-
+417 methoxy-3-oxo-3',5',6',7',8',8a'-hexahydro-2'H-spiro[indoline-2,1'-indolizine]-7'-yl)-3-
+418 methoxyacrylate, including compounds of this structure regardless of numerical
+419 designation of atomic positions, excepting unadulterated kratom leaf and kratom leaf
+420 powder containing only natural concentrations of mitragynine pseudoindoxyl;
+421 (ccc) MGM-15, Methyl (E)-2-((2S,3S,7aS,12aR,12bS)-3-ethyl-7a-hydroxy-8-
+422 methoxy-1,2,3,4,6,7,7a,12,12a,12b-decahydroindolo[2,3-a]quinolizin-2-yl)-3-
+423 methoxyacrylate, including compounds of this structure regardless of numerical
+424 designation of atomic positions (Other name: dihydro-7-hydroxymitragynine);
+425 (ddd) MGM-16, Methyl (E)-2-((2S,3S,7aS,12aR,12bS)-3-ethyl-9-fluoro-7a-
+426 hydroxy-8-methoxy-1,2,3,4,6,7,7a,12,12a,12b-decahydroindolo[2,3-a]quinolizin-2-yl)-3-
+427 methoxyacrylate, regardless of numerical designation of atomic positions (Other names:
+428 9-fluoro-dihydro-7-hydroxymitragynine; 10-fluoro-dihydro-7-hydroxymitragynine);
+429 (9) Khat, to include all parts of the plant presently classified botanically as catha
+430 edulis, whether growing or not; the seeds thereof; any extract from any part of such plant; and
+431 every compound, manufacture, salt, derivative, mixture, or preparation of the plant, its seed or
+432 extracts.
+
+HB 397 27
+433 3. The department of health and senior services shall place a substance in Schedule II
+434 if it finds that:
+435 (1) The substance has high potential for abuse;
+436 (2) The substance has currently accepted medical use in treatment in the United
+437 States, or currently accepted medical use with severe restrictions; and
+438 (3) The abuse of the substance may lead to severe psychic or physical dependence.
+439 4. The controlled substances listed in this subsection are included in Schedule II:
+440 (1) Any of the following substances whether produced directly or indirectly by
+441 extraction from substances of vegetable origin, or independently by means of chemical
+442 synthesis, or by combination of extraction and chemical synthesis:
+443 (a) Opium and opiate; and any salt, compound, derivative or preparation of opium or
+444 opiate, excluding apomorphine, thebaine-derived butorphanol, dextrorphan, nalbuphine,
+445 nalmefene, naloxegol, naloxone, and naltrexone, and their respective salts, but including the
+446 following:
+447 a. Raw opium;
+448 b. Opium extracts;
+449 c. Opium fluid;
+450 d. Powdered opium;
+451 e. Granulated opium;
+452 f. Tincture of opium;
+453 g. Codeine;
+454 h. Dihydroetorphine;
+455 i. Ethylmorphine;
+456 j. Etorphine hydrochloride;
+457 k. Hydrocodone;
+458 l. Hydromorphone;
+459 m. Metopon;
+460 n. Morphine;
+461 o. Oripavine;
+462 p. Oxycodone;
+463 q. Oxymorphone;
+464 r. Thebaine;
+465 (b) Any salt, compound, derivative, or preparation thereof which is chemically
+466 equivalent or identical with any of the substances referred to in this subdivision, but not
+467 including the isoquinoline alkaloids of opium;
+468 (c) Opium poppy and poppy straw;
+
+HB 397 28
+469 (d) Opioids, as defined in section 195.010, unless specifically excluded by the
+470 department under subsections 7 and 8 of section 195.015 or unless listed in another
+471 schedule;
+472 (e) Coca leaves and any salt, compound, derivative, or preparation of coca leaves, and
+473 any salt, compound, derivative, or preparation thereof which is chemically equivalent or
+474 identical with any of these substances, but not including the following:
+475 a. Decocainized coca leaves or extractions of coca leaves, which extractions do not
+476 contain cocaine or ecgonine; or
+477 b. Ioflupane;
+478 [(e)] (f) Concentrate of poppy straw (the crude extract of poppy straw in either liquid,
+479 solid or powder form which contains the phenanthrene alkaloids of the opium poppy);
+480 (2) Any of the following opiates, including their isomers, esters, ethers, salts, and
+481 salts of isomers, whenever the existence of these isomers, esters, ethers, and salts is possible
+482 within the specific chemical designation, dextrorphan and levopropoxyphene excepted:
+483 (a) Alfentanil;
+484 (b) Alphaprodine;
+485 (c) Anileridine;
+486 (d) Bezitramide;
+487 (e) Bulk dextropropoxyphene;
+488 (f) Carfentanil;
+489 (g) Dihydrocodeine;
+490 (h) Diphenoxylate;
+491 (i) Fentanyl;
+492 (j) Isomethadone;
+493 (k) Levo-alphacetylmethadol;
+494 (l) Levomethorphan;
+495 (m) Levorphanol;
+496 (n) Metazocine;
+497 (o) Methadone;
+498 (p) Methadone-Intermediate, 4-cyano-2-dimethylamino-4, 4-diphenylbutane;
+499 (q) Moramide-Intermediate, 2-methyl-3-morpholino-1, 1-diphenylpropane-
+500 carboxylic acid;
+501 (r) Pethidine (meperidine);
+502 (s) Pethidine-Intermediate-A, 4-cyano-1-methyl-4-phenylpiperidine;
+503 (t) Pethidine-Intermediate-B, ethyl-4-phenylpiperidine-4-carboxylate;
+504 (u) Pethidine-Intermediate-C, 1-methyl-4-phenylpiperdine-4-carboxylic acid;
+505 (v) Phenazocine;
+
+HB 397 29
+506 (w) Piminodine;
+507 (x) Racemethorphan;
+508 (y) Racemorphan;
+509 (z) Remifentanil;
+510 (aa) Sufentanil;
+511 (bb) Tapentadol;
+512 (cc) Thiafentanil;
+513 (3) Any material, compound, mixture, or preparation which contains any quantity of
+514 the following substances having a stimulant effect on the central nervous system:
+515 (a) Amphetamine, its salts, optical isomers, and salts of its optical isomers;
+516 (b) Lisdexamfetamine, its salts, isomers, and salts of its isomers;
+517 (c) Methamphetamine, its salts, isomers, and salts of its isomers;
+518 (d) Phenmetrazine and its salts;
+519 (e) Methylphenidate;
+520 (4) Any material, compound, mixture, or preparation which contains any quantity of
+521 the following substances having a depressant effect on the central nervous system, including
+522 its salts, isomers, and salts of isomers whenever the existence of those salts, isomers, and salts
+523 of isomers is possible within the specific chemical designation:
+524 (a) Amobarbital;
+525 (b) Glutethimide;
+526 (c) Pentobarbital;
+527 (d) Phencyclidine;
+528 (e) Secobarbital;
+529 (5) Hallucinogenic substances:
+530 (a) Any material or compound which contains any quantity of nabilone;
+531 (b) Dronabinol [(-)-Δ-9-trans tetrahydrocannabinol] in an oral solution in a drug
+532 product approved for marketing by the U.S. Food and Drug Administration;
+533 (6) Any material, compound, mixture, or preparation which contains any quantity of
+534 the following substances:
+535 (a) Immediate precursor to amphetamine and methamphetamine: Phenylacetone;
+536 (b) Immediate precursors to phencyclidine (PCP):
+537 a. 1-phenylcyclohexylamine;
+538 b. 1-piperidinocyclohexanecarbonitrile (PCC);
+539 (c) Immediate precursor to fentanyl: 4-anilino-N-phenethyl-4-piperidine (ANPP);
+540 (7) Any material, compound, mixture, or preparation which contains any quantity of
+541 the following alkyl nitrites:
+542 (a) Amyl nitrite;
+
+HB 397 30
+543 (b) Butyl nitrite;
+544 (8) Any kratom product, other than natural kratom leaf or kratom leaf powder,
+545 not otherwise scheduled, and which contains any kratom alkaloid, including, but not
+546 limited to, the following:
+547 (a) 7-hydroxymitragynine, Methyl (E)-2-((2S,3S,7aS)-3-ethyl-7a-hydroxy-8-
+548 methoxy-1,2,3,4,6,7,7a,12 octahydroindolo[2,3-a]quinolizin-2-yl)-3-methoxyacrylate
+549 (also known as: (αE,2S,3S,7aS,12bS)-3-ethyl-l,2,3,4,6,7,7a,12b-octahydro-7a-hydroxy-
+550 8-methoxy-a-(methoxymethylene)-indolo[2,3-a]quinolizine-2-acetic acid, methyl ester);
+551 (b) Mitragynine, methyl (E)-2-[(2S,3S,12bS)-3-ethyl-8-methoxy-
+552 1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate;
+553 (c) Speciociliatine, methyl (E)-2-[(2S,3S,12bR)-3-ethyl-8-methoxy-
+554 1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate.
+555 5. The department of health and senior services shall place a substance in Schedule III
+556 if it finds that:
+557 (1) The substance has a potential for abuse less than the substances listed in
+558 Schedules I and II;
+559 (2) The substance has currently accepted medical use in treatment in the United
+560 States; and
+561 (3) Abuse of the substance may lead to moderate or low physical dependence or high
+562 psychological dependence.
+563 6. The controlled substances listed in this subsection are included in Schedule III:
+564 (1) Any material, compound, mixture, or preparation which contains any quantity of
+565 the following substances having a potential for abuse associated with a stimulant effect on the
+566 central nervous system:
+567 (a) Benzphetamine;
+568 (b) Chlorphentermine;
+569 (c) Clortermine;
+570 (d) Phendimetrazine;
+571 (2) Any material, compound, mixture or preparation which contains any quantity or
+572 salt of the following substances or salts having a depressant effect on the central nervous
+573 system:
+574 (a) Any material, compound, mixture or preparation which contains any quantity or
+575 salt of the following substances combined with one or more active medicinal ingredients:
+576 a. Amobarbital;
+577 b. Secobarbital;
+578 c. Pentobarbital;
+579 (b) Any suppository dosage form containing any quantity or salt of the following:
+
+HB 397 31
+580 a. Amobarbital;
+581 b. Secobarbital;
+582 c. Pentobarbital;
+583 (c) Any substance which contains any quantity of a derivative of barbituric acid or its
+584 salt;
+585 (d) Chlorhexadol;
+586 (e) Embutramide;
+587 (f) Gamma hydroxybutyric acid and its salts, isomers, and salts of isomers contained
+588 in a drug product for which an application has been approved under Section 505 of the federal
+589 Food, Drug, and Cosmetic Act;
+590 (g) Ketamine, its salts, isomers, and salts of isomers;
+591 (h) Lysergic acid;
+592 (i) Lysergic acid amide;
+593 (j) Methyprylon;
+594 (k) Perampanel, and its salts, isomers, and salts of isomers;
+595 (l) Sulfondiethylmethane;
+596 (m) Sulfonethylmethane;
+597 (n) Sulfonmethane;
+598 (o) Tiletamine and zolazepam or any salt thereof;
+599 (3) Nalorphine;
+600 (4) Any material, compound, mixture, or preparation containing limited quantities of
+601 any of the following narcotic drugs or their salts:
+602 (a) Not more than 1.8 grams of codeine per one hundred milliliters or not more than
+603 ninety milligrams per dosage unit, with an equal or greater quantity of an isoquinoline
+604 alkaloid of opium;
+605 (b) Not more than 1.8 grams of codeine per one hundred milliliters or not more than
+606 ninety milligrams per dosage unit with one or more active, nonnarcotic ingredients in
+607 recognized therapeutic amounts;
+608 (c) Not more than 1.8 grams of dihydrocodeine per one hundred milliliters or not
+609 more than ninety milligrams per dosage unit, with one or more active, nonnarcotic ingredients
+610 in recognized therapeutic amounts;
+611 (d) Not more than three hundred milligrams of ethylmorphine per one hundred
+612 milliliters or not more than fifteen milligrams per dosage unit, with one or more active,
+613 nonnarcotic ingredients in recognized therapeutic amounts;
+614 (e) Not more than five hundred milligrams of opium per one hundred milliliters or per
+615 one hundred grams or not more than twenty-five milligrams per dosage unit, with one or more
+616 active nonnarcotic ingredients in recognized therapeutic amounts;
+
+HB 397 32
+617 (f) Not more than fifty milligrams of morphine per one hundred milliliters or per one
+618 hundred grams, with one or more active, nonnarcotic ingredients in recognized therapeutic
+619 amounts;
+620 (5) Any material, compound, mixture, or preparation containing any of the following
+621 narcotic drugs or their salts: Buprenorphine;
+622 (6) Anabolic steroids. Any drug or hormonal substance, chemically and
+623 pharmacologically related to testosterone (other than estrogens, progestins, corticosteroids,
+624 and dehydroepiandrosterone) that promotes muscle growth, except an anabolic steroid which
+625 is expressly intended for administration through implants to cattle or other nonhuman species
+626 and which has been approved by the Secretary of Health and Human Services for that
+627 administration. If any person prescribes, dispenses, or distributes such steroid for human use,
+628 such person shall be considered to have prescribed, dispensed, or distributed an anabolic
+629 steroid within the meaning of this subdivision. Unless specifically excepted or unless listed
+630 in another schedule, any material, compound, mixture or preparation containing any quantity
+631 of the following substances, including its salts, esters and ethers:
+632 (a) 3ß,17ß-dihydroxy-5α-androstane;
+633 (b) 3α,17β-dihydroxy-5α-androstane;
+634 (c) 5α-androstan-3,17-dione;
+635 (d) 1-androstenediol (3β,17β-dihydroxy-5α-androst-1-ene);
+636 (e) 1-androstenediol (3α,17β-dihydroxy-5α-androst-1-ene);
+637 (f) 4-androstenediol (3β,17β-dihydroxy-androst-4-ene);
+638 (g) 5-androstenediol (3β,17β-dihydroxy-androst-5-ene);
+639 (h) 1-androstenedione ([5α]-androst-1-en-3,17-dione);
+640 (i) 4-androstenedione (androst-4-en-3,17-dione);
+641 (j) 5-androstenedione (androst-5-en-3,17-dione);
+642 (k) Bolasterone (7α, 17α-dimethyl-17β-hydroxyandrost-4-en-3-one);
+643 (l) Boldenone (17β-hydroxyandrost-1,4,-diene-3-one);
+644 (m) Boldione;
+645 (n) Calusterone (7β, 17α-dimethyl-17β-hydroxyandrost-4-en-3-one);
+646 (o) Clostebol (4-chloro-17β-hydroxyandrost-4-en-3-one);
+647 (p) Dehydrochloromethyltestosterone (4-chloro-17β-hydroxy-17α-methyl-androst-
+648 1,4-dien-3-one);
+649 (q) Desoxymethyltestosterone;
+650 (r) 4-dihydrotestosterone (17ß-hydroxy-androstan-3-one);
+651 (s) Drostanolone (17ß-hydroxy-2α-methyl-5α-androstan-3-one);
+652 (t) Ethylestrenol (17α-ethyl-17ß-hydroxyestr-4-ene);
+653 (u) Fluoxymesterone (9-fluoro-17α-methyl-11ß,17ß-dihydroxyandrost-4-en-3-one);
+
+HB 397 33
+654 (v) Formebolone (2-formyl-17α-methyl-11α,17ß-dihydroxyandrost-1,4-dien-3-one);
+655 (w) Furazabol (17α-methyl-17ß-hydroxyandrostano[2,3-c]-furazan);
+656 (x) 13ß-ethyl-17ß-hydroxygon-4-en-3-one;
+657 (y) 4-hydroxytestosterone (4,17ß-dihydroxy-androst-4-en-3-one);
+658 (z) 4-hydroxy-19-nortestosterone (4,17ß-dihydroxy-estr-4-en-3-one);
+659 (aa) Mestanolone (17α-methyl-17ß-hydroxy-5α-androstan-3-one);
+660 (bb) Mesterolone (1α- methyl-17ß-hydroxy-[5α]-androstan-3-one);
+661 (cc) Methandienone (17α-methyl-17ß-hydroxyandrost-1,4-dien-3-one);
+662 (dd) Methandriol (17α-methyl-3ß,17ß-dihydroxyandrost-5-ene);
+663 (ee) Methasterone (2α,17α-dimethyl-5α-androstan-17β-ol-3-one);
+664 (ff) Methenolone (1-methyl-17ß-hydroxy-5α-androst-1-en-3-one);
+665 (gg) 17α-methyl-3β,17β-dihydroxy-5α-androstane;
+666 (hh) 17α-methyl-3α,17β-dihydroxy-5α-androstane;
+667 (ii) 17α-methyl-3β,17β-dihydroxyandrost-4-ene;
+668 (jj) 17α-methyl-4-hydroxynandrolone (17α-methyl-4-hydroxy-17β-hydroxyestr-4-en-
+669 3-one);
+670 (kk) Methyldienolone (17α-methyl-17β-hydroxyestra-4,9(10)-dien-3-one);
+671 (ll) Methyltrienolone (17α-methyl-17β-hydroxyestra-4,9,11-trien-3-one);
+672 (mm) Methyltestosterone (17α-methyl-17β-hydroxyandrost-4-en-3-one);
+673 (nn) Mibolerone (7α,17α-dimethyl-17β-hydroxyestr-4-en-3-one);
+674 (oo) 17α-methyl-Δ1-dihydrotestosterone (17β-hydroxy-17α-methyl-5α-androst-1-en-
+675 3-one) (a.k.a. '17-α-methyl-1-testosterone');
+676 (pp) Nandrolone (17β-hydroxyestr-4-ene-3-one);
+677 (qq) 19-nor-4-androstenediol (3β,17β-dihydroxyestr-4-ene);
+678 (rr) 19-nor-4-androstenediol (3α,17β-dihydroxyestr-4-ene);
+679 (ss) 19-nor-4,9(10)-androstadienedione (estra-4,9(10)-diene-3,17-dione);
+680 (tt) 19-nor-5-androstenediol (3β,17β-dihydroxyestr-5-ene);
+681 (uu) 19-nor-5-androstenediol (3α,17β-dihydroxyestr-5-ene);
+682 (vv) 19-nor-4-androstenedione (estr-4-en-3,17-dione);
+683 (ww) 19-nor-5-androstenedione (estr-5-en-3,17-dione);
+684 (xx) Norbolethone (13β,17α-diethyl-17β-hydroxygon-4-en-3-one);
+685 (yy) Norclostebol (4-chloro-17β-hydroxyestr-4-en-3-one);
+686 (zz) Norethandrolone (17α-ethyl-17β-hydroxyestr-4-en-3-one);
+687 (aaa) Normethandrolone (17α-methyl-17β-hydroxyestr-4-en-3-one);
+688 (bbb) Oxandrolone (17α-methyl-17β-hydroxy-2-oxa-[5α]-androstan-3-one);
+689 (ccc) Oxymesterone (17α-methyl-4,17β-dihydroxyandrost-4-en-3-one);
+
+HB 397 34
+690 (ddd) metholone (17α-methyl-2-hydroxymethylene-17β-hydroxy-[5α]-androstan-3-
+691 one);
+692 (eee) Prostanozol (17β-hydroxy-5α-androstano[3,2-c]pyrazole);
+693 (fff) Stanolone (Δ1-dihydrotestosterone (a.k.a. 1-testosterone)(17β-hydroxy-5α-
+694 androst-1-en-3-one));
+695 (ggg) Stanozolol (17α-methyl-17ß-hydroxy-[5α]-androst-2-eno[3,2-c]-pyrazole);
+696 (hhh) Stenbolone (17ß-hydroxy-2-methyl-[5α]-androst-1-en-3-one);
+697 (iii) Testolactone (13-hydroxy-3-oxo-13,17-secoandrosta-1,4-dien-17-oic acid
+698 lactone);
+699 (jjj) Testosterone (17ß-hydroxyandrost-4-en-3-one);
+700 (kkk) Tetrahydrogestrinone (13ß,17α-diethyl-17ß-hydroxygon-4,9,11-trien-3-one);
+701 (lll) Trenbolone (17ß-hydroxyestr-4,9,11-trien-3-one);
+702 (mmm) Any salt, ester, or ether of a drug or substance described or listed in this
+703 subdivision, except an anabolic steroid which is expressly intended for administration through
+704 implants to cattle or other nonhuman species and which has been approved by the Secretary
+705 of Health and Human Services for that administration;
+706 (7) Dronabinol (synthetic) in sesame oil and encapsulated in a soft gelatin capsule in a
+707 United States Food and Drug Administration approved drug product;
+708 (8) The department of health and senior services may except by rule any compound,
+709 mixture, or preparation containing any stimulant or depressant substance listed in
+710 subdivisions (1) and (2) of this subsection from the application of all or any part of
+711 sections 195.010 to 195.320 if the compound, mixture, or preparation contains one or more
+712 active medicinal ingredients not having a stimulant or depressant effect on the central nervous
+713 system, and if the admixtures are included therein in combinations, quantity, proportion, or
+714 concentration that vitiate the potential for abuse of the substances which have a stimulant or
+715 depressant effect on the central nervous system.
+716 7. The department of health and senior services shall place a substance in Schedule
+717 IV if it finds that:
+718 (1) The substance has a low potential for abuse relative to substances in Schedule III;
+719 (2) The substance has currently accepted medical use in treatment in the United
+720 States; and
+721 (3) Abuse of the substance may lead to limited physical dependence or psychological
+722 dependence relative to the substances in Schedule III.
+723 8. The controlled substances listed in this subsection are included in Schedule IV:
+724 (1) Any material, compound, mixture, or preparation containing any of the following
+725 narcotic drugs or their salts calculated as the free anhydrous base or alkaloid, in limited
+726 quantities as set forth below:
+
+HB 397 35
+727 (a) Not more than one milligram of difenoxin and not less than twenty-five
+728 micrograms of atropine sulfate per dosage unit;
+729 (b) Dextropropoxyphene (alpha-(+)-4-dimethylamino-1, 2-diphenyl-3-methyl-2-
+730 propionoxybutane);
+731 (c) 2-[(dimethylamino)methyl]-1-(3-methoxyphenyl)cyclohexanol, its salts, optical
+732 and geometric isomers, and salts of these isomers (including tramadol);
+733 (d) Any of the following limited quantities of narcotic drugs or their salts, which shall
+734 include one or more nonnarcotic active medicinal ingredients in sufficient proportion to
+735 confer upon the compound, mixture or preparation valuable medicinal qualities other than
+736 those possessed by the narcotic drug alone:
+737 a. Not more than two hundred milligrams of codeine per one hundred milliliters or
+738 per one hundred grams;
+739 b. Not more than one hundred milligrams of dihydrocodeine per one hundred
+740 milliliters or per one hundred grams;
+741 c. Not more than one hundred milligrams of ethylmorphine per one hundred
+742 milliliters or per one hundred grams;
+743 (2) Any material, compound, mixture or preparation containing any quantity of the
+744 following substances, including their salts, isomers, and salts of isomers whenever the
+745 existence of those salts, isomers, and salts of isomers is possible within the specific chemical
+746 designation:
+747 (a) Alfaxalone;
+748 (b) Alprazolam;
+749 (c) Barbital;
+750 (d) Bromazepam;
+751 (e) Camazepam;
+752 (f) Carisoprodol;
+753 (g) Chloral betaine;
+754 (h) Chloral hydrate;
+755 (i) Chlordiazepoxide;
+756 (j) Clobazam;
+757 (k) Clonazepam;
+758 (l) Clorazepate;
+759 (m) Clotiazepam;
+760 (n) Cloxazolam;
+761 (o) Delorazepam;
+762 (p) Diazepam;
+763 (q) Dichloralphenazone;
+
+HB 397 36
+764 (r) Estazolam;
+765 (s) Ethchlorvynol;
+766 (t) Ethinamate;
+767 (u) Ethyl loflazepate;
+768 (v) Fludiazepam;
+769 (w) Flunitrazepam;
+770 (x) Flurazepam;
+771 (y) Fospropofol;
+772 (z) Halazepam;
+773 (aa) Haloxazolam;
+774 (bb) Ketazolam;
+775 (cc) Loprazolam;
+776 (dd) Lorazepam;
+777 (ee) Lormetazepam;
+778 (ff) Mebutamate;
+779 (gg) Medazepam;
+780 (hh) Meprobamate;
+781 (ii) Methohexital;
+782 (jj) Methylphenobarbital (mephobarbital);
+783 (kk) Midazolam;
+784 (ll) Nimetazepam;
+785 (mm) Nitrazepam;
+786 (nn) Nordiazepam;
+787 (oo) Oxazepam;
+788 (pp) Oxazolam;
+789 (qq) Paraldehyde;
+790 (rr) Petrichloral;
+791 (ss) Phenobarbital;
+792 (tt) Pinazepam;
+793 (uu) Prazepam;
+794 (vv) Quazepam;
+795 (ww) Suvorexant;
+796 (xx) Temazepam;
+797 (yy) Tetrazepam;
+798 (zz) Triazolam;
+799 (aaa) Zaleplon;
+800 (bbb) Zolpidem;
+
+HB 397 37
+801 (ccc) Zopiclone;
+802 (3) Any material, compound, mixture, or preparation which contains any quantity of
+803 the following substance including its salts, isomers and salts of isomers whenever the
+804 existence of such salts, isomers and salts of isomers is possible: fenfluramine;
+805 (4) Any material, compound, mixture, or preparation which contains any quantity of
+806 the following substances, including its salts, isomers, and salts of isomers, whenever the
+807 existence of such salts, isomers, and salts of isomers is possible: Lorcaserin;
+808 (5) Any material, compound, mixture or preparation containing any quantity of the
+809 following substances having a stimulant effect on the central nervous system, including their
+810 salts, isomers and salts of isomers:
+811 (a) Cathine ((+)-norpseudoephedrine);
+812 (b) Diethylpropion;
+813 (c) Fencamfamin;
+814 (d) Fenproporex;
+815 (e) Mazindol;
+816 (f) Mefenorex;
+817 (g) Modafinil;
+818 (h) Pemoline, including organometallic complexes and chelates thereof;
+819 (i) Phentermine;
+820 (j) Pipradrol;
+821 (k) Sibutramine;
+822 (l) SPA ((-)-1-dimethyamino-1,2-diphenylethane);
+823 (6) Any material, compound, mixture or preparation containing any quantity of the
+824 following substance, including its salts:
+825 (a) Butorphanol (including its optical isomers);
+826 (b) Eluxadoline (5-[[[(2S)-2-amino-3-[4-aminocarbonyl)-2,6-dimethylphenyl]-1-
+827 oxopropyl][(1S)-1-(4-phenyl-1 H-imidazol-2-yl)ethyl]amino]methyl]-2-methoxybenzoic
+828 acid) (including its optical isomers) and its salts, isomers, and salts of isomers;
+829 (c) Pentazocine;
+830 (7) Ephedrine, its salts, optical isomers and salts of optical isomers, when the
+831 substance is the only active medicinal ingredient;
+832 (8) The department of health and senior services may except by rule any compound,
+833 mixture, or preparation containing any depressant substance listed in subdivision (1) of this
+834 subsection from the application of all or any part of sections 195.010 to 195.320 and sections
+835 579.015 to 579.086 if the compound, mixture, or preparation contains one or more active
+836 medicinal ingredients not having a depressant effect on the central nervous system, and if the
+837 admixtures are included therein in combinations, quantity, proportion, or concentration that
+
+HB 397 38
+838 vitiate the potential for abuse of the substances which have a depressant effect on the central
+839 nervous system.
+840 9. The department of health and senior services shall place a substance in Schedule V
+841 if it finds that:
+842 (1) The substance has low potential for abuse relative to the controlled substances
+843 listed in Schedule IV;
+844 (2) The substance has currently accepted medical use in treatment in the United
+845 States; and
+846 (3) The substance has limited physical dependence or psychological dependence
+847 liability relative to the controlled substances listed in Schedule IV.
+848 10. The controlled substances listed in this subsection are included in Schedule V:
+849 (1) Any compound, mixture or preparation containing any of the following narcotic
+850 drugs or their salts calculated as the free anhydrous base or alkaloid, in limited quantities as
+851 set forth below, which also contains one or more nonnarcotic active medicinal ingredients in
+852 sufficient proportion to confer upon the compound, mixture or preparation valuable medicinal
+853 qualities other than those possessed by the narcotic drug alone:
+854 (a) Not more than two and five-tenths milligrams of diphenoxylate and not less than
+855 twenty-five micrograms of atropine sulfate per dosage unit;
+856 (b) Not more than one hundred milligrams of opium per one hundred milliliters or per
+857 one hundred grams;
+858 (c) Not more than five-tenths milligram of difenoxin and not less than twenty-five
+859 micrograms of atropine sulfate per dosage unit;
+860 (2) Any material, compound, mixture or preparation which contains any quantity of
+861 the following substance having a stimulant effect on the central nervous system including its
+862 salts, isomers and salts of isomers: pyrovalerone;
+863 (3) Any compound, mixture, or preparation containing any detectable quantity of
+864 pseudoephedrine or its salts or optical isomers, or salts of optical isomers or any compound,
+865 mixture, or preparation containing any detectable quantity of ephedrine or its salts or optical
+866 isomers, or salts of optical isomers;
+867 (4) Unless specifically exempted or excluded or unless listed in another schedule, any
+868 material, compound, mixture, or preparation which contains any quantity of the following
+869 substances having a depressant effect on the central nervous system, including its salts:
+870 (a) Brivaracetam ((25)-2-[(4R)-2-oxo-4-propylpyrrolidin-1-yl]butanamide) (also
+871 referred to as BRV; UCB-34714; Briviact);
+872 (b) Ezogabine [N-[2-amino-4(4-fluorobenzylamino)-phenyl]-carbamic acid ethyl
+873 ester];
+874 (c) Lacosamide [(R)-2-acetoamido-N-benzyl-3-methoxy-propionamide];
+
+HB 397 39
+875 (d) Pregabalin [(S)-3-(aminomethyl)-5-methylhexanoic acid];
+876 (5) Any drug product in finished dosage formulation that has been approved by the
+877 U.S. Food and Drug Administration that contains cannabidiol (2-[1R-3-methyl-6R-(1-
+878 methylethenyl)-2-cyclohexen-1-yl]-5-pentyl-1,3-benzenediol) derived from cannabis and no
+879 more than 0.1 percent (w/w) residual tetrahydro cannabinols.
+880 11. If any compound, mixture, or preparation as specified in subdivision (3) of
+881 subsection 10 of this section is dispensed, sold, or distributed in a pharmacy without a
+882 prescription:
+883 (1) All packages of any compound, mixture, or preparation containing any detectable
+884 quantity of pseudoephedrine, its salts or optical isomers, or salts of optical isomers or
+885 ephedrine, its salts or optical isomers, or salts of optical isomers, shall be offered for sale only
+886 from behind a pharmacy counter where the public is not permitted, and only by a registered
+887 pharmacist or registered pharmacy technician; and
+888 (2) Any person purchasing, receiving or otherwise acquiring any compound, mixture,
+889 or preparation containing any detectable quantity of pseudoephedrine, its salts or optical
+890 isomers, or salts of optical isomers or ephedrine, its salts or optical isomers, or salts of optical
+891 isomers shall be at least eighteen years of age; and
+892 (3) The pharmacist, intern pharmacist, or registered pharmacy technician shall require
+893 any person, prior to such person's purchasing, receiving or otherwise acquiring such
+894 compound, mixture, or preparation to furnish suitable photo identification that is issued by a
+895 state or the federal government or a document that, with respect to identification, is
+896 considered acceptable and showing the date of birth of the person;
+897 (4) The seller shall deliver the product directly into the custody of the purchaser.
+898 12. Pharmacists, intern pharmacists, and registered pharmacy technicians shall
+899 implement and maintain an electronic log of each transaction. Such log shall include the
+900 following information:
+901 (1) The name, address, and signature of the purchaser;
+902 (2) The amount of the compound, mixture, or preparation purchased;
+903 (3) The date and time of each purchase; and
+904 (4) The name or initials of the pharmacist, intern pharmacist, or registered pharmacy
+905 technician who dispensed the compound, mixture, or preparation to the purchaser.
+906 13. Each pharmacy shall submit information regarding sales of any compound,
+907 mixture, or preparation as specified in subdivision (3) of subsection 10 of this section in
+908 accordance with transmission methods and frequency established by the department by
+909 regulation;
+910 14. No person shall dispense, sell, purchase, receive, or otherwise acquire quantities
+911 greater than those specified in this chapter.
+
+HB 397 40
+912 15. All persons who dispense or offer for sale pseudoephedrine and ephedrine
+913 products in a pharmacy shall ensure that all such products are located only behind a pharmacy
+914 counter where the public is not permitted.
+915 16. The penalties for a knowing or reckless violation of the provisions of subsections
+916 11 to 15 of this section are found in section 579.060.
+917 17. The scheduling of substances specified in subdivision (3) of subsection 10 of this
+918 section and subsections 11, 12, 14, and 15 of this section shall not apply to any compounds,
+919 mixtures, or preparations that are in liquid or liquid-filled gel capsule form or to any
+920 compound, mixture, or preparation specified in subdivision (3) of subsection 10 of this
+921 section which must be dispensed, sold, or distributed in a pharmacy pursuant to a
+922 prescription.
+923 18. The manufacturer of a drug product or another interested party may apply with
+924 the department of health and senior services for an exemption from this section. The
+925 department of health and senior services may grant an exemption by rule from this section if
+926 the department finds the drug product is not used in the illegal manufacture of
+927 methamphetamine or other controlled or dangerous substances. The department of health
+928 and senior services shall rely on reports from law enforcement and law enforcement
+929 evidentiary laboratories in determining if the proposed product can be used to manufacture
+930 illicit controlled substances.
+931 19. The department of health and senior services shall revise and republish the
+932 schedules annually.
+933 20. The department of health and senior services shall promulgate rules under chapter
+934 536 regarding the security and storage of Schedule V controlled substances, as described in
+935 subdivision (3) of subsection 10 of this section, for distributors as registered by the
+936 department of health and senior services.
+937 21. Logs of transactions required to be kept and maintained by this section and
+938 section 195.417 shall create a rebuttable presumption that the person whose name appears in
+939 the logs is the person whose transactions are recorded in the logs.
+195.022. 1. Any analogue or homologue of a schedule I controlled substance shall be
+2 treated, for the purposes of any state law, as a controlled substance in schedule I.
+3 2. Any analogue or homologue of a schedule II controlled substance shall be
+4 treated, for the purposes of any state law, as a controlled substance in schedule II.
+195.199. 1. No person or entity may manufacture, distribute, or sell any kratom
+2 product in this state unless that product:
+3 (1) Is manufactured, processed, and held in a facility that meets the
+4 requirements of 21 CFR 111;
+5 (2) Is clearly and legibly labeled with the following:
+
+HB 397 41
+6 (a) "This product may be habit-forming or addictive.";
+7 (b) "Consult a physician before using.";
+8 (c) "These statements have not been evaluated by the Food and Drug
+9 Administration. This product is not intended to diagnose, treat, cure, or prevent any
+10 disease.";
+11 (d) "Not for use by persons under 21.";
+12 (e) A list of all ingredients;
+13 (f) Quantitative declarations of the amount of mitragynine and 7-
+14 hydroxymitragynine per serving and per package; and
+15 (g) A recommended serving size and a warning of the maximum amount of the
+16 product that may be safely consumed per day; and
+17 (3) Has been tested by an independent testing laboratory for the following:
+18 (a) Alkaloid content, including mitragynine and 7-hydroxymitragynine; and
+19 (b) Microbiological contaminants, heavy metals, solvents, and other
+20 contaminants, to determine compliance with applicable limits, tolerances, action
+21 levels, and adulteration standards established or recognized under the federal Food,
+22 Drug, and Cosmetic Act and its implementing regulations.
+23 2. Notwithstanding any provision of law to the contrary, no person or entity shall
+24 sell any kratom product that:
+25 (1) Is reasonably likely to be attractive to, or consumed by, children as a result of
+26 its flavor, packaging design, or its use in a food product such as candy; or
+27 (2) Has materially different ingredients or alkaloid concentrations from those
+28 stated on its label.
+29 3. No person shall knowingly sell a kratom product to an individual under
+30 twenty-one years of age, or fail to take reasonable steps to verify an individual's age
+31 prior to selling him or her a kratom product.
+32 4. Any person who knowingly sells a kratom product in violation of this section
+33 is guilty of a class A misdemeanor, unless otherwise stated.
+34 5. Any person who manufactures or sells a kratom product that bears branding
+35 similar or identical to an existing food or drug product is guilty of a class C felony.
+36 6. Nothing in this section shall be interpreted to preempt or otherwise prohibit
+37 regulation, taxation, or prohibition of kratom products by any political subdivision.
+38 7. The attorney general, the department of health and senior services, and any
+39 state or federal agency specifically authorized by either the attorney general or the
+40 department of health and senior services shall be authorized to seek an injunction of any
+41 act deemed unlawful under this section. The petitioner may file a petition seeking such
+42 relief in the circuit court of Cole County or the circuit court in any county in which a
+
+HB 397 42
+43 product sought to be enjoined is manufactured, stored, or sold. The court in which such
+44 action is filed may award preliminary and final injunctive relief without a showing of
+45 irreparable harm by the petitioner, such harm being presumed.
+�

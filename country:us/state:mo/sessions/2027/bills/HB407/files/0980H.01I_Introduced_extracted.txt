@@ -1,0 +1,150 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 407
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE WORSHAM.
+0980H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 537, RSMo, by adding thereto one new section relating to a cause of action
+for a private nuisance.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 537, RSMo, is amended by adding thereto one new section, to be
+2 known as section 537.1655, to read as follows:
+537.1655. 1. (1) This section shall be known and may be cited as the "Private
+2 Citizen Nuisance Protection Act".
+3 (2) As used in this section, the following terms mean:
+4 (a) "Commercial or industrial entity", any nonnatural person that is a business
+5 or organizational entity engaged in commercial or industrial activities within this state
+6 including, but not limited to, a corporation, limited liability company, partnership,
+7 limited partnership, limited liability partnership, business trust, trust, real estate
+8 investment trust, joint venture, unincorporated association, cooperative, or any parent,
+9 subsidiary, affiliate, or person acting in concert with any of the foregoing in connection
+10 with such activities. The term does not include a natural person acting solely in such
+11 person's individual capacity and not as a business entity;
+12 (b) "Covered facility or activity", operations or uses conducted by a commercial
+13 or industrial entity that may generate external effects on neighboring property
+14 including, but not limited to:
+15 a. Data centers;
+16 b. Manufacturing plants;
+17 c. Processing facilities;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 407 2
+18 d. Warehouses and distribution centers;
+19 e. Logistics hubs;
+20 f. Refineries and chemical plants;
+21 g. Power generation or energy storage facilities;
+22 h. Mining or quarrying operations;
+23 i. Large-scale agricultural processing or confined-animal operations operated by
+24 a commercial or industrial entity;
+25 j. Solid or hazardous waste handling or disposal sites;
+26 k. Construction staging yards;
+27 l. Rail yards;
+28 m. Ports and intermodal terminals;
+29 n. Telecommunications or broadcast installations; and
+30 o. Similar commercial or industrial sites or activities;
+31 (c) "Natural person", a human being or a farming entity owned or controlled by
+32 a family. "Natural person" does not include an artificial or a juridical person;
+33 (d) "Ownership interest", a legal or equitable fee simple, life estate, or leasehold
+34 interest of twelve months or longer in real property allegedly affected by the nuisance,
+35 including the right to exclusive possession appurtenant to such interest;
+36 (e) "Private citizen", a natural person who holds an ownership interest in real
+37 property in this state allegedly affected by a private nuisance. "Private citizen" shall
+38 also include a family-owned or family-controlled farming entity, including ordinary
+39 family estate-planning trusts and holding-company arrangements, if at least one family
+40 owner or beneficiary lives on or actively participates in operating the affected farm;
+41 (f) "Private nuisance", a substantial and unreasonable interference with the use
+42 and enjoyment of real property owned by a private citizen including, but not limited to,
+43 interference arising from noise, vibration, light, glare, odor, smoke, particulate matter,
+44 fumes, emissions, heat, moisture, runoff, dust, shockwaves, electromagnetic
+45 interference, or other physical or sensory intrusions, whether continuing or recurrent.
+46 2. (1) A private citizen has a cause of action for a private nuisance against a
+47 commercial or industrial entity whose covered facility or activity causes or contributes
+48 to a private nuisance affecting the private citizen's owned real property.
+49 (2) Standing under this section shall be limited to a natural person who is a
+50 private citizen.
+51 (3) A defendant under this section shall be a commercial or industrial entity.
+52 Natural persons acting solely in an individual, nonbusiness capacity are not subject to
+53 suit under this section.
+
+HB 407 3
+54 (4) Nothing in this section prevents joinder of multiple commercial or industrial
+55 entities if evidence indicates the entities acted in concert or concurrently contributed to
+56 the alleged nuisance.
+57 3. (1) An action under this section shall be commenced by filing a petition in a
+58 court of competent jurisdiction. The petition may be verified by the private citizen
+59 under oath. A verified petition that pleads specific facts constituting a prima facie case
+60 of private nuisance under this section shall shift the burden of production as provided in
+61 this section.
+62 (2) A verified petition establishes a prima facie case when it alleges with
+63 particularity:
+64 (a) The private citizen's ownership interest in the affected real property,
+65 including the nature and duration of such interest;
+66 (b) The identity and location of the defendant commercial or industrial entity
+67 and its covered facility or activity;
+68 (c) Specific nuisance conditions alleged, frequency and duration of the nuisance
+69 conditions, and the manner in which such conditions substantially and unreasonably
+70 interfere with the use and enjoyment of the private citizen's property; and
+71 (d) Facts supporting causation, including proximity, timing, observable
+72 emissions or operations, monitoring data, expert opinion, or other competent indicia
+73 reasonably available to the private citizen.
+74 (3) Upon the filing of a verified petition meeting the requirements under
+75 subdivision (2) of this subsection, the burden of production shifts to the defendant to:
+76 (a) Rebut one or more elements of the prima facie case with competent evidence;
+77 or
+78 (b) Establish an affirmative defense recognized by law.
+79 (4) The ultimate burden of persuasion remains on the private citizen, except as
+80 otherwise provided by law.
+81 (5) The court:
+82 (a) Shall schedule prompt case management to address preliminary relief,
+83 discovery targeted to nuisance elements, and any pending motions; and
+84 (b) May order limited early discovery proportionate to the needs of the prima
+85 facie issues.
+86 4. (1) In an action under this section, the court may award:
+87 (a) Temporary, preliminary, and permanent injunctive relief, including
+88 abatement orders tailored to the proven nuisance;
+89 (b) Compensatory damages for loss of use and enjoyment, annoyance and
+90 discomfort, diminution in value, and other harms recognized by Missouri nuisance law;
+
+HB 407 4
+91 (c) Declaratory relief determining the rights and obligations of the parties with
+92 respect to the nuisance conditions; and
+93 (d) Any other relief available for private nuisance under Missouri law not
+94 inconsistent with this section.
+95 (2) Remedies shall be equitable and proportional to the nuisance proven, and the
+96 court may condition injunctive relief on reasonable timelines or performance standards
+97 consistent with public health and safety.
+98 5. (1) In any action brought under this section, the court shall award reasonable
+99 attorney's fees and court costs to the prevailing party.
+100 (2) In determining reasonable attorney's fees, the court shall consider the results
+101 obtained, the time and labor reasonably expended, the novelty and difficulty of the
+102 issues, customary rates, and other factors the court deems relevant.
+103 (3) An award under this section shall be set forth in a separate judgment entry
+104 or incorporated into the final judgment.
+105 6. (1) This section provides a supplemental cause of action and procedures for
+106 private nuisance claims by private citizens against commercial or industrial entities.
+107 Except as expressly provided in this section, nothing in this section:
+108 (a) Limits or diminishes any right or remedy available under Missouri common
+109 law or statute for private nuisance or other causes of action;
+110 (b) Expands standing or authorizes suits by nonnatural persons under this
+111 section; or
+112 (c) Limits defenses available under other applicable law.
+113 (2) Compliance with permits, licenses, or other regulatory approvals shall be
+114 relevant but not dispositive in determining the existence of a private nuisance under this
+115 section.
+116 (3) To the extent of any conflict between this section and another provision of
+117 law, this section controls only with respect to actions brought under this section.
+118 7. This section applies to a cause of action accruing on or after August 28, 2027,
+119 and to actions filed on or after August 28, 2027 alleging continuing or recurrent
+120 nuisance conditions, with relief limited to harms occurring on or after August 28, 2027,
+121 except as otherwise permitted by law.
+�

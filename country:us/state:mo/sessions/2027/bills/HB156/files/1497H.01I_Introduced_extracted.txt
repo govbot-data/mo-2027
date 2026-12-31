@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 156
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE COSTLOW.
+1497H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 537, RSMo, by adding thereto one new section relating to firearm hold
+agreements.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 537, RSMo, is amended by adding thereto one new section, to be
+2 known as section 537.299, to read as follows:
+537.299. 1. As used in this section, the following terms mean:
+2 (1) "Federal firearms licensee", any person licensed under 18 U.S.C. Chapter
+3 44;
+4 (2) "Firearm", any instrument defined as a firearm in 18 U.S.C. Section 921 or
+5 section 571.010;
+6 (3) "Firearm hold agreement", a private transaction between a federal firearms
+7 licensee and an individual firearm owner where the licensee takes physical possession of
+8 the owner's lawfully possessed firearm at the owner's request, holds the firearm for an
+9 agreed period of time, and returns the firearm to the owner according to the terms of
+10 the transaction.
+11 2. No person shall have a cause of action against a federal firearms licensee
+12 operating lawfully in this state for any act or omission arising from a firearm hold
+13 agreement and resulting in personal injury or death of any natural person, including the
+14 return of any firearms to the individual firearm owner by a federal firearms licensee at
+15 the termination of a firearm hold agreement.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 156 2
+16 3. The immunity from civil liability provided in subsection 2 of this section shall
+17 not apply to any action arising from a firearm hold agreement if such action was the
+18 result of otherwise unlawful conduct on the part of the licensee.
+�

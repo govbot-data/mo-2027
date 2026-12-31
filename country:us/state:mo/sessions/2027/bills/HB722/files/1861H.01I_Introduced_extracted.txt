@@ -1,0 +1,30 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 722
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE SMITH (46).
+1861H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 476, RSMo, by adding thereto one new section relating to the availability
+of certain cases on automated case management systems.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 476, RSMo, is amended by adding thereto one new section, to be
+2 known as section 476.1036, to read as follows:
+476.1036. 1. Within forty-five days after August 28, 2027, access to all court
+2 records, including transcripts and docket entries, pertaining to dissolutions of marriage
+3 or legal separations, child custody or support, or paternity on an automated case
+4 management system shall be limited as provided under subsection 2 of this section.
+5 2. Unless otherwise provided by a court order, only the parties to the proceedings
+6 described in subsection 1 of this section and the court shall have access to such court
+7 records on an automated case management system.
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

@@ -1,0 +1,266 @@
+Title: 
+Official Title: 
+Source: versions - 1231S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 345
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1231S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 287.690 and 287.715, RSMo, and to enact in lieu thereof four new sections
+relating to programs administered by the department of labor and industrial relations.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 287.690 and 287.715, RSMo, are
+2 repealed and four new sections enacted in lieu thereof, to be
+3 known as sections 287.690, 287.715, 288.135, and 288.136, to
+4 read as follows:
+1 287.690. Prior to December 31, 1993, for the purpose
+2 of providing for the expense of administering this chapter,
+3 every person, partnership, association, corporation, whether
+4 organized under the laws of this or any other state or
+5 country, the state of Missouri, including any of its
+6 departments, divisions, agencies, commissions, and boards or
+7 any political subdivisions of the state who self-insure or
+8 hold themselves out to be any part self-insured, company,
+9 mutual company, the parties to any interindemnity contract,
+10 or other plan or scheme, and every other insurance carrier,
+11 insuring employers in this state against liability for
+12 personal injuries to their employees, or for death caused
+13 thereby, under this chapter, shall pay, as provided in this
+14 chapter, tax upon the net deposits, net premiums or net
+15 assessments received, whether in cash or notes in this
+16 state, or on account of business done in this state, for
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 345 2
+17 such insurance in this state at the rate of two percent in
+18 lieu of all other taxes on such net deposits, net premiums
+19 or net assessments, which amount of taxes shall be assessed
+20 and collected as herein provided. Beginning October 31,
+21 1993, and every year thereafter, the director of the
+22 division of workers' compensation shall estimate the amount
+23 of revenue required to administer this chapter and the
+24 director shall determine the rate of tax to be paid in the
+25 following calendar year pursuant to this section commencing
+26 with the calendar year beginning on January 1, 1994. If the
+27 balance of the fund estimated to be on hand on December
+28 thirty-first of the year each tax rate determination is made
+29 is less than one hundred ten percent of the previous year's
+30 expenses plus any additional revenue required due to new
+31 statutory requirements given to the division by the general
+32 assembly, then the director shall impose a tax not to exceed
+33 two percent in lieu of all other taxes on net deposits, net
+34 premiums or net assessments, rounded up to the nearest [one-
+35 half] one-tenth of a percentage point, which amount of taxes
+36 shall be assessed and collected as herein provided. The net
+37 premium equivalent for individual self-insured employers
+38 shall be based on average rate classifications calculated by
+39 the department of commerce and insurance as taken from
+40 premium rates filed by the twenty insurance companies
+41 providing the greatest volume of workers' compensation
+42 insurance coverage in this state. For employers qualified
+43 to self-insure their liability pursuant to this chapter, the
+44 rates filed by such group of employers in accordance with
+45 subsection 4 of section 287.280 shall be the net premium
+46 equivalent. Any group of political subdivisions of this
+47 state qualified to self-insure their liability pursuant to
+48 this chapter as authorized by section 537.620 may choose
+
+SB 345 3
+49 either the average rate classification method or the filed
+50 rate method, provided that the method used may only be
+51 changed once without receiving the consent of the director
+52 of the division of workers' compensation. Every entity
+53 required to pay the tax imposed pursuant to this section and
+54 section 287.730 shall be notified by the division of
+55 workers' compensation within ten calendar days of the date
+56 of the determination of the rate of tax to be imposed for
+57 the following year. Net premiums, net deposits or net
+58 assessments are defined as gross premiums, gross deposits or
+59 gross assessments less cancelled or returned premiums,
+60 premium deposits or assessments and less dividends or
+61 savings, actually paid or credited.
+1 287.715. 1. For the purpose of providing for revenue
+2 for the second injury fund, every authorized self-insurer,
+3 and every workers' compensation policyholder insured
+4 pursuant to the provisions of this chapter, shall be liable
+5 for payment of an annual surcharge in accordance with the
+6 provisions of this section. The annual surcharge imposed
+7 under this section shall apply to all workers' compensation
+8 insurance policies and self-insurance coverages which are
+9 written or renewed on or after April 26, 1988, including the
+10 state of Missouri, including any of its departments,
+11 divisions, agencies, commissions, and boards or any
+12 political subdivisions of the state who self-insure or hold
+13 themselves out to be any part self-insured. Notwithstanding
+14 any law to the contrary, the surcharge imposed pursuant to
+15 this section shall not apply to any reinsurance or
+16 retrocessional transaction.
+17 2. Beginning October 31, 2005, and each year
+18 thereafter, the director of the division of workers'
+19 compensation shall estimate the amount of benefits payable
+
+SB 345 4
+20 from the second injury fund during the following calendar
+21 year and shall calculate the total amount of the annual
+22 surcharge to be imposed during the following calendar year
+23 upon all workers' compensation policyholders and authorized
+24 self-insurers. The amount of the annual surcharge
+25 percentage to be imposed upon each policyholder and self-
+26 insured for the following calendar year commencing with the
+27 calendar year beginning on January 1, 2006, shall be set at
+28 and calculated against a percentage, not to exceed three
+29 percent, of the policyholder's or self-insured's workers'
+30 compensation net deposits, net premiums, or net assessments
+31 for the previous policy year, rounded up to the nearest [one-
+32 half] one-tenth of a percentage point, that shall generate,
+33 as nearly as possible, one hundred ten percent of the moneys
+34 to be paid from the second injury fund in the following
+35 calendar year, less any moneys contained in the fund at the
+36 end of the previous calendar year. All policyholders and
+37 self-insurers shall be notified by the division of workers'
+38 compensation within ten calendar days of the determination
+39 of the surcharge percent to be imposed for, and paid in, the
+40 following calendar year. The net premium equivalent for
+41 individual self-insured employers shall be based on average
+42 rate classifications calculated by the department of
+43 commerce and insurance as taken from premium rates filed by
+44 the twenty insurance companies providing the greatest volume
+45 of workers' compensation insurance coverage in this state.
+46 For employers qualified to self-insure their liability
+47 pursuant to this chapter, the rates filed by such group of
+48 employers in accordance with subsection 4 of section 287.280
+49 shall be the net premium equivalent. Any group of political
+50 subdivisions of this state qualified to self-insure their
+51 liability pursuant to this chapter as authorized by section
+
+SB 345 5
+52 537.620 may choose either the average rate classification
+53 method or the filed rate method, provided that the method
+54 used may only be changed once without receiving the consent
+55 of the director of the division of workers' compensation.
+56 The director may advance funds from the workers'
+57 compensation fund to the second injury fund if surcharge
+58 collections prove to be insufficient. Any funds advanced
+59 from the workers' compensation fund to the second injury
+60 fund must be reimbursed by the second injury fund no later
+61 than December thirty-first of the year following the
+62 advance. The surcharge shall be collected from
+63 policyholders by each insurer at the same time and in the
+64 same manner that the premium is collected, but no insurer or
+65 its agent shall be entitled to any portion of the surcharge
+66 as a fee or commission for its collection. The surcharge is
+67 not subject to any taxes, licenses or fees.
+68 3. All surcharge amounts imposed by this section shall
+69 be deposited to the credit of the second injury fund.
+70 4. Such surcharge amounts shall be paid quarterly by
+71 insurers and self-insurers, and insurers shall pay the
+72 amounts not later than the thirtieth day of the month
+73 following the end of the quarter in which the amount is
+74 received from policyholders. If the director of the
+75 division of workers' compensation fails to calculate the
+76 surcharge by the thirty-first day of October of any year for
+77 the following year, any increase in the surcharge ultimately
+78 set by the director shall not be effective for any calendar
+79 quarter beginning less than sixty days from the date the
+80 director makes such determination.
+81 5. If a policyholder or self-insured fails to make
+82 payment of the surcharge or an insurer fails to make timely
+83 transfer to the division of surcharges actually collected
+
+SB 345 6
+84 from policyholders, as required by this section, a penalty
+85 of one-half of one percent of the surcharge unpaid, or
+86 untransferred, shall be assessed against the liable
+87 policyholder, self-insured or insurer. Penalties assessed
+88 under this subsection shall be collected in a civil action
+89 by a summary proceeding brought by the director of the
+90 division of workers' compensation.
+91 6. Notwithstanding subsection 2 of this section to the
+92 contrary, the director of the division of workers'
+93 compensation shall collect a supplemental surcharge not to
+94 exceed one percent for calendar years 2014 to 2026 of the
+95 policyholder's or self-insured's workers' compensation net
+96 deposits, net premiums, or net assessments for the previous
+97 policy year, rounded up to the nearest one-quarter of a
+98 percentage point. All policyholders and self-insurers shall
+99 be notified by the division of the supplemental surcharge
+100 percentage to be imposed for such period of time as part of
+101 the notice provided in subsection 2 of this section. The
+102 provisions of this subsection shall expire on December 31,
+103 2026.
+104 7. Funds collected under the provisions of this
+105 chapter shall be the sole funding source of the second
+106 injury fund.
+1 288.135. 1. This is hereby created in the state
+2 treasury the "Unemployment Administration Adjustment Fund",
+3 which shall consist of money collected pursuant to section
+4 288.136, and such other state funds appropriated by the
+5 general assembly. The state treasurer shall be custodian of
+6 the fund and may approve disbursements from the fund in
+7 accordance with sections 30.170 and 30.180. Upon
+8 appropriation, money in the fund shall be used solely for
+9 the purpose of defraying the cost of the administration of
+
+SB 345 7
+10 this law, and for no other purpose whatsoever.
+11 Notwithstanding the provisions of section 33.080 to the
+12 contrary, all moneys remaining in the fund at the end of the
+13 biennium shall not revert to the credit of the general
+14 revenue fund. The state treasurer shall invest moneys in
+15 the fund in the same manner as other funds are invested.
+16 Any interest and money earned on such investments shall be
+17 credited to the fund.
+18 2. The unemployment administration adjustment fund
+19 shall not be used in whole or in part for any purpose or in
+20 any manner that would permit its substitution for, or a
+21 corresponding reduction in, federal funds that would be
+22 available in its absence to finance expenditures for the
+23 administration of this chapter, or cause the appropriate
+24 agency of the United States government to withhold any part
+25 of an administrative grant which would otherwise be made.
+1 288.136. 1. Each employer liable for contributions
+2 pursuant to this chapter, except employers with a
+3 contribution rate equal to zero, shall pay an annual
+4 unemployment administration adjustment in an amount equal to
+5 five one-hundredths of one percent of such employer's total
+6 taxable wages for the twelve-month period ending the
+7 preceding June thirtieth.
+8 2. Notwithstanding subsection 1 of this section to the
+9 contrary, when the September thirtieth balance of the
+10 unemployment administration adjustment fund is forty million
+11 dollars or more, or if the average balance of the
+12 unemployment compensation trust fund of the four preceding
+13 quarters (September thirtieth, June thirtieth, March thirty-
+14 first, December thirty-first) is less than four hundred
+15 fifty million dollars, no unemployment administration
+16 adjustment shall be applied in the succeeding calendar year.
+
+SB 345 8
+17 3. Each employer liable to pay an unemployment
+18 administration adjustment shall be notified of the amount
+19 due under this section by March thirty-first of each year
+20 and such amount shall be considered delinquent thirty days
+21 thereafter. Delinquent unemployment administration
+22 adjustment amounts may be collected in the manner provided
+23 under sections 288.160 and 288.170. All moneys collected
+24 under this section shall be deposited in the unemployment
+25 administration adjustment fund established in section
+26 288.135.
+27 4. For the first quarter of each calendar year, the
+28 total amount of contribution otherwise due from each
+29 employer liable to pay contributions under this chapter
+30 shall be reduced by the dollar amount due from such employer
+31 pursuant to the calculation in subsection 1 of this
+32 section. However, the amount of contributions due from such
+33 employer for the first quarter of the calendar year in
+34 question shall not be reduced below zero.
+✓

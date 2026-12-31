@@ -1,0 +1,200 @@
+Title: 
+Official Title: 
+Source: versions - 0952S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 346
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HUDSON.
+0952S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 477.050 and 508.010, RSMo, and to enact in lieu thereof two new sections
+relating to courts.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 477.050 and 508.010, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 477.050 and 508.010, to read as follows:
+1 477.050. The jurisdiction of the eastern district of
+2 the court of appeals shall be coextensive with the counties
+3 of Monroe, Shelby, Knox, Scotland, Clark, Lewis, Marion,
+4 Ralls, Pike, Lincoln, Montgomery, Warren, St. Charles, St.
+5 Louis, Jefferson, Ste. Genevieve, Perry, Cape Girardeau,
+6 Madison, St. Francois, Washington, Franklin, Audrain,
+7 Gasconade, Osage, Cole, and the city of St. Louis.
+1 508.010. 1. (1) As used in this section, "principal
+2 place of residence" shall mean the county which is the main
+3 place where an individual resides in the state of Missouri.
+4 There shall be only one principal place of residence.
+5 (2) For an individual person, there shall be a
+6 rebuttable presumption that the county of voter registration
+7 at the time of injury is the principal place of residence.
+8 (3) Notwithstanding subdivision (2) of this
+9 subsection, for an individual whose conduct at issue was
+10 alleged in at least one count to be in the course and scope
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 346 2
+11 of his or her employment with a corporation, the
+12 individual's principal place of residence for venue purposes
+13 shall be deemed to be the applicable corporation's principal
+14 place of residence.
+15 (4) For a corporation that, either directly or through
+16 its subsidiaries, wholly owns or operates a railroad, the
+17 place where the corporation has its registered agent is its
+18 principal place of residence for the purposes of venue,
+19 provided that the registered agent is in a city not within a
+20 county, a charter county, or a first class county.
+21 2. Except as provided in subsection 3 of this section,
+22 in all actions in which there is no count alleging a tort,
+23 venue shall be determined as follows:
+24 (1) When the defendant is a resident of the state,
+25 either in the county within which the defendant resides, or
+26 in the county within which the plaintiff resides, and the
+27 defendant may be found;
+28 (2) When there are several defendants, and they reside
+29 in different counties, the suit may be brought in any such
+30 county;
+31 (3) When there are several defendants, some residents
+32 and others nonresidents of the state, suit may be brought in
+33 any county in this state in which any defendant resides;
+34 (4) When all the defendants are nonresidents of the
+35 state, suit may be brought in any county in this state,
+36 provided there is personal jurisdiction over each defendant,
+37 independent of each other defendant.
+38 3. (1) Notwithstanding any other provision of law to
+39 the contrary, in all actions in which there is any count
+40 alleging a procedural defect in the enactment of a bill into
+41 law or the validity of a provision in the Constitution of
+
+SB 346 3
+42 Missouri, a Missouri statute, or a Missouri regulation,
+43 venue shall be in Cole County.
+44 (2) Venue for actions described in subdivision (1) of
+45 this subsection may not be waived or forfeited.
+46 (3) If any action described in subdivision (1) of this
+47 subsection is filed in any venue other than Cole County, the
+48 court shall take no further action except to transfer the
+49 action to Cole County.
+50 4. The term "tort" shall include claims based upon
+51 improper health care, under the provisions of chapter 538.
+52 [4.] 5. Notwithstanding any other provision of law, in
+53 all actions in which there is any count alleging a tort and
+54 in which the plaintiff was first injured in the state of
+55 Missouri, venue shall be in the county where the plaintiff
+56 was first injured by the acts or conduct alleged in the
+57 action.
+58 [5.] 6. Notwithstanding any other provision of law, in
+59 all actions in which there is any count alleging a tort and
+60 in which the plaintiff was first injured outside the state
+61 of Missouri, venue as to that individual plaintiff shall be
+62 determined as follows:
+63 (1) If the defendant is a corporation, then venue
+64 shall be in any county where a defendant corporation's
+65 registered agent is located or, if the plaintiff's principal
+66 place of residence was in the state of Missouri on the date
+67 the plaintiff was first injured, then venue may be in the
+68 county of the plaintiff's principal place of residence on
+69 the date the plaintiff was first injured;
+70 (2) If the defendant is an individual, then venue
+71 shall be in the county where the defendant has his or her
+72 principal place of residence in the state of Missouri, which
+73 for venue purposes shall be deemed to be that of his or her
+
+SB 346 4
+74 employer corporation if any count alleges conduct in the
+75 course and scope of his or her employment with that
+76 corporation, or, if the plaintiff's principal place of
+77 residence was in the state of Missouri on the date the
+78 plaintiff was first injured, then venue as to that
+79 individual plaintiff may be in the county containing the
+80 plaintiff's principal place of residence on the date the
+81 plaintiff was first injured;
+82 (3) Notwithstanding subdivisions (1) and (2) of this
+83 subsection, if the plaintiff was first injured in a foreign
+84 country in connection with any railroad operations therein
+85 and any defendant is a:
+86 (a) Corporation that, either directly or through its
+87 subsidiaries, wholly owns or operates the foreign railroad;
+88 or
+89 (b) Wholly owned subsidiary of a corporation that,
+90 either directly or through its subsidiaries, wholly owns or
+91 operates the foreign railroad;
+92 then venue shall exclusively be in the county where any such
+93 defendant corporation's registered agent is located,
+94 regardless of venue as to any other defendant or, if the
+95 plaintiff's principal place of residence was in the state of
+96 Missouri on the date the plaintiff was first injured, then
+97 venue may be in the county of the plaintiff's principal
+98 place of residence on the date the plaintiff was first
+99 injured.
+100 [6.] 7. Any action, in which any county shall be a
+101 plaintiff, may be commenced and prosecuted to final judgment
+102 in the county in which the defendant or defendants reside,
+103 or in the county suing and where the defendants, or one of
+104 them, may be found.
+
+SB 346 5
+105 [7.] 8. In all actions, process shall be issued by the
+106 court in which the action is filed and process may be served
+107 in any county within the state.
+108 [8.] 9. In any action for defamation or for invasion
+109 of privacy, the plaintiff shall be considered first injured
+110 in the county in which the defamation or invasion was first
+111 published.
+112 [9.] 10. In all actions, venue shall be determined as
+113 of the date the plaintiff was first injured.
+114 [10.] 11. All motions to dismiss or to transfer based
+115 upon a claim of improper venue shall be deemed granted if
+116 not denied within ninety days of filing of the motion unless
+117 such time period is waived in writing by all parties.
+118 [11.] 12. In a wrongful death action, the plaintiff
+119 shall be considered first injured where the decedent was
+120 first injured by the wrongful acts or negligent conduct
+121 alleged in the action. In any spouse's claim for loss of
+122 consortium, the plaintiff claiming consortium shall be
+123 considered first injured where the other spouse was first
+124 injured by the wrongful acts or negligent conduct alleged in
+125 the action.
+126 [12.] 13. The provisions of this section shall apply
+127 irrespective of whether the defendant is a for-profit or a
+128 not-for-profit entity.
+129 [13.] 14. In any civil action, if all parties agree in
+130 writing to a change of venue, the court shall transfer venue
+131 to the county within the state unanimously chosen by the
+132 parties. If any parties are added to the cause of action
+133 after the date of said transfer who do not consent to said
+134 transfer then the cause of action shall be transferred to
+135 such county in which venue is appropriate under this
+136 section, based upon the amended pleadings.
+
+SB 346 6
+137 [14.] 15. A plaintiff is considered first injured
+138 where the trauma or exposure occurred rather than where
+139 symptoms are first manifested.
+140 [15.] 16. If the county where the plaintiff's claim is
+141 filed is not a proper venue, that plaintiff shall be
+142 transferred to a county where proper venue can be
+143 established. If no such county exists in the state of
+144 Missouri, the claim shall be dismissed without prejudice.
+145 [16.] 17. Denial of a motion to transfer venue
+146 pursuant to this section or section 507.040[,] or 507.050,
+147 [or 508.010,] if denied in error, requires reversal, and no
+148 finding of prejudice under Missouri supreme court rule
+149 84.13(b) is required for reversal.
+150 [17.] 18. For the purposes of this section, a domestic
+151 insurance company shall be deemed to reside in, and be a
+152 resident of, the county where its registered office is
+153 maintained. A foreign insurance company shall be deemed to
+154 reside in, and be a resident of, the county where its
+155 registered office is maintained. If a foreign insurance
+156 company does not maintain a registered office in any county
+157 in Missouri, the foreign insurance company shall be deemed
+158 to reside in, and be a resident of, Cole County.
+✓

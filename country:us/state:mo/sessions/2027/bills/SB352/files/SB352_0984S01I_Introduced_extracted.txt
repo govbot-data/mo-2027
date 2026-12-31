@@ -1,0 +1,199 @@
+Title: 
+Official Title: 
+Source: versions - 0984S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 352
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BURGER.
+0984S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 135.647, RSMo, and to enact in lieu thereof one new section relating to a tax
+credit for donated food.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 135.647, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 135.647,
+3 to read as follows:
+1 135.647. 1. As used in this section, the following
+2 terms shall mean:
+3 (1) "Food bank", any food bank that:
+4 (a) Is exempt from taxation under Section 501(c)(3) of
+5 the Internal Revenue Code of 1986, as amended;
+6 (b) Maintains an established operation involving the
+7 provision of food or edible commodities, or the products of
+8 food or edible commodities, to food pantries, soup kitchens,
+9 hunger relief centers, or other food or feeding centers
+10 that, as an integral part of their normal activities,
+11 provide meals or food to needy persons; and
+12 (c) Is located in the state of Missouri;
+13 (2) "Local food pantry", any food pantry that is:
+14 (a) Exempt from taxation under section 501(c)(3) of
+15 the Internal Revenue Code of 1986, as amended; and
+16 (b) Distributing emergency food supplies to Missouri
+17 low-income people who would otherwise not have access to
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 352 2
+18 food supplies in the area in which the taxpayer claiming the
+19 tax credit under this section resides;
+20 [(2)] (3) "Local homeless shelter", any homeless
+21 shelter that is:
+22 (a) Exempt from taxation under Section 501(c)(3) of
+23 the Internal Revenue Code of 1986, as amended; and
+24 (b) Providing temporary living arrangements, in the
+25 area in which the taxpayer claiming the tax credit under
+26 this section resides, for individuals and families who
+27 otherwise lack a fixed, regular, and adequate nighttime
+28 residence and lack the resources or support networks to
+29 obtain other permanent housing;
+30 [(3)] (4) "Local soup kitchen", any soup kitchen that
+31 is:
+32 (a) Exempt from taxation under section 501(c)(3) of
+33 the Internal Revenue Code of 1986, as amended; and
+34 (b) Providing prepared meals through an established
+35 congregate feeding operation to needy, low-income persons
+36 including, but not limited to, homeless persons in the area
+37 in which the taxpayer claiming the tax credit under this
+38 section resides;
+39 [(4)] (5) "Taxpayer", an individual, a firm, a partner
+40 in a firm, corporation, or a shareholder in an S corporation
+41 doing business in this state and subject to the state income
+42 tax imposed by chapter 143, excluding withholding tax
+43 imposed by sections 143.191 to 143.265.
+44 2. (1) Beginning on March 29, 2013, any donation of
+45 cash or food made to a local food pantry on or after January
+46 1, 2013, unless such food is donated after the food's
+47 expiration date, shall be eligible for tax credits as
+48 provided by this section.
+
+SB 352 3
+49 (2) Beginning on August 28, 2018, any donation of cash
+50 or food made to a local soup kitchen or local homeless
+51 shelter on or after January 1, 2018, unless such food is
+52 donated after the food's expiration date, shall be eligible
+53 for a tax credit as provided under this section.
+54 (3) Beginning on August 28, 2027, any donation of cash
+55 or food made to a food bank on or after January 1, 2027,
+56 unless such food is donated after the food's expiration
+57 date, shall be eligible for a tax credit as provided under
+58 this section.
+59 (4) Any taxpayer who makes a donation that is eligible
+60 for a tax credit under this section shall be allowed a
+61 credit against the tax otherwise due under chapter 143,
+62 excluding withholding tax imposed by sections 143.191 to
+63 143.265, in an amount equal to fifty percent of the value of
+64 the donations made to the extent such amounts that have been
+65 subtracted from federal adjusted gross income or federal
+66 taxable income are added back in the determination of
+67 Missouri adjusted gross income or Missouri taxable income
+68 before the credit can be claimed. Each taxpayer claiming a
+69 tax credit under this section shall file an affidavit with
+70 the income tax return verifying the amount of their
+71 contributions. The amount of the tax credit claimed shall
+72 not exceed the amount of the taxpayer's state tax liability
+73 for the tax year that the credit is claimed and shall not
+74 exceed two thousand five hundred dollars per taxpayer
+75 claiming the credit. Any amount of credit that the taxpayer
+76 is prohibited by this section from claiming in a tax year
+77 shall not be refundable, but may be carried forward to any
+78 of the taxpayer's three subsequent tax years. No tax credit
+79 granted under this section shall be transferred, sold, or
+80 assigned. No taxpayer shall be eligible to receive a credit
+
+SB 352 4
+81 pursuant to this section if such taxpayer employs persons
+82 who are not authorized to work in the United States under
+83 federal law. No taxpayer shall be able to claim more than
+84 one credit under this section for a single donation.
+85 3. (1) For all tax years ending on or before December
+86 31, 2026, the cumulative amount of tax credits under this
+87 section which may be allocated to all taxpayers contributing
+88 to a local food pantry, local soup kitchen, or local
+89 homeless shelter in any one fiscal year shall not exceed one
+90 million seven hundred fifty thousand dollars.
+91 (2) For all tax years beginning on or after January 1,
+92 2027, the cumulative amount of tax credits under this
+93 section which may be allocated to all taxpayers contributing
+94 to a local food pantry, local soup kitchen, or local
+95 homeless shelter in any one fiscal year shall not exceed two
+96 million seven hundred fifty thousand dollars. For all tax
+97 years beginning on or after January 1, 2027, the cumulative
+98 amount of tax credits under this section which may be
+99 allocated to all taxpayers contributing to a food bank shall
+100 not exceed one million two hundred fifty thousand dollars.
+101 (3) In the event tax credits claimed under one
+102 category do not total the allocated amount, the unused
+103 portion for that category shall be made available to the
+104 other category. In the event the total amount of tax credits
+105 claimed for any one category exceeds the amount available,
+106 the amount redeemed shall be apportioned equally to all
+107 eligible taxpayers claiming the credit under that category.
+108 The director of revenue shall establish a procedure by which
+109 the cumulative amount of tax credits is apportioned among
+110 all taxpayers claiming the credit by April fifteenth of the
+111 fiscal year in which the tax credit is claimed. To the
+112 maximum extent possible, the director of revenue shall
+
+SB 352 5
+113 establish the procedure described in this subsection in such
+114 a manner as to ensure that taxpayers can claim all the tax
+115 credits possible up to the cumulative amount of tax credits
+116 available for the fiscal year.
+117 (4) In the event a full or partial credit denial, due
+118 to the cumulative maximum amount of credits being claimed
+119 for the fiscal year, causes a tax balance due to be owed to
+120 the state by the taxpayer, the taxpayer shall not be held
+121 liable for any addition to tax, penalty, or interest on that
+122 tax balance due, provided the balance is paid, or approved
+123 payment arrangements have been made, within sixty days from
+124 issuance of the notice of credit denial.
+125 4. Any food bank, local food pantry, local soup
+126 kitchen, or local homeless shelter may accept or reject any
+127 donation of food made under this section for any reason.
+128 For purposes of this section, any donations of food accepted
+129 by a food bank, local food pantry, local soup kitchen, or
+130 local homeless shelter shall be valued at fair market value,
+131 or at wholesale value if the taxpayer making the donation of
+132 food is a retail grocery store, food broker, wholesaler, or
+133 restaurant.
+134 5. The department of revenue shall promulgate rules to
+135 implement the provisions of this section. Any rule or
+136 portion of a rule, as that term is defined in section
+137 536.010, that is created under the authority delegated in
+138 this section shall become effective only if it complies with
+139 and is subject to all of the provisions of chapter 536 and,
+140 if applicable, section 536.028. This section and chapter
+141 536 are nonseverable and if any of the powers vested with
+142 the general assembly pursuant to chapter 536 to review, to
+143 delay the effective date, or to disapprove and annul a rule
+144 are subsequently held unconstitutional, then the grant of
+
+SB 352 6
+145 rulemaking authority and any rule proposed or adopted after
+146 August 28, 2007, shall be invalid and void.
+147 6. Under section 23.253 of the Missouri sunset act:
+148 (1) The program authorized under this section shall
+149 [be reauthorized as of August 28, 2018, and shall expire on
+150 December 31, 2026, unless reauthorized by the general
+151 assembly; and] automatically sunset on December 31, 2033,
+152 unless reauthorized by an act of the general assembly;
+153 (2) This section shall terminate on September first of
+154 the calendar year immediately following the calendar year in
+155 which the program authorized [under] pursuant to this
+156 section is sunset; and
+157 (3) The provisions of this subsection shall not be
+158 construed to [limit or in any way impair a taxpayer's
+159 ability to redeem tax credits authorized on or before the
+160 date the program authorized under this section expires]
+161 impair or impede the state's fulfillment of any obligations,
+162 including the authorization, issuance, or redemption of tax
+163 credits, incurred pursuant to this section prior to the date
+164 the program authorized pursuant to this section is sunset.
+✓

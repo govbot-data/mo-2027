@@ -1,0 +1,483 @@
+Title: 
+Official Title: 
+Source: versions - 1429S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 160
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1429S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 84.570, 86.900, 86.960, 86.1180, and 86.1200, RSMo, and to enact in lieu
+thereof five new sections relating to disability benefits under certain police retirement
+systems.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 84.570, 86.900, 86.960, 86.1180, and
+2 86.1200, RSMo, are repealed and five new sections enacted in
+3 lieu thereof, to be known as sections 84.570, 86.900, 86.960,
+4 86.1180, and 86.1200, to read as follows:
+1 84.570. 1. No person shall be appointed policeman or
+2 officer of police who shall have been convicted of any
+3 offense, the punishment of which may be confinement in the
+4 state penitentiary; nor shall any person be appointed who is
+5 not proven to be of good character, or who is not proven to
+6 be a bona fide citizen of the United States, or who cannot
+7 read and write the English language and who does not possess
+8 ordinary physical strength and courage, nor shall any person
+9 be originally appointed to said police force who is less
+10 than twenty-one years of age. Notwithstanding any other
+11 provision of law, the board shall have the sole authority to
+12 determine conditions of employment for police officers
+13 pursuant to section 84.460.
+14 2. In the interest of efficiency and public safety,
+15 law enforcement officers, as such term is defined in 29
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 160 2
+16 U.S.C. Section 630 or any successor statute, shall be
+17 separated from service on the last day of the month in which
+18 the employee becomes sixty-five years of age or reaches
+19 thirty-five years of creditable service, as such term is
+20 defined in subdivision [(8)] (10) of section 86.900,
+21 whichever occurs first.
+22 3. The board shall from time to time require open
+23 competitive examinations or tests for determining the
+24 qualifications and fitness of all applicants for appointment
+25 to positions on the police force. Such examinations and
+26 tests shall be practical and shall relate to matters which
+27 fairly measure the relative fitness of the candidates to
+28 discharge the duties of the positions to which they seek to
+29 be appointed. Notice of such examinations and tests shall
+30 be given not less than ten days in advance thereof by public
+31 advertisement in at least one newspaper of general
+32 circulation in such city, and by posting notice in the
+33 police headquarters building. A list of those qualifying in
+34 such examinations shall be established, listing those
+35 qualified in order of rank. When an appointment is to be
+36 made, the appointment shall be made from such eligible list.
+37 4. The board shall also establish rules for:
+38 (1) Temporary employment for not exceeding sixty days
+39 in the absence of any eligible list;
+40 (2) Hours of work of police employees and officers
+41 subject to the provisions of section 84.510; and
+42 (3) Attendance regulations and leaves of absence.
+1 86.900. The following words and phrases as used in
+2 sections 86.900 to 86.1280 shall have the following meanings
+3 unless a different meaning is plainly required by the
+4 context:
+
+SB 160 3
+5 (1) "Accident", an unexpected and unintended traumatic
+6 event identifiable by time and place of occurrence and
+7 producing at the time objective symptoms of physical injury;
+8 (2) "Accumulated contributions", the sum of all
+9 amounts deducted from the compensation of a member and paid
+10 to the retirement board, together with all amounts paid to
+11 the retirement board by a member or by a member's
+12 beneficiary, for the purchase of prior service credits or
+13 any other purpose permitted under sections 86.900 to 86.1280;
+14 [(2)] (3) "Actuarial cost", the present value of a
+15 future payment or series of payments as calculated by
+16 applying the actuarial assumptions established according to
+17 subsection 8 of section 86.1270;
+18 [(3)] (4) "Beneficiary", any person entitled, either
+19 currently or conditionally, to receive pension or other
+20 benefits provided in sections 86.900 to 86.1280;
+21 [(4)] (5) "Board of police commissioners", the board
+22 composed of police commissioners authorized by law to employ
+23 and manage an organized police force in the cities;
+24 (6) "Catastrophic duty disability", totally and
+25 permanently unable to perform the full and unrestricted
+26 duties of a police officer due to physical injury that was
+27 the natural, proximate, and exclusive result of a
+28 particularly serious accident occurring within the actual
+29 performance of duty at some definite time and place, the
+30 result of which is expected to permanently prevent the
+31 member from engaging in any occupation or performing any
+32 work for remuneration or profit;
+33 [(5)] (7) "City" or "cities", any city which now has
+34 or may hereafter have a population of more than three
+35 hundred thousand and less than seven hundred thousand
+36 inhabitants, or any city that has made an election under
+
+SB 160 4
+37 section 86.910 to continue a police retirement system
+38 maintained under sections 86.900 to 86.1280;
+39 [(6)] (8) "Compensation", the basic wage or salary
+40 paid a member for any period on the basis of the member's
+41 rank and position, excluding bonuses, overtime pay, expense
+42 allowances, and other extraordinary compensation; except
+43 that, notwithstanding such provision, compensation for any
+44 year for any member shall not exceed the amount permitted to
+45 be taken into account under Section 401(a)(17) of the
+46 Internal Revenue Code as applicable to such year;
+47 [(7)] (9) "Consultant", unless otherwise specifically
+48 defined, a person retained by the retirement system as a
+49 special consultant on the problems of retirement, aging and
+50 related matters who, upon request of the retirement board,
+51 shall give opinions and be available to give opinions in
+52 writing or orally in response to such requests, as may be
+53 needed by the board;
+54 [(8)] (10) "Creditable service", service qualifying as
+55 a determinant of a member's pension or other benefit under
+56 sections 86.900 to 86.1280 by meeting the requirements
+57 specified in said sections or section 105.691;
+58 (11) "Diagnosable psychiatric disorder", a specific
+59 psychiatric or psychological disorder or illness that is
+60 recognized and defined by the version of the Diagnostic and
+61 Statistical Manual of Mental Health Disorders published by
+62 the American Psychiatric Association as of the time of the
+63 diagnosis, including, but not limited to, anxiety,
+64 posttraumatic stress disorder, and depression;
+65 [(9)] (12) "Final compensation":
+66 (a) For a Tier I member as described in subdivision
+67 [(13)] (16) of this section, the average annual compensation
+68 of a member during the member's service if less than two
+
+SB 160 5
+69 years, or the twenty-four months of service for which the
+70 member received the highest salary whether consecutive or
+71 otherwise. In computing the average annual compensation of
+72 a member, compensation shall only be included for the
+73 periods in which the member made contributions as provided
+74 under section 86.1010 except as provided in subsection 3 of
+75 section 86.1110;
+76 (b) For a Tier II member as described in subdivision
+77 [(13)] (16) of this section, the average annual compensation
+78 of a member during the member's service if less than three
+79 years, or the thirty-six months of service for which the
+80 member received the highest salary whether consecutive or
+81 otherwise. In computing the average annual compensation of
+82 a member, compensation shall only be included for the
+83 periods in which the member made contributions as provided
+84 under section 86.1010 except as provided in subsection 3 of
+85 section 86.1110;
+86 (c) For any period of time when a member is paid on a
+87 frequency other than monthly, the member's salary for such
+88 period shall be deemed to be the monthly equivalent of the
+89 member's annual rate of compensation for such period;
+90 [(10)] (13) "Fiscal year", for the retirement system,
+91 the fiscal year of the cities;
+92 [(11)] (14) "Internal Revenue Code", the United States
+93 Internal Revenue Code of 1986, as amended;
+94 [(12)] (15) "Medical board", not less than one [nor
+95 more than three physicians] physician appointed by the
+96 retirement board to arrange for and conduct medical
+97 examinations as directed by the retirement board;
+98 [(13)] (16) "Member", a member of the police
+99 retirement system as described in section 86.1090:
+
+SB 160 6
+100 (a) "Tier I member", any person who became a member
+101 prior to August 28, 2013, and who remains a member on August
+102 28, 2013, shall remain a Tier I member until such member's
+103 membership is terminated as described in section 86.1130;
+104 (b) "Tier I surviving spouse", the surviving spouse of
+105 a Tier I member;
+106 (c) "Tier II member", any person who became a member
+107 on or after August 28, 2013;
+108 (d) "Tier II surviving spouse", the surviving spouse
+109 of a Tier II member;
+110 (e) Any person whose membership is terminated as
+111 described in section 86.1130 and who reenters membership on
+112 or after August 28, 2013, shall become a member under
+113 paragraph (c) of this subdivision;
+114 (17) "Occupational disease", any identifiable and
+115 recognized disease arising exclusively out of and in the
+116 course of the member's actual performance of his or her
+117 duties as a police officer, with or without human fault and
+118 regardless of whether it was foreseen or expected and
+119 reported to the employing police department within thirty
+120 days of diagnosis. The term "occupational disease" shall
+121 not include ordinary diseases of life to which the general
+122 public is equally exposed outside the duties of a police
+123 officer;
+124 (18) "Particularly serious accident", an unexpected
+125 and unintended traumatic event identifiable by time and
+126 place of occurrence and producing at the time objective
+127 symptoms of a physical injury and resulting in irreparable
+128 physical bodily injury;
+129 [(14)] (19) "Pension", annual payments for life,
+130 payable monthly, at the times described in section 86.1030;
+
+SB 160 7
+131 [(15)] (20) "Pension fund", the fund resulting from
+132 contributions made thereto by the cities affected by
+133 sections 86.900 to 86.1280 and by the members of the police
+134 retirement system;
+135 (21) "Physical injury", violence to the physical
+136 structure of the body caused by an accident. The term
+137 "physical injury" shall not include any idiopathic injuries,
+138 occupational diseases in any form, any contagious or
+139 infectious diseases, or any psychiatric, psychological,
+140 mental, or emotional diseases, disorders, or illnesses;
+141 [(16)] (22) "Police officer", an officer or member of
+142 the police department of the cities employed for
+143 compensation by the boards of police commissioners of the
+144 cities for police duty who holds a rank or position for
+145 which an annual salary range is provided in section 84.480
+146 or 84.510; in case of dispute as to whether any person is a
+147 police officer qualified for membership in the retirement
+148 system, the decision of the board of police commissioners
+149 shall be final;
+150 (23) "Regular duty disability", totally and
+151 permanently unable to perform the full and unrestricted
+152 duties of a police officer:
+153 (a) Due to physical injury that was the natural,
+154 proximate, and exclusive result of an accident occurring
+155 within the actual performance of duty at some definite time
+156 and place other than a catastrophic duty disability; or
+157 (b) As the natural, proximate, and exclusive result of
+158 an occupation disease, including a diagnosable psychiatric
+159 disorder, which arose exclusively out of and in the course
+160 of the actual performance of duty as a police officer;
+
+SB 160 8
+161 [(17)] (24) "Retirement board" or "board", the board
+162 provided in section 86.920 to administer the retirement
+163 system;
+164 [(18)] (25) "Retirement system", the police retirement
+165 system of the cities as defined in section 86.910;
+166 [(19)] (26) "Surviving spouse", when determining
+167 whether a person is entitled to benefits under sections
+168 86.900 to 86.1280 by reason of surviving a member, shall
+169 include only:
+170 (a) A person who was married to a member at the time
+171 of the member's death in the line of duty or from an
+172 occupational disease arising out of and in the course of the
+173 member's employment and who had not, after the member's
+174 death and prior to August 28, 2000, remarried;
+175 (b) With respect to a member who retired or died prior
+176 to August 28, 1997, a spouse who survives such member, whose
+177 marriage to such member occurred at least two years before
+178 the member's retirement or at least two years before the
+179 member's death while in service, and who had not remarried
+180 anyone other than the member prior to August 28, 2000;
+181 (c) With respect to a member who retired or died while
+182 in service after August 28, 1997, and before August 28,
+183 2000, a spouse who survives such member, was married to such
+184 member at the time of such member's retirement or of such
+185 member's death while in service, and had not, after the
+186 member's death and prior to August 28, 2000, remarried; and
+187 (d) With respect to a member who retires or dies in
+188 service after August 28, 2000, a spouse who survives a
+189 member and was married to such member at the time of such
+190 member's retirement or death while in service.
+1 86.960. 1. The retirement board shall keep in
+2 convenient form such data as is necessary for administration
+
+SB 160 9
+3 of the retirement system. The retirement board shall keep a
+4 record of all its proceedings which shall be open to public
+5 inspection.
+6 2. The retirement board shall publish annually a
+7 statement reporting the operations of the retirement system
+8 for the year, including income and disbursements during the
+9 year and the financial condition of the retirement system at
+10 the end of the year, including actuarial valuation and
+11 valuations of its assets and liabilities as of April
+12 thirtieth of each year. Such statement shall be consistent
+13 with results reviewed and approved by independent certified
+14 public accountants selected by the board. One copy of the
+15 annual report shall be delivered to each member of the
+16 retirement board and each member of the board of police
+17 commissioners, and one copy shall be filed with the city
+18 clerk. Copies of the report shall be made conveniently
+19 available to each member of the retirement system.
+20 3. The retirement board shall cause an actuarial study
+21 and calculation to be made annually based upon the
+22 experiences of the retirement system by an independent firm
+23 of pension actuaries.
+24 4. The retirement board shall appoint a medical board
+25 of not [more than three physicians] less than one physician,
+26 each of whom shall serve at the pleasure of the retirement
+27 board, to arrange for and conduct medical examinations as
+28 requested by the retirement board.
+29 5. The retirement board shall adopt a common seal.
+1 86.1180. 1. Any member in active service who is
+2 either permanently unable to perform the full and
+3 unrestricted duties of a police officer [as] due to physical
+4 injury that was the natural, proximate, and exclusive result
+5 of an accident occurring within the actual performance of
+
+SB 160 10
+6 duty at some definite time and place or [through] who is
+7 permanently unable to perform the full and unrestricted
+8 duties of a police officer as the natural, proximate, and
+9 exclusive result of an occupational disease arising
+10 exclusively out of and in the course of his or her
+11 employment shall be retired by the board of police
+12 commissioners upon certification by one or more physicians
+13 of the medical board that the member is mentally or
+14 physically unable to perform the full and unrestricted
+15 duties of a police officer, that the inability is permanent
+16 or likely to become permanent, and that the member should be
+17 retired. The inability to perform the full and unrestricted
+18 duties of a police officer means that the member is unable
+19 to perform all the essential job functions for the position
+20 of police officer as established by the board of police
+21 commissioners.
+22 2. (1) Upon such retirement on or after August 28,
+23 2001, and prior to August 28, 2013, a member shall receive a
+24 base pension equal to seventy-five percent of his or her
+25 final compensation for so long as the permanent disability
+26 shall continue, during which time such member shall for
+27 purposes of this section be referred to as a disability
+28 beneficiary. Such pension may be subject to offset or
+29 reduction under section 86.1190 by amounts paid or payable
+30 under any workers' compensation law;
+31 (2) Upon such retirement on or after August 28, 2013,
+32 and prior to August 28, 2027, a member shall receive a base
+33 pension equal to eighty percent of his or her final
+34 compensation for so long as the permanent disability shall
+35 continue, during which time such member shall for purposes
+36 of this section be referred to as a disability beneficiary.
+37 Such pension may be subject to offset or reduction under
+
+SB 160 11
+38 section 86.1190 by amounts paid or payable under any
+39 workers' compensation law;
+40 (3) Upon such retirement on or after August 28, 2027,
+41 a member retired on:
+42 (a) A catastrophic duty disability shall receive a
+43 base pension equal to eighty percent of his or her final
+44 compensation for so long as the permanent disability shall
+45 continue as a catastrophic duty disability. Such pension
+46 may be subject to offset or reduction under section 86.1190
+47 by amounts paid or payable under any workers' compensation
+48 law;
+49 (b) A regular duty disability who has completed ten or
+50 more years of creditable service shall receive a base
+51 pension equal to sixty-two and one-half percent of his or
+52 her final compensation for so long as the permanent
+53 disability shall continue. In no event shall the disability
+54 pension be less than the amount to which the member would be
+55 entitled as a pension if the member retired on the same date
+56 with equivalent age and creditable service. Such pension
+57 may be subject to offset or reduction under section 86.1190
+58 by amounts paid or payable under any workers' compensation
+59 law;
+60 (c) A regular duty disability who has not completed
+61 ten or more years of creditable service shall receive a base
+62 pension equal to fifty percent of his or her final
+63 compensation for so long as the permanent disability shall
+64 continue. Such pension may be subject to offset or
+65 reduction under section 86.1190 by amounts paid or payable
+66 under any workers' compensation law.
+67 3. The following diseases, disorders, or injuries as
+68 determined by one or more physicians of the medical board
+69 are not eligible as a catastrophic duty disability under
+
+SB 160 12
+70 paragraph (a) of subdivision (3) of subsection 2 of this
+71 section:
+72 (1) An occupation disease;
+73 (2) A diagnosable psychiatric disorder; or
+74 (3) Soft-tissue injuries, including, but not limited
+75 to, back, neck, or spine injuries, including sprain, strain,
+76 subluxation, or repetitive stress injuries.
+77 4. Once each year during the first five years
+78 following his or her retirement, and at least once in every
+79 three-year period thereafter, the retirement board may, and
+80 upon the member's application shall, require any disability
+81 beneficiary who has not yet attained the age of sixty years
+82 to undergo a medical examination at a place designated by
+83 the medical board or some member thereof. If any disability
+84 beneficiary who has not attained the age of sixty years
+85 refuses to submit to a medical examination, his or her
+86 disability pension may be discontinued until his or her
+87 withdrawal of such refusal, and if his or her refusal
+88 continues for one year, all rights in and to such pension
+89 may be revoked by the retirement board.
+90 [4.] 5. If one or more members of the medical board
+91 certify to the retirement board that a disability
+92 beneficiary is able to perform the full and unrestricted
+93 duties of a police officer, and if the retirement board
+94 concurs on the report, then such beneficiary's disability
+95 pension shall cease.
+96 [5.] 6. If upon cessation of a disability pension under
+97 subsection [4] 5 of this section, the former disability
+98 beneficiary is restored to active service, such member shall
+99 contribute to this retirement system thereafter at the same
+100 rate as other members. Upon subsequent retirement, such
+101 member shall be credited with all his or her creditable
+
+SB 160 13
+102 service, including any years in which such member received a
+103 disability pension under this section.
+104 [6.] 7. If upon cessation of a disability pension
+105 under subsection [4] 5 of this section, the former
+106 disability beneficiary is not restored to active service,
+107 such member shall be entitled to the retirement benefit to
+108 which such member would have been entitled if such member
+109 had terminated service at the time of such cessation of the
+110 disability pension. For the purpose of such retirement
+111 benefits, such former disability beneficiary will be
+112 credited with all his or her creditable service, including
+113 any years in which such member received a disability pension
+114 under this section.
+1 86.1200. 1. Any member in active service who has
+2 completed ten or more years of creditable service and who
+3 has become permanently unable to perform the full and
+4 unrestricted duties of a police officer as the result of an
+5 injury or illness not exclusively caused or induced by the
+6 actual performance of his or her official duties or by his
+7 or her own negligence shall be retired by the board of
+8 police commissioners upon certification by one or more
+9 physicians of the medical board of the retirement board that
+10 the member is mentally or physically unable to perform the
+11 full and unrestricted duties of a police officer, that the
+12 inability is permanent or likely to become permanent, and
+13 that the member should be retired. The inability to perform
+14 the full and unrestricted duties of a police officer means
+15 that the member is unable to perform all the essential job
+16 functions for the position of police officer as established
+17 by the board of police commissioners.
+18 2. Upon such retirement on or after August 28, 2001, a
+19 member shall receive a base pension equal to two and one-
+
+SB 160 14
+20 half percent of final compensation multiplied by the number
+21 of years of creditable service. Such pension shall be paid
+22 for so long as the permanent disability shall continue,
+23 during which time such member shall for purposes of this
+24 section be referred to as a nonduty disability beneficiary.
+25 3. Once each year during the first five years
+26 following such member's retirement, and at least once in
+27 every three-year period thereafter, the retirement board
+28 may, and upon the member's application shall, require any
+29 nonduty disability beneficiary who has not yet attained the
+30 age of sixty years to undergo a medical examination at a
+31 place designated by the medical board. If any nonduty
+32 disability beneficiary who has not attained the age of sixty
+33 years refuses to submit to a medical examination, his or her
+34 nonduty disability pension may be discontinued until his or
+35 her withdrawal of such refusal, and if his or her refusal
+36 continues for one year, all rights in and to such pension
+37 may be revoked by the retirement board.
+38 4. If one or more members of the medical board certify
+39 to the retirement board that a nonduty disability
+40 beneficiary is able to perform the full and unrestricted
+41 duties of a police officer, and if the retirement board
+42 concurs in the report, then such beneficiary's nonduty
+43 disability pension shall cease.
+44 5. In the event a member receiving a base pension
+45 pursuant to subsection 2 of this section is subsequently
+46 employed to any position which requires licensure by the
+47 peace officer standards and training commission under
+48 chapter 590 or in which the essential job functions of such
+49 position require the member to meet or exceed the
+50 requirements to perform the full and unrestricted duties of
+51 a police officer as established by the board of police
+
+SB 160 15
+52 commissioners, then upon notice to the member, such
+53 beneficiary's nonduty disability pension shall cease.
+✓

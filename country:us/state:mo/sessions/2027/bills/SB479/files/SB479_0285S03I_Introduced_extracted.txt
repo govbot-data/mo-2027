@@ -1,0 +1,632 @@
+Title: 
+Official Title: 
+Source: versions - 0285S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 479
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+0285S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 537, RSMo, by adding thereto eleven new sections relating to civil actions for
+false claims made to the state.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 537, RSMo, is amended by adding thereto
+2 eleven new sections, to be known as sections 537.800, 537.802,
+3 537.804, 537.806, 537.808, 537.810, 537.812, 537.814, 537.816,
+4 537.818, and 537.820, to read as follows:
+1 537.800. Sections 537.800 to 537.820 shall be known
+2 and may be cited as the "Missouri False Claims Act".
+1 537.802. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Claim", includes any request or demand, whether
+4 under a contract or otherwise, including a Medicaid program
+5 expenditure, for money or property, regardless of whether
+6 the state has title to the money or property, that is:
+7 (a) Presented to an officer, employee, or agent of the
+8 state; or
+9 (b) Made to a contractor, grantee, or other recipient
+10 if the money or property is to be spent or used on the
+11 state's behalf or to advance a state program or interest and
+12 if the state:
+13 a. Provides or has provided any portion of the money
+14 or property requested or demanded; or
+
+SB 479 2
+15 b. Will reimburse such contractor, grantee, or other
+16 recipient for any portion of the money or property which is
+17 requested or demanded;
+18 (2) "Government", the state, or any political
+19 subdivision of the state, including, but not limited to, any
+20 public school district, public charter school of the state,
+21 or municipal corporation;
+22 (3) "Knowing" and "knowingly", that a person, with
+23 respect to information:
+24 (a) Has actual knowledge of the information;
+25 (b) Acts in deliberate ignorance of the truth or
+26 falsity of the information; or
+27 (c) Acts in reckless disregard of the truth or falsity
+28 of the information, and no proof of specific intent to
+29 defraud is required;
+30 (4) "Material", having a natural tendency to
+31 influence, or be capable of influencing, the payment or
+32 receipt of money or property;
+33 (5) "Obligation", an established duty, whether fixed
+34 or not, arising from:
+35 (a) An express or implied contractual, grantor-
+36 grantee, or licensor-licensee relationship;
+37 (b) A fee-based or similar relationship;
+38 (c) A statute or regulation; or
+39 (d) A retention of any overpayment;
+40 (6) "Original source", an individual who has:
+41 (a) Prior to a public disclosure, voluntarily
+42 disclosed to the government the information on which
+43 allegations or transactions in a claim are based; or
+44 (b) Knowledge that is independent of and materially
+45 adds to the publicly disclosed allegations or transactions,
+
+SB 479 3
+46 and who has voluntarily provided the information to the
+47 government before filing an action under section 537.804;
+48 (7) "Person", any individual, entity, corporation,
+49 partnership or association, officer, or employee of any
+50 state or private entity. The term "person" does not include
+51 the state or any agency thereof;
+52 (8) "Relator", a person who brings a civil action for
+53 a violation of this section on the person's own behalf and
+54 on behalf of the government;
+55 (9) "Senior executive branch official", the governor,
+56 lieutenant governor, secretary of state, attorney general,
+57 state treasurer, state auditor, director, division director,
+58 or counsel of any government agency, or members of any state
+59 board, commission, or council.
+60 2. (1) Any person who:
+61 (a) Knowingly presents, or causes to be presented, a
+62 false or fraudulent claim for payment or approval;
+63 (b) Knowingly makes, uses, or causes to be made or
+64 used, a false record or statement material to a false or
+65 fraudulent claim;
+66 (c) Conspires to defraud the government by causing a
+67 false or fraudulent claim to be allowed or paid;
+68 (d) Has possession, custody, or control of property or
+69 money used, or to be used, by the government and, intending
+70 to defraud the government or willfully to conceal the
+71 property, delivers, or causes to be delivered, less property
+72 than the amount for which the person receives a certificate
+73 or receipt;
+74 (e) Authorized to make or deliver a document
+75 certifying receipt of property used, or to be used, by the
+76 government and, intending to defraud the government, makes
+
+SB 479 4
+77 or delivers the receipt without knowing that the information
+78 on the receipt is true;
+79 (f) Knowingly buys, or receives as a pledge of an
+80 obligation or debt, public property from an officer,
+81 employee, or agent of the government who lawfully may not
+82 sell or pledge the property; or
+83 (g) Knowingly makes, uses, or causes to be made or
+84 used, a false record or statement material to an obligation
+85 to pay or transmit money or property to the government or
+86 knowingly concealing or knowingly and improperly avoiding or
+87 decreasing an obligation to pay or transmit money or
+88 property to the government;
+89 shall be liable to the government affected for damages of
+90 not less than fifteen thousand dollars and not more than one
+91 hundred thousand dollars, as adjusted by subdivision (3) of
+92 this subsection, plus three times the amount of damages
+93 which the government sustains because of the act of that
+94 person, except as provided in subdivision (2) of this
+95 subsection, and any attorney's fees and costs. The moneys
+96 awarded in accordance with this subdivision shall be
+97 deposited in the Missouri false claims revolving fund.
+98 (2) If the court finds that:
+99 (a) The person committing a violation of subdivision
+100 (1) of this subsection has furnished officials of the
+101 government entity responsible for investigating false claims
+102 violations with all information known to such person about
+103 the violation within thirty days after the date on which the
+104 defendant first obtained the information;
+105 (b) Such person fully cooperated with any government
+106 investigation of such violation; and
+
+SB 479 5
+107 (c) At the time such person furnished the government
+108 with the information about the violation, no criminal
+109 prosecution, civil action, or administrative action had
+110 commenced under state law with respect to such violation,
+111 and the person did not have actual knowledge of the
+112 existence of an investigation into such violation;
+113 the court may assess damages in an amount not less than two
+114 times the amount of damages which the government sustains
+115 because of the act of the person. A person violating this
+116 subsection shall also be liable to the government for
+117 attorney's fees and for the costs of a civil action brought
+118 to recover any such penalty or damages. The moneys awarded
+119 in accordance with this subdivision shall be deposited in
+120 the Missouri false claims revolving fund.
+121 (3) The limitation on the amount of damages of not
+122 less than fifteen thousand dollars and not more than one
+123 hundred thousand dollars shall be increased or decreased on
+124 an annual basis, beginning January 1, 2028, based on the
+125 Consumer Price Index for All Urban Consumers for the United
+126 States (CPI-U), or its successor index, as such index is
+127 defined and officially reported by the United States
+128 Department of Labor, or its successor agency. The current
+129 value of such limitations shall be calculated by the
+130 director of the department of commerce and insurance, who
+131 shall furnish that value to the secretary of state, who
+132 shall publish such value in the Missouri Register as soon
+133 after each January first as practicable, but it shall
+134 otherwise be exempt from the provisions of section 536.021.
+135 3. Any information furnished under paragraphs (a) to
+136 (c) of subdivision (2) of subsection 2 of this section shall
+137 be exempt from disclosure under this section.
+
+SB 479 6
+138 4. This section does not apply to claims, records, or
+139 statements made under any provisions applicable to state or
+140 local taxation.
+1 537.804. 1. The attorney general shall diligently
+2 investigate a violation under section 537.802. If the
+3 attorney general finds that a person has violated or is
+4 violating section 537.802 and the amount in controversy is
+5 five hundred dollars or more, the attorney general may bring
+6 a civil action under this section against the person.
+7 2. (1) A person may bring a civil action for a
+8 violation of section 537.802 on the person's own behalf and
+9 on behalf of the government. The action shall be brought in
+10 the name of the government. The action may be dismissed
+11 only if the court and the attorney general give written
+12 consent to the dismissal and their reasons for consenting.
+13 (2) A copy of the petition and written disclosure of
+14 substantially all material evidence and information the
+15 person possesses shall be served on the government under the
+16 Missouri supreme court rules of civil procedure. The
+17 petition shall be filed in camera, shall remain under seal
+18 for at least sixty days, and shall not be served on the
+19 defendant until the court so orders. The government may
+20 elect to intervene and proceed with the action within sixty
+21 days after it receives both the petition and material
+22 evidence and information.
+23 (3) The government may, for good cause shown, move the
+24 court for extensions of time during which the petition
+25 remains under seal under subdivision (2) of this
+26 subsection. Any such motions may be supported by affidavits
+27 or other submissions in camera. The defendant shall not be
+28 required to respond to any petition filed under this section
+29 until thirty days after the petition is unsealed and served
+
+SB 479 7
+30 upon the defendant under the Missouri supreme court rules of
+31 civil procedure.
+32 (4) Before expiration of the sixty-day period or any
+33 extensions obtained under subdivision (3) of this
+34 subsection, the government shall:
+35 (a) Proceed with the action, in which case the action
+36 shall be conducted by the government; or
+37 (b) Notify the court that it declines to take over the
+38 action, in which case the relator shall have the right to
+39 conduct the action.
+40 (5) When a person brings an action under this
+41 subsection, no other person, except for the government, may
+42 intervene or bring a related action based on the facts
+43 underlying the pending action.
+44 3. If the government proceeds with the action, it
+45 shall have the primary responsibility for prosecuting the
+46 action, and shall not be bound by an act of the relator.
+47 The relator shall have the right to continue as a party to
+48 the action, subject to the limitations set forth in
+49 subsection 4 of this section.
+50 4. (1) The government may dismiss the action
+51 notwithstanding the objections of the relator if the relator
+52 has been notified by the government of the filing of the
+53 motion and the court has provided the relator with an
+54 opportunity for a hearing on the motion.
+55 (2) The government may settle the action with the
+56 defendant notwithstanding the objections of the relator if
+57 the court determines, after a hearing, that the proposed
+58 settlement is fair, adequate, and reasonable under all the
+59 circumstances. Upon a showing of good cause, such hearing
+60 may be held in camera.
+
+SB 479 8
+61 (3) Upon a showing by the government that unrestricted
+62 participation during the course of the litigation by the
+63 relator would interfere with or unduly delay the
+64 government's prosecution of the case, would be repetitious
+65 or irrelevant, or for purposes of preventing harassment, the
+66 court may, in its discretion, impose limitations on the
+67 relator's participation, including:
+68 (a) Limiting the number of witnesses the relator may
+69 call;
+70 (b) Limiting the length of the testimony of witnesses
+71 called by the relator;
+72 (c) Limiting the relator's cross-examination of
+73 witnesses; or
+74 (d) By otherwise limiting the scope of participation
+75 by the relator in the litigation.
+76 (4) Upon a showing by the defendant that unrestricted
+77 participation during the course of the litigation by the
+78 relator would be for purposes of harassment or would cause
+79 the defendant undue burden or unnecessary expense, the court
+80 may limit the participation by the relator.
+81 5. If the government elects not to proceed with the
+82 action, the relator shall have the right to conduct the
+83 action. If the government so requests, it shall be served
+84 with copies of all pleadings filed in the action and shall
+85 be supplied with copies of all deposition transcripts, at
+86 the government's expense. When a person proceeds with the
+87 action, the court, without limiting the status and rights of
+88 the relator, may nevertheless permit the government to
+89 intervene at a later date upon a showing of good cause.
+90 6. Whether or not the government proceeds with the
+91 action, upon a showing by the government that certain
+92 actions of discovery by the relator would interfere with the
+
+SB 479 9
+93 government's investigation or prosecution of a criminal or
+94 civil matter arising out of the same facts, the court may
+95 stay such discovery for a period of not more than sixty
+96 days. Such showing shall be conducted in camera. The court
+97 may extend the sixty-day period upon a further showing,
+98 conducted in camera, that the government has pursued
+99 criminal or civil investigations or proceedings with
+100 reasonable diligence and any proposed discovery in the civil
+101 action will interfere with the ongoing criminal or civil
+102 investigations or proceedings.
+103 7. (1) Notwithstanding subsection 2 of this section
+104 to the contrary, the government may elect to pursue its
+105 claim through any alternate remedy available to the
+106 government, including any administrative proceeding to
+107 determine a civil penalty. If any such alternate remedy is
+108 pursued in another proceeding, the person initiating the
+109 action shall have the same rights in such proceeding as such
+110 person would have had if the action had continued under this
+111 section, except that such person shall not be entitled to an
+112 award for a criminal prosecution. Any finding of fact or
+113 conclusion of law made in such other proceeding that has
+114 become final shall be conclusive on all parties to an action
+115 under this section.
+116 (2) For purposes of this subsection, a finding or
+117 conclusion is final if it has been finally determined on
+118 appeal to the appropriate court of this state, if all time
+119 for filing such an appeal with respect to the finding or
+120 conclusion has expired, or if the finding or conclusion is
+121 not subject to judicial review.
+122 8. Whether or not the government has elected to
+123 proceed with the action, the attorney general may move to
+124 dismiss the action, notwithstanding the objection of the
+
+SB 479 10
+125 relator, if the relator has been notified of the filing of
+126 the motion and the court has provided the relator an
+127 opportunity for a hearing on the motion. The court shall
+128 grant the motion if the attorney general shows that:
+129 (1) The action is frivolous, clearly vexatious, or
+130 brought primarily for purposes of harassment;
+131 (2) The action is legally or factually insufficient or
+132 the relator lacks a meritorious claim;
+133 (3) The allegations or transactions are the subject of
+134 a pending civil or administrative action in which the
+135 government is already a party, or have been resolved by a
+136 settlement the attorney general has approved in writing; or
+137 (4) The attorney general reasonably determines that
+138 the burdens of continued litigation are likely to outweigh
+139 its benefits or that dismissal is otherwise in the public
+140 interest.
+141 The views of the attorney general under subdivision (4) of
+142 this subsection shall be given substantial deference, and
+143 the court should grant the motion even if the relator
+144 presents a credible assessment to the contrary, absent
+145 extraordinary circumstances.
+1 537.806. 1. The general assembly finds that many
+2 claims for payment of government money, including Medicaid,
+3 involve both state and federal funds; that the United States
+4 Congress has granted the federal district courts
+5 jurisdiction over an action brought under the law of any
+6 state to recover funds paid by a state or local government
+7 if the action arises from the same transaction or occurrence
+8 as an action brought under 31 U.S.C. Section 3730; and that
+9 the attorney general shall therefore be given notice and the
+
+SB 479 11
+10 opportunity to intervene or otherwise protect the interest
+11 of the state.
+12 2. Any person who brings an action in federal court
+13 under the federal False Claims Act, 31 U.S.C. Sections 3729
+14 to 3733, to recover state funds, or who otherwise asserts in
+15 such an action a claim under the law of this state for the
+16 recovery of state funds, shall serve the attorney general
+17 with a copy of the complaint, all other pleadings, and the
+18 written disclosure of substantially all material evidence
+19 and information the person possesses, at the time the action
+20 is filed or as soon thereafter as the federal seal permits.
+21 Such filings shall be maintained under seal in accordance
+22 with federal law.
+23 3. The attorney general may investigate the claim and,
+24 if appropriate, intervene in, otherwise litigate, or settle
+25 any claim brought in the federal action to recover state
+26 funds, including funds of any state program or political
+27 subdivision, and may seek related damages, civil penalties,
+28 and costs as permitted or required under state and federal
+29 law.
+30 4. If the state is properly served and given notice
+31 under this section, the attorney general may pay a reward
+32 authorized under federal law from penalties collected in the
+33 action; provided that no reward shall be paid from state
+34 funds owed to a state Medicaid or other state medical
+35 assistance program.
+36 5. This section does not create a general right of
+37 action in favor of any private person in state or federal
+38 court, and does not enlarge the class of persons who may
+39 bring, or the claims that may be brought in, an action under
+40 section 537.804.
+
+SB 479 12
+1 537.808. 1. (1) If the government proceeds with an
+2 action brought under subsection 2 of section 537.804, the
+3 relator shall, subject to subdivision (2) of this
+4 subsection, receive at least fifteen percent but not more
+5 than twenty-five percent of the proceeds of the action or
+6 settlement of the claim, depending upon the extent to which
+7 the relator substantially contributed to the prosecution of
+8 the action.
+9 (2) Where the action is one which the court finds to
+10 be based primarily on disclosures of specific information,
+11 other than information provided by the relator, relating to
+12 allegations or transactions in a criminal, civil, or
+13 administrative hearing, in a legislative, administrative, or
+14 government report, hearing, audit, or investigation, or from
+15 the news media, the court may award an amount it considers
+16 appropriate, but in no case more than ten percent of the
+17 proceeds of the action or settlement of the claim, taking
+18 into account the significance of the information and the
+19 role of the relator in advancing the case to litigation.
+20 (3) Any payment to a person under subdivision (1) or
+21 (2) of this subsection shall be made from the proceeds of
+22 the action or settlement of the claim. Any such person
+23 shall also receive an amount for reasonable expenses which
+24 the court finds to have been necessarily incurred, plus
+25 reasonable attorney's fees and costs. All such expenses,
+26 fees, and costs shall be awarded against the defendant.
+27 2. If the government does not proceed with an action
+28 under subsection 2 of section 537.804, the relator shall
+29 receive an amount which the court decides is reasonable for
+30 collecting the civil penalty and damages. The amount shall
+31 not be less than twenty-five percent and not more than
+32 thirty percent of the proceeds of the action or settlement
+
+SB 479 13
+33 and shall be paid out of such proceeds. The relator shall
+34 also receive an amount for reasonable expenses which the
+35 court finds to have been necessarily incurred, plus
+36 reasonable attorney's fees and costs. All such expenses,
+37 fees, and costs shall be awarded against the defendant.
+38 3. Whether or not the government proceeds with the
+39 action, if the court finds that the action was brought by a
+40 person who planned and initiated the violation of section
+41 537.802 upon which the action was brought, then the court
+42 may, to the extent the court considers appropriate, reduce
+43 the share of the proceeds of the action or settlement of the
+44 claim which the relator would otherwise receive under
+45 subsection 1 or 2 of this section, taking into account the
+46 role of the relator in advancing the case to litigation and
+47 any relevant circumstances pertaining to the violation. If
+48 the relator bringing the action is convicted of criminal
+49 conduct arising from his or her role in the violation of
+50 section 537.802, the relator shall be dismissed from the
+51 civil action and shall not receive any share of the proceeds
+52 of the action or settlement of the claim. Such dismissal
+53 shall not prejudice the right of the government, represented
+54 by the attorney general, to continue the action.
+55 4. Notwithstanding any provisions of law to the
+56 contrary, in no event shall a relator receive an award from
+57 a criminal prosecution.
+58 5. If the government does not proceed with the action
+59 and the relator conducts the action, the court may award to
+60 the defendant its reasonable attorney's fees and expenses if
+61 the defendant prevails in the action and the court finds
+62 that the claim of the relator was clearly frivolous, clearly
+63 vexatious, or brought primarily for purposes of harassment.
+
+SB 479 14
+64 6. (1) No court shall have jurisdiction over an
+65 action brought by a former or present member of the Armed
+66 Forces of the United States under subsection 2 of section
+67 537.804 against a member of the Armed Forces of the United
+68 States arising out of such person's service in the Armed
+69 Forces of the United States.
+70 (2) No court shall have jurisdiction over an action
+71 brought under subsection 2 of section 537.804 against a
+72 member of the general assembly, a member of the judiciary,
+73 or a senior executive branch official if the action is based
+74 on evidence or information known to the government when the
+75 action was brought.
+76 (3) In no event may a person bring an action under
+77 subsection 2 of section 537.804 which is based upon
+78 allegations or transactions which are the subject of a civil
+79 action or an administrative proceeding seeking a civil
+80 penalty in which the government is already a party.
+81 (4) No court shall have jurisdiction over an action
+82 under section 537.804 based upon the public disclosure of
+83 allegations or transactions in a Missouri criminal, civil,
+84 or administrative hearing, in a Missouri legislative, state
+85 auditor, or other state report, hearing, audit, or
+86 investigation, or from the news media, unless the action is
+87 brought by the attorney general or the relator is an
+88 original source of the information.
+89 7. The government is not liable for expenses which a
+90 relator incurs in bringing an action under section 537.804.
+1 537.810. 1. In civil actions brought under section
+2 537.804, sections 537.800 to 537.820 shall apply.
+3 2. An employee, contractor, or agent shall be entitled
+4 to all relief necessary to make that employee, contractor,
+5 or agent whole if that employee, contractor, or agent is
+
+SB 479 15
+6 discharged, demoted, suspended, threatened, harassed, or in
+7 any other manner retaliated or discriminated against in the
+8 terms and conditions of employment because of lawful acts
+9 done by the employee, contractor, agent, or associated
+10 others in furtherance of an action under sections 537.800 to
+11 537.820 or other efforts to stop one or more violations
+12 under sections 537.800 to 537.820. Relief shall include:
+13 (1) Reinstatement with the same seniority status that
+14 such employee, contractor, or agent would have had but for
+15 the retaliation or discrimination;
+16 (2) Two times the amount of back pay;
+17 (3) Interest on the back pay; and
+18 (4) Compensation for any special damages sustained as
+19 a result of the retaliation or discrimination, including
+20 litigation costs and reasonable attorney's fees.
+1 537.812. 1. In civil actions brought under section
+2 537.804, the action shall be brought within the later of:
+3 (1) Six years after the date on which the violation of
+4 sections 537.800 to 537.820 was committed; or
+5 (2) Three years after the date when facts material to
+6 the cause of action are known, or reasonably should have
+7 been known, by the attorney general;
+8 but in no event shall the action be brought more than ten
+9 years after the date on which the violation was committed.
+10 2. If the government elects to intervene and proceed
+11 with an action brought by a relator, the government may file
+12 its own complaint or amend the complaint of the relator to
+13 clarify or add detail to the claims in which the government
+14 is intervening and add any claims with respect to which the
+15 government contends it is entitled to relief. For purposes
+16 of the limitations provided in subsection 1 of this section,
+
+SB 479 16
+17 any such government pleading shall relate back to the filing
+18 date of the complaint of the relator, to the extent that the
+19 claim of the government arises out of the conduct,
+20 transactions, or occurrences set forth, or attempted to be
+21 set forth, in the prior complaint of that relator.
+22 3. Any civil action brought under section 537.810
+23 shall be brought within three years after the date when the
+24 discharge, demotion, suspension, threat, harassment, or
+25 other method of retaliation or discrimination occurred.
+1 537.814. In any action brought under sections 537.800
+2 to 537.820, the government, or the relator in actions where
+3 the government elects not to intervene, shall be required to
+4 prove all essential elements of the cause of action,
+5 including damages, by a preponderance of the evidence.
+1 537.816. 1. (1) There is hereby created in the state
+2 treasury the "Missouri False Claims Revolving Fund", which
+3 shall consist of moneys appropriated by the general assembly
+4 and moneys collected under sections 537.800 to 537.820. In
+5 any case in which the court awards damages as provided in
+6 subsection 2 of section 537.804, there shall be added, in
+7 addition to restitution and costs, an amount equal to ten
+8 percent of the total restitution awarded, or such other
+9 amount as may be agreed upon by the parties or awarded by
+10 the court, which amount shall be paid into the state
+11 treasury to the credit of the Missouri false claims
+12 revolving fund. All moneys recovered as court costs or as
+13 costs incurred by the attorney general pursuant to
+14 litigation brought under the authority of sections 537.800
+15 to 537.820 shall be paid into the state treasury to the
+16 credit of the Missouri false claims revolving fund. No
+17 moneys shall be paid into the Missouri false claims
+18 revolving fund pursuant to this subsection unless the
+
+SB 479 17
+19 attorney general has chosen to participate in litigation
+20 under this section, and the court, in its discretion, finds
+21 that payment of attorney's fees and investigative costs is
+22 appropriate under all the circumstances, and the attorney
+23 general shall prove to the court those expenses which were
+24 reasonable and necessary to the investigation and litigation
+25 of such case, and the court approves such expenses as being
+26 reasonable and necessary. Any restitution awarded pursuant
+27 to subsection 2 of section 537.804 which is otherwise
+28 remaining after distribution by the attorney general, which
+29 shall include reimbursement to the federal government and
+30 affected state agencies in order to refund moneys falsely
+31 obtained from the federal and state governments, shall be
+32 paid into the state treasury to the credit of the Missouri
+33 false claims revolving fund.
+34 (2) The state treasurer shall be custodian of the
+35 Missouri false claims revolving fund. In accordance with
+36 sections 30.170 and 30.180, the state treasurer may approve
+37 disbursements. The Missouri false claims revolving fund
+38 shall be a dedicated fund and, upon appropriation, moneys in
+39 this fund shall be used solely as provided in sections
+40 537.800 to 537.820. The moneys in the Missouri false claims
+41 revolving fund shall be kept separate and apart from all
+42 other moneys in the state treasury and shall be paid out by
+43 the state treasurer upon warrants issued by the state
+44 auditor as certified by the commissioner of administration
+45 upon verified vouchers of the attorney general.
+46 (3) Notwithstanding the provisions of section 33.080
+47 to the contrary, any moneys remaining in the Missouri false
+48 claims revolving fund at the end of the biennium shall not
+49 revert to the credit of the general revenue fund.
+
+SB 479 18
+50 (4) The state treasurer shall invest moneys in the
+51 Missouri false claims revolving fund in the same manner as
+52 other funds are invested. Any interest and moneys earned on
+53 such investments shall be credited to the Missouri false
+54 claims revolving fund.
+55 (5) Moneys in the Missouri false claims revolving fund
+56 shall be available for use by the attorney general for the
+57 investigation, prosecution, and enforcement of sections
+58 537.800 to 537.820, including the costs of investigation and
+59 reasonable attorney's fees, and for consumer education and
+60 advocacy programs. Any recovery remaining after
+61 reimbursement to the federal government and affected state
+62 agencies shall be credited to the Missouri false claims
+63 revolving fund.
+64 2. Beginning January 1, 2029, and every January first
+65 thereafter, the attorney general shall issue an annual
+66 report to the general assembly regarding actions filed
+67 pursuant to sections 537.800 to 537.820 and moneys awarded
+68 and disbursed through the Missouri false claims revolving
+69 fund and to any relator.
+1 537.818. 1. Nothing in sections 537.800 to 537.820
+2 shall be construed to waive, abrogate, limit, or modify the
+3 sovereign immunity of the state or any agency or political
+4 subdivision of the state, or to waive any defense of
+5 sovereign immunity available to the state, its agencies, or
+6 its political subdivisions. No waiver of sovereign immunity
+7 shall be found by implication from any provision of sections
+8 537.800 to 537.820.
+9 2. The inclusion of any governmental entity within a
+10 definition of government, and the authority of the
+11 government entity to sue or recover under this act, shall
+12 not be construed to indicate any intent to waive sovereign
+
+SB 479 19
+13 immunity. Any waiver of sovereign immunity shall be
+14 effected only by clear, express, and unambiguous statutory
+15 language stating that sovereign immunity is thereby waived
+16 and the extent of the waiver.
+17 3. Nothing in sections 537.800 to 537.820 shall be
+18 construed to waive any immunity provided to the state or its
+19 agencies, officers, or employees by the Constitution of the
+20 United States, including the Eleventh Amendment.
+1 537.820. In the event that any section, provision,
+2 clause, phrase, or word of sections 537.800 to 537.820 or
+3 the application thereof is declared invalid under the
+4 Constitution of the United States or the Constitution of the
+5 State of Missouri, whether on procedural or substantive
+6 grounds, it is the intent of the general assembly that any
+7 of the remaining sections 537.800 to 537.820 remain in force
+8 and effect as far as they are capable of being carried into
+9 execution as intended by the general assembly. The general
+10 assembly hereby declares that it would have passed each
+11 section, provision, clause, phrase, or word thereof,
+12 irrespective of the fact that any one or more sections,
+13 provisions, clauses, phrases, or words of sections 537.800
+14 to 537.820 or the application of sections 537.800 to 537.820
+15 would be declared unenforceable, unconstitutional, or
+16 invalid.
+✓

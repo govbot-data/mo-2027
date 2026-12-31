@@ -1,0 +1,517 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 381
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE DOUGLAS.
+0214H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 135.714, 135.716, 166.700, 166.705, and 166.720, RSMo, and to enact in
+lieu thereof six new sections relating to Missouri empowerment scholarship accounts.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 135.714, 135.716, 166.700, 166.705, and 166.720, RSMo, are
+2 repealed and six new sections enacted in lieu thereof, to be known as sections 135.714,
+3 135.716, 166.700, 166.705, 166.707, and 166.720, to read as follows:
+135.714. 1. Each educational assistance organization shall:
+2 (1) Notify the state treasurer of such organization's intent to provide scholarship
+3 accounts to qualified students;
+4 (2) Demonstrate to the state treasurer that such organization is exempt from federal
+5 income tax under Section 501(c)(3) of the Internal Revenue Code of 1986, as amended;
+6 (3) Provide a state treasurer-approved receipt to taxpayers for contributions made to
+7 the organization;
+8 (4) Ensure that grants are distributed to scholarship accounts of qualified students in
+9 the following order:
+10 (a) Qualified students who received a scholarship grant in the previous school year;
+11 (b) Qualified students who are siblings of qualified students who will receive a
+12 scholarship grant in the current school year;
+13 (c) Qualified students that have an approved "individualized education [plan]
+14 program" (IEP) developed under the federal Individuals with Disabilities Education Act
+15 (IDEA), 20 U.S.C. Section 1400, et seq., as amended, or who have been diagnosed with
+16 dyslexia, as the term "dyslexia" is defined in section 633.420;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 381 2
+17 (d) Qualified students who are eligible for free lunch as approved by the department
+18 of elementary and secondary education in accordance with federal regulations and who reside
+19 in an unaccredited or provisionally accredited school district;
+20 (e) Qualified students who are eligible for reduced price lunch as approved by the
+21 department of elementary and secondary education in accordance with federal regulations and
+22 who reside in an unaccredited or provisionally accredited school district;
+23 (f) Qualified students who are eligible for free lunch as approved by the department
+24 of elementary and secondary education in accordance with federal regulations;
+25 (g) Qualified students who are eligible for reduced price lunch as approved by the
+26 department of elementary and secondary education in accordance with federal regulations;
+27 (h) Qualified students who are active duty military dependents who have relocated to
+28 Missouri and are enrolling in a school in the state for the first time; and
+29 (i) All other qualified students;
+30 (5) Ensure that:
+31 (a) One hundred percent of such organization's revenues from interest or investments
+32 is spent on scholarship accounts;
+33 (b) At least ninety percent of such organization's revenues from qualifying
+34 contributions is spent on scholarship accounts; and
+35 (c) Marketing and administrative expenses do not exceed the following limits of such
+36 organization's remaining revenue from contributions:
+37 a. Ten percent for the first two hundred fifty thousand dollars;
+38 b. Eight percent for the next five hundred thousand dollars; and
+39 c. Three percent thereafter;
+40 (6) (a) Distribute scholarship account payments either four times per year or in a
+41 single lump sum at the beginning of the year as requested by the parent of a qualified student,
+42 based on the state adequacy target as defined in section 163.011 and calculated by the
+43 department of elementary and secondary education, subject to the following total grant
+44 amount limits:
+45 a. For a qualified student who meets the criteria to be included in a school district's
+46 limited English proficiency pupil count as set forth in subdivision (8) of section 163.011, not
+47 more than one hundred sixty percent of the state adequacy target;
+48 b. For a qualified student who is eligible for free or reduced price lunch as approved
+49 by the department of elementary and secondary education in accordance with federal
+50 regulations, not more than one hundred twenty-five percent of the state adequacy target;
+51 c. For a qualified student who has an approved individualized education [plan]
+52 programdeveloped under the federal Individuals with Disabilities Education Act (IDEA), 20
+
+HB 381 3
+53 U.S.C. Section 1400, et seq., as amended, not more than one hundred seventy-five percent of
+54 the state adequacy target; and
+55 d. For all other qualified students, not more than the state adequacy target;
+56 (b) Scholarship account payments distributed under this subdivision shall be in the
+57 form of a deposit into the scholarship account of the qualified student;
+58 (7) Provide the state treasurer, upon request, with criminal background checks on all
+59 such organization's employees and board members and exclude from employment or
+60 governance any individual who might reasonably pose a risk to the appropriate use of
+61 contributed funds;
+62 (8) Demonstrate such organization's financial accountability by:
+63 (a) Submitting to the state treasurer annual audit financial statements by a certified
+64 public accountant within six months of the end of the educational assistance organization's
+65 fiscal year; and
+66 (b) Having an auditor certify that the report is free of material misstatements; and
+67 (9) Ensure that participating students take the state achievement tests or nationally
+68 norm-referenced tests that measure learning gains in math and English language arts, and
+69 provide for value-added assessment, in grades that require testing under the statewide
+70 assessment system set forth in section 160.518;
+71 (10) Allow costs of the testing requirements to be covered by the scholarships
+72 distributed by the educational assistance organization;
+73 (11) Provide the parents of each student who was tested with a copy of the results of
+74 the tests on an annual basis, beginning with the first year of testing;
+75 (12) Provide the test results to the state treasurer, the department of elementary and
+76 secondary education, and the board established in section 135.715 on an annual basis,
+77 beginning with the first year of testing;
+78 (13) Report student information that would allow the state treasurer, the department
+79 of elementary and secondary education, and the board established in section 135.715 to
+80 aggregate data by grade level, gender, family income level, and race;
+81 (14) Provide rates of high school graduation, college attendance, and college
+82 graduation for participating students to the state treasurer, the department of elementary and
+83 secondary education, and the board established in section 135.715 in a manner consistent with
+84 nationally recognized standards;
+85 (15) Provide to the state treasurer, the department of elementary and secondary
+86 education, and the board established in section 135.715 the results from an annual parental
+87 satisfaction survey, including information about the number of years that the parent's child
+88 has participated in the scholarship program. The annual satisfaction survey shall ask parents
+89 of scholarship students to express:
+
+HB 381 4
+90 (a) Their level of satisfaction with the child's academic achievement, including
+91 academic achievement at the schools the child attends through the scholarship program versus
+92 academic achievement at the school previously attended;
+93 (b) Their level of satisfaction with school safety at the schools the child attends
+94 through the scholarship program versus safety at the schools previously attended;
+95 (16) Demonstrate such organization's financial viability, if such organization is to
+96 receive donations of fifty thousand dollars or more during the school year, by filing with the
+97 state treasurer before the start of the school year a surety bond payable to the state in an
+98 amount equal to the aggregate amount of contributions expected to be received during the
+99 school year or other financial information that demonstrates the financial viability of the
+100 educational assistance organization;
+101 (17) Review information submitted by qualified schools seeking approval under
+102 section 166.707 and determine whether to grant approval; and
+103 (18) Review compliance with the standards set forth in subsection 3 of section
+104 166.707 by a qualified school approved under section 166.707 and revoke the qualified
+105 school's approval status if the qualified school fails to meet such standards.
+106 2. The annual audit required under this section shall include:
+107 (1) The name and address of the educational assistance organization;
+108 (2) The name and address of each qualified student for whom a parent opened a
+109 scholarship account with the organization;
+110 (3) The total number and total dollar amount of contributions received during the
+111 previous calendar year; and
+112 (4) The total number and total dollar amount of scholarship accounts opened during
+113 the previous calendar year.
+114 3. The state treasurer shall:
+115 (1) Ensure compliance with all student privacy laws for data in the state treasurer's
+116 possession;
+117 (2) Collect all test results;
+118 (3) Provide the test results and associated learning gains to the public via a state
+119 website after the third year of test and test-related data collection. The findings shall be
+120 aggregated by the students' grade level, gender, family income level, number of years of
+121 participation in the scholarship program, and race; and
+122 (4) Provide graduation rates to the public via a state website after the third year of test
+123 and test-related data collection.
+124 4. The state treasurer shall cause the following information to be posted on the state
+125 treasurer's website annually, provided that no personally identifiable information of any
+126 student is released:
+
+HB 381 5
+127 (1) The number of students who have been awarded a scholarship to date and the
+128 number of students who have been awarded a scholarship in the current school year;
+129 (2) The number of scholarship recipients enrolled in each qualified school, along with
+130 the number of recipients who qualify for free and reduced price lunch and the number of
+131 recipients who receive special education services and the type of special education services
+132 received. Such information shall be broken down by school year and the total to date;
+133 (3) The total number of scholarship recipients who are eligible for free and reduced
+134 price lunch as approved by the department of elementary and secondary education in
+135 accordance with federal guidelines, broken down by school year and the total to date;
+136 (4) The total number of scholarship recipients who have an individualized education
+137 [plan] program (IEP) developed under the federal Individuals with Disabilities Education
+138 Act, 20 U.S.C. Section 1400, et seq., as amended, broken down by school year and the total to
+139 date;
+140 (5) The number of scholarship recipients who have received a grant from each
+141 educational assistance organization, broken down by school year and the total to date;
+142 (6) The student test scores required to be posted online pursuant to subdivision (3) of
+143 subsection 3 of this section;
+144 (7) The results of the parent satisfaction survey required annually pursuant to
+145 subdivision (15) of subsection 1 of this section;
+146 (8) The average dollar amount of a scholarship grant for all students who participate
+147 in the program;
+148 (9) The average dollar amount of a scholarship grant for all students who participate
+149 in the program and who have an IEP;
+150 (10) The average duration of a student's participation in the program;
+151 (11) The number of students who are in their first year of participation in the
+152 program;
+153 (12) A list of the educational assistance organizations that make contributions to the
+154 empowerment scholarship accounts of students enrolled in each qualified school; and
+155 (13) The total amount of money that has been remitted from qualified students'
+156 empowerment scholarship accounts to each qualified school, broken down by school year and
+157 the total aggregate amount.
+158 5. An educational assistance organization may contract with private financial
+159 management firms to manage scholarship accounts with the supervision of the state treasurer,
+160 provided that all laws and regulations that apply to employees of such educational assistance
+161 organization shall also apply to the actions of any employees of the management firm while
+162 they are conducting work relating to the direct decision-making of the operation of such
+163 educational assistance organization.
+
+HB 381 6
+135.716. 1. The state treasurer shall provide a standardized format for a receipt to be
+2 issued by an educational assistance organization to a taxpayer to indicate the value of a
+3 contribution received. The department of revenue shall require a taxpayer to provide a copy
+4 of this receipt if claiming the tax credit authorized by the program.
+5 2. The state treasurer shall provide a standardized format for educational assistance
+6 organizations to report the information required in subsection 1 of this section.
+7 3. The state treasurer or state auditor may conduct an investigation if the state
+8 treasurer possesses evidence of fraud committed by the educational assistance organization.
+9 4. The state treasurer [may] shall bar an educational assistance organization from
+10 participating in the program if the state treasurer establishes that the educational assistance
+11 organization has [intentionally and substantially] failed to comply with the requirements of
+12 [section] sections 135.714 and 166.707. If the state treasurer bars an educational assistance
+13 organization from the program under this subsection, the organization shall notify affected
+14 qualified students and their parents of the decision as soon as possible after the decision is
+15 made.
+16 5. The state treasurer shall issue a report on the state of the program five years after it
+17 goes into effect. The report shall include, but is not limited to:
+18 (1) Information regarding the finances of the educational assistance organizations;
+19 and
+20 (2) Educational outcomes of qualified students.
+21 6. (1) There is hereby created in the state treasury the "Missouri Empowerment
+22 Scholarship Accounts Fund", which shall consist of moneys collected under this section. The
+23 state treasurer shall be custodian of the fund. In accordance with sections 30.170 and 30.180,
+24 the state treasurer may approve disbursements. The fund shall be a dedicated fund, and
+25 moneys in the fund shall be used solely by the state treasurer for the purposes of sections
+26 135.712 to 135.719.
+27 (2) Notwithstanding the provisions of section 33.080 to the contrary, any moneys
+28 remaining in the fund at the end of the biennium shall not revert to the credit of the general
+29 revenue fund.
+30 (3) The state treasurer shall invest moneys in the fund in the same manner as other
+31 funds are invested. Any interest and moneys earned on such investments shall be credited to
+32 the fund.
+33 7. Two percent of the total qualifying contributions received by each educational
+34 assistance organization per calendar year shall be deposited in the Missouri empowerment
+35 scholarship accounts fund to be used by the state treasurer for marketing and administrative
+36 expenses or the costs incurred in administering the program, whichever is less. The state
+37 treasurer shall establish procedures to ensure the percentage of funds for administration of the
+
+HB 381 7
+38 program is directed to the state treasurer in a timely manner with the necessary information to
+39 verify the correct amount has been transmitted.
+166.700. As used in sections 166.700 to 166.720, the following terms mean:
+2 (1) "Curriculum", a complete course of study for a particular content area or grade
+3 level, including any supplemental materials;
+4 (2) "District", the same meaning as used in section 160.011;
+5 (3) "Educational assistance organization", the same meaning as used in section
+6 135.712;
+7 (4) "Illegal alien", any person who is not lawfully present in the United States or any
+8 person who gained illegal entry into the United States;
+9 (5) "Parent", the same meaning as used in section 135.712;
+10 (6) "Private school", a school that is not a part of the public school system of the state
+11 of Missouri and that charges tuition for the rendering of elementary or secondary educational
+12 services;
+13 (7) "Program", the same meaning as used in section 135.712;
+14 (8) "Qualified school", an FPE school or any of the following entities that is
+15 incorporated in Missouri and that does not discriminate on the basis of race, color, religion,
+16 sexual orientation, gender identity or expression, or national origin:
+17 (a) A charter school as defined in section 160.400;
+18 (b) A private school;
+19 (c) A public school as defined in section 160.011; or
+20 (d) A public or private virtual school;
+21 (9) "Qualified student", any elementary or secondary school student who is a resident
+22 of this state, who is not an illegal alien, and who:
+23 (a) Has an approved "individualized education [plan] program" (IEP) developed
+24 under the federal Individuals with Disabilities Education Act (IDEA), 20 U.S.C. Section 1400
+25 et seq., as amended, or a 504 plan created under Section 504 of the federal Rehabilitation
+26 Act of 1973, 29 U.S.C. Section 794, as amended, for a disability that substantially limits
+27 one or more major life activities, including learning, concentrating, reading, or walking;
+28 or
+29 (b) Is a member of a household whose total annual income does not exceed an amount
+30 equal to three hundred percent of the income standard used to qualify for free and reduced
+31 price lunches, and that meets at least one of the following qualifications:
+32 a. Attended a public school as a full-time student for at least one semester during the
+33 previous twelve months;
+34 b. Is a child who is eligible to begin kindergarten or first grade under sections 160.051
+35 to 160.055; or
+
+HB 381 8
+36 c. Is a sibling of a qualified student who received a scholarship grant in the previous
+37 school year and will receive a scholarship grant in the current school year.
+166.705. 1. A parent of a qualified student may establish a Missouri empowerment
+2 scholarship account for the student by entering into a written agreement with an educational
+3 assistance organization. The agreement shall provide that:
+4 (1) The qualified student shall enroll in a qualified school and receive an education in
+5 at least the subjects of English language arts, mathematics, social studies, and science. If the
+6 qualified school is not a public school, enrollment shall satisfy this requirement only if
+7 the educational assistance organization has approved the qualified school under section
+8 166.707;
+9 (2) Except for a qualified student who is in the custody of the state, the qualified
+10 student shall not be enrolled in a public school operated by, or a charter school located within,
+11 the qualified student's district of residence and shall release the district of residence from all
+12 obligations to educate the qualified student while the qualified student is enrolled in the
+13 program. This subdivision shall not be construed to relieve the student's district of residence
+14 from the obligation to conduct an evaluation for disabilities;
+15 (3) The qualified student shall receive a grant, in the form of moneys deposited in
+16 accordance with section 135.714, in the qualified student's Missouri empowerment
+17 scholarship account;
+18 (4) The moneys deposited in the qualified student's Missouri empowerment
+19 scholarship account shall be used only for the following expenses of the qualified student:
+20 (a) Tuition or fees at a qualified school;
+21 (b) Textbooks required by a qualified school;
+22 (c) Educational therapies or services from a licensed or accredited practitioner or
+23 provider including, but not limited to, licensed or accredited paraprofessionals or educational
+24 aides;
+25 (d) Tutoring services;
+26 (e) Curriculum;
+27 (f) Tuition or fees for a private virtual school;
+28 (g) Fees for a nationally standardized norm-referenced achievement test, advanced
+29 placement examinations, international baccalaureate examinations, or any examinations
+30 related to college or university admission;
+31 (h) Fees for management of the Missouri empowerment scholarship account by firms
+32 selected by the educational assistance organization;
+33 (i) Services provided by a public school including, but not limited to, individual
+34 classes and extracurricular programs;
+
+HB 381 9
+35 (j) Computer hardware or other technological devices that are used to help meet the
+36 qualified student's educational needs and that are approved by an educational assistance
+37 organization;
+38 (k) Fees for summer education programs and specialized after-school education
+39 programs;
+40 (l) Transportation costs for mileage to and from a qualified school; and
+41 (5) Moneys deposited in the qualified student's Missouri empowerment scholarship
+42 account shall not be used for the following:
+43 (a) Consumable educational supplies including, but not limited to, paper, pens,
+44 pencils, or markers;
+45 (b) Tuition at a private school located outside of the state of Missouri; [and]
+46 (c) Tuition or fees at a qualified school that is not either a public school or a
+47 qualified school approved by the educational assistance organization under section
+48 166.707; and
+49 (d) Payments or reimbursements to any person related within the third degree of
+50 consanguinity or affinity to a qualified student.
+51 2. Missouri empowerment scholarship accounts are renewable on an annual basis
+52 upon request of the parent of a qualified student. Notwithstanding any changes to the
+53 qualified student's multidisciplinary evaluation team plan, a student who has previously
+54 qualified for a Missouri empowerment scholarship account shall remain eligible to apply for
+55 renewal until the student completes high school and submits scores to the state treasurer from
+56 a nationally standardized norm-referenced achievement test, advanced placement
+57 examination, international baccalaureate examination, or any examination related to college
+58 or university admission purchased with Missouri empowerment scholarship account funds.
+59 3. A signed agreement under this section shall satisfy the compulsory school
+60 attendance requirements of section 167.031.
+61 4. A qualified school or a provider of services purchased under this section shall not
+62 share, refund, or rebate any Missouri empowerment scholarship account moneys with the
+63 parent or qualified student in any manner.
+64 5. If a qualified student withdraws from the program by enrolling in a school other
+65 than a qualified school that is either a public school or approved by an educational
+66 assistance organization or the qualified student is disqualified from the program under the
+67 provisions of section 166.710, the qualified student's Missouri empowerment scholarship
+68 account shall be closed and any remaining funds shall be returned to the educational
+69 assistance organization for redistribution to other qualified students. Under such
+70 circumstances, the obligation to provide an education for such student shall transfer back
+71 to the student's district of residence.
+
+HB 381 10
+72 6. Any funds remaining in a qualified student's Missouri empowerment scholarship
+73 account at the end of a school year shall remain in the account and shall not be returned to the
+74 educational assistance organization. Any funds remaining in a qualified student's Missouri
+75 empowerment scholarship account upon graduation from a qualified school shall be returned
+76 to the educational assistance organization for redistribution to other qualified students.
+77 7. Moneys received under sections 166.700 to 166.720 shall not constitute Missouri
+78 taxable income to the parent of the qualified student.
+166.707. 1. A qualified school, other than a qualified school that is a public
+2 school, shall not accept payments from parents under sections 166.700 to 166.720 unless
+3 an educational assistance organization has approved the qualified school to receive such
+4 payments. A qualified school seeking such approval from an educational assistance
+5 organization shall submit the following information to the educational assistance
+6 organization:
+7 (1) The mission and vision statement of the qualified school;
+8 (2) A description of the qualified school's organizational structure and bylaws of
+9 the governing body, which shall be responsible for the policy, financial management,
+10 and operational decisions of the qualified school, including the nature and extent of
+11 parental, professional educator, and community involvement in the governance and
+12 operation of the qualified school;
+13 (3) A financial plan for the next three years of operation of the qualified school,
+14 including provisions for annual audits;
+15 (4) A description of the qualified school's policy for securing personnel services
+16 and its personnel policies, personnel qualifications, and professional development plan;
+17 (5) A description of the grades or ages to be served;
+18 (6) The qualified school's calendar of operation, which shall include at least the
+19 equivalent of a full school term as defined in section 160.011;
+20 (7) A description of the qualified school's student performance standards and
+21 academic program performance standards, including specific goals on graduation rates
+22 and standardized test performance and academic growth;
+23 (8) Documentation that the qualified school meets all applicable state, federal,
+24 and local health, safety, and other legal requirements for an entity doing business in the
+25 state;
+26 (9) A description of the qualified school's policies on student discipline and
+27 student admission;
+28 (10) A description of the qualified school's grievance procedure for parents and
+29 guardians;
+
+HB 381 11
+30 (11) A description of the special education and related services that shall be
+31 available to meet the needs of students with disabilities; and
+32 (12) Procedures to be implemented if the qualified school should close,
+33 including:
+34 (a) Orderly transition of student records to new schools and archival of student
+35 records; and
+36 (b) A notification plan to inform parents or guardians of qualified students, the
+37 local public school district, and the state board of education within thirty days of the
+38 decision to close.
+39 2. Within thirty days of receipt of the information submitted under subsection 1
+40 of this section, the educational assistance organization shall review the information and
+41 determine whether to approve the qualified school. Approval establishes a partnership
+42 between the qualified school and the educational assistance organization that granted
+43 the approval. The qualified school shall not accept payments for qualified students who
+44 have received scholarship accounts from any other educational assistance organization.
+45 An educational assistance organization may partner with more than one qualified
+46 school, but a qualified school shall partner with only one educational assistance
+47 organization.
+48 3. Any qualified school approved under this section shall:
+49 (1) Be nondiscriminatory in its programs, admission policies, employment
+50 practices, and all other operations;
+51 (2) Comply with laws and regulations of the state, county, or city relating to
+52 health, safety, and state minimum educational standards, as specified by the state board
+53 of education, including the requirements relating to:
+54 (a) Student discipline under sections 160.261, 167.161, 167.164, and 167.171;
+55 (b) Notification of criminal conduct to law enforcement authorities under
+56 sections 167.115 and 167.117;
+57 (c) Academic assessment under section 160.518;
+58 (d) Transmittal of school records under section 167.020;
+59 (e) The minimum amount of school time required under section 171.031; and
+60 (f) The employee criminal history background check and the family care safety
+61 registry check under section 168.133. An FPE school, as defined in section 167.013, shall
+62 be exempt from the requirements of this paragraph;
+63 (3) Be financially accountable, use practices consistent with the Missouri
+64 financial accounting manual, and provide for an annual audit by a certified public
+65 accountant;
+
+HB 381 12
+66 (4) Publish audit reports and annual financial reports as provided in chapter
+67 165, provided that the annual financial report may be published on the department of
+68 elementary and secondary education's internet website in addition to other publishing
+69 requirements;
+70 (5) Provide liability insurance to indemnify the qualified school and the school's
+71 board, staff, and teachers against tort claims;
+72 (6) Provide a comprehensive program of instruction for at least one grade or age
+73 group from early childhood through grade twelve;
+74 (7) Design a method to measure student progress toward the student academic
+75 standards adopted by the state board of education under section 160.514;
+76 (8) Collect each qualified student's performance data as defined by the annual
+77 performance report throughout the duration of the enrollment of a qualified student to
+78 annually monitor such qualified student's academic performance;
+79 (9) To the extent applicable, based upon grade levels offered by the qualified
+80 school, participate in the statewide system of assessments, composed of the essential
+81 skills tests and the nationally standardized norm-referenced achievement tests, as
+82 designated by the state board under section 160.518;
+83 (10) Complete and distribute an annual report card as prescribed in section
+84 160.522;
+85 (11) Ensure that background checks have been completed on the qualified
+86 school's board members, if applicable; and
+87 (12) Comply with all applicable federal and state laws and regulations regarding
+88 students with disabilities, including sections 162.670 to 162.710, the Individuals with
+89 Disabilities Education Act, 20 U.S.C. Section 1400, and Section 504 of the Rehabilitation
+90 Act of 1973, 29 U.S.C. Section 794, or successor legislation.
+91 4. An educational assistance organization shall annually review each qualified
+92 school's compliance with the standards set forth in subsection 3 of this section for all
+93 students receiving grants from the educational assistance organization. An educational
+94 assistance organization shall revoke a qualified school's approval status if the qualified
+95 school fails to meet such standards. A qualified school whose approval status is revoked
+96 shall be permanently barred from accepting payments from parents who have
+97 established scholarship accounts with the educational assistance organization that
+98 revoked its status. A qualified school shall be ineligible to seek approval from any other
+99 educational assistance organization under this section for at least three years following
+100 the revocation.
+101 5. An educational assistance organization shall submit to the state treasurer and
+102 the state board of education the school accountability report card information as
+
+HB 381 13
+103 provided under section 160.522 and the results of the academic monitoring required
+104 under this section for each qualified school approved by the educational assistance
+105 organization.
+106 6. The department of elementary and secondary education shall annually review
+107 each educational assistance organization's approval of qualified schools under
+108 subsection 2 of this section and the results of the academic monitoring performed by
+109 the educational assistance organization for each qualified school under subsections 3
+110 and 4 of this section for compliance. The department of elementary and secondary
+111 education shall report any noncompliance to the state treasurer, who shall bar the
+112 educational assistance organization from participating in the program in accordance
+113 with section 135.716.
+166.720. 1. [Sections 166.700 to 166.720 shall not be construed to permit any
+2 governmental agency to exercise control or supervision over any qualified school in which a
+3 qualified student enrolls other than a qualified school that is a public school.
+4 2.] A qualified school, other than a qualified school that is a public school, that
+5 accepts a payment from a parent under sections 166.700 to 166.720 shall not be considered an
+6 agent of the state or federal government due to its acceptance of the payment.
+7 [3. A] 2. An otherwise qualified school [shall not be required to alter its] that
+8 subscribes to or follows any creed, practices, admissions policy, or curriculum [in order to
+9 accept students whose parents pay tuition or fees from a Missouri empowerment scholarship
+10 account] that discriminates against an individual based on such individual's race, color,
+11 religion, sexual orientation, gender identity or expression, or national origin shall not be
+12 deemed to be eligible to participate as a qualified school.
+13 [4. (1) Any qualified student receiving a Missouri empowerment scholarship who
+14 leaves a public school or charter school, as such terms are defined in chapter 160, in the
+15 qualified student's resident school district to enroll in a qualified school that is not the
+16 qualified student's resident school district shall continue to be counted in the resident public
+17 school or charter school's weighted average daily attendance as a resident student for the
+18 purposes of determining state and federal aid for the qualified student's resident school district
+19 or charter school.
+20 (2) The qualified student will continue to be counted for such purpose as provided:
+21 (a) For five years after the qualified student no longer attends school in the qualified
+22 student's resident school district;
+23 (b) Until any calendar year that the qualified student no longer receives grant money
+24 in their scholarship account;
+25 (c) Until the qualified student is counted in the weighted average daily attendance for
+26 a public school or charter that they are a resident student in; or
+
+HB 381 14
+27 (d) Until the qualified student graduates.
+28 (3) The educational assistance organization and the state treasurer shall provide the
+29 necessary information to the department of elementary and secondary education to allow the
+30 federal and state aid to continue to the public school or charter school in the qualified
+31 student's resident school district previously attended by the qualified student.
+32 (4) The provisions of this subsection shall terminate five years after August 28, 2021.
+33 5. In any legal proceeding challenging the application of sections 166.700 to 166.720
+34 to a qualified school, the state shall bear the burden of establishing that the law is necessary
+35 and does not impose any undue burden on qualified schools.
+36 6.] 3. The provisions of section 23.253 of the Missouri sunset act shall not apply to
+37 sections 166.700 to 166.720.
+�

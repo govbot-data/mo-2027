@@ -1,0 +1,910 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 697
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE JAMISON.
+1433H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 210.123, 210.125, 210.180, 210.720, 210.762, 211.011, 211.021, 211.032,
+211.037, 211.091, 211.093, 211.171, and 211.183, RSMo, and to enact in lieu thereof
+seventeen new sections relating to the protection of children.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 210.123, 210.125, 210.180, 210.720, 210.762, 211.011, 211.021,
+2 211.032, 211.037, 211.091, 211.093, 211.171, and 211.183, RSMo, are repealed and
+3 seventeen new sections enacted in lieu thereof, to be known as sections 210.011, 210.012,
+4 210.014, 210.123, 210.125, 210.131, 210.180, 210.720, 210.762, 211.011, 211.021, 211.032,
+5 211.037, 211.091, 211.093, 211.171, and 211.183, to read as follows:
+210.011. 1. The paramount purposes of this chapter are to protect children and
+2 promote the welfare of children and their families, acknowledging the relationship
+3 between parents and children and the rights of parents and children.
+4 2. This chapter shall be liberally construed to promote the health, safety, and
+5 welfare of children.
+210.012. As used in this chapter and chapter 211, unless the context clearly
+2 requires otherwise, the following terms mean:
+3 (1) "Caregiver", an adult, parent, or guardian in the household who provides
+4 care and supervision to a child, including any adult who functions as a parent;
+5 (2) "Child", unless otherwise specified in statute, a person under eighteen years
+6 of age;
+7 (3) "Child vulnerabilities", "child's vulnerabilities", or "vulnerabilities of a
+8 child", the child's relative dependence upon others for protection when considering the
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 697 2
+9 child's age, maturity, physical and mental development, health, and unique
+10 circumstances;
+11 (4) "Home", the place where the child's household cohabitates without regard to
+12 duration;
+13 (5) "Household", the social and economic unit consisting of one or more people
+14 who live together in the same home and all persons who have significant in-home
+15 contact with the child, including those who have a familial or intimate relationship with
+16 any person in the home;
+17 (6) "Protective capacity" or "protective capacities", the knowledge, willingness,
+18 and ability to protect the child, including characteristics demonstrably protective of the
+19 child, such as behavioral, cognitive, emotional, and psychological traits;
+20 (7) "Safe child", a determination regarding the child utilizing the safety
+21 framework that safety threats are absent or sufficient protective capacities can manage
+22 or mitigate safety threats to the child;
+23 (8) "Safety framework", the sequential decision-making process for the
+24 recognition and articulation of a safety threat to a child, assessments of a child's
+25 vulnerabilities and the protective capacities that can manage or mitigate identified
+26 safety threats, and the assessment and determination regarding the most appropriate
+27 services and interventions, such as the provision or use of community-based services and
+28 intensive in-home services, safety plans, family-centered services, temporary alternative
+29 placement agreements, court-ordered services, reasonable efforts, and permanency
+30 reviews;
+31 (9) "Safety network", the individuals willing and able to support a child and the
+32 child's caregivers in preventing, managing, or mitigating safety threats to the child and
+33 increasing protective capacity;
+34 (10) "Safety plan", a written agreement between the children's division and a
+35 child's caregiver to immediately manage or mitigate a safety threat and increase
+36 protective capacities through specified actions and services to prevent or eliminate the
+37 need for the child to be removed from the child's home or to return the child to the home
+38 after a removal has occurred. A safety plan is a time-limited agreement voluntarily
+39 entered into between the division and the child's caregiver, which may be joined by
+40 providers of services and other members of the safety network;
+41 (11) "Safety threat", a specific, articulable situation, behavior, motive, emotion,
+42 capacity, or lack thereof, in a child's home or household that poses a present or
+43 imminent danger to the child's health or well-being and that requires immediate action
+44 to prevent severe harm to the child or avoid further harm to the child. A safety threat
+45 is:
+
+HB 697 3
+46 (a) Present if the danger to the child is obvious or easily detectable, causes or
+47 should cause imminent concern, and requires immediate action or ongoing intervention
+48 to ensure the safety of the child; or
+49 (b) Imminent if the danger is likely to become active soon or there is a
+50 substantial probability of occurrence within the immediate or near future that could
+51 cause severe harm to the child. Imminent safety threats may be less apparent, more
+52 challenging to identify, and require collecting more information to determine whether a
+53 safety threat exists;
+54 (12) "Severe harm", in the context of analyzing whether a child is a safe child or
+55 an unsafe child utilizing the safety framework, includes, but is not limited to, significant
+56 pain, serious injury, disablement, grave or debilitating physical health or physical
+57 conditions, significant emotional or psychological trauma, terror, impairment, death,
+58 child sex trafficking or severe forms of trafficking, grooming, or sexual abuse, as defined
+59 in this chapter or title 13, code of state regulations, division 35, chapter 31;
+60 (13) "Unsafe child", a determination utilizing the safety framework that a child
+61 is vulnerable to a present or imminent safety threat and no caregiver within the child's
+62 household or home is managing or stopping such present or imminent danger to the
+63 child.
+210.014. 1. By September 1, 2028, the department of social services, in
+2 consultation and coordination with the office of state courts administrator, shall develop
+3 and promulgate by regulation standardized forms for the children's division to submit
+4 court reports and social service plans to courts.
+5 2. When promulgated, the forms shall become the exclusive forms utilized by the
+6 division and the courts for the submission of the division's court reports and social
+7 service plans. No court shall require the division to utilize any other form or format for
+8 the submission of court reports and social service plans under Missouri supreme court
+9 rule 124.
+210.123. 1. As used in this section, the following terms and phrases mean:
+2 (1) "Relative", as that term is defined in section 210.565. Such relative shall be an
+3 adult;
+4 (2) "Temporary alternative placement agreement", a voluntary agreement between the
+5 division, a relative of the child, and the parent or guardian of the child to provide a temporary
+6 [, out-of-home] placement for a child if the parent or guardian is temporarily unable to
+7 provide care or support for the child and the child is not in imminent danger of [death or
+8 serious bodily injury, or being sexually abused] severe harm, as defined in section 210.012,
+9 such that the division determines that a referral to the juvenile office with a recommendation
+10 to file a petition or to remove the child is not appropriate. The agreement shall be reduced to
+
+HB 697 4
+11 writing within three business days. The written agreement shall be signed by the parent or
+12 guardian, the relative, and the authorized representative of the division. A temporary
+13 alternative placement agreement shall be valid for no more than ninety days. If the agreement
+14 shall be extended beyond ninety days, then, before the expiration of the ninety-day period, the
+15 division shall send a referral to the juvenile officer to make a determination whether to file a
+16 petition, to set the matter for a preliminary child welfare hearing, or to take other appropriate
+17 action as the juvenile officer deems necessary. The temporary alternative placement
+18 agreement shall include:
+19 (a) A plan for return of the child to the child's parent or legal guardian within the time
+20 specified under the agreement, or diligent implementation of an alternative, legal arrangement
+21 for the safe care, custody, and control of the child including, but not limited to, execution of a
+22 power of attorney under section 475.602, an affidavit for relative caretaker under section
+23 431.058, legal guardianship, the entry of an order of child protection, or entry of temporary or
+24 permanent legal custody arrangements by a court of competent jurisdiction;
+25 (b) A requirement that the parties cooperate with the division and participate in all
+26 services offered by the division;
+27 (c) A notice to all parties that the division will notify the juvenile officer that a
+28 temporary alternative placement agreement has been implemented, that a copy of the
+29 agreement will be provided to the juvenile officer, that the temporary alternative placement
+30 agreement is not binding on the juvenile officer, and the division retains the authority to refer
+31 the case to the juvenile officer with a recommendation for further action at any time;
+32 (d) Identifying the behaviorally specific changes that the parent or guardian of the
+33 child shall make to ensure that the child's safety and welfare can be assured before the child
+34 [is returned to] can reside safely with the child's parents or guardians in the home;
+35 (e) Identifying the services that the division shall offer [the parents and the child] to
+36 address the reasons the child [is being placed out of] cannot remain inthe child'shome with
+37 the child's parents or guardians;
+38 (f) Requiring that the child reside in the state of Missouri for the duration of the
+39 agreement; and
+40 (g) That the agreement is voluntary and that the parent or guardian may withdraw
+41 from the agreement upon five days' written notice.
+42 2. As provided in this section, the division may enter into a temporary alternative
+43 placement agreement with parents and legal guardians of a minor child who cannot safely
+44 remain in the child's home with the parents or legal guardians on a temporary basis. The
+45 purpose of such agreement is to mitigate trauma to the child and to enable the division to
+46 make reasonable efforts to [assure] ensure the safety of a child in a placement familiar to the
+47 child, and to give the child and the child's family an opportunity to develop and implement a
+
+HB 697 5
+48 plan to [assure] ensure the stability and well-being of the child in the short term. The child
+49 shall reside in the state of Missouri for the duration of the temporary alternative placement
+50 agreement unless the child requires medical treatment in another state that is not reasonably
+51 available within the state of Missouri.
+52 3. (1) The division shall conduct a walk-through of the [relative's] home where the
+53 child will be staying and conduct a background check of the relative and any adult household
+54 member before determining whether the relative is suitable.
+55 (2) The background check shall include a check of the central registry, the sexual
+56 offender registry, the [department of social services'] family care safety registry, any state
+57 courts automated case management system, and the records of the division to determine if
+58 circumstances exist that indicate the child shall not be safe if placed in the home. The
+59 division may, in its discretion, follow up with a fingerprint-based criminal background check.
+60 (3) The suitable relative shall [be a resident of the state of Missouri and shall remain a
+61 resident of] reside in the state of Missouri for the duration of the agreement.
+62 4. (1) The division may only enter into a temporary alternative placement agreement
+63 if:
+64 (a) The child cannot remain safely in the home [of] with the child's parent or legal
+65 guardian;
+66 (b) It is not apparent that the child is otherwise in imminent danger of [death, serious
+67 physical injury, or being sexually abused] severe harm, as defined in section 210.012, such
+68 that an immediate referral to the juvenile officer with a recommendation to remove the child
+69 and initiate juvenile court proceedings is appropriate;
+70 (c) There is a relative who is ready, willing, and able to provide safe care for the child
+71 on a temporary basis;
+72 (d) The division has reasonably available services for the child and family to support
+73 and supervise the implementation of the agreement;
+74 (e) The child's parent or legal guardian voluntarily enters into the agreement; and
+75 (f) The child's parent or legal guardian executes all necessary documents and consents
+76 to implement the agreement.
+77 (2) The fact that the parent or legal guardian has been advised that the division or
+78 juvenile officer may take additional action within his or her authority under law shall not
+79 constitute a basis for claiming that the parent or legal guardian's agreement is not voluntary or
+80 was coerced.
+81 (3) The parent or guardian shall give at least five days' written notice of intent to
+82 terminate the agreement to the division and the relative placement provider. The agreement
+83 shall remain in effect until the termination of the agreement is effective.
+
+HB 697 6
+84 5. (1) The relative shall have the authority to make the day-to-day decisions for the
+85 care of the child during the agreement, as provided in the agreement, and shall further have
+86 the authority to make educational and medical decisions for the child as provided in this
+87 section.
+88 (2) The relative shall consult with the child's parents, legal guardian, and the division
+89 before making decisions pertaining to the child other than routine, day-to-day decisions
+90 necessary to care for the child.
+91 (3) The division shall provide a notice to the relative on a form promulgated by the
+92 division for use in notifying schools, medical care providers, and others that the suitable
+93 relative or adult has the temporary authority to make these decisions. Individuals and
+94 institutions, including schools and medical care providers, acting upon the authority of such
+95 notice shall be immune from liability for acting upon the authority as set forth in the notice.
+96 6. (1) The division shall closely monitor, track, and document the implementation of
+97 the provisions of the temporary alternative placement agreement for the duration of the
+98 agreement.
+99 (2) The division shall have personal contact with the child as may be appropriate to
+100 ensure that the temporary alternative placement agreement is being safely implemented, but
+101 in no event less than two times each month. At least one personal contact with the child shall
+102 be in the child's alternative placement.
+103 (3) The division shall schedule a team decision-making meeting within ten days of
+104 the execution of a temporary alternative placement agreement and at least once every month
+105 thereafter for the duration of the agreement.
+106 (4) Within ten days of the execution of a temporary alternative placement agreement,
+107 the division shall open a family-centered services case and keep the case open for the duration
+108 of the agreement.
+109 (5) No later than [ten] five days before the termination of the temporary alternative
+110 placement agreement, the division shall submit a written report to the juvenile office. The
+111 division shall provide a copy of the report to the placement provider and the child's parent or
+112 guardian. The report shall include a copy of the agreement, a specific description of the steps
+113 taken to complete the agreement, and a recommendation to the juvenile officer about whether
+114 further action may be necessary.
+115 7. If the parent or guardian does not agree to the temporary alternative placement
+116 agreement, the division shall refer the matter to the juvenile officer for appropriate action as
+117 determined by the juvenile officer.
+118 8. All parties to the temporary alternative care agreement shall exercise diligent
+119 efforts to implement the agreement. The suitable relative and the parents or guardians shall
+120 fully cooperate with the division.
+
+HB 697 7
+121 9. If the division determines that the goals of the temporary alternative placement
+122 agreement are not accomplished within the time period specified in the agreement and the
+123 safety or well-being of the child cannot be assured if the child were to return home, the
+124 division shall refer the case to the juvenile officer.
+125 10. A temporary alternative placement agreement may be executed in conjunction
+126 with the informal adjustment process through the juvenile office.
+127 11. The juvenile officer shall not be bound by the terms of a temporary alternative
+128 placement agreement, unless the juvenile officer is a signatory to the agreement, and the
+129 juvenile officer may exercise discretion to take appropriate action within the juvenile officer's
+130 authority under law. However, the juvenile officer shall take into consideration the provisions
+131 of and the implementation of the agreement when taking action under such authority.
+132 12. The division shall promulgate regulations to implement the provisions of this
+133 section. This section shall not be effective until the regulations are promulgated.
+210.125. 1. A police officer, law enforcement official, or a physician who has
+2 reasonable cause to suspect that a child is suffering from illness or injury or is in danger of
+3 personal harm by reason of [his] the child's surroundings and that a case of child abuse or
+4 neglect exists, may request that the juvenile officer take the child into [protective] judicial
+5 custody under chapter 211.
+6 2. A police officer, law enforcement official, or a physician who has reasonable cause
+7 to believe that a child is [in imminent danger of suffering serious physical harm or a threat to
+8 life as a result of abuse or neglect and such person has reasonable cause to believe the harm or
+9 threat to life may occur before] an unsafe child and the safety threat will not be managed
+10 or mitigated before a juvenile court could issue a temporary protective custody order or
+11 before a juvenile officer could take the child into [protective] judicial custody, the police
+12 officer, law enforcement official or physician may take or retain temporary [protective]
+13 judicial custody of the child without the consent of the child's parents, guardian or others
+14 legally responsible for [his] the child's care. A decision to take or retain temporary
+15 judicial custody under this section shall be based on a present or imminent safety threat
+16 to the child and the insufficiency of any feasible means to immediately manage or
+17 mitigate the safety threat.
+18 3. Any person taking a child in [protective] judicial custody under this section shall
+19 immediately notify the juvenile officer of the court of the county in which the child is located
+20 of his or her actions and notify the division on a form promulgated by the division, in
+21 consultation with the office of state courts administrator, and make a reasonable attempt
+22 to advise the parents, guardians or others legally responsible for the child's care. The
+23 notification to the juvenile officer and the division shall document the specific,
+24 observable safety threat to the child. The jurisdiction of the juvenile court attaches from
+
+HB 697 8
+25 the time the juvenile is taken into [protective] judicial custody. Such person shall file, as
+26 soon as practicable but no later than twelve hours, a written statement with the juvenile
+27 officer which sets forth the identity of the child and the facts and circumstances which gave
+28 such person reasonable cause to believe that there was [imminent danger of serious physical
+29 harm or threat to the life of the child] a present or imminent safety threat to the child and
+30 no feasible means were sufficient to immediately manage or mitigate the safety threat.
+31 Upon notification that a child has been taken into [protective] judicial custody, the juvenile
+32 officer shall either return the child to [his] the child's parents, guardian, or others responsible
+33 for [his] the child's care or shall initiate [child protective] proceedings under chapter 211. In
+34 no event shall an employee of the division, acting upon his own, remove a child under the
+35 provisions of this act.
+36 4. [Temporary protective custody for purposes of this section shall not exceed twenty-
+37 four hours. Temporary protective custody for a period beyond twenty-four hours may be
+38 authorized only by an order of the juvenile court.] Within twenty-four hours after a child is
+39 taken into judicial custody, the court shall order that the child be taken into temporary
+40 protective custody or released to the child's parent, guardian, or custodian or other
+41 suitable person, as directed by the child's parent or guardian. Temporary protective
+42 custody of a child may be authorized only by court order.
+43 5. For the purposes of this section, "temporary protective custody" shall mean
+44 temporary placement within a hospital or medical facility or emergency foster care facility or
+45 such other suitable custody placement as the court may direct; provided, however, that an
+46 abused or neglected child may not be detained in temporary custody in a secure detention
+47 facility.
+210.131. 1. The division shall create, develop, or adapt and use uniform tools for
+2 the identification and evaluation of child safety using the safety framework, as defined
+3 under section 210.012, for the state of Missouri. Such tools shall be developed in
+4 coordination with the office of state courts administrator and shall incorporate the joint
+5 safety assessment tool required under subdivision (2) of subsection 2 of section 210.145
+6 to ensure a consistent and uniform application of the tools and the safety framework by
+7 the division and the courts.
+8 2. Child safety shall be determined using the safety framework and the terms in
+9 section 210.012. Safety plans, assessments, decisions, and determinations shall identify
+10 present and imminent safety threats, child vulnerabilities, and protective capacities, and
+11 the rationales shall be documented for any safety decision or determination.
+12 3. The safety framework shall be binding on all providers of services for and
+13 parties involved in the child protection system. The safety framework shall be
+14 applicable to proceedings under subdivision (1) of subsection 1 of section 211.031.
+
+HB 697 9
+15 4. The division shall make safety framework tools required by this section
+16 available to juvenile and family courts, juvenile officers, guardians ad litem, parents'
+17 attorneys, court-appointed special advocates, law enforcement officials and police
+18 officers, physicians, nurses, SAFE CARE providers, and child welfare agencies.
+19 5. The division may open a family-centered services case with any safety plan.
+20 6. The division shall monitor, track, and document implementation of safety
+21 plans.
+22 7. All employees of the children's division shall receive training on child safety
+23 and the safety framework described in this chapter. Training under this section may
+24 count toward training hours required by section 210.180.
+25 8. The division, in consultation with multidisciplinary team members, shall
+26 develop or adapt training materials for the use of the safety framework and make the
+27 training available to juvenile and family courts, juvenile officers, guardians ad litem,
+28 parents' attorneys, court-appointed special advocates, law enforcement officials and
+29 police officers, physicians, nurses, SAFE CARE providers, and child welfare agencies.
+30 9. The division shall promulgate rules to establish the safety framework and for
+31 the use and implementation of the safety framework and safety plans.
+32 10. Rules and regulations for the use and implementation of the safety
+33 framework shall be subject to the following principles:
+34 (1) The safety and welfare of children are the paramount considerations;
+35 (2) Uniform and standardized criteria should be used to determine safety
+36 threats, child vulnerabilities, and protective capacities;
+37 (3) A child should be removed from his or her family only if he or she is unsafe;
+38 (4) A child should be promptly reunified with their caregivers when the child
+39 would be safe or could be reasonably made safe in the home. In this context,
+40 reunification may include trial home visits while the child remains in the custody and
+41 under the supervision of the division or placing the child in the custody of a caregiver or
+42 relative; and
+43 (5) The safety threats for each child should be assessed individually. The threat
+44 to one child may be sufficient to establish a safety threat to another child if the threat
+45 places a child in the same or similar circumstance.
+46 11. The division may promulgate emergency rules to implement the provisions of
+47 this section and section 210.014 if the division deems necessary. Rules promulgated
+48 pursuant to this section shall use the terms defined in section 210.012. Any rule or
+49 portion of a rule, as that term is defined in section 536.010, that is created under the
+50 authority delegated in this section shall become effective only if it complies with and is
+51 subject to all of the provisions of chapter 536 and, if applicable, section 536.028. This
+
+HB 697 10
+52 section and chapter 536 are nonseverable and if any of the powers vested with the
+53 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+54 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+55 rulemaking authority and any rule proposed or adopted after August 28, 2027, shall be
+56 invalid and void.
+57 12. The supreme court may promulgate such rules of practice and procedure as
+58 the court deems necessary to implement the provisions of this section. Any rule or
+59 portion of a rule, as that term is defined in section 536.010, that is created under the
+60 authority delegated in this section shall become effective only if it complies with and is
+61 subject to all of the provisions of chapter 536 and, if applicable, section 536.028. This
+62 section and chapter 536 are nonseverable and if any of the powers vested with the
+63 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+64 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+65 rulemaking authority and any rule proposed or adopted after August 28, 2027, shall be
+66 invalid and void.
+67 13. There is hereby created the "Joint Council for Child Safety" within the
+68 department of social services to make recommendations for implementation of this
+69 section. The council shall convene to study and make recommendations to the governor,
+70 general assembly, and supreme court regarding implementation of this section. The
+71 council shall solicit input from stakeholders and the public as part of the council's
+72 process and hold public meetings and virtual public meetings as the council deems
+73 necessary. A majority of the members of the council shall constitute a quorum. The
+74 council shall be created within thirty days of April 28, 2028, and shall hold its first
+75 meeting within thirty days after the council's creation. The council shall complete the
+76 council's work and submit a written report to the governor, general assembly, and
+77 supreme court no later than August 28, 2028. The written report shall include a
+78 summary of feedback received from stakeholders and the public and may include
+79 proposals for specific changes to statutes, regulations, rules, training, or policies to
+80 improve the implementation and efficacy of this section.
+81 14. The joint council for child safety shall consist of the following members:
+82 (1) The following four members of the general assembly:
+83 (a) Two members of the senate, with one member to be appointed by the
+84 president pro tempore of the senate and one member to be appointed by the minority
+85 floor leader of the senate; and
+86 (b) Two members of the house of representatives, with one member to be
+87 appointed by the speaker of the house of representatives and one member to be
+88 appointed by the minority floor leader of the house of representatives;
+
+HB 697 11
+89 (2) Three members representing the department of social services, appointed by
+90 the governor;
+91 (3) A representative of the office of state courts administrator, appointed by the
+92 chief justice of the supreme court;
+93 (4) Two members representing juvenile officers and juvenile court
+94 administration, appointed by the chief justice of the supreme court;
+95 (5) Two members representing state and local law enforcement agencies,
+96 appointed by the governor;
+97 (6) Two members representing private child welfare agencies and foster care
+98 case management providers, appointed by the governor;
+99 (7) Two members representing child welfare advocacy organizations, appointed
+100 by the governor;
+101 (8) Two members representing legal representatives, including guardians ad
+102 litem and juvenile court attorneys, appointed by the governor;
+103 (9) Two members of the judiciary with experience in juvenile court, appointed
+104 by the chief justice of the supreme court; and
+105 (10) Such additional members as the governor may appoint.
+210.180. Each employee of the division who is responsible for the investigation or
+2 family assessment of reports of suspected child abuse or neglect shall receive not less than
+3 forty hours of preservice training on the identification and treatment of child abuse and
+4 neglect, child safety, and the safety framework, as defined in section 210.012. In addition
+5 to such preservice training such employee shall also receive not less than twenty hours of in-
+6 service training each year on the subject of the identification and treatment of child abuse and
+7 neglect, child safety, and the safety framework, as defined in section 210.012. Such
+8 annual training shall include at least four hours of medical forensics relating to child abuse
+9 and neglect as approved by the SAFE CARE network described in section 334.950.
+210.720. 1. In the case of a child who has been placed in the custody of the children's
+2 division in accordance with subdivision (17) of subsection 1 of section 207.020 or another
+3 authorized agency by a court or who has been placed in foster care by a court, every six
+4 months after the placement, the foster family, group home, agency, or child care institution
+5 with which the child is placed shall file with the court a written report on the status of the
+6 child. The court shall review the report and shall hold a permanency hearing within twelve
+7 months of initial placement and at least annually thereafter. The permanency hearing shall be
+8 for the purpose of determining in accordance with the best interests of the child a permanent
+9 plan for the placement of the child, including whether or not the child should be continued in
+10 foster care or whether the child should be returned to a parent, guardian or relative, or whether
+
+HB 697 12
+11 or not proceedings should be instituted by either the juvenile officer or the division to
+12 terminate parental rights and legally free such child for adoption.
+13 2. In such permanency hearings the court shall consider all relevant factors including:
+14 (1) The interaction and interrelationship of the child with the child's foster parents,
+15 parents, siblings, and any other person who may significantly affect the child's best interests;
+16 (2) The child's adjustment to his or her foster home, school and community;
+17 (3) The mental and physical health of all individuals involved, including any history
+18 of abuse of any individuals involved. If the child is in the care of an authorized agency based
+19 on an allegation that the child has abused another child and the court determines that such
+20 abuse occurred, the court shall not return the child to or permit the child to reside in any
+21 residence located within one thousand feet of the residence of the abused child, or any child
+22 care facility or school that the abused child attends, until the abused child reaches eighteen
+23 years of age. The prohibitions of this subsection shall not apply where the alleged abuse
+24 occurred between siblings; [and]
+25 (4) The needs of the child for a continuing relationship with the child's parents and
+26 the ability and willingness of parents to actively perform their functions as mother and father
+27 for the needs of the child; and
+28 (5) Whether safety threats persist, the protective capacities of caregivers and
+29 potential caregivers, the child's vulnerabilities, and whether less intrusive means are
+30 available to ensure child safety and permanency.
+31 3. The judge shall make written findings of fact and conclusions of law in any order
+32 pertaining to the placement of the child.
+210.762. 1. When a child is taken into custody by a juvenile officer or law
+2 enforcement official under subdivision (1) of subsection 1 of section 211.031 and initially
+3 placed with the division, the division may make a temporary placement and shall arrange for
+4 a family support team meeting prior to or within twenty-four hours following the protective
+5 custody hearing held under section 211.032. After a child is in the division's custody and a
+6 temporary placement has been made, the division shall arrange an additional family support
+7 team meeting prior to taking any action relating to the placement of such child; except that,
+8 when the welfare of a child in the custody of the division requires an immediate or emergency
+9 change of placement, the division may make a temporary placement and shall schedule a
+10 family support team meeting within seventy-two hours. The requirement for a family support
+11 team meeting shall not apply when the parent has consented in writing to the termination of
+12 his or her parental rights in conjunction with a placement in a licensed child-placing agency
+13 under subsection 6 of section 453.010.
+14 2. The parents, the legal counsel for the parents, the foster parents, the legal guardian
+15 or custodian of the child, the guardian ad litem for the child, the child's counsel, and the
+
+HB 697 13
+16 volunteer advocate, and any designee of the parent that has written authorization shall be
+17 notified and invited to participate in all family support team meetings. The family support
+18 team meeting may include such other persons whose attendance at the meeting may assist the
+19 team in making appropriate decisions in the best interests of the child. If the division finds
+20 that it is not in the best interest of a child to be placed with relatives, the division shall make
+21 specific findings in the division's report detailing the reasons why the best interests of the
+22 child necessitate placement of the child with persons other than relatives.
+23 3. The division shall use the form created in subsection 2 of section 210.147 to be
+24 signed upon the conclusion of the meeting pursuant to subsection 1 of this section confirming
+25 that all involved parties are aware of the team's decision regarding the custody and placement
+26 of the child. Any dissenting views must be recorded and attested to on such form.
+27 4. The case manager shall be responsible for including such form with the case
+28 records of the child.
+29 5. Family support team meetings shall include a review of any relevant safety
+30 plans and safety assessments and determinations. The division shall document any
+31 recommended safety plan modification.
+211.011. 1. The purpose of this chapter is to facilitate the care, protection, safety,and
+2 discipline of children who come within the jurisdiction of the juvenile court. This chapter
+3 shall be liberally construed, therefore, to the end:
+4 (1) That each child coming within the jurisdiction of the juvenile court shall receive
+5 such care, guidance, and control as will conduce to the child's safety, welfare, and the best
+6 interests of the state[,]; and
+7 (2) That when such child is removed from the control of [his] the child's parents the
+8 court shall secure for [him] thecare as nearly as possible equivalent to that which should have
+9 been given [him] the child by them.
+10
+11 The child welfare policy of this state is what is in the best interests of the child.
+12 2. In furtherance of the provisions of this section, the court shall apply the safety
+13 framework required by section 210.131 to review and assess child safety throughout the
+14 court's jurisdiction over the child.
+211.021. As used in this chapter, unless the context clearly requires otherwise, the
+2 following terms shall mean:
+3 (1) "Adult", a person eighteen years of age or older;
+4 (2) "Caregiver", an adult, parent, or guardian in the household who provides
+5 care and supervision to a child, including any adult who functions as a parent;
+6 (3) "Child", any person under eighteen years of age;
+
+HB 697 14
+7 (4) "Child vulnerabilities", "child's vulnerabilities", or "vulnerabilities of a
+8 child", the child's relative dependence upon others for protection when considering the
+9 child's age, maturity, physical and mental development, health, and unique
+10 circumstances;
+11 (5) "Home", the place where the child's household cohabitates without regard to
+12 duration;
+13 (6) "Household", the social and economic unit consisting of one or more people
+14 who live together in the same home and all persons who have significant in-home
+15 contact with the child, including those who have a familial or intimate relationship with
+16 any person in the home;
+17 [(3)] (7) "Juvenile court", the juvenile division or divisions of the circuit court of the
+18 county, or judges while hearing juvenile cases assigned to them;
+19 [(4)] (8) "Juvenile detention facility", a place for the temporary care of a juvenile in
+20 judicial custody in a proceeding under subdivision (2) or (3) of subsection 1 of section
+21 211.031 and includes a place that is physically confining, but does not include a jail or other
+22 adult detention facility unless the juvenile is eighteen years of age or older or unless the
+23 juvenile detention facility is operated, administered, and staffed separately and independently
+24 of a jail or other adult detention facility and used exclusively for the lawful custody and
+25 treatment of juveniles. A juvenile detention facility may be located in the same building or
+26 grounds as a jail or other adult detention facility if there is spatial separation between the
+27 facilities which prevents haphazard or accidental contact between juvenile and adult
+28 detainees; there is separation between juvenile and adult program activities; and there are
+29 separate juvenile and adult staff other than specialized support staff who have infrequent
+30 contact with detainees. The facility may be owned or operated by public or private agencies;
+31 [(5)] (9) "Legal custody", the right to the care, custody and control of a child and the
+32 duty to provide food, clothing, shelter, ordinary medical care, education, treatment and
+33 discipline of a child. Legal custody may be taken from a parent only by court action and if
+34 the legal custody is taken from a parent without termination of parental rights, the parent's
+35 duty to provide support continues even though the person having legal custody may provide
+36 the necessities of daily living;
+37 [(6)] (10) "Parent", either a natural parent or a parent by adoption and if the child is
+38 illegitimate, "parent" means the mother;
+39 (11) "Protective capacity" or "protective capacities", the knowledge, willingness,
+40 and ability to protect the child, including characteristics demonstrably protective of the
+41 child, such as behavioral, cognitive, emotional, and psychological traits;
+
+HB 697 15
+42 (12) "Safe child", a determination regarding the child utilizing the safety
+43 framework that safety threats are absent or sufficient protective capacities can manage
+44 or mitigate safety threats to the child;
+45 (13) "Safety framework", the sequential decision-making process for the
+46 recognition and articulation of a safety threat to a child, assessments of a child's
+47 vulnerabilities and the protective capacities that can manage or mitigate identified
+48 safety threats, and the assessment and determination regarding the most appropriate
+49 services and interventions, such as the provision or use of community-based services and
+50 intensive in-home services, safety plans, family-centered services, temporary alternative
+51 placement agreements, court-ordered services, reasonable efforts, and permanency
+52 reviews;
+53 (14) "Safety network", the individuals willing and able to support a child and
+54 the child's caregivers in preventing, managing, or mitigating safety threats to the child
+55 and increasing protective capacity;
+56 (15) "Safety plan", a written agreement between the children's division and a
+57 child's caregiver to immediately manage or mitigate a safety threat and increase
+58 protective capacities through specified actions and services to prevent or eliminate the
+59 need for the child to be removed from the child's home or to return the child to the home
+60 after a removal has occurred. A safety plan is a time-limited agreement voluntarily
+61 entered into between the division and the child's caregiver, which may be joined by
+62 providers of services and other members of the safety network;
+63 (16) "Safety threat", a specific, articulable situation, behavior, motive, emotion,
+64 capacity, or lack thereof, in a child's home or household that poses a present or
+65 imminent danger to the child's health or well-being and that requires immediate action
+66 to prevent severe harm to the child or avoid further harm to the child. A safety threat
+67 is:
+68 (a) Present if the danger to the child is obvious or easily detectable, causes or
+69 should cause imminent concern, and requires immediate action or ongoing intervention
+70 to ensure the safety of the child; or
+71 (b) Imminent if the danger is likely to become active soon or there is a
+72 substantial probability of occurrence within the immediate or near future that could
+73 cause severe harm to the child. Imminent safety threats may be less apparent, more
+74 challenging to identify, and require collecting more information to determine whether a
+75 safety threat exists;
+76 (17) "Severe harm", in the context of analyzing whether a child is a safe child or
+77 an unsafe child utilizing the safety framework, includes, but is not limited to, significant
+78 pain, serious injury, disablement, grave or debilitating physical health or physical
+
+HB 697 16
+79 conditions, significant emotional or psychological trauma, terror, impairment, death,
+80 child sex trafficking or severe forms of trafficking, grooming, or sexual abuse, as defined
+81 in this chapter or title 13, code of state regulations, division 35, chapter 31;
+82 [(7)] (18) "Shelter care", the temporary care of juveniles in physically unrestricting
+83 facilities pending final court disposition. These facilities may include:
+84 (a) "Foster home", the private home of foster parents providing twenty-four-hour care
+85 to one to three children unrelated to the foster parents by blood, marriage or adoption;
+86 (b) "Group foster home", the private home of foster parents providing twenty-four-
+87 hour care to no more than six children unrelated to the foster parents by blood, marriage or
+88 adoption;
+89 (c) "Group home", a child care facility which approximates a family setting, provides
+90 access to community activities and resources, and provides care to no more than twelve
+91 children;
+92 (19) "Unsafe child", a determination utilizing the safety framework that a child
+93 is vulnerable to a present or imminent safety threat and no caregiver within the child's
+94 household or home is managing or stopping such present or imminent danger to the
+95 child.
+211.032. 1. [Except as otherwise provided in a circuit participating in a pilot project
+2 established by the Missouri supreme court,] When a child, alleged to be in need of care and
+3 treatment pursuant to subdivision (1) of subsection 1 of section 211.031, is taken into custody,
+4 the juvenile [or family court] officer shall notify the parties [of the right to have a] that a
+5 protective custody hearing will be held. [Such notification shall be in writing.]
+6 2. [Upon request from any party, the court shall hold a protective custody hearing.
+7 Such hearing shall be held within three days of the request for a hearing] The court shall
+8 hold a protective custody hearing within three days of the date the child was taken into
+9 protective custody, excluding Saturdays, Sundays and legal holidays. [For circuits
+10 participating in a pilot project established by the Missouri supreme court, the parties shall be
+11 notified at the status conference of their right to request a protective custody hearing.] The
+12 juvenile officer shall notify parties of the time and place of the protective custody
+13 hearing. Such notification shall be in writing.
+14 3. At a protective custody hearing, the court shall determine whether the child is
+15 a safe child or an unsafe child using the safety framework as defined in section 211.021,
+16 shall enter written findings identifying each safety threat to the child, and shall state
+17 why no in-home services or safety plan is sufficient to manage or mitigate each safety
+18 threat for that child. Protective custody hearings shall include consideration of any
+19 safety threats, the child's vulnerabilities, caregiver protective capacities, and whether
+20 any in-home services could ensure safety through less intrusive means. If multiple
+
+HB 697 17
+21 protective custody hearings are held simultaneously for siblings, the court shall consider
+22 the specific observable safety threats to each child and the inadequacy of available
+23 means to manage or mitigate the safety threats for each child as applied individually to
+24 each child.
+25 4. No later than February 1, 2005, the Missouri supreme court shall require a
+26 mandatory court proceeding to be held within three days, excluding Saturdays, Sundays, and
+27 legal holidays, in all cases under subdivision (1) of subsection 1 of section 211.031. The
+28 Missouri supreme court shall promulgate rules for the implementation of such mandatory
+29 court proceedings [and may consider recommendations from any pilot projects established by
+30 the Missouri supreme court regarding such proceedings. Nothing in this subsection shall
+31 prevent the Missouri supreme court from expanding pilot projects prior to the implementation
+32 of this subsection].
+33 [4.] 5. The court shall hold an adjudication hearing no later than sixty days after the
+34 child has been taken into custody. The court shall notify the parties in writing of the specific
+35 date, time, and place of such hearing. If at such hearing the court determines that sufficient
+36 cause exists for the child to remain in the custody of the state, the court shall conduct a
+37 dispositional hearing no later than ninety days after the child has been taken into custody and
+38 shall conduct review hearings regarding the reunification efforts made by the division every
+39 ninety to one hundred twenty days for the first year the child is in the custody of the division.
+40 After the first year, review hearings shall be held as necessary, but in no event less than once
+41 every six months for as long as the child is in the custody of the division.
+42 [5.] 6. At all hearings held pursuant to this section the court may receive testimony
+43 and other evidence relevant to the necessity of detaining the child out of the custody of the
+44 parents, guardian or custodian.
+45 [6.] 7. By January 1, 2005, the supreme court shall develop rules regarding the effect
+46 of untimely hearings.
+47 [7.] 8. If the placement of any child in the custody of the children's division will result
+48 in the child attending a school other than the school the child was attending when taken into
+49 custody:
+50 (1) The child's records from such school shall automatically be forwarded to the
+51 school that the child is transferring to upon notification within two business days by the
+52 division; or
+53 (2) Upon request of the foster family, the guardian ad litem, the child's counsel, or the
+54 volunteer advocate and whenever possible, the child shall be permitted to continue to attend
+55 the same school that the child was enrolled in and attending at the time the child was taken
+56 into custody by the division. The division, in consultation with the department of elementary
+
+HB 697 18
+57 and secondary education, shall establish the necessary procedures to implement the
+58 provisions of this subsection.
+211.037. 1. For purposes of proceedings and investigations conducted pursuant to
+2 this chapter, children shall be promptly [returned to] placed in the care [and custody] of a
+3 nonoffending parent [entitled to physical custody of the child] if the child will be safe or can
+4 be made safe in the care of the nonoffending parent and:
+5 (1) [The parents have continuously maintained joint domicile for a period of at least
+6 six months prior to the alleged incident or the parents are maintaining separate households]
+7 Placement with the nonoffending parent is in the best interests of the child; [and]
+8 (2) [A preponderance of the evidence indicates that only one of the parents is the
+9 subject of an investigation of abuse or neglect; and
+10 (3)] The nonoffending parent does not have [a history of criminal behavior, drug or
+11 alcohol abuse, child abuse or child neglect, domestic violence, or stalking within the past five
+12 years] any of the following within the five years preceding the adjudication hearing:
+13 (a) A misdemeanor or felony finding of guilt or guilty plea relating to drug use,
+14 domestic violence, child abuse or neglect, or stalking;
+15 (b) Had a full order of protection entered against him or her;
+16 (c) Had a preponderance of evidence finding made against him or her by the
+17 children's division or an equivalent out-of-state agency; or
+18 (d) Was found by a court, by at least a preponderance of the evidence, to have
+19 perpetrated child abuse or neglect; [and
+20 (4)] (3) If the parents are maintaining joint domicile [and], either:
+21 (a) The offending parent is removed from the home voluntarily or involuntarily[,] if
+22 necessary to keep the child safe; or
+23 (b) The nonoffending parent and child relocate from the home, if necessary to
+24 keep the child safe;
+25 (4) The parents live separately and the child is removed from the home of the
+26 offending parent; and
+27 (5) [A] Thenonoffending parent requests custody of the child and agrees to cooperate
+28 with any orders of the court:
+29 (a) Establishing the permanency plan for the child;
+30 (b) Requiring cooperation with the division and other agencies;
+31 (c) Limiting contact with the offending parent; or
+32 (d) Establishing visitation with the offending parent [and the nonoffending parent
+33 complies with such orders].
+34
+
+HB 697 19
+35 When the parents maintain joint domicile or comply with court-ordered visitation, there shall
+36 be a rebuttable presumption that the nonoffending parent has not committed any violation of
+37 section 568.030, 568.032, 568.045, 568.050, or 568.060, or has not engaged in any conduct
+38 that would constitute child abuse or neglect under chapter 210. In order to rebut the
+39 presumption there must be a finding of actual harm or endangerment to the child if the child is
+40 placed in the custody of the nonoffending parent.
+41 2. Nothing in this section shall prevent the division or the court from exercising its
+42 discretion to return a child or children to the custody of any individual.
+43 3. When placing a child in the care of a nonoffending parent under this section,
+44 the court may retain jurisdiction and enter such orders as the court deems necessary,
+45 including:
+46 (1) Placing the child in the legal custody of the children's division for placement
+47 with the nonoffending parent; or
+48 (2) Placing the child in the legal and physical custody of the nonoffending parent
+49 under the supervision of the division.
+50 4. If the child is removed from the home and the court determines placement
+51 with the nonoffending parent is not in the best interests of the child, the court and
+52 children's division shall give preference and first consideration to relatives for
+53 placement of the child in adherence to section 210.565.
+211.091. 1. The petition shall be entitled "In the interest of _______, a child under
+2 eighteen years of age".
+3 2. The petition shall set forth plainly:
+4 (1) The facts which bring the child within the jurisdiction of the court;
+5 (2) The full name, birth date, and residence of the child;
+6 (3) The names and residence of his or her parents, if living;
+7 (4) The name and residence of his or her legal guardian if there be one, of the person
+8 having custody of the child or of the nearest known relative if no parent or guardian can be
+9 found; [and]
+10 (5) If seeking to remove or continue the removal of the child from a caregiver
+11 under subdivision (1) of subsection 1 of section 211.031, any identified safety threats to
+12 the child; and
+13 (6) Any other pertinent data or information.
+14 3. If any facts required in subsection 2 of this section are not known by the petitioner,
+15 the petition shall so state.
+16 4. Prior to the voluntary dismissal of a petition filed under this section, the juvenile
+17 officer shall assess the impact of such dismissal on the best interests of the child[,] and shall
+18 take all actions practicable to minimize any negative impact.
+
+HB 697 20
+211.093. 1. Any order or judgment entered by the court under authority of this
+2 chapter or chapter 210 shall, so long as the juvenile court exercises continuing jurisdiction,
+3 take precedence over any order or judgment concerning the status or custody of a child under
+4 twenty-one years of age entered by a court under authority of chapter 452, 453, 454 or 455, or
+5 orders of guardianship under chapter 475, but only to the extent inconsistent therewith.
+6 2. In addition to all other powers conveyed upon the court by this chapter and chapter
+7 210, any court exercising jurisdiction over a child under subdivision (1) of subsection 1 of
+8 section 211.031 shall have authority to enter an order regarding custody of the child under
+9 chapter 452, enter a child support order, and establish rights of visitation for the parents of the
+10 child. In every case in which the juvenile or family court exercises authority over a child
+11 under subdivision (1) or (2) of subsection 1 of section 211.031, the court shall have
+12 concurrent authority and jurisdiction with the circuit court to enter a final order and judgment
+13 establishing the paternity of the child's biological father under the uniform parentage act
+14 under sections 210.817 to 210.852.
+15 3. Any custody, support, or visitation order entered by the court under subsection 2 of
+16 this section shall remain in full force and effect after the termination of juvenile court
+17 proceedings unless the court's order specifically states otherwise. Any custody, child support,
+18 or visitation order shall take precedence over and shall automatically stay any prior orders
+19 concerning custody, child support, guardianship, or visitation. Such orders shall remain in
+20 full force and effect until a subsequent order with respect to custody, child support,
+21 guardianship, or visitation of the child is entered by a court under the authority of this chapter
+22 or chapter 210, 452, 453, 454, or 455, or orders of guardianship under chapter 475. Any final
+23 judgment and order establishing paternity under this section shall be a final and binding
+24 judgment of the circuit court as in other civil judgments entered under the uniform parentage
+25 act under sections 210.817 to 210.852, and the court may enter the final paternity judgment
+26 and order under a different, nonjuvenile case number.
+27 4. If the juvenile court terminates jurisdiction without entering a continuing custody,
+28 support, or visitation order under subsections 2 and 3 of this section, legal and physical
+29 custody of the child shall be returned to the custodian, parent, or legal guardian who exercised
+30 custody prior to the juvenile court assuming jurisdiction under subdivision (1) of subsection 1
+31 of section 211.031, and any custody or visitation orders in effect at the time the juvenile court
+32 assumed jurisdiction shall be restored.
+33 5. The juvenile court shall not have the authority to hear modification motions or
+34 other actions to rehear any orders entered under this section after the juvenile court terminates
+35 jurisdiction on the underlying case. Any future actions shall be conducted under sections
+36 210.817 to 210.852, this chapter, or chapter 452, 453, 454, 455, or 475, as appropriate.
+
+HB 697 21
+37 6. Any child support order entered under this section shall be established and
+38 enforced pursuant to the procedures set forth by chapter 454. On entry of a child support
+39 order, the circuit clerk shall send a certified copy to the family support division for
+40 enforcement in the manner provided by law.
+41 7. Courts exercising jurisdiction over the child under any proceeding under this
+42 chapter or chapter 210 shall ensure each court with pending matters regarding the same
+43 child under chapter 452, 453, 454, or 455 or a guardianship proceeding under chapter
+44 475 is advised of the proceeding under chapter 210 or 211.
+45 8. In all cases filed under subdivisions (1) and (2) of subsection 1 of section 211.031,
+46 the children's division shall make all reasonable efforts, as defined by section 211.183, to
+47 establish paternity within sixty days of the juvenile court obtaining jurisdiction over the child.
+211.171. 1. (1) The procedure to be followed at the hearing shall be determined by
+2 the juvenile court judge and may be as formal or informal as he or she considers desirable,
+3 consistent with constitutional and statutory requirements. The judge may take testimony and
+4 shall inquire into the habits, surroundings, conditions and tendencies of the child and the
+5 family to enable the court to render such order or judgment as will best promote the welfare
+6 of the child and carry out the objectives of this chapter.
+7 (2) If the child has been removed from the home or the petition seeks removal of
+8 the child from a parent, guardian, or custodian, the court shall inquire into the reason
+9 for removal and accompanying circumstances, the circumstances or special needs of the
+10 child, the vulnerabilities of the child, the protective capacities of the caregivers, any
+11 safety threats to the child, what circumstances shall change to permit the child to safely
+12 return to the home, and whether any relatives or other suitable persons are willing and
+13 able to care for the child, including whether a relative or other suitable person:
+14 (a) Has expressed an interest in becoming a caregiver for the child;
+15 (b) Is able to meet any special needs of the child;
+16 (c) Is willing to facilitate visitation between the child and the child's sibling or
+17 parent if such visitation is ordered by the court; and
+18 (d) Supports reunification of the parent and child once reunification can safely
+19 occur.
+20 2. The hearing may, in the discretion of the court, proceed in the absence of the child
+21 and may be adjourned from time to time.
+22 3. The current foster parent of a child, or any preadoptive parent or relative currently
+23 providing care for the child, shall be provided with notice of, and an opportunity to be heard
+24 in, any hearing to be held with respect to a child in his or her care, and a foster parent shall
+25 have standing to participate in all court hearings pertaining to a child in their care. If a foster
+26 parent alleges the court failed to allow the foster parent to be heard orally or by submission of
+
+HB 697 22
+27 correspondence at any hearing regarding a child in their care, the foster parent may seek
+28 remedial writ relief pursuant to Missouri supreme court rules 84, 94, and 97. No docket fee
+29 shall be required to be paid by the foster parent. The children's division shall not remove a
+30 child from placement with a foster parent based solely upon the foster parent's filing of a
+31 petition for a remedial writ or while a writ is pending, unless removal is necessary to ensure
+32 the health and safety of the child.
+33 4. The court shall ensure a child's foster parent has received full access to the child's
+34 medical, psychological, and psychiatric records, including prior records, from the children's
+35 division and its contractors under section 210.566, by inquiring at the first hearing at which
+36 the foster parent is present.
+37 5. All cases of children shall be heard separately from the trial of cases against adults.
+38 6. Stenographic notes or an authorized recording of the hearing shall be required if
+39 the court so orders or, if requested by any party interested in the proceeding.
+40 7. The general public shall be excluded and only such persons admitted as have a
+41 direct interest in the case or in the work of the court except in cases where the child is accused
+42 of conduct which, if committed by an adult, would be considered a class A or B felony; or for
+43 conduct which would be considered a class C felony, if the child has previously been formally
+44 adjudicated for the commission of two or more unrelated acts which would have been class A,
+45 B or C felonies, if committed by an adult.
+46 8. The practice and procedure customary in proceedings in equity shall govern all
+47 proceedings in the juvenile court; except that, the court shall not grant a continuance in such
+48 proceedings absent compelling extenuating circumstances, and in such cases, the court shall
+49 make written findings on the record detailing the specific reasons for granting a continuance.
+50 9. The court shall allow the victim of any offense to submit a written statement to the
+51 court. The court shall allow the victim to appear before the court personally or by counsel for
+52 the purpose of making a statement, unless the court finds that the presence of the victim
+53 would not serve justice. The statement shall relate solely to the facts of the case and any
+54 personal injuries or financial loss incurred by the victim. A member of the immediate family
+55 of the victim may appear personally or by counsel to make a statement if the victim has died
+56 or is otherwise unable to appear as a result of the offense committed by the child.
+211.183. 1. In juvenile court proceedings regarding the removal of a child from his or
+2 her home, the court's order shall include a determination of whether the children's division has
+3 made reasonable efforts to prevent or eliminate the need for removal of the child and, after
+4 removal, to make it possible for the child to return home. If the first contact with the family
+5 occurred during an emergency in which the child could not safely remain at home even with
+6 reasonable in-home services, the division shall be deemed to have made reasonable efforts to
+7 prevent or eliminate the need for removal.
+
+HB 697 23
+8 2. "Reasonable efforts" means the exercise of reasonable diligence and care by the
+9 division to utilize all available services related to meeting the needs of the juvenile and the
+10 family. In determining reasonable efforts to be made and in making such reasonable efforts,
+11 the child's present and ongoing health and safety shall be the paramount consideration.
+12 3. In support of its determination of whether reasonable efforts have been made, the
+13 court shall enter findings, including a brief description of what preventive or reunification
+14 efforts were made and why further efforts could or could not have prevented or shortened the
+15 separation of the family. The division shall have the burden of demonstrating reasonable
+16 efforts.
+17 4. The juvenile court may authorize the removal of the child even if the preventive
+18 and reunification efforts of the division have not been reasonable, but further efforts could not
+19 permit the child to remain at home.
+20 5. Before a child may be removed from the parent, guardian, or custodian of the child
+21 by order of a juvenile court, excluding commitments to the division of youth services, the
+22 court shall in its orders:
+23 (1) State whether removal of the child is necessary to protect the child and the reasons
+24 therefor;
+25 (2) Describe the services available to the family before removal of the child,
+26 including in-home services;
+27 (3) Describe the efforts made to provide those services relevant to the needs of the
+28 family before the removal of the child;
+29 (4) State why efforts made to provide family services described did not prevent
+30 removal of the child; [and]
+31 (5) State whether efforts made to prevent removal of the child were reasonable, based
+32 upon the needs of the family and child, including efforts to place the child with a relative;
+33 (6) Describe any safety threats to the child, the protective capacities of caregivers
+34 and potential caregivers, the child's vulnerabilities, and whether less intrusive means
+35 are available to ensure child safety and permanency; and
+36 (7) Determine whether restraining orders or orders expelling an allegedly
+37 abusive household member from the home of a caregiver would allow the child to safely
+38 remain in the home.
+39 6. If continuation of reasonable efforts, as described in this section, is determined by
+40 the division to be inconsistent with establishing a permanent placement for the child, the
+41 division shall take such steps as are deemed necessary by the division, including seeking
+42 modification of any court order to modify the permanency plan for the child.
+
+HB 697 24
+43 7. The division shall not be required to make reasonable efforts, as defined in this
+44 section, but has the discretion to make reasonable efforts if a court of competent jurisdiction
+45 has determined that:
+46 (1) The parent has subjected the child to a severe act or recurrent acts of physical,
+47 emotional or sexual abuse toward the child, including an act of incest; or
+48 (2) The parent has:
+49 (a) Committed murder of another child of the parent;
+50 (b) Committed voluntary manslaughter of another child of the parent;
+51 (c) Aided or abetted, attempted, conspired or solicited to commit such a murder or
+52 voluntary manslaughter; or
+53 (d) Committed a felony assault that resulted in serious bodily injury to the child or to
+54 another child of the parent; or
+55 (3) The parent's parental rights to a sibling have been involuntarily terminated.
+56 8. If the court determines that reasonable efforts, as described in this section, are not
+57 required to be made by the division, the court shall hold a permanency hearing within thirty
+58 days after the court has made such determination. The division shall complete whatever steps
+59 are necessary to finalize the permanent placement of the child.
+60 9. The division may concurrently engage in reasonable efforts, as described in this
+61 section, while engaging in such other measures as are deemed appropriate by the division to
+62 establish a permanent placement for the child.
+�

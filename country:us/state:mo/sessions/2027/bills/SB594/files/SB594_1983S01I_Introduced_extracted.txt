@@ -1,0 +1,268 @@
+Title: 
+Official Title: 
+Source: versions - 1983S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 594
+104TH GENERAL ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+1983S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 58.030, 58.040, 58.095, 58.097, 58.200, and 58.208, RSMo, and to enact in
+lieu thereof six new sections relating to county coroners.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+Section A. Sections 58.030, 58.040, 58.095, 58.097,
+2 58.200, and 58.208, RSMo, are repealed and six new sections
+3 enacted in lieu thereof, to be known as sections 58.030, 58.040,
+4 58.095, 58.097, 58.200, and 58.208, to read as follows:
+58.030. 1. No person shall be elected or appointed to
+2 the office of coroner unless such person:
+3 (1) Is a citizen of the United States;
+4 (2) Is over twenty-one years of age;
+5 (3) Has resided within the state for the whole year
+6 immediately preceding such person's election or appointment;
+7 and
+8 (4) Has resided within the county for the six months
+9 immediately preceding such person's election or appointment.
+10 2. No person shall [file a declaration of candidacy
+11 for the office of coroner unless, at the time such person
+12 files such declaration of candidacy,] assume the office of
+13 coroner until such person provides evidence of completion of
+14 a certification to do death investigations from:
+15 (1) An independent, nationally recognized and
+16 accredited credentialing organization;
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 594 2
+17 (2) An entity that provides the training as described
+18 in this chapter; or
+19 (3) Attendance at an annual training as described in
+20 this chapter.
+58.040. When any vacancy shall occur in the office of
+2 coroner by death, resignation, removal, refusal to act, or
+3 in any other manner, it shall be the duty of the governor to
+4 fill such vacancy by appointing [some eligible person] to
+5 such office a person qualified pursuant to section 58.030.
+6 The person so appointed shall take the oath, give bond and
+7 otherwise qualify for the office as required of coroners
+8 regularly elected, and shall discharge the duties of such
+9 office for the remainder of the term for which he is
+10 appointed.
+58.095. 1. The county coroner in any county not
+2 having a charter form of government shall receive an annual
+3 salary computed on a basis as set forth in the following
+4 schedule, as well as any adjustment authorized under
+5 subsection 4 of section 50.327. The provisions of this
+6 section shall not permit or require a reduction in the
+7 amount of compensation being paid for the office of coroner
+8 on January 1, 2025:
+9 Assessed Valuation Salary
+10 $18,000,000 to 40,999,999 $8,000
+11 41,000,000 to 53,999,999 8,500
+12 54,000,000 to 65,999,999 9,000
+13 66,000,000 to 85,999,999 9,500
+14 86,000,000 to 99,999,999 10,000
+15 100,000,000 to 130,999,999 11,000
+
+SB 594 3
+16 131,000,000 to 159,999,999 12,000
+17 160,000,000 to 189,999,999 13,000
+18 190,000,000 to 249,999,999 14,000
+19 250,000,000 to 299,999,999 15,000
+20 300,000,000 or more 16,000
+21 2. (1) Unless exempted by the Missouri Coroners and
+22 Medical Examiners Association for good cause, one thousand
+23 dollars of the salary authorized in this section shall be
+24 payable to the coroner[, deputy coroner, and assistants]
+25 only if the coroner[, deputy coroner, or assistant] has
+26 completed at least twenty hours of classroom instruction
+27 each calendar year as presented by a state-recognized and -
+28 accredited or nationally recognized and accredited
+29 credentialing organization that [certifies] provides
+30 training to individuals to conduct death investigations.
+31 Certified training completion shall be submitted to [a
+32 professional association of the county coroners of Missouri]
+33 the Missouri Coroners and Medical Examiners Association
+34 which, upon validating the certified training, shall submit
+35 the individual's name to the county treasurer and department
+36 of health and senior services indicating the individual is
+37 compliant with the training requirements.
+38 (2) Expenses incurred for attending the training
+39 session shall be reimbursed to the county coroner in the
+40 same manner as other expenses as may be appropriated for
+41 that purpose to the extent that such expenses are not fully
+42 reimbursed under paragraph (c) of subdivision (2) of
+43 subsection 1 of section 58.208.
+44 3. The county coroner in any county not having a
+45 charter form of government shall not, except upon two-thirds
+
+SB 594 4
+46 vote of all the members of the salary commission, receive an
+47 annual compensation in an amount less than the total
+48 compensation being received for the office of county coroner
+49 in the particular county for services rendered or performed
+50 on the date the salary commission votes.
+51 4. For the term beginning in 1997, the compensation of
+52 the coroner, in counties in which the salary commission has
+53 not voted to pay one hundred percent of the maximum
+54 allowable salary, shall be a percentage of the maximum
+55 allowable salary established by this section. The
+56 percentage applied shall be the same percentage of the
+57 maximum allowable salary received or allowed, whichever is
+58 greater, to the presiding commissioner or sheriff, whichever
+59 is greater, of that county for the year beginning January 1,
+60 1997. In those counties in which the salary commission has
+61 voted to pay one hundred percent of the maximum allowable
+62 salary, the compensation of the coroner shall be based on
+63 the maximum allowable salary in effect at each time a
+64 coroner's term of office commences following the vote to pay
+65 one hundred percent of the maximum allowable compensation.
+66 Subsequent compensation shall be determined as provided in
+67 section 50.333.
+58.097. 1. To fulfill the requirements established in
+2 section 58.095, each elected or appointed coroner, deputy
+3 coroner, and assistant to the coroner shall complete at
+4 least twenty hours of classroom instruction and training
+5 each calendar year unless exempted by the Missouri Coroners
+6 and Medical Examiners Association for good cause.
+7 2. (1) The classroom instruction and training
+8 required under this section shall relate to:
+9 (a) Operation of the coroner's office;
+10 (b) Legal responsibilities of the coroner's office; and
+
+SB 594 5
+11 (c) Technical skills and knowledge required of the
+12 coroner's office.
+13 (2) Acceptable training shall relate to administrative
+14 standards and ethics of the profession, pathology,
+15 toxicology, histology, and other associated medicolegal
+16 sciences. Such training shall include, but not be limited
+17 to, instruction in best practices or standards, as
+18 certified, recognized, or otherwise endorsed by nationally
+19 or internationally recognized organizations such as the
+20 American Academy of Forensic Sciences, International
+21 Association of Coroners and Medical Examiners, and the
+22 National Institute of Justice.
+23 3. Particular instructional emphases relating to
+24 coroner training standards shall include and be provided, at
+25 a minimum, on properly conducting, establishing,
+26 facilitating, overseeing, performing, and using the
+27 following:
+28 (1) Autopsies;
+29 (2) Body or remains handling and transport;
+30 (3) Chain of custody and confidentiality;
+31 (4) Ethical conduct;
+32 (5) Etiology and medical certification;
+33 (6) Evidence, inventory, property, and samples;
+34 (7) Illicit drug handling;
+35 (8) Infant and child fatalities;
+36 (9) Laboratory services;
+37 (10) Mass fatalities;
+38 (11) Notification procedures;
+39 (12) Organ and tissue donation;
+40 (13) Occupational deaths;
+41 (14) Personal protective equipment;
+
+SB 594 6
+42 (15) Release of documents, photographs, and other
+43 information;
+44 (16) Reporting of probable contagious diseases;
+45 (17) Scene investigation, documentation, and safety;
+46 (18) Sample or specimen collection; and
+47 (19) Statutory and regulatory requirements.
+58.200. When the office of sheriff shall be vacant, by
+2 death or otherwise, the coroner of the county is authorized
+3 to perform all the duties that are by law required to be
+4 performed by the sheriff, until another sheriff for such
+5 county shall be appointed and qualified and such coroner
+6 shall have notice thereof. In such case, said coroner may
+7 appoint one or more deputies, with the approbation of the
+8 judge of the circuit court, and every such appointment, with
+9 the oath of office endorsed thereon, shall be filed in the
+10 office of the clerk of the circuit court of the county. If
+11 the coroner becomes the acting sheriff and the sheriff is no
+12 longer receiving the sheriff's salary, the coroner [may]
+13 shall be paid, in addition to the coroner's salary, the
+14 difference between the salaries of sheriff and coroner so
+15 that the coroner receives the equivalent of the sheriff's
+16 salary while serving as acting sheriff.
+58.208. 1. (1) One dollar of the fee collected for
+2 any death certificate issued under section 193.265 shall be
+3 deposited into the Missouri coroners' fund established under
+4 subsection 2 of this section.
+5 (2) Moneys in such fund shall be used by [a
+6 professional association of the county coroners of Missouri]
+7 the Missouri Coroners and Medical Examiners Association:
+8 (a) For in-state training, equipment, and necessary
+9 supplies;
+
+SB 594 7
+10 (b) To provide aid to training programs approved by
+11 such professional association;
+12 (c) To reimburse coroners' offices for the expenses
+13 incurred for training session attendance as provided in
+14 subdivision (2) of subsection 2 of section 58.095; and
+15 (d) From moneys remaining after moneys are expended
+16 for purposes listed in paragraphs (a), (b), and (c) of this
+17 subdivision, to provide moneys to county coroners as
+18 described in subsection 4 of this section for:
+19 a. Investigative tools and equipment;
+20 b. The construction, maintenance, or repair of office
+21 space or forensic laboratory space; and
+22 c. The discharge of death investigation
+23 responsibilities.
+24 (3) At least one hundred fifty thousand dollars of the
+25 moneys in such fund shall be designated annually for
+26 reimbursements under paragraphs (a), (b), and (c) of
+27 subdivision (2) of this subsection.
+28 2. (1) There is hereby created in the state treasury
+29 the "Missouri Coroners' Fund", which shall consist of moneys
+30 collected under subsection 1 of this section. The state
+31 treasurer shall be custodian of the fund. In accordance
+32 with sections 30.170 and 30.180, the state treasurer may
+33 approve disbursements. The fund shall be a dedicated fund
+34 and, upon appropriation, moneys in the fund shall be used
+35 solely for the administration of subsection 1 of this
+36 section.
+37 (2) Notwithstanding the provisions of section 33.080
+38 to the contrary, no moneys remaining in the fund shall
+39 revert to the credit of the general revenue fund.
+40 (3) The state treasurer shall invest moneys in the
+41 fund in the same manner as other funds are invested. Any
+
+SB 594 8
+42 interest and moneys earned on such investments shall be
+43 credited to the fund.
+44 3. Local registrars may, during states of emergency or
+45 disaster, request reimbursement from the fund for copies of
+46 death certificates issued to individuals who are unable to
+47 afford the associated fees.
+48 4. (1) [A professional association of the county
+49 coroners of Missouri] The Missouri Coroners and Medical
+50 Examiners Association may establish a grant program to
+51 provide a procedure for the coroner's office in each county
+52 of the second, third, or fourth classification to apply for
+53 an award of moneys for the purposes listed under paragraph
+54 (d) of subdivision (2) of subsection 1 of this section.
+55 (2) For the purposes of moneys listed in paragraphs
+56 (a), (b), and (d) of subdivision (2) of subsection 1 of this
+57 section, no coroner's office in a county of the second,
+58 third, or fourth classification shall receive more than five
+59 thousand dollars annually under this subsection.
+60 (3) Such grant program shall establish procedures for:
+61 (a) Submitting applications for proposed projects;
+62 (b) Reviewing, accepting, and denying such
+63 applications;
+64 (c) Determining the award of grant moneys;
+65 (d) Providing notification to applicants; and
+66 (e) Adopting other necessary and proper procedures to
+67 assist the professional association in accomplishing the
+68 award of grant moneys under this subsection.
+

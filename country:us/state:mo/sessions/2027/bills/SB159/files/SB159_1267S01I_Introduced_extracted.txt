@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - 1267S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 159
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1267S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 563.046, RSMo, and to enact in lieu thereof one new section relating to the use
+of physical force by law enforcement.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 563.046, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 563.046,
+3 to read as follows:
+1 563.046. 1. A law enforcement officer need not
+2 retreat or desist from efforts to effect the arrest, or from
+3 efforts to prevent the escape from custody, of a person he
+4 or she reasonably believes to have committed an offense
+5 because of resistance or threatened resistance of the
+6 arrestee. In addition to the use of physical force
+7 authorized under other sections of this chapter, a law
+8 enforcement officer is, subject to the provisions of
+9 subsections 2 and 3, justified in the use of [such] physical
+10 force [as he or she reasonably believes is immediately
+11 necessary] to effect the arrest or to prevent the escape
+12 from custody.
+13 2. The use of any physical force in making an arrest
+14 is not justified under this section unless the arrest is
+15 lawful or the law enforcement officer reasonably believes
+16 the arrest is lawful, and the amount of physical force used
+17 was objectively reasonable in light of the totality of the
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 159 2
+18 particular facts and circumstances confronting the officer
+19 on the scene, without regard to the officer's underlying
+20 intent or motivation.
+21 3. In effecting an arrest or in preventing an escape
+22 from custody, a law enforcement officer is justified in
+23 using deadly force only:
+24 (1) When deadly force is authorized under other
+25 sections of this chapter; or
+26 (2) When deadly force is objectively reasonable in
+27 light of the totality of the particular facts and
+28 circumstances confronting the officer on the scene, without
+29 regard to the officer's underlying intent or motivation; or
+30 (3) When the officer reasonably believes that such use
+31 of deadly force is [immediately] necessary to effect the
+32 arrest or prevent an escape from custody and also reasonably
+33 believes that the person to be arrested:
+34 (a) Has committed or attempted to commit a felony
+35 offense involving the infliction or threatened infliction of
+36 serious physical injury; or
+37 (b) Is attempting to escape by use of a deadly weapon
+38 or dangerous instrument; or
+39 (c) May otherwise endanger life or inflict serious
+40 physical injury to the officer or others unless arrested
+41 without delay.
+42 4. The defendant shall have the burden of injecting
+43 the issue of justification under this section.
+✓

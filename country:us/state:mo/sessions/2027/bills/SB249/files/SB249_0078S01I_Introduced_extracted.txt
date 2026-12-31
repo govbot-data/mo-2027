@@ -1,0 +1,30 @@
+Title: 
+Official Title: 
+Source: versions - 0078S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 249
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+0078S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 477.050, RSMo, and to enact in lieu thereof one new section relating to the court
+of appeals.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 477.050, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 477.050,
+3 to read as follows:
+1 477.050. The jurisdiction of the eastern district of
+2 the court of appeals shall be coextensive with the counties
+3 of Monroe, Shelby, Knox, Scotland, Clark, Lewis, Marion,
+4 Ralls, Pike, Lincoln, Montgomery, Warren, St. Charles, St.
+5 Louis, Jefferson, Ste. Genevieve, Perry, Cape Girardeau,
+6 Madison, St. Francois, Washington, Franklin, Audrain,
+7 Gasconade, Osage, Cole, and the city of St. Louis.
+✓

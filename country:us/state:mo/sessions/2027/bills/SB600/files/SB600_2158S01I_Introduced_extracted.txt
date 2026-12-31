@@ -1,0 +1,202 @@
+Title: 
+Official Title: 
+Source: versions - 2158S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 600
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOSLEY.
+2158S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 144, RSMo, by adding thereto one new section relating to a sales tax holiday
+for certain purchasers.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 144, RSMo, is amended by adding thereto
+2 one new section, to be known as section 144.435, to read as
+3 follows:
+1 144.435. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Clothing", any article of wearing apparel
+4 intended to be worn on or about the human body. Items
+5 normally sold in pairs shall not be separated to qualify for
+6 the exemption. The term shall not include watches,
+7 watchbands, jewelry, handbags, handkerchiefs, umbrellas,
+8 scarves, ties, headbands, or belt buckles;
+9 (2) "Eligible purchaser", a senior or a veteran;
+10 (3) "Household supplies", the following consumable
+11 items intended for use in cleaning or maintaining a
+12 residence or its contents:
+13 (a) Laundry detergent, fabric softener, dryer sheets,
+14 laundry stain removers, and bleach;
+15 (b) Dishwashing soap and detergent, including
+16 automatic dishwasher detergent and rinse aids;
+
+SB 600 2
+17 (c) Toilet paper, facial tissue, paper towels, and
+18 paper napkins;
+19 (d) Household cleaning products, including all-purpose
+20 cleaners, disinfectants, glass cleaners, bathroom and toilet
+21 cleaners, floor cleaners, and cleaning or disinfecting wipes;
+22 (e) Trash bags; and
+23 (f) Sponges, scouring pads, and scrub brushes.
+24 The term shall not include appliances, machines, or other
+25 durable equipment, including vacuum cleaners, carpet
+26 cleaners, mops, and brooms; pesticides; herbicides; air
+27 fresheners; or candles;
+28 (4) "Personal care products", the following items
+29 intended for use on or about the human body for personal
+30 hygiene:
+31 (a) Bar soap, liquid soap, hand soap, and body wash;
+32 (b) Shampoo and hair conditioner;
+33 (c) Toothpaste, mouthwash, dental floss, and
+34 nonelectric toothbrushes;
+35 (d) Deodorants and antiperspirants; and
+36 (e) Shaving cream, shaving gel, and nonelectric razors
+37 and razor blades.
+38 The term shall include such items regardless of whether the
+39 item is an over-the-counter drug. The term shall not
+40 include cosmetics, perfume or cologne, hair styling or
+41 coloring products, any electric or battery-powered device,
+42 or any item exempt under section 144.029;
+43 (5) "Senior", an individual who is sixty-five years of
+44 age or older;
+45 (6) "Veteran", an individual who has been separated
+46 under honorable conditions from active service in:
+
+SB 600 3
+47 (a) Any branch of the Armed Forces of the United
+48 States;
+49 (b) Any reserve component of the Armed Forces of the
+50 United States;
+51 (c) The National Guard of this state as defined in 32
+52 U.S.C. Section 101, as amended; or
+53 (d) Any defense force of this state as described in 32
+54 U.S.C. Section 109, as amended.
+55 2. In each year beginning on or after January 1, 2028,
+56 there is hereby specifically exempted from state and local
+57 sales and use taxes all retail sales of any article of
+58 clothing having a taxable value of one hundred dollars or
+59 less, all retail sales of any item of household supplies
+60 having a taxable value of fifty dollars or less, and all
+61 retail sales of any item of personal care products having a
+62 taxable value of fifty dollars or less, made to an eligible
+63 purchaser during a three-day period beginning at 12:01 a.m.
+64 on the first Friday in May and ending at midnight on the
+65 Sunday following. If an eligible purchaser and seller are
+66 located in two different time zones, the time zone of the
+67 purchaser's location shall determine the authorized
+68 exemption period.
+69 3. (1) To claim the exemption provided under
+70 subsection 2 of this section, a purchaser shall present to
+71 the seller, at the time of sale:
+72 (a) For a senior, any valid government-issued photo
+73 identification showing the purchaser's date of birth; or
+74 (b) For a veteran, any of the following:
+75 a. A driver's license or nondriver's license issued by
+76 this state or any other state that bears a designation
+77 indicating the holder is a veteran;
+
+SB 600 4
+78 b. A Veteran Identification Card or Veteran Health
+79 Identification Card issued by the United States Department
+80 of Veterans Affairs;
+81 c. A Uniformed Services identification card issued by
+82 the United States Department of Defense to a retired member
+83 of the Armed Forces; or
+84 d. A certificate of release or discharge from active
+85 duty (DD Form 214), a report of separation (NGB Form 22), or
+86 any equivalent document showing that the purchaser was
+87 separated under honorable conditions.
+88 (2) A seller shall verify a purchaser's eligibility
+89 only by visual inspection of the identification presented
+90 under subdivision (1) of this subsection. A seller shall
+91 not photocopy, scan, photograph, electronically record, or
+92 otherwise retain such identification, and shall not record
+93 any information obtained from such identification for
+94 purposes of this section, including the purchaser's date of
+95 birth, identification number, or veteran status. Nothing in
+96 this subdivision shall prohibit a seller from keeping
+97 ordinary records of the sale showing the date, the items
+98 sold, the sales price, and that the sale was exempt under
+99 this section.
+100 (3) Notwithstanding any other provision of law to the
+101 contrary, a seller shall not be required to obtain or retain
+102 an exemption certificate or any other documentation of a
+103 purchaser's eligibility for a sale exempt under this
+104 section. A seller that accepts identification in good faith
+105 under this subsection shall not be liable for any tax,
+106 interest, or penalty if the purchaser is later determined to
+107 have been ineligible for the exemption.
+108 (4) For a sale in which the purchaser is not
+109 physically present at the time of sale, the purchaser shall
+
+SB 600 5
+110 certify, in a manner provided by the seller at the time of
+111 sale, that the purchaser is a senior or a veteran, and
+112 subdivisions (2) and (3) of this subsection shall apply to
+113 such certification.
+114 (5) Any purchaser who knowingly claims the exemption
+115 under this section when such purchaser is not an eligible
+116 purchaser shall be liable for the tax that would have been
+117 due on the sale, plus interest and penalties as provided in
+118 this chapter.
+119 (6) The department shall not, by rule or otherwise,
+120 require a seller to obtain, record, or retain any
+121 identification or documentation of a purchaser's eligibility
+122 for the exemption under this section.
+123 4. This section applies to sales of items bought for
+124 personal use only.
+125 5. A sale of property that is eligible for an
+126 exemption under subsection 2 of this section but is
+127 purchased under a layaway sale shall only qualify for an
+128 exemption if:
+129 (1) Final payment on a layaway order is made by, and
+130 the property is given to, the purchaser during the exemption
+131 period; or
+132 (2) The purchaser selects the property and the seller
+133 accepts the order for the property during the exemption
+134 period, for immediate delivery upon full payment, even if
+135 delivery is made after the exemption period.
+136 6. (1) For any discount offered by a seller that is a
+137 reduction of the sales price of the product, the discounted
+138 sales price shall determine whether the sales price falls
+139 below the price threshold provided in subsection 2 of this
+140 section. A coupon that reduces the sales price shall be
+
+SB 600 6
+141 treated as a discount only if the seller is not reimbursed
+142 for the coupon amount by a third party.
+143 (2) If a discount applies to the total amount paid by
+144 a purchaser rather than to the sales price of a particular
+145 product and the purchaser has purchased both exempt property
+146 and taxable property, the seller shall allocate the discount
+147 based on the total sales prices of the taxable property
+148 compared to the total sales prices of all property sold in
+149 the same transaction.
+150 7. Items that are normally sold as a single unit shall
+151 continue to be sold in that manner and shall not be priced
+152 separately and sold as individual items.
+153 8. Items that are purchased during an exemption period
+154 but that are not delivered to the purchaser until after the
+155 exemption period due to the item not being in stock shall
+156 qualify for an exemption. The provisions of this subsection
+157 shall not apply to an item that was delivered during an
+158 exemption period but was purchased prior to or after the
+159 exemption period.
+160 9. (1) If a purchaser purchases an item of eligible
+161 property during an exemption period but later exchanges the
+162 item for a similar eligible item after the exemption period,
+163 no additional tax shall be due on the new item.
+164 (2) If a purchaser purchases an item of eligible
+165 property during an exemption period but later returns the
+166 item after the exemption period and receives credit on the
+167 purchase of a different nonexempt item, the appropriate
+168 sales or use tax shall be due on the sale of the newly
+169 purchased item.
+✓

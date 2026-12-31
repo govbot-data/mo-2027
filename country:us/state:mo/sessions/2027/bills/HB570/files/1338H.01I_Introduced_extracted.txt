@@ -1,0 +1,114 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 570
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE WOLFIN.
+1338H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 144.054, RSMo, and to enact in lieu thereof one new section relating to
+local sales tax exemptions for certain resources used in manufacturing and related
+production activities.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 144.054, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 144.054, to read as follows:
+144.054. 1. As used in this section, the following terms mean:
+2 (1) "Critical materials", metal or metal complexes included on the list of critical
+3 materials as published by the United States Department of the Interior that serve an essential
+4 function in key energy, defense, and consumer product technologies and have a high risk of
+5 supply chain disruption;
+6 (2) "Critical pharmaceuticals", pharmaceutical active ingredients, key starting
+7 materials, or essential finished pharmaceuticals identified as critical to national security or
+8 public health and having a high risk of supply chain disruption as included on the list
+9 published by the United States Food and Drug Administration;
+10 (3) "Nuclear security enterprise", the same meaning as defined in 50 U.S.C. Section
+11 2501, inclusive of buildings, structures, and infrastructure constructed for use as a defense
+12 nuclear facility as defined in 50 U.S.C. Section 2501;
+13 (4) "Processing", any mode of treatment, act, or series of acts performed upon
+14 materials to transform or reduce them to a different state or thing, including treatment
+15 necessary to maintain or preserve such processing by the producer at the production facility;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 570 2
+16 (5) "Producing" , includes, but is not limited to, the production of, including the
+17 production and transmission of, telecommunication services;
+18 (6) "Product" , includes, but is not limited to, telecommunications services, critical
+19 materials, and critical pharmaceuticals;
+20 (7) "Recovered materials", those materials which have been diverted or removed
+21 from the solid waste stream for sale, use, reuse, or recycling, whether or not they require
+22 subsequent separation and processing.
+23 2. (1) In addition to all other exemptions granted under this chapter, there is hereby
+24 specifically exempted from the provisions of this chapter [and the local sales tax law as
+25 defined in section 32.085] and from the computation of the tax levied, assessed, or payable
+26 under this chapter [and the local sales tax law as defined in section 32.085], electrical energy
+27 and gas, whether natural, artificial, or propane, water, coal, and energy sources, chemicals,
+28 [machinery, equipment,] and materials used or consumed in the manufacturing, processing,
+29 compounding, mining, or producing of any product, or used or consumed in the processing of
+30 recovered materials, or used in research and development related to manufacturing,
+31 processing, compounding, mining, or producing any product. The exemptions granted in
+32 this subdivision shall not apply to local sales taxes as defined under section 32.085, and
+33 the provisions of this subdivision shall be in addition to any state and local sales tax
+34 exemption provided under section 144.030.
+35 (2) In addition to all other exemptions granted under this chapter, there are
+36 hereby specifically exempted from the provisions of this chapter and the local sales tax
+37 law as defined in section 32.085, and from the computation of the tax levied, assessed, or
+38 payable under this chapter and the local sales tax law as defined in section 32.085,
+39 machinery, equipment, and replacement parts used in the manufacturing, processing,
+40 compounding, mining, or producing of any product; in the processing of recovered
+41 materials; or in research and development related to manufacturing, processing,
+42 compounding, mining, or producing of any product.
+43 (3) The construction and application of this subsection as expressed by the Missouri
+44 supreme court in DST Systems, Inc. v. Director of Revenue, 43 S.W.3d 799 (Mo. banc 2001);
+45 Southwestern Bell Tel. Co. v. Director of Revenue, 78 S.W.3d 763 (Mo. banc 2002); and
+46 Southwestern Bell Tel. Co. v. Director of Revenue, 182 S.W.3d 226 (Mo. banc 2005), is
+47 hereby affirmed.
+48 3. In addition to all other exemptions granted under this chapter, there is hereby
+49 specifically exempted from the provisions of this chapter and the local sales tax law as
+50 defined in section 32.085, and from the computation of the tax levied, assessed, or payable
+51 under this chapter and the local sales tax law as defined in section 32.085, all utilities,
+52 machinery, and equipment used or consumed directly in television or radio broadcasting and
+
+HB 570 3
+53 all sales and purchases of tangible personal property, utilities, services, or any other
+54 transaction that would otherwise be subject to the state or local sales or use tax when such
+55 sales are made to or purchases are made by a contractor for use in fulfillment of any
+56 obligation under a defense contract with the United States government, and all sales and
+57 leases of tangible personal property by any county, city, incorporated town, or village,
+58 provided such sale or lease is authorized under chapter 100, and such transaction is certified
+59 for sales tax exemption by the department of economic development, and tangible personal
+60 property used for railroad infrastructure brought into this state for processing, fabrication, or
+61 other modification for use outside the state in the regular course of business.
+62 4. In addition to all other exemptions granted under this chapter, there is hereby
+63 specifically exempted from the provisions of this chapter and the local sales tax law as
+64 defined in section 32.085, and from the computation of the tax levied, assessed, or payable
+65 under this chapter and the local sales tax law as defined in section 32.085, all sales and
+66 purchases of tangible personal property, utilities, services, or any other transaction that would
+67 otherwise be subject to the state or local sales or use tax when such sales are made to or
+68 purchases are made by a private partner for use in completing a project under sections
+69 227.600 to 227.669.
+70 5. In addition to all other exemptions granted under this chapter, there is hereby
+71 specifically exempted from the provisions of this chapter and the local sales tax law as
+72 defined in section 32.085, and from the computation of the tax levied, assessed, or payable
+73 under this chapter and the local sales tax law as defined in section 32.085, all materials,
+74 manufactured goods, machinery and parts, electrical energy and gas, whether natural,
+75 artificial or propane, water, coal and other energy sources, chemicals, soaps, detergents,
+76 cleaning and sanitizing agents, and other ingredients and materials inserted by commercial or
+77 industrial laundries to treat, clean, and sanitize textiles in facilities which process at least five
+78 hundred pounds of textiles per hour and at least sixty thousand pounds per week.
+79 6. In addition to all other exemptions granted pursuant to this chapter, there is hereby
+80 exempted from the provisions of and the computation of the tax levied, assessed, or payable
+81 pursuant to this chapter and the local sales tax law as defined in section 32.085, all sales and
+82 purchases of tangible personal property, building materials, equipment, fixtures,
+83 manufactured goods, machinery, and parts for the purposes of constructing all or any
+84 portion of a nuclear security enterprise located in any city with more than four hundred
+85 thousand inhabitants and located in more than one county. This subsection shall expire on
+86 August 28, 2034.
+�

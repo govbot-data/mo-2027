@@ -1,0 +1,97 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 632
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PRICE.
+2051H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 135, RSMo, by adding thereto one new section relating to a tax credit for
+contributions to certain youth police initiatives.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 135, RSMo, is amended by adding thereto one new section, to be
+2 known as section 135.463, to read as follows:
+135.463. 1. As used in this section, the following terms shall mean:
+2 (1) "Department", the Missouri department of public safety;
+3 (2) "Eligible entity", a not-for-profit organization that operates a youth police
+4 initiative in an urban area in this state;
+5 (3) "State income tax liability", any liability incurred by an eligible entity
+6 pursuant to the provisions of chapter 143 or chapter 148, exclusive of the provisions
+7 relating to the withholding of tax as provided for in sections 143.191 to 143.265 and
+8 related provisions;
+9 (4) "Tax credit", a credit against the tax otherwise due under chapter 143 or
+10 chapter 148, excluding withholding tax imposed under sections 143.191 to 143.265;
+11 (5) "Taxpayer", any individual, partnership, or corporation as described under
+12 section 143.441 or 143.471 that is subject to the tax imposed under chapter 143,
+13 excluding withholding tax imposed under sections 143.191 to 143.265;
+14 (6) "Urban area", an urbanized area as defined by the United States Census
+15 Bureau;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 632 2
+16 (7) "Youth police initiative", a program conducted by an eligible entity for the
+17 purpose of engaging at-risk youth and local police officers in activities and conversation
+18 to build trust and break down stereotypes between youth and police.
+19 2. For all tax years beginning on or after January 1, 2027, a taxpayer shall be
+20 authorized to claim a tax credit against the taxpayer's state income tax liability in an
+21 amount equal to one hundred percent of any contribution made to an eligible entity for
+22 the purpose of funding a youth police initiative in an urban area in this state.
+23 3. (1) Tax credits authorized pursuant to this section shall not be refundable, but
+24 may be carried forward for five subsequent tax years or until the full tax credit is
+25 redeemed, whichever occurs first.
+26 (2) Tax credits authorized pursuant to this section may be transferred, sold, or
+27 assigned.
+28 (3) The total amount of tax credits that may be authorized pursuant to this
+29 section shall not exceed five hundred thousand dollars in any calendar year. If the
+30 amount of tax credits claimed in a calendar year under this section exceeds five hundred
+31 thousand dollars, tax credits shall be authorized based on the order in which they are
+32 claimed.
+33 4. (1) The department shall maintain a list of all eligible entities to which a
+34 taxpayer may make a contribution that is eligible for a tax credit pursuant to this
+35 section. Such list shall be updated at least annually and published on the department's
+36 website.
+37 (2) In order to claim a tax credit under this section, a taxpayer shall submit
+38 evidence of a contribution to an eligible entity to the department on forms to be
+39 promulgated by the department. Such form shall include, but not be limited to:
+40 (a) The taxpayer's name;
+41 (b) The name of the eligible entity to which a contribution was made; and
+42 (c) Documentation provided to the taxpayer by an eligible entity evidencing the
+43 amount of the contribution made to such eligible entity.
+44 (3) Upon submission of the information required under this subsection, the
+45 department shall issue the taxpayer a tax credit certificate, which the taxpayer shall
+46 attach to the taxpayer's income tax return.
+47 5. Notwithstanding any provision of section 105.1500 to the contrary, any
+48 requirement to provide information, documents, or records under this section, and any
+49 requirement established or imposed by the department to provide information,
+50 documents, or records for the purpose of administering and enforcing this section,
+51 shall be exempt from the provisions of section 105.1500.
+
+HB 632 3
+52 6. The department may promulgate rules to implement the provisions of this
+53 section. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+54 created under the authority delegated in this section shall become effective only if it
+55 complies with and is subject to all of the provisions of chapter 536 and, if applicable,
+56 section 536.028. This section and chapter 536 are nonseverable and if any of the powers
+57 vested with the general assembly pursuant to chapter 536 to review, to delay the
+58 effective date, or to disapprove and annul a rule are subsequently held unconstitutional,
+59 then the grant of rulemaking authority and any rule proposed or adopted after August
+60 28, 2027, shall be invalid and void.
+61 7. Under section 23.253 of the Missouri sunset act:
+62 (1) The provisions of the new program authorized under this section shall sunset
+63 six years after the effective date of this section unless reauthorized by an act of the
+64 general assembly;
+65 (2) This section shall terminate on September first of the calendar year
+66 immediately following the calendar year in which the program authorized under this
+67 section is sunset; and
+68 (3) Nothing in this subsection shall prevent a taxpayer from redeeming a tax
+69 credit properly issued before this program was sunset in a tax year after the program is
+70 sunset.
+�

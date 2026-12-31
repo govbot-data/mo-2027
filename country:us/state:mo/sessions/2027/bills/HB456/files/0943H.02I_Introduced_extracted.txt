@@ -1,0 +1,330 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 456
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE WILLIAMS.
+0943H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 67.280, RSMo, and to enact in lieu thereof three new sections relating to
+building codes.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 67.280, RSMo, is repealed and three new sections enacted in lieu
+2 thereof, to be known as sections 8.363, 67.280, and 67.283, to read as follows:
+8.363. 1. A new facility constructed for the state of Missouri on or after August
+2 28, 2027, shall be constructed in compliance with standards established under the
+3 Missouri building codes established in section 67.280.
+4 2. A state agency that requires building inspections shall comply with the same
+5 standards of inspection as required for construction under section 67.280.
+67.280. 1. This section, section 8.363, and section 67.283 shall be known and may
+2 be cited as the "Missouri Building Codes Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Agricultural building", any structure used solely for agricultural purposes
+5 in which the use is exclusively in connection with the production, harvesting, storage,
+6 drying, or raising of agricultural commodities including, but not limited to, the raising
+7 of livestock;
+8 (2) "Authority having jurisdiction", any county, fire protection district,
+9 municipality, or other entity with the authority and responsibility for developing,
+10 implementing, maintaining, and overseeing codes;
+11 (3) "Code", any published compilation of rules prepared by various technical trade
+12 associations, federal agencies, this state or any agency thereof, but shall be limited to:
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 456 2
+13 regulations concerning the construction of buildings and continued occupancy thereof;
+14 mechanical, plumbing, and electrical construction; and fire prevention;
+15 [(2) "Community", any county, fire protection district or municipality;
+16 (3)] (4) "County", any county in the state;
+17 [(4)] (5) "Fire protection district", any fire protection district in the state, as defined
+18 in chapter 321;
+19 [(5)] (6) "Municipality", any incorporated city, town, or village.
+20 [2.] 3. (1) There is hereby established the "Missouri Building Codes". Such
+21 codes shall include, but not be limited to, all codes established by state rule or regulation
+22 governing the following subjects:
+23 (a) Building;
+24 (b) Electrical;
+25 (c) Fire;
+26 (d) Mechanical;
+27 (e) Existing building;
+28 (f) Fuel and gas;
+29 (g) Plumbing; and
+30 (h) Residential.
+31 (2) Such codes shall include model codes published by the following entities:
+32 (a) The International Association of Plumbing and Mechanical Officials
+33 (IAPMO);
+34 (b) The International Code Council (ICC); and
+35 (c) The National Fire Protection Association (NFPA).
+36 (3) The Missouri building codes commission shall begin implementation of the
+37 codes established under the provisions of this section by August 28, 2028.
+38 4. (1) Any [community, if the community otherwise has the power under the law to
+39 adopt such an ordinance,] authority having jurisdiction may adopt or repeal an ordinance
+40 [which] that incorporates by reference the provisions of any code or portions of any code, or
+41 any amendment thereof, properly identified as to date and source, without setting forth the
+42 provisions of such code in full. Upon adoption of such ordinance, all authorities having
+43 jurisdiction may adopt and enforce the Missouri building codes listed in this section by
+44 reference. Each fire protection district that issues construction permits and that adopts
+45 and enforces the Missouri building codes shall follow applicable fire code requirements
+46 established by law.
+47 (2) At least one copy of such code, portion, or amendment [which] that is
+48 incorporated or adopted by reference[,] shall be filed in the office of the clerk of the
+49 [community] authority having jurisdiction and there kept available for public use,
+
+HB 456 3
+50 inspection, and examination. The filing requirements herein prescribed shall not be deemed
+51 to be complied with unless the required copies of such codes, portion, or amendment or public
+52 record are filed with the clerk of such [community] authority having jurisdiction for a
+53 period of ninety days prior to the adoption of the ordinance [which] that incorporates such
+54 code, portion, or amendment by reference.
+55 [3.] (3) Any ordinance adopting a code, portion, or amendment by reference shall
+56 state the penalty for violating such code, portion, or amendment, or any provisions thereof
+57 separately, and no part of any such penalty shall be incorporated by reference.
+58 (4) A copy of any code, portion, or amendment adopted under the provisions of
+59 this subsection that is incorporated by reference shall be provided to the department of
+60 commerce and insurance and Missouri building codes commission by the clerk of such
+61 authority having jurisdiction.
+62 (5) Such authority having jurisdiction shall publish such code, portion, or
+63 amendment incorporated by reference on the public website of the authority having
+64 jurisdiction as required by the Missouri building codes commission.
+65 5. Each authority having jurisdiction that has adopted a building code prior to
+66 August 28, 2027, shall adopt the Missouri building codes established in this section. An
+67 authority having jurisdiction that has adopted the Missouri building codes prior to
+68 August 28, 2027, shall follow the Missouri building codes as required by rule.
+69 Authorities having jurisdiction may adopt their own code separate from the Missouri
+70 building codes provided it is from one of the three most recent code cycles and file a
+71 copy with the Missouri building codes office.
+72 6. (1) There is hereby created in the department of commerce and insurance the
+73 "Missouri Building Codes Commission". Appointments to the commission shall
+74 represent the geographic diversity of the state. The Missouri building codes commission
+75 shall consist of the state fire marshal, ten members appointed by the governor with the
+76 advice and consent of the senate, and the state codes manager appointed under this
+77 subsection. Members appointed by the governor shall be as follows:
+78 (a) One Missouri licensed architect appointed from panels nominated by
+79 associations representing architects;
+80 (b) One Missouri licensed professional engineer appointed from panels
+81 nominated by associations representing professional engineers;
+82 (c) One building official appointed from panels nominated by associations
+83 representing building officials;
+84 (d) One fire marshal appointed from panels nominated by associations
+85 representing fire marshals;
+
+HB 456 4
+86 (e) One home builder specializing in residential construction, appointed from
+87 panels nominated by associations representing home builders;
+88 (f) One general contractor specializing in commercial construction, appointed
+89 from panels nominated by associations representing general contractors;
+90 (g) One electrical contractor or electrician with ten years of experience in the
+91 industry, appointed from panels nominated by associations or unions representing
+92 electrical contractors or electricians;
+93 (h) One mechanical contractor, pipefitter, or mechanic with ten years of
+94 experience in the industry, appointed from panels nominated by associations or unions
+95 representing mechanical contractors, pipefitters, or mechanics;
+96 (i) One plumbing contractor or plumber with ten years of experience in the
+97 industry, appointed from panels nominated by associations or unions representing
+98 plumbing contractors or plumbers; and
+99 (j) One real estate licensee with at least five years' experience in the industry,
+100 appointed from panels nominated by associations representing real estate professionals.
+101 (2) Of the initial members appointed by the governor, five shall serve an initial
+102 term of three years and five shall serve an initial term of six years. Members shall have
+103 a twelve-year term limit. A member appointed after the expiration of the initial term
+104 shall serve a six-year term. A vacancy shall be filled in the same manner in which the
+105 member vacating the office was initially appointed. Members shall not receive
+106 compensation for services rendered but may be reimbursed for actual and necessary
+107 expenses in an amount equal to the per diem of a member of the general assembly. The
+108 Missouri building codes commission shall elect a chair and other officers necessary for
+109 its membership at each first annual meeting and shall meet at least two times per year
+110 within the state. The commission shall make decisions by a two-thirds consensus. The
+111 staff of the department of commerce and insurance shall provide necessary clerical,
+112 research, fiscal, and legal services to the Missouri building codes commission as the
+113 commission may request.
+114 (3) The Missouri building codes commission shall have an advisory committee
+115 on residential building codes, with responsibility for developing and presenting to the
+116 commission a residential building code for the commission's consideration of adoption
+117 to the Missouri building codes, with membership serving at the pleasure of the Missouri
+118 building codes commission and to be appointed by the Missouri building codes
+119 commission as follows:
+120 (a) Three members with experience in residential home building, no two of
+121 whom shall live in the same county;
+122 (b) One licensed architect who designs houses;
+
+HB 456 5
+123 (c) Three building code officials or fire marshals, no two of whom shall live in
+124 the same county;
+125 (d) One person with expertise in energy-efficient construction defined as having
+126 the home energy rater, home energy professional energy auditor or similar certification,
+127 or having ten years of experience working in the building industry consulting on energy
+128 efficiency.
+129 (4) The Missouri building codes commission shall have an advisory committee
+130 on plumbing, mechanical, fuel, and gas codes, with responsibility for drafting or
+131 determining plumbing, mechanical, fuel, and gas codes, with membership serving at the
+132 pleasure of the Missouri building codes commission and to be appointed by the Missouri
+133 building codes commission as follows:
+134 (a) One plumber with ten years of experience in the industry;
+135 (b) One plumbing contractor;
+136 (c) One mechanical tradesman with a specialty in pipefitting, sheet metal work,
+137 or heating ventilation and cooling, with ten years of experience in the industry;
+138 (d) One mechanical contractor;
+139 (e) One professional engineer specializing in mechanical work;
+140 (f) One professional engineer specializing in plumbing, sanitation, or sewer;
+141 (g) One licensed architect;
+142 (h) Two building code officials;
+143 (i) One fire marshal; and
+144 (j) One member-at-large representing the owners and users of commercial
+145 buildings.
+146 (5) The Missouri building codes commission may appoint additional advisory
+147 committees as it deems necessary, with membership to serve at the pleasure of the
+148 commission.
+149 (6) The Missouri building codes commission shall have the following powers and
+150 duties:
+151 (a) To maintain records of registered inspectors including, but not limited to,
+152 certifications completed;
+153 (b) To provide information related to promoting and coordinating inspector
+154 training;
+155 (c) To hire any staff necessary for implementation of this section, including a
+156 state codes manager, who shall:
+157 a. Serve as an ex officio member of the Missouri building codes commission; and
+158 b. Be an individual:
+
+HB 456 6
+159 (i) Licensed under chapter 327 and practicing in this state as an architect or a
+160 professional engineer with at least ten years of experience in the individual's trade; or
+161 (ii) Certified as a building official or master code professional with at least five
+162 years of supervisory experience as a jurisdictional code official;
+163 (d) To maintain the Missouri building codes in conjunction with the state fire
+164 marshal and the state codes manager; and
+165 (e) To provide technical assistance to any authority having jurisdiction that has
+166 adopted the Missouri building codes in interpreting the Missouri building codes and
+167 resolving any conflict resulting from any enforcement action under this section.
+168 7. (1) The Missouri building codes commission shall establish fees to be charged
+169 for the issuance and renewal of any construction permits, occupancy permits, or
+170 reoccupancy permits issued by any agency or political subdivision of this state.
+171 (2) In addition to the fees established under subdivision (1) of this subsection, the
+172 Missouri building codes commission shall charge fees for issuance and renewal of
+173 permits, as described in this subsection, by any agency or political subdivision of the
+174 state authorizing work governed by codes within the purview of the commission, not to
+175 exceed seven dollars adjusted annually by the commission based on the rate of inflation
+176 according to the Consumer Price Index for All Urban Consumers for the United States
+177 as reported by the Bureau of Labor Statistics, or its successor index.
+178 (3) The fees specified in this subsection shall be collected by the agency or
+179 political subdivision issuing the applicable permits, and the fees charged under
+180 subdivision (2) of this subsection shall be remitted to the state treasury at least monthly
+181 to be deposited in the Missouri building codes fund.
+182 (4) Nothing in this section shall prohibit the Missouri building codes commission
+183 from offering incentives for prompt payment or remittance of the fees specified in this
+184 subsection.
+185 8. (1) There is hereby created in the state treasury the "Missouri Building Codes
+186 Fund", which shall consist of fees collected under this section, appropriations by the
+187 general assembly, and grants. The state codes manager shall administer the fund. The
+188 state treasurer shall be custodian of the fund. In accordance with sections 30.170 and
+189 30.180, the state treasurer may approve disbursements. The fund shall be a dedicated
+190 fund and, upon appropriation, moneys in this fund shall be used solely as provided in
+191 this section.
+192 (2) Notwithstanding the provisions of section 33.080 to the contrary, any moneys
+193 remaining in the fund at the end of the biennium shall not revert to the credit of the
+194 general revenue fund.
+
+HB 456 7
+195 (3) The state treasurer shall invest moneys in the fund in the same manner as
+196 other funds are invested. Any interest and moneys earned on such investments shall be
+197 credited to the fund.
+198 9. The Missouri building codes commission may apply for and receive grants
+199 consistent with the purposes of this section. All such funds and grants shall be used or
+200 expended in accordance with the provisions of this section and may be used or expended
+201 for the preservation, improvement, and expansion of, and intergovernmental
+202 agreements between jurisdictions related to, improved accessibility to jurisdictions to
+203 help fund training programs for building inspectors through associations that provide
+204 such training, purchasing code books for political subdivisions, the operation of the
+205 office of the state code manager within the department of commerce and insurance, and
+206 operation of the Missouri building codes commission.
+207 10. Except for the state fire code, the Missouri building codes shall be
+208 administered by the state codes manager with the advice and consent of the department
+209 of commerce and insurance. The state codes manager shall review, maintain, and, in
+210 conjunction with the Missouri building codes commission, amend the Missouri building
+211 codes. The state codes manager shall review the codes every other three-year cycle but
+212 no less than every six years and within eighteen months from the date of publication of
+213 any subsequent edition of the international codes. The state fire code shall be
+214 administered by the state fire marshal. The Missouri building codes commission shall
+215 hold public hearings in accordance with chapter 610 as part of the process of adopting
+216 or amending codes. If, in the determination of the Missouri building codes commission,
+217 a technical update is required, the commission may make necessary revisions outside of
+218 the normal approved cycle.
+219 11. The state codes manager and state fire marshal shall not be responsible for
+220 enforcing the state building codes in an authority having jurisdiction. Each authority
+221 having jurisdiction shall provide enforcement in the manner listed in each building code
+222 or may provide enforcement in one of the following methods:
+223 (1) Inspection services provided by employees of the authority having
+224 jurisdiction;
+225 (2) Intergovernmental agreements between authorities having jurisdiction; or
+226 (3) Inspectors who are registered with the Missouri building codes commission.
+227 12. (1) No agricultural building shall be subject to any Missouri building codes
+228 adopted under this section.
+229 (2) Any person owning, residing and working at, or employed at any agricultural
+230 building used solely for agricultural purposes shall be exempt from the provisions
+
+HB 456 8
+231 adopted under this section as such provisions pertain to any improvements, additions,
+232 or alterations of the agricultural building.
+233 (3) The exemption provided in subdivision (2) of this subsection shall not apply
+234 to improvements, additions, or alterations that repurpose the agricultural building for
+235 nonagricultural purposes.
+236 13. Resolution of a conflict resulting from an enforcement action under this
+237 section shall be the responsibility of the authority having jurisdiction that adopts the
+238 Missouri building codes.
+239 14. Notwithstanding any other provision of law to the contrary, this section shall
+240 apply in the case of a conflict between this section and any other provision of state law.
+241 15. The Missouri building codes commission, the state codes manager, and the
+242 state fire marshal may promulgate all necessary rules and regulations for the
+243 administration of this section. Any rule or portion of a rule, as that term is defined
+244 in section 536.010, that is created under the authority delegated in this section shall
+245 become effective only if it complies with and is subject to all of the provisions of chapter
+246 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+247 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+248 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+249 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+250 adopted after the effective date of this act shall be invalid and void.
+67.283. 1. A jurisdiction that requires residential reoccupancy inspections on a
+2 property located within such jurisdiction when there is a change in ownership, tenants,
+3 or occupants shall use an appropriate residential reoccupancy inspection checklist
+4 established under this section with the guidance of the Missouri building codes
+5 commission established in section 67.280.
+6 2. (1) There is hereby established a "Residential Reoccupancy Inspections
+7 Committee" of the Missouri building codes commission to create standardized
+8 residential reoccupancy inspection checklists. The members of such committee shall
+9 be residents of Missouri and appointed by the Missouri building codes commission. The
+10 committee shall consist of the following members:
+11 (a) Two real estate licensees with at least five years of experience working with
+12 clients to help such clients purchase or sell real property;
+13 (b) Two building code officials with at least five years of experience as a building
+14 code official;
+15 (c) One property manager with at least five years of experience as a property
+16 manager;
+17 (d) One fire marshal with at least five years of experience as a fire marshal; and
+
+HB 456 9
+18 (e) One local municipal or county elected official with at least five years of
+19 experience as an elected official.
+20 (2) Of the initial members appointed, two shall serve a term of one year, two
+21 shall serve a term of two years, two shall serve a term of three years, and one shall serve
+22 a term of four years. A member appointed after the expiration of the initial term shall
+23 be appointed to a four-year term. A vacancy shall be filled in the same manner in which
+24 the member vacating the office was originally appointed. Members shall not receive
+25 compensation for services rendered but may be reimbursed for actual and necessary
+26 expenses in an amount equal to the per diem of a member of the general assembly. The
+27 residential reoccupancy inspection committee shall elect officers necessary for its
+28 membership at each first annual meeting and shall meet at least two times per year
+29 within the state. The Missouri building codes commission shall provide necessary
+30 clerical, research, fiscal, and legal services to the committee, as the committee may
+31 request.
+32 (3) With the advice and consent of the Missouri building codes commission, the
+33 residential reoccupancy inspection committee shall create a limited number of
+34 residential reoccupancy inspection checklists that include external and internal
+35 checklists for single-family and multifamily properties existing in urban, suburban, or
+36 rural areas.
+�
