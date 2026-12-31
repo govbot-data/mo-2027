@@ -1,0 +1,255 @@
+Title: 
+Official Title: 
+Source: versions - 1875S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 566
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HENDERSON.
+1875S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 173, RSMo, by adding thereto one new section relating to grants for certain
+workforce training programs, with an emergency clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 173, RSMo, is amended by adding thereto
+2 one new section, to be known as section 173.2574, to read as
+3 follows:
+1 173.2574. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Board", the Missouri workforce development board
+4 established in section 173.2570;
+5 (2) "Department", the department of higher education
+6 and workforce development or any other state agency the
+7 governor designates under subsection 2 of this section;
+8 (3) "Federal requirements", the requirements of
+9 section 83002 of Pub. L. No. 119-21 and federal regulations
+10 implementing the requirements of such section;
+11 (4) "High-skill industry sector or occupation", a
+12 sector or occupation that:
+13 (a) Typically requires for entry more than a high
+14 school diploma, including a postsecondary nondegree award,
+15 some college, an associate degree or higher, an
+16 apprenticeship, or moderate-term or long-term on-the-job
+17 training, as identified by the U.S. Bureau of Labor
+
+SB 566 2
+18 Statistics or the Missouri economic research and information
+19 center;
+20 (b) Requires a license, certification, or registration
+21 issued by this state; or
+22 (c) Commonly requires an industry-recognized
+23 credential on any list maintained by a Missouri state agency;
+24 (5) "High-wage industry sector or occupation", a
+25 sector or occupation whose median annual earnings, statewide
+26 or in any local workforce development area, exceed one
+27 hundred fifty percent of the poverty guidelines for a single
+28 individual, as updated annually under 42 U.S.C. Section
+29 9902(2);
+30 (6) "In-demand industry sector or occupation", a
+31 sector or occupation that:
+32 (a) Meets the definition set forth in 29 U.S.C.
+33 Section 3102(23);
+34 (b) Is identified as in-demand, high-demand, or a
+35 priority in any state, regional, or local workforce or
+36 economic development plan, any plan or needs assessment
+37 under the Carl D. Perkins Career and Technical Education
+38 Act, or any list maintained by a Missouri state agency;
+39 (c) Has projected employment growth, or projected
+40 annual openings at or above the median for all occupations,
+41 statewide, or in any local workforce development area; or
+42 (d) Has current or projected hiring needs documented
+43 in writing by at least two employers in this state;
+44 (7) "Local workforce development area", an area
+45 designated under 29 U.S.C. Section 3121;
+46 (8) "Qualifying occupation", any occupation that meets
+47 at least one of the definitions in subdivisions (4) to (6)
+48 of this subsection.
+
+SB 566 3
+49 2. (1) The department shall serve as the governor's
+50 designee to approve and certify programs under the federal
+51 requirements, unless the governor designates another state
+52 agency by written order provided to the general assembly.
+53 The department shall administer the program approval
+54 process, in consultation with the board in accordance with
+55 federal requirements.
+56 (2) The department shall approve every program that
+57 meets the federal requirements, the requirements of this
+58 section, and any criterion in effect under subdivision (2)
+59 of subsection 7 of this section. No state agency shall
+60 impose a numerical cap on the number of qualifying
+61 occupations, approved programs, or participating
+62 institutions.
+63 (3) The board and the state board of education shall
+64 incorporate the qualifying occupations into the state plans
+65 under the Workforce Innovation and Opportunity Act and the
+66 Carl D. Perkins Career and Technical Education Act at the
+67 next scheduled revision of each plan.
+68 3. (1) Within sixty days of the effective date of
+69 this section, and at least annually thereafter, the
+70 department shall publish a list of qualifying occupations
+71 that includes every occupation meeting at least one of the
+72 definitions in subdivisions (4) to (6) of subsection 1 of
+73 this section, based on state, regional, or local data. The
+74 department shall not require an occupation to meet more than
+75 one definition or to meet a definition statewide or in more
+76 than one local workforce development area.
+77 (2) A program that prepares students for a qualifying
+78 occupation or that is part of a registered apprenticeship
+79 program shall be deemed to satisfy the requirement that a
+
+SB 566 4
+80 program be aligned with high-skill, high-wage, or in-demand
+81 industry sectors or occupations.
+82 (3) Any institution or employer may petition to add an
+83 occupation to the list of qualifying occupations. The
+84 department shall decide the petition within thirty days and
+85 shall grant such petition if the proposed occupation meets
+86 any of the definitions in subdivisions (4) to (6) of
+87 subsection 1 of this section.
+88 4. (1) The department shall accept applications from
+89 institutions during at least four application periods each
+90 year, with each application period open for at least thirty
+91 days. The first application period shall open within ninety
+92 days of the effective date of this section, and the
+93 department shall publish the annual schedule for all four
+94 application periods at least sixty days in advance of the
+95 opening of the first application period.
+96 (2) The department shall notify an institution of any
+97 missing information within fifteen days of receiving an
+98 application; decide on each complete application within
+99 sixty days after the application period closes; and issue
+100 the state certification within ten business days of
+101 approval. A denial shall state in writing each requirement
+102 not met and how to meet such requirement. An institution
+103 may appeal a denial within fifteen days, and the department
+104 shall decide the appeal within thirty days of receipt.
+105 (3) Except as provided in subdivision (2) of
+106 subsection 7 of this section, the department shall not
+107 require documentation beyond what is reasonably necessary to
+108 show that a program meets the federal requirements, and
+109 shall not require an institution to submit information a
+110 state agency already holds and that is accessible to the
+111 department. A written attestation from at least one
+
+SB 566 5
+112 employer, or the program's alignment with a state license,
+113 certification, or registration, or with an industry-
+114 recognized credential required for the occupation, shall be
+115 sufficient evidence that a program meets the hiring
+116 requirements of employers.
+117 (4) If the department misses a deadline specified in
+118 this section, the department shall, within thirty days of
+119 the missed deadline, post a notice on the department's
+120 website and separately notify the chairs of the committees
+121 of the house of representatives and of the senate with
+122 jurisdiction over higher education, identifying the program,
+123 the deadline missed, the reason for missing the deadline,
+124 and the date by which the department shall act to satisfy
+125 the applicable requirements.
+126 5. Within ninety days of the effective date of this
+127 section, and annually thereafter, the department, with the
+128 assistance of the department of elementary and secondary
+129 education, shall identify each program offered in this state
+130 by an institution eligible to participate in programs under
+131 Title IV of the Higher Education Act of 1965 that provides
+132 between one hundred fifty and five hundred ninety-nine clock
+133 hours of instruction, or the equivalent, over at least eight
+134 but fewer than fifteen weeks and that prepares students for
+135 a qualifying occupation. The department shall notify each
+136 institution in writing of such institution's potentially
+137 eligible programs and the application requirements, and
+138 shall provide technical assistance to institutions that
+139 apply to participate.
+140 6. (1) The department shall calculate the completion
+141 and job placement rates required under the federal
+142 requirements using state administrative data, including
+143 unemployment insurance wage records, to the greatest extent
+
+SB 566 6
+144 possible, and shall use data submitted by institutions only
+145 where state data are unavailable.
+146 (2) Notwithstanding any provision of section 288.250
+147 to the contrary, the division of employment security shall
+148 provide the department with wage record data within thirty
+149 days of receipt of a request, consistent with 20 CFR Part
+150 603. The department shall participate in available
+151 interstate wage data exchanges and shall protect personally
+152 identifiable information as required by state and federal
+153 law.
+154 7. (1) Within ninety days of the effective date of
+155 this section, the department shall file proposed rules to
+156 implement the provisions of this section. The department
+157 shall meet the deadlines in this section whether or not
+158 rules have been adopted and may adopt emergency rules under
+159 section 536.025 for such purpose.
+160 (2) The department may establish a criterion or
+161 documentation requirement for program approval that is more
+162 restrictive than the federal requirements and the
+163 requirements of this section only by rule, and only after
+164 publishing on its website an estimate of the number of
+165 programs and institutions the criterion would exclude and
+166 submitting such estimate to the chairs of the committees of
+167 the house of representatives and of the senate with
+168 jurisdiction over higher education before filing the
+169 proposed rule. No such criterion shall modify any
+170 requirement of subsection 3 of this section. No other state
+171 agency shall impose a criterion or documentation requirement
+172 more restrictive than the federal requirements and the
+173 requirements of this section. Any such criterion shall
+174 expire at the end of the immediately following regular
+175 session of the general assembly unless otherwise approved by
+
+SB 566 7
+176 law. Any such criterion in effect on the effective date of
+177 this section shall expire ninety days after such effective
+178 date unless the criterion is readopted under this
+179 subdivision. A program approved before a criterion takes
+180 effect shall retain approval until such program's next
+181 scheduled review under the federal requirements.
+182 (3) The department shall promulgate rules to implement
+183 the provisions of this section. Any rule or portion of a
+184 rule, as that term is defined in section 536.010, that is
+185 created under the authority delegated in this section shall
+186 become effective only if it complies with and is subject to
+187 all of the provisions of chapter 536 and, if applicable,
+188 section 536.028. This section and chapter 536 are
+189 nonseverable and if any of the powers vested with the
+190 general assembly pursuant to chapter 536 to review, to delay
+191 the effective date, or to disapprove and annul a rule are
+192 subsequently held unconstitutional, then the grant of
+193 rulemaking authority and any rule proposed or adopted after
+194 the effective date of this act shall be invalid and void.
+195 8. The department shall publish on its website the
+196 list of qualifying occupations, the methodology used to
+197 create the list of qualifying occupations, the application
+198 schedule, each approved and denied program with the reasons
+199 for each denial, and each notice and criterion under
+200 subdivision (4) of subsection 4 of this section and
+201 subdivision (2) of subsection 7 of this section.
+202 9. The department and the board shall coordinate
+203 approvals with programs under the Workforce Innovation and
+204 Opportunity Act, the Carl D. Perkins Career and Technical
+205 Education Act, and state workforce programs, including the
+206 program established in section 173.2553, to prevent
+207 duplicative funding. The provisions of this section shall
+
+SB 566 8
+208 be construed consistently with the federal requirements,
+209 which control only to the extent of a direct conflict.
+1 Section B. Because of the need to ensure that Missouri
+2 students may use federal workforce Pell grants for
+3 qualifying short-term workforce training programs without
+4 further delay, section A of this act is deemed necessary for
+5 the immediate preservation of the public health, welfare,
+6 peace, and safety, and is hereby declared to be an emergency
+7 act within the meaning of the constitution, and the
+8 enactment of section A of this act shall be in full force
+9 and effect upon its passage and approval.
+✓

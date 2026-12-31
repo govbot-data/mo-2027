@@ -1,0 +1,92 @@
+Title: 
+Official Title: 
+Source: versions - 1126S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 85
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR PROUDIE.
+1126S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 105.461, RSMo, and to enact in lieu thereof one new section relating to disclosure
+requirements for members of the general assembly.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 105.461, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 105.461,
+3 to read as follows:
+1 105.461. 1. The governor, lieutenant governor, any
+2 member of the general assembly, or any member of the
+3 governing body of a political subdivision who has a
+4 substantial personal or private interest in any measure,
+5 bill, order or ordinance proposed or pending before the
+6 general assembly or such governing body, shall, before such
+7 official passes on the measure, bill, order or ordinance,
+8 file a written report of the nature of the interest with the
+9 chief clerk of the house of representatives or the secretary
+10 of the senate or clerk of such governing body and such
+11 statement shall be recorded in the appropriate journal or
+12 other record of proceedings of the governing body. The
+13 governor shall make the governor's written report along with
+14 the governor's approval or disapproval of any bill or act of
+15 the general assembly describing the nature of the interest
+16 and such report shall be recorded in the journal of the
+17 house of representatives or of the senate.
+
+SB 85 2
+18 2. The governor, lieutenant governor, any member of
+19 the general assembly, or any member of the governing body of
+20 a political subdivision shall be deemed to have complied
+21 with the requirements of subsection 1 of this section if
+22 such official has filed, at any time before the official
+23 passes on such measure, bill, order or ordinance, a
+24 financial interest statement pursuant to sections 105.483 to
+25 105.492 which discloses the basis for the official's
+26 substantial personal or private interest or interests that
+27 the official may have therein. Any such person may amend
+28 the person's financial interest statement to disclose any
+29 subsequently acquired substantial interest at any time
+30 before the person passes on any measure, bill, order or
+31 ordinance, and shall be relieved of the provisions of
+32 subsection 1 of this section.
+33 3. (1) A written disclosure report shall be filed as
+34 provided in subdivision (3) of this subsection by any member
+35 of the general assembly who:
+36 (a) Has a family member within the fourth degree of
+37 consanguinity or affinity, regardless of age, who has a
+38 substantial personal or private interest in any
+39 appropriations bill pending before the general assembly; and
+40 (b) Knows or reasonably should have known of such
+41 substantial personal or private interest.
+42 (2) Such written disclosure report shall be filed by
+43 the member regardless of whether or not the member is
+44 present when the bill is voted on for final passage and
+45 regardless of whether the member votes in favor, in
+46 opposition, present, or abstains from voting. Disclosure of
+47 a substantial personal or private interest during one
+48 legislative session shall not constitute perpetual
+49 disclosure. Disclosure shall be required for each
+
+SB 85 3
+50 individual bill in which a substantial personal or private
+51 interest exists for the member.
+52 (3) The written disclosure report shall be filed with
+53 the chief clerk of the house of representatives or the
+54 secretary of the senate, as the case may be, and such
+55 statement shall be recorded in the appropriate journal prior
+56 to the chamber voting on the bill for final passage.
+57 (4) For purposes of this subsection, the phrase
+58 "substantial personal or private interest in any
+59 appropriations bill" means any interest in a bill pending in
+60 the general assembly that appropriates money through a
+61 specific line item appropriation that results from a
+62 substantial interest in, or employment, independent
+63 contracting, or compensated services as an officer,
+64 director, or administrator with, a business entity or
+65 nonprofit organization.
+✓

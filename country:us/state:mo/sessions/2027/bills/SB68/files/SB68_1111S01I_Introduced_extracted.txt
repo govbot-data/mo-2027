@@ -1,0 +1,190 @@
+Title: 
+Official Title: 
+Source: versions - 1111S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 68
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR AVERY.
+1111S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 139.100, 140.010, and 140.730, RSMo, and to enact in lieu thereof three new
+sections relating to delinquent property taxes.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 139.100, 140.010, and 140.730, RSMo,
+2 are repealed and three new sections enacted in lieu thereof, to
+3 be known as sections 139.100, 140.010, and 140.730, to read as
+4 follows:
+1 139.100. 1. (1) If any taxpayer shall fail or
+2 neglect to pay to the collector his taxes at the time
+3 required by law, then it shall be the duty of the collector,
+4 after the first day of [January] June then next ensuing and
+5 in the absence of an agreement entered into pursuant to
+6 subdivision (2) of this subsection, to collect and account
+7 for, as other taxes, an additional tax, as penalty, the
+8 amount provided for in section 140.100.
+9 (2) For property tax liabilities incurred on or after
+10 January 1, 2020, and on or before December 31, 2020, the
+11 collector of any county with a charter form of government
+12 and with more than nine hundred fifty thousand inhabitants
+13 may enter into an agreement with any taxpayer for the
+14 payment of any amount of tax not paid at the time required
+15 by law, including a waiver or reduction of penalties and
+16 interest on such taxes, provided that any such agreement
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 68 2
+17 shall require such taxes to be paid to the collector or
+18 postmarked by no later than January 8, 2021.
+19 (3) For any taxpayer that has paid penalties and
+20 interest on property tax liabilities not paid at the time
+21 required by law, and such penalties and interest are
+22 subsequently reduced or waived through an agreement entered
+23 into pursuant to subdivision (2) of this subsection, that
+24 portion of penalties and interest paid and subsequently
+25 reduced or waived may be credited to the taxpayer on such
+26 taxpayer's tax liability for the subsequent year. The
+27 county may reduce on a pro rata basis any distributions to
+28 taxing jurisdictions by the amount of any penalties and
+29 interest from late payments from the 2020 tax year that were
+30 collected and distributed, but were then subsequently
+31 reduced or waived pursuant to subdivision (2) of this
+32 subsection.
+33 2. Collectors shall, on the day of their annual
+34 settlement with the county governing body, file with
+35 governing body a statement, under oath, of the amount so
+36 received, and from whom received, and settle with the
+37 governing body therefor; but, interest shall not be
+38 chargeable against persons who are absent from their homes,
+39 and engaged in the military service of this state or of the
+40 United States. The provisions of this section shall apply
+41 to the City of St. Louis, so far as the same relates to the
+42 addition of such interest, which, in such city, shall be
+43 collected and accounted for by the collector as other taxes,
+44 for which he shall receive no compensation.
+45 3. Whenever any collector of the revenue in the state
+46 fails or refuses to collect the penalty provided for in this
+47 section on state and county taxes, it shall be the duty of
+48 the director of revenue and county clerk to charge such
+
+SB 68 3
+49 collectors with the amount of interest due thereon, as shown
+50 by the returns of the county clerk, and such collector shall
+51 be liable to the penalties as provided for in section
+52 139.270.
+53 4. For purposes of this section and other provisions
+54 of law relating to the timely payment of taxes due on any
+55 real or personal property, payments for taxes due on any
+56 real or personal property which are delivered by United
+57 States mail to the collector, the collector's office, or
+58 other officer or office designated by the county or city to
+59 receive such payments, of the appropriate county or city,
+60 shall be deemed paid as of the postmark date stamped on the
+61 envelope or other cover in which such payment is mailed. In
+62 the event any payment of taxes due is sent by registered or
+63 certified mail, the date of registration or certification
+64 shall be deemed the postmark date. No additional tax or
+65 penalty shall be imposed under this section on any taxpayer
+66 whose payment is delivered by United States mail, if the
+67 postmark date stamped on the envelope or other cover
+68 containing such payment falls within the prescribed period
+69 or on or before the prescribed date, including any extension
+70 granted, for making the payment or if the postmaster for the
+71 jurisdiction where the payment was mailed verifies in
+72 writing that the payment was deposited in the United States
+73 mail within the prescribed period or on or before the
+74 prescribed date, including any extension granted, for making
+75 the payment, and was delayed in delivery because of an error
+76 by the United States postal service and not because of an
+77 error by the taxpayer. In the absence of a postmark, or if
+78 the postmark is illegible or otherwise inconclusive, the
+79 collector may use the collector's judgment regarding the
+
+SB 68 4
+80 timeliness of the payment contained therein and shall
+81 document such decision.
+1 140.010. 1. All real estate upon which the taxes
+2 remain unpaid on the first day of [January] June, annually,
+3 are delinquent, and the county collector shall enforce the
+4 lien of the state thereon, as required by this chapter. Any
+5 failure to properly return the delinquent list, as required
+6 by this chapter, in no way affects the validity of the
+7 assessment and levy of taxes, nor of the foreclosure and
+8 sale by which the collection of the taxes is enforced, nor
+9 in any manner affects the lien of the state on the
+10 delinquent real estate for the taxes unpaid thereon.
+11 2. Alternatively, any county may, by adoption of a
+12 resolution or order of the county commission of such county,
+13 elect to operate under the provisions of sections 141.210 to
+14 141.810 for any parcel. Any county electing to operate as
+15 such shall be called a "partial opt-in county". No county
+16 eligible to establish a land bank agency under subsection 1
+17 of section 140.981 shall elect to operate as a partial opt-
+18 in county unless the county first elects to establish a land
+19 bank agency as provided in subsection 1 of section 140.981.
+20 In accordance with section 141.290, after the adoption of
+21 such resolution or order by a county commission, the
+22 collector of the county shall decide which tax delinquent
+23 parcels shall proceed according to the provisions of
+24 sections 141.210 to 141.810. Such parcels shall be exempt
+25 from the provisions of sections 140.030 to 140.722. The
+26 collector shall remove such parcels from any list of parcels
+27 advertised for first, second, third, or post-third sales.
+1 140.730. 1. Tangible personal property taxes assessed
+2 on and after January 1, 1946, and all personal taxes
+3 delinquent at that date, shall constitute a debt, as of the
+
+SB 68 5
+4 date on which such taxes were levied for which a personal
+5 judgment may be recovered against the party assessed with
+6 such taxes before any court of this state having
+7 jurisdiction.
+8 2. All actions commenced pursuant to this law shall be
+9 prosecuted in the name of the state of Missouri, at the
+10 relation and to the use of the collector and against the
+11 person or persons named in the tax bill, and in one petition
+12 and in one count thereof may be included the said taxes for
+13 all such years as may be delinquent and unpaid, and said
+14 taxes shall be set forth in a tax bill or bills of said
+15 personal back taxes duly authenticated by the certificate of
+16 the collector and filed with the petition; and said tax bill
+17 or tax bills so certified shall be prima facie evidence that
+18 the amount claimed in said suit is just and correct, and all
+19 notices and process in suits pursuant to this chapter shall
+20 be sued and served in the same manner as in civil actions,
+21 and the general laws of this state as to practice and
+22 proceedings and appeals and writs of error in civil cases
+23 shall apply, as far as applicable, to the above actions;
+24 provided, however, that in no case shall the state, county,
+25 city or collector be liable for any costs nor shall any be
+26 taxed against them or any of them.
+27 3. For the purpose of this chapter, personal tax bills
+28 shall become delinquent on the first day of [January] June
+29 following the year the taxes are due, and suits thereon may
+30 be instituted on and after the first day of [February] July
+31 following, and within three years from said day. If the
+32 collector, after using due diligence, is unable to collect
+33 any personal property taxes charged in the delinquent tax
+34 list within three years following the year the taxes are
+35 due, the collector may remove such personal property taxes
+
+SB 68 6
+36 from the delinquent or back taxes books in the same manner
+37 as real estate is removed under section 137.260. Such
+38 abated amounts shall be reported on the annual settlement
+39 made by a collector of revenue.
+40 4. Said personal tax shall be presented and allowed
+41 against the estates of deceased or insolvent debtors, in the
+42 same manner and with like effect, as other indebtedness of
+43 said debtors. The remedy hereby provided for the collection
+44 of personal tax bills is cumulative, and shall not in any
+45 manner impair other methods existing or hereafter provided
+46 for the collection of the same.
+✓

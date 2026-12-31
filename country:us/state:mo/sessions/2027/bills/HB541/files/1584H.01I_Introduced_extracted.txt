@@ -1,0 +1,213 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 541
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE SHAWAN.
+1584H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 143.011, RSMo, and to enact in lieu thereof three new sections relating to
+taxation, with a severability clause and a contingent effective date for a certain
+section.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 143.011, RSMo, is repealed and three new sections enacted in lieu
+2 thereof, to be known as sections 143.011, 146.200, and 146.205, to read as follows:
+143.011. 1. A tax is hereby imposed for every [taxable] tax year on the Missouri
+2 taxable income of every resident. The tax shall be determined by applying the tax table or the
+3 rate provided in section 143.021, which is based upon the following rates:
+4 If the Missouri taxable income is: The tax is:
+5 Not over $1,000.00 1 1/2% of the Missouri taxable income
+6 Over $1,000 but not over $2,000 $15 plus 2% of excess over $1,000
+7 Over $2,000 but not over $3,000 $35 plus 2 1/2% of excess over $2,000
+8 Over $3,000 but not over $4,000 $60 plus 3% of excess over $3,000
+9 Over $4,000 but not over $5,000 $90 plus 3 1/2% of excess over $4,000
+10 Over $5,000 but not over $6,000 $125 plus 4% of excess over $5,000
+11 Over $6,000 but not over $7,000 $165 plus 4 1/2% of excess over $6,000
+12 Over $7,000 but not over $8,000 $210 plus 5% of excess over $7,000
+13 Over $8,000 but not over $9,000 $260 plus 5 1/2% of excess over $8,000
+14 Over $9,000 $315 plus 6% of excess over $9,000
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 541 2
+15 2. (1) Notwithstanding the provisions of subsection 1 of this section to the contrary,
+16 beginning with the 2023 calendar year, the top rate of tax pursuant to subsection 1 of this
+17 section shall be four and ninety-five hundredths percent.
+18 (2) The modification of tax rates made pursuant to this subsection shall apply only to
+19 tax years that begin on or after January 1, 2023.
+20 (3) The director of the department of revenue shall, by rule, adjust the tax table
+21 provided in subsection 1 of this section to effectuate the provisions of this subsection. The
+22 top remaining rate of tax shall apply to all income in excess of seven thousand dollars, as
+23 adjusted pursuant to subsection [5] 6 of this section.
+24 3. (1) In addition to the rate reduction under subsection 2 of this section, beginning
+25 with the 2024 calendar year, the top rate of tax under subsection 1 of this section may be
+26 reduced by fifteen hundredths of a percent. A reduction in the rate of tax shall take effect on
+27 January first of a calendar year and such reduced rates shall continue in effect until the next
+28 reduction occurs.
+29 (2) A reduction in the rate of tax shall only occur if the amount of net general revenue
+30 collected in the previous fiscal year exceeds the highest amount of net general revenue
+31 collected in any of the three fiscal years prior to such fiscal year by at least one hundred
+32 seventy-five million dollars.
+33 (3) Any modification of tax rates under this subsection shall only apply to tax years
+34 that begin on or after a modification takes effect.
+35 (4) The director of the department of revenue shall, by rule, adjust the tax tables under
+36 subsection 1 of this section to effectuate the provisions of this subsection.
+37 4. (1) In addition to the rate reductions under subsections 2 and 3 of this section,
+38 beginning with the calendar year immediately following the calendar year in which a
+39 reduction is made pursuant to subsection 3 of this section, the top rate of tax under subsection
+40 1 of this section may be further reduced over a period of years. Each reduction in the top rate
+41 of tax shall be by one-tenth of a percent and no more than one reduction shall occur in a
+42 calendar year. No more than three reductions shall be made under this subsection.
+43 Reductions in the rate of tax shall take effect on January first of a calendar year and such
+44 reduced rates shall continue in effect until the next reduction occurs.
+45 (2) (a) A reduction in the rate of tax shall only occur if:
+46 a. The amount of net general revenue collected in the previous fiscal year exceeds the
+47 highest amount of net general revenue collected in any of the three fiscal years prior to such
+48 fiscal year by at least two hundred million dollars; and
+49 b. The amount of net general revenue collected in the previous fiscal year exceeds the
+50 amount of net general revenue collected in the fiscal year five years prior, adjusted annually
+51 by the percentage increase in inflation over the preceding five fiscal years.
+
+HB 541 3
+52 (b) The amount of net general revenue collected required by subparagraph a. of
+53 paragraph (a) of this subdivision in order to make a reduction pursuant to this subsection shall
+54 be adjusted annually by the percent increase in inflation beginning with January 2, 2023.
+55 (3) Any modification of tax rates under this subsection shall only apply to tax years
+56 that begin on or after a modification takes effect.
+57 (4) The director of the department of revenue shall, by rule, adjust the tax tables under
+58 subsection 1 of this section to effectuate the provisions of this subsection. The bracket for
+59 income subject to the top rate of tax shall be eliminated once the top rate of tax has been
+60 reduced below the rate applicable to such bracket, and the top remaining rate of tax shall
+61 apply to all income in excess of the income in the second highest remaining income bracket.
+62 5. (1) In addition to the rate reductions pursuant to subsections 2 to 4 of this
+63 section, beginning with the 2029 calendar year, the top rate of tax pursuant to subsection
+64 1 of this section may be reduced by seventeen-hundredths of one percent. Such
+65 reduction in the rate of tax shall take effect on January first of a calendar year following
+66 the close of the calendar year in which an institution is first subject to the tax referred to
+67 in subdivision (2) of this subsection. Only one reduction in the top rate of tax shall occur
+68 under this subsection.
+69 (2) The reduction in the rate of tax under this subsection shall occur only if one
+70 or more institutions are subject to the tax imposed on the endowments of institutions of
+71 higher education pursuant to section 146.200.
+72 (3) The modification of tax rates under this subsection shall apply only to tax
+73 years that begin on or after the date the modification takes effect.
+74 (4) The director of the department of revenue shall, by rule, adjust the tax tables
+75 under subsection 1 of this section to effectuate the provisions of this subsection.
+76 6. Beginning with the 2017 calendar year, the brackets of Missouri taxable income
+77 identified in subsection 1 of this section shall be adjusted annually by the percent increase in
+78 inflation. The director shall publish such brackets annually beginning on or after October 1,
+79 2016. Modifications to the brackets shall take effect on January first of each calendar year
+80 and shall apply to tax years beginning on or after the effective date of the new brackets.
+81 [6.] 7. As used in this section, the following terms mean:
+82 (1) "CPI", the Consumer Price Index for All Urban Consumers for the United States
+83 as reported by the Bureau of Labor Statistics, or its successor index;
+84 (2) "CPI for the preceding calendar year", the average of the CPI as of the close of the
+85 twelve-month period ending on August thirty-first of such calendar year;
+86 (3) "Net general revenue collected", all revenue deposited into the general revenue
+87 fund, less refunds and revenues originally deposited into the general revenue fund but
+88 designated by law for a specific distribution or transfer to another state fund;
+
+HB 541 4
+89 (4) "Percent increase in inflation", the percentage, if any, by which the CPI for the
+90 preceding calendar year exceeds the CPI for the year beginning September 1, 2014, and
+91 ending August 31, 2015.
+146.200. 1. As used in this section, the following terms shall mean:
+2 (1) "Aggregate fair market value", the value determined by a reasonable
+3 approximation of the fair market value of the assets in the endowment of an institution
+4 of higher education as of the last day of the qualifying institution's tax year;
+5 (2) "Endowment", a permanent fund held by an institution of higher education
+6 that:
+7 (a) Consists of property, cash, cash equivalents, stocks, bonds, or any other
+8 marketable security;
+9 (b) Is used for purposes indicated by donors to such fund or for other purposes
+10 related to the mission of the institution of higher education; and
+11 (c) Attempts to maintain and grow the principal of such fund, while annually
+12 disbursing all or part of investment earnings generated by the fund;
+13 (3) "Qualifying institution of higher education", an institution of higher
+14 education that:
+15 (a) Is affiliated with, or provides medical faculty to, any abortion facility, as such
+16 term is defined in section 188.015;
+17 (b) Offers specific medical residencies or fellowships that offer training in
+18 performing or inducing abortions; or
+19 (c) Supports in any manner any abortion facility where abortions are performed
+20 or induced when not necessary to save the life of the mother.
+21 2. For all tax years beginning on or after January 1, 2028, a tax is hereby
+22 imposed on the endowment of a qualifying institution of higher education at a rate of
+23 one and nine-tenths percent of the aggregate fair market value of the assets of such
+24 endowment.
+25 3. The qualifications to become a qualifying institution of higher education shall
+26 be met if at any point in an institution's tax year, such institution meets at least one of
+27 the criteria listed under subdivision (3) of subsection 1 of this section. Any institution
+28 that becomes a qualifying institution of higher education on or after January 1, 2028,
+29 shall remain subject to the tax imposed under this section regardless of whether such
+30 institution no longer meets the definition of a qualifying institution of higher education.
+31 4. Revenues generated by the tax imposed under this section shall be deposited
+32 in the general revenue fund.
+33 5. The department of revenue shall promulgate rules to implement the
+34 provisions of this section. Any rule or portion of a rule, as that term is defined in section
+
+HB 541 5
+35 536.010, that is created under the authority delegated in this section shall become
+36 effective only if it complies with and is subject to all of the provisions of chapter 536 and,
+37 if applicable, section 536.028. This section and chapter 536 are nonseverable and if any
+38 of the powers vested with the general assembly pursuant to chapter 536 to review, to
+39 delay the effective date, or to disapprove and annul a rule are subsequently held
+40 unconstitutional, then the grant of rulemaking authority and any rule proposed or
+41 adopted after August 28, 2027, shall be invalid and void.
+146.205. 1. As used in this section, the following terms shall mean:
+2 (1) "Aggregate fair market value", the value determined by a reasonable
+3 approximation of the fair market value of the assets in the endowment of an institution
+4 of higher education as of the last day of such institution's tax year;
+5 (2) "Endowment", a permanent fund held by an institution of higher education
+6 that:
+7 (a) Consists of property, cash, cash equivalents, stocks, bonds, or any other
+8 marketable security;
+9 (b) Is used for purposes indicated by donors to such fund or for other purposes
+10 related to the mission of the institution of higher education; and
+11 (c) Attempts to maintain and grow the principal of such fund, while annually
+12 disbursing all or part of investment earnings generated by the fund;
+13 (3) "Institution of higher education", any public or private college or university
+14 located in this state that offers a course of study leading to an associate, baccalaureate,
+15 or higher degree.
+16 2. For all tax years beginning on or after the January first immediately following
+17 the date this section becomes effective, a tax is hereby imposed on the endowment of
+18 every institution of higher education at a rate of three and eight-tenths percent of the
+19 aggregate fair market value of the assets of such endowment.
+20 3. The qualifications to become an institution of higher education shall be met if
+21 at any point in the college or university's tax year, such college or university meets the
+22 criteria listed under subdivision (3) of subsection 1 of this section.
+23 4. Revenues generated by the tax imposed under this section shall be deposited
+24 to the credit of the general revenue fund.
+25 5. The department of revenue may promulgate all necessary rules and
+26 regulations for the administration of this section. Any rule or portion of a rule, as that
+27 term is defined in section 536.010, that is created under the authority delegated in this
+28 section shall become effective only if it complies with and is subject to all of the
+29 provisions of chapter 536 and, if applicable, section 536.028. This section and chapter
+30 536 are nonseverable and if any of the powers vested with the general assembly
+
+HB 541 6
+31 pursuant to chapter 536 to review, to delay the effective date, or to disapprove and annul
+32 a rule are subsequently held unconstitutional, then the grant of rulemaking authority
+33 and any rule proposed or adopted after the effective date of this section, shall be invalid
+34 and void.
+35 6. This section shall become effective only as provided in section C of this act.
+Section B. If any provision of subsection 5 of section 143.011, section 146.200, or the
+2 application thereof to any person or circumstance is held invalid, such determination shall not
+3 affect the other provisions or applications of section A of this act which may be given effect
+4 without the invalid provision or application, and to that end the provisions of section A of this
+5 act are severable.
+Section C. The enactment of section 146.205 of section A of this act shall become
+2 effective upon the entry of a final judgment by a court of competent jurisdiction, from which
+3 no further appeal may be taken, holding that section 146.200, or any provision thereof, is
+4 invalid or unconstitutional. Section 146.205 shall become effective on the first day of the
+5 month following the date such judgment becomes final, and on such date section 146.200 and
+6 subsection 5 of section 143.011 of this act shall have no further force or effect. The director
+7 of revenue shall notify the revisor of statutes when such judgment becomes final.
+�

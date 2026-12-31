@@ -1,0 +1,271 @@
+Title: 
+Official Title: 
+Source: versions - 1074S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 40
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HUDSON.
+1074S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 537, RSMo, by adding thereto one new section relating to abusive physical
+accessibility litigation.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 537, RSMo, is amended by adding thereto
+2 one new section, to be known as section 537.1255, to read as
+3 follows:
+1 537.1255. 1. This section shall be known and may be
+2 cited as the "Act Against Abusive Physical Accessibility
+3 Litigation".
+4 2. As used in this section, the following terms mean:
+5 (1) "Access violation", an alleged failure of a
+6 physical feature or condition of a facility located in this
+7 state to comply with applicable accessibility requirements
+8 under Title II or Title III of the federal Americans with
+9 Disabilities Act, 42 U.S.C. Sections 12131 to 12189, or
+10 state law, including requirements concerning parking areas,
+11 accessible routes, entrances, doors, ramps, restrooms,
+12 service counters, and other physical features;
+13 (2) "Correction", measures that bring the condition
+14 identified in an alleged access violation into compliance
+15 with applicable law. For a public entity, correction
+16 includes a lawful alternative method of providing program
+17 access when such method satisfies the applicable
+
+SB 40 2
+18 accessibility obligation. Correction shall not require
+19 alteration of a feature that applicable law does not require
+20 to be altered;
+21 (3) "Covered person", an individual or entity that
+22 owns, leases, leases to, operates, or is alleged to be
+23 legally responsible for the accessibility of a facility,
+24 including the state of Missouri or any political subdivision
+25 thereof and all boards, commissions, agencies, institutions,
+26 authorities, and bodies politic and corporate of the state
+27 created by or in accordance with state law or regulations;
+28 (4) "Facility", a building, structure, site, or
+29 portion thereof located in this state that is a place of
+30 public accommodation or commercial facility subject to Title
+31 III of the federal Americans with Disabilities Act, or a
+32 facility of a public entity subject to Title II of such act,
+33 including associated parking areas and accessible routes;
+34 (5) "Sufficient written notice", written notice
+35 identifying the facility and describing each alleged access
+36 violation and its location in sufficient detail to permit
+37 investigation and correction. A petition or complaint
+38 served upon a defendant constitutes sufficient written
+39 notice to the extent it provides such detail.
+40 3. (1) The attorney general under section 507.070 on
+41 behalf of a class of covered persons who are subject to
+42 litigation alleging an access violation, or any covered
+43 person who is subject to such litigation, may file a civil
+44 action in any court of competent jurisdiction within this
+45 state against the party, attorney, or law firm that
+46 initiated or maintained such litigation for a determination
+47 as to whether the litigation is abusive litigation.
+48 (2) In determining whether litigation alleging an
+49 access violation constitutes abusive litigation, the court
+
+SB 40 3
+50 shall consider the totality of the circumstances to
+51 determine whether the primary purpose of the litigation is
+52 obtaining a payment from a defendant due to the costs of
+53 defending the action in court. The court may assess the
+54 following factors and any other factors it deems relevant:
+55 (a) Whether the same plaintiff, attorney, or law firm
+56 has filed a high number of substantially similar lawsuits
+57 without meaningful efforts to resolve or improve
+58 accessibility;
+59 (b) Whether the plaintiff provided the defendant with
+60 reasonable notice and an opportunity to correct the alleged
+61 barrier prior to filing suit;
+62 (c) Any history of sanctions or findings of bad faith
+63 against the plaintiff or counsel;
+64 (d) The nature of settlement discussions and the
+65 reasonableness of settlement offers and refusals to settle.
+66 Such settlement information shall be used only as provided
+67 by this section and shall not otherwise alter the rules of
+68 evidence applicable to the court; and
+69 (e) Whether any factors under Missouri supreme court
+70 rule 55.03(b) exist in the litigation and whether sanctions
+71 are appropriate under Missouri supreme court rule 55.03(c).
+72 4. (1) A covered person may qualify for the
+73 rebuttable presumption under this subsection by bringing the
+74 condition identified in sufficient written notice into
+75 compliance with applicable law within one hundred eighty
+76 days after receipt of such notice, subject to subdivision
+77 (2) of this subsection. A condition already in compliance
+78 with applicable law shall also qualify upon documentation of
+79 such compliance within that period. No admission of a
+80 violation or alteration not required by applicable law shall
+81 be required.
+
+SB 40 4
+82 (2) The correction period shall be extended once for
+83 thirty additional days if, before the initial period
+84 expires, the covered person provides the person giving
+85 notice or such person's attorney with a written explanation
+86 identifying the work remaining, the anticipated completion
+87 date, and reasonably available documentation demonstrating
+88 that permitting, procurement, construction, material
+89 availability, or weather conditions beyond the covered
+90 person's reasonable control delayed completion despite
+91 diligent efforts. Failure to timely initiate or pursue
+92 necessary action shall not justify an extension. Neither
+93 consent of the claimant nor advance court approval shall be
+94 required. Qualification for the extension remains subject
+95 to judicial review.
+96 (3) (a) To invoke the presumption, the covered person
+97 shall provide the person giving notice or such person's
+98 attorney, or the plaintiff or plaintiff's attorney if
+99 litigation is pending, written notice describing the
+100 correction or existing compliance and reasonably sufficient
+101 supporting documentation.
+102 (b) Such documentation may include photographs,
+103 measurements, invoices, inspection reports, or other
+104 relevant evidence. This section shall not require an expert
+105 certification in every case or limit the court's authority
+106 to determine the sufficiency of the evidence. No separate
+107 deadline to commence work or submit a corrective action plan
+108 within the initial correction period shall be a condition of
+109 qualification.
+110 (4) Upon a finding that the covered person has
+111 satisfied subdivisions (1) to (3) of this subsection and
+112 afforded a reasonable opportunity to verify compliance after
+113 receipt of the notice under subdivision (3) of this
+
+SB 40 5
+114 subsection, there shall be a rebuttable presumption, solely
+115 for purposes of an action under this section, that a claim
+116 filed or maintained thereafter is abusive to the extent it
+117 seeks prospective relief requiring correction of the same
+118 condition. The court shall consider the factual and legal
+119 basis for continued pursuit of such relief, including any
+120 evidence of disputed compliance or a credible risk of
+121 recurrence. A bare assertion of disputed compliance shall
+122 not, without a reasonable supporting basis, defeat the
+123 presumption.
+124 (5) The presumption shall not arise solely because a
+125 plaintiff seeks relief otherwise available under applicable
+126 law for a past injury, a reasonable determination of
+127 disputed compliance, or fees otherwise authorized by law.
+128 The presence of such a request shall not immunize other
+129 conduct independently determined to be abusive. Each
+130 alleged violation shall be evaluated separately. The
+131 presumption shall not extend to an uncorrected or different
+132 violation or an actual recurrence after correction.
+133 Reasserting the same alleged violation in an amended
+134 pleading shall not restart its correction period, provided
+135 that a newly identified violation shall have its own period
+136 beginning with sufficient written notice of that violation.
+137 (6) The court may determine qualification upon
+138 completion of correction or documentation of existing
+139 compliance and satisfaction of the notice and verification
+140 requirements, without awaiting expiration of the applicable
+141 correction period. Failure to qualify shall not preclude a
+142 determination under subsection 3 of this section. Nothing
+143 in this subsection shall prevent a motion to dismiss or
+144 consideration of independently abusive conduct before the
+
+SB 40 6
+145 correction period expires. This subsection shall be known
+146 and may be cited as the "Safe Harbor Provision".
+147 5. The attorney general may intervene or bring an
+148 action on behalf of covered persons that are the targets of
+149 abusive physical accessibility litigation as defined in this
+150 section. The attorney general may also issue guidance or
+151 determinations clarifying when litigation practices are
+152 deemed abusive, but such determinations shall not preclude
+153 legitimate accessibility enforcement actions. The attorney
+154 general may provide optional forms for notices of alleged
+155 violations, corrective action plans, notices of compliance,
+156 and requests for review of alleged abusive litigation. Use
+157 of such forms shall not be required to qualify under this
+158 section.
+159 6. (1) If the trier of fact determines that a person
+160 bringing an action under subsection 3 of this section is a
+161 defendant in abusive litigation, the court may award
+162 reasonable attorney's fees and costs incurred in bringing
+163 the action under subsection 3 of this section and defending
+164 against the abusive litigation. In addition, the court may
+165 award punitive damages or sanctions not to exceed three
+166 times the amount of attorney's fees awarded by the court.
+167 (2) An award under this subsection may be assessed
+168 against a party, attorney, or law firm found by the court,
+169 after notice and an opportunity to be heard, to be legally
+170 responsible for initiating or maintaining the abusive
+171 litigation. The court shall make findings identifying the
+172 abusive conduct attributable to each person or entity
+173 against whom an award is assessed and the basis and amount
+174 of that person's or entity's responsibility. A law firm's
+175 responsibility may be based on its direction, authorization,
+176 or knowing participation in the conduct found abusive.
+
+SB 40 7
+177 Association as counsel, without a finding of responsibility
+178 for abusive conduct, shall not alone establish liability.
+179 No duplicate recovery shall be permitted.
+180 7. At the conclusion of the litigation alleging an
+181 access violation, the court shall review any determination
+182 that such litigation is abusive and any award of attorney's
+183 fees under the Missouri supreme court rules of professional
+184 conduct to determine the reasonableness of the award before
+185 issuing a judgment. No finding or award under this section
+186 shall impose liability for constitutionally protected
+187 petitioning activity or conflict with applicable federal
+188 standards governing liability or recovery of attorney's
+189 fees. Compliance with the provisions of subsection 4 of
+190 this section shall not alone establish that the original
+191 filing of a claim was abusive. The presumptions and
+192 remedies established by this section shall not alter the
+193 elements, burdens of proof, or remedies of an underlying
+194 federal claim.
+195 8. Nothing in this section shall be construed to:
+196 (1) Modify applicable accessibility standards or
+197 excuse compliance with such standards;
+198 (2) Impose a prerequisite to an action arising under
+199 federal law, stay such action, restrict a remedy or
+200 attorney's fee authorized by federal law, or impose
+201 liability for constitutionally protected petitioning
+202 activity;
+203 (3) Limit enforcement by a governmental agency acting
+204 within its lawful authority or the availability of temporary
+205 or preliminary relief otherwise authorized by law;
+206 (4) Apply to employment or housing discrimination
+207 claims or claims of intentional refusal of service
+208 independent of an alleged physical access violation; or
+
+SB 40 8
+209 (5) Waive sovereign immunity or any other immunity or
+210 defense otherwise available to a public entity.
+211 9. (1) This section shall apply to litigation pending
+212 on August 28, 2027, and litigation commenced after August
+213 28, 2027, subject to this subsection. For litigation
+214 pending on August 28, 2027, a covered person may qualify
+215 under subsection 4 of this section. Solely for calculating
+216 the periods under subsection 4 of this section, sufficient
+217 written notice received before August 28, 2027, shall be
+218 deemed received on August 28, 2027. Corrective measures and
+219 documentation of compliance predating August 28, 2027, shall
+220 be credited. A covered person relying on earlier compliance
+221 shall provide the notice required under subdivision (3) of
+222 subsection 4 of this section on or after August 28, 2027.
+223 (2) No presumption or liability shall arise under this
+224 section solely from filing litigation or failing to provide
+225 notice before August 28, 2027. No damages, sanctions, or
+226 attorney's fees shall be imposed under this section for
+227 conduct occurring before August 28, 2027. Any award based
+228 on conduct after August 28, 2027, shall be limited to fees
+229 and costs attributable to such conduct and any punitive
+230 damages or sanctions authorized by subsection 6 of this
+231 section.
+232 (3) This section shall not reopen a final judgment or
+233 impair an enforceable settlement agreement or a vested
+234 substantive right.
+✓

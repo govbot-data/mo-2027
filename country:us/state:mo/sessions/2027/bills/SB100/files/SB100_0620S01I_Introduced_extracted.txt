@@ -1,0 +1,67 @@
+Title: 
+Official Title: 
+Source: versions - 0620S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 100
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BECK.
+0620S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to automatic renewals.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 one new section, to be known as section 407.1428, to read as
+3 follows:
+1 407.1428. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Automatic renewal", a plan or arrangement in
+4 which a paid subscription or purchasing agreement is
+5 automatically renewed at the end of a definite term for a
+6 subsequent term;
+7 (2) "Consumer", a natural person who buys or leases
+8 goods, services, or digital products primarily for personal,
+9 family, or household use.
+10 2. Any person or entity that sells or offers to sell
+11 goods or services to consumers under an automatic renewal
+12 shall:
+13 (1) Provide to a consumer written notice of any price
+14 increase of an automatic renewal at least fifteen days
+15 before charging the consumer's credit card, debit card, or
+16 third-party payment account;
+17 (2) Provide to a consumer a cancellation policy and
+18 information on how to cancel the automatic renewal in clear
+
+SB 100 2
+19 form at least fifteen days before charging the consumer's
+20 credit card, debit card, or third-party payment account in
+21 the event the price of the automatic renewal is increased;
+22 and
+23 (3) Obtain the consumer's affirmative consent to any
+24 price increase of the automatic renewal terms prior to
+25 charging the consumer's credit card, debit card, or third-
+26 party payment account.
+27 3. (1) A seller shall provide a simple, free of
+28 charge, and timely mechanism for cancellation of an
+29 automatic renewal to a consumer.
+30 (2) If a consumer enters into an automatic renewal
+31 agreement online, the seller shall allow the consumer to
+32 cancel the agreement entirely online through a prominent
+33 direct link, button, or pre-formatted email template without
+34 requiring telephone calls or intermediate waiting periods.
+35 4. Any person may report violations of this section to
+36 the attorney general. Any violation of this section shall
+37 be considered an unlawful practice pursuant to the Missouri
+38 merchandising practices act, as provided in section
+39 407.020. Provisions of this section shall be enforced
+40 pursuant to the provisions of sections 407.005 to 407.315.
+41 5. Nothing in this section shall preclude a consumer
+42 from bringing a private civil action for any violation of
+43 this section.
+✓

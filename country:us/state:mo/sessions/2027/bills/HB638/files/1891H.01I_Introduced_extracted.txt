@@ -1,0 +1,292 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 638
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HEIN.
+1891H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 144.014 and 144.810, RSMo, and to enact in lieu thereof two new sections
+relating to sales and use tax.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 144.014 and 144.810, RSMo, are repealed and two new sections
+2 enacted in lieu thereof, to be known as sections 144.014 and 144.810, to read as follows:
+144.014. 1. Notwithstanding other provisions of law to the contrary, beginning
+2 October 1, 1997, and ending on December 31, 2027, except as provided under subsection
+3 2 of this section,the tax levied and imposed under this chapter on all retail sales of food shall
+4 be at the rate of one percent. The revenue derived from the one percent rate pursuant to this
+5 section shall be deposited by the state treasurer in the school district trust fund and shall be
+6 distributed as provided in section 144.701.
+7 2. Notwithstanding any provision of law to the contrary, beginning January 1,
+8 2028, no state sales or use tax shall be levied or imposed on any retail sale of food in this
+9 state. The exemption granted under this subsection shall not apply to local sales tax as
+10 defined under section 32.085 or local use tax levied or imposed as authorized by law.
+11 3. For the purposes of this section, the term "food" shall include only those products
+12 and types of food for which [food stamps] benefits may be redeemed pursuant to the
+13 provisions of the [Federal Food Stamp Program] Supplemental Nutrition Assistance
+14 Program as contained in 7 U.S.C. Section 2012, as that section now reads or as it may be
+15 amended hereafter, and shall include food dispensed by or through vending machines. For
+16 the purpose of this section, except for vending machine sales, the term "food" shall not
+17 include food or drink sold by any establishment where the gross receipts derived from the sale
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 638 2
+18 of food prepared by such establishment for immediate consumption on or off the premises of
+19 the establishment constitutes more than eighty percent of the total gross receipts of that
+20 establishment, regardless of whether such prepared food is consumed on the premises of that
+21 establishment, including, but not limited to, sales of food by any restaurant, fast food
+22 restaurant, delicatessen, eating house, or café.
+144.810. 1. As used in this section, unless the context clearly indicates otherwise, the
+2 following terms mean:
+3 (1) "Commencement of commercial operations", shall be deemed to occur during the
+4 first calendar year for which the data storage center is first available for use by the operating
+5 taxpayer, or first capable of being used by the operating taxpayer, as a data storage center;
+6 (2) "Constructing taxpayer", if more than one taxpayer is responsible for a project, the
+7 taxpayer responsible for the construction of the facility, as opposed to the taxpayer
+8 responsible for the ongoing operations of the facility;
+9 (3) "County average wage", the average wages in each county as determined by the
+10 department of economic development for the most recently completed full calendar year.
+11 However, if the computed county average wage is above the statewide average wage, the
+12 statewide average wage shall be deemed the county average wage for such county for the
+13 purpose of determining eligibility;
+14 (4) "Data storage center" or "facility", a facility constructed, extended, improved, or
+15 operating under this section, provided that such business facility is engaged primarily in:
+16 (a) Data processing, hosting, and related services (NAICS 518210); or
+17 (b) Internet publishing and broadcasting and web search portals (NAICS 519130) at
+18 the business facility;
+19 (5) "Existing facility", an operational data storage center in this state as it existed
+20 prior to August 28, 2015, as determined by the department;
+21 (6) "Expanding facility" or "expanding data storage center", an existing facility or
+22 replacement facility that expands its operations in this state on or after August 28, 2015, and
+23 has net new investment related to the expansion of operations in this state of at least five
+24 million dollars during a period of up to twelve consecutive months and results in the creation
+25 of at least five new jobs during a period of up to twenty-four consecutive months from the
+26 date of conditional approval for an exemption under this section, if the average wage of the
+27 new jobs equals or exceeds one hundred fifty percent of the county average wage. An
+28 expanding facility shall continue to be an expanding facility regardless of a subsequent
+29 change in or addition of operating taxpayers or constructing taxpayers;
+30 (7) "Expanding facility project" or "expanding data storage center project", the
+31 construction, extension, improvement, equipping, and operation of an expanding facility;
+
+HB 638 3
+32 (8) "Investment", shall include the value of real and depreciable personal property,
+33 acquired as part of the new or expanding facility project which is used in the operation of the
+34 facility following conditional approval of an exemption under this section;
+35 (9) "NAICS", the 2007 edition of the North American Industry Classification System
+36 as prepared by the Executive Office of the President, Office of Management and Budget.
+37 Any NAICS sector, subsector, industry group, or industry identified in this section shall
+38 include its corresponding classification in previous and subsequent federal industry
+39 classification systems;
+40 (10) "New data storage center project" or "new facility project", the construction,
+41 extension, improvement, equipping, and operation of a new facility;
+42 (11) "New facility" or "new data storage center", a facility in this state meeting the
+43 following requirements:
+44 (a) The facility is acquired by or leased to an operating taxpayer on or after August
+45 28, 2015. A facility shall be deemed to have been acquired by or leased to an operating
+46 taxpayer on or after August 28, 2015, if the transfer of title to an operating taxpayer, the
+47 transfer of possession under a binding contract to transfer title to an operating taxpayer, or an
+48 operating taxpayer takes possession of the facility under the terms of the lease on or after
+49 August 28, 2015, or if the facility is constructed, erected, or installed by or on behalf of an
+50 operating taxpayer, such construction, erection, or installation is completed on or after August
+51 28, 2015;
+52 (b) Such facility is not an expanding or replacement facility, as defined in this section;
+53 (c) The new facility project investment is at least twenty-five million dollars during a
+54 period of up to thirty-six consecutive months from the date of the conditional approval for an
+55 exemption under this section. If more than one taxpayer is responsible for a project, the
+56 investment requirement may be met by an operating taxpayer, a constructing taxpayer, or a
+57 combination of constructing taxpayers and operating taxpayers; and
+58 (d) At least ten new jobs are created at the new facility during a period of up to thirty-
+59 six consecutive months from the date of conditional approval for an exemption under this
+60 section if the average wage of the new jobs equals or exceeds one hundred fifty percent of the
+61 county average wage;
+62
+63 Any facility which was acquired by an operating or constructing taxpayer from another
+64 person or persons on or after August 28, 2015, and such facility was employed prior to
+65 August 28, 2015, by any other person or persons in the operation of a data storage center shall
+66 not be considered a new facility. A new facility shall continue to be a new facility regardless
+67 of a subsequent change in or addition of operating taxpayers or constructing taxpayers;
+
+HB 638 4
+68 (12) "New job", in the case of a new data storage center project, the total number of
+69 full-time employees located at a new data storage center for a period of up to thirty-six
+70 consecutive months from the date of conditional approval for an exemption under this section.
+71 In the case of an expanding data storage center project, the total number of full-time
+72 employees located at the expanding data storage center that exceeds the greater of the number
+73 of full-time employees located at the project facility on the date of the submission of a project
+74 plan under this section or for the twelve-month period prior to the date of the submission of a
+75 project plan, the average number of full-time employees located at the expanding data storage
+76 center facility. In the event the expanding data storage center facility has not been in
+77 operation for a full twelve-month period at the time of the submission of a project plan, the
+78 total number of full-time employees located at the expanded data storage center that exceeds
+79 the greater of the number of full-time employees located at the project facility on the date of
+80 the submission of a project plan under this section or the average number of full-time
+81 employees for the number of months the expanding data storage center facility has been in
+82 operation prior to the date of the submission of the project plan;
+83 (13) "Notice of intent", a form developed by the department of economic
+84 development, completed by the project taxpayer, and submitted to the department, which
+85 states the project taxpayer's intent to construct or expand a data center and request the
+86 exemptions under this program;
+87 (14) "Operating taxpayer", if more than one taxpayer is responsible for a project, the
+88 taxpayer responsible for the ongoing operations of the facility, as opposed to the taxpayer
+89 responsible for the purchasing or construction of the facility;
+90 (15) "Project taxpayers", each constructing taxpayer and each operating taxpayer for
+91 a data storage center project;
+92 (16) "Replacement facility", a facility in this state otherwise described in subdivision
+93 (6) of this subsection, but which replaces another facility located within the state, which the
+94 taxpayer or a related taxpayer previously operated but discontinued operating within one year
+95 prior to the commencement of commercial operations at the new facility;
+96 (17) "Taxpayer", the purchaser of tangible personal property or a service that is
+97 subject to state or local sales or use tax and from whom state or local sales or use tax is owed.
+98 Taxpayer shall not mean the seller charged by law with collecting the sales tax from the
+99 purchaser.
+100 2. In addition to the exemptions granted under this chapter, project taxpayers for a
+101 new data storage center project shall be entitled, for a project period not to exceed fifteen
+102 years from the date of conditional approval under this section and subject to the requirements
+103 of subsection 3 of this section, to an exemption of one hundred percent of the state and local
+104 sales and use taxes defined, levied, or calculated under section 32.085, sections 144.010 to
+
+HB 638 5
+105 144.525, sections 144.600 to 144.761, or section 238.235, limited to the net fiscal benefit of
+106 the state calculated over a ten-year period, on:
+107 (1) All electrical energy, gas, water, and other utilities including telecommunication
+108 and internet services used in a new data storage center;
+109 (2) All machinery, equipment, and computers used in any new data storage center;
+110 and
+111 (3) All sales at retail of tangible personal property and materials for the purpose of
+112 constructing any new data storage center.
+113
+114 The amount of any exemption provided under this subsection shall not exceed the projected
+115 net fiscal benefit to the state over a period of ten years, as determined by the department of
+116 economic development using the Regional Economic Modeling, Inc., data set.
+117 3. (1) Any data storage center project seeking a tax exemption under subsection 2 of
+118 this section shall submit a notice of intent and a project plan to the department of economic
+119 development, which shall identify each known constructing taxpayer and known operating
+120 taxpayer for the project and include any additional information the department of economic
+121 development may require to determine eligibility for the exemption. The department of
+122 economic development shall review the project plan and determine whether the project is
+123 eligible for the exemption under subsection 2 of this section, conditional upon subsequent
+124 verification by the department that the project meets the requirements in subsection 1 of this
+125 section for a new facility project. The department shall make such conditional determination
+126 within thirty days of submission by the operating taxpayer. Failure of the department to
+127 respond within thirty days shall result in a project plan being deemed conditionally approved.
+128 (2) The department of economic development shall convey conditional approvals to
+129 the department of revenue and the identified project taxpayers. After a conditionally
+130 approved new facility has met the requirements in subsection 1 of this section for a new
+131 facility and the execution of the agreement specified in subsection 6 of this section, the
+132 project taxpayers shall provide proof of the same to the department of economic development.
+133 Upon verification of such proof, the department of economic development shall certify the
+134 new facility to the department of revenue as being eligible for the exemption dating
+135 retroactively to the first day of construction on the new facility. The department of revenue,
+136 upon receipt of adequate proof of the amount of sales taxes paid since the first day of
+137 construction, shall issue a refund of taxes paid but eligible for exemption under subsection 2
+138 of this section to each operating taxpayer and each constructing taxpayer and issue a
+139 certificate of exemption to each new project taxpayer for ongoing exemptions under
+140 subsection 2 of this section. The department of revenue shall issue such a refund within thirty
+141 days of receipt of certification from the department of economic development.
+
+HB 638 6
+142 (3) The commencement of the exemption period may be delayed at the option of the
+143 operating taxpayer, but not more than twenty-four months after the execution of the
+144 agreement required under subsection 6 of this section.
+145 4. In addition to the exemptions granted under this chapter, upon approval by the
+146 department of economic development, project taxpayers for expanding data storage center
+147 projects may, for a period not to exceed ten years, be specifically exempted from state and
+148 local sales and use taxes defined, levied, or calculated under section 32.085, sections 144.010
+149 to 144.525, sections 144.600 to 144.761, or section 238.235 on:
+150 (1) All electrical energy, gas, water, and other utilities including telecommunication
+151 and internet services used in an expanding data storage center which, on an annual basis,
+152 exceeds the amount of electrical energy, gas, water, and other utilities including
+153 telecommunication and internet services used in the existing facility or the replaced facility
+154 prior to the expansion. For purposes of this subdivision only, "amount" shall be measured in
+155 kilowatt hours, gallons, cubic feet, or other measures applicable to a utility service as opposed
+156 to in dollars, to account for increases in utility rates;
+157 (2) All machinery, equipment, and computers used in any expanding data storage
+158 center; and
+159 (3) All sales at retail of tangible personal property and materials for the purpose of
+160 constructing, repairing, or remodeling any expanding data storage center.
+161
+162 The amount of any exemption provided under this subsection shall not exceed the projected
+163 net fiscal benefit to the state over a period of ten years, as determined by the department of
+164 economic development using the Regional Economic Modeling, Inc., data set or comparable
+165 data.
+166 5. (1) Any data storage center project seeking a tax exemption under subsection 4 of
+167 this section shall submit a notice of intent and a project plan to the department of economic
+168 development, which shall identify each known constructing taxpayer and each known
+169 operating taxpayer for the project and include any additional information the department of
+170 economic development may reasonably require to determine eligibility for the exemption.
+171 The department of economic development shall review the project plan and determine
+172 whether the project is eligible for the exemption under subsection 4 of this section,
+173 conditional upon subsequent verification by the department that the project meets the
+174 requirements in subsection 1 of this section for an expanding facility project and the
+175 execution of the agreement specified in subsection 6 of this section. The department shall
+176 make such conditional determination within thirty days of submission by the operating
+177 taxpayer. Failure of the department to respond within thirty days shall result in a project plan
+178 being deemed conditionally approved.
+
+HB 638 7
+179 (2) The department of economic development shall convey such conditional approval
+180 to the department of revenue and the identified project taxpayers. After a conditionally
+181 approved facility has met the requirements in subsection 1 of this section, the project
+182 taxpayers shall provide proof of the same to the department of economic development. Upon
+183 verification of such proof, the department of economic development shall certify the project
+184 to the department of revenue as being eligible for the exemption dating retroactively to the
+185 first day of the expansion of the facility. The department of revenue, upon receipt of adequate
+186 proof of the amount of sales taxes paid since the first day of the expansion of the facility, shall
+187 issue a refund of taxes paid but eligible for exemption under subsection 4 of this section to
+188 any applicable project taxpayer and issue a certificate of exemption to any applicable project
+189 taxpayer for ongoing exemptions under subsection 4 of this section. The department of
+190 revenue shall issue such a refund within thirty days of receipt of certification from the
+191 department of economic development.
+192 (3) The commencement of the exemption period may be delayed at the option of the
+193 operating taxpayer, but not more than twenty-four months after the execution of the
+194 agreement required under subsection 6 of this section.
+195 6. (1) The exemptions in subsections 2 and 4 of this section shall be tied to the new
+196 or expanding facility project. A certificate of exemption in the hands of a taxpayer that is no
+197 longer an operating or constructing taxpayer of the new or expanding facility project shall be
+198 invalid as of the date the taxpayer was no longer an operating or constructing taxpayer of the
+199 new or expanding facility project. New certificates of exemption shall be issued to successor
+200 constructing taxpayers and operating taxpayers at such new or expanding facility projects.
+201 The right to the exemption by successor taxpayers shall exist without regard to subsequent
+202 levels of investment in the new or expanding facility by successor taxpayers.
+203 (2) As a condition of receiving an exemption under subsection 2 or 4 of this section,
+204 the project taxpayers shall enter into an agreement with the department of economic
+205 development providing for repayment penalties in the event the data storage center project
+206 fails to comply with any of the requirements of this section.
+207 (3) The department of revenue shall credit any amounts remitted by the project
+208 taxpayers under this subsection to the fund to which the sales and use taxes exempted would
+209 have otherwise been credited.
+210 7. Any project taxpayer who submits a notice of intent to the department of economic
+211 development to expand a new facility by additional construction, extension, improvement, or
+212 equipping within five years of the date the new facility became operational shall be entitled to
+213 request the department undertake an additional analysis to determine the projected net fiscal
+214 benefit of the expansion to the state over a period of ten years as determined by the
+215 department using the Regional Economic Modeling, Inc., data set or comparable data and
+
+HB 638 8
+216 shall be entitled to an exemption under this section not to exceed such fiscal benefit to the
+217 state for a period of not to exceed fifteen years.
+218 8. The department of economic development and the department of revenue shall
+219 cooperate in conducting random audits to ensure that the intent of this section is followed.
+220 9. Notwithstanding any other provision of law to the contrary, no recipient of an
+221 exemption pursuant to this section shall be eligible for benefits under any business
+222 recruitment tax credit, as defined in section 135.800.
+223 10. The department of economic development and the department of revenue shall
+224 jointly prescribe such rules and regulations necessary to carry out the provisions of this
+225 section. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+226 created under the authority delegated in this section shall become effective only if it complies
+227 with and is subject to all of the provisions of chapter 536 and, if applicable, section 536.028.
+228 This section and chapter 536 are nonseverable, and if any of the powers vested with the
+229 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+230 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+231 rulemaking authority and any rule proposed or adopted after August 28, 2015, shall be invalid
+232 and void.
+233 11. The provisions of this section shall expire August 28, 2027.
+�

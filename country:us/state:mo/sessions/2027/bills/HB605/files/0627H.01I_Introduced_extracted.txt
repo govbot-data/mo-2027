@@ -1,0 +1,854 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 605
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GALLICK.
+0627H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 329, RSMo, by adding thereto fifteen new sections relating to the
+cosmetology licensure compact.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 329, RSMo, is amended by adding thereto fifteen new sections, to
+2 be known as sections 329.310, 329.313, 329.316, 329.319, 329.322, 329.325, 329.328,
+3 329.331, 329.334, 329.337, 329.340, 329.343, 329.346, 329.349, and 329.352, to read as
+4 follows:
+329.310. 1. Sections 329.310 to 329.352 shall be known and may be cited as the
+2 "Cosmetology Licensure Compact".
+3 2. The purpose of this Compact is to facilitate the interstate practice and
+4 regulation of Cosmetology with the goal of improving public access to, and the safety of,
+5 Cosmetology Services and reducing unnecessary burdens related to Cosmetology
+6 licensure. Through this Compact, the Member States seek to establish a regulatory
+7 framework which provides for a new multistate licensing program. Through this new
+8 licensing program, the Member States seek to provide increased value and mobility to
+9 licensed Cosmetologists in the Member States, while ensuring the provision of safe,
+10 effective, and reliable services to the public.
+11 3. This Compact is designed to achieve the following objectives, and the Member
+12 States hereby ratify the same intentions by subscribing hereto:
+13 (1) Provide opportunities for interstate practice by Cosmetologists who meet
+14 uniform requirements for multistate licensure;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 605 2
+15 (2) Enhance the abilities of Member States to protect public health and safety,
+16 and prevent fraud and unlicensed activity within the profession;
+17 (3) Ensure and encourage cooperation between Member States in the licensure
+18 and regulation of the Practice of Cosmetology;
+19 (4) Support relocating military members and their spouses;
+20 (5) Facilitate the exchange of information between Member States related to the
+21 licensure, investigation, and discipline of the Practice of Cosmetology;
+22 (6) Provide for the licensure and mobility of the workforce in the profession,
+23 while addressing the shortage of workers and lessening the associated burdens on the
+24 Member States.
+329.313. As used in this Compact, and except as otherwise provided, the
+2 following definitions shall govern the terms herein:
+3 (1) "Active Military Member" means any person with full-time duty status in
+4 the armed forces of the United States, including members of the National Guard and
+5 Reserve.
+6 (2) "Adverse Action" means any administrative, civil, equitable, or criminal
+7 action permitted by a Member State's laws which is imposed by a State Licensing
+8 Authority or other regulatory body against a Cosmetologist, including actions against
+9 an individual's license or Authorization to Practice such as revocation, suspension,
+10 probation, monitoring of the Licensee, limitation of the Licensee's practice, or any other
+11 Encumbrance on a license affecting an individual's ability to participate in the
+12 Cosmetology industry, including the issuance of a cease and desist order.
+13 (3) "Authorization to Practice" means a legal authorization associated with a
+14 Multistate License permitting the Practice of Cosmetology in that Remote State, which
+15 shall be subject to the enforcement jurisdiction of the State Licensing Authority in that
+16 Remote State.
+17 (4) "Alternative Program" means a non-disciplinary monitoring or
+18 prosecutorial diversion program approved by a Member State's State Licensing
+19 Authority.
+20 (5) "Background Check" means the submission of information for an applicant
+21 for the purpose of obtaining that applicant's criminal history record information, as
+22 further defined in 28 C.F.R. § 20.3(d), from the Federal Bureau of Investigation and the
+23 agency responsible for retaining State criminal or disciplinary history in the applicant's
+24 Home State.
+25 (6) "Charter Member State" means Member States who have enacted legislation
+26 to adopt this Compact where such legislation predates the effective date of this Compact
+27 as defined in section 329.346.
+
+HB 605 3
+28 (7) "Commission" means the government agency whose membership consists of
+29 all States that have enacted this Compact, which is known as the Cosmetology Licensure
+30 Compact Commission, as defined in section 329.334, and which shall operate as an
+31 instrumentality of the Member States.
+32 (8) "Cosmetologist" means an individual licensed in their Home State to practice
+33 Cosmetology.
+34 (9) "Cosmetology", "Cosmetology Services", and the "Practice of Cosmetology"
+35 mean the care and services provided by a Cosmetologist as set forth in the Member
+36 State's statutes and regulations in the State where the services are being provided.
+37 (10) "Current Significant Investigative Information" means:
+38 (a) Investigative Information that a State Licensing Authority, after an inquiry
+39 or investigation that complies with a Member State's due process requirements, has
+40 reason to believe is not groundless and, if proved true, would indicate a violation of that
+41 State's laws regarding fraud or the Practice of Cosmetology; or
+42 (b) Investigative Information that indicates that a Licensee has engaged in fraud
+43 or represents an immediate threat to public health and safety, regardless of whether the
+44 Licensee has been notified and had an opportunity to respond.
+45 (11) "Data System" means a repository of information about Licensees,
+46 including, but not limited to, license status, Investigative Information, and Adverse
+47 Actions.
+48 (12) "Disqualifying Event" means any event which shall disqualify an individual
+49 from holding a Multistate License under this Compact, which the Commission may by
+50 Rule or order specify.
+51 (13) "Encumbered License" means a license in which an Adverse Action
+52 restricts the Practice of Cosmetology by a Licensee, or where said Adverse Action has
+53 been reported to the Commission.
+54 (14) "Encumbrance" means a revocation or suspension of, or any limitation on,
+55 the full and unrestricted Practice of Cosmetology by a State Licensing Authority.
+56 (15) "Executive Committee" means a group of delegates elected or appointed to
+57 act on behalf of, and within the powers granted to them by, the Commission.
+58 (16) "Home State" means the Member State which is a Licensee's primary State
+59 of residence, and where that Licensee holds an active and unencumbered license to
+60 practice Cosmetology.
+61 (17) "Investigative Information" means information, records, or documents
+62 received or generated by a State Licensing Authority pursuant to an investigation or
+63 other inquiry.
+
+HB 605 4
+64 (18) "Jurisprudence Requirement" means the assessment of an individual's
+65 knowledge of the laws and rules governing the Practice of Cosmetology in a State.
+66 (19) "Licensee" means an individual who currently holds a license from a
+67 Member State to practice as a Cosmetologist.
+68 (20) "Member State" means any State that has adopted this Compact.
+69 (21) "Multistate License" means a license issued by and subject to the
+70 enforcement jurisdiction of the State Licensing Authority in a Licensee's Home State,
+71 which authorizes the Practice of Cosmetology in Member States and includes
+72 Authorizations to Practice Cosmetology in all Remote States pursuant to this Compact.
+73 (22) "Remote State" means any Member State, other than the Licensee's Home
+74 State.
+75 (23) "Rule" means any rule or regulation promulgated by the Commission
+76 under this Compact which has the force of law.
+77 (24) "Single-State License" means a Cosmetology license issued by a Member
+78 State that authorizes practice of Cosmetology only within the issuing State and does not
+79 include any authorization outside of the issuing State.
+80 (25) "State" means a State, territory, or possession of the United States and the
+81 District of Columbia.
+82 (26) "State Licensing Authority" means a Member State's regulatory body
+83 responsible for issuing Cosmetology licenses or otherwise overseeing the Practice of
+84 Cosmetology in that State.
+329.316. 1. To be eligible to join this Compact, and to maintain eligibility as a
+2 Member State, a State must:
+3 (1) License and regulate Cosmetology;
+4 (2) Have a mechanism or entity in place to receive and investigate complaints
+5 about Licensees practicing in that State;
+6 (3) Require that Licensees within the State pass a Cosmetology competency
+7 examination prior to being licensed to provide Cosmetology Services to the public in
+8 that State;
+9 (4) Require that Licensees satisfy educational or training requirements in
+10 Cosmetology prior to being licensed to provide Cosmetology Services to the public in
+11 that State;
+12 (5) Implement procedures for considering one or more of the following
+13 categories of information from applicants for licensure: criminal history; disciplinary
+14 history; or Background Check. Such procedures may include the submission of
+15 information by applicants for the purpose of obtaining an applicant's Background
+16 Check as defined herein;
+
+HB 605 5
+17 (6) Participate in the Data System, including through the use of unique
+18 identifying numbers;
+19 (7) Share information related to Adverse Actions with the Commission and other
+20 Member States, both through the Data System and otherwise;
+21 (8) Notify the Commission and other Member States, in compliance with the
+22 terms of the Compact and Rules of the Commission, of the existence of Investigative
+23 Information or Current Significant Investigative Information in the State's possession
+24 regarding a Licensee practicing in that State;
+25 (9) Comply with such Rules as may be enacted by the Commission to administer
+26 the Compact; and
+27 (10) Accept Licensees from other Member States as established herein.
+28 2. Member States may charge a fee for granting a license to practice
+29 Cosmetology.
+30 3. Individuals not residing in a Member State shall continue to be able to apply
+31 for a Member State's Single-State License as provided under the laws of each Member
+32 State. However, the Single-State License granted to these individuals shall not be
+33 recognized as granting a Multistate License to provide services in any other Member
+34 State.
+35 4. Nothing in this Compact shall affect the requirements established by a
+36 Member State for the issuance of a Single-State License.
+37 5. A Multistate License issued to a Licensee by a Home State to a resident of that
+38 State shall be recognized by each Member State as authorizing a Licensee to practice
+39 Cosmetology in each Member State.
+40 6. At no point shall the Commission have the power to define the educational or
+41 professional requirements for a license to practice Cosmetology. The Member States
+42 shall retain sole jurisdiction over the provision of these requirements.
+329.319. 1. To be eligible to apply to their Home State's State Licensing
+2 Authority for an initial Multistate License under this Compact, a Licensee must hold an
+3 active and unencumbered Single-State License to practice Cosmetology in their Home
+4 State.
+5 2. Upon the receipt of an application for a Multistate License, according to the
+6 Rules of the Commission, a Member State's State Licensing Authority shall ascertain
+7 whether the applicant meets the requirements for a Multistate License under this
+8 Compact.
+9 3. If an applicant meets the requirements for a Multistate License under this
+10 Compact and any applicable Rules of the Commission, the State Licensing Authority in
+
+HB 605 6
+11 receipt of the application shall, within a reasonable time, grant a Multistate License to
+12 that applicant, and inform all Member States of the grant of said Multistate License.
+13 4. A Multistate License to practice Cosmetology issued by a Member State's
+14 State Licensing Authority shall be recognized by each Member State as authorizing the
+15 practice thereof as though that Licensee held a Single-State License to do so in each
+16 Member State, subject to the restrictions herein.
+17 5. A Multistate License granted pursuant to this Compact may be effective for a
+18 definite period of time, concurrent with the licensure renewal period in the Home State.
+19 6. To maintain a Multistate License under this Compact, a Licensee must:
+20 (1) Agree to abide by the rules of the State Licensing Authority, and the State
+21 scope of practice laws governing the Practice of Cosmetology, of any Member State in
+22 which the Licensee provides services;
+23 (2) Pay all required fees related to the application and process, and any other
+24 fees which the Commission may by Rule require; and
+25 (3) Comply with any and all other requirements regarding Multistate Licenses
+26 which the Commission may by Rule provide.
+27 7. A Licensee practicing in a Member State is subject to all scope of practice laws
+28 governing Cosmetology Services in that State.
+29 8. The Practice of Cosmetology under a Multistate License granted pursuant to
+30 this Compact will subject the Licensee to the jurisdiction of the State Licensing
+31 Authority, the courts, and the laws of the Member State in which the Cosmetology
+32 Services are provided.
+329.322. 1. A Licensee may hold a Multistate License, issued by their Home
+2 State, in only one Member State at any given time.
+3 2. If a Licensee changes their Home State by moving between two Member
+4 States:
+5 (1) The Licensee shall immediately apply for the reissuance of their Multistate
+6 License in their new Home State. The Licensee shall pay all applicable fees and notify
+7 the prior Home State in accordance with the Rules of the Commission.
+8 (2) Upon receipt of an application to reissue a Multistate License, the new Home
+9 State shall verify that the Multistate License is active, unencumbered and eligible for
+10 reissuance under the terms of the Compact and the Rules of the Commission. The
+11 Multistate License issued by the prior Home State will be deactivated and all Member
+12 States notified in accordance with the applicable Rules adopted by the Commission.
+13 (3) If required for initial licensure, the new Home State may require a
+14 Background Check as specified in the laws of that State, or the compliance with any
+15 Jurisprudence Requirements of the new Home State.
+
+HB 605 7
+16 (4) Notwithstanding any other provision of this Compact, if a Licensee does not
+17 meet the requirements set forth in this Compact for the reissuance of a Multistate
+18 License by the new Home State, then the Licensee shall be subject to the new Home
+19 State requirements for the issuance of a Single-State License in that State.
+20 3. If a Licensee changes their primary state of residence by moving from a
+21 Member State to a non-Member State, or from a non-Member State to a Member State,
+22 then the Licensee shall be subject to the State requirements for the issuance of a Single-
+23 State License in the new Home State.
+24 4. Nothing in this Compact shall interfere with a Licensee's ability to hold a
+25 Single-State License in multiple States; however, for the purposes of this Compact, a
+26 Licensee shall have only one Home State, and only one Multistate License.
+27 5. Nothing in this Compact shall interfere with the requirements established by a
+28 Member State for the issuance of a Single-State License.
+329.325. 1. Nothing in this Compact, nor any Rule or regulation of the
+2 Commission, shall be construed to limit, restrict, or in any way reduce the ability of a
+3 Member State to enact and enforce laws, regulations, or other rules related to the
+4 Practice of Cosmetology in that State, where those laws, regulations, or other rules are
+5 not inconsistent with the provisions of this Compact.
+6 2. Insofar as practical, a Member State's State Licensing Authority shall
+7 cooperate with the Commission and with each entity exercising independent regulatory
+8 authority over the Practice of Cosmetology according to the provisions of this Compact.
+9 3. Discipline shall be the sole responsibility of the State in which Cosmetology
+10 Services are provided. Accordingly, each Member State's State Licensing Authority
+11 shall be responsible for receiving complaints about individuals practicing Cosmetology
+12 in that State, and for communicating all relevant Investigative Information about any
+13 such Adverse Action to the other Member States through the Data System in addition to
+14 any other methods the Commission may by Rule require.
+329.328. 1. A Licensee's Home State shall have exclusive power to impose an
+2 Adverse Action against a Licensee's Multistate License issued by the Home State.
+3 2. A Home State may take Adverse Action on a Multistate License based on the
+4 Investigative Information, Current Significant Investigative Information, or Adverse
+5 Action of a Remote State.
+6 3. In addition to the powers conferred by State law, each Remote State's State
+7 Licensing Authority shall have the power to:
+8 (1) Take Adverse Action against a Licensee's Authorization to Practice
+9 Cosmetology through the Multistate License in that Member State, provided that:
+
+HB 605 8
+10 (a) Only the Licensee's Home State shall have the power to take Adverse Action
+11 against the Multistate License issued by the Home State; and
+12 (b) For the purposes of taking Adverse Action, the Home State's State Licensing
+13 Authority shall give the same priority and effect to reported conduct received from a
+14 Remote State as it would if such conduct had occurred within the Home State. In so
+15 doing, the Home State shall apply its own State laws to determine the appropriate
+16 action.
+17 (2) Issue cease and desist orders or impose an Encumbrance on a Licensee's
+18 Authorization to Practice within that Member State.
+19 (3) Complete any pending investigations of a Licensee who changes their
+20 primary state of residence during the course of such an investigation. The State
+21 Licensing Authority shall also be empowered to report the results of such an
+22 investigation to the Commission through the Data System as described herein.
+23 (4) Issue subpoenas for both hearings and investigations that require the
+24 attendance and testimony of witnesses, as well as the production of evidence. Subpoenas
+25 issued by a State Licensing Authority in a Member State for the attendance and
+26 testimony of witnesses or the production of evidence from another Member State shall
+27 be enforced in the latter State by any court of competent jurisdiction, according to the
+28 practice and procedure of that court applicable to subpoenas issued in proceedings
+29 before it. The issuing State Licensing Authority shall pay any witness fees, travel
+30 expenses, mileage, and other fees required by the service statutes of the State in which
+31 the witnesses or evidence are located.
+32 (5) If otherwise permitted by State law, recover from the affected Licensee the
+33 costs of investigations and disposition of cases resulting from any Adverse Action taken
+34 against that Licensee.
+35 (6) Take Adverse Action against the Licensee's Authorization to Practice in that
+36 State based on the factual findings of another Remote State.
+37 4. A Licensee's Home State shall complete any pending investigation or
+38 investigations of a Cosmetologist who changes their primary state of residence during
+39 the course of the investigation or investigations. The Home State shall also have the
+40 authority to take appropriate action or actions and shall promptly report the
+41 conclusions of the investigations to the Data System.
+42 5. If an Adverse Action is taken by the Home State against a Licensee's
+43 Multistate License, the Licensee's Authorization to Practice in all other Member States
+44 shall be deactivated until all Encumbrances have been removed from the Home State
+45 license. All Home State disciplinary orders that impose an Adverse Action against a
+46 Licensee's Multistate License shall include a statement that the Cosmetologist's
+
+HB 605 9
+47 Authorization to Practice is deactivated in all Member States during the pendency of the
+48 order.
+49 6. Nothing in this Compact shall override a Member State's authority to accept a
+50 Licensee's participation in an Alternative Program in lieu of Adverse Action. A
+51 Licensee's Multistate License shall be suspended for the duration of the Licensee's
+52 participation in any Alternative Program.
+53 7. (1) In addition to the authority granted to a Member State by its respective
+54 scope of practice laws or other applicable State law, a Member State may participate
+55 with other Member States in joint investigations of Licensees.
+56 (2) Member States shall share any investigative, litigation, or compliance
+57 materials in furtherance of any joint or individual investigation initiated under the
+58 Compact.
+329.331. Active Military Members, or their spouses, shall designate a Home
+2 State where the individual has a current license to practice Cosmetology in good
+3 standing. The individual may retain their Home State designation during any period of
+4 service when that individual or their spouse is on active duty assignment.
+329.334. 1. The Compact Member States hereby create and establish a joint
+2 government agency whose membership consists of all Member States that have enacted
+3 the Compact known as the Cosmetology Licensure Compact Commission. The
+4 Commission is an instrumentality of the Compact Member States acting jointly and not
+5 an instrumentality of any one State. The Commission shall come into existence on or
+6 after the effective date of the Compact as set forth in section 329.346.
+7 2. (1) Each Member State shall have and be limited to one (1) delegate selected
+8 by that Member State's State Licensing Authority.
+9 (2) The delegate shall be an administrator of the State Licensing Authority of the
+10 Member State or their designee.
+11 (3) The Commission shall by Rule or bylaw establish a term of office for
+12 delegates and may by Rule or bylaw establish term limits.
+13 (4) The Commission may recommend removal or suspension of any delegate
+14 from office.
+15 (5) A Member State's State Licensing Authority shall fill any vacancy of its
+16 delegate occurring on the Commission within 60 days of the vacancy.
+17 (6) Each delegate shall be entitled to one vote on all matters that are voted on by
+18 the Commission.
+19 (7) The Commission shall meet at least once during each calendar year.
+20 Additional meetings may be held as set forth in the bylaws. The Commission may meet
+21 by telecommunication, video conference or other similar electronic means.
+
+HB 605 10
+22 3. The Commission shall have the following powers:
+23 (1) Establish the fiscal year of the Commission;
+24 (2) Establish code of conduct and conflict of interest policies;
+25 (3) Adopt Rules and bylaws;
+26 (4) Maintain its financial records in accordance with the bylaws;
+27 (5) Meet and take such actions as are consistent with the provisions of this
+28 Compact, the Commission's Rules, and the bylaws;
+29 (6) Initiate and conclude legal proceedings or actions in the name of the
+30 Commission, provided that the standing of any State Licensing Authority to sue or be
+31 sued under applicable law shall not be affected;
+32 (7) Maintain and certify records and information provided to a Member State as
+33 the authenticated business records of the Commission, and designate an agent to do so
+34 on the Commission's behalf;
+35 (8) Purchase and maintain insurance and bonds;
+36 (9) Borrow, accept, or contract for services of personnel, including, but not
+37 limited to, employees of a Member State;
+38 (10) Conduct an annual financial review;
+39 (11) Hire employees, elect or appoint officers, fix compensation, define duties,
+40 grant such individuals appropriate authority to carry out the purposes of the Compact,
+41 and establish the Commission's personnel policies and programs relating to conflicts of
+42 interest, qualifications of personnel, and other related personnel matters;
+43 (12) As set forth in the Commission Rules, charge a fee to a Licensee for the
+44 grant of a Multistate License and thereafter, as may be established by Commission Rule,
+45 charge the Licensee a Multistate License renewal fee for each renewal period. Nothing
+46 herein shall be construed to prevent a Home State from charging a Licensee a fee for a
+47 Multistate License or renewals of a Multistate License, or a fee for the jurisprudence
+48 requirement if the Member State imposes such a requirement for the grant of a
+49 Multistate License;
+50 (13) Assess and collect fees;
+51 (14) Accept any and all appropriate gifts, donations, grants of money, other
+52 sources of revenue, equipment, supplies, materials, and services, and receive, utilize, and
+53 dispose of the same; provided that at all times the Commission shall avoid any
+54 appearance of impropriety or conflict of interest;
+55 (15) Lease, purchase, retain, own, hold, improve, or use any property, real,
+56 personal, or mixed, or any undivided interest therein;
+57 (16) Sell, convey, mortgage, pledge, lease, exchange, abandon, or otherwise
+58 dispose of any property real, personal, or mixed;
+
+HB 605 11
+59 (17) Establish a budget and make expenditures;
+60 (18) Borrow money;
+61 (19) Appoint committees, including standing committees, composed of members,
+62 State regulators, State legislators or their representatives, and consumer
+63 representatives, and such other interested persons as may be designated in this
+64 Compact and the bylaws;
+65 (20) Provide and receive information from, and cooperate with, law enforcement
+66 agencies;
+67 (21) Elect a Chair, Vice Chair, Secretary and Treasurer and such other officers
+68 of the Commission as provided in the Commission's bylaws;
+69 (22) Establish and elect an Executive Committee, including a chair and a vice
+70 chair;
+71 (23) Adopt and provide to the Member States an annual report;
+72 (24) Determine whether a State's adopted language is materially different from
+73 the model Compact language such that the State would not qualify for participation in
+74 the Compact; and
+75 (25) Perform such other functions as may be necessary or appropriate to achieve
+76 the purposes of this Compact.
+77 4. (1) The Executive Committee shall have the power to act on behalf of the
+78 Commission according to the terms of this Compact. The powers, duties, and
+79 responsibilities of the Executive Committee shall include:
+80 (a) Overseeing the day-to-day activities of the administration of the Compact
+81 including compliance with the provisions of the Compact, the Commission's Rules and
+82 bylaws, and other such duties as deemed necessary;
+83 (b) Recommending to the Commission changes to the Rules or bylaws, changes
+84 to this Compact legislation, fees charged to Compact Member States, fees charged to
+85 Licensees, and other fees;
+86 (c) Ensuring Compact administration services are appropriately provided,
+87 including by contract;
+88 (d) Preparing and recommending the budget;
+89 (e) Maintaining financial records on behalf of the Commission;
+90 (f) Monitoring Compact compliance of Member States and providing
+91 compliance reports to the Commission;
+92 (g) Establishing additional committees as necessary;
+93 (h) Exercising the powers and duties of the Commission during the interim
+94 between Commission meetings, except for adopting or amending Rules, adopting or
+
+HB 605 12
+95 amending bylaws, and exercising any other powers and duties expressly reserved to the
+96 Commission by Rule or bylaw; and
+97 (i) Other duties as provided in the Rules or bylaws of the Commission.
+98 (2) The Executive Committee shall be composed of up to seven voting members:
+99 (a) The chair and vice chair of the Commission and any other members of the
+100 Commission who serve on the Executive Committee shall be voting members of the
+101 Executive Committee; and
+102 (b) Other than the chair, vice-chair, secretary and treasurer, the Commission
+103 shall elect three voting members from the current membership of the Commission.
+104 (c) The Commission may elect ex-officio, nonvoting members from a recognized
+105 national Cosmetology professional association as approved by the Commission. The
+106 Commission's bylaws shall identify qualifying organizations and the manner of
+107 appointment if the number of organizations seeking to appoint an ex officio member
+108 exceeds the number of members specified in this section.
+109 (3) The Commission may remove any member of the Executive Committee as
+110 provided in the Commission's bylaws.
+111 (4) The Executive Committee shall meet at least annually.
+112 (a) Annual Executive Committee meetings, as well as any Executive Committee
+113 meeting at which it does not take or intend to take formal action on a matter for which a
+114 Commission vote would otherwise be required, shall be open to the public, except that
+115 the Executive Committee may meet in a closed, non-public session of a public meeting
+116 when dealing with any of the matters covered under subdivision (4) of subsection 6 of
+117 this section.
+118 (b) The Executive Committee shall give five business days advance notice of its
+119 public meetings, posted on its website and as determined to provide notice to persons
+120 with an interest in the public matters the Executive Committee intends to address at
+121 those meetings.
+122 (5) The Executive Committee may hold an emergency meeting when acting for
+123 the Commission to:
+124 (a) Meet an imminent threat to public health, safety, or welfare;
+125 (b) Prevent a loss of Commission or Member State funds; or
+126 (c) Protect public health and safety.
+127 5. The Commission shall adopt and provide to the Member States an annual
+128 report.
+129 6. (1) All meetings of the Commission that are not closed pursuant to
+130 subdivision (4) of this subsection shall be open to the public. Notice of public meetings
+
+HB 605 13
+131 shall be posted on the Commission's website at least thirty (30) days prior to the public
+132 meeting.
+133 (2) Notwithstanding subdivision (1) of this subsection, the Commission may
+134 convene an emergency public meeting by providing at least twenty-four (24) hours prior
+135 notice on the Commission's website, and any other means as provided in the
+136 Commission's Rules, for any of the reasons it may dispense with notice of proposed
+137 rulemaking under subsection 12 of section 329.340. The Commission's legal counsel
+138 shall certify that one of the reasons justifying an emergency public meeting has been
+139 met.
+140 (3) Notice of all Commission meetings shall provide the time, date, and location
+141 of the meeting, and if the meeting is to be held or accessible via telecommunication,
+142 video conference, or other electronic means, the notice shall include the mechanism for
+143 access to the meeting.
+144 (4) The Commission may convene in a closed, non-public meeting for the
+145 Commission to discuss:
+146 (a) Non-compliance of a Member State with its obligations under the Compact;
+147 (b) The employment, compensation, discipline or other matters, practices or
+148 procedures related to specific employees or other matters related to the Commission's
+149 internal personnel practices and procedures;
+150 (c) Current or threatened discipline of a Licensee by the Commission or by a
+151 Member State's Licensing Authority;
+152 (d) Current, threatened, or reasonably anticipated litigation;
+153 (e) Negotiation of contracts for the purchase, lease, or sale of goods, services, or
+154 real estate;
+155 (f) Accusing any person of a crime or formally censuring any person;
+156 (g) Trade secrets or commercial or financial information that is privileged or
+157 confidential;
+158 (h) Information of a personal nature where disclosure would constitute a clearly
+159 unwarranted invasion of personal privacy;
+160 (i) Investigative records compiled for law enforcement purposes;
+161 (j) Information related to any investigative reports prepared by or on behalf of
+162 or for use of the Commission or other committee charged with responsibility of
+163 investigation or determination of compliance issues pursuant to the Compact;
+164 (k) Legal advice;
+165 (l) Matters specifically exempted from disclosure to the public by federal or
+166 Member State law; or
+167 (m) Other matters as promulgated by the Commission by Rule.
+
+HB 605 14
+168 (5) If a meeting, or portion of a meeting, is closed, the presiding officer shall state
+169 that the meeting will be closed and reference each relevant exempting provision, and
+170 such reference shall be recorded in the minutes.
+171 (6) The Commission shall keep minutes that fully and clearly describe all
+172 matters discussed in a meeting and shall provide a full and accurate summary of actions
+173 taken, and the reasons therefor, including a description of the views expressed. All
+174 documents considered in connection with an action shall be identified in such minutes.
+175 All minutes and documents of a closed meeting shall remain under seal, subject to
+176 release only by a majority vote of the Commission or order of a court of competent
+177 jurisdiction.
+178 7. (1) The Commission shall pay, or provide for the payment of, the reasonable
+179 expenses of its establishment, organization, and ongoing activities.
+180 (2) The Commission may accept any and all appropriate sources of revenue,
+181 donations, and grants of money, equipment, supplies, materials, and services.
+182 (3) The Commission may levy on and collect an annual assessment from each
+183 Member State and impose fees on Licensees of Member States to whom it grants a
+184 Multistate License to cover the cost of the operations and activities of the Commission
+185 and its staff, which must be in a total amount sufficient to cover its annual budget as
+186 approved each year for which revenue is not provided by other sources. The aggregate
+187 annual assessment amount for Member States shall be allocated based upon a formula
+188 that the Commission shall promulgate by Rule.
+189 (4) The Commission shall not incur obligations of any kind prior to securing the
+190 funds adequate to meet the same; nor shall the Commission pledge the credit of any
+191 Member States, except by and with the authority of the Member State.
+192 (5) The Commission shall keep accurate accounts of all receipts and
+193 disbursements. The receipts and disbursements of the Commission shall be subject
+194 to the financial review and accounting procedures established under its bylaws. All
+195 receipts and disbursements of funds handled by the Commission shall be subject to an
+196 annual financial review by a certified or licensed public accountant, and the report of
+197 the financial review shall be included in and become part of the annual report of the
+198 Commission.
+199 8. (1) The members, officers, executive director, employees and representatives
+200 of the Commission shall be immune from suit and liability, both personally and in their
+201 official capacity, for any claim for damage to or loss of property or personal injury or
+202 other civil liability caused by or arising out of any actual or alleged act, error, or
+203 omission that occurred, or that the person against whom the claim is made had a
+204 reasonable basis for believing occurred within the scope of Commission employment,
+
+HB 605 15
+205 duties or responsibilities; provided that nothing in this subdivision shall be construed to
+206 protect any such person from suit or liability for any damage, loss, injury, or liability
+207 caused by the intentional or willful or wanton misconduct of that person. The
+208 procurement of insurance of any type by the Commission shall not in any way
+209 compromise or limit the immunity granted hereunder.
+210 (2) The Commission shall defend any member, officer, executive director,
+211 employee, and representative of the Commission in any civil action seeking to impose
+212 liability arising out of any actual or alleged act, error, or omission that occurred within
+213 the scope of Commission employment, duties, or responsibilities, or as determined by
+214 the Commission that the person against whom the claim is made had a reasonable basis
+215 for believing occurred within the scope of Commission employment, duties, or
+216 responsibilities; provided that nothing herein shall be construed to prohibit that
+217 person from retaining their own counsel at their own expense; and provided further,
+218 that the actual or alleged act, error, or omission did not result from that person's
+219 intentional or willful or wanton misconduct.
+220 (3) The Commission shall indemnify and hold harmless any member, officer,
+221 executive director, employee, and representative of the Commission for the amount of
+222 any settlement or judgment obtained against that person arising out of any actual or
+223 alleged act, error, or omission that occurred within the scope of Commission
+224 employment, duties, or responsibilities, or that such person had a reasonable basis
+225 for believing occurred within the scope of Commission employment, duties, or
+226 responsibilities, provided that the actual or alleged act, error, or omission did not
+227 result from the intentional or willful or wanton misconduct of that person.
+228 (4) Nothing herein shall be construed as a limitation on the liability of any
+229 Licensee for professional malpractice or misconduct, which shall be governed solely by
+230 any other applicable State laws.
+231 (5) Nothing in this Compact shall be interpreted to waive or otherwise abrogate
+232 a Member State's State action immunity or State action affirmative defense with respect
+233 to antitrust claims under the Sherman Act, Clayton Act, or any other State or federal
+234 antitrust or anticompetitive law or regulation.
+235 (6) Nothing in this Compact shall be construed to be a waiver of sovereign
+236 immunity by the Member States or by the Commission.
+329.337. 1. The Commission shall provide for the development, maintenance,
+2 operation, and utilization of a coordinated database and reporting system.
+3 2. The Commission shall assign each applicant for a Multistate License a unique
+4 identifier, as determined by the Rules of the Commission.
+
+HB 605 16
+5 3. Notwithstanding any other provision of State law to the contrary, a Member
+6 State shall submit a uniform data set to the Data System on all individuals to whom this
+7 Compact is applicable as required by the Rules of the Commission, including:
+8 (1) Identifying information;
+9 (2) Licensure data;
+10 (3) Adverse Actions against a license and information related thereto;
+11 (4) Non-confidential information related to Alternative Program participation,
+12 the beginning and ending dates of such participation, and other information related to
+13 such participation;
+14 (5) Any denial of application for licensure, and the reason or reasons for such
+15 denial (excluding the reporting of any criminal history record information where
+16 prohibited by law);
+17 (6) The existence of Investigative Information;
+18 (7) The existence of Current Significant Investigative Information; and
+19 (8) Other information that may facilitate the administration of this Compact or
+20 the protection of the public, as determined by the Rules of the Commission.
+21 4. The records and information provided to a Member State pursuant to this
+22 Compact or through the Data System, when certified by the Commission or an agent
+23 thereof, shall constitute the authenticated business records of the Commission, and shall
+24 be entitled to any associated hearsay exception in any relevant judicial, quasi-judicial or
+25 administrative proceedings in a Member State.
+26 5. The existence of Current Significant Investigative Information and the
+27 existence of Investigative Information pertaining to a Licensee in any Member State will
+28 only be available to other Member States.
+29 6. It is the responsibility of the Member States to monitor the database to
+30 determine whether Adverse Action has been taken against such a Licensee or License
+31 applicant. Adverse Action information pertaining to a Licensee or License applicant in
+32 any Member State will be available to any other Member State.
+33 7. Member States contributing information to the Data System may designate
+34 information that may not be shared with the public without the express permission of
+35 the contributing State.
+36 8. Any information submitted to the Data System that is subsequently expunged
+37 pursuant to federal law or the laws of the Member State contributing the information
+38 shall be removed from the Data System.
+329.340. 1. The Commission shall promulgate reasonable Rules in order to
+2 effectively and efficiently implement and administer the purposes and provisions of the
+3 Compact. A Rule shall be invalid and have no force or effect only if a court of
+
+HB 605 17
+4 competent jurisdiction holds that the Rule is invalid because the Commission exercised
+5 its rulemaking authority in a manner that is beyond the scope and purposes of the
+6 Compact, or the powers granted hereunder, or based upon another applicable standard
+7 of review.
+8 2. The Rules of the Commission shall have the force of law in each Member
+9 State, provided however that where the Rules of the Commission conflict with the laws
+10 of the Member State that establish the Member State's scope of practice laws governing
+11 the Practice of Cosmetology as held by a court of competent jurisdiction, the Rules of
+12 the Commission shall be ineffective in that State to the extent of the conflict.
+13 3. The Commission shall exercise its rulemaking powers pursuant to the criteria
+14 set forth in this section and the Rules adopted thereunder. Rules shall become binding
+15 as of the date specified by the Commission for each Rule.
+16 4. If a majority of the legislatures of the Member States rejects a Rule or portion
+17 of a Rule, by enactment of a statute or resolution in the same manner used to adopt the
+18 Compact within four (4) years of the date of adoption of the Rule, then such Rule shall
+19 have no further force and effect in any Member State or to any State applying to
+20 participate in the Compact.
+21 5. Rules shall be adopted at a regular or special meeting of the Commission.
+22 6. Prior to adoption of a proposed Rule, the Commission shall hold a public
+23 hearing and allow persons to provide oral and written comments, data, facts, opinions,
+24 and arguments.
+25 7. Prior to adoption of a proposed Rule by the Commission, and at least thirty
+26 (30) days in advance of the meeting at which the Commission will hold a public hearing
+27 on the proposed Rule, the Commission shall provide a notice of proposed rulemaking:
+28 (1) On the website of the Commission or other publicly accessible platform;
+29 (2) To persons who have requested notice of the Commission's notices of
+30 proposed rulemaking; and
+31 (3) In such other way or ways as the Commission may by Rule specify.
+32 8. The notice of proposed rulemaking shall include:
+33 (1) The time, date, and location of the public hearing at which the Commission
+34 will hear public comments on the proposed Rule and, if different, the time, date, and
+35 location of the meeting where the Commission will consider and vote on the proposed
+36 Rule;
+37 (2) If the hearing is held via telecommunication, video conference, or other
+38 electronic means, the Commission shall include the mechanism for access to the hearing
+39 in the notice of proposed rulemaking;
+40 (3) The text of the proposed Rule and the reason therefor;
+
+HB 605 18
+41 (4) A request for comments on the proposed Rule from any interested person;
+42 and
+43 (5) The manner in which interested persons may submit written comments.
+44 9. All hearings will be recorded. A copy of the recording and all written
+45 comments and documents received by the Commission in response to the proposed Rule
+46 shall be available to the public.
+47 10. Nothing in this section shall be construed as requiring a separate hearing on
+48 each Rule. Rules may be grouped for the convenience of the Commission at hearings
+49 required by this section.
+50 11. The Commission shall, by majority vote of all members, take final action on
+51 the proposed Rule based on the rulemaking record and the full text of the Rule.
+52 (1) The Commission may adopt changes to the proposed Rule provided the
+53 changes do not enlarge the original purpose of the proposed Rule.
+54 (2) The Commission shall provide an explanation of the reasons for substantive
+55 changes made to the proposed Rule as well as reasons for substantive changes not made
+56 that were recommended by commenters.
+57 (3) The Commission shall determine a reasonable effective date for the Rule.
+58 Except for an emergency as provided in subsection 12 of this section, the effective date
+59 of the Rule shall be no sooner than forty-five (45) days after the Commission issuing the
+60 notice that it adopted or amended the Rule.
+61 12. Upon determination that an emergency exists, the Commission may consider
+62 and adopt an emergency Rule with five (5) days' notice, with opportunity to comment,
+63 provided that the usual rulemaking procedures provided in the Compact and in this
+64 section shall be retroactively applied to the Rule as soon as reasonably possible, in no
+65 event later than ninety (90) days after the effective date of the Rule. For the purposes of
+66 this provision, an emergency Rule is one that must be adopted immediately to:
+67 (1) Meet an imminent threat to public health, safety, or welfare;
+68 (2) Prevent a loss of Commission or Member State funds;
+69 (3) Meet a deadline for the promulgation of a Rule that is established by federal
+70 law or rule; or
+71 (4) Protect public health and safety.
+72 13. The Commission or an authorized committee of the Commission may direct
+73 revisions to a previously adopted Rule for purposes of correcting typographical errors,
+74 errors in format, errors in consistency, or grammatical errors. Public notice of any
+75 revisions shall be posted on the website of the Commission. The revision shall be subject
+76 to challenge by any person for a period of thirty (30) days after posting. The revision
+77 may be challenged only on grounds that the revision results in a material change to a
+
+HB 605 19
+78 Rule. A challenge shall be made in writing and delivered to the Commission prior to the
+79 end of the notice period. If no challenge is made, the revision will take effect without
+80 further action. If the revision is challenged, the revision may not take effect without the
+81 approval of the Commission.
+82 14. No Member State's rulemaking requirements shall apply under this
+83 Compact.
+329.343. 1. (1) The executive and judicial branches of State government in each
+2 Member State shall enforce this Compact and take all actions necessary and
+3 appropriate to implement the Compact.
+4 (2) Venue is proper and judicial proceedings by or against the Commission shall
+5 be brought solely and exclusively in a court of competent jurisdiction where the
+6 principal office of the Commission is located. The Commission may waive venue and
+7 jurisdictional defenses to the extent it adopts or consents to participate in alternative
+8 dispute resolution proceedings. Nothing herein shall affect or limit the selection or
+9 propriety of venue in any action against a Licensee for professional malpractice,
+10 misconduct or any such similar matter.
+11 (3) The Commission shall be entitled to receive service of process in any
+12 proceeding regarding the enforcement or interpretation of the Compact and shall have
+13 standing to intervene in such a proceeding for all purposes. Failure to provide the
+14 Commission service of process shall render a judgment or order void as to the
+15 Commission, this Compact, or promulgated Rules.
+16 2. (1) If the Commission determines that a Member State has defaulted in the
+17 performance of its obligations or responsibilities under this Compact or the
+18 promulgated Rules, the Commission shall provide written notice to the defaulting
+19 State. The notice of default shall describe the default, the proposed means of curing the
+20 default, and any other action that the Commission may take, and shall offer training
+21 and specific technical assistance regarding the default.
+22 (2) The Commission shall provide a copy of the notice of default to the other
+23 Member States.
+24 (3) If a State in default fails to cure the default, the defaulting State may be
+25 terminated from the Compact upon an affirmative vote of a majority of the delegates of
+26 the Member States, and all rights, privileges and benefits conferred on that State by this
+27 Compact may be terminated on the effective date of termination. A cure of the default
+28 does not relieve the offending State of obligations or liabilities incurred during the
+29 period of default.
+30 (4) Termination of membership in the Compact shall be imposed only after all
+31 other means of securing compliance have been exhausted. Notice of intent to suspend or
+
+HB 605 20
+32 terminate shall be given by the Commission to the governor, the majority and minority
+33 leaders of the defaulting State's legislature, the defaulting State's State Licensing
+34 Authority and each of the Member States' State Licensing Authority.
+35 (5) A State that has been terminated is responsible for all assessments,
+36 obligations, and liabilities incurred through the effective date of termination, including
+37 obligations that extend beyond the effective date of termination.
+38 (6) Upon the termination of a State's membership from this Compact, that State
+39 shall immediately provide notice to all Licensees who hold a Multistate License within
+40 that State of such termination. The terminated State shall continue to recognize all
+41 licenses granted pursuant to this Compact for a minimum of one hundred eighty (180)
+42 days after the date of said notice of termination.
+43 (7) The Commission shall not bear any costs related to a State that is found to be
+44 in default or that has been terminated from the Compact, unless agreed upon in writing
+45 between the Commission and the defaulting State.
+46 (8) The defaulting State may appeal the action of the Commission by petitioning
+47 the United States District Court for the District of Columbia or the federal district
+48 where the Commission has its principal offices. The prevailing party shall be awarded
+49 all costs of such litigation, including reasonable attorney's fees.
+50 3. (1) Upon request by a Member State, the Commission shall attempt to resolve
+51 disputes related to the Compact that arise among Member States and between Member
+52 and non-Member States.
+53 (2) The Commission shall promulgate a Rule providing for both mediation and
+54 binding dispute resolution for disputes as appropriate.
+55 4. (1) The Commission, in the reasonable exercise of its discretion, shall enforce
+56 the provisions of this Compact and the Commission's Rules.
+57 (2) By majority vote as provided by Commission Rule, the Commission may
+58 initiate legal action against a Member State in default in the United States District Court
+59 for the District of Columbia or the federal district where the Commission has its
+60 principal offices to enforce compliance with the provisions of the Compact and its
+61 promulgated Rules. The relief sought may include both injunctive relief and damages.
+62 In the event judicial enforcement is necessary, the prevailing party shall be awarded all
+63 costs of such litigation, including reasonable attorney's fees. The remedies herein shall
+64 not be the exclusive remedies of the Commission. The Commission may pursue any
+65 other remedies available under federal or the defaulting Member State's law.
+66 (3) A Member State may initiate legal action against the Commission in the
+67 United States District Court for the District of Columbia or the federal district where
+68 the Commission has its principal offices to enforce compliance with the provisions of the
+
+HB 605 21
+69 Compact and its promulgated Rules. The relief sought may include both injunctive
+70 relief and damages. In the event judicial enforcement is necessary, the prevailing party
+71 shall be awarded all costs of such litigation, including reasonable attorney's fees.
+72 (4) No individual or entity other than a Member State may enforce this Compact
+73 against the Commission.
+329.346. 1. The Compact shall come into effect on the date on which the
+2 Compact statute is enacted into law in the seventh Member State.
+3 (1) On or after the effective date of the Compact, the Commission shall convene
+4 and review the enactment of each of the Charter Member States to determine if the
+5 statute enacted by each such Charter Member State is materially different than the
+6 model Compact statute.
+7 (a) A Charter Member State whose enactment is found to be materially different
+8 from the model Compact statute shall be entitled to the default process set forth in
+9 section 329.343.
+10 (b) If any Member State is later found to be in default, or is terminated or
+11 withdraws from the Compact, the Commission shall remain in existence and the
+12 Compact shall remain in effect even if the number of Member States should be less than
+13 seven (7).
+14 (2) Member States enacting the Compact subsequent to the Charter Member
+15 States shall be subject to the process set forth in subdivision (24) of subsection 3 of
+16 section 329.334 to determine if their enactments are materially different from the model
+17 Compact statute and whether they qualify for participation in the Compact.
+18 (3) All actions taken for the benefit of the Commission or in furtherance of the
+19 purposes of the administration of the Compact prior to the effective date of the Compact
+20 or the Commission coming into existence shall be considered to be actions of the
+21 Commission unless specifically repudiated by the Commission.
+22 (4) Any State that joins the Compact shall be subject to the Commission's Rules
+23 and bylaws as they exist on the date on which the Compact becomes law in that State.
+24 Any Rule that has been previously adopted by the Commission shall have the full force
+25 and effect of law on the day the Compact becomes law in that State.
+26 2. Any Member State may withdraw from this Compact by enacting a statute
+27 repealing that State's enactment of the Compact.
+28 (1) A Member State's withdrawal shall not take effect until one hundred eighty
+29 (180) days after enactment of the repealing statute.
+30 (2) Withdrawal shall not affect the continuing requirement of the withdrawing
+31 State's State Licensing Authority to comply with the investigative and Adverse Action
+32 reporting requirements of this Compact prior to the effective date of withdrawal.
+
+HB 605 22
+33 (3) Upon the enactment of a statute withdrawing from this Compact, a State
+34 shall immediately provide notice of such withdrawal to all Licensees within that State.
+35 Notwithstanding any subsequent statutory enactment to the contrary, such withdrawing
+36 State shall continue to recognize all licenses granted pursuant to this Compact for a
+37 minimum of one hundred eighty (180) days after the date of such notice of withdrawal.
+38 3. Nothing contained in this Compact shall be construed to invalidate or prevent
+39 any licensure agreement or other cooperative arrangement between a Member State
+40 and a non-Member State that does not conflict with the provisions of this Compact.
+41 4. This Compact may be amended by the Member States. No amendment to this
+42 Compact shall become effective and binding upon any Member State until it is enacted
+43 into the laws of all Member States.
+329.349. 1. This Compact and the Commission's rulemaking authority shall be
+2 liberally construed so as to effectuate the purposes, and the implementation and
+3 administration of the Compact. Provisions of the Compact expressly authorizing or
+4 requiring the promulgation of Rules shall not be construed to limit the Commission's
+5 rulemaking authority solely for those purposes.
+6 2. The provisions of this Compact shall be severable and if any phrase, clause,
+7 sentence or provision of this Compact is held by a court of competent jurisdiction to be
+8 contrary to the constitution of any Member State, a State seeking participation in the
+9 Compact, or of the United States, or the applicability thereof to any government,
+10 agency, person or circumstance is held to be unconstitutional by a court of competent
+11 jurisdiction, the validity of the remainder of this Compact and the applicability thereof
+12 to any other government, agency, person or circumstance shall not be affected thereby.
+13 3. Notwithstanding subsection 2 of this section, the Commission may deny a
+14 State's participation in the Compact or, in accordance with the requirements of section
+15 329.343, terminate a Member State's participation in the Compact, if it determines that
+16 a constitutional requirement of a Member State is a material departure from the
+17 Compact. Otherwise, if this Compact shall be held to be contrary to the constitution of
+18 any Member State, the Compact shall remain in full force and effect as to the remaining
+19 Member States and in full force and effect as to the Member State affected as to all
+20 severable matters.
+329.352. 1. Nothing herein shall prevent or inhibit the enforcement of any other
+2 law of a Member State that is not inconsistent with the Compact.
+3 2. Any laws, statutes, regulations, or other legal requirements in a Member State
+4 in conflict with the Compact are superseded to the extent of the conflict.
+
+HB 605 23
+5 3. All permissible agreements between the Commission and the Member States
+6 are binding in accordance with their terms.
+�

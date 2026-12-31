@@ -1,0 +1,1035 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 754
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE CATON.
+1645H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 105.711, 206.010, 206.020, 206.030, 206.050, 206.060, 206.110, 206.130,
+206.150, 206.158, and 206.160, RSMo, and to enact in lieu thereof thirty-four new
+sections relating to safety net hospital authorities, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 105.711, 206.010, 206.020, 206.030, 206.050, 206.060, 206.110,
+2 206.130, 206.150, 206.158, and 206.160, RSMo, are repealed and thirty-four new sections
+3 enacted in lieu thereof, to be known as sections 105.711, 206.010, 206.020, 206.030, 206.050,
+4 206.060, 206.110, 206.130, 206.150, 206.158, 206.160, 206.200, 206.203, 206.206, 206.209,
+5 206.212, 206.215, 206.218, 206.221, 206.224, 206.227, 206.230, 206.233, 206.236, 206.239,
+6 206.242, 206.245, 206.248, 206.251, 206.254, 206.257, 206.260, 206.263, and 206.266, to
+7 read as follows:
+105.711. 1. There is hereby created a "State Legal Expense Fund" which shall consist
+2 of moneys appropriated to the fund by the general assembly and moneys otherwise credited to
+3 such fund pursuant to section 105.716.
+4 2. Moneys in the state legal expense fund shall be available for the payment of any
+5 claim or any amount required by any final judgment rendered by a court of competent
+6 jurisdiction against:
+7 (1) The state of Missouri, or any agency of the state, pursuant to section 536.050 or
+8 536.087 or section 537.600;
+9 (2) Any officer or employee of the state of Missouri or any agency of the state,
+10 including, without limitation, elected officials, appointees, members of state boards or
+11 commissions, and members of the Missouri National Guard upon conduct of such officer or
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 754 2
+12 employee arising out of and performed in connection with his or her official duties on behalf
+13 of the state, or any agency of the state, provided that moneys in this fund shall not be
+14 available for payment of claims made under chapter 287;
+15 (3) (a) Any physician, psychiatrist, pharmacist, podiatrist, dentist, nurse, or other
+16 health care provider licensed to practice in Missouri under the provisions of chapter 330, 332,
+17 334, 335, 336, 337 or 338 who is employed by the state of Missouri or any agency of the state
+18 under formal contract to conduct disability reviews on behalf of the department of elementary
+19 and secondary education or provide services to patients or inmates of state correctional
+20 facilities on a part-time basis, and any physician, psychiatrist, pharmacist, podiatrist, dentist,
+21 nurse, or other health care provider licensed to practice in Missouri under the provisions of
+22 chapter 330, 332, 334, 335, 336, 337, or 338 who is under formal contract to provide services
+23 to patients or inmates at a county jail on a part-time basis;
+24 (b) Any physician licensed to practice medicine in Missouri under the provisions of
+25 chapter 334 and his or her professional corporation organized pursuant to chapter 356 who is
+26 employed by or under contract with a city or county health department organized under
+27 chapter 192 or chapter 205, or a city health department operating under a city charter, or a
+28 combined city-county health department, or a hospital authority established under sections
+29 206.200 to 206.266 or the operator of hospital facilities owned by such an authority, to
+30 provide services to patients for medical care caused by pregnancy, delivery, and child care, if
+31 such medical services are provided by the physician pursuant to the contract without
+32 compensation or the physician is paid from no other source than a governmental agency or
+33 such hospital authority or operator except for patient co-payments required by federal or
+34 state law or local ordinance;
+35 (c) Any physician licensed to practice medicine in Missouri under the provisions of
+36 chapter 334 who is employed by or under contract with a federally funded community health
+37 center organized under Section 315, 329, 330 or 340 of the Public Health Services Act (42
+38 U.S.C. Section 216, 254c) to provide services to patients for medical care caused by
+39 pregnancy, delivery, and child care, if such medical services are provided by the physician
+40 pursuant to the contract or employment agreement without compensation or the physician is
+41 paid from no other source than a governmental agency or such a federally funded community
+42 health center except for patient co-payments required by federal or state law or local
+43 ordinance. In the case of any claim or judgment that arises under this paragraph, the
+44 aggregate of payments from the state legal expense fund shall be limited to a maximum of one
+45 million dollars for all claims arising out of and judgments based upon the same act or acts
+46 alleged in a single cause against any such physician, and shall not exceed one million dollars
+47 for any one claimant;
+
+HB 754 3
+48 (d) Any physician licensed pursuant to chapter 334 who is affiliated with and receives
+49 no compensation from a nonprofit entity qualified as exempt from federal taxation under
+50 Section 501(c)(3) of the Internal Revenue Code of 1986, as amended, which offers a free
+51 health screening in any setting or any physician, nurse, physician assistant, dental hygienist,
+52 dentist, or other health care professional licensed or registered under chapter 330, 331, 332,
+53 334, 335, 336, 337, or 338 who provides health care services within the scope of his or her
+54 license or registration at a city or county health department organized under chapter 192 or
+55 chapter 205, a city health department operating under a city charter, or a combined city-
+56 county health department, or a nonprofit community health center qualified as exempt from
+57 federal taxation under Section 501(c)(3) of the Internal Revenue Code of 1986, as amended,
+58 excluding federally funded community health centers as specified in paragraph (c) of this
+59 subdivision and rural health clinics under 42 U.S.C. Section 1396d(l)(1), if such services are
+60 restricted to primary care and preventive health services, provided that such services shall not
+61 include the performance of an abortion, and if such health services are provided by the health
+62 care professional licensed or registered under chapter 330, 331, 332, 334, 335, 336, 337, or
+63 338 without compensation. MO HealthNet or Medicare payments for primary care and
+64 preventive health services provided by a health care professional licensed or registered under
+65 chapter 330, 331, 332, 334, 335, 336, 337, or 338 who volunteers at a community health
+66 clinic is not compensation for the purpose of this section if the total payment is assigned to
+67 the community health clinic. For the purposes of the section, "community health clinic"
+68 means a nonprofit community health center qualified as exempt from federal taxation under
+69 Section 501(c)(3) of the Internal Revenue Code of 1987, as amended, that provides primary
+70 care and preventive health services to people without health insurance coverage. In the case
+71 of any claim or judgment that arises under this paragraph, the aggregate of payments from the
+72 state legal expense fund shall be limited to a maximum of five hundred thousand dollars, for
+73 all claims arising out of and judgments based upon the same act or acts alleged in a single
+74 cause and shall not exceed five hundred thousand dollars for any one claimant, and insurance
+75 policies purchased pursuant to the provisions of section 105.721 shall be limited to five
+76 hundred thousand dollars. Liability or malpractice insurance obtained and maintained in
+77 force by or on behalf of any health care professional licensed or registered under chapter 330,
+78 331, 332, 334, 335, 336, 337, or 338 shall not be considered available to pay that portion of a
+79 judgment or claim for which the state legal expense fund is liable under this paragraph;
+80 (e) Any physician, nurse, physician assistant, dental hygienist, or dentist licensed or
+81 registered to practice medicine, nursing, or dentistry or to act as a physician assistant or dental
+82 hygienist in Missouri under the provisions of chapter 332, 334, or 335, or lawfully practicing,
+83 who provides medical, nursing, or dental treatment within the scope of his license or
+84 registration to students of a school whether a public, private, or parochial elementary or
+
+HB 754 4
+85 secondary school or summer camp, if such physician's treatment is restricted to primary care
+86 and preventive health services and if such medical, dental, or nursing services are provided by
+87 the physician, dentist, physician assistant, dental hygienist, or nurse without compensation.
+88 In the case of any claim or judgment that arises under this paragraph, the aggregate of
+89 payments from the state legal expense fund shall be limited to a maximum of five hundred
+90 thousand dollars, for all claims arising out of and judgments based upon the same act or acts
+91 alleged in a single cause and shall not exceed five hundred thousand dollars for any one
+92 claimant, and insurance policies purchased pursuant to the provisions of section 105.721 shall
+93 be limited to five hundred thousand dollars; or
+94 (f) Any physician licensed under chapter 334, or dentist licensed under chapter 332,
+95 providing medical care without compensation to an individual referred to his or her care by a
+96 city or county health department organized under chapter 192 or 205, a city health department
+97 operating under a city charter, or a combined city-county health department, or nonprofit
+98 health center qualified as exempt from federal taxation under Section 501(c)(3) of the Internal
+99 Revenue Code of 1986, as amended, or a federally funded community health center organized
+100 under Section 315, 329, 330, or 340 of the Public Health Services Act, 42 U.S.C. Section
+101 216, 254c; provided that such treatment shall not include the performance of an abortion. In
+102 the case of any claim or judgment that arises under this paragraph, the aggregate of payments
+103 from the state legal expense fund shall be limited to a maximum of one million dollars for all
+104 claims arising out of and judgments based upon the same act or acts alleged in a single cause
+105 and shall not exceed one million dollars for any one claimant, and insurance policies
+106 purchased under the provisions of section 105.721 shall be limited to one million dollars.
+107 Liability or malpractice insurance obtained and maintained in force by or on behalf of any
+108 physician licensed under chapter 334, or any dentist licensed under chapter 332, shall not be
+109 considered available to pay that portion of a judgment or claim for which the state legal
+110 expense fund is liable under this paragraph;
+111 (4) Staff employed by the juvenile division of any judicial circuit;
+112 (5) Any attorney licensed to practice law in the state of Missouri who practices law at
+113 or through a nonprofit community social services center qualified as exempt from federal
+114 taxation under Section 501(c)(3) of the Internal Revenue Code of 1986, as amended, or
+115 through any agency of any federal, state, or local government, if such legal practice is
+116 provided by the attorney without compensation. In the case of any claim or judgment that
+117 arises under this subdivision, the aggregate of payments from the state legal expense fund
+118 shall be limited to a maximum of five hundred thousand dollars for all claims arising out of
+119 and judgments based upon the same act or acts alleged in a single cause and shall not exceed
+120 five hundred thousand dollars for any one claimant, and insurance policies purchased
+
+HB 754 5
+121 pursuant to the provisions of section 105.721 shall be limited to five hundred thousand
+122 dollars;
+123 (6) Any social welfare board created under section 205.770 and the members and
+124 officers thereof upon conduct of such officer or employee while acting in his or her capacity
+125 as a board member or officer, and any physician, nurse, physician assistant, dental hygienist,
+126 dentist, or other health care professional licensed or registered under chapter 330, 331, 332,
+127 334, 335, 336, 337, or 338 who is referred to provide medical care without compensation by
+128 the board and who provides health care services within the scope of his or her license or
+129 registration as prescribed by the board; or
+130 (7) Any person who is selected or appointed by the state director of revenue under
+131 subsection 2 of section 136.055 to act as an agent of the department of revenue, to the extent
+132 that such agent's actions or inactions upon which such claim or judgment is based were
+133 performed in the course of the person's official duties as an agent of the department of
+134 revenue and in the manner required by state law or department of revenue rules.
+135 3. The department of health and senior services shall promulgate rules regarding
+136 contract procedures and the documentation of care provided under paragraphs (b), (c), (d),
+137 (e), and (f) of subdivision (3) of subsection 2 of this section. The limitation on payments
+138 from the state legal expense fund or any policy of insurance procured pursuant to the
+139 provisions of section 105.721, provided in subsection 7 of this section, shall not apply to any
+140 claim or judgment arising under paragraph (a), (b), (c), (d), (e), or (f) of subdivision (3) of
+141 subsection 2 of this section. Any claim or judgment arising under paragraph (a), (b), (c), (d),
+142 (e), or (f) of subdivision (3) of subsection 2 of this section shall be paid by the state legal
+143 expense fund or any policy of insurance procured pursuant to section 105.721, to the extent
+144 damages are allowed under sections 538.205 to 538.235. Liability or malpractice insurance
+145 obtained and maintained in force by any health care professional licensed or registered under
+146 chapter 330, 331, 332, 334, 335, 336, 337, or 338 for coverage concerning his or her private
+147 practice and assets shall not be considered available under subsection 7 of this section to pay
+148 that portion of a judgment or claim for which the state legal expense fund is liable under
+149 paragraph (a), (b), (c), (d), (e), or (f) of subdivision (3) of subsection 2 of this section.
+150 However, a health care professional licensed or registered under chapter 330, 331, 332, 334,
+151 335, 336, 337, or 338 may purchase liability or malpractice insurance for coverage of liability
+152 claims or judgments based upon care rendered under paragraphs (c), (d), (e), and (f) of
+153 subdivision (3) of subsection 2 of this section which exceed the amount of liability coverage
+154 provided by the state legal expense fund under those paragraphs. Even if paragraph (a), (b),
+155 (c), (d), (e), or (f) of subdivision (3) of subsection 2 of this section is repealed or modified, the
+156 state legal expense fund shall be available for damages which occur while the pertinent
+
+HB 754 6
+157 paragraph (a), (b), (c), (d), (e), or (f) of subdivision (3) of subsection 2 of this section is in
+158 effect.
+159 4. The attorney general shall promulgate rules regarding contract procedures and the
+160 documentation of legal practice provided under subdivision (5) of subsection 2 of this section.
+161 The limitation on payments from the state legal expense fund or any policy of insurance
+162 procured pursuant to section 105.721 as provided in subsection 7 of this section shall not
+163 apply to any claim or judgment arising under subdivision (5) of subsection 2 of this section.
+164 Any claim or judgment arising under subdivision (5) of subsection 2 of this section shall be
+165 paid by the state legal expense fund or any policy of insurance procured pursuant to section
+166 105.721 to the extent damages are allowed under sections 538.205 to 538.235. Liability or
+167 malpractice insurance otherwise obtained and maintained in force shall not be considered
+168 available under subsection 7 of this section to pay that portion of a judgment or claim for
+169 which the state legal expense fund is liable under subdivision (5) of subsection 2 of this
+170 section. However, an attorney may obtain liability or malpractice insurance for coverage of
+171 liability claims or judgments based upon legal practice rendered under subdivision (5) of
+172 subsection 2 of this section that exceed the amount of liability coverage provided by the state
+173 legal expense fund under subdivision (5) of subsection 2 of this section. Even if subdivision
+174 (5) of subsection 2 of this section is repealed or amended, the state legal expense fund shall be
+175 available for damages that occur while the pertinent subdivision (5) of subsection 2 of this
+176 section is in effect.
+177 5. All payments shall be made from the state legal expense fund by the commissioner
+178 of administration with the approval of the attorney general. Payment from the state legal
+179 expense fund of a claim or final judgment award against a health care professional licensed or
+180 registered under chapter 330, 331, 332, 334, 335, 336, 337, or 338, described in paragraph (a),
+181 (b), (c), (d), (e), or (f) of subdivision (3) of subsection 2 of this section, or against an attorney
+182 in subdivision (5) of subsection 2 of this section, shall only be made for services rendered in
+183 accordance with the conditions of such paragraphs. In the case of any claim or judgment
+184 against an officer or employee of the state or any agency of the state based upon conduct of
+185 such officer or employee arising out of and performed in connection with his or her official
+186 duties on behalf of the state or any agency of the state that would give rise to a cause of action
+187 under section 537.600, the state legal expense fund shall be liable, excluding punitive
+188 damages, for:
+189 (1) Economic damages to any one claimant; and
+190 (2) Up to three hundred fifty thousand dollars for noneconomic damages.
+191
+192 The state legal expense fund shall be the exclusive remedy and shall preclude any other civil
+193 actions or proceedings for money damages arising out of or relating to the same subject
+
+HB 754 7
+194 matter against the state officer or employee, or the officer's or employee's estate. No officer
+195 or employee of the state or any agency of the state shall be individually liable in his or her
+196 personal capacity for conduct of such officer or employee arising out of and performed in
+197 connection with his or her official duties on behalf of the state or any agency of the state. The
+198 provisions of this subsection shall not apply to any defendant who is not an officer or
+199 employee of the state or any agency of the state in any proceeding against an officer or
+200 employee of the state or any agency of the state. Nothing in this subsection shall limit the
+201 rights and remedies otherwise available to a claimant under state law or common law in
+202 proceedings where one or more defendants is not an officer or employee of the state or any
+203 agency of the state.
+204 6. The limitation on awards for noneconomic damages provided for in this subsection
+205 shall be increased or decreased on an annual basis effective January first of each year in
+206 accordance with the Implicit Price Deflator for Personal Consumption Expenditures as
+207 published by the Bureau of Economic Analysis of the United States Department of
+208 Commerce. The current value of the limitation shall be calculated by the director of the
+209 department of commerce and insurance, who shall furnish that value to the secretary of state,
+210 who shall publish such value in the Missouri Register as soon after each January first as
+211 practicable, but it shall otherwise be exempt from the provisions of section 536.021.
+212 7. Except as provided in subsection 3 of this section, in the case of any claim or
+213 judgment that arises under sections 537.600 and 537.610 against the state of Missouri, or an
+214 agency of the state, the aggregate of payments from the state legal expense fund and from any
+215 policy of insurance procured pursuant to the provisions of section 105.721 shall not exceed
+216 the limits of liability as provided in sections 537.600 to 537.610. No payment shall be made
+217 from the state legal expense fund or any policy of insurance procured with state funds
+218 pursuant to section 105.721 unless and until the benefits provided to pay the claim by any
+219 other policy of liability insurance have been exhausted.
+220 8. The provisions of section 33.080 notwithstanding, any moneys remaining to the
+221 credit of the state legal expense fund at the end of an appropriation period shall not be
+222 transferred to general revenue.
+223 9. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+224 promulgated under the authority delegated in sections 105.711 to 105.726 shall become
+225 effective only if it has been promulgated pursuant to the provisions of chapter 536. Nothing
+226 in this section shall be interpreted to repeal or affect the validity of any rule filed or adopted
+227 prior to August 28, 1999, if it fully complied with the provisions of chapter 536. This section
+228 and chapter 536 are nonseverable and if any of the powers vested with the general assembly
+229 pursuant to chapter 536 to review, to delay the effective date, or to disapprove and annul a
+
+HB 754 8
+230 rule are subsequently held unconstitutional, then the grant of rulemaking authority and any
+231 rule proposed or adopted after August 28, 1999, shall be invalid and void.
+206.010. 1. A hospital district may be created, incorporated and managed as provided
+2 in [this chapter] sections 206.010 to 206.160 and may exercise the powers herein granted or
+3 necessarily implied. A hospital district may include municipalities or territory not in
+4 municipalities or both or territory in one or more counties; provided, that the provisions of
+5 [this chapter] sections 206.010 to 206.160are not effective in counties having a population of
+6 more than four hundred thousand inhabitants. The territory contained within the corporate
+7 limits of an existing hospital district shall not be incorporated in another hospital district.
+8 2. When a hospital district is organized it shall be a body corporate and political
+9 subdivision of the state and shall be known as "______ Hospital District", and in that name
+10 may sue and be sued, levy and collect taxes within the limitations of [this chapter] sections
+11 206.010 to 206.160 and the constitution and issue bonds as herein provided.
+206.020. Whenever the creation of a hospital district is desired, a number of voters
+2 residing in the proposed district equal to ten percent of the vote cast in the proposed district in
+3 the next preceding general election may file with the county clerk in which the territory or the
+4 greater part thereof is situated a petition requesting the creation thereof. In case the proposed
+5 district which shall be contiguous is situated in two or more counties, the petition shall be
+6 filed in the office of the county clerk of the county in which the greater part of the area is
+7 situated, and the commissioners of the county commission of said county shall set the petition
+8 for public hearing. The petition shall set forth:
+9 (1) A description of the territory to be embraced in the proposed district;
+10 (2) The names of the municipalities located within the area;
+11 (3) The name of the proposed district;
+12 (4) The population of the district which shall not be less than two thousand
+13 inhabitants;
+14 (5) The assessed valuation of the area, which shall not be less than two million five
+15 hundred thousand dollars; and
+16 (6) A request that the question be submitted to the voters residing within the limits of
+17 the proposed hospital district whether they will establish a hospital district under [this
+18 chapter] sections 206.010 to 206.160 to be known as "______ Hospital District" for the
+19 purpose of constructing and maintaining a public hospital.
+206.030. 1. Upon the filing of the petition with the county clerk, he shall present it to
+2 the commissioners of the county commission who shall thereupon set the petition for hearing
+3 within not less than thirty nor more than forty days after the filing thereof.
+4 2. Notice shall be given by the commissioner of the county commission of the time
+5 and place where the hearing will be held, by publication on three separate days in one or more
+
+HB 754 9
+6 newspapers having a general circulation within the territory proposed to be incorporated as a
+7 hospital district, the first of which publications shall be not less than twenty days prior to the
+8 date set for the hearing and if there is no such newspaper, then notice shall be posted in ten of
+9 the most public places in the territory, not less than twenty days prior to the date set for the
+10 hearing. This notice shall include a description of the territory as set out in the petition,
+11 names of municipalities located therein and the name of the proposed district and the question
+12 of creating a hospital district.
+13 3. The cost of printing and publication or posting of notices of public hearing thereon
+14 shall be paid in advance by the petitioners, and, if a district be organized under [this chapter]
+15 sections 206.010 to 206.160, they shall be reimbursed out of the funds received by the district
+16 from taxation or other sources.
+206.050. If the territory, petition and proceedings meet the requirements of [this
+2 chapter] sections 206.010 to 206.160, the commissioners of the county commission shall in
+3 and by the order finding and determining the sufficiency of the petition and that the territory
+4 meets the requirements of [the chapter] sections 206.010 to 206.160 order the question to be
+5 submitted to the voters of the proposed district.
+206.060. 1. Each notice shall state briefly the purpose of the election, setting forth
+2 the question to be voted upon, form of ballot to be used and a description of the territory. The
+3 notice shall further state that any district upon its establishment shall have the powers, objects
+4 and purposes provided by [this chapter] sections 206.010 to 206.160, and shall have the
+5 power to levy a property tax not to exceed one dollar on the one hundred dollars assessed
+6 valuation.
+7 2. For any ballot proposal in which the maximum levy exceeds fifty cents per one
+8 hundred dollars of assessed valuation, the board of directors shall publish in a newspaper or
+9 newspapers of general circulation and otherwise make available upon request a summary
+10 description of the board's plans for using the money for ongoing hospital operations.
+206.110. 1. A hospital district, both within and outside such district, except in
+2 counties of the third or fourth classification (other than within the district boundaries) where
+3 there already exists a hospital organized pursuant to [this chapter] sections 206.010 to
+4 206.160; provided, however, that this exception shall not prohibit the continuation or
+5 expansion of existing activities otherwise allowed by law, shall have and exercise the
+6 following governmental powers, and all other powers incidental, necessary, convenient or
+7 desirable to carry out and effectuate the express powers:
+8 (1) To establish and maintain a hospital or hospitals and hospital facilities, and to
+9 construct, acquire, develop, expand, extend and improve any such hospital or hospital facility
+10 including medical office buildings to provide offices for rental to physicians and dentists on
+
+HB 754 10
+11 the district hospital's medical or dental staff, and the providing of sites therefor, including
+12 offstreet parking space for motor vehicles;
+13 (2) To acquire land in fee simple, rights in land and easements upon, over or across
+14 land and leasehold interest in land and tangible and intangible personal property used or
+15 useful for the location, establishment, maintenance, development, expansion, extension or
+16 improvement of any hospital or hospital facility. The acquisition may be by dedication,
+17 purchase, gift, agreement, lease, use or adverse possession or by condemnation;
+18 (3) To operate, maintain and manage a hospital and hospital facilities, and to make
+19 and enter into contracts, for the use, operation or management of a hospital or hospital
+20 facilities; to engage in health care activities; and to make and enter into leases of equipment
+21 and real property, a hospital or hospital facilities, as lessor or lessee, regardless of the duration
+22 of such lease; and to provide rules and regulations for the operation, management or use of a
+23 hospital or hospital facilities. Any agreement entered into pursuant to this subsection
+24 pertaining to the lease of the hospital shall have a definite termination date as negotiated by
+25 the parties, but this shall not preclude the trustees from entering into a renewal of the
+26 agreement with the same or other parties pertaining to the same or other subjects upon such
+27 terms and conditions as the parties may agree;
+28 (4) To fix, charge and collect reasonable fees and compensation for the use or
+29 occupancy of the hospital or any part thereof, or any hospital facility, and for nursing care,
+30 medicine, attendance, or other services furnished by the hospital or hospital facilities,
+31 according to the rules and regulations prescribed by the board from time to time;
+32 (5) To borrow money and to issue bonds, notes, certificates, or other evidences of
+33 indebtedness for the purpose of accomplishing any of its corporate purposes, subject to
+34 compliance with any condition or limitation set forth in [this chapter] sections 206.010 to
+35 206.160 or otherwise provided by the Constitution of the state of Missouri;
+36 (6) To employ or enter into contracts for the employment of any person, firm, or
+37 corporation, and for professional services, necessary or desirable for the accomplishment of
+38 the corporate objects of the district or the proper administration, management, protection or
+39 control of its property;
+40 (7) To maintain the hospital for the benefit of the inhabitants of the area comprising
+41 the district who are sick, injured, or maimed regardless of race, creed or color, and to adopt
+42 such reasonable rules and regulations as may be necessary to render the use of the hospital of
+43 the greatest benefit to the greatest number; to exclude from the use of the hospital all persons
+44 who willfully disregard any of the rules and regulations so established; to extend the
+45 privileges and use of the hospital to persons residing outside the area of the district upon such
+46 terms and conditions as the board of directors prescribes by its rules and regulations;
+
+HB 754 11
+47 (8) To police its property and to exercise police powers in respect thereto or in respect
+48 to the enforcement of any rule or regulation provided by the ordinances of the district and to
+49 employ and commission police officers and other qualified persons to enforce the same;
+50 (9) To lease to or allow for any institution of higher education to use or occupy the
+51 hospital, any real estate or facility owned or leased by the district or any part thereof for the
+52 purpose of health care-related and general education or training.
+53 2. The use of any hospital or hospital facility of a district shall be subject to the
+54 reasonable regulation and control of the district and upon such reasonable terms and
+55 conditions as shall be established by its board of directors.
+56 3. A regulatory ordinance of a district adopted under any provision of this section
+57 may provide for a suspension or revocation of any rights or privileges within the control of
+58 the district for a violation of any such regulatory ordinance.
+59 4. Nothing in this section or in other provisions of [this chapter] sections 206.010 to
+60 206.160 shall be construed to authorize the district or board to establish or enforce any
+61 regulation or rule in respect to hospitalization or the operation or maintenance of such
+62 hospital or any hospital facilities within its jurisdiction which is in conflict with any federal or
+63 state law or regulation applicable to the same subject matter.
+206.130. 1. A petition for annexation of land to a hospital district shall be signed by
+2 not less than ten percent or fifty voters, whichever is fewer, residing within the territory
+3 therein described proposed for annexation and shall be filed with the county clerk of the
+4 county in which the district or the greater portion thereof is situated, and shall be addressed to
+5 the commissioners of the county commission. A hearing shall be held thereon as nearly as
+6 possible as in the case of a formation petition. If upon the hearing, the commissioners of the
+7 county commission find that the petition is in compliance with [this chapter] sections 206.010
+8 to 206.160, they shall order the question to be submitted. The question shall be submitted
+9 within the territory by the county commission as is provided in section 206.060.
+10 2. The question shall be submitted in substantially the following form:
+11 Shall ______ (description of territory) be annexed to the ______ hospital district?
+12 3. If a majority of the votes cast on the question in the district and in the territory
+13 described in the petition, respectively, are in favor of annexation, the commissioners of the
+14 county commission shall by order declare the territory annexed and shall describe the altered
+15 boundaries of the district.
+206.150. Any person desiring to donate property for the benefit of a hospital,
+2 constructed or to be constructed under [this chapter] sections 206.010 to 206.160, may vest
+3 title to the property so donated in the board of directors created under [this chapter] sections
+4 206.010 to 206.160, and the board of directors shall hold and control the property so received
+5 and accepted according to the terms of the deed, gift, devise or bequest of the property, and
+
+HB 754 12
+6 shall be a trustee of the property and shall take title to all property it may acquire in the name
+7 of the district and shall control the property for the purposes provided in [this chapter]
+8 sections 206.010 to 206.160.
+206.158. 1. The board of directors of any hospital district authorized under
+2 subsection 2 of this section, and established and organized under the provisions of [this
+3 chapter] sections 206.010 to 206.160:
+4 (1) May invest up to fifty percent of its "available funds", defined in this section as
+5 funds not required for immediate disbursement in obligations or for the operation of the
+6 hospital district, into:
+7 (a) Any mutual funds that invest in stocks, bonds, or real estate, or any combination
+8 thereof;
+9 (b) Bonds that have:
+10 a. One of the five highest long-term ratings or the highest short-term rating issued by
+11 a nationally recognized rating agency; and
+12 b. A final maturity of ten years or less;
+13 (c) Money market investments; or
+14 (d) Any combination of investments described in paragraphs (a) to (c) of this
+15 subdivision; and
+16 (2) Shall invest the remaining percentage of any available funds not invested as
+17 allowed under subdivision (1) of this subsection into any investment in which the state
+18 treasurer is allowed to invest.
+19 2. The provisions of this section shall apply only if the hospital district receives less
+20 than three percent of its annual revenues from hospital district or state taxes.
+206.160. [The chapter] Sections 206.010 to 206.160 shall be known and may be
+2 referred to as "The Hospital District Law".
+206.200. Sections 206.200 to 206.266 shall be known and may be cited as the
+2 "Safety Net Hospital Authority Act".
+206.203. As used in sections 206.200 to 206.266, the following terms mean:
+2 (1) "Activation date", the date determined under section 206.209;
+3 (2) "Affiliated physician organization", the nonprofit organization through
+4 which physicians on the medical staff of the hospital facilities are organized to provide
+5 professional services at the hospital facilities, and any successor organization;
+6 (3) "Affiliated university", the public university whose school of medicine
+7 conducts graduate medical education programs at hospital facilities operated by the
+8 operator;
+9 (4) "Authority", a hospital authority established under section 206.206;
+10 (5) "Board", the board of directors of the authority;
+
+HB 754 13
+11 (6) "Bonds", any bonds, notes, certificates, lease obligations, or other evidences
+12 of indebtedness or obligation issued or entered into by the authority under sections
+13 206.200 to 206.266;
+14 (7) "Dean", the dean of the school of medicine that conducts graduate medical
+15 education programs at hospital facilities operated by the operator;
+16 (8) "Eligible city", any home rule city with more than four hundred thousand
+17 inhabitants and located in more than one county, one of which is an eligible county;
+18 (9) "Eligible county", any county with a charter form of government and with
+19 more than six hundred thousand but fewer than one million inhabitants;
+20 (10) "Health system", the safety net hospital system operated by the operator,
+21 including all hospital facilities owned or leased by the authority and all hospital facilities
+22 operated by the operator wherever located;
+23 (11) "Hospital facilities", any hospital, medical center, trauma center,
+24 ambulatory care facility, behavioral health facility, rehabilitation facility, skilled
+25 nursing facility, physician practice, dental clinic, pharmacy, laboratory, medical office
+26 building, parking facility, educational or research facility, public health facility,
+27 information technology system, and any other real or personal property,
+28 improvement, equipment, or interest used or useful in the provision of health care
+29 services or in support thereof, wherever located;
+30 (12) "Operating agreement", any lease, management agreement, affiliation
+31 agreement, services agreement, or other agreement between the authority and the
+32 operator under section 206.230;
+33 (13) "Operator", with respect to any authority, the nonprofit corporation
+34 organized under chapter 355 and exempt from federal income taxation under Section
+35 501(c)(3) of the Internal Revenue Code of 1986, as amended, that, on the activation date,
+36 operates a safety net hospital system under one or more leases or agreements with the
+37 eligible county in which such authority is established at hospital facilities owned by such
+38 eligible county, together with any successor nonprofit corporation designated under
+39 section 206.230;
+40 (14) "Public body", the United States and any agency thereof; this state and any
+41 department, agency, or instrumentality thereof; any county, city, town, village, school
+42 district, hospital district, or other political subdivision of this state; and any other state
+43 and any political subdivision thereof;
+44 (15) "Revenues", all rents, fees, charges, proceeds, receipts, and other moneys
+45 received or receivable by the authority from any source, including, but not limited to,
+46 rents and payments under any operating agreement; revenues derived from the
+47 ownership, lease, or operation of any hospital facilities wherever located; payments
+
+HB 754 14
+48 from any public body under any contract or cooperative agreement; the proceeds of any
+49 tax levied by the authority; grants, gifts, and donations; federal and state
+50 reimbursements and supplemental payments; investment earnings; and the proceeds
+51 of bonds;
+52 (16) "Safety net hospital system", a public nonstate governmental adult acute
+53 care hospital and academic medical center that meets the following criteria:
+54 (a) Has a low-income utilization rate, as defined in 42 U.S.C. Section 1396r-4, of
+55 at least twenty percent;
+56 (b) Has a Medicaid inpatient utilization rate, as defined in 42 U.S.C. Section
+57 1396r-4, greater than one standard deviation from the mean;
+58 (c) Is licensed for at least fifty inpatient beds;
+59 (d) Has an occupancy rate of at least forty percent; and
+60 (e) Meets one of the federally mandated disproportionate share hospital
+61 qualifications.
+206.206. 1. There is hereby established in each eligible county a hospital
+2 authority, which shall be a body corporate and politic and a political subdivision of this
+3 state. The authority shall exercise public and essential governmental functions. The
+4 authority shall be known by such name as the board designates in its bylaws, which
+5 name shall include the words "hospital authority".
+6 2. The authority shall not be a department, agency, division, or instrumentality
+7 of the state, eligible county, or eligible city and shall not be subject to the administrative
+8 control of any such public body. The debts, obligations, and liabilities of the authority
+9 shall not be debts, obligations, or liabilities of the state, eligible county, or eligible city.
+10 3. The authority shall have perpetual succession unless dissolved under section
+11 206.266.
+12 4. The authority shall be a political subdivision of this state for all purposes
+13 including, but not limited to, sections 537.600 to 537.650, chapter 610, sections 105.450
+14 to 105.498, and Article X of the Constitution of Missouri.
+15 5. The principal office of the authority shall be located in the eligible county.
+16 6. References in sections 206.200 to 206.266 to the eligible county, the eligible
+17 city, the operator, the affiliated physician organization, the affiliated university, the
+18 dean, the board, or the health system mean, with respect to any authority, the eligible
+19 county in which such authority is established, the eligible city located in whole or in part
+20 within such eligible county, and the operator, affiliated physician organization, affiliated
+21 university, dean, board, and health system associated with such authority.
+206.209. 1. Notwithstanding section 206.206, the authority shall not exercise any
+2 power granted by sections 206.200 to 206.266 until the activation date.
+
+HB 754 15
+3 2. The activation date shall be the date on which the board first convenes in an
+4 organizational meeting at which a quorum is present, following the initial appointment
+5 of members under this section and section 206.218.
+6 3. The initial appointments to the board shall be made only after the board of
+7 directors of the operator has adopted a resolution requesting activation of the authority
+8 and has certified the resolution, together with the slates of nominees required by section
+9 206.218, to the governor, the chief executive of the eligible county, and the mayor of the
+10 eligible city. Each appointing authority shall make its initial appointments within ninety
+11 days after receipt of such certification. The governor shall call the organizational
+12 meeting of the board within thirty days after the initial appointments have been made.
+13 4. Prior to the activation date, nothing in sections 206.200 to 206.266 shall affect
+14 the ownership of any property; the validity or terms of any lease, cooperation
+15 agreement, contract, bond, levy, appropriation, license, permit, or provider agreement;
+16 or the rights or obligations of any eligible county, any eligible city, the operator, or any
+17 other person.
+206.212. 1. The health system is hereby designated a safety net hospital system
+2 of this state.
+3 2. The authority, each hospital and other health care facility owned or leased by
+4 the authority and operated by or on behalf of the authority or the operator, and the
+5 health system as a whole are designated and shall be recognized as a "safety net
+6 hospital" and a "safety net hospital system" for all purposes of the laws of this state and
+7 in the administration by any department or agency of this state of any program of
+8 health care financing, reimbursement, or supplemental payment, whether funded in
+9 whole or in part by the state.
+10 3. It is the public policy of this state that the designation made by this section be
+11 maintained and that the health system continue to serve the residents of this state as a
+12 public safety net hospital system.
+206.215. The authority is established for the purposes of:
+2 (1) Owning, financing, maintaining, improving, and expanding the hospital
+3 facilities of a comprehensive safety net hospital system and providing for their
+4 operation;
+5 (2) Preserving access to emergency, trauma, behavioral, maternal and child,
+6 primary, specialty, preventive, and other health services for the residents of this state
+7 regardless of their ability to pay;
+8 (3) Supporting medical, nursing, and other health education, graduate medical
+9 education, research, and workforce development;
+
+HB 754 16
+10 (4) Advancing public health and community wellness, including through the
+11 operation of or support for public health departments and programs;
+12 (5) Providing a stable and independent source of public support for the health
+13 system; and
+14 (6) Supporting the health priorities of this state, including access to care,
+15 behavioral health, maternal and child health, trauma services, rural and regional
+16 partnerships, and public health preparedness.
+206.218. 1. The authority shall be governed by a board of directors of seven
+2 members, appointed as follows:
+3 (1) Three members appointed by the governor from a slate of not fewer than two
+4 persons per open seat nominated by the board of directors of the operator. For the
+5 initial appointments, at least six persons shall be nominated;
+6 (2) One member appointed by the chief executive of the eligible county;
+7 (3) One member who is a physician licensed under chapter 334 and a member of
+8 the affiliated physician organization, nominated by the affiliated physician organization
+9 and appointed by the mayor of the eligible city;
+10 (4) The chief executive officer of the operator, who shall serve ex officio for so
+11 long as he or she holds such office; and
+12 (5) The dean, or a designee of the dean who is a member of the faculty of the
+13 school of medicine of the affiliated university, who shall be appointed by the governor
+14 and shall serve ex officio for so long as he or she holds such office or designation.
+15 2. Members appointed under subdivisions (1) to (3) of subsection 1 of this section
+16 shall be residents of this state. In making appointments, the appointing authorities shall
+17 consider persons with experience in health care delivery, hospital administration,
+18 finance, accounting, business, law, public health, higher education, behavioral health, or
+19 community service.
+20 3. Members appointed under subdivisions (1) to (3) of subsection 1 of this section
+21 shall serve terms of four years, except that of the members first appointed, one member
+22 appointed under subdivision (1) of subsection 1 of this section and the member
+23 appointed under subdivision (2) of subsection 1 of this section shall serve terms of two
+24 years, and one member appointed under subdivision (1) of subsection 1 of this section
+25 and the member appointed under subdivision (3) of subsection 1 of this section shall
+26 serve terms of three years, so that the terms of the appointed members are staggered.
+27 Members may be reappointed. A member shall serve until a successor is appointed and
+28 qualified.
+29 4. Any vacancy shall be filled for the unexpired term in the same manner as the
+30 original appointment.
+
+HB 754 17
+31 5. A member appointed under subdivisions (1) to (3) of subsection 1 of this
+32 section may be removed by the appointing authority for cause, including misconduct in
+33 office, neglect of duty, or inability to perform the duties of the office, after written notice
+34 and an opportunity to be heard.
+35 6. Members shall serve without compensation but may be reimbursed by the
+36 authority for actual and necessary expenses incurred in the performance of their duties.
+37 7. No member of the board shall be personally liable for any act or omission in
+38 the performance of his or her duties, and the authority shall defend and indemnify its
+39 members, officers, and employees against any claim arising out of the performance of
+40 their duties, except for willful misconduct. The members of the board shall be entitled
+41 to official immunity to the same extent as the members of the governing body of any
+42 other political subdivision of this state.
+206.221. 1. The board shall elect from its members a chair and a vice chair. The
+2 board shall also elect a secretary and a treasurer, who may but need not be members of
+3 the board. Officers shall serve for terms of one year and may be reelected.
+4 2. Four members of the board shall constitute a quorum. The affirmative vote of
+5 a majority of the members present shall be required for any action of the board, except
+6 that the affirmative vote of not fewer than four members shall be required to adopt or
+7 amend bylaws, to authorize the issuance of bonds, to submit any question to the voters,
+8 to enter into or materially amend any operating agreement, or to convey any interest in
+9 hospital facilities.
+10 3. The board shall hold regular meetings not less than quarterly and such special
+11 meetings as the chair or any three members may call.
+12 4. The board shall adopt bylaws for the governance of the authority and the
+13 conduct of its affairs.
+14 5. All meetings and records of the authority shall be subject to chapter 610.
+206.224. 1. The authority may employ its own officers and staff and may retain
+2 its own legal counsel and other professionals, who shall serve the authority.
+3 2. The authority may contract with the operator for the operator to furnish to
+4 the authority administrative, financial, legal, clerical, security, facilities, information
+5 technology, and other staff and services, with or without reimbursement by the
+6 authority. An officer or employee of the operator may serve as an officer, employee, or
+7 staff member of the authority while remaining an officer or employee of the operator
+8 and while continuing to be compensated by the operator, and the operator may pay the
+9 compensation of any person employed by or serving the authority.
+206.227. 1. Members, officers, and employees of the authority shall comply with
+2 sections 105.450 to 105.498, subject to this section.
+
+HB 754 18
+3 2. Service on the board by, and the employment or engagement by the authority
+4 of, any officer, director, employee, or member of the medical staff of the operator, the
+5 affiliated physician organization, the affiliated university, or any affiliate; any
+6 arrangement authorized by section 206.224; and any operating agreement, lease, loan,
+7 grant, or other transaction between the authority and the operator or its affiliates, shall
+8 not constitute a conflict of interest, a prohibited act, or a transaction prohibited under
+9 sections 105.450 to 105.498 or any other law, and no member shall be disqualified from
+10 participating in or voting upon any such matter by reason of such service, employment,
+11 or relationship, provided that the relationship is disclosed in writing to the board and
+12 the disclosure is maintained in the records of the authority.
+13 3. No member of the board shall vote on any matter in which the member's
+14 individual compensation from the operator or any other person is directly determined.
+15 4. The authority shall adopt a conflict of interest and financial disclosure policy
+16 in the manner provided in section 105.485, and the members of the board and the
+17 officers of the authority shall file the financial interest statements required thereunder.
+18 5. A knowing violation of this section shall be grounds for removal under section
+19 206.218.
+206.230. 1. The authority may designate as operator, and contract with, the
+2 nonprofit corporation described in subdivision (13) of section 206.203 for the operation
+3 of all or any part of the health system. The authority may, with the consent of the
+4 operator, designate as successor operator any nonprofit corporation that meets the
+5 organizational and tax-exemption requirements of subdivision (13) of section 206.203,
+6 including any such corporation that is a successor to, an affiliate of, or a member of a
+7 health system with which the operator has affiliated, merged, or consolidated.
+8 2. An operating agreement may be for any term, may include a lease of hospital
+9 facilities, and may delegate to the operator the management and operation of the health
+10 system, including the right to hold all licenses, certifications, accreditations, and
+11 provider agreements; to employ and contract with all personnel; to establish and collect
+12 charges; to contract with payers, suppliers, and other persons; to plan, design,
+13 construct, and undertake capital improvements on hospital facilities; and to exercise all
+14 other powers of management and operation. An operating agreement shall require the
+15 operator to continue to operate the health system as a safety net hospital system and
+16 may provide for rents and other payments to the authority measured by or sufficient to
+17 pay the principal of and interest on bonds of the authority.
+18 3. The operator and its affiliates are not, and shall not by reason of any
+19 operating agreement or other agreement with the authority, any lease of property from
+20 the authority, any receipt of funds from the authority, or any designation under sections
+
+HB 754 19
+21 206.200 to 206.266 be deemed to be, a public body, department, agency, instrumentality,
+22 or agent of the authority, of the state, of the eligible county, or of the eligible city. The
+23 officers, employees, medical staff, and agents of the operator and its affiliates are not
+24 officers, employees, or agents of the authority or of any public body. The property,
+25 contracts, debts, and obligations of the operator are not property, contracts, debts, or
+26 obligations of the authority. The operator and its affiliates shall not be deemed a public
+27 body, public entity, public governmental body, or quasi-public governmental body
+28 under any law of this state by reason of any agreement with the authority, the ownership
+29 by the authority of property used by the operator, the receipt by the operator of any
+30 funds from the authority, or the designation of the health system under section 206.212.
+31 4. Any project for the planning, design, construction, reconstruction, renovation,
+32 equipping, or improvement of hospital facilities that is undertaken by the operator or its
+33 affiliates, whether on property owned by the authority or otherwise, and whether
+34 financed in whole or in part with the proceeds of bonds of the authority, with funds lent
+35 or granted to the operator by the authority, or with other funds received from the
+36 authority, shall be a project of the operator and not a public work of the authority or of
+37 any other public body and shall not be deemed to be constructed for public use or
+38 benefit or paid for out of public funds for purposes of sections 290.210 to 290.340 or any
+39 other law.
+40 5. The operator may, in its discretion, adopt any public contracting,
+41 procurement, wage, or other policy for its own contracts and projects, and the
+42 adoption or application of any such policy by the operator shall be voluntary.
+43 6. The operator may continue to be a party to, and may enter into, cooperation
+44 agreements and contracts with an eligible county, eligible city, and any other public
+45 body, and the existence of the authority shall not impair any such agreement.
+46 7. Nothing in sections 206.200 to 206.266 shall be construed to confer upon the
+47 operator or its affiliates, or to withdraw from them, sovereign immunity, official
+48 immunity, or any other immunity, privilege, or defense available under the laws of this
+49 state.
+206.233. 1. In addition to the powers granted elsewhere in sections 206.200 to
+2 206.266, the authority shall have the power to:
+3 (1) Sue and be sued in its own name;
+4 (2) Adopt and use a seal and adopt, amend, and repeal bylaws, rules, and
+5 regulations;
+6 (3) Acquire by purchase, gift, devise, lease, exchange, dedication, or otherwise,
+7 and to own, hold, improve, operate, maintain, lease as lessor or lessee, mortgage,
+8 encumber, sell, convey, and otherwise dispose of, real and personal property and
+
+HB 754 20
+9 interests therein, wherever located, within or without the eligible county and within or
+10 without this state;
+11 (4) Plan, design, construct, reconstruct, renovate, equip, furnish, expand, and
+12 improve hospital facilities;
+13 (5) Own, operate, or provide for the operation of hospitals and other health care
+14 facilities and services, and to acquire, by any lawful means, hospitals and health care
+15 facilities and the operations thereof, wherever located;
+16 (6) Lease hospital facilities to, and provide for their operation by, the operator or
+17 any other nonprofit corporation for any term, including a term of up to ninety-nine
+18 years, and upon such rentals and other terms as the board determines;
+19 (7) Make and enter into contracts, leases, agreements, and other instruments of
+20 every kind with any person or public body;
+21 (8) Employ officers, employees, and agents, fix their compensation, and retain
+22 attorneys, accountants, financial advisors, consultants, and other professionals;
+23 (9) Accept grants, gifts, bequests, loans, appropriations, contributions, and
+24 donations of money, property, or services from any person or public body and comply
+25 with the lawful conditions thereof;
+26 (10) Participate in, and receive payments under, any program of health care
+27 financing or reimbursement of the United States or of this state and comply with the
+28 requirements thereof;
+29 (11) Form, own, control, or participate in nonprofit or for-profit corporations,
+30 limited liability companies, partnerships, joint ventures, accountable care organizations,
+31 clinically integrated networks, provider networks, management services organizations,
+32 insurers, and other entities or arrangements for any purpose of the authority, and to
+33 consent to the participation of the operator in any of the same;
+34 (12) Enter into affiliation, cooperation, shared-services, and information
+35 technology agreements, including agreements for the licensing, hosting, sharing, or
+36 joint use of electronic health record and other information systems, with any health
+37 system, hospital, physician organization, university, or public body;
+38 (13) Borrow money and issue bonds as provided in sections 206.200 to 206.266
+39 and secure the same as provided therein;
+40 (14) Lend or grant the proceeds of bonds and any other funds of the authority to
+41 the operator for the acquisition, planning, design, construction, reconstruction,
+42 renovation, equipping, improvement, or operation of hospital facilities, upon such
+43 terms as the board determines;
+44 (15) Invest funds of the authority as provided in section 206.257;
+
+HB 754 21
+45 (16) Procure insurance or self-insure against any loss in connection with its
+46 property, operations, or activities and participate in any risk-sharing arrangement with
+47 the operator;
+48 (17) Exercise, with respect to its property and purposes, all powers granted to
+49 hospital districts by section 206.110 to the same extent as if the authority were a hospital
+50 district organized under sections 206.010 to 206.160, except as otherwise provided in
+51 sections 206.200 to 206.266; and
+52 (18) Do all things necessary, convenient, or desirable to carry out the purposes of
+53 sections 206.200 to 206.266 and the powers granted therein.
+54 2. The powers granted to the authority shall be liberally construed, and the
+55 enumeration of any power shall not be construed to limit any other power. The
+56 authority may exercise its powers within or without the eligible county and within or
+57 without this state to the extent permitted by the laws of the jurisdiction in which the
+58 power is exercised.
+206.236. 1. All property of the authority, real and personal, and all revenues and
+2 bonds of the authority, and the interest thereon, shall be exempt from taxation by this
+3 state and by every political subdivision thereof. Property of the authority leased to or
+4 operated by the operator for the purposes of sections 206.200 to 206.266 shall be deemed
+5 to be used exclusively for public and charitable purposes within the meaning of section
+6 137.100 and Article X, Section 6 of the Constitution of Missouri.
+7 2. The authority shall be exempt from sales and use taxes to the same extent as
+8 other political subdivisions of this state.
+9 3. Title to all property acquired by the authority shall be held in the name of the
+10 authority. The authority may hold property jointly with any public body or nonprofit
+11 corporation.
+12 4. Property of the authority, and the use, development, and improvement thereof
+13 by the authority or the operator for the purposes of sections 206.200 to 206.266, shall not
+14 be subject to any zoning, subdivision, or land use law, ordinance, regulation, or charter
+15 provision of any county or city, provided that the authority shall, before undertaking
+16 any new construction on such property, provide the planning authority of the county or
+17 city in which the property is located with notice of the project and an opportunity to
+18 comment.
+206.239. 1. Notwithstanding any other provision of law or of any county or city
+2 charter to the contrary, an eligible county, eligible city, and any other public body may,
+3 by order or ordinance of its governing body, convey, lease, transfer, or assign to the
+4 authority, with or without consideration, any hospital facilities or other real or personal
+5 property, and any interest therein, used or useful in the operation of the health system,
+
+HB 754 22
+6 together with any contracts, leases, permits, licenses, funds, grants, and other rights
+7 relating thereto. No election, appraisal, public sale, bidding, or other procedure
+8 otherwise required for the disposition of public property shall apply to a conveyance
+9 under this section.
+10 2. The authority may accept any such conveyance and may assume, in whole or
+11 in part, any bond, lease, contract, or other obligation of the conveying public body
+12 relating to the property conveyed, upon such terms as the authority and the public body
+13 agree. The authority may agree to reimburse a conveying public body for payments
+14 made by it on any obligation relating to the property conveyed.
+15 3. No conveyance under this section shall impair any outstanding bond, note,
+16 lease, trust indenture, or other obligation of the conveying public body, and any
+17 conveyance of property that is subject to such an obligation shall be made in compliance
+18 with the instruments governing the obligation.
+19 4. Upon any conveyance under this section, the authority shall succeed to the
+20 rights and obligations of the conveying public body under any lease, operating
+21 agreement, or cooperation agreement with the operator relating to the property
+22 conveyed, and every license, permit, certification, provider agreement, and
+23 accreditation held by the operator shall continue in full force and effect without
+24 reapplication, reissuance, or notice other than as may be required by federal law.
+206.242. 1. Any public body of this state may appropriate, pay, grant, loan,
+2 lease, or otherwise provide moneys, property, or services to the authority or to the
+3 operator for any purpose of the authority from any funds lawfully available to the
+4 public body and may agree to make such payments over a term of years, subject to
+5 annual appropriation. Payments by a county to the authority or to the operator for the
+6 care of county patients or for the support of the health system are an authorized use of
+7 any tax levied by such county under section 205.210, and the authority and the health
+8 system operated by the operator shall be deemed a public hospital system for purposes
+9 of section 205.210. Payments by a city to the authority or to the operator are an
+10 authorized use of any tax levied by such city for hospital or public health purposes,
+11 including any tax levied under sections 92.030 and 92.031.
+12 2. The authority may, by agreement with any county or city, operate or provide
+13 for the operation by the operator of all or any part of a public health department, health
+14 center, or public health program of such county or city. A health department, health
+15 center, or program so operated shall remain the health department, health center, or
+16 program of the county or city for all purposes of law.
+17 3. Any lease, loan, grant, or payment by the authority or by any public body to
+18 the operator under sections 206.200 to 206.266 is declared to be for a public purpose and
+
+HB 754 23
+19 in consideration of the operation of the health system as a safety net hospital system and
+20 shall not constitute a grant of public money or property, or a lending of public credit, to
+21 a private corporation within the meaning of Article VI, Sections 23 and 25 of the
+22 Constitution of Missouri.
+206.245. 1. The authority may appoint, employ, and commission such peace
+2 officers as it deems necessary to protect persons and property and to preserve peace and
+3 good order on and about the hospital facilities of the health system. The authority shall
+4 be a law enforcement agency and a political subdivision for purposes of chapter 590,
+5 and every peace officer commissioned by the authority shall hold a valid peace officer
+6 license under chapter 590.
+7 2. Peace officers commissioned by the authority shall have, on and about the
+8 hospital facilities of the health system and the public ways adjacent thereto, and
+9 elsewhere while in fresh pursuit or while acting under an agreement entered into under
+10 subsection 3 of this section, the powers of a county or municipal law enforcement officer,
+11 including the powers of arrest under section 544.216.
+12 3. The authority may enter into agreements with the board of police
+13 commissioners of an eligible city under chapter 84, the sheriff of any county, and any
+14 other law enforcement agency for mutual aid, for the extension of the jurisdiction of the
+15 authority's officers, for the enforcement by the authority's officers of the ordinances of
+16 the eligible city or any other municipality, and for access to communications, detention,
+17 booking, and records systems, upon such terms as the parties agree.
+18 4. The board may adopt rules governing conduct on and the use of the hospital
+19 facilities of the health system, including rules governing traffic and parking. A violation
+20 of any such rule shall be an infraction punishable by a fine of not more than two
+21 hundred dollars, and the authority may enforce its rules in the circuit court of the
+22 county in which the violation occurred or by any other lawful means.
+23 5. The authority may contract with the operator for the operator to fund or
+24 reimburse the cost of the authority's peace officers and for the integration of such
+25 officers with the security operations of the operator, provided that the appointment,
+26 commissioning, supervision, and discipline of such officers shall remain with the
+27 authority.
+206.248. 1. Upon approval by a majority of the qualified voters of the eligible
+2 county voting on the question at an election held under this section, the authority may:
+3 (1) Levy and collect an annual tax on all taxable tangible property within the
+4 eligible county at a rate not to exceed one dollar on each one hundred dollars of assessed
+5 valuation or such lesser maximum rate as the voters have approved; and
+
+HB 754 24
+6 (2) Impose a sales tax at a rate of up to one percent, in increments of one-eighth
+7 of one percent, on all retail sales made within the eligible county that are subject to
+8 taxation under chapter 144, which tax shall be in addition to all other sales taxes
+9 imposed by law.
+10 2. Every question submitted to the voters under sections 206.200 to 206.266 shall
+11 be submitted only at a general election or a primary election, as those terms are defined
+12 in section 115.121, and at no other election, and no question shall be submitted before
+13 the activation date. The board shall submit any question by resolution, and the election
+14 shall be conducted under chapter 115 at the expense of the authority.
+15 3. The resolution submitting a question shall prescribe the ballot language,
+16 which shall state the type and maximum rate of each tax and the purposes for which the
+17 proceeds will be used. A property tax and a sales tax may be submitted separately or as
+18 a single question; the approval of one tax shall not require the reduction, suspension, or
+19 repeal of any other tax of the authority unless the question so provides; and the question
+20 may specify the date on which a tax shall first be imposed and may condition the
+21 imposition, reduction, or repeal of one tax upon the approval of another.
+22 4. Any property tax levied under this section shall be levied, assessed, and
+23 collected in the same manner as other taxes on property in the eligible county and shall
+24 be remitted by the county collector to the authority less the costs of collection allowed by
+25 law.
+26 5. The proceeds of any tax levied under this section shall be deposited in a special
+27 fund of the authority and shall be used solely for the purposes of the authority.
+28 6. Any sales tax imposed under this section shall be imposed, collected, and
+29 administered by the director of revenue in the manner provided in section 32.087 and
+30 shall apply to all transactions subject to the taxes imposed under sections 144.010 to
+31 144.525. All revenue so collected, less one percent for the cost of collection, which shall
+32 be deposited in the state's general revenue fund after payment of premiums for surety
+33 bonds as provided in section 32.087, shall be deposited in a special trust fund in the state
+34 treasury, which is hereby created and shall be known as the "Safety Net Hospital
+35 Authority Sales Tax Trust Fund". The moneys in such fund shall not be deemed state
+36 funds and shall not be commingled with any funds of the state. The moneys in such
+37 fund shall be remitted to the authority at least monthly.
+38 7. The board may submit to the voters of the eligible county, at an election held
+39 under this section, the question of repealing or reducing any tax imposed under this
+40 section, but no repeal or reduction shall take effect while any bonds payable from such
+41 tax remain outstanding unless provision has been made for their payment.
+
+HB 754 25
+206.251. 1. The authority may, by resolution of the board and without an
+2 election, issue bonds for any purpose of the authority, including the acquisition,
+3 construction, improvement, equipping, or expansion of hospital facilities wherever
+4 located, the making of loans or grants to the operator under subdivision (14) of
+5 subsection 1 of section 206.233, the refunding of bonds, the payment, redemption, or
+6 defeasance of any obligation of any public body relating to hospital facilities that the
+7 authority has assumed or agreed to reimburse under section 206.239, the funding of
+8 reserves and capitalized interest, and the payment of costs of issuance.
+9 2. Bonds issued under this section shall be payable solely from, and may be
+10 secured by a pledge of, all or any part of the revenues of the authority including, but not
+11 limited to, the revenues of any hospital facilities owned, leased, or operated by the
+12 authority or the operator wherever located, within or without the eligible county and
+13 within or without this state; rents and payments under any operating agreement;
+14 payments from the operator under any loan or grant agreement; payments from any
+15 public body under any contract or cooperative agreement, to the extent such payments
+16 are lawfully pledged; the proceeds of any tax levied under section 206.248; and any
+17 other revenues of the authority. The authority may also secure bonds by a mortgage or
+18 deed of trust on any property of the authority, by a trust indenture, by a security
+19 interest in any revenues or funds, and by any other lawful security.
+20 3. Bonds issued under this section shall not constitute an indebtedness of the
+21 state, eligible county, eligible city, or any other political subdivision, nor an indebtedness
+22 of the authority within the meaning of any constitutional or statutory limitation, and
+23 neither the full faith and credit nor the taxing power of the state, eligible county, eligible
+24 city, or any other political subdivision shall be pledged to their payment.
+25 4. Bonds may be issued in one or more series; may bear such date or dates; may
+26 mature at such time or times not exceeding forty years from their date; may bear
+27 interest at such rate or rates, fixed or variable; may be in such denominations and form;
+28 may carry such registration, conversion, redemption, and other provisions; may be
+29 payable in such medium and at such place or places; and may be sold at public or
+30 private sale at such price or prices, as the board determines. Bonds shall be executed in
+31 the manner provided in the resolution and shall be negotiable instruments under the
+32 laws of this state.
+33 5. The resolution or any trust indenture authorizing bonds may contain such
+34 covenants, including covenants as to the rates, rents, and charges to be imposed, the
+35 operation and maintenance of hospital facilities, the issuance of additional bonds, the
+36 appointment of a trustee, and the rights and remedies of bondholders, as the board
+37 determines.
+
+HB 754 26
+38 6. Any pledge of revenues or other property made by the authority shall be valid
+39 and binding from the time the pledge is made, and the revenues or property so pledged
+40 and thereafter received shall immediately be subject to the lien of the pledge without
+41 physical delivery or further act, and the lien shall be valid and binding against all
+42 parties having claims of any kind against the authority regardless of whether they have
+43 notice thereof.
+44 7. Bonds issued under this section, and the income therefrom, shall be exempt
+45 from taxation by this state and every political subdivision thereof, except for estate and
+46 transfer taxes.
+206.254. 1. Bonds of the authority are securities in which all public officers and
+2 bodies of this state and all political subdivisions, banks, trust companies, savings and
+3 loan associations, insurance companies, fiduciaries, and other persons carrying on a
+4 banking, insurance, or fiduciary business may properly and legally invest funds,
+5 including capital, in their control or belonging to them.
+6 2. No member of the board and no officer or employee of the authority shall be
+7 personally liable on any bond of the authority or be subject to any personal liability by
+8 reason of its issuance.
+9 3. The state pledges to and agrees with the holders of any bonds of the authority
+10 that the state will not limit or alter the rights vested in the authority to fulfill the terms
+11 of any agreement made with such holders, or in any way impair the rights and remedies
+12 of such holders, until such bonds, together with the interest thereon, are fully met and
+13 discharged.
+206.257. 1. The authority may invest its funds in any investment in which the
+2 eligible county is authorized to invest its funds and in any investment authorized for the
+3 operator under the laws of this state and shall deposit its funds in depositaries selected
+4 and secured in the manner provided for the eligible county, except that funds of the
+5 authority held by a trustee under any trust indenture may be invested as provided
+6 therein.
+7 2. The authority shall cause an annual audit of its financial statements to be
+8 made by an independent certified public accountant in accordance with generally
+9 accepted governmental auditing standards and shall file the audit with the state auditor
+10 in satisfaction of the requirements of section 105.145.
+206.260. 1. The authority is a public entity and is entitled to sovereign immunity
+2 to the fullest extent provided by law, subject only to waivers provided in law.
+3 2. For purposes of any waiver of sovereign immunity for injuries caused by the
+4 condition of a public entity's property, property of the authority that is leased to or in
+5 the possession or under the control of the operator or any other lessee, and the
+
+HB 754 27
+6 equipment, fixtures, and operations located therein or conducted thereon, shall not be
+7 deemed property of the authority while in such possession or control.
+8 3. The members, officers, and employees of the authority shall be entitled to
+9 official immunity and to the protections of the public duty doctrine to the same extent as
+10 the officers and employees of any other political subdivision of this state.
+11 4. Nothing in sections 206.200 to 206.266 shall be construed to confer sovereign
+12 immunity upon the operator, its affiliates, or their officers, employees, or medical staff,
+13 or to withdraw from any of them any immunity, privilege, or defense available under
+14 the laws of this state.
+206.263. Nothing in sections 206.200 to 206.266, and no operating agreement,
+2 lease, cooperation agreement, or other agreement entered into under sections 206.200 to
+3 206.266, shall alter, reduce, or impair the eligibility of any physician or other health care
+4 provider for coverage under section 105.711 to which such physician or provider would
+5 otherwise be entitled.
+206.266. 1. The authority may be dissolved:
+2 (1) By an act of the general assembly;
+3 (2) By resolution of the board adopted upon the written request of the board of
+4 directors of the operator; or
+5 (3) Automatically, if the activation date has not occurred within ten years after
+6 the effective date of sections 206.200 to 206.266 or if, after the activation date, the board
+7 has had no members for a period of twenty-four consecutive months.
+8 2. No dissolution shall take effect while any bonds of the authority remain
+9 outstanding unless provision has been made for their payment.
+10 3. Upon dissolution, the property of the authority, after payment or provision for
+11 payment of its obligations, shall be conveyed to the operator if the operator is then a
+12 nonprofit corporation operating the health system as a safety net hospital system, and
+13 otherwise to the eligible county, and in either case shall continue to be used solely for
+14 public health care purposes.
+�

@@ -1,0 +1,823 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 672
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PERKINS (40).
+1923H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 208.152, 338.055, 338.056, 338.085, 338.196, and 354.535, RSMo, and to
+enact in lieu thereof fifteen new sections relating to the dispensation of prescription
+drugs and biological products.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 208.152, 338.055, 338.056, 338.085, 338.196, and 354.535,
+2 RSMo, are repealed and fifteen new sections enacted in lieu thereof, to be known as sections
+3 208.152, 338.055, 338.910, 338.913, 338.916, 338.919, 338.922, 338.925, 338.928, 338.931,
+4 338.934, 338.937, 338.940, 338.943, and 354.535, to read as follows:
+208.152. 1. MO HealthNet payments shall be made on behalf of those eligible needy
+2 persons as described in section 208.151 who are unable to provide for it in whole or in part,
+3 with any payments to be made on the basis of the reasonable cost of the care or reasonable
+4 charge for the services as defined and determined by the MO HealthNet division, unless
+5 otherwise hereinafter provided, for the following:
+6 (1) Inpatient hospital services, except to persons in an institution for mental diseases
+7 who are under the age of sixty-five years and over the age of twenty-one years; provided that
+8 the MO HealthNet division shall provide through rule and regulation an exception process for
+9 coverage of inpatient costs in those cases requiring treatment beyond the seventy-fifth
+10 percentile professional activities study (PAS) or the MO HealthNet children's diagnosis
+11 length-of-stay schedule; and provided further that the MO HealthNet division shall take into
+12 account through its payment system for hospital services the situation of hospitals which
+13 serve a disproportionate number of low-income patients;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 672 2
+14 (2) All outpatient hospital services, payments therefor to be in amounts which
+15 represent no more than eighty percent of the lesser of reasonable costs or customary charges
+16 for such services, determined in accordance with the principles set forth in Title XVIII A and
+17 B, Public Law 89-97, 1965 amendments to the federal Social Security Act (42 U.S.C. Section
+18 301, et seq.), but the MO HealthNet division may evaluate outpatient hospital services
+19 rendered under this section and deny payment for services which are determined by the MO
+20 HealthNet division not to be medically necessary, in accordance with federal law and
+21 regulations;
+22 (3) Laboratory and X-ray services;
+23 (4) Nursing home services for participants, except to persons with more than five
+24 hundred thousand dollars equity in their home or except for persons in an institution for
+25 mental diseases who are under the age of sixty-five years, when residing in a hospital licensed
+26 by the department of health and senior services or a nursing home licensed by the department
+27 of health and senior services or appropriate licensing authority of other states or government-
+28 owned and -operated institutions which are determined to conform to standards equivalent to
+29 licensing requirements in Title XIX of the federal Social Security Act (42 U.S.C. Section
+30 1396, et seq.), as amended, for nursing facilities. The MO HealthNet division may recognize
+31 through its payment methodology for nursing facilities those nursing facilities which serve a
+32 high volume of MO HealthNet patients. The MO HealthNet division when determining the
+33 amount of the benefit payments to be made on behalf of persons under the age of twenty-one
+34 in a nursing facility may consider nursing facilities furnishing care to persons under the age of
+35 twenty-one as a classification separate from other nursing facilities;
+36 (5) Nursing home costs for participants receiving benefit payments under subdivision
+37 (4) of this subsection for those days, which shall not exceed twelve per any period of six
+38 consecutive months, during which the participant is on a temporary leave of absence from the
+39 hospital or nursing home, provided that no such participant shall be allowed a temporary
+40 leave of absence unless it is specifically provided for in his plan of care. As used in this
+41 subdivision, the term "temporary leave of absence" shall include all periods of time during
+42 which a participant is away from the hospital or nursing home overnight because he is visiting
+43 a friend or relative;
+44 (6) Physicians' services, whether furnished in the office, home, hospital, nursing
+45 home, or elsewhere, provided, that no funds shall be expended to any abortion facility, as
+46 defined in section 188.015, or to any affiliate, as defined in section 188.015, of such abortion
+47 facility;
+48 (7) Subject to appropriation, up to twenty visits per year for services limited to
+49 examinations, diagnoses, adjustments, and manipulations and treatments of malpositioned
+50 articulations and structures of the body provided by licensed chiropractic physicians
+
+HB 672 3
+51 practicing within their scope of practice. Nothing in this subdivision shall be interpreted to
+52 otherwise expand MO HealthNet services;
+53 (8) Drugs and medicines when prescribed by a licensed physician, dentist, podiatrist,
+54 or an advanced practice registered nurse; except that no payment for drugs and medicines
+55 prescribed on and after January 1, 2006, by a licensed physician, dentist, podiatrist, or an
+56 advanced practice registered nurse may be made on behalf of any person who qualifies for
+57 prescription drug coverage under the provisions of P.L. 108-173. The MO HealthNet
+58 division shall determine whether substitutions are permitted in accordance with section
+59 338.922;
+60 (9) Emergency ambulance services and, effective January 1, 1990, medically
+61 necessary transportation to scheduled, physician-prescribed nonelective treatments;
+62 (10) Early and periodic screening and diagnosis of individuals who are under the age
+63 of twenty-one to ascertain their physical or mental defects, and health care, treatment, and
+64 other measures to correct or ameliorate defects and chronic conditions discovered thereby.
+65 Such services shall be provided in accordance with the provisions of Section 6403 of P.L.
+66 101-239 and federal regulations promulgated thereunder;
+67 (11) Home health care services;
+68 (12) Family planning as defined by federal rules and regulations; provided, that no
+69 funds shall be expended to any abortion facility, as defined in section 188.015, or to any
+70 affiliate, as defined in section 188.015, of such abortion facility; and further provided,
+71 however, that such family planning services shall not include abortions or any abortifacient
+72 drug or device that is used for the purpose of inducing an abortion unless such abortions are
+73 certified in writing by a physician to the MO HealthNet agency that, in the physician's
+74 professional judgment, the life of the mother would be endangered if the fetus were carried to
+75 term;
+76 (13) Inpatient psychiatric hospital services for individuals under age twenty-one as
+77 defined in Title XIX of the federal Social Security Act (42 U.S.C. Section 1396d, et seq.);
+78 (14) Outpatient surgical procedures, including presurgical diagnostic services
+79 performed in ambulatory surgical facilities which are licensed by the department of health
+80 and senior services of the state of Missouri; except, that such outpatient surgical services shall
+81 not include persons who are eligible for coverage under Part B of Title XVIII, Public Law 89-
+82 97, 1965 amendments to the federal Social Security Act, as amended, if exclusion of such
+83 persons is permitted under Title XIX, Public Law 89-97, 1965 amendments to the federal
+84 Social Security Act, as amended;
+85 (15) Personal care services which are medically oriented tasks having to do with a
+86 person's physical requirements, as opposed to housekeeping requirements, which enable a
+87 person to be treated by his or her physician on an outpatient rather than on an inpatient or
+
+HB 672 4
+88 residential basis in a hospital, intermediate care facility, or skilled nursing facility. Personal
+89 care services shall be rendered by an individual not a member of the participant's family who
+90 is qualified to provide such services where the services are prescribed by a physician in
+91 accordance with a plan of treatment and are supervised by a licensed nurse. Persons eligible
+92 to receive personal care services shall be those persons who would otherwise require
+93 placement in a hospital, intermediate care facility, or skilled nursing facility. Benefits payable
+94 for personal care services shall not exceed for any one participant one hundred percent of the
+95 average statewide charge for care and treatment in an intermediate care facility for a
+96 comparable period of time. Such services, when delivered in a residential care facility or
+97 assisted living facility licensed under chapter 198, shall be authorized on a tier level based on
+98 the services the resident requires and the frequency of the services. A resident of such facility
+99 who qualifies for assistance under section 208.030 shall, at a minimum, if prescribed by a
+100 physician, qualify for the tier level with the fewest services. The rate paid to providers for
+101 each tier of service shall be set subject to appropriations. Subject to appropriations, each
+102 resident of such facility who qualifies for assistance under section 208.030 and meets the
+103 level of care required in this section shall, at a minimum, if prescribed by a physician, be
+104 authorized up to one hour of personal care services per day. Authorized units of personal care
+105 services shall not be reduced or tier level lowered unless an order approving such reduction or
+106 lowering is obtained from the resident's personal physician. Such authorized units of personal
+107 care services or tier level shall be transferred with such resident if he or she transfers to
+108 another such facility. Such provision shall terminate upon receipt of relevant waivers from
+109 the federal Department of Health and Human Services. If the Centers for Medicare and
+110 Medicaid Services determines that such provision does not comply with the state plan, this
+111 provision shall be null and void. The MO HealthNet division shall notify the revisor of
+112 statutes as to whether the relevant waivers are approved or a determination of noncompliance
+113 is made;
+114 (16) Mental health services. The state plan for providing medical assistance under
+115 Title XIX of the Social Security Act, 42 U.S.C. Section 1396, et seq., as amended, shall
+116 include the following mental health services when such services are provided by community
+117 mental health facilities operated by the department of mental health or designated by the
+118 department of mental health as a community mental health facility or as an alcohol and drug
+119 abuse facility or as a child-serving agency within the comprehensive children's mental health
+120 service system established in section 630.097. The department of mental health shall
+121 establish by administrative rule the definition and criteria for designation as a community
+122 mental health facility and for designation as an alcohol and drug abuse facility. Such mental
+123 health services shall include:
+
+HB 672 5
+124 (a) Outpatient mental health services including preventive, diagnostic, therapeutic,
+125 rehabilitative, and palliative interventions rendered to individuals in an individual or group
+126 setting by a mental health professional in accordance with a plan of treatment appropriately
+127 established, implemented, monitored, and revised under the auspices of a therapeutic team as
+128 a part of client services management;
+129 (b) Clinic mental health services including preventive, diagnostic, therapeutic,
+130 rehabilitative, and palliative interventions rendered to individuals in an individual or group
+131 setting by a mental health professional in accordance with a plan of treatment appropriately
+132 established, implemented, monitored, and revised under the auspices of a therapeutic team as
+133 a part of client services management;
+134 (c) Rehabilitative mental health and alcohol and drug abuse services including home
+135 and community-based preventive, diagnostic, therapeutic, rehabilitative, and palliative
+136 interventions rendered to individuals in an individual or group setting by a mental health
+137 or alcohol and drug abuse professional in accordance with a plan of treatment appropriately
+138 established, implemented, monitored, and revised under the auspices of a therapeutic team as
+139 a part of client services management. As used in this section, mental health professional and
+140 alcohol and drug abuse professional shall be defined by the department of mental health
+141 pursuant to duly promulgated rules. With respect to services established by this subdivision,
+142 the department of social services, MO HealthNet division, shall enter into an agreement with
+143 the department of mental health. Matching funds for outpatient mental health services, clinic
+144 mental health services, and rehabilitation services for mental health and alcohol and drug
+145 abuse shall be certified by the department of mental health to the MO HealthNet division.
+146 The agreement shall establish a mechanism for the joint implementation of the provisions of
+147 this subdivision. In addition, the agreement shall establish a mechanism by which rates for
+148 services may be jointly developed;
+149 (17) Such additional services as defined by the MO HealthNet division to be
+150 furnished under waivers of federal statutory requirements as provided for and authorized by
+151 the federal Social Security Act (42 U.S.C. Section 301, et seq.) subject to appropriation by the
+152 general assembly;
+153 (18) The services of an advanced practice registered nurse with a collaborative
+154 practice agreement to the extent that such services are provided in accordance with chapters
+155 334 and 335, and regulations promulgated thereunder;
+156 (19) Nursing home costs for participants receiving benefit payments under
+157 subdivision (4) of this subsection to reserve a bed for the participant in the nursing home
+158 during the time that the participant is absent due to admission to a hospital for services which
+159 cannot be performed on an outpatient basis, subject to the provisions of this subdivision:
+160 (a) The provisions of this subdivision shall apply only if:
+
+HB 672 6
+161 a. The occupancy rate of the nursing home is at or above ninety-seven percent of MO
+162 HealthNet certified licensed beds, according to the most recent quarterly census provided to
+163 the department of health and senior services which was taken prior to when the participant is
+164 admitted to the hospital; and
+165 b. The patient is admitted to a hospital for a medical condition with an anticipated
+166 stay of three days or less;
+167 (b) The payment to be made under this subdivision shall be provided for a maximum
+168 of three days per hospital stay;
+169 (c) For each day that nursing home costs are paid on behalf of a participant under this
+170 subdivision during any period of six consecutive months such participant shall, during the
+171 same period of six consecutive months, be ineligible for payment of nursing home costs of
+172 two otherwise available temporary leave of absence days provided under subdivision (5) of
+173 this subsection; and
+174 (d) The provisions of this subdivision shall not apply unless the nursing home
+175 receives notice from the participant or the participant's responsible party that the participant
+176 intends to return to the nursing home following the hospital stay. If the nursing home receives
+177 such notification and all other provisions of this subsection have been satisfied, the nursing
+178 home shall provide notice to the participant or the participant's responsible party prior to
+179 release of the reserved bed;
+180 (20) Prescribed medically necessary durable medical equipment. An electronic web-
+181 based prior authorization system using best medical evidence and care and treatment
+182 guidelines consistent with national standards shall be used to verify medical need;
+183 (21) Hospice care. As used in this subdivision, the term "hospice care" means a
+184 coordinated program of active professional medical attention within a home, outpatient and
+185 inpatient care which treats the terminally ill patient and family as a unit, employing a
+186 medically directed interdisciplinary team. The program provides relief of severe pain or other
+187 physical symptoms and supportive care to meet the special needs arising out of physical,
+188 psychological, spiritual, social, and economic stresses which are experienced during the final
+189 stages of illness, and during dying and bereavement and meets the Medicare requirements for
+190 participation as a hospice as are provided in 42 CFR Part 418. The rate of reimbursement
+191 paid by the MO HealthNet division to the hospice provider for room and board furnished by a
+192 nursing home to an eligible hospice patient shall not be less than ninety-five percent of the
+193 rate of reimbursement which would have been paid for facility services in that nursing home
+194 facility for that patient, in accordance with subsection (c) of Section 6408 of P.L. 101-239
+195 (Omnibus Budget Reconciliation Act of 1989);
+196 (22) Prescribed medically necessary dental services. Such services shall be subject to
+197 appropriations. An electronic web-based prior authorization system using best medical
+
+HB 672 7
+198 evidence and care and treatment guidelines consistent with national standards shall be used to
+199 verify medical need;
+200 (23) Prescribed medically necessary optometric services. Such services shall be
+201 subject to appropriations. An electronic web-based prior authorization system using best
+202 medical evidence and care and treatment guidelines consistent with national standards shall
+203 be used to verify medical need;
+204 (24) Blood clotting products-related services. For persons diagnosed with a bleeding
+205 disorder, as defined in section 338.400, reliant on blood clotting products, as defined in
+206 section 338.400, such services include:
+207 (a) Home delivery of blood clotting products and ancillary infusion equipment and
+208 supplies, including the emergency deliveries of the product when medically necessary;
+209 (b) Medically necessary ancillary infusion equipment and supplies required to
+210 administer the blood clotting products; and
+211 (c) Assessments conducted in the participant's home by a pharmacist, nurse, or local
+212 home health care agency trained in bleeding disorders when deemed necessary by the
+213 participant's treating physician;
+214 (25) Medically necessary cochlear implants and hearing instruments, as defined in
+215 section 345.015, that are:
+216 (a) Prescribed by an audiologist, as defined in section 345.015; or
+217 (b) Dispensed by a hearing instrument specialist, as defined in section 346.010;
+218 (26) The MO HealthNet division shall, by January 1, 2008, and annually thereafter,
+219 report the status of MO HealthNet provider reimbursement rates as compared to one hundred
+220 percent of the Medicare reimbursement rates and compared to the average dental
+221 reimbursement rates paid by third-party payors licensed by the state. The MO HealthNet
+222 division shall, by July 1, 2008, provide to the general assembly a four-year plan to achieve
+223 parity with Medicare reimbursement rates and for third-party payor average dental
+224 reimbursement rates. Such plan shall be subject to appropriation and the division shall
+225 include in its annual budget request to the governor the necessary funding needed to complete
+226 the four-year plan developed under this subdivision.
+227 2. Additional benefit payments for medical assistance shall be made on behalf of
+228 those eligible needy children, pregnant women and blind persons with any payments to be
+229 made on the basis of the reasonable cost of the care or reasonable charge for the services as
+230 defined and determined by the MO HealthNet division, unless otherwise hereinafter provided,
+231 for the following:
+232 (1) Dental services;
+233 (2) Services of podiatrists as defined in section 330.010;
+234 (3) Optometric services as described in section 336.010;
+
+HB 672 8
+235 (4) Orthopedic devices or other prosthetics, including eye glasses, dentures, and
+236 wheelchairs;
+237 (5) Hospice care. As used in this subdivision, the term "hospice care" means a
+238 coordinated program of active professional medical attention within a home, outpatient and
+239 inpatient care which treats the terminally ill patient and family as a unit, employing a
+240 medically directed interdisciplinary team. The program provides relief of severe pain or other
+241 physical symptoms and supportive care to meet the special needs arising out of physical,
+242 psychological, spiritual, social, and economic stresses which are experienced during the final
+243 stages of illness, and during dying and bereavement and meets the Medicare requirements for
+244 participation as a hospice as are provided in 42 CFR Part 418. The rate of reimbursement
+245 paid by the MO HealthNet division to the hospice provider for room and board furnished by a
+246 nursing home to an eligible hospice patient shall not be less than ninety-five percent of the
+247 rate of reimbursement which would have been paid for facility services in that nursing home
+248 facility for that patient, in accordance with subsection (c) of Section 6408 of P.L. 101-239
+249 (Omnibus Budget Reconciliation Act of 1989);
+250 (6) Comprehensive day rehabilitation services beginning early posttrauma as part of a
+251 coordinated system of care for individuals with disabling impairments. Rehabilitation
+252 services must be based on an individualized, goal-oriented, comprehensive and coordinated
+253 treatment plan developed, implemented, and monitored through an interdisciplinary
+254 assessment designed to restore an individual to an optimal level of physical, cognitive, and
+255 behavioral function. The MO HealthNet division shall establish by administrative rule the
+256 definition and criteria for designation of a comprehensive day rehabilitation service facility,
+257 benefit limitations and payment mechanism. Any rule or portion of a rule, as that term is
+258 defined in section 536.010, that is created under the authority delegated in this subdivision
+259 shall become effective only if it complies with and is subject to all of the provisions of
+260 chapter 536 and, if applicable, section 536.028. This section and chapter 536 are
+261 nonseverable and if any of the powers vested with the general assembly pursuant to chapter
+262 536 to review, to delay the effective date, or to disapprove and annul a rule are subsequently
+263 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+264 adopted after August 28, 2005, shall be invalid and void.
+265 3. The MO HealthNet division may require any participant receiving MO HealthNet
+266 benefits to pay part of the charge or cost until July 1, 2008, and an additional payment after
+267 July 1, 2008, as defined by rule duly promulgated by the MO HealthNet division, for all
+268 covered services except for those services covered under subdivisions (15) and (16) of
+269 subsection 1 of this section and sections 208.631 to 208.657 to the extent and in the manner
+270 authorized by Title XIX of the federal Social Security Act (42 U.S.C. Section 1396, et seq.)
+271 and regulations thereunder. When substitution of a generic and therapeutically equivalent
+
+HB 672 9
+272 drug is permitted by the prescriber according to section [338.056] 338.916, and a generic and
+273 therapeutically equivalent drug is substituted for a name-brand drug, the MO HealthNet
+274 division may not lower or delete the requirement to make a co-payment pursuant to
+275 regulations of Title XIX of the federal Social Security Act. A provider of goods or services
+276 described under this section must collect from all participants the additional payment that
+277 may be required by the MO HealthNet division under authority granted herein, if the division
+278 exercises that authority, to remain eligible as a provider. Any payments made by participants
+279 under this section shall be in addition to and not in lieu of payments made by the state for
+280 goods or services described herein except the participant portion of the pharmacy professional
+281 dispensing fee shall be in addition to and not in lieu of payments to pharmacists. A provider
+282 may collect the co-payment at the time a service is provided or at a later date. A provider
+283 shall not refuse to provide a service if a participant is unable to pay a required payment. If it
+284 is the routine business practice of a provider to terminate future services to an individual with
+285 an unclaimed debt, the provider may include uncollected co-payments under this practice.
+286 Providers who elect not to undertake the provision of services based on a history of bad debt
+287 shall give participants advance notice and a reasonable opportunity for payment. A provider,
+288 representative, employee, independent contractor, or agent of a pharmaceutical manufacturer
+289 shall not make co-payment for a participant. This subsection shall not apply to other qualified
+290 children, pregnant women, or blind persons. If the Centers for Medicare and Medicaid
+291 Services does not approve the MO HealthNet state plan amendment submitted by the
+292 department of social services that would allow a provider to deny future services to an
+293 individual with uncollected co-payments, the denial of services shall not be allowed. The
+294 department of social services shall inform providers regarding the acceptability of denying
+295 services as the result of unpaid co-payments.
+296 4. The MO HealthNet division shall have the right to collect medication samples from
+297 participants in order to maintain program integrity.
+298 5. Reimbursement for obstetrical and pediatric services under subdivision (6) of
+299 subsection 1 of this section shall be timely and sufficient to enlist enough health care
+300 providers so that care and services are available under the state plan for MO HealthNet
+301 benefits at least to the extent that such care and services are available to the general
+302 population in the geographic area, as required under subparagraph (a)(30)(A) of 42 U.S.C.
+303 Section 1396a and federal regulations promulgated thereunder.
+304 6. Beginning July 1, 1990, reimbursement for services rendered in federally funded
+305 health centers shall be in accordance with the provisions of subsection 6402(c) and Section
+306 6404 of P.L. 101-239 (Omnibus Budget Reconciliation Act of 1989) and federal regulations
+307 promulgated thereunder.
+
+HB 672 10
+308 7. Beginning July 1, 1990, the department of social services shall provide notification
+309 and referral of children below age five, and pregnant, breast-feeding, or postpartum women
+310 who are determined to be eligible for MO HealthNet benefits under section 208.151 to the
+311 special supplemental food programs for women, infants and children administered by the
+312 department of health and senior services. Such notification and referral shall conform to the
+313 requirements of Section 6406 of P.L. 101-239 and regulations promulgated thereunder.
+314 8. Providers of long-term care services shall be reimbursed for their costs in
+315 accordance with the provisions of Section 1902 (a)(13)(A) of the Social Security Act, 42
+316 U.S.C. Section 1396a, as amended, and regulations promulgated thereunder.
+317 9. Reimbursement rates to long-term care providers with respect to a total change in
+318 ownership, at arm's length, for any facility previously licensed and certified for participation
+319 in the MO HealthNet program shall not increase payments in excess of the increase that
+320 would result from the application of Section 1902 (a)(13)(C) of the Social Security Act, 42
+321 U.S.C. Section 1396a (a)(13)(C).
+322 10. The MO HealthNet division may enroll qualified residential care facilities and
+323 assisted living facilities, as defined in chapter 198, as MO HealthNet personal care providers.
+324 11. Any income earned by individuals eligible for certified extended employment at a
+325 sheltered workshop under chapter 178 shall not be considered as income for purposes of
+326 determining eligibility under this section.
+327 12. If the Missouri Medicaid audit and compliance unit changes any interpretation or
+328 application of the requirements for reimbursement for MO HealthNet services from the
+329 interpretation or application that has been applied previously by the state in any audit of a MO
+330 HealthNet provider, the Missouri Medicaid audit and compliance unit shall notify all affected
+331 MO HealthNet providers five business days before such change shall take effect. Failure of
+332 the Missouri Medicaid audit and compliance unit to notify a provider of such change shall
+333 entitle the provider to continue to receive and retain reimbursement until such notification is
+334 provided and shall waive any liability of such provider for recoupment or other loss of any
+335 payments previously made prior to the five business days after such notice has been sent.
+336 Each provider shall provide the Missouri Medicaid audit and compliance unit a valid email
+337 address and shall agree to receive communications electronically. The notification required
+338 under this section shall be delivered in writing by the United States Postal Service or
+339 electronic mail to each provider.
+340 13. Nothing in this section shall be construed to abrogate or limit the department's
+341 statutory requirement to promulgate rules under chapter 536.
+342 14. Beginning July 1, 2016, and subject to appropriations, providers of behavioral,
+343 social, and psychophysiological services for the prevention, treatment, or management of
+344 physical health problems shall be reimbursed utilizing the behavior assessment and
+
+HB 672 11
+345 intervention reimbursement codes 96150 to 96154 or their successor codes under the Current
+346 Procedural Terminology (CPT) coding system. Providers eligible for such reimbursement
+347 shall include psychologists.
+348 15. There shall be no payments made under this section for gender transition
+349 surgeries, cross-sex hormones, or puberty-blocking drugs, as such terms are defined in section
+350 191.1720, for the purpose of a gender transition.
+338.055. 1. The board may refuse to issue any certificate of registration or authority,
+2 permit or license required pursuant to this chapter for one or any combination of causes stated
+3 in subsection 2 of this section or if the designated pharmacist-in-charge, manager-in-charge,
+4 or any officer, owner, manager, or controlling shareholder of the applicant has committed any
+5 act or practice in subsection 2 of this section. The board shall notify the applicant in writing
+6 of the reasons for the refusal and shall advise the applicant of his or her right to file a
+7 complaint with the administrative hearing commission as provided by chapter 621.
+8 2. The board may cause a complaint to be filed with the administrative hearing
+9 commission as provided by chapter 621 against any holder of any certificate of registration or
+10 authority, permit or license required by this chapter or any person who has failed to renew or
+11 has surrendered his or her certificate of registration or authority, permit or license for any one
+12 or any combination of the following causes:
+13 (1) Use of any controlled substance, as defined in chapter 195, or alcoholic beverage
+14 to an extent that such use impairs a person's ability to perform the work of any profession
+15 licensed or regulated by this chapter;
+16 (2) The person has been finally adjudicated and found guilty, or entered a plea of
+17 guilty or nolo contendere, in a criminal prosecution under the laws of any state or of the
+18 United States, for any offense reasonably related to the qualifications, functions or duties of
+19 any profession licensed or regulated under this chapter, for any offense an essential element
+20 of which is fraud, dishonesty or an act of violence, or for any offense involving moral
+21 turpitude, whether or not sentence is imposed;
+22 (3) Use of fraud, deception, misrepresentation or bribery in securing any certificate of
+23 registration or authority, permit or license issued pursuant to this chapter or in obtaining
+24 permission to take any examination given or required pursuant to this chapter;
+25 (4) Obtaining or attempting to obtain any fee, charge, tuition or other compensation
+26 by fraud, deception or misrepresentation;
+27 (5) Incompetence, misconduct, gross negligence, fraud, misrepresentation or
+28 dishonesty in the performance of the functions or duties of any profession licensed or
+29 regulated by this chapter;
+30 (6) Violation of, or assisting or enabling any person to violate, any provision of this
+31 chapter, or of any lawful rule or regulation adopted pursuant to this chapter;
+
+HB 672 12
+32 (7) Impersonation of any person holding a certificate of registration or authority,
+33 permit or license or allowing any person to use his or her certificate of registration or
+34 authority, permit, license, or diploma from any school;
+35 (8) Denial of licensure to an applicant or disciplinary action against an applicant or
+36 the holder of a license or other right to practice any profession regulated by this chapter
+37 granted by another state, territory, federal agency, or country whether or not voluntarily
+38 agreed to by the licensee or applicant, including, but not limited to, surrender of the license
+39 upon grounds for which denial or discipline is authorized in this state;
+40 (9) A person is finally adjudged incapacitated by a court of competent jurisdiction;
+41 (10) Assisting or enabling any person to practice or offer to practice any profession
+42 licensed or regulated by this chapter who is not registered and currently eligible to practice
+43 under this chapter;
+44 (11) Issuance of a certificate of registration or authority, permit or license based upon
+45 a material mistake of fact;
+46 (12) Failure to display a valid certificate or license if so required by this chapter or
+47 any rule promulgated hereunder;
+48 (13) Violation of any professional trust or confidence;
+49 (14) Use of any advertisement or solicitation which is false, misleading or deceptive
+50 to the general public or persons to whom the advertisement or solicitation is primarily
+51 directed;
+52 (15) Violation of the drug laws or rules and regulations of this state, any other state or
+53 the federal government;
+54 (16) The intentional act of substituting or otherwise changing the content, formula or
+55 brand of any drug prescribed by written, electronic, or oral prescription without prior written
+56 or oral approval from the prescriber for the respective change in each prescription; provided,
+57 however, that nothing contained herein shall prohibit a pharmacist from substituting or
+58 changing the brand of any drug as provided under [section 338.056] sections 338.910 to
+59 338.943, and any such substituting or changing of the brand of any drug as provided for in
+60 [section 338.056] sections 338.910 to 338.943 shall not be deemed unprofessional or
+61 dishonorable conduct unless a violation of [section 338.056] sections 338.910 to 338.943
+62 occurs;
+63 (17) Personal use or consumption of any controlled substance unless it is prescribed,
+64 dispensed, or administered by a health care provider who is authorized by law to do so.
+65 3. After the filing of such complaint, the proceedings shall be conducted in
+66 accordance with the provisions of chapter 621. Upon a finding by the administrative hearing
+67 commission that the grounds, provided in subsection 2 of this section, for disciplinary action
+68 are met, the board may, singly or in combination, censure or place the person named in the
+
+HB 672 13
+69 complaint on probation on such terms and conditions as the board deems appropriate for a
+70 period not to exceed five years, or may suspend, for a period not to exceed three years, or
+71 revoke the license, certificate, or permit. The board may impose additional discipline on a
+72 licensee, registrant, or permittee found to have violated any disciplinary terms previously
+73 imposed under this section or by agreement. The additional discipline may include, singly or
+74 in combination, censure, placing the licensee, registrant, or permittee named in the complaint
+75 on additional probation on such terms and conditions as the board deems appropriate, which
+76 additional probation shall not exceed five years, or suspension for a period not to exceed three
+77 years, or revocation of the license, certificate, or permit.
+78 4. If the board concludes that a licensee or registrant has committed an act or is
+79 engaging in a course of conduct which would be grounds for disciplinary action which
+80 constitutes a clear and present danger to the public health and safety, the board may file a
+81 complaint before the administrative hearing commission requesting an expedited hearing and
+82 specifying the activities which give rise to the danger and the nature of the proposed
+83 restriction or suspension of the licensee's or registrant's license. Within fifteen days after
+84 service of the complaint on the licensee or registrant, the administrative hearing commission
+85 shall conduct a preliminary hearing to determine whether the alleged activities of the licensee
+86 or registrant appear to constitute a clear and present danger to the public health and safety
+87 which justify that the licensee's or registrant's license or registration be immediately restricted
+88 or suspended. The burden of proving that the actions of a licensee or registrant constitute a
+89 clear and present danger to the public health and safety shall be upon the state board of
+90 pharmacy. The administrative hearing commission shall issue its decision immediately after
+91 the hearing and shall either grant to the board the authority to suspend or restrict the license or
+92 dismiss the action.
+93 5. If the administrative hearing commission grants temporary authority to the board to
+94 restrict or suspend the licensee's or registrant's license, such temporary authority of the board
+95 shall become final authority if there is no request by the licensee or registrant for a full
+96 hearing within thirty days of the preliminary hearing. The administrative hearing commission
+97 shall, if requested by the licensee or registrant named in the complaint, set a date to hold a full
+98 hearing under the provisions of chapter 621 regarding the activities alleged in the initial
+99 complaint filed by the board.
+100 6. If the administrative hearing commission dismisses the action filed by the board
+101 pursuant to subsection 4 of this section, such dismissal shall not bar the board from initiating
+102 a subsequent action on the same grounds.
+103 7. The board shall not deny, revoke, or suspend, or otherwise take any disciplinary
+104 action against, a certificate of registration or authority, permit, or license required by this
+105 chapter for any person due to the lawful dispensing, distributing, or selling of ivermectin
+
+HB 672 14
+106 tablets or hydroxychloroquine sulfate tablets for human use in accordance with prescriber
+107 directions. A pharmacist shall not contact the prescribing physician or the patient to dispute
+108 the efficacy of ivermectin tablets or hydroxychloroquine sulfate tablets for human use unless
+109 the physician or patient inquires of the pharmacist about the efficacy of ivermectin tablets or
+110 hydroxychloroquine sulfate tablets.
+338.910. Sections 338.910 to 338.943 shall be known and may be cited as the
+2 "Missouri Biosimilar and Equivalent Substitution and Transparency (BEST) Act".
+338.913. As used in sections 338.910 to 338.943, unless the context requires
+2 otherwise, the following terms mean:
+3 (1) "Biological product", the same meaning given to the term in Section 351 of
+4 the federal Public Health Service Act, 42 U.S.C. Section 262;
+5 (2) "Biosimilar", a biological product that is produced or distributed in
+6 accordance with a biologics license application approved under 42 U.S.C. Section 262(k)
+7 (3);
+8 (3) "Board", the state board of pharmacy established under section 338.110;
+9 (4) "Division", the MO HealthNet division of the department of social services;
+10 (5) "Electronic records system", an interoperable electronic medical records
+11 system, an electronic prescribing technology, a pharmacy benefits management system,
+12 or an electronic pharmacy record;
+13 (6) "Generic drug", a drug that is marketed or distributed in accordance with:
+14 (a) An abbreviated new drug application approved under 21 U.S.C. Section 355
+15 (j); or
+16 (b) The requirements necessary to qualify as an authorized generic drug under
+17 42 CFR 447.502;
+18 (7) "Interchangeable biological product", a biological product that the United
+19 States Food and Drug Administration has determined to be interchangeable with a
+20 reference product under Section 351(k)(4) of the federal Public Health Service Act, 42
+21 U.S.C. Section 262(k)(4);
+22 (8) "Net cost to the MO HealthNet program", the total amount paid by the MO
+23 HealthNet program for a drug or biological product, net of any rebate, discount, or
+24 other price concession received by the division;
+25 (9) "Pharmacy benefits manager", a person who administers or manages a
+26 prescription drug benefit on behalf of a third-party payer;
+27 (10) "Practitioner", a person licensed in this state to prescribe a drug or
+28 biological product;
+29 (11) "Price", the wholesale acquisition cost of the drug or biological product, as
+30 reported in a nationally recognized drug pricing compendium;
+
+HB 672 15
+31 (12) "Third-party payer", any of the following:
+32 (a) A health carrier, as defined in section 376.1350;
+33 (b) Any health plan sponsored by the state or a political subdivision of the state;
+34 or
+35 (c) The MO HealthNet program.
+338.916. 1. A prescription issued by a practitioner in this state may be filled by
+2 substituting a generic and therapeutically equivalent drug or an interchangeable
+3 biological product that is eligible for substitution under applicable federal and state law
+4 unless the practitioner affirmatively indicates that substitution is prohibited.
+5 2. (1) A written prescription shall provide a box or other designation that the
+6 practitioner may mark for the purpose of prohibiting substitution. A written
+7 prescription shall not be valid without the signature of the practitioner.
+8 (2) An electronic prescription shall permit the practitioner to prohibit
+9 substitution by using standard terminology, including "DAW", "no substitution", or
+10 "brand medically necessary", or the applicable dispense-as-written code supported by
+11 the electronic prescribing system.
+12 (3) If an oral prescription is involved, the practitioner or the practitioner's
+13 agent, communicating the instructions to the pharmacist, shall instruct the pharmacist
+14 as to whether a generic and therapeutically equivalent drug or an interchangeable
+15 biological product may be substituted. The pharmacist shall note the instructions on the
+16 file copy of the prescription.
+338.919. 1. Except for prescriptions for a drug or biological product paid for
+2 solely with a patient's own resources, and except as otherwise provided under section
+3 338.922 for prescriptions reimbursed under the MO HealthNet program, a pharmacist
+4 receiving a prescription on which the practitioner has not prohibited substitution in the
+5 manner described in section 338.916 shall substitute a generic and therapeutically
+6 equivalent drug for the drug, or an interchangeable biological product for the biological
+7 product, specified on the prescription, provided that:
+8 (1) The substituted drug or interchangeable biological product is distributed by
+9 a business entity doing business in the United States that is subject to suit and service of
+10 legal process in the United States;
+11 (2) The price of the substituted drug or interchangeable biological product does
+12 not exceed the price of the drug or biological product specified by the practitioner; and
+13 (3) For a prescription paid for in whole or in part by a third-party payer, the
+14 substituted drug or interchangeable biological product is identified by the third-party
+15 payer or pharmacy benefits manager as covered under the patient's prescription drug
+16 benefit at the time of claims adjudication. If more than one drug or interchangeable
+
+HB 672 16
+17 biological product is identified as covered at adjudication, the pharmacist shall dispense
+18 the product designated as the preferred product under the patient's prescription drug
+19 benefit. If no eligible product is identified as covered at adjudication, the pharmacist
+20 shall dispense the drug or biological product specified on the prescription, subject to the
+21 terms of the patient's prescription drug benefit.
+22 2. If a prescription for a drug or biological product is paid for solely with a
+23 patient's own resources, the pharmacist may select among eligible generic and
+24 therapeutically equivalent drugs or interchangeable biological products in the
+25 pharmacist's professional judgment, subject to section 338.925.
+26 3. Nothing in this section requires a third-party payer or pharmacy benefits
+27 manager to cover a particular drug or biological product or limits the authority of a
+28 third-party payer or pharmacy benefits manager to establish a formulary, designate
+29 preferred products, or apply cost sharing in accordance with the terms of the patient's
+30 prescription drug benefit.
+338.922. If the cost of a prescription is to be reimbursed under the MO
+2 HealthNet program, a pharmacist shall substitute a generic and therapeutically
+3 equivalent drug or an interchangeable biological product for the drug or biological
+4 product prescribed by the practitioner only if the division has determined that the
+5 substitute drug or interchangeable biological product would result in a lower net cost to
+6 the MO HealthNet program than the drug or biological product prescribed by the
+7 practitioner.
+338.925. 1. Except for a prescribed drug listed as a Schedule II controlled
+2 substance under section 195.017, a pharmacist who is filling a prescription for a patient
+3 who is paying for the prescribed drug or biological product solely with the patient's own
+4 resources shall inquire about the patient's preference for either the brand-name drug or
+5 the generic and therapeutically equivalent drug, or for either the prescribed biological
+6 product or the interchangeable biological product, and shall dispense the drug or
+7 biological product that the patient prefers.
+8 2. Nothing in this section limits the ability of any patient, including a patient
+9 whose prescription is paid for in whole or in part by a third-party payer, to request a
+10 particular drug or biological product, subject to the prescription and the terms of the
+11 patient's prescription drug benefit.
+338.928. A pharmacist who substitutes a generic and therapeutically equivalent
+2 drug or interchangeable biological product under sections 338.910 to 338.943 shall
+3 inform the person to whom the drug or interchangeable biological product is dispensed
+4 of the substitution, which may be accomplished through the prescription label or other
+5 written information provided with the prescription. If a substitution is made under
+
+HB 672 17
+6 sections 338.910 to 338.943, the pharmacist shall include any labeling information
+7 required under section 338.059.
+338.931. 1. Within five business days after a pharmacist dispenses an
+2 interchangeable biological product under sections 338.910 to 338.943, the dispensing
+3 pharmacist or the pharmacist's designee shall enter, in an electronic records system that
+4 is electronically accessible to the practitioner who prescribed the biological product, the
+5 specific biological product dispensed, including the name of the biological product and
+6 its manufacturer.
+7 2. An entry made in accordance with this section is presumed to provide notice
+8 to the practitioner. If a pharmacist is unable to make an entry in an electronic records
+9 system, the pharmacist shall notify the practitioner of the specific biological product
+10 dispensed by facsimile, telephone, electronic transmission, or other similar means.
+11 3. Notice to a practitioner under this section shall not be required if a refill
+12 prescription is not changed from the biological product dispensed on the prior filling of
+13 the prescription.
+14 4. The pharmacist shall maintain records in a manner consistent with section
+15 338.100.
+16 5. Nothing in this section requires notice to a practitioner of a substituted generic
+17 and therapeutically equivalent drug.
+338.934. As part of the electronic claims adjudication process, and to the extent
+2 the information can be transmitted using the electronic transaction standards in use at
+3 the time of adjudication, a third-party payer or pharmacy benefits manager shall
+4 provide the dispensing pharmacy with the following information to enable the
+5 pharmacist to dispense a covered product in accordance with section 338.919 and to
+6 assist the pharmacist in communicating with the prescribing practitioner regarding
+7 available alternatives:
+8 (1) If the prescription is for a drug, a list of all generic and therapeutically
+9 equivalent drugs for the drug prescribed that are covered under the patient's
+10 prescription drug benefit;
+11 (2) If the prescription is for a biological product, a list of all interchangeable
+12 biological products that are covered under the patient's prescription drug benefit and
+13 that the United States Food and Drug Administration has licensed as biosimilar to the
+14 biological product prescribed; and
+15 (3) If a drug or biological product listed is a preferred product under the
+16 patient's prescription drug benefit, an indication of that preferred status for that listing.
+338.937. The board shall maintain a link on the board's publicly accessible
+2 website to the United States Food and Drug Administration's current list of:
+
+HB 672 18
+3 (1) All drugs and biological products the Food and Drug Administration has
+4 determined to be therapeutically equivalent; and
+5 (2) All biological products the Food and Drug Administration has licensed as
+6 biosimilar under Section 351(k) of the federal Public Health Service Act, 42 U.S.C.
+7 Section 262(k).
+338.940. Sections 338.910 to 338.943 shall not apply to:
+2 (1) A prescription ordered by a practitioner for a patient in a hospital if the
+3 prescription is filled by a hospital pharmacy;
+4 (2) A prescription ordered by a practitioner for a patient in any institution
+5 where a formulary system is established; or
+6 (3) A prescription ordered by a prescriber who is not licensed in this state but
+7 who is licensed in another state. A pharmacist may fill such prescription according to
+8 the prescriber's direction as to generic substitution and the substitution laws of the state
+9 in which the prescriber is licensed.
+338.943. The board and the division may promulgate rules necessary to carry
+2 out their respective responsibilities under sections 338.910 to 338.943. Any rule or
+3 portion of a rule, as that term is defined in section 536.010, that is created under the
+4 authority delegated in this section shall become effective only if it complies with and is
+5 subject to all of the provisions of chapter 536 and, if applicable, section 536.028. This
+6 section and chapter 536 are nonseverable and if any of the powers vested with the
+7 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+8 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+9 rulemaking authority and any rule proposed or adopted after August 28, 2027, shall be
+10 invalid and void.
+354.535. 1. If a pharmacy, operated by or contracted with by a health maintenance
+2 organization, is closed or is unable to provide health care services to an enrollee in an
+3 emergency, a pharmacist may take an assignment of such enrollee's right to reimbursement, if
+4 the policy or contract provides for such reimbursement, for those goods or services provided
+5 to an enrollee of a health maintenance organization. No health maintenance organization
+6 shall refuse to pay the pharmacist any payment due the enrollee under the terms of the policy
+7 or contract.
+8 2. No health maintenance organization, conducting business in the state of Missouri,
+9 shall contract with a pharmacy, pharmacy distributor or wholesale drug distributor,
+10 nonresident or otherwise, unless such pharmacy or distributor has been granted a permit or
+11 license from the Missouri board of pharmacy to operate in this state.
+12 3. Every health maintenance organization shall apply the same coinsurance, co-
+13 payment and deductible factors to all drug prescriptions filled by a pharmacy provider who
+
+HB 672 19
+14 participates in the health maintenance organization's network if the provider meets the
+15 contract's explicit product cost determination. If any such contract is rejected by any
+16 pharmacy provider, the health maintenance organization may offer other contracts necessary
+17 to comply with any network adequacy provisions of this act. However, nothing in this section
+18 shall be construed to prohibit the health maintenance organization from applying different
+19 coinsurance, co-payment and deductible factors between generic and brand name drugs.
+20 4. Health maintenance organizations shall not set a limit on the quantity of drugs
+21 which an enrollee may obtain at any one time with a prescription, unless such limit is applied
+22 uniformly to all pharmacy providers in the health maintenance organization's network.
+23 5. Health maintenance organizations shall not insist or mandate any physician or
+24 other licensed health care practitioner to change an enrollee's maintenance drug unless the
+25 provider and enrollee agree to such change. For the purposes of this provision, a maintenance
+26 drug shall mean a drug prescribed by a practitioner who is licensed to prescribe drugs, used to
+27 treat a medical condition for a period greater than thirty days. Violations of this provision
+28 shall be subject to the penalties provided in section 354.444. Notwithstanding other
+29 provisions of law to the contrary, health maintenance organizations that change an enrollee's
+30 maintenance drug without the consent of the provider and enrollee shall be liable for any
+31 damages resulting from such change. Nothing in this subsection, however, shall apply to the
+32 dispensing of [generically equivalent] generic and therapeutically equivalent drugs and
+33 interchangeable biological products for prescribed brand name maintenance drugs as set
+34 forth in [section 338.056] sections 338.910 to 338.943.
+[338.056. 1. Except as provided in subsection 2 of this section, the
+2 pharmacist filling prescription orders for drug products prescribed by trade or
+3 brand name may select another drug product with the same active chemical
+4 ingredients of the same strength, quantity and dosage form, and of the same
+5 generic drug or interchangeable biological product type, as determined by the
+6 United States Adopted Names and accepted by the Federal Food and Drug
+7 Administration. Selection pursuant to this section is within the discretion of
+8 the pharmacist, except as provided in subsection 2 of this section. The
+9 pharmacist who selects the drug or interchangeable biological product to be
+10 dispensed pursuant to this section shall assume the same responsibility for
+11 selecting the dispensed drug or biological product as would be incurred in
+12 filling a prescription for a drug or interchangeable biological product
+13 prescribed by generic or interchangeable biologic name. The pharmacist
+14 shall not select a drug or interchangeable biological product pursuant to this
+15 section unless the product selected costs the patient less than the prescribed
+16 product.
+17 2. A pharmacist who receives a prescription for a brand name drug or
+18 biological product may select a less expensive generically equivalent or
+19 interchangeable biological product unless:
+20 (1) The patient requests a brand name drug or biological product; or
+
+HB 672 20
+21 (2) The prescribing practitioner indicates that substitution is prohibited
+22 or displays "brand medically necessary", "dispense as written", "do not
+23 substitute", "DAW", or words of similar import on the prescription.
+24 3. No prescription shall be valid without the signature of the
+25 prescriber, except an electronic prescription.
+26 4. If an oral prescription is involved, the practitioner or the
+27 practitioner's agent, communicating the instructions to the pharmacist, shall
+28 instruct the pharmacist as to whether or not a therapeutically equivalent
+29 generic drug or interchangeable biological product may be substituted. The
+30 pharmacist shall note the instructions on the file copy of the prescription.
+31 5. Notwithstanding the provisions of subsection 2 of this section to the
+32 contrary, a pharmacist may fill a prescription for a brand name drug by
+33 substituting a generically equivalent drug or interchangeable biological
+34 product when substitution is allowed in accordance with the laws of the
+35 state where the prescribing practitioner is located.
+36 6. Violations of this section are infractions.]
+[338.085. 1. As used in this chapter, the following terms shall mean:
+2 (1) "Biological product", the same meaning as such term is defined
+3 under 42 U.S.C. Section 262;
+4 (2) "Interchangeable biological product", a biological product that the
+5 Food and Drug Administration:
+6 (a) Has licensed and determined meets the standards for
+7 interchangeability under 42 U.S.C. Section 262(k)(4); or
+8 (b) Has determined is therapeutically equivalent as set forth in the
+9 latest edition of or supplement to the Food and Drug Administration's
+10 Approved Drug Products with Therapeutic Equivalence Evaluations (Orange
+11 Book).
+12 2. A pharmacist may substitute an interchangeable biological product
+13 for a prescribed product only if all of the following conditions are met:
+14 (1) The substituted product has been determined by the Food and Drug
+15 Administration to be an interchangeable biological product with the prescribed
+16 biological product;
+17 (2) The substitution occurs according to the provisions of section
+18 338.056; and
+19 (3) The pharmacy informs the patient of the substitution.
+20 3. Within five business days following the dispensing of a biological
+21 product, the dispensing pharmacist or the pharmacist's designee shall make an
+22 entry of the specific product provided to the patient including the name of the
+23 product and manufacturer. The communication shall be conveyed by making
+24 an entry that can be electronically accessed by the prescriber through one of
+25 the following means:
+26 (1) An interoperable electronic medical records system;
+27 (2) An electronic prescribing technology;
+28 (3) A pharmacy benefit management system; or
+29 (4) A pharmacy record.
+30 4. Entry into an electronic records system as described in this
+31 subsection is presumed to provide notice to the prescriber. Otherwise, if an
+
+HB 672 21
+32 entry cannot be made under the provisions of subsection 3 of this section, the
+33 pharmacist shall communicate the biological product dispensed to the
+34 prescriber using facsimile, telephone, electronic transmission, or other
+35 prevailing means, except that communication shall not be required if:
+36 (1) There is no Food and Drug Administration approved
+37 interchangeable biological product for the product prescribed; or
+38 (2) A refill prescription is not changed from the product dispensed on
+39 the prior filling of the prescription.
+40 5. The pharmacist shall maintain records in a manner consistent with
+41 section 338.100.
+42 6. The pharmacist shall label prescriptions in a manner consistent with
+43 section 338.059.
+44 7. The board of pharmacy shall maintain a link on its website to the
+45 current list of all biological products determined by the Food and Drug
+46 Administration to be interchangeable with a specific biological product.
+47 8. The board of pharmacy may promulgate rules for compliance with
+48 the provisions of this section. Any rule or portion of a rule, as that term is
+49 defined in section 536.010, that is created under the authority delegated in this
+50 section shall become effective only if it complies with and is subject to all of
+51 the provisions of chapter 536 and, if applicable, section 536.028. This section
+52 and chapter 536 are nonseverable and if any of the powers vested with the
+53 general assembly pursuant to chapter 536 to review, to delay the effective date,
+54 or to disapprove and annul a rule are subsequently held unconstitutional, then
+55 the grant of rulemaking authority and any rule proposed or adopted after
+56 August 28, 2016, shall be invalid and void.]
+[338.196. Notwithstanding the provisions of section 338.056 to the
+2 contrary, a pharmacist may fill a prescription written by a practitioner licensed
+3 in a state other than Missouri according to the practitioner's direction as to
+4 generic substitution.]
+�

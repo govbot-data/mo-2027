@@ -1,0 +1,769 @@
+Title: 
+Official Title: 
+Source: versions - 0790S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 351
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+0790S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 191, 208, and 376, RSMo, by adding thereto six new sections relating to genetic
+testing, with an effective date.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 191, 208, and 376, RSMo, are amended
+2 by adding thereto six new sections, to be known as sections
+3 191.382, 191.383, 191.384, 191.385, 208.185, and 376.1270, to
+4 read as follows:
+1 191.382. 1. As used in this section and sections
+2 191.383, 191.384, 191.385, 208.185, and 376.1270, the
+3 following terms mean:
+4 (1) "Comprehensive genetic testing", whole genome
+5 sequencing, including analysis of coding and noncoding
+6 regions and mitochondrial DNA, with clinically appropriate
+7 analysis for copy-number, structural, repeat, and other
+8 disease-causing genomic variation; duo or trio analysis when
+9 clinically indicated; and any successor genomic technology
+10 that a treating health care professional determines, based
+11 on nationally recognized clinical practice guidelines or
+12 generally accepted medical evidence, provides diagnostic
+13 breadth and clinical utility equal to or greater than whole
+14 genome sequencing. The term does not require selection of a
+15 technology that is unavailable, contraindicated, or not
+16 clinically appropriate for the particular patient;
+
+SB 351 2
+17 (2) "Diagnostic odyssey", a course of care in which a
+18 patient has a serious, chronic, developmental, congenital,
+19 neurologic, oncologic, multisystem, or otherwise clinically
+20 significant condition without a definitive molecular
+21 diagnosis after reasonable initial clinical evaluation, or
+22 in which the patient would otherwise be expected to undergo
+23 serial specialist consultations, procedures, imaging,
+24 laboratory studies, single-gene tests, or limited gene
+25 panels to determine etiology;
+26 (3) "Health care professional", a physician or other
+27 health care practitioner licensed, accredited, or certified
+28 by this state and acting within the practitioner's lawful
+29 scope of practice;
+30 (4) "Nationally recognized clinical practice
+31 guideline", an evidence-based clinical practice guideline
+32 developed by a national medical professional society or
+33 independent clinical organization using a transparent
+34 evidence-review process;
+35 (5) "Nondiagnostic result", a genetic test result that
+36 does not establish a definitive molecular diagnosis
+37 explaining the patient's qualifying condition, including a
+38 negative result, an inconclusive result, or a result
+39 containing one or more variants of uncertain significance;
+40 (6) "Rapid whole genome sequencing" or "rWGS",
+41 comprehensive whole genome sequencing designed for urgent
+42 inpatient decision-making that returns preliminary
+43 clinically significant results as soon as practicable and
+44 ordinarily within seven calendar days after the laboratory
+45 receives all required specimens, and final results
+46 ordinarily within fourteen calendar days, including patient-
+47 only, duo, and trio sequencing as clinically indicated.
+
+SB 351 3
+48 2. Comprehensive genetic testing shall be recognized
+49 as a diagnostic standard of care in this state when a
+50 patient, without regard to age, presents with one or more of
+51 the following:
+52 (1) Global developmental delay, intellectual
+53 disability, a history consistent with childhood global
+54 developmental delay, unexplained developmental regression,
+55 or a neurodevelopmental disorder when a genetic etiology is
+56 known or reasonably suspected;
+57 (2) A diagnosis of autism spectrum disorder;
+58 (3) Epilepsy, recurrent seizures, or an unexplained
+59 seizure disorder;
+60 (4) Unexplained congenital anomaly, dysmorphic
+61 feature, physical malformation, or involvement of multiple
+62 organ systems;
+63 (5) Failure to thrive, unexplained growth abnormality,
+64 unexplained hypotonia, muscle weakness, metabolic
+65 abnormalities, developmental or motor impairment, or other
+66 persistent symptoms reasonably suggesting a genetic or
+67 genomic etiology;
+68 (6) A pediatric-onset cancer or any cancer for which
+69 comprehensive genetic testing may materially affect
+70 diagnosis, treatment, surveillance, prognosis, hereditary-
+71 risk assessment, or familial counseling;
+72 (7) A rare, complex, acute, progressive, or chronic
+73 illness of unknown etiology for which a genetic diagnosis
+74 may materially affect diagnosis, treatment, prognosis,
+75 surveillance, management, reproductive counseling, or
+76 prevention;
+77 (8) A diagnostic odyssey; or
+78 (9) Any unresolved or undiagnosed condition that a
+79 treating health care professional reasonably determines may
+
+SB 351 4
+80 have a genetic etiology and may prevent, impair, or
+81 materially slow expected physical, neurological, cognitive,
+82 developmental, or other clinically significant function.
+83 3. When a patient presents one or more of the
+84 conditions described in subsection 2 of this section, a
+85 treating health care professional shall offer comprehensive
+86 genetic testing, order such testing if within the
+87 professional's scope and clinically appropriate, or refer
+88 the patient without unreasonable delay to a provider or
+89 institution capable of evaluating and ordering comprehensive
+90 genetic testing. The patient, parent, or legal guardian
+91 retains the right to decline testing.
+92 4. No age restriction shall apply to comprehensive
+93 genetic testing, genomic reanalysis, or repeat comprehensive
+94 genetic testing under this section when a patient presents
+95 with one or more of the conditions described in subsection 2
+96 of this section. An adult shall not be denied testing
+97 because:
+98 (1) The qualifying symptoms began or were present
+99 during childhood;
+100 (2) Comprehensive genetic testing was unavailable or
+101 not routinely offered when the symptoms first arose;
+102 (3) The patient previously received only limited
+103 genetic testing; or
+104 (4) The patient reached adulthood without receiving a
+105 definitive molecular diagnosis.
+106 5. A prior clinical, descriptive, functional, or
+107 syndromic diagnosis, including autism spectrum disorder,
+108 intellectual disability, epilepsy, cerebral palsy,
+109 developmental disability, or another diagnosis that
+110 describes manifestations without establishing molecular
+
+SB 351 5
+111 etiology, shall not by itself constitute a definitive
+112 molecular diagnosis or bar comprehensive genetic testing.
+113 6. For a patient presenting one or more of the
+114 conditions described in subsection 2 of this section,
+115 comprehensive genetic testing shall be the default initial
+116 genomic diagnostic test when a broad genetic differential
+117 exists. Neither a health care professional nor a health
+118 benefit plan, as defined in section 376.1270, shall require
+119 completion of serial single-gene testing, limited multi-gene
+120 panel testing, chromosomal microarray testing, or exome
+121 sequencing solely as a prerequisite to comprehensive genetic
+122 testing. Nothing in this subsection shall be construed to
+123 prohibit the use of a focused or phenotype-directed test
+124 when the treating health care professional documents that
+125 the focused test is clinically preferable because of a
+126 specific suspected diagnosis, urgency, test performance,
+127 patient preference, or another individualized clinical
+128 reason.
+129 7. A treating health care professional and the
+130 patient, parent, or legal guardian may jointly select among
+131 whole genome sequencing and a successor comprehensive
+132 genetic testing. Coverage under section 208.185 or 376.1270
+133 shall not be denied solely because a newer comprehensive
+134 technology was selected instead of whole genome sequencing
+135 if the newer technology is supported by medical and
+136 scientific evidence and is reasonably expected to provide
+137 equal or greater clinical utility for the patient.
+138 8. A patient who presents one or more conditions
+139 described in subsection 2 of this section and who receives a
+140 nondiagnostic result shall remain eligible under section
+141 208.185 or 376.1270 for continuing genomic evaluation
+142 without regard to age. Clinical reanalysis of previously
+
+SB 351 6
+143 generated exome or genome data shall be available not less
+144 frequently than once every twelve months while the
+145 qualifying condition remains unresolved.
+146 9. Under sections 208.185 and 376.1270, reanalysis may
+147 occur sooner than twelve months when the treating health
+148 care professional determines that earlier review is
+149 medically appropriate because of:
+150 (1) A material change in phenotype, symptoms,
+151 diagnosis, or clinical condition;
+152 (2) Newly published evidence associating a gene,
+153 genomic region, variant, or molecular mechanism with the
+154 patient's phenotype or suspected condition;
+155 (3) A change in classification or clinical
+156 significance of a previously identified variant;
+157 (4) The availability of a newly recognized treatment,
+158 therapy, clinical trial, surveillance recommendation, or
+159 other clinically actionable intervention; or
+160 (5) Other material advances in genomic science,
+161 variant databases, bioinformatics, or clinical knowledge
+162 that may reasonably affect diagnosis, treatment, prognosis,
+163 management, or prevention.
+164 10. Under sections 208.185 and 376.1270, repeat
+165 sequencing or other comprehensive genetic testing shall be
+166 available when the treating health care professional
+167 determines that reanalysis of previously generated data is
+168 insufficient because:
+169 (1) The prior test examined materially fewer genes,
+170 genomic regions, variant classes, or molecular mechanisms
+171 than a currently available comprehensive test;
+172 (2) The prior technology, sequencing depth, analytic
+173 methodology, reference genome, bioinformatic pipeline, or
+
+SB 351 7
+174 other technical capability is materially inferior to a
+175 currently available test;
+176 (3) The prior testing consisted primarily of one or
+177 more single-gene tests, limited gene panels, chromosomal
+178 microarray, or exome sequencing and a more comprehensive
+179 test may reasonably produce additional clinically relevant
+180 information;
+181 (4) Previously unavailable testing can identify
+182 structural variants, repeat expansions, mitochondrial
+183 variants, methylation abnormalities, noncoding variants,
+184 copy-number changes, mosaicism, or other genomic
+185 abnormalities not adequately assessed by the prior testing;
+186 or
+187 (5) The treating health care professional otherwise
+188 determines that repeat testing has a reasonable likelihood
+189 of producing clinically useful information.
+190 11. Health benefit plans and the MO HealthNet program
+191 shall not deny reanalysis or repeat testing required under
+192 this section solely because substantially similar genetic
+193 testing was previously performed. Nothing in this section
+194 shall require unnecessary collection or resequencing of a
+195 new specimen when clinically adequate genomic data are
+196 already available and can be reanalyzed using current
+197 scientific knowledge and technology.
+198 12. Testing under this section shall be performed by a
+199 laboratory certified under the federal Clinical Laboratory
+200 Improvement Amendments of 1988, or a successor federal
+201 laboratory quality program, as applicable to the test
+202 performed.
+203 13. Under sections 208.185 and 376.1270, genetic
+204 counseling shall be offered before or after testing when
+205 clinically appropriate. Counseling may be furnished by a
+
+SB 351 8
+206 qualified genetics professional or other appropriately
+207 trained health care professional and may be provided by
+208 telehealth when permitted by law.
+209 14. Nothing in this section shall be construed to
+210 compel a patient to undergo genetic testing, to replace
+211 emergency diagnostic care, or to prevent additional
+212 nongenetic testing that is clinically indicated. Nothing in
+213 this section shall be construed to create a separate private
+214 cause of action or establishes negligence.
+1 191.383. 1. In addition to the provisions of section
+2 191.331, a parent or legal guardian may request supplemental
+3 whole genome sequencing for an infant born in this state
+4 during the first ninety days after birth, whether or not the
+5 infant has symptoms suggesting a genetic condition. The
+6 request shall be made through a licensed health care
+7 professional.
+8 2. The age limitation in subsection 1 of this section
+9 shall apply only to supplemental screening of an infant
+10 without a qualifying medical indication. The limitation
+11 shall not restrict, delay, or otherwise affect eligibility
+12 at any age for medically necessary comprehensive genetic
+13 testing, genomic reanalysis, repeat testing, or rapid whole
+14 genome sequencing under any other provision of sections
+15 191.382 to 191.385, 208.185, and 376.1270.
+16 3. Before supplemental newborn whole genome sequencing
+17 is performed, the parent or legal guardian shall provide
+18 informed consent after receiving information, in plain
+19 language, regarding:
+20 (1) The scope and limitations of testing;
+21 (2) The possibility of primary, secondary, carrier,
+22 pharmacogenomic, uncertain, and future findings;
+
+SB 351 9
+23 (3) Options regarding receipt of secondary findings
+24 when permitted by laboratory policy and professional
+25 guidelines;
+26 (4) Privacy protections; and
+27 (5) The potential implications of genetic information
+28 for the child and biological relatives.
+29 4. A health care professional may use reasonable
+30 clinical discretion regarding the laboratory, analytic
+31 method, scope of reportable findings, and need for
+32 confirmatory testing. Supplemental screening under this
+33 section shall not be construed to require disclosure of
+34 adult-onset findings or other secondary findings contrary to
+35 nationally recognized clinical practice guidelines or
+36 informed parental choice.
+37 5. If an infant receiving care in a neonatal intensive
+38 care unit or other high-acuity inpatient setting has a
+39 complex or acute illness of unknown etiology and a treating
+40 physician determines that an immediate molecular diagnosis
+41 may guide clinical decision-making, the infant shall be
+42 eligible for rapid whole genome sequencing under section
+43 208.185 or 376.1270 without first undergoing supplemental
+44 screening under this section.
+45 6. The department of health and senior services may
+46 develop educational materials for parents and health care
+47 professionals regarding supplemental newborn whole genome
+48 screening.
+1 191.384. 1. There is hereby created the "Missouri
+2 Public Gene Library" as a statewide public-health and
+3 precision-medicine research asset. The library shall be
+4 housed and operated by a public research institution located
+5 in this state that is designated by the department of health
+6 and senior services and that, either directly or through an
+
+SB 351 10
+7 integrated statewide university system, possesses all of the
+8 following capabilities:
+9 (1) Comprehensive precision-health research
+10 infrastructure, including dedicated facilities capable of
+11 integrating human genomic research, molecular science,
+12 clinical research, advanced data analytics, and
+13 translational medicine;
+14 (2) An affiliated academic health system providing
+15 inpatient and outpatient clinical care and capable of
+16 supporting clinical research, longitudinal health-data
+17 integration, and translation of genomic discoveries into
+18 patient care;
+19 (3) Advanced genomic, biomedical-informatics, and
+20 computational capabilities sufficient to receive, normalize,
+21 securely store, analyze, and reanalyze population-scale
+22 genomic and phenotypic data;
+23 (4) Artificial intelligence and data-science
+24 infrastructure capable of evaluating relationships among
+25 genomic variants, phenotypes, diagnoses, medications,
+26 treatment outcomes, geographic patterns, and other
+27 clinically relevant factors;
+28 (5) Clinical and translational research infrastructure
+29 capable of supporting human-subject research and Phase 0
+30 through Phase IV clinical studies;
+31 (6) Research infrastructure spanning human and
+32 comparative biomedical sciences, including access to
+33 established small- and large-animal research models capable
+34 of supporting investigation of genetic diseases and
+35 development of diagnostics, therapies, or other
+36 interventions;
+37 (7) Facilities capable of supporting translational
+38 development and pilot-scale manufacturing, including good
+
+SB 351 11
+39 manufacturing practice capabilities or equivalent
+40 infrastructure necessary to advance discoveries toward
+41 clinical application;
+42 (8) Demonstrated multidisciplinary research capacity
+43 across medicine, engineering, biological sciences, data
+44 science, and other disciplines materially relevant to
+45 genomic and precision-health research;
+46 (9) The capability to serve researchers and health
+47 systems statewide, including institutions and patients
+48 located in rural, urban, and medically underserved areas of
+49 this state;
+50 (10) Experience conducting collaborative research with
+51 governmental entities, health systems, nonprofit
+52 organizations, patient advocacy organizations, universities,
+53 and private-sector life-science partners;
+54 (11) Institutional information-security, research-
+55 governance, and human-subject protection programs sufficient
+56 to administer controlled access to sensitive genomic data in
+57 compliance with state and federal law;
+58 (12) The capability to translate genomic discoveries
+59 through the full research continuum, including discovery,
+60 computational analysis, clinical validation, therapeutic
+61 investigation, and implementation into patient care; and
+62 (13) The capability to accept genomic data from health
+63 systems and laboratories throughout this state and to
+64 provide qualified investigators at other institutions in
+65 this state controlled research access under uniform data-
+66 governance standards.
+67 2. If more than one institution satisfies all
+68 requirements of subsection 1 of this section, the department
+69 shall designate the institution demonstrating the greatest
+70 existing capacity to operate the library without duplicative
+
+SB 351 12
+71 state capital investment and to make the resource available
+72 for statewide collaborative use.
+73 3. The general assembly finds that the value of a
+74 statewide genomic repository lies not merely in the storage
+75 of genetic information, but in the ability to convert
+76 population-level genomic observations into clinically
+77 meaningful discoveries, research priorities, diagnostics,
+78 treatments, and improved health outcomes. The library shall
+79 therefore be operated to move discoveries from genomic
+80 observation through computational analysis, clinical
+81 validation, therapeutic investigation, and, when
+82 appropriate, patient care.
+83 4. Each clinical laboratory performing comprehensive
+84 genetic testing, genomic reanalysis, supplemental newborn
+85 genomic screening, or other genetic testing covered under
+86 sections 191.382 to 191.385, 208.185, and 376.1270 for a
+87 resident of this state shall transmit to the library a
+88 standardized deidentified research record containing the
+89 genomic and associated clinical information prescribed by
+90 rules promulgated by the department. The record shall
+91 include positive, negative, nondiagnostic, and uncertain
+92 findings so that the library can measure both numerators and
+93 denominators, diagnostic yield, and changes in knowledge
+94 over time.
+95 5. Information transmitted under subsection 4 shall be
+96 deidentified in accordance with applicable state and federal
+97 law, including 45 CFR 164.514(b) or any successor
+98 provision. When scientifically useful geographic,
+99 longitudinal, or phenotype information cannot be preserved
+100 through the safe-harbor method without materially impairing
+101 research value, deidentification may use the expert-
+102 determination method or another lawful successor method that
+
+SB 351 13
+103 determines and documents that the risk of identification is
+104 very small.
+105 6. The library shall establish technical safeguards
+106 that permit multiple tests, reanalyses, or follow-up records
+107 involving the same individual to be recognized as relating
+108 to the same research participant for purposes of
+109 longitudinal analysis and prevention of statistical
+110 duplication without permitting the library, researchers, or
+111 members of the public to identify the individual, except as
+112 otherwise specifically authorized by law and valid consent.
+113 7. The standardized research record may include, as
+114 scientifically appropriate:
+115 (1) Pathogenic and likely pathogenic variants;
+116 (2) Variants of uncertain significance and later
+117 changes in variant classification;
+118 (3) Clinically relevant negative or nondiagnostic
+119 results;
+120 (4) Genes, genomic regions, and variant classes
+121 analyzed;
+122 (5) Testing methodology, platform, sequencing
+123 approach, and analytic limitations;
+124 (6) Deidentified phenotype and diagnostic information;
+125 (7) Age or age range at testing and sex when
+126 scientifically relevant;
+127 (8) Geographic information at a level sufficient for
+128 legitimate population-health research while preserving
+129 deidentification;
+130 (9) Whether later reanalysis or repeat testing
+131 resulted in a diagnosis;
+132 (10) Treatments, therapeutic responses, and clinically
+133 relevant outcomes when lawfully available in deidentified
+134 form; and
+
+SB 351 14
+135 (11) Other deidentified clinical or genomic
+136 information reasonably necessary to measure prevalence,
+137 diagnostic yield, geographic variation, health disparities,
+138 treatment opportunities, or statewide public-health and
+139 research priorities.
+140 8. The library shall be used to:
+141 (1) Determine the prevalence and distribution of
+142 genetic disorders and clinically significant genetic
+143 variation among residents of this state;
+144 (2) Identify geographic, phenotypic, demographic, and
+145 other scientifically relevant patterns while preserving
+146 privacy;
+147 (3) Identify genetic conditions that may be materially
+148 underdiagnosed or misclassified;
+149 (4) Measure diagnostic yield, nondiagnostic rates, and
+150 the effectiveness of testing technologies and periodic
+151 reanalysis;
+152 (5) Inform priorities for state-supported medical and
+153 life-sciences research;
+154 (6) Inform research priorities of Missouri public
+155 universities, health systems, nonprofit organizations,
+156 patient organizations, and participating research
+157 institutions;
+158 (7) Facilitate natural-history studies, clinical
+159 research, development of diagnostics, treatments, gene
+160 therapies, and other therapeutic interventions;
+161 (8) Support identification and study of potential new
+162 uses for existing therapies, including repurposed and
+163 generic medications;
+164 (9) Support responsible use of artificial intelligence
+165 and computational methods to identify relationships among
+
+SB 351 15
+166 genetic variants, phenotypes, diseases, therapies, and
+167 clinical outcomes;
+168 (10) Improve understanding of rare and undiagnosed
+169 disease and the true burden of genetically influenced
+170 disease in this state; and
+171 (11) Provide aggregate information to policymakers,
+172 researchers, patient organizations, health care
+173 institutions, industry, and the public concerning the
+174 genomic health needs of residents of this state.
+175 9. Individual-level genomic information contained in
+176 the library shall not be publicly accessible. Access to
+177 individual-level or potentially identifiable genomic
+178 information shall be limited to authorized researchers
+179 pursuant to a data-use agreement, applicable institutional
+180 review requirements, security standards established by the
+181 operator, and a prohibition against attempting to identify
+182 or contact an individual represented in the library except
+183 pursuant to lawful consent and an approved research protocol.
+184 10. The library shall make aggregate statistical
+185 information publicly available when such information can be
+186 released without creating a material risk of identifying an
+187 individual. The library may establish suppression,
+188 aggregation, or other statistical disclosure controls for
+189 small cohorts or geographic areas.
+190 11. No insurer, employer, creditor, data broker, or
+191 other private person shall be entitled to obtain individual-
+192 level information from the library except as expressly
+193 authorized by state or federal law. Nothing in this
+194 subsection shall alter a lawful court order, warrant,
+195 subpoena, or other compulsory legal process, but the
+196 operator shall establish procedures to protect genomic
+197 privacy to the maximum extent permitted by law.
+
+SB 351 16
+198 12. The operator may enter into research
+199 collaborations with public and private universities,
+200 nonprofit research institutions, patient advocacy
+201 organizations, health systems, biotechnology companies,
+202 pharmaceutical companies, artificial-intelligence
+203 researchers, and other appropriate partners, provided that
+204 access to individual-level data remains subject to the
+205 privacy, security, and research-governance requirements of
+206 this section.
+207 13. The operator shall report annually to the
+208 governor, the general assembly, and the department of health
+209 and senior services aggregate findings from the library,
+210 including the number of individuals represented, testing and
+211 reanalysis volumes, diagnostic and nondiagnostic rates,
+212 diagnoses resulting from later reanalysis or repeat testing,
+213 frequently identified disorders, evidence of geographic or
+214 population variation, conditions appearing materially
+215 underdiagnosed, research and therapeutic opportunities
+216 identified, and recommendations for improving diagnosis,
+217 treatment, and genetic-health policy in this state.
+218 14. The department of health and senior services, in
+219 consultation with the designated operator, shall promulgate
+220 rules establishing standardized data fields,
+221 deidentification requirements, secure transmission
+222 standards, controlled-access procedures, researcher
+223 qualifications, data-use agreements, audit requirements,
+224 retention standards, and other safeguards necessary to
+225 implement this section. Such rules shall be designed to
+226 preserve scientific utility while minimizing the risk of
+227 reidentification. Any rule or portion of a rule, as that
+228 term is defined in section 536.010, that is created under
+229 the authority delegated in this section shall become
+
+SB 351 17
+230 effective only if it complies with and is subject to all of
+231 the provisions of chapter 536 and, if applicable, section
+232 536.028. This section and chapter 536 are nonseverable and
+233 if any of the powers vested with the general assembly
+234 pursuant to chapter 536 to review, to delay the effective
+235 date, or to disapprove and annul a rule are subsequently
+236 held unconstitutional, then the grant of rulemaking
+237 authority and any rule proposed or adopted after August 28,
+238 2027, shall be invalid and void.
+1 191.385. 1. A patient, or the patient's parent, legal
+2 guardian, or personal representative when authorized by law,
+3 shall have the right to receive a copy of the patient's
+4 complete genetic laboratory report and any updated
+5 interpretation or reanalysis report.
+6 2. Upon request and to the extent retained by the
+7 laboratory in the ordinary course of business, the
+8 laboratory shall provide the patient or an authorized
+9 recipient with clinically generated genomic data in a
+10 reasonably usable electronic format, including a machine-
+11 readable variant file or other generally accepted data
+12 format appropriate to the testing performed. This
+13 subsection shall not require disclosure of proprietary
+14 algorithms, trade secrets, laboratory quality-control
+15 materials, or information concerning another individual that
+16 shall not lawfully be disclosed.
+17 3. A patient may direct a laboratory or provider to
+18 transmit records or data available under this section to
+19 another treating provider, another clinical laboratory, a
+20 qualified research institution, a natural history study, or
+21 a patient-designated nonprofit research or advocacy
+22 organization, subject to applicable authorization, privacy,
+23 and security requirements.
+
+SB 351 18
+24 4. Nothing in this section shall be construed to
+25 require a laboratory to retain underlying sequencing files
+26 longer than otherwise required by applicable federal law,
+27 state law, accreditation standards, contractual obligations,
+28 or the laboratory's established retention policy; provided,
+29 that no laboratory shall destroy retained data for the
+30 purpose of frustrating a pending patient request.
+1 208.185. 1. Subject to any necessary federal
+2 approval, MO HealthNet participants shall be eligible for
+3 comprehensive genetic testing when ordered or referred under
+4 section 191.382 and for supplemental newborn whole genome
+5 screening requested under section 191.383.
+6 2. A MO HealthNet participant, without regard to age,
+7 who is receiving inpatient services in a neonatal intensive
+8 care unit, pediatric intensive care unit, intensive care
+9 unit, or other high-acuity inpatient unit and who has a
+10 complex or acute illness of unknown etiology that is not
+11 reasonably explained by trauma, toxic exposure, or an
+12 infection responding normally to therapy, shall be eligible
+13 for rapid whole genome sequencing when the treating
+14 physician determines that an immediate molecular diagnosis
+15 may guide clinical decision-making.
+16 3. Benefits under subsection 2 of this section shall:
+17 (1) Include patient-only, duo, or trio sequencing as
+18 clinically indicated;
+19 (2) Be reimbursed separately from the inpatient
+20 bundled payment or diagnosis-related group when necessary to
+21 ensure access; and
+22 (3) Not require prior authorization, provided that
+23 retrospective review for medical necessity and program
+24 integrity may be performed.
+
+SB 351 19
+25 4. For outpatient comprehensive genetic testing
+26 required by this section, a prior authorization may be
+27 utilized only through a clear electronic process that does
+28 not require completion of serial single-gene, limited panel,
+29 chromosomal microarray, or exome testing as a prerequisite.
+30 A complete request shall be approved, denied, or pended for
+31 specific additional clinical information within two business
+32 days. Failure to act within that period shall result in
+33 provisional authorization, subject to retrospective review.
+34 5. Benefits under this section shall include medically
+35 appropriate interpretation, confirmatory testing, specimen
+36 collection, and pre-test or post-test genetic counseling.
+37 6. For a participant who remains without a definitive
+38 molecular diagnosis after comprehensive genetic testing,
+39 benefits shall include clinical reanalysis of previously
+40 generated exome or genome data not less frequently than once
+41 every twelve months while a qualifying condition under
+42 section 191.382 remains unresolved. Benefits shall include
+43 earlier reanalysis when supported by subsection 9 of section
+44 191.382.
+45 7. Repeat sequencing or other comprehensive genetic
+46 testing shall be a covered service when the criteria in
+47 subsection 10 of section 191.382 are met. Coverage shall
+48 not be denied solely because substantially similar genetic
+49 testing was previously performed, because the participant
+50 has reached adulthood, or because the qualifying symptoms
+51 began during childhood.
+52 8. Supplemental newborn whole genome screening under
+53 section 191.383 shall be a covered service once per infant
+54 during the first ninety days after birth. Coverage under
+55 this subsection is preventive and elective and need not
+56 satisfy the symptomatic criteria of section 191.382. Cost
+
+SB 351 20
+57 sharing shall be governed by federal Medicaid law. The age
+58 limitation in this subsection shall not apply to medically
+59 indicated testing under any other subsection.
+60 9. The division may adopt rules necessary to implement
+61 this section and shall seek any state plan amendment,
+62 waiver, or other federal approval necessary to receive
+63 federal financial participation. The division may add
+64 covered successor genomic technologies as medical evidence
+65 evolves and shall not interpret this section to restrict
+66 coverage otherwise available under federal or state law.
+67 Any rule or portion of a rule, as that term is defined in
+68 section 536.010, that is created under the authority
+69 delegated in this section shall become effective only if it
+70 complies with and is subject to all of the provisions of
+71 chapter 536 and, if applicable, section 536.028. This
+72 section and chapter 536 are nonseverable and if any of the
+73 powers vested with the general assembly pursuant to chapter
+74 536 to review, to delay the effective date, or to disapprove
+75 and annul a rule are subsequently held unconstitutional,
+76 then the grant of rulemaking authority and any rule proposed
+77 or adopted after August 28, 2027, shall be invalid and void.
+1 376.1270. 1. As used in this section, "health benefit
+2 plan" means a policy, contract, certificate, or agreement
+3 offered or issued by a health carrier, as defined in section
+4 376.1350, to provide, deliver, arrange for, pay for, or
+5 reimburse health care services, including individual and
+6 group health insurance and health maintenance organization
+7 coverage, but excluding accident-only, specified disease,
+8 disability income, Medicare supplement, long-term care,
+9 dental-only, vision-only, and other limited-benefit
+10 coverage. This section shall only apply to coverage subject
+11 to the regulatory authority of this state.
+
+SB 351 21
+12 2. A health benefit plan delivered, issued for
+13 delivery, continued, or renewed in this state on or after
+14 January 1, 2028, shall provide coverage for comprehensive
+15 genetic testing when ordered or referred under section
+16 191.382, without regard to the enrollee's age.
+17 3. For an enrollee, without regard to age, receiving
+18 inpatient services in a neonatal intensive care unit,
+19 pediatric intensive care unit, intensive care unit, or other
+20 high-acuity inpatient unit who has a complex or acute
+21 illness of unknown etiology that is not reasonably explained
+22 by trauma, toxic exposure, or an infection responding
+23 normally to therapy, a health benefit plan shall provide
+24 coverage for rapid whole genome sequencing when the treating
+25 physician determines that an immediate molecular diagnosis
+26 may guide clinical decision-making.
+27 4. Coverage under subsection 3 of this section shall
+28 include patient-only, duo, or trio sequencing as clinically
+29 indicated and shall not require prior authorization. A
+30 health carrier may conduct retrospective review using
+31 evidence-based medical necessity criteria and may require
+32 use of a participating laboratory when a participating
+33 laboratory can meet the clinical time requirements of rapid
+34 whole genome sequencing.
+35 5. For outpatient comprehensive genetic testing, a
+36 health carrier may require prior authorization only through
+37 a clear and convenient electronic process. The health
+38 carrier shall not require completion of serial single-gene,
+39 limited multi-gene panel, chromosomal microarray, or exome
+40 testing solely as a prerequisite to coverage. A complete
+41 authorization request shall be approved, denied, or pended
+42 for specific additional clinical information within two
+43 business days.
+
+SB 351 22
+44 6. A health carrier shall cover one supplemental
+45 newborn whole genome screen requested under section 191.383
+46 during the first ninety days after birth. Coverage under
+47 this subsection may be subject to the deductible, copayment,
+48 coinsurance, network, and other generally applicable cost-
+49 sharing provisions of the enrollee's health benefit plan,
+50 but shall not require a diagnosis, symptom, or family
+51 history as a condition of coverage. The age limitation in
+52 this subsection shall not restrict or affect medically
+53 indicated testing under any other subsection.
+54 7. Coverage under this section shall include medically
+55 appropriate interpretation, confirmatory testing, specimen
+56 collection, and pre-test or post-test genetic counseling.
+57 8. For an enrollee who remains without a definitive
+58 molecular diagnosis after comprehensive genetic testing, a
+59 health carrier shall provide coverage for clinical
+60 reanalysis of previously generated exome or genome data not
+61 less frequently than once every twelve months while a
+62 qualifying condition under section 191.382 remains
+63 unresolved. Earlier reanalysis shall be covered when
+64 supported by subsection 9 of section 191.382.
+65 9. A health carrier shall provide coverage for repeat
+66 sequencing or other comprehensive genetic testing when the
+67 criteria in subsection 10 of section 191.382 are met.
+68 Coverage shall not be denied solely because substantially
+69 similar genetic testing was previously performed, because
+70 the enrollee has reached adulthood, or because the
+71 qualifying symptoms began during childhood.
+72 10. A health carrier shall not deny coverage required
+73 under this section solely on the ground that whole genome
+74 sequencing or a successor comprehensive genomic technology
+75 is experimental or investigational if the requested testing
+
+SB 351 23
+76 is supported by a nationally recognized clinical practice
+77 guideline, a federal coverage determination, peer-reviewed
+78 medical evidence demonstrating clinical utility, or the
+79 written medical judgment of an appropriate specialist
+80 supported by such evidence.
+81 11. A health carrier shall maintain on its public
+82 website an up-to-date policy describing:
+83 (1) Coverage of genomic testing, reanalysis, and
+84 repeat testing;
+85 (2) The criteria for medical necessity;
+86 (3) The prior authorization process if any; and
+87 (4) The process for requesting an exception or appeal.
+88 12. Nothing in this section shall be construed to
+89 require a health benefit plan to provide coverage for a
+90 service outside the scope of state regulation or to prohibit
+91 coverage that is broader than the minimum requirements of
+92 this section.
+1 Section B. Section A of this act shall become
+2 effective January 1, 2028.
+✓

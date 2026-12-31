@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - 1167S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 551
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HARDWICK.
+1167S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 143.341, RSMo, and to enact in lieu thereof one new section relating to capital
+gains taxes.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 143.341, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 143.341,
+3 to read as follows:
+1 143.341. 1. The Missouri taxable income of a resident
+2 estate or trust means its federal taxable income subject to
+3 the modifications in this section.
+4 2. There shall be subtracted the amount if any that
+5 the federal personal exemption deduction allowable to the
+6 estate or trust exceeds its federal taxable income without
+7 its personal exemption deduction.
+8 3. For all tax years beginning on or after January 1,
+9 2026, there shall be subtracted that amount included in
+10 Missouri taxable income of the estate or trust that would
+11 not be included as Missouri taxable income if said estate or
+12 trust were considered a nonresident estate or trust as
+13 defined in section 143.371. This subtraction shall only
+14 apply to the extent it is not a determinant of the federal
+15 distributable net income of the estate or trust.
+16 4. There shall be added or subtracted, as the case may
+17 be, the modifications described in sections 143.121 and
+
+SB 551 2
+18 143.141, and there shall be subtracted the federal income
+19 tax deduction provided in section 143.171. These additions
+20 and subtractions shall only apply to the extent that they
+21 are not determinants of the federal distributable net income
+22 of the estate or trust.
+23 5. There shall be added or subtracted, as the case may
+24 be, the share of the estate or trust in the fiduciary
+25 adjustment determined under section 143.351.
+26 6. For all tax years beginning on or after January 1,
+27 2027, to the extent included in federal adjusted gross
+28 income, there shall be subtracted one hundred percent of all
+29 income reported as a capital gain for federal income tax
+30 purposes. This subtraction shall only apply to the extent
+31 that they are not determinants of the federal distributable
+32 net income of the estate or trust.
+✓

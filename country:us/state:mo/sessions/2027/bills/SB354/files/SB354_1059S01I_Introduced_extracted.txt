@@ -1,0 +1,59 @@
+Title: 
+Official Title: 
+Source: versions - 1059S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 354
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BURGER.
+1059S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 191, RSMo, by adding thereto one new section relating to the boarding of certain
+individuals at hospitals.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 191, RSMo, is amended by adding thereto
+2 one new section, to be known as section 191.1900, to read as
+3 follows:
+1 191.1900. 1. The provisions of this section shall be
+2 known and may be cited as the "End Hospital
+3 Institutionalization Act".
+4 2. As used in this section, the following terms mean:
+5 (1) "Boarding" or "boarded", any stay in a hospital
+6 setting when a patient does not meet the criteria for care
+7 in the current setting but cannot be discharged due to
+8 reasons outside of the hospital's control;
+9 (2) "Hospital", the same meaning given to the term in
+10 section 197.020.
+11 3. Upon notification by a hospital that a child under
+12 the jurisdiction of a juvenile court is being boarded, the
+13 juvenile court shall immediately intervene to ensure that
+14 such child is placed in an appropriate setting and afforded
+15 proper treatment.
+16 4. Upon notification by a hospital that a child who is
+17 not under the jurisdiction of a juvenile court is being
+
+SB 354 2
+18 boarded, the juvenile court of the county in which the
+19 hospital is located shall immediately take custody of the
+20 child to ensure that such child is placed in an appropriate
+21 setting and afforded proper treatment.
+22 5. Upon notification by a hospital that an individual
+23 who has been diagnosed with a developmental disability,
+24 serious mental illness, or substance use disorder is being
+25 boarded, the department of mental health shall provide case
+26 management and treatment, including residential or inpatient
+27 treatment as appropriate, without delay and in the least
+28 restrictive environment possible.
+29 6. The state shall reimburse the hospital the actual
+30 costs for boarding, or the hospital's full allowable costs
+31 under MO HealthNet rules, whichever is greater, for each day
+32 an individual is boarded after the juvenile court or the
+33 department of mental health has been notified of the
+34 boarding of such individual.
+✓

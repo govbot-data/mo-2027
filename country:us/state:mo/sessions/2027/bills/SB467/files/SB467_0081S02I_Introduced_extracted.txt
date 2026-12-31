@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - 0081S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 467
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR LEWIS.
+0081S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 195, RSMo, by adding thereto one new section relating to marijuana for medical
+use.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 195, RSMo, is amended by adding thereto
+2 one new section, to be known as section 195.803, to read as
+3 follows:
+1 195.803. 1. This section shall be known and may be
+2 cited as "Ryan's Law".
+3 2. As used in this section, the following terms mean:
+4 (1) "Emergency services and care", medical screening,
+5 examination, and evaluation by a physician, or to the extent
+6 permitted by applicable law, by other appropriate licensed
+7 health care professionals under the supervision of a
+8 physician, to determine if an emergency medical condition
+9 exists and, if it does, the care, treatment, and surgery, if
+10 within the scope of that person's license, necessary to
+11 relieve or eliminate the emergency medical condition;
+12 (2) "Health care facility", the following:
+13 (a) A hospital, as defined in section 197.020, not
+14 including a department of mental health state-operated
+15 psychiatric hospital or a hospital operated for the primary
+16 purpose of addiction treatment;
+
+SB 467 2
+17 (b) A long-term care facility described in subdivision
+18 (23) of section 198.006; or
+19 (c) A hospice program certified under chapter 198;
+20 (3) "Identification card", a patient identification
+21 card for marijuana for medical use attained under Article
+22 XIV, Section 1 of the Constitution of Missouri;
+23 (4) "Marijuana for medical use" or "medical
+24 marijuana", the use of marijuana by a patient consistent
+25 with the provisions of Article XIV, Section 1 of the
+26 Constitution of Missouri;
+27 (5) "Patient", an individual who is terminally ill;
+28 (6) "Terminally ill", a medical condition resulting in
+29 a prognosis of life of one year or less, if the disease
+30 follows its natural course.
+31 3. Consistent with the provisions of Article XIV,
+32 Section 1 of the Constitution of Missouri, which authorizes
+33 the right of patients to use medical marijuana for treatment
+34 under the supervision of a physician or nurse practitioner,
+35 a health care facility shall permit patient use of medical
+36 marijuana and shall do all of the following:
+37 (1) Prohibit smoking or vaping as methods to use
+38 medical marijuana;
+39 (2) Include the use of medical marijuana within the
+40 patient's records;
+41 (3) Require a patient to provide a copy of the
+42 patient's valid identification card;
+43 (4) Reasonably restrict the manner in which a patient
+44 stores and uses marijuana for medical use, including
+45 requiring the marijuana to be stored in a locked container,
+46 to ensure the safety of other patients, guests, and
+47 employees of the health care facility, compliance with other
+
+SB 467 3
+48 state laws, and the safe operations of the health care
+49 facility; and
+50 (5) Develop and disseminate written guidelines for the
+51 use of medical marijuana within the health care facility
+52 under this section.
+53 4. The provisions of this section shall not:
+54 (1) Apply to a patient receiving emergency services
+55 and care or the emergency department of a health care
+56 facility while the patient is receiving emergency services
+57 and care;
+58 (2) Require a health care facility or health care
+59 provider employed by or contracted with a health care
+60 facility to provide a patient with a recommendation for
+61 marijuana for medical use or a provider certification for a
+62 qualifying condition under Article XIV, Section 1 of the
+63 Constitution of Missouri;
+64 (3) Require compliance with the provisions of this
+65 section as a condition for obtaining, retaining, or renewing
+66 a health care facility license; or
+67 (4) Reduce, expand, or otherwise modify the laws
+68 restricting the cultivation, possession, distribution, or
+69 use of marijuana for medical use that may be otherwise
+70 applicable under the Constitution of Missouri and state law.
+71 5. Consistent with the provisions of Article XIV,
+72 Section 1 of the Constitution of Missouri:
+73 (1) A health care provider shall not be subject to
+74 civil or criminal prosecution under Missouri law, denial of
+75 any right or privilege, civil or administrative penalty or
+76 sanction, or disciplinary action by any accreditation or
+77 licensing board or commission for providing health care
+78 services that involve the medical use of marijuana
+
+SB 467 4
+79 consistent with Article XIV, Section 1 of the Constitution
+80 of Missouri and legal standards of professional conduct; and
+81 (2) A health care provider shall not be subject to
+82 mandatory reporting requirements for the medical use of
+83 marijuana by nonemancipated patients under eighteen years of
+84 age in a manner consistent with Article XIV, Section 1 of
+85 the Constitution of Missouri and with consent of a parent or
+86 guardian.
+87 6. (1) If a federal regulatory agency, the U.S.
+88 Department of Justice (US DOJ), or the federal Centers for
+89 Medicare and Medicaid Services (CMS) takes one of the
+90 following actions, a health care facility may suspend
+91 compliance with the provisions of subsection 3 of this
+92 section until the regulatory agency, the US DOJ, or CMS
+93 notifies the health care facility that it may resume
+94 permitting the use of medical marijuana within the facility:
+95 (2) A federal regulatory agency or the US DOJ
+96 initiates an enforcement action against a health care
+97 facility related to the facility's compliance with a state-
+98 regulated medical marijuana program; or
+99 (3) A federal regulatory agency, the US DOJ, or CMS
+100 issues a rule or otherwise provides notification to the
+101 health care facility that expressly prohibits the use of
+102 medical marijuana in health care facilities or otherwise
+103 prohibits compliance with a state-regulated medical
+104 marijuana program.
+✓

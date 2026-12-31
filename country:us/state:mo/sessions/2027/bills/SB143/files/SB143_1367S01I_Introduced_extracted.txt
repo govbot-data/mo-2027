@@ -1,0 +1,42 @@
+Title: 
+Official Title: 
+Source: versions - 1367S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 143
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BURGER.
+1367S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 174.150, RSMo, relating to the removal of certain university employees.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 174.150, RSMo, is repealed, to read as
+2 follows:
+1 [174.150. 1. No president, professor or
+2 teacher shall be removed except for
+3 incompetency, neglect or refusal to perform his
+4 duties, dishonesty, drunkenness or immoral
+5 conduct; nor shall such president, professor or
+6 teacher be removed until after ten days' notice,
+7 in writing, stating the nature and cause of
+8 removal; and he shall have an opportunity to
+9 make a defense before the board by counsel or
+10 otherwise; and be allowed to introduce testimony
+11 which shall be heard and determined by the board.
+12 2. In every case of suspension or
+13 expulsion by the faculty the person suspended or
+14 expelled shall be allowed an appeal to the board
+15 from the decision of the faculty, and the board
+16 shall prescribe the manner and mode of
+17 proceeding in the matter of such appeal; but the
+18 decision of the board upon such appeal shall be
+19 final.]
+✓
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
