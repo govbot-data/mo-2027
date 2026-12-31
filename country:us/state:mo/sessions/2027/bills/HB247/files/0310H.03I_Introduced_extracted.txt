@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 247
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GRAGG.
+0310H.03I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 1, RSMo, by adding thereto one new section relating to daylight saving
+time.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 1, RSMo, is amended by adding thereto one new section, to be
+2 known as section 1.355, to read as follows:
+1.355. 1. There is hereby established the "Daylight Saving as New Standard
+2 Time Pact" consisting of this state and any other state desiring to permanently change
+3 daylight saving time to a new standard time.
+4 2. The state of Missouri shall observe daylight saving time year-round.
+5 3. Subsection 2 of this section shall become effective only when federal law
+6 authorizes this state to observe daylight saving time year-round.
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

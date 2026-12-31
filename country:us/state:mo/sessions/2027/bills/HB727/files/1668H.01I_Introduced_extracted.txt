@@ -1,0 +1,454 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 727
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE COSTLOW.
+1668H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 394.080, RSMo, and to enact in lieu thereof eight new sections relating to
+industrial development.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 394.080, RSMo, is repealed and eight new sections enacted in lieu
+2 thereof, to be known as sections 91.015, 91.016, 100.900, 247.222, 393.403, 393.1780,
+3 394.080, and 640.640, to read as follows:
+91.015. 1. A municipally owned utility serving a major industrial water user, as
+2 defined in section 640.640, shall adopt a service schedule or enter into a contract
+3 applicable to such user. The service schedule or contract shall ensure that the rates
+4 charged to the major industrial water user reflect the user's reasonable and
+5 proportionate share of the costs incurred to provide service and shall prevent the
+6 rates of other customer classes from reflecting unjust or unreasonable costs arising from
+7 service to the major industrial water user. Such costs may include, as applicable, costs
+8 associated with source development, treatment, pumping, transmission, distribution,
+9 storage, metering, capacity reservation, system reinforcement, financing, operations,
+10 maintenance, and directly attributable infrastructure. Compliance shall be determined
+11 based on the existence of a documented cost-allocation methodology reasonably applied
+12 by the utility. Nothing in this section authorizes the department of natural resources to
+13 establish, approve, prescribe, modify, or reject any rate, tariff, service schedule, or
+14 contract by a local governing body.
+15 2. The utility shall adopt or execute the service schedule or contract required by
+16 this section before service begins or, for an existing customer that becomes a major
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 727 2
+17 industrial water user, no later than one hundred eighty days after the utility receives
+18 actual notice that the customer qualifies as a major industrial water user.
+19 3. A utility serving a customer that qualifies as a major industrial water user
+20 after August 28, 2027, shall review the customer's existing tariff, rate schedule, service
+21 agreement, contract, and other applicable service arrangements no later than one
+22 hundred twenty days after such date. If the utility determines that a revision is
+23 necessary to ensure that the customer bears a reasonable and proportionate share of the
+24 costs incurred to provide service, the utility shall adopt, execute, or submit for approval,
+25 as applicable, a revised tariff, service schedule, or contract that becomes effective no
+26 later than one hundred eighty days after the effective date of this section. No required
+27 revision shall alter amounts lawfully charged before the effective date of the revision.
+91.016. A municipally owned utility shall develop a service tariff schedule
+2 applicable to customers reasonably projected to have an annual peak demand of fifty
+3 megawatts or more. The tariff schedule shall ensure that customers' rates reasonably
+4 reflect the representative share of the costs incurred to serve the customers and prevent
+5 other customer classes' rates from reflecting unjust or unreasonable costs arising from
+6 service to customers with an annual peak demand of fifty megawatts or more.
+100.900. For any tax abatements for large load electric users granted under this
+2 chapter, seventy-five percent of any payment in lieu of taxes shall be used to offset any
+3 and all personal property taxes of each resident of the political subdivision receiving
+4 such payment in lieu of taxes.
+247.222. 1. A public water supply district serving a major industrial water user,
+2 as defined in section 640.640, shall adopt a service schedule or enter into a contract
+3 applicable to such user. The service schedule or contract shall ensure that the rates
+4 charged to the major industrial water user reflect the user's reasonable and
+5 proportionate share of the costs incurred to provide service and shall prevent the
+6 rates of other customer classes from reflecting unjust or unreasonable costs arising from
+7 service to the major industrial water user. Such costs may include, as applicable, costs
+8 associated with source development, treatment, pumping, transmission, distribution,
+9 storage, metering, capacity reservation, system reinforcement, financing, operations,
+10 maintenance, and directly attributable infrastructure. Compliance shall be determined
+11 based on the existence of a documented cost-allocation methodology reasonably applied
+12 by the utility. Nothing in this section authorizes the department of natural resources to
+13 establish, approve, prescribe, modify, or reject any rate, tariff, service schedule, or
+14 contract by a local governing body.
+15 2. The utility shall adopt or execute the service schedule or contract required by
+16 this section before service begins or, for an existing customer that becomes a major
+
+HB 727 3
+17 industrial water user, no later than one hundred eighty days after the utility receives
+18 actual notice that the customer qualifies as a major industrial water user.
+19 3. A utility serving a customer that qualifies as a major industrial water user
+20 after August 28, 2027, shall review the customer's existing tariff, rate schedule, service
+21 agreement, contract, and other applicable service arrangements no later than one
+22 hundred twenty days after such date. If the utility determines that a revision is
+23 necessary to ensure that the customer bears a reasonable and proportionate share of the
+24 costs incurred to provide service, the utility shall adopt, execute, or submit for approval,
+25 as applicable, a revised tariff, service schedule, or contract that becomes effective no
+26 later than one hundred eighty days after the effective date of this section. No required
+27 revision shall alter amounts lawfully charged before the effective date of the revision.
+393.403. 1. A water corporation serving a major industrial water user, as
+2 defined in section 640.640, shall provide service under a commission-approved tariff,
+3 service schedule, or special contract applicable to such user. The tariff, service schedule,
+4 or special contract shall ensure that the rates charged to the major industrial water user
+5 reflect the user's reasonable and proportionate share of the costs incurred to provide
+6 service and shall prevent the rates of other customer classes from reflecting unjust or
+7 unreasonable costs arising from service to the major industrial water user. Such costs
+8 may include, as applicable, costs associated with source development, treatment,
+9 pumping, transmission, distribution, storage, metering, capacity reservation, system
+10 reinforcement, financing, operations, maintenance, and directly attributable
+11 infrastructure.
+12 2. The water corporation shall submit any tariff, service schedule, or special
+13 contract required by this section to the public service commission for approval before
+14 service begins or, for an existing customer that becomes a major industrial water user,
+15 no later than one hundred eighty days after the water corporation receives actual notice
+16 that the customer qualifies as a major industrial water user, or within such other period
+17 approved by the commission for good cause.
+18 3. A water corporation serving a customer that qualifies as a major industrial
+19 water user after August 28, 2027, shall review the customer's existing tariff, rate
+20 schedule, service agreement, contract, and other applicable service arrangements no
+21 later than one hundred twenty days after such date. If the water corporation
+22 determines that a revision is necessary to ensure that the customer bears a reasonable
+23 and proportionate share of the costs incurred to provide service, the water corporation
+24 shall submit a proposed revised tariff, service schedule, or special contract to the public
+25 service commission for approval no later than one hundred eighty days after the
+26 effective date of this section. The revision shall become effective prospectively on the
+
+HB 727 4
+27 date approved by the commission. No required revision shall alter amounts lawfully
+28 charged before the effective date of the revision.
+393.1780. 1. As used in this section, to following terms shall mean:
+2 (1) "Electrical provider", an electrical corporation as defined in section 396.020,
+3 a municipally owned electric utility, or a rural electric cooperative;
+4 (2) "Large-load customer", either:
+5 (a) For an electrical provider with more than two hundred fifty thousand
+6 customers, any electrical customer with an annual peak demand of one hundred
+7 megawatts or more; and
+8 (b) For an electrical provider with two hundred fifty thousand customers or
+9 fewer, any electrical customer with an annual peak demand of more than fifty
+10 megawatts but less than one hundred megawatts.
+11 2. All electric providers shall establish a load-shedding plan with each large-load
+12 customer for the protection or restoration of system operations. Load-shedding plans
+13 shall prioritize continuation of service for critical facilities and residential services.
+14 3. Nothing in this section shall be construed to expand the commission's
+15 jurisdiction or give it authority over municipally owned utilities or rural electrical
+16 cooperatives.
+394.080. 1. A cooperative shall have power:
+2 (1) To sue and be sued, in its corporate name;
+3 (2) To have succession by its corporate name for the period stated in its articles of
+4 incorporation or, if no period is stated in its articles of incorporation, to have such succession
+5 perpetually;
+6 (3) To adopt a corporate seal and alter the same at pleasure;
+7 (4) Except as provided in section 386.800, to generate, manufacture, purchase,
+8 acquire, accumulate and transmit electric energy, and to distribute, sell, supply, and dispose of
+9 electric energy in rural areas to its members, to governmental agencies and political
+10 subdivisions, and to other persons not in excess of ten percent of the number of its members;
+11 provided, however, that where a cooperative has been transmitting, distributing, selling,
+12 supplying or disposing of electric energy in a rural area which, by reason of increase in its
+13 population, its inclusion in a city, town or village, or by reason of any other circumstance
+14 ceases to be a rural area, such cooperative shall have the power to continue to transmit,
+15 distribute, sell, supply or dispose of electric energy therein until such time as the municipality,
+16 or the holder of a franchise to furnish electric energy in such municipality, may purchase the
+17 physical property of such cooperative located within the boundaries of the municipality,
+18 pursuant to law, or until such time as the municipality may grant a franchise in the manner
+19 provided by law to a privately owned public utility to distribute electric power within the
+
+HB 727 5
+20 municipality and such privately owned public utility shall purchase the physical property of
+21 such cooperative located within the boundaries of the municipality. In case any of the parties
+22 to such purchase, as herein provided, cannot agree upon the fair and reasonable price to be
+23 paid for the physical property of such cooperative within the municipality, or if either party
+24 refuses to negotiate for the sale of such property upon the request of the other, the fair and
+25 reasonable value of such property for such purchase shall be fixed by the public service
+26 commission upon application of any one or more of the interested parties;
+27 (5) To make loans to persons to whom electric energy is or will be supplied by the
+28 cooperative for the purpose of, and otherwise to assist such persons in, wiring their premises
+29 and installing therein electric and plumbing fixtures, appliances, apparatus and equipment of
+30 any and all kinds and character, and in connection therewith, to purchase, acquire, lease, sell,
+31 distribute, install and repair such electric and plumbing fixtures, appliances, apparatus and
+32 equipment, and to accept or otherwise acquire, and to sell, assign, transfer, endorse, pledge,
+33 hypothecate and otherwise dispose of notes, bonds and other evidences of indebtedness and
+34 any and all types of security therefor;
+35 (6) To make loans to persons to whom electric energy is or will be supplied by the
+36 cooperative for the purpose of, and otherwise to assist such persons in, constructing,
+37 maintaining and operating electric refrigeration plants;
+38 (7) To construct, purchase, take, receive, lease as lessee, or otherwise acquire, and to
+39 own, hold, use, equip, maintain, and operate, and to sell, assign, transfer, convey, exchange,
+40 lease as lessor, mortgage, pledge, or otherwise dispose of or encumber, electric transmission
+41 and distribution lines or systems, electric generating plants, electric refrigeration plants, lands,
+42 buildings, structures, dams, plants and equipment, and any and all kinds and classes of real or
+43 personal property whatsoever, which shall be deemed necessary, convenient or appropriate to
+44 accomplish the purpose for which the cooperative is organized. For the purposes of this
+45 section, "electric transmission and distribution lines or systems" includes, but is not limited
+46 to, cooperative-owned or cooperative subsidiary-owned copper and fiber optic cable, facilities
+47 and technology, or any combination thereof, that carries, or has the capacity to carry, light
+48 signals and data beyond or in addition to the light signals and data necessary for the
+49 transmission and distribution of electricity;
+50 (8) To purchase or otherwise acquire, and to own, hold, use and exercise and to sell,
+51 assign, transfer, convey, mortgage, pledge, hypothecate, or otherwise dispose of or encumber,
+52 franchises, rights, privileges, licenses, rights-of-way and easements;
+53 (9) To borrow money and otherwise contract indebtedness, and to issue notes, bonds,
+54 and other evidences of indebtedness therefor, and to secure the payment thereof by mortgage,
+55 pledge, deed of trust, or any other encumbrance upon any or all of its then-owned or after-
+56 acquired real or personal property, assets, franchises, revenues or income;
+
+HB 727 6
+57 (10) To construct, maintain and operate electric transmission and distribution lines
+58 along, upon, under and across all public thoroughfares, including without limitation, all roads,
+59 highways, streets, alleys, bridges and causeways, and upon, under and across all publicly
+60 owned lands, subject, however, to the requirements in respect of the use of such thoroughfares
+61 and lands that are imposed by the respective authorities having jurisdiction thereof upon
+62 corporations constructing or operating electric transmission and distribution lines or systems;
+63 (11) To exercise the power of eminent domain in the manner provided by the laws of
+64 this state for the exercise of that power by corporations constructing or operating electric
+65 transmission and distribution lines or systems. If a property owner prevails against a rural
+66 electric cooperative or a cooperative subsidiary in a suit in trespass or in inverse
+67 condemnation filed after August 28, 2018, the trespass shall be deemed permanent and the
+68 actual damages awarded shall be the fair market value, which, notwithstanding any other
+69 provision of law, shall always be greater than zero, as defined and calculated in subdivision
+70 (1) of section 523.001 and determined in accordance with section 523.039. In no case filed
+71 after August 28, 2018, may evidence of revenues or profits derived, nor the rental value of an
+72 assembled communications corridor, be admissible in determining fair market value. Such
+73 actual damages shall be fixed at the time of the initial trespass, shall not be deemed to
+74 continue, accumulate, or accrue, and upon payment of damages the defendant shall be granted
+75 a permanent easement for the trespass litigated. If a property owner prevails in such suits,
+76 punitive damages may be assessed and the property owner may be awarded additional
+77 compensation for any physical damages to the property directly resulting from the trespass, if
+78 any, and reasonable attorneys' fees, costs, and expenses consistent with subsection 4 of
+79 section 523.283;
+80 (12) To conduct its business and exercise any or all of its powers within or without
+81 this state;
+82 (13) To adopt, amend and repeal bylaws; and
+83 (14) To do and perform any and all other acts and things, and to have and exercise any
+84 and all other powers which may be necessary, convenient or appropriate to accomplish the
+85 purpose for which the cooperative is organized.
+86 2. In addition to all other powers granted in this section, rural electric cooperatives
+87 shall have the power to supply electric energy at retail after August 28, 1989, in cities, towns
+88 and villages having a population in excess of fifteen hundred inhabitants under the following
+89 conditions:
+90 (1) The cooperative was the predominant supplier of retail electric energy within the
+91 city, town or village at the time any official United States Census Bureau Decennial Census
+92 Report declares the population of such city, town or village to be in excess of fifteen hundred
+93 inhabitants;
+
+HB 727 7
+94 (2) The city, town or village has granted to the cooperative a franchise to supply
+95 electric energy within the city, town or village.
+96 3. In addition, the cooperative shall provide, concurrent with its application to the
+97 city, town or village for its initial franchise, written notice of its franchise application to all
+98 other providers of electric energy at retail operating within such city, town or village.
+99 4. The provisions of subsections 2 and 3 of this section shall in no way affect or
+100 diminish the rights and duties of any city, town or village to grant franchises to electric
+101 suppliers in the manner provided by law or of any electrical corporation authorized by law to
+102 provide electric service at retail within such city, town or village.
+103 5. Notwithstanding the provisions of subsection 2 of this section, after a public
+104 hearing upon a complaint, the public service commission may order that service be provided
+105 by another supplier if it finds that service from another supplier of electricity is in the public
+106 interest for a reason other than rate differential. Nothing in this section shall be construed as
+107 conferring upon the public service commission jurisdiction over the rates, financing,
+108 accounting or management of any electric cooperative.
+109 6. The powers conferred upon rural electric cooperatives under this section and
+110 section 394.085 shall be subject to the provisions of section 416.031.
+111 7. A cooperative shall develop a service tariff schedule applicable to customers
+112 reasonably projected to have an annual peak demand of fifty megawatts or more. The
+113 tariff schedule shall ensure that customers' rates reasonably reflect the representative
+114 share of the costs incurred to serve the customers and prevent other customer classes'
+115 rates from reflecting unjust or unreasonable costs arising from service to customers
+116 with an annual peak demand of fifty megawatts or more.
+640.640. 1. For purposes of this section, the following terms mean:
+2 (1) "Agricultural operation", the production, processing, cultivation, growing,
+3 harvesting, storage, feeding, breeding, raising, or management of crops, livestock,
+4 poultry, dairy products, aquaculture products, timber, or other agricultural
+5 commodities, including irrigation and activities incidental thereto;
+6 (2) "Beneficial uses", the same as defined in section 640.406;
+7 (3) "Department", the Missouri department of natural resources;
+8 (4) "Director", the director of the department of natural resources;
+9 (5) "Facility", a building, structure, equipment, or integrated system primarily
+10 engaged in manufacturing, processing, refining, assembling, fabricating, mining, data
+11 processing, warehousing, distribution, energy production, or other commercial or
+12 industrial activity:
+13 (a) Placed in operation after January 1, 2028; or
+
+HB 727 8
+14 (b) Modified after January 1, 2028, to include expansion, addition, or
+15 modification, resulting in the use or expected use of more than two million gallons of
+16 water per day on average during any thirty-consecutive-day period within a three-
+17 hundred-sixty-five-day period;
+18
+19 A facility shall not include any building, structure, equipment, or integrated system
+20 primarily engaged in an agricultural operation or supplying water to a public water
+21 system;
+22 (6) "Major industrial water user", any person, firm, corporation, limited
+23 liability company, partnership, governmental entity, or other legal entity operating a
+24 facility that:
+25 (a) Uses or is expected to use more than two million gallons of water per day on
+26 average during any thirty-consecutive-day period within a three-hundred-sixty-five-day
+27 period; or
+28 (b) Causes or is reasonably projected, based on generally accepted engineering
+29 practices, to cause the existing and committed demand, together with the facility's
+30 projected average-day and peak-day demand, to exceed eighty percent of the most
+31 restrictive applicable permitted treatment, production, withdrawal, transmission, or
+32 distribution capacity of the treatment facility, pressure zone, or hydraulically connected
+33 portion of the public water system that serves or will serve the facility during any thirty-
+34 consecutive-day period within a three-hundred-sixty-five-day period.
+35
+36 The water usage of facilities under common ownership or control shall not be
+37 aggregated for purposes of satisfying the usage criteria;
+38 (7) "Permitted capacity", the treatment, production, or withdrawal capacity
+39 authorized by the department and applicable to the public water system, as determined
+40 under rules promulgated by the department.
+41 2. (1) A major industrial water user shall file a registration with the
+42 department:
+43 (a) Sixty days prior to operation of a facility;
+44 (b) Within thirty days after any applicable period when the facility's water use
+45 rendered its operator a major industrial water user; or
+46 (c) At least one hundred eighty days before the expiration date of a currently
+47 effective registration.
+48 (2) A major industrial water user submitting a complete registration under this
+49 section shall not be required to file a separate registration under sections 256.400 to
+50 256.433 for the same facility.
+
+HB 727 9
+51 (3) A registration shall set forth:
+52 (a) The name and mailing address of the applicant and the telephone number
+53 and electronic mail address of a designated contact;
+54 (b) The name, type, location, and description of the water source or public water
+55 system that provides or will provide water to the major industrial water user;
+56 (c) For a direct withdrawal or diversion, the point in the water source from
+57 which water is or is proposed to be withdrawn or diverted and the method by which the
+58 withdrawal or diversion is or will be measured;
+59 (d) For water furnished by a public water system, the service location,
+60 contracted capacity, projected average demand, projected peak demand, and available
+61 meter data;
+62 (e) A legal description and acreage of any property used by the major industrial
+63 water user;
+64 (f) The quantity of water, in gallons, used or projected to be used on an average
+65 day, projected peak daily use over a twelve-month period, and the number of days and
+66 months during the preceding year in which water was used by the major industrial
+67 water user; and
+68 (g) The total amount, in gallons, used by the major industrial water user during
+69 the preceding year or, if no such history exists, the projected amount of water
+70 anticipated to be used during a twelve-month period.
+71 3. (1) The department's review of the registration shall be limited to confirming
+72 that the information included is accurate and complies with the requirements of
+73 subsection 2 of this section and any regulations adopted by the department. The
+74 department shall complete this initial review within one hundred twenty days after
+75 receiving a registration. If the department identifies information required by this
+76 section that is not included in the registration, the department shall provide written
+77 notice to the major industrial water user of the information that is missing or
+78 inaccurate, and the major industrial water user shall resubmit the registration within
+79 thirty days of receipt of notice with the information identified by the department. If the
+80 department finds the registration is complete, the department shall provide written
+81 notice to the major industrial water user.
+82 (2) The department may enter property of a major industrial water user with
+83 the owner's permission for the purpose of confirming information submitted in a
+84 registration. If permission is not granted, the department may seek a court order
+85 authorizing an inspection to determine water levels and the quantity of water received,
+86 withdrawn, diverted, or consumed.
+
+HB 727 10
+87 (3) After concluding the registration is complete, the director shall post notice of
+88 the registration and make the registration available on the department's website within
+89 fifteen days of finding the registration is complete. The public shall have thirty days to
+90 comment on the registration, starting on the date the notice is available on the
+91 department's website. Public comments shall be limited to disputing the completeness
+92 of the registration or demonstrating that the registration contains materially inaccurate
+93 data and shall state the factual basis for the comment. The department shall provide the
+94 registrant copies of public comments and a reasonable opportunity to respond to the
+95 public comments and supplement or correct the registration. Within ninety days of the
+96 close of public comments, the department shall issue a final determination or, if no final
+97 determination is issued, the registration shall be deemed complete.
+98 (4) A major water user, as defined in section 256.400, may submit a written
+99 request that the department review the accuracy of the registration within thirty days
+100 after the department issues its final determination or the registration is deemed
+101 complete. The request shall identify the specific information alleged to be inaccurate,
+102 state the facts supporting the allegation, and certify that the request is submitted in good
+103 faith. The department may dismiss a request that is duplicative, facially unsupported,
+104 or submitted for purposes of harassment. Before issuing findings, the department shall
+105 provide the registrant notice of the request and a reasonable opportunity to respond.
+106 The department shall provide written findings to the registrant and requesting major
+107 water user within one hundred twenty days, subject to applicable protections for
+108 confidential information.
+109 (5) A major industrial water user registration shall expire five years after the
+110 date on which the registration is complete.
+111 (6) Except as expressly provided in this section, the department shall not
+112 condition, curtail, or prohibit water use or utility service based solely upon information
+113 submitted in a registration or comments received during the public comment period.
+114 4. If the department determines that a major industrial water user has failed to
+115 file a registration under subsection 2 of this section, the department may request that
+116 the attorney general bring an action in the name of the state of Missouri for injunctive
+117 relief requiring the major industrial water user to submit a registration. A person may
+118 continue to receive, use, withdraw, or divert water while such action is pending, unless a
+119 court orders otherwise, after notice and an opportunity to be heard. Any injunction
+120 based solely on failure to register shall be dissolved when the department determines
+121 that a complete current registration has been filed.
+
+HB 727 11
+122 5. (1) The department may require correction of a material omission or material
+123 inaccuracy of registration information after providing written notice and a reasonable
+124 opportunity to correct the registration.
+125 (2) A registrant shall notify the department in writing of any substantial or
+126 material change in information set forth in the approved registration no less than thirty
+127 days before the proposed change takes effect. The notice shall describe the nature of the
+128 change and include any updated information required by subsection 2 of this section.
+129 (3) A registrant shall annually report water-use volumes and withdrawal rates to
+130 the department in the manner and according to the timelines established by the
+131 department. The department shall publish nonconfidential portions of each report on
+132 the department's website. Information protected from disclosure under applicable state
+133 or federal law shall not be published.
+134 6. The department shall compile the information contained in registrations and
+135 shall periodically analyze such information to assess water use and water needs in this
+136 state.
+137 7. When a state of emergency is declared by the governor in any part of the state
+138 based on drought conditions, the department may reevaluate any existing major
+139 industrial water user registration to ensure information included in the registration
+140 remains accurate.
+141 8. Nothing in this section shall be construed to create, eliminate, impair,
+142 adjudicate, reallocate, or otherwise modify any riparian, groundwater, surface-water, or
+143 other water right recognized under Missouri law. Registration under this section is
+144 informational and shall not constitute approval or denial of a withdrawal, diversion,
+145 water use, or request for utility service. Any reporting, review, or public notice
+146 requirement under this section shall be administered only for purposes of transparency,
+147 planning, and protection of existing beneficial uses and shall not constitute a
+148 determination of ownership or priority of water rights.
+149 9. (1) The department shall establish by rule and collect initial registration and
+150 renewal fees from major industrial water users. The fee schedule may distinguish
+151 between initial registrations and renewals and may establish reasonable tiers based on
+152 registered or projected water use and the department's anticipated administrative cost.
+153 The total fees collected shall not exceed the reasonable and necessary costs of
+154 administering the major industrial water user program under this section.
+155 (2) There is hereby created in the state treasury the "Major Industrial Water
+156 User Registration Fund". All registration and renewal fees collected under this section
+157 shall be deposited into the fund. Subject to appropriation, moneys in the fund shall be
+158 used solely for the reasonable and necessary costs of administering and enforcing the
+
+HB 727 12
+159 major industrial water user program under this section. No program cost shall be paid
+160 from the fund unless authorized by appropriation.
+161 (3) The state treasurer shall be custodian of the fund. In accordance with
+162 sections 30.170 and 30.180, the state treasurer may approve disbursements from the
+163 fund. The fund shall be a dedicated fund, and notwithstanding section 33.080 to the
+164 contrary, moneys remaining in the fund at the end of the biennium shall not revert to
+165 the credit of the general revenue fund. Interest earned on moneys in the fund shall be
+166 credited to the fund.
+167 (4) At least annually, the department shall review program revenues,
+168 expenditures, and anticipated costs and shall adjust the fee schedule prospectively as
+169 necessary to avoid a material surplus or deficit. Any collections exceeding the
+170 department's reasonable and necessary program costs shall remain in the fund and
+171 shall be used to reduce future fees or offset future program costs. The department shall
+172 publish the fee schedule and an annual accounting of amounts collected, amounts
+173 expended, the fund balance, and the basis for any fee adjustment. A fee paid for a filed
+174 registration or renewal shall not be refundable except in the case of an erroneous or
+175 duplicate payment.
+176 10. The director may promulgate all necessary rules and regulations for the
+177 administration of this section. Any rule or portion of a rule, as that term is defined in
+178 section 536.010, that is created under the authority delegated in this section shall
+179 become effective only if it complies with and is subject to all of the provisions of chapter
+180 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+181 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+182 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+183 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+184 adopted after August 28, 2027, shall be invalid and void.
+�

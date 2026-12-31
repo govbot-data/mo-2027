@@ -1,0 +1,83 @@
+Title: 
+Official Title: 
+Source: versions - 1259S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 128
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HENDERSON.
+1259S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 195.030, RSMo, and to enact in lieu thereof one new section relating to controlled
+substances registration.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 195.030, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 195.030,
+3 to read as follows:
+1 195.030. 1. The department of health and senior
+2 services upon public notice and hearing pursuant to this
+3 section and chapter 536 may promulgate rules and charge
+4 reasonable fees relating to the registration and control of
+5 the manufacture, distribution and dispensing of controlled
+6 substances within this state. No rule or portion of a rule
+7 promulgated pursuant to the authority of this chapter shall
+8 become effective unless it has been promulgated pursuant to
+9 the provisions of section 536.024.
+10 2. No person shall manufacture, compound, mix,
+11 cultivate, grow, or by any other process produce or prepare,
+12 distribute, dispense or prescribe any controlled substance
+13 and no person as a wholesaler shall supply the same, without
+14 having first obtained a registration issued by the
+15 department of health and senior services in accordance with
+16 rules and regulations promulgated by it. No registration
+17 shall be granted for a term exceeding three years.
+
+SB 128 2
+18 3. Persons registered by the department of health and
+19 senior services pursuant to this chapter to manufacture,
+20 distribute, or dispense or conduct research with controlled
+21 substances are authorized to possess, manufacture,
+22 distribute or dispense such substances, including any such
+23 activity in the conduct of research, to the extent
+24 authorized by their registration and in conformity with
+25 other provisions of this chapter and chapter 579.
+26 4. The following persons shall not be required to
+27 register and may lawfully possess controlled substances
+28 pursuant to this chapter and chapter 579:
+29 (1) An agent or employee, excluding physicians,
+30 dentists, optometrists, podiatrists or veterinarians, of any
+31 registered manufacturer, distributor, or dispenser of any
+32 controlled substance if such agent is acting in the usual
+33 course of his or her business or employment;
+34 (2) A common or contract carrier or warehouseman, or
+35 an employee thereof, whose possession of any controlled
+36 substance is in the usual course of business or employment;
+37 (3) An ultimate user or a person in possession of any
+38 controlled substance pursuant to a lawful order of a
+39 practitioner or in lawful possession of a Schedule V
+40 substance.
+41 5. The department of health and senior services may,
+42 by regulation, waive the requirement for registration of
+43 certain manufacturers, distributors, or dispensers if it
+44 finds it consistent with the public health and safety.
+45 6. A separate registration shall be required at each
+46 principal place of business or professional practice where
+47 the applicant manufactures, distributes, or dispenses
+48 controlled substances; provided, that a registration to an
+49 individual practitioner for dispensing controlled substances
+
+SB 128 3
+50 shall be issued at a principal place of business or
+51 professional practice location in this state without regard
+52 to whether controlled substances or other patient care
+53 activities occur at that location.
+54 7. The department of health and senior services is
+55 authorized to inspect the establishment of a registrant or
+56 applicant in accordance with the provisions of this chapter.
+✓

@@ -1,0 +1,146 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 429
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GRAGG.
+1431H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 193.085 and 193.215, RSMo, and to enact in lieu thereof two new sections
+relating to sex designations on birth certificates.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 193.085 and 193.215, RSMo, are repealed and two new sections
+2 enacted in lieu thereof, to be known as sections 193.085 and 193.215, to read as follows:
+193.085. 1. A certificate of birth for each live birth which occurs in this state shall be
+2 filed with the local registrar, or as otherwise directed by the state registrar, within five days
+3 after such birth and shall be registered if such certificate has been completed and filed
+4 pursuant to the provisions of this section.
+5 2. When a birth occurs in an institution or en route to an institution, the person in
+6 charge of the institution or such person's designated representative shall obtain the personal
+7 data, prepare the certificate, certify that the child was born alive at the place and time and on
+8 the date stated either by signature or an electronic process approved by the department, and
+9 file the certificate pursuant to this section or as otherwise directed by the state registrar within
+10 the required five days. The physician or other person in attendance shall provide the medical
+11 information required by the certificate and certify to the facts of birth within five days after
+12 the birth. If the physician or other person in attendance does not certify to the facts of birth
+13 within the five-day period, the person in charge of the institution shall complete the
+14 certificate.
+15 3. When a birth occurs outside an institution, the certificate shall be prepared and
+16 filed by one of the following in the indicated order of priority:
+17 (1) The physician in attendance at or immediately after the birth;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 429 2
+18 (2) Any other person in attendance at or immediately after the birth;
+19 (3) The father, the mother, or, in the absence of the father and the inability of the
+20 mother, the person in charge of the premises where the birth occurred.
+21 4. When a birth occurs on a moving conveyance within the United States and the
+22 child is first removed from the conveyance in this state, the birth shall be registered in this
+23 state and such place shall be considered the place of birth. When a birth occurs on a moving
+24 conveyance while in international waters or air space or in a foreign country or its air space
+25 and the child is first removed from the conveyance in this state, the birth shall be registered in
+26 this state but the certificate shall show the actual place of birth insofar as can be determined.
+27 5. If the mother was married at the time of either conception or birth, or between
+28 conception and birth, the name of the husband shall be entered on the certificate as the father
+29 of the child, unless:
+30 (1) Paternity has been determined otherwise by a court of competent jurisdiction; or
+31 (2) The mother executes an affidavit attesting that the husband is not the father and
+32 the putative father is the father, and the putative father executes an affidavit attesting that he is
+33 the father, and the husband executes an affidavit attesting that he is not the father. If such
+34 affidavits are executed, the putative father shall be shown as the father on the birth certificate
+35 and the signed acknowledgment of paternity shall be considered a legal finding of paternity.
+36 The affidavits shall be as provided for in section 193.215.
+37 6. In any case in which paternity of a child is determined by a court of competent
+38 jurisdiction, the name of the father and surname of the child shall be entered on the certificate
+39 of birth pursuant to the finding and order of the court.
+40 7. Notwithstanding any other law to the contrary, if a child is born to unmarried
+41 parents, the name of the father and other required information shall be entered on the
+42 certificate of birth only if an acknowledgment of paternity pursuant to section 193.215 is
+43 completed, or if paternity is determined by a court of competent jurisdiction or by an
+44 administrative order of the family support division.
+45 8. If the father is not named on the certificate of birth, no other information about the
+46 father shall be entered on the certificate.
+47 9. The birth certificate of a child born to a married woman as a result of artificial
+48 insemination, with consent of her husband, shall be completed pursuant to the provisions of
+49 subsection 5 of this section.
+50 10. Either of the parents of the child, or other informant, shall attest to the accuracy of
+51 the personal data entered on the certificate in time to permit the filing of the certificate within
+52 the required five days.
+53 11. A certificate of birth filed under this section shall state the sex of the child as
+54 determined at the time of birth by the physician or other person in attendance at or
+
+HB 429 3
+55 immediately after the birth. The sex designation shall be corrected only as provided in
+56 subsection 9 of section 193.215.
+193.215. 1. A certificate or report registered pursuant to sections 193.005 to 193.325
+2 may be amended only pursuant to the provisions of sections 193.005 to 193.325, and
+3 regulations adopted by the department.
+4 2. A certificate or report that is amended pursuant to this section shall be marked
+5 "Amended" except as otherwise provided in this section. The date of amendment and a
+6 summary description of the evidence submitted in support of the amendment shall be
+7 endorsed on or made part of the record.
+8 3. Upon receipt of a certified copy of an order of a court of competent jurisdiction
+9 changing the name of a person born in this state and upon request of such person or such
+10 person's parents, guardian, or legal representative, the state registrar shall amend the
+11 certificate of birth to show the new name. The court order shall include such facts as are
+12 necessary to locate and identify the certificate of birth of the person whose name is being
+13 changed.
+14 4. When an applicant does not submit the minimum documentation required in the
+15 regulations for amending a vital record or when the state registrar has reasonable cause to
+16 question the validity or adequacy of the applicant's sworn statements or the documentary
+17 evidence, and if the deficiencies are not corrected, the state registrar shall not amend the vital
+18 record and shall advise the applicant of the reason for this action and the applicant's right of
+19 appeal to a court of competent jurisdiction.
+20 5. When a certificate or report is amended pursuant to this section, the state registrar
+21 shall report the amendment to any other custodians of the vital record and their record shall be
+22 amended accordingly.
+23 6. Upon written request of both parents and receipt of a sworn acknowledgment of
+24 paternity notarized and signed by both parents of a child born out of wedlock, the state
+25 registrar shall amend the certificate of birth to show such paternity. The acknowledgment
+26 affidavit form shall be developed by the state registrar and shall include the minimum
+27 requirements prescribed by the secretary of the Department of Health and Human Services
+28 pursuant to 42 U.S.C. Section 652(a)(7). The acknowledgment form shall include provisions
+29 to allow the parents to change the surname of the child and such surname shall be changed on
+30 the birth record if the parents elect to change the child's surname. The signature of the parents
+31 shall be notarized or the signature shall be witnessed by at least two disinterested adults
+32 whose signatures and addresses shall be plainly written thereon. The form shall be
+33 accompanied by oral notice, which may be provided through the use of video or audio
+34 equipment, and written notice to the mother and putative father of:
+
+HB 429 4
+35 (1) The alternatives to, the legal consequences of, and the rights and responsibilities
+36 that arise from signing the acknowledgment;
+37 (2) The benefits of having the child's paternity established; and
+38 (3) The availability of paternity establishment and child support enforcement
+39 services. A rescission of acknowledgment form shall be filed with the bureau of vital records
+40 pursuant to section 210.823 to vacate the legal finding of paternity. The bureau shall file all
+41 rescissions and forward a copy of each to the family support division. The birth record shall
+42 only be changed pursuant to this subsection upon an order of the court or the family support
+43 division.
+44 7. The department shall offer voluntary paternity establishment services.
+45 8. Upon receipt of a certified copy of an order of a court of competent jurisdiction
+46 changing the name of a person born in this state and upon request of such person or such
+47 person's parents, guardian or legal representative, the state registrar shall amend the certificate
+48 of birth to show the new name.
+49 9. [Upon receipt of a certified copy of an order of a court of competent jurisdiction
+50 indicating the sex of an individual born in this state has been changed by surgical procedure
+51 and that such individual's name has been changed, the certificate of birth of such individual
+52 shall be amended] The sex designation on a certificate of birth issued under this chapter
+53 shall reflect the sex of the person at birth. The state registrar shall not amend the sex
+54 designation to reflect a change in gender identity, a change of name, medical treatment,
+55 or a surgical procedure occurring after birth. The state registrar may correct the sex
+56 designation upon receipt of documentary medical evidence sufficient to establish that
+57 the designation was incorrect when the birth was registered or upon receipt of a
+58 certified copy of an order of a court of competent jurisdiction finding that the
+59 designation was incorrect when the birth was registered. A correction under this
+60 subsection shall reflect the sex of the person at birth and shall be made in accordance
+61 with the record-keeping requirements of this section.
+�

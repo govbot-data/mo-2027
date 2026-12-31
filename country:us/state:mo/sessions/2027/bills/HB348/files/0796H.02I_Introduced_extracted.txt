@@ -1,0 +1,61 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 348
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HRUZA.
+0796H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 197, RSMo, by adding thereto one new section relating to hospitals with
+emergency departments.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 197, RSMo, is amended by adding thereto one new section, to be
+2 known as section 197.062, to read as follows:
+197.062. 1. As used in this section, the following terms mean:
+2 (1) "Calendar quarter", the period of three consecutive calendar months ending
+3 on March thirty-first, June thirtieth, September thirtieth, or December thirty-first;
+4 (2) "Department", the department of health and senior services;
+5 (3) "Hospital", the same meaning given to the term in section 197.020;
+6 (4) "On site", physically located on a main hospital campus, which includes all
+7 buildings, structures, and public areas, such as parking lots, sidewalks, and driveways,
+8 within two hundred fifty yards of the main hospital.
+9 2. If a hospital with an emergency department does not have at least one
+10 physician on site and on duty who is responsible for the emergency department at all
+11 times the emergency department is open during any calendar quarter in the period
+12 beginning October 1, 2027, and ending September 30, 2029, the hospital shall submit to
+13 the department a report within fifteen days of the close of the applicable calendar
+14 quarter that contains the following information for that calendar quarter:
+15 (1) The total number of patients evaluated in the emergency department;
+16 (2) The total number of hours the emergency department did not have at least
+17 one physician on site and on duty who was responsible for the emergency department;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 348 2
+18 (3) The highest credentials of the health care professionals staffing the
+19 emergency department during the period in which a physician was not on site and on
+20 duty;
+21 (4) The total number of hours in which the emergency department did not have
+22 at least one physician on site and on duty who was responsible for the emergency
+23 department but did have a physician on call and available to the emergency department
+24 within approximately thirty minutes;
+25 (5) Any challenges the hospital faces in utilizing physicians to meet emergency
+26 department staffing needs; and
+27 (6) Any challenges the hospital faces regarding workforce development,
+28 recruitment, and retention.
+29 3. The department shall submit to the general assembly a report for the period
+30 beginning October 1, 2027, and ending September 30, 2028, and a report for the period
+31 beginning October 1, 2028, and ending September 30, 2029, within thirty days of the
+32 close of each such period that aggregates data and summarizes information from the
+33 hospital reports collected under this section for that period. The reports shall note any
+34 differences between the staffing practices and needs of hospitals in rural and nonrural
+35 settings as the department deems appropriate and may include legislative or other
+36 recommendations for addressing the workforce needs of hospitals.
+�

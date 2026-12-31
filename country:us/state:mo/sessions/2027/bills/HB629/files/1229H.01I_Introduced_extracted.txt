@@ -1,0 +1,72 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 629
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE JONES.
+1229H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 574, RSMo, by adding thereto one new section relating to the offense of
+unlawful use of a signal-jamming device, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 574, RSMo, is amended by adding thereto one new section, to be
+2 known as section 574.300, to read as follows:
+574.300. 1. A person commits the offense of unlawful use of a signal-jamming
+2 device if such person:
+3 (1) Possesses, manufactures, sells, offers for sale, distributes, or imports a signal
+4 jammer in this state; or
+5 (2) Knowingly possesses, deploys, or utilizes a signal-jamming device or any
+6 other electronic countermeasure equipment during the commission of, or an attempt to
+7 commit, any criminal act under Missouri law.
+8 2. (1) The offense of unlawful use of a signal-jamming device is a felony
+9 punishable by imprisonment for a term of not less than one year and not more than five
+10 years or by a fine of not more than ten thousand dollars or by both such imprisonment
+11 and fine.
+12 (2) If a violation under this section involves the possession, use, or operation of a
+13 signal jammer with the intent to prevent, disrupt, delay, degrade, or otherwise interfere
+14 with the transmission of a communication signal by, from, with, or to a public safety
+15 agency or its employees, a public safety answering point or its employees, or any
+16 component of critical infrastructure, the offense of unlawful use of a signal-jamming
+17 device is a felony punishable by imprisonment for a term of not less than one year and
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 629 2
+18 not more than ten years or a by fine of not more than twenty-five thousand dollars or by
+19 both such imprisonment and fine.
+20 3. A violation under this section shall not merge with any other offense, and the
+21 punishments prescribed under this section shall not be suspended, stayed, deferred, or
+22 withheld by the sentencing court.
+23 4. Any property that is used or intended for use in any manner to facilitate a
+24 violation of this section shall be declared to be contraband. No person shall have a
+25 property right to such property, and such property shall be subject to forfeiture in
+26 accordance with applicable law.
+27 5. The provisions of this section shall not apply to the possession, use, operation,
+28 manufacture, sale, offer for sale, distribution, or importation of a signal jammer in this
+29 state that is authorized under federal law or state law or that has been approved by the
+30 Federal Communications Commission or other federal agency authorized to regulate
+31 signal jammers.
+32 6. As used in this section, the following terms mean:
+33 (1) "Communications system", any wireless communications system, cellular
+34 communications system, radar system, global positioning system (GPS), radio,
+35 telephone, cable line, or station;
+36 (2) "Component of critical infrastructure", any component of a facility or
+37 facility covered under section 569.086. In addition, components of critical
+38 infrastructure shall include federal and state military installations and equipment;
+39 (3) "Public safety agency", any federal, state, or local public agency that
+40 provides firefighting, police, medical, dispatch, or other emergency services, including
+41 emergency management services;
+42 (4) "Public safety answering point", a location at which 911 calls are answered;
+43 (5) "Signal jammer", any device, instrument, or apparatus that, through the
+44 emission of radiofrequency energy or other electromagnetic signals, is designed or
+45 capable of intentionally preventing, disrupting, delaying, degrading, blocking, or
+46 otherwise interfering with the transmission, reception, or operation of any authorized
+47 communications system or any public safety radio network.
+�

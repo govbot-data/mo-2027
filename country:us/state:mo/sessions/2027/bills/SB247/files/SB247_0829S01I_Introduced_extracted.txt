@@ -1,0 +1,739 @@
+Title: 
+Official Title: 
+Source: versions - 0829S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 247
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR DEERING.
+0829S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 137.016, 153.030, 153.034, and 523.010, RSMo, and to enact in lieu thereof six
+new sections relating to solar energy projects.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 137.016, 153.030, 153.034, and
+2 523.010, RSMo, are repealed and six new sections enacted in
+3 lieu thereof, to be known as sections 137.016, 137.124, 153.030,
+4 153.034, 393.1120, and 523.010, to read as follows:
+1 137.016. 1. As used in Section 4(b) of Article X of
+2 the Missouri Constitution, the following terms mean:
+3 (1) "Residential property", all real property improved
+4 by a structure which is used or intended to be used for
+5 residential living by human occupants, vacant land in
+6 connection with an airport, land used as a golf course,
+7 manufactured home parks, bed and breakfast inns in which the
+8 owner resides and uses as a primary residence with six or
+9 fewer rooms for rent, and time-share units as defined in
+10 section 407.600, except to the extent such units are
+11 actually rented and subject to sales tax under subdivision
+12 (6) of subsection 1 of section 144.020, but residential
+13 property shall not include other similar facilities used
+14 primarily for transient housing. For the purposes of this
+15 section, "transient housing" means all rooms available for
+16 rent or lease for which the receipts from the rent or lease
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 247 2
+17 of such rooms are subject to state sales tax pursuant to
+18 subdivision (6) of subsection 1 of section 144.020;
+19 (2) "Agricultural and horticultural property", all
+20 real property used for agricultural purposes and devoted
+21 primarily to the raising and harvesting of crops; to the
+22 feeding, breeding and management of livestock which shall
+23 include breeding, showing, and boarding of horses; to
+24 dairying, or to any other combination thereof; and buildings
+25 and structures customarily associated with farming,
+26 agricultural, and horticultural uses. Agricultural and
+27 horticultural property shall also include land devoted to
+28 and qualifying for payments or other compensation under a
+29 soil conservation or agricultural assistance program under
+30 an agreement with an agency of the federal government.
+31 Agricultural and horticultural property shall further
+32 include any reliever airport. Real property classified as
+33 forest croplands shall not be agricultural or horticultural
+34 property so long as it is classified as forest croplands and
+35 shall be taxed in accordance with the laws enacted to
+36 implement Section 7 of Article X of the Missouri
+37 Constitution. Agricultural and horticultural property shall
+38 also include any sawmill or planing mill defined in the U.S.
+39 Department of Labor's Standard Industrial Classification
+40 (SIC) Manual under Industry Group 242 with the SIC number
+41 2421. Agricultural and horticultural property shall also
+42 include urban and community gardens. For the purposes of
+43 this section, "urban and community gardens" shall include
+44 real property cultivated by residents of a neighborhood or
+45 community for the purposes of providing agricultural
+46 products, as defined in section 262.900, for the use of
+47 residents of the neighborhood or community, and shall not
+48 include a garden intended for individual or personal use;
+
+SB 247 3
+49 (3) "Utility, industrial, commercial, railroad and
+50 other real property", all real property used directly or
+51 indirectly for any commercial, mining, industrial,
+52 manufacturing, trade, professional, business, or similar
+53 purpose, including all property centrally assessed by the
+54 state tax commission but shall not include floating docks,
+55 portions of which are separately owned and the remainder of
+56 which is designated for common ownership and in which no one
+57 person or business entity owns more than five individual
+58 units. All other real property not included in the property
+59 listed in subclasses (1) and (2) of Section 4(b) of Article
+60 X of the Missouri Constitution, as such property is defined
+61 in this section, shall be deemed to be included in the term
+62 "utility, industrial, commercial, railroad and other real
+63 property".
+64 2. Pursuant to Article X of the state Constitution,
+65 any taxing district may adjust its operating levy to recoup
+66 any loss of property tax revenue, except revenues from the
+67 surtax imposed pursuant to Article X, Subsection 2 of
+68 Section 6 of the Constitution, as the result of changing the
+69 classification of structures intended to be used for
+70 residential living by human occupants which contain five or
+71 more dwelling units if such adjustment of the levy does not
+72 exceed the highest tax rate in effect subsequent to the 1980
+73 tax year. For purposes of this section, loss in revenue
+74 shall include the difference between the revenue that would
+75 have been collected on such property under its
+76 classification prior to enactment of this section and the
+77 amount to be collected under its classification under this
+78 section. The county assessor of each county or city not
+79 within a county shall provide information to each taxing
+80 district within its boundaries regarding the difference in
+
+SB 247 4
+81 assessed valuation of such property as the result of such
+82 change in classification.
+83 3. All reclassification of property as the result of
+84 changing the classification of structures intended to be
+85 used for residential living by human occupants which contain
+86 five or more dwelling units shall apply to assessments made
+87 after December 31, 1994.
+88 4. Where real property is used or held for use for
+89 more than one purpose and such uses result in different
+90 classifications, the county assessor shall allocate to each
+91 classification the percentage of the true value in money of
+92 the property devoted to each use; except that, where
+93 agricultural and horticultural property, as defined in this
+94 section, also contains a dwelling unit or units, the farm
+95 dwelling, appurtenant residential-related structures and up
+96 to five acres immediately surrounding such farm dwelling
+97 shall be residential property, as defined in this section,
+98 provided that the portion of property used or held for use
+99 as an urban and community garden shall not be residential
+100 property. This subsection shall not apply to any reliever
+101 airport. The provisions of this subsection shall be
+102 construed to apply to any portion of real property in
+103 subclass (2) used for the purpose of energy production
+104 activities for resale to be proportionally calculated,
+105 assessed, and reclassified as subclass (3) real property,
+106 except that the provisions shall not apply to agreements
+107 authorized under chapter 100 or to solar photovoltaic energy
+108 systems, as described in subdivision (46) of subsection 2 of
+109 section 144.030, that were constructed and producing solar
+110 energy prior to August 9, 2022.
+111 5. All real property which is vacant, unused, or held
+112 for future use; which is used for a private club, a not-for-
+
+SB 247 5
+113 profit or other nonexempt lodge, club, business, trade,
+114 service organization, or similar entity; or for which a
+115 determination as to its classification cannot be made under
+116 the definitions set out in subsection 1 of this section,
+117 shall be classified according to its immediate most suitable
+118 economic use, which use shall be determined after
+119 consideration of:
+120 (1) Immediate prior use, if any, of such property;
+121 (2) Location of such property;
+122 (3) Zoning classification of such property; except
+123 that, such zoning classification shall not be considered
+124 conclusive if, upon consideration of all factors, it is
+125 determined that such zoning classification does not reflect
+126 the immediate most suitable economic use of the property;
+127 (4) Other legal restrictions on the use of such
+128 property;
+129 (5) Availability of water, electricity, gas, sewers,
+130 street lighting, and other public services for such property;
+131 (6) Size of such property;
+132 (7) Access of such property to public thoroughfares;
+133 and
+134 (8) Any other factors relevant to a determination of
+135 the immediate most suitable economic use of such property.
+136 6. All lands classified as forest croplands shall not,
+137 for taxation purposes, be classified as subclass (1),
+138 subclass (2), or subclass (3) real property, as such classes
+139 are prescribed in Section 4(b) of Article X of the Missouri
+140 Constitution and defined in this section, but shall be taxed
+141 in accordance with the laws enacted to implement Section 7
+142 of Article X of the Missouri Constitution.
+1 137.124. 1. Beginning August 28, 2027, for purposes
+2 of assessing all real property, excluding land, or tangible
+
+SB 247 6
+3 personal property associated with a project that uses solar
+4 energy directly to generate electricity and that was built
+5 or was contracted to sell power, the tax liability actually
+6 owed shall be equal to four thousand dollars per megawatt of
+7 nameplate capacity.
+8 2. Nothing in this section shall be construed to
+9 prohibit a project from engaging in enhanced enterprise zone
+10 agreements under sections 135.950 to 135.973 or similar tax
+11 abatement agreements with state or local officials or to
+12 affect any existing enhanced enterprise zone agreements.
+13 Nothing in this section shall be construed to apply to
+14 agreements authorized under chapter 100.
+15 3. Beginning August 28, 2027, for the purposes of
+16 assessing land that is associated with a project that uses
+17 solar energy directly to generate electricity in excess of
+18 five megawatts, such real property used for the facility may
+19 be classified as subclass (3) real property and assessed as
+20 commercial property under this chapter. Such
+21 reclassification shall not include any land for setbacks or
+22 undeveloped land not part of such facility.
+1 153.030. 1. All bridges over streams dividing this
+2 state from any other state owned, used, leased or otherwise
+3 controlled by any person, corporation, railroad company or
+4 joint stock company, and all bridges across or over
+5 navigable streams within this state, where the charge is
+6 made for crossing the same, which are now constructed, which
+7 are in the course of construction, or which shall hereafter
+8 be constructed, and all property, real and tangible
+9 personal, owned, used, leased or otherwise controlled by
+10 telegraph, telephone, electric power and light companies,
+11 electric transmission lines, pipeline companies and express
+12 companies shall be subject to taxation for state, county,
+
+SB 247 7
+13 municipal and other local purposes to the same extent as the
+14 property of private persons.
+15 2. [And] Taxes levied [thereon] under subsection 1 of
+16 this section shall be levied and collected in the manner as
+17 is now or may hereafter be provided by law for the taxation
+18 of railroad property in this state, and county commissions,
+19 county boards of equalization and the state tax commission
+20 are hereby required to perform the same duties and are given
+21 the same powers, including punitive powers, in assessing,
+22 equalizing and adjusting the taxes on the property set forth
+23 in this section as the county commissions and boards of
+24 equalization and state tax commission have or may hereafter
+25 be empowered with, in assessing, equalizing, and adjusting
+26 the taxes on railroad property; and an authorized officer of
+27 any such bridge, telegraph, telephone, electric power and
+28 light companies, electric transmission lines, pipeline
+29 companies, or express company or the owner of any such toll
+30 bridge, is hereby required to render reports of the property
+31 of such bridge, telegraph, telephone, electric power and
+32 light companies, electric transmission lines, pipeline
+33 companies, or express companies in like manner as the
+34 authorized officer of the railroad company is now or may
+35 hereafter be required to render for the taxation of railroad
+36 property.
+37 3. On or before the fifteenth day of April in the year
+38 1946 and each year thereafter an authorized officer of each
+39 such company shall furnish the state tax commission and
+40 county clerks a report, duly subscribed and sworn to by such
+41 authorized officer, which is like in nature and purpose to
+42 the reports required of railroads under chapter 151 showing
+43 the full amount of all real and tangible personal property
+44 owned, used, leased or otherwise controlled by each such
+
+SB 247 8
+45 company on January first of the year in which the report is
+46 due.
+47 4. If any telephone company assessed pursuant to
+48 chapter 153 has a microwave relay station or stations in a
+49 county in which it has no wire mileage but has wire mileage
+50 in another county, then, for purposes of apportioning the
+51 assessed value of the distributable property of such
+52 companies, the straight line distance between such microwave
+53 relay stations shall constitute miles of wire. In the event
+54 that any public utility company assessed pursuant to this
+55 chapter has no distributable property which physically
+56 traverses the counties in which it operates, then the
+57 assessed value of the distributable property of such company
+58 shall be apportioned to the physical location of the
+59 distributable property.
+60 5. (1) Notwithstanding any provision of law to the
+61 contrary, beginning January 1, 2019, a telephone company
+62 shall make a one-time election within the tax year to be
+63 assessed:
+64 (a) Using the methodology for property tax purposes as
+65 provided under this section; or
+66 (b) Using the methodology for property tax purposes as
+67 provided under this section for property consisting of land
+68 and buildings and be assessed for all other property
+69 exclusively using the methodology utilized under section
+70 137.122.
+71 If a telephone company begins operations, including a merger
+72 of multiple telephone companies, after August 28, 2018, it
+73 shall make its one-time election to be assessed using the
+74 methodology for property tax purposes as described under
+75 paragraph (b) of subdivision (1) of this subsection within
+
+SB 247 9
+76 the year in which the telephone company begins its
+77 operations. A telephone company that fails to make a timely
+78 election shall be deemed to have elected to be assessed
+79 using the methodology for property tax purposes as provided
+80 under subsections 1 to 4 of this section.
+81 (2) The provisions of this subsection shall not be
+82 construed to change the original assessment jurisdiction of
+83 the state tax commission.
+84 (3) Nothing in subdivision (1) of this subsection
+85 shall be construed as applying to any other utility.
+86 (4) (a) The provisions of this subdivision shall
+87 ensure that school districts may avoid any fiscal impact as
+88 a result of a telephone company being assessed under the
+89 provisions of paragraph (b) of subdivision (1) of this
+90 subsection. If a school district's current operating levy
+91 is below the greater of its most recent voter-approved tax
+92 rate or the most recent voter-approved tax rate as adjusted
+93 under subdivision (2) of subsection 5 of section 137.073, it
+94 shall comply with section 137.073.
+95 (b) Beginning January 1, 2019, any school district
+96 currently operating at a tax rate equal to the greater of
+97 the most recent voter-approved tax rate or the most recent
+98 voter-approved tax rate as adjusted under subdivision (2) of
+99 subsection 5 of section 137.073 that receives less tax
+100 revenue from a specific telephone company under this
+101 subsection, on or before January thirty-first of the year
+102 following the tax year in which the school district received
+103 less revenue from a specific telephone company, may by
+104 resolution of the school board impose a fee, as determined
+105 under this subsection, in order to obtain such revenue. The
+106 resolution shall include all facts that support the
+107 imposition of the fee. If the school district receives
+
+SB 247 10
+108 voter approval to raise its tax rate, the district shall no
+109 longer impose the fee authorized in this paragraph.
+110 (c) Any fee imposed under paragraph (b) of this
+111 subdivision shall be determined by taking the difference
+112 between the tax revenue the telephone company paid in the
+113 tax year in question and the tax revenue the telephone
+114 company would have paid in such year had it not made an
+115 election under subdivision (1) of this subsection, which
+116 shall be calculated by taking the telephone company
+117 valuations in the tax year in question, as determined by the
+118 state tax commission under paragraph (d) of this
+119 subdivision, and applying such valuations to the
+120 apportionment process in subsection 2 of section 151.150.
+121 The school district shall issue a billing, as provided in
+122 this subdivision, to any such telephone company. A
+123 telephone company shall have forty-five days after receipt
+124 of a billing to remit its payment of its portion of the fees
+125 to the school district. Notwithstanding any other provision
+126 of law, the issuance or receipt of such fee shall not be
+127 used:
+128 a. In determining the amount of state aid that a
+129 school district receives under section 163.031;
+130 b. In determining the amount that may be collected
+131 under a property tax levy by such district; or
+132 c. For any other purpose.
+133 For the purposes of accounting, a telephone company that
+134 issues a payment to a school district under this subsection
+135 shall treat such payment as a tax.
+136 (d) When establishing the valuation of a telephone
+137 company assessed under paragraph (b) of subdivision (1) of
+138 this subsection, the state tax commission shall also
+
+SB 247 11
+139 determine the difference between the assessed value of a
+140 telephone company if:
+141 a. Assessed under paragraph (b) of subdivision (1) of
+142 this subsection; and
+143 b. Assessed exclusively under subsections 1 to 4 of
+144 this section.
+145 The state tax commission shall then apportion such amount to
+146 each county and provide such information to any school
+147 district making a request for such information.
+148 (e) This subsection shall expire when no school
+149 district is eligible for a fee.
+150 6. (1) If any public utility company assessed
+151 pursuant to this chapter has ownership of any real or
+152 personal property associated with a project which uses solar
+153 or wind energy directly to generate electricity, such solar
+154 or wind energy project property shall be valued and taxed by
+155 any local authorities having jurisdiction under the
+156 provisions of chapter 137 and other relevant provisions of
+157 the law.
+158 (2) Notwithstanding any provision of law to the
+159 contrary, beginning January 1, 2020, for any public utility
+160 company assessed pursuant to this chapter which has a wind
+161 energy project, such wind energy project shall be assessed
+162 using the methodology for real and personal property as
+163 provided in this subsection:
+164 (a) Any wind energy property of such company shall be
+165 assessed upon the county assessor's local tax rolls; and
+166 (b) All other real property, excluding land, or
+167 personal property related to the wind energy project shall
+168 be assessed using the methodology provided under section
+169 137.123.
+
+SB 247 12
+170 (3) Notwithstanding any other provision of law to the
+171 contrary, beginning January 1, 2028, for any public utility
+172 company assessed under this chapter that has a solar energy
+173 project, such solar energy project shall be assessed using
+174 the methodology for real and personal property as provided
+175 in this subdivision:
+176 (a) Any solar energy property of such company shall be
+177 assessed upon the county assessor's local tax rolls; and
+178 (b) All other real property, excluding land, or
+179 personal property related to the solar energy project shall
+180 be assessed using the methodology provided under section
+181 137.124.
+182 Nothing in this subdivision shall be construed to apply to
+183 agreements authorized under chapter 100.
+184 7. (1) If any public utility company assessed
+185 pursuant to this chapter has ownership of any real or
+186 personal property associated with a generation project which
+187 was originally constructed utilizing financing authorized
+188 pursuant to chapter 100 for construction, upon the transfer
+189 of ownership of such property to the public utility company
+190 such property shall be valued and taxed by any local
+191 authorities having jurisdiction under the provisions of
+192 chapter 137 and other relevant provisions of law.
+193 (2) Notwithstanding any provision of law to the
+194 contrary, beginning January 1, 2022, for any public utility
+195 company assessed pursuant to this chapter which has
+196 ownership of any real or personal property associated with a
+197 generation project which was originally constructed
+198 utilizing financing authorized pursuant to chapter 100 for
+199 construction, upon the transfer of ownership of such
+
+SB 247 13
+200 property to the public utility company such property shall
+201 be assessed as follows:
+202 (a) Any property associated with a generation project
+203 which was originally constructed utilizing financing
+204 authorized pursuant to chapter 100 for construction shall be
+205 assessed upon the county assessor's local tax rolls. The
+206 assessor shall rely on the public utility company for cost
+207 information of the generation portion of the property as
+208 found in the public utility company's Federal Energy
+209 Regulatory Commission Financial Report Form Number One at
+210 the time of transfer of ownership, and depreciate the costs
+211 provided in a manner similar to other commercial and
+212 industrial property;
+213 (b) Any property consisting of land and buildings
+214 related to the generation property associated with a
+215 generation project which was originally constructed
+216 utilizing financing pursuant to chapter 100 for construction
+217 shall be assessed under chapter 137; and
+218 (c) All other business or personal property related to
+219 a generation project which was originally constructed
+220 utilizing financing pursuant to chapter 100 for construction
+221 shall be assessed using the methodology provided under
+222 section 137.122.
+1 153.034. 1. The term "distributable property" of an
+2 electric company shall include all the real or tangible
+3 personal property which is used directly in the generation
+4 and distribution of electric power, but not property used as
+5 a collateral facility nor property held for purposes other
+6 than generation and distribution of electricity. Such
+7 distributable property includes, but is not limited to:
+8 (1) Boiler plant equipment, turbogenerator units and
+9 generators;
+
+SB 247 14
+10 (2) Station equipment;
+11 (3) Towers, fixtures, poles, conductors, conduit
+12 transformers, services and meters;
+13 (4) Substation equipment and fences;
+14 (5) Rights-of-way;
+15 (6) Reactor, reactor plant equipment, and cooling
+16 towers;
+17 (7) Communication equipment used for control of
+18 generation and distribution of power;
+19 (8) Land associated with such distributable property.
+20 2. The term "local property" of an electric company
+21 shall include all real and tangible personal property owned,
+22 used, leased or otherwise controlled by the electric company
+23 not used directly in the generation and distribution of
+24 power and not defined in subsection 1 of this section as
+25 distributable property. Such local property includes, but
+26 is not limited to:
+27 (1) Motor vehicles;
+28 (2) Construction work in progress;
+29 (3) Materials and supplies;
+30 (4) Office furniture, office equipment, and office
+31 fixtures;
+32 (5) Coal piles and nuclear fuel;
+33 (6) Land held for future use;
+34 (7) Workshops, warehouses, office buildings and
+35 generating plant structures;
+36 (8) Communication equipment not used for control of
+37 generation and distribution of power;
+38 (9) Roads, railroads, and bridges;
+39 (10) Reservoirs, dams, and waterways;
+40 (11) Land associated with other locally assessed
+41 property and all generating plant land.
+
+SB 247 15
+42 3. (1) Any real or tangible personal property
+43 associated with a project which uses solar or wind energy
+44 directly to generate electricity shall be valued and taxed
+45 by local authorities having jurisdiction under the
+46 provisions of chapter 137 and any other relevant provisions
+47 of law. The method of taxation prescribed in subsection 2
+48 of section 153.030 and subsection 1 of this section shall
+49 not apply to such property.
+50 (2) The real or tangible personal property referenced
+51 in subdivision (1) of this subsection shall include all
+52 equipment whose sole purpose is to support the integration
+53 of a wind generation asset into an existing system.
+54 Examples of such property may include, but are not limited
+55 to, wind chargers, windmills, wind turbines, wind towers,
+56 and associated electrical equipment such as inverters, pad
+57 mount transformers, power lines, storage equipment directly
+58 associated with wind generation assets, and substations.
+59 (3) The real or tangible personal property referenced
+60 in subdivision (1) of this subsection shall also include all
+61 equipment whose sole purpose is to support the integration
+62 of a solar generation asset into an existing system.
+63 Examples of such property may include, but are not limited
+64 to, solar panels, solar panel mounting racks, and associated
+65 electrical equipment such as inverters, battery packs, power
+66 meters, power lines, storage equipment directly associated
+67 with solar generation assets, and substations. Nothing in
+68 this subdivision shall be construed to apply to agreements
+69 authorized under chapter 100 or to solar photovoltaic energy
+70 systems, as described in subdivision (46) of subsection 2 of
+71 section 144.030, that were constructed and producing solar
+72 energy prior to August 9, 2022.
+
+SB 247 16
+73 4. For any real or tangible personal property
+74 associated with a generation project which was originally
+75 constructed utilizing financing authorized under chapter 100
+76 for construction, upon the transfer of ownership of such
+77 property to a public utility, such property shall be valued
+78 and taxed by local authorities having jurisdiction under the
+79 provisions of chapter 137 and any other relevant provisions
+80 of law. The method of taxation prescribed in subsection 2
+81 of section 153.030 and subsection 1 of this section shall
+82 not apply to such property.
+1 393.1120. 1. (1) For all solar energy projects built
+2 on or after January 1, 2028, such projects shall be subject
+3 to setback distances of at least five hundred feet from the
+4 nearest occupied dwelling in existence at the time of
+5 construction, as measured from the nearest solar panel to
+6 the nearest occupied dwelling. If the solar energy project
+7 facility is screened by a native vegetation screen,
+8 permanent tight board, or other screen fence at a height
+9 that reasonably restricts visibility of solar panels and
+10 adjacent occupied dwellings, the setback distance shall be
+11 at least three hundred feet. No solar panel shall be
+12 located within fifty feet of the property line. Such
+13 distances shall not apply to a property owner who has
+14 entered into a written agreement between the solar energy
+15 project and the property owner to waive or reduce the
+16 setback requirements from occupied dwellings or property
+17 lines. This subsection shall not apply to solar energy
+18 projects in possession of a certificate of convenience and
+19 necessity granted by the public service commission or built
+20 and operating at capacity on or before December 31, 2027.
+21 If a county utilizes planning and zoning, the local planning
+22 and zoning rules shall supersede the provisions of this
+
+SB 247 17
+23 subsection, provided that the setback provisions are not
+24 more restrictive than the provisions of this subsection.
+25 (2) For the purposes of this subsection, an "occupied
+26 dwelling" means any dwelling as defined under section
+27 305.400 that is actually used and inhabited on a regular
+28 basis as a residence by one or more lawful occupants.
+29 2. A solar energy company shall secure, through
+30 purchase or contract, all property rights or easements
+31 necessary for transmission and interconnection for the solar
+32 energy project to connect to the electrical grid prior to
+33 beginning construction of the solar energy project.
+34 3. (1) A solar energy project shall:
+35 (a) Provide written notification to the county in
+36 which the project shall be located prior to the start of
+37 construction;
+38 (b) File a decommissioning plan with the county prior
+39 to the completion of construction. The decommissioning plan
+40 for any solar energy project no longer in operation shall be
+41 prepared and the cost calculated by an engineer licensed in
+42 this state; and
+43 (c) Prior to completion of construction, secure a bond
+44 in the amount of the cost of decommissioning the solar
+45 energy project and reclamation of the land as close as
+46 reasonably possible to the condition prior to construction
+47 of the facility after the facility ceases operation.
+48 (2) This subsection shall not apply to any solar
+49 energy project constructed under an agreement authorized
+50 under chapter 100 or any solar energy project constructed by
+51 an electrical corporation regulated by the public service
+52 commission.
+53 (3) Counties may enact ordinances, rules, regulations,
+54 or orders necessary for the administration of this
+
+SB 247 18
+55 subsection. No ordinance, rule, regulation, or order shall
+56 be enacted to prohibit or place an undue burden on a solar
+57 energy project beyond that which is required to administer
+58 this subsection.
+59 4. Nothing in this section shall be construed to apply
+60 to agreements authorized under chapter 100.
+61 5. The provisions of this section shall not apply to
+62 any solar energy project or system that uses solar energy
+63 directly to generate five megawatts or less of energy.
+1 523.010. 1. In case land, or other property, is
+2 sought to be appropriated by any road, railroad, street
+3 railway, telephone, telegraph or any electrical corporation
+4 organized for the manufacture or transmission of electric
+5 current for light, heat or power, including the
+6 construction, when that is the case, of necessary dams and
+7 appurtenant canals, flumes, tunnels and tailraces and
+8 including the erection, when that is the case, of necessary
+9 electric steam powerhouses, hydroelectric powerhouses and
+10 electric substations or any oil, pipeline or gas corporation
+11 engaged in the business of transporting or carrying oil,
+12 liquid fertilizer solutions, or gas by means of pipes or
+13 pipelines laid underneath the surface of the ground, or
+14 other corporation created under the laws of this state for
+15 public use, and such corporation and the owners cannot agree
+16 upon the proper compensation to be paid, or in the case the
+17 owner is incapable of contracting, be unknown, or be a
+18 nonresident of the state, such corporation may apply to the
+19 circuit court of the county of this state where such land or
+20 any part thereof lies by petition setting forth the general
+21 directions in which it is desired to construct its road,
+22 railroad, street railway, telephone, or telegraph line or
+23 electric line, including, when that is the case, the
+
+SB 247 19
+24 construction and maintenance of necessary dams and
+25 appurtenant canals, tunnels, flumes and tailraces and, when
+26 that is the case, the appropriation of land submerged by the
+27 construction of such dam, and including the erection and
+28 maintenance, when that is the case, of necessary electric
+29 steam powerhouses, hydroelectric powerhouses and electric
+30 substations, or oil, pipeline, liquid fertilizer solution
+31 pipeline, or gas line over or underneath the surface of such
+32 lands, a description of the real estate, or other property,
+33 which the company seeks to acquire; the names of the owners
+34 thereof, if known; or if unknown, a pertinent description of
+35 the property whose owners are unknown and praying the
+36 appointment of three disinterested residents of the county,
+37 as commissioners, or a jury, to assess the damages which
+38 such owners may severally sustain in consequence of the
+39 establishment, erection and maintenance of such road,
+40 railroad, street railway, telephone, telegraph line, or
+41 electrical line including damages from the construction and
+42 maintenance of necessary dams and the condemnation of land
+43 submerged thereby, and the construction and maintenance of
+44 appurtenant canals, flumes, tunnels and tailraces and the
+45 erection and maintenance of necessary electric steam
+46 powerhouses, hydroelectric powerhouses and electric
+47 substations, or oil, pipeline, or gas line over or
+48 underneath the surface of such lands; to which petition the
+49 owners of any or all as the plaintiff may elect of such
+50 parcels as lie within the county or circuit may be made
+51 parties defendant by names if the names are known, and by
+52 the description of the unknown owners of the land therein
+53 described if their names are unknown.
+54 2. If the proceedings seek to affect the lands of
+55 persons under conservatorship, the conservators must be made
+
+SB 247 20
+56 parties defendant. If the present owner of any land to be
+57 affected has less estate than a fee, the person having the
+58 next vested estate in remainder may at the option of the
+59 petitioners be made party defendant; but if such
+60 remaindermen are not made parties, their interest shall not
+61 be bound by the proceedings.
+62 3. It shall not be necessary to make any persons party
+63 defendants in respect to their ownership unless they are
+64 either in actual possession of the premises to be affected
+65 claiming title or having a title of the premises appearing
+66 of record upon the proper records of the county.
+67 4. Except as provided in subsection 5 of this section,
+68 nothing in this chapter shall be construed to give a public
+69 utility, as defined in section 386.020, or a rural electric
+70 cooperative, as provided in chapter 394, the power to
+71 condemn property which is currently used by another provider
+72 of public utility service, including a municipality or a
+73 special purpose district, when such property is used or
+74 useful in providing utility services, if the public utility
+75 or cooperative seeking to condemn such property, directly or
+76 indirectly, will use or proposes to use the property for the
+77 same purpose, or a purpose substantially similar to the
+78 purpose for which the property is being used by the provider
+79 of the public utility service.
+80 5. A public utility or a rural electric cooperative
+81 may only condemn the property of another provider of public
+82 utility service, even if the property is used or useful in
+83 providing utility services by such provider, if the
+84 condemnation is necessary for the public purpose of
+85 acquiring a nonexclusive easement or right-of-way across the
+86 property of such provider and only if the acquisition will
+87 not materially impair or interfere with the current use of
+
+SB 247 21
+88 such property by the utility or cooperative and will not
+89 prevent or materially impair such provider of public utility
+90 service from any future expansion of its facilities on such
+91 property.
+92 6. If a public utility or rural electric cooperative
+93 seeks to condemn the property of another provider of public
+94 utility service, and the conditions in subsection 4 of this
+95 section do not apply, this section does not limit the
+96 condemnation powers otherwise possessed by such public
+97 utility or rural electric cooperative.
+98 7. Suits in inverse condemnation or involving
+99 dangerous conditions of public property against a municipal
+100 corporation established under Article VI, Section 30(a) of
+101 the Missouri Constitution shall be brought only in the
+102 county where such land or any part thereof lies.
+103 8. For purposes of this chapter, the authority for an
+104 electrical corporation as defined in section 386.020, except
+105 for an electrical corporation operating under a cooperative
+106 business plan as described in section 393.110, to condemn
+107 property for purposes of constructing an electric plant
+108 subject to a certificate of public convenience and necessity
+109 under subsection 1 of section 393.170 shall not extend to
+110 the construction of a merchant transmission line with
+111 Federal Energy Regulatory Commission negotiated rate
+112 authority unless such line has a substation or converter
+113 station located in Missouri which is capable of delivering
+114 an amount of its electrical capacity to electrical customers
+115 in this state that is greater than or equal to the
+116 proportionate number of miles of the line that passes
+117 through the state. The provisions of this subsection shall
+118 not apply to applications filed pursuant to section 393.170
+119 prior to August 28, 2022.
+
+SB 247 22
+120 9. For the purposes of this chapter, the authority of
+121 any corporation set forth in subsection 1 of this section to
+122 condemn property shall not extend to:
+123 (1) The construction or erection of any plant, tower,
+124 panel, or facility that utilizes, captures, or converts wind
+125 or air currents to generate or manufacture electricity; or
+126 (2) The construction or erection of any plant, tower,
+127 panel, or facility that utilizes, captures, or converts the
+128 light or heat generated by the sun to generate or
+129 manufacture electricity.
+130 10. Subject to subsection 8 of this section, but
+131 notwithstanding subsection 9 of this section to the
+132 contrary, the authority of any corporation set forth in
+133 subsection 1 of this section to condemn property shall
+134 extend to acquisition of rights needed to construct,
+135 operate, and maintain collection lines, distribution lines,
+136 transmission lines, communications lines, substations,
+137 switchyards, and other facilities needed to collect and
+138 deliver energy generated or manufactured by the facilities
+139 described in subsection 9 of this section to the
+140 distribution or transmission grid.
+✓

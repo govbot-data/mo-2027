@@ -1,0 +1,316 @@
+Title: 
+Official Title: 
+Source: versions - 1468S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 460
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1468S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 393, RSMo, by adding thereto four new sections relating to data centers, with
+an emergency clause and a severability clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 393, RSMo, is amended by adding thereto
+2 four new sections, to be known as sections 393.3050, 393.3053,
+3 393.3056, and 393.3059, to read as follows:
+1 393.3050. Sections 393.3050 to 393.3059 shall be known
+2 and may be cited as the "Large Load Electric Ratepayer
+3 Protection Act".
+1 393.3053. As used in sections 393.3050 to 393.3059,
+2 the following terms mean:
+3 (1) "Affiliate", an entity that directly or indirectly
+4 controls, is controlled by, or is under common control with
+5 another entity;
+6 (2) "Commission", the public service commission;
+7 (3) "Covered facility", a data center or integrated
+8 campus of data centers with aggregate reasonably projected
+9 peak electric demand at full planned build out of twenty-
+10 five megawatts or more. Facilities on adjacent or
+11 contiguous parcels, under common control, developed under a
+12 unified plan, or sharing an interconnection shall be
+13 aggregated regardless of their permits, meters, operators,
+14 leases, or phases;
+
+SB 460 2
+15 (4) "Data center", a facility or portion of a facility
+16 primarily used to house information technology equipment for
+17 processing, storage, management, or transmission of digital
+18 data;
+19 (5) "Dedicated cost", an incremental capital,
+20 operating, financing, or stranded cost reasonably and
+21 prudently incurred to serve a covered facility that would
+22 not have been incurred but for such service, net of verified
+23 benefits or recoveries attributable to other uses;
+24 (6) "Electrical corporation", the same as defined in
+25 section 386.020;
+26 (7) "Operator", the owner or entity with operational
+27 control of a covered facility.
+1 393.3056. 1. Provisions of this section shall not be
+2 construed to supersede the provisions of subsection 7 of
+3 section 393.130 and applicable tariffs approved pursuant
+4 thereto. The twenty-five-megawatt load requirement of a
+5 covered facility in section 393.3003 establishes the
+6 applicability of the additional data center protections in
+7 this section and does not amend the customer-demand
+8 thresholds governing tariff filings under subsection 7 of
+9 section 393.130. Every duty, tariff condition, service-
+10 contract requirement, audit, determination, reporting
+11 obligation, and financial assurance requirement imposed
+12 under this section applies only to electrical corporations
+13 under the jurisdiction of the commission and to covered
+14 facility operators receiving service from such electrical
+15 corporations. No provision of this section imposes any duty
+16 upon, or requires any action, study, audit, proceeding,
+17 report, tariff, service contract term, or financial
+18 assurance from a rural electric cooperative or municipally
+19 owned electric utility. Nothing in this section modifies
+
+SB 460 3
+20 the authority or obligations of such utilities under
+21 otherwise applicable law.
+22 2. Before approving electric service to a covered
+23 facility, the commission shall make a written determination,
+24 which shall be posted on the commission's website, supported
+25 by a load forecast, engineering analysis, cost-of-service
+26 study, and credit review, that the proposed agreement for
+27 such electric service between an electrical corporation and
+28 a covered facility:
+29 (1) Assigns to the operator all prudently incurred
+30 dedicated costs of generation, transmission, distribution,
+31 capacity, interconnection, and related facilities needed to
+32 provide service to the covered facility, including
+33 obligations incurred if service is reduced or terminated;
+34 (2) Requires the operator, before construction of
+35 dedicated infrastructure, to provide advance contributions
+36 or adequate security against the unrecovered dedicated
+37 costs, adjusted annually as costs and obligations change;
+38 (3) Prevents shifting dedicated costs, including
+39 construction work in progress, to residential, small
+40 commercial, or other customer classes, except to the extent
+41 such customers receive demonstrable corresponding benefits
+42 appropriately credited to them;
+43 (4) Does not materially impair reliability for
+44 existing customers under the utility's approved reliability
+45 criteria; and
+46 (5) Is supported by an independent engineering
+47 assessment, which shall be required and reviewed by the
+48 commission and paid for by the operator, verifying available
+49 capacity under normal and reasonably foreseeable peak and
+50 contingency conditions, identifying necessary generation,
+51 transmission, distribution, and interconnection
+
+SB 460 4
+52 improvements, and identifying the party responsible for each
+53 improvement. The assessment may incorporate independent
+54 studies by a regional transmission organization or
+55 transmission provider to avoid duplicative work.
+56 3. A covered facility served by an electrical
+57 corporation subject to the jurisdiction of the commission
+58 may interconnect at the appropriate distribution or
+59 transmission voltage within that corporation's authorized
+60 service arrangements, subject to applicable federal
+61 transmission rules, regional transmission organization
+62 requirements, and all required permits. Generation located
+63 at or near the facility is subject to applicable laws and
+64 environmental permits. The operator shall be responsible
+65 for dedicated costs regardless of whether infrastructure is
+66 physically located in the host jurisdiction.
+67 4. An agreement for electric service between an
+68 electrical corporation subject to the jurisdiction of the
+69 commission and a covered facility shall include:
+70 (1) A minimum twelve-year contractual service
+71 commitment and, if authorized, a ramp-up period of no more
+72 than five years, with clearly defined start and milestone
+73 dates;
+74 (2) Creditworthiness and liquidity requirements and
+75 collateral of not less than twenty-four months of the
+76 applicable minimum monthly bills, increased when necessary
+77 to secure outstanding dedicated costs. Collateral shall be
+78 cash, an irrevocable letter of credit, or a guaranty of a
+79 creditworthy parent or affiliate. If guarantor credit falls
+80 below investment grade, qualifying replacement support shall
+81 be posted within thirty days;
+82 (3) At least twenty-four months advance notice of
+83 voluntary early termination, payment of unrecovered
+
+SB 460 5
+84 dedicated costs net of independently verified reuse or
+85 resale credits, and an additional charge reasonably
+86 reflecting harm from shorter notice;
+87 (4) A minimum monthly billing demand of not less than
+88 eighty percent of contracted billing demand, charged at the
+89 applicable approved demand rate or the equivalent approved
+90 rate design;
+91 (5) Enforceable ramp-up milestones, together with
+92 specified rights to reduce unused reserved capacity or draw
+93 security when milestones are missed; and
+94 (6) Assignment only with advanced written consent of
+95 the utility and equivalent replacement credit support, with
+96 the original obligor remaining liable for accrued
+97 obligations unless expressly released after adequate
+98 replacement security is received.
+99 5. The commission shall establish operating
+100 arrangements consistent with applicable federal and state
+101 reliability requirements. Emergency curtailment of covered
+102 facilities shall be prioritized when technically feasible
+103 and consistent with grid safety, emergency response, and
+104 applicable nondiscriminatory tariffs. An operator receiving
+105 service from an electrical corporation subject to the
+106 jurisdiction of the commission shall maintain a documented
+107 continuity of service plan. Backup generation shall be
+108 required under this section only to the extent identified by
+109 the commission as necessary and permissible under applicable
+110 air conservation laws under chapter 643 and public safety
+111 laws under chapter 320.
+112 6. The commission shall require an independent cost-
+113 allocation audit to be performed for each covered facility
+114 served by an electrical corporation under its jurisdiction
+115 at least once every three years, with reasonable audit costs
+
+SB 460 6
+116 assessed to the operator in a manner authorized by law. The
+117 office of the public counsel may petition the commission for
+118 an additional audit. The audit shall disclose
+119 nonconfidential methodology, compare actual allocated costs,
+120 and identify amounts improperly charged to other customers.
+121 Within ninety days after a final finding, the commission
+122 shall order a corrective allocation and customer credits or
+123 refunds, together with recovery from the operator under its
+124 agreement, subject to notice and opportunity for hearing.
+125 No double recovery shall be permitted.
+126 7. At least annually, and before a material increase
+127 in reserved or actual electric demand, an electrical
+128 corporation subject to the jurisdiction of the commission
+129 shall independently reassess remaining dedicated costs,
+130 reasonably foreseeable power-purchase or capacity
+131 obligations, expected cost recovery, reuse potential, and
+132 the financial strength of the operator and each guarantor.
+133 The operator shall maintain readily drawable financial
+134 assurance sufficient to secure the greater of twenty-four
+135 months of applicable minimum monthly bills or the
+136 independently documented unrecovered dedicated costs and
+137 committed obligations reasonably expected to remain
+138 following early termination, reduced load, insolvency, or
+139 abandonment, net of demonstrated recoveries. The service
+140 agreement shall authorize additional deposits or replacement
+141 security within thirty days after notice of a documented
+142 shortfall, subject to a reasonable opportunity to contest
+143 the calculation without suspending undisputed security
+144 obligations.
+145 8. A service agreement subject to this section between
+146 an electrical corporation under commission jurisdiction and
+147 a covered facility operator shall expressly require the
+
+SB 460 7
+148 operator to pay unrecovered dedicated costs, lawful
+149 termination charges, and reasonably allocated costs of
+150 reserved but unused capacity arising from a material load
+151 reduction, default, abandonment, or early closure. The
+152 electrical corporation shall pursue available collateral,
+153 guaranties, and other contractual remedies and shall credit
+154 demonstrable cost savings and revenues from reasonable reuse
+155 or resale. Dedicated costs attributable solely to the
+156 covered facility shall not be reassigned to other customer
+157 classes. Shared infrastructure costs may be allocated to
+158 other customers only to the extent the commission finds,
+159 after notice and an opportunity for hearing, that such
+160 customers receive documented and proportionate benefits
+161 independent of the covered facility, with credits for any
+162 financial contributions made by the operator. The
+163 commission shall not treat the operator's bankruptcy,
+164 failure to pay, load reduction, or closure alone as a basis
+165 for reallocating dedicated costs. This subsection shall be
+166 implemented consistently with applicable federal law and the
+167 commission's lawful ratemaking authority. No provision of
+168 this subsection applies to service by a rural electric
+169 cooperative or municipally owned electric utility. An
+170 obligation under this section shall be implemented through
+171 an applicable lawful commission-approved tariff or service
+172 agreement.
+173 9. An operator of a covered facility receiving service
+174 from an electrical corporation shall submit an annual report
+175 to the commission by March first of each year for the
+176 preceding calendar year, stating energy consumption, peak
+177 demand, significant infrastructure changes, and aggregate
+178 generation resource information. Public reports may redact
+179 protected cybersecurity information, trade secrets, and
+
+SB 460 8
+180 customer-specific records lawfully closed under section
+181 610.021. Such redaction shall not conceal the total amount
+182 of public assistance or the existence of the facility.
+183 10. For a covered facility with reasonably projected
+184 peak electric demand of twenty-five megawatts or more that
+185 is served or proposed to be served by an electrical
+186 corporation, the commission shall implement a commission-
+187 approved tariff, tariff amendment, special contract
+188 authorized by law, or other lawful commission order. If a
+189 tariff approved pursuant to subsection 7 of section 393.130
+190 already applies to the covered facility, the commission
+191 shall determine in writing whether its enforceable
+192 provisions satisfy the requirements of this section and
+193 shall require only the additional provisions necessary for
+194 compliance. If the facility is below the tariff-filing
+195 threshold otherwise applicable to the electrical corporation
+196 providing electricity under subsection 7 of section 393.130,
+197 the commission shall require a lawful tariff or service
+198 arrangement sufficient to implement this section for that
+199 covered facility without requiring a second, duplicative
+200 tariff for the same service. Nothing in this section
+201 reduces the scope of tariff filings otherwise required by
+202 subsection 7 of section 393.130, authorizes duplicate
+203 recovery of any cost, changes a tariff applicable to another
+204 customer solely by reason of this section, or extends
+205 commission jurisdiction to a rural electric cooperative or
+206 municipally owned electric utility.
+1 393.3059. The commission may promulgate rules and
+2 approve tariffs for electrical corporations as necessary to
+3 implement sections 393.3050 to 393.3059. No such rule shall
+4 impose a new obligation on a rural electric cooperative or
+5 municipally owned electric utility. Any rule or portion of
+
+SB 460 9
+6 a rule, as that term is defined in section 536.010, that is
+7 created under the authority delegated in this section shall
+8 become effective only if it complies with and is subject to
+9 all of the provisions of chapter 536 and, if applicable,
+10 section 536.028. This section and chapter 536 are
+11 nonseverable and if any of the powers vested with the
+12 general assembly pursuant to chapter 536 to review, to delay
+13 the effective date, or to disapprove and annul a rule are
+14 subsequently held unconstitutional, then the grant of
+15 rulemaking authority and any rule proposed or adopted after
+16 the effective date of this act, shall be invalid and void.
+1 Section B. Because of the immediate need to protect
+2 Missouri ratepayers, drinking water supplies, and
+3 communities from the effects of rapidly developing large-
+4 load data centers, section A of this act is deemed necessary
+5 for the immediate preservation of the public health,
+6 welfare, peace, and safety, and is hereby declared to be an
+7 emergency act within the meaning of the constitution, and
+8 section A of this act shall be in full force and effect upon
+9 its passage and approval.
+1 Section C. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+
+SB 460 10
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+✓

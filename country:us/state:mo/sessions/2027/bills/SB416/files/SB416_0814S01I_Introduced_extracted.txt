@@ -1,0 +1,332 @@
+Title: 
+Official Title: 
+Source: versions - 0814S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 416
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+0814S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 115.631 and 115.637, RSMo, and to enact in lieu thereof three new sections
+relating to campaign signs, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 115.631 and 115.637, RSMo, are
+2 repealed and three new sections enacted in lieu thereof, to be
+3 known as sections 115.631, 115.637, and 115.725, to read as
+4 follows:
+1 115.631. The following offenses, and any others
+2 specifically so described by law, shall be class one
+3 election offenses and are deemed felonies connected with the
+4 exercise of the right of suffrage. Conviction for any of
+5 these offenses shall be punished by imprisonment of not more
+6 than five years or by fine of not less than two thousand
+7 five hundred dollars but not more than ten thousand dollars
+8 or by both such imprisonment and fine:
+9 (1) Willfully and falsely making any certificate,
+10 affidavit, or statement required to be made pursuant to any
+11 provision of this chapter, including but not limited to
+12 statements specifically required to be made "under penalty
+13 of perjury"; or in any other manner knowingly furnishing
+14 false information to an election authority or election
+15 official engaged in any lawful duty or action in such a way
+16 as to hinder or mislead the authority or official in the
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 416 2
+17 performance of official duties. If an individual willfully
+18 and falsely makes any certificate, affidavit, or statement
+19 required to be made under section 115.155, including but not
+20 limited to statements specifically required to be made
+21 "under penalty of perjury", such individual shall be guilty
+22 of a class D felony;
+23 (2) Voting more than once or voting at any election
+24 knowing that the person is not entitled to vote or that the
+25 person has already voted on the same day at another location
+26 inside or outside the state of Missouri;
+27 (3) Procuring any person to vote knowing the person is
+28 not lawfully entitled to vote or knowingly procuring an
+29 illegal vote to be cast at any election;
+30 (4) Applying for a ballot in the name of any other
+31 person, whether the name be that of a person living or dead
+32 or of a fictitious person, or applying for a ballot in his
+33 or her own or any other name after having once voted at the
+34 election inside or outside the state of Missouri;
+35 (5) Aiding, abetting or advising another person to
+36 vote knowing the person is not legally entitled to vote or
+37 knowingly aiding, abetting or advising another person to
+38 cast an illegal vote;
+39 (6) An election judge knowingly causing or permitting
+40 any ballot to be in the ballot box at the opening of the
+41 polls and before the voting commences;
+42 (7) Knowingly furnishing any voter with a false or
+43 fraudulent or bogus ballot, or knowingly practicing any
+44 fraud upon a voter to induce him or her to cast a vote which
+45 will be rejected, or otherwise defrauding him or her of his
+46 or her vote;
+47 (8) An election judge knowingly placing or attempting
+48 to place or permitting any ballot, or paper having the
+
+SB 416 3
+49 semblance of a ballot, to be placed in a ballot box at any
+50 election unless the ballot is offered by a qualified voter
+51 as provided by law;
+52 (9) Knowingly placing or attempting to place or
+53 causing to be placed any false or fraudulent or bogus ballot
+54 in a ballot box at any election;
+55 (10) Knowingly removing any legal ballot from a ballot
+56 box for the purpose of changing the true and lawful count of
+57 any election or in any other manner knowingly changing the
+58 true and lawful count of any election;
+59 (11) Knowingly altering, defacing, damaging,
+60 destroying or concealing any ballot after it has been voted
+61 for the purpose of changing the lawful count of any election;
+62 (12) Knowingly altering, defacing, damaging,
+63 destroying or concealing any poll list, report, affidavit,
+64 return or certificate for the purpose of changing the lawful
+65 count of any election;
+66 (13) On the part of any person authorized to receive,
+67 tally or count a poll list, tally sheet or election return,
+68 receiving, tallying or counting a poll list, tally sheet or
+69 election return the person knows is fraudulent, forged or
+70 counterfeit, or knowingly making an incorrect account of any
+71 election;
+72 (14) On the part of any person whose duty it is to
+73 grant certificates of election, or in any manner declare the
+74 result of an election, granting a certificate to a person
+75 the person knows is not entitled to receive the certificate,
+76 or declaring any election result the person knows is based
+77 upon fraudulent, fictitious or illegal votes or returns;
+78 (15) Willfully destroying or damaging any official
+79 ballots, whether marked or unmarked, after the ballots have
+80 been prepared for use at an election and during the time
+
+SB 416 4
+81 they are required by law to be preserved in the custody of
+82 the election judges or the election authority;
+83 (16) Willfully tampering with, disarranging, altering
+84 the information on, defacing, impairing or destroying any
+85 voting machine or marking device after the machine or
+86 marking device has been prepared for use at an election and
+87 during the time it is required by law to remain locked and
+88 sealed with intent to impair the functioning of the machine
+89 or marking device at an election, mislead any voter at the
+90 election, or to destroy or change the count or record of
+91 votes on such machine;
+92 (17) Registering to vote knowing the person is not
+93 legally entitled to register or registering in the name of
+94 another person, whether the name be that of a person living
+95 or dead or of a fictitious person;
+96 (18) Procuring any other person to register knowing
+97 the person is not legally entitled to register, or aiding,
+98 abetting or advising another person to register knowing the
+99 person is not legally entitled to register;
+100 (19) Knowingly preparing, altering or substituting any
+101 computer program or other counting equipment to give an
+102 untrue or unlawful result of an election;
+103 (20) On the part of any person assisting a blind or
+104 disabled person to vote, knowingly failing to cast such
+105 person's vote as such person directs;
+106 (21) On the part of any registration or election
+107 official, permitting any person to register to vote or to
+108 vote when such official knows the person is not legally
+109 entitled to register or not legally entitled to vote;
+110 (22) On the part of a notary public acting in his or
+111 her official capacity, knowingly violating any of the
+
+SB 416 5
+112 provisions of this chapter or any provision of law
+113 pertaining to elections;
+114 (23) Violation of any of the provisions of sections
+115 115.275 to 115.303, or of any provision of law pertaining to
+116 absentee voting;
+117 (24) Assisting a person to vote knowing such person is
+118 not legally entitled to such assistance, or while assisting
+119 a person to vote who is legally entitled to such assistance,
+120 in any manner coercing, requesting or suggesting that the
+121 voter vote for or against, or refrain from voting on any
+122 question, ticket or candidate;
+123 (25) Engaging in any act of violence, destruction of
+124 property having a value of five hundred dollars or more, or
+125 threatening an act of violence with the intent of denying a
+126 person's lawful right to vote or to participate in the
+127 election process; [and]
+128 (26) Knowingly providing false information about
+129 election procedures for the purpose of preventing any person
+130 from going to the polls; and
+131 (27) Stealing or willfully defacing, mutilating, or
+132 destroying any campaign yard sign on private property,
+133 except that this subdivision shall not be construed to
+134 interfere with the right of any private property owner to
+135 take any action with regard to campaign yard signs on the
+136 owner's property and this subdivision shall not be construed
+137 to interfere with the right of any candidate, or the
+138 candidate's designee, to remove the candidate's campaign
+139 yard sign from the owner's private property after the
+140 election day.
+1 115.637. The following offenses, and any others
+2 specifically so described by law, shall be class four
+3 election offenses and are deemed misdemeanors not connected
+
+SB 416 6
+4 with the exercise of the right of suffrage. Conviction for
+5 any of these offenses shall be punished by imprisonment of
+6 not more than one year or by a fine of not more than two
+7 thousand five hundred dollars or by both such imprisonment
+8 and fine:
+9 (1) Stealing or willfully concealing, defacing,
+10 mutilating, or destroying any sample ballots that may be
+11 furnished by an organization or individual at or near any
+12 voting place on election day, except that this subdivision
+13 shall not be construed so as to interfere with the right of
+14 an individual voter to erase or cause to be erased on a
+15 sample ballot the name of any candidate and substituting the
+16 name of the person for whom he or she intends to vote; or to
+17 dispose of the received sample ballot;
+18 (2) Printing, circulating, or causing to be printed or
+19 circulated, any false and fraudulent sample ballots which
+20 appear on their face to be designed as a fraud upon voters;
+21 (3) Purposefully giving a printed or written sample
+22 ballot to any qualified voter which is intended to mislead
+23 the voter;
+24 (4) On the part of any candidate for election to any
+25 office of honor, trust, or profit, offering or promising to
+26 discharge the duties of such office for a less sum than the
+27 salary, fees, or emoluments as fixed by law or promising to
+28 pay back or donate to any public or private interest any
+29 portion of such salary, fees, or emolument as an inducement
+30 to voters;
+31 (5) On the part of any canvasser appointed to canvass
+32 any registration list, willfully failing to appear, refusing
+33 to continue, or abandoning such canvass or willfully
+34 neglecting to perform his duties in making such canvass or
+
+SB 416 7
+35 willfully neglecting any duties lawfully assigned to him or
+36 her;
+37 (6) On the part of any employer, making, enforcing, or
+38 attempting to enforce any order, rule, or regulation or
+39 adopting any other device or method to prevent an employee
+40 from engaging in political activities, accepting candidacy
+41 for nomination to, election to, or the holding of, political
+42 office, holding a position as a member of a political
+43 committee, soliciting or receiving funds for political
+44 purpose, acting as chairman or participating in a political
+45 convention, assuming the conduct of any political campaign,
+46 signing, or subscribing his or her name to any initiative,
+47 referendum, or recall petition, or any other petition
+48 circulated pursuant to law;
+49 (7) On the part of any person authorized or employed
+50 to print official ballots, or any person employed in
+51 printing ballots, giving, delivering, or knowingly
+52 permitting to be taken any ballot to or by any person other
+53 than the official under whose direction the ballots are
+54 being printed, any ballot in any form other than that
+55 prescribed by law, or with unauthorized names, with names
+56 misspelled, or with the names of candidates arranged in any
+57 way other than that authorized by law;
+58 (8) On the part of any election authority or official
+59 charged by law with the duty of distributing the printed
+60 ballots, or any person acting on his or her behalf,
+61 knowingly distributing or causing to be distributed any
+62 ballot in any manner other than that prescribed by law;
+63 (9) Any person having in his or her possession any
+64 official ballot, except in the performance of his or her
+65 duty as an election authority or official, or in the act of
+66 exercising his or her individual voting privilege;
+
+SB 416 8
+67 (10) Willfully mutilating, defacing, or altering any
+68 ballot before it is delivered to a voter;
+69 (11) On the part of any election judge, being
+70 willfully absent from the polls on election day without good
+71 cause or willfully detaining any election material or
+72 equipment and not causing it to be produced at the voting
+73 place at the opening of the polls or within fifteen minutes
+74 thereafter;
+75 (12) On the part of any election authority or
+76 official, willfully neglecting, refusing, or omitting to
+77 perform any duty required of him or her by law with respect
+78 to holding and conducting an election, receiving and
+79 counting out the ballots, or making proper returns;
+80 (13) On the part of any election judge, or party
+81 watcher or challenger, furnishing any information tending in
+82 any way to show the state of the count to any other person
+83 prior to the closing of the polls;
+84 (14) On the part of any voter, except as otherwise
+85 provided by law, allowing his or her ballot to be seen by
+86 any person with the intent of letting it be known how he or
+87 she is about to vote or has voted, or knowingly making a
+88 false statement as to his or her inability to mark a ballot;
+89 (15) On the part of any election judge, disclosing to
+90 any person the name of any candidate for whom a voter has
+91 voted;
+92 (16) Interfering, or attempting to interfere, with any
+93 voter inside a polling place;
+94 (17) On the part of any person at any registration
+95 site, polling place, counting location or verification
+96 location, causing any breach of the peace or engaging in
+97 disorderly conduct, violence, or threats of violence whereby
+
+SB 416 9
+98 such registration, election, count or verification is
+99 impeded or interfered with;
+100 (18) Exit polling, surveying, sampling,
+101 electioneering, distributing election literature, posting
+102 signs, petitioning, or placing vehicles bearing signs with
+103 respect to any candidate or question to be voted on at a
+104 current or future election on election day or during the
+105 absentee voting period inside the building in which a
+106 polling place is located or within twenty-five feet of the
+107 building's outer door closest to the polling place, or, on
+108 the part of any person, refusing to remove or permit removal
+109 from property owned or controlled by such person, any such
+110 election sign or literature located within such distance on
+111 such day after request for removal by any person .
+112 Notwithstanding the preceding sentence, an election
+113 authority may, upon notice publicly posted at the office of
+114 the election authority not later than six weeks prior to the
+115 election, provide that exit polling, surveying, sampling,
+116 electioneering, distributing election literature,
+117 petitioning, or placing vehicles bearing signs with respect
+118 to any candidate or question to be voted on at a current or
+119 future election on election day or during the absentee
+120 voting period inside the building in which a polling place
+121 is located may not take place within fifty feet of the
+122 building's outer door closest to the polling place, or, on
+123 the part of any person, refusing to remove or permit removal
+124 from property owned or controlled by such person, any such
+125 election sign or literature located within such distance on
+126 such day after request for removal by any person; provided
+127 that a candidate who is not seeking to vote shall be allowed
+128 to be up to twenty-five feet from the building's outer door
+129 closest to the polling place and may distribute election
+
+SB 416 10
+130 literature; and provided further that campaign signs shall
+131 be permitted to be placed up to twenty-five feet from the
+132 building's outer door closest to the polling place[;
+133 (19) Stealing or willfully defacing, mutilating, or
+134 destroying any campaign yard sign on private property,
+135 except that this subdivision shall not be construed to
+136 interfere with the right of any private property owner to
+137 take any action with regard to campaign yard signs on the
+138 owner's property and this subdivision shall not be construed
+139 to interfere with the right of any candidate, or the
+140 candidate's designee, to remove the candidate's campaign
+141 yard sign from the owner's private property after the
+142 election day].
+1 115.725. An officer, employee, or agent of a political
+2 subdivision shall not discriminate in allowing or
+3 prohibiting any campaign sign to be placed in any public or
+4 private place based on the content of the sign. Any
+5 purposeful violation of this section shall be punished as a
+6 class four election offense.
+✓

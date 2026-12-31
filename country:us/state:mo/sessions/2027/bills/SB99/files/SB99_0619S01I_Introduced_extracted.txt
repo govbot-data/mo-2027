@@ -1,0 +1,60 @@
+Title: 
+Official Title: 
+Source: versions - 0619S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 99
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BECK.
+0619S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to dynamic pricing.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 one new section, to be known as section 407.1503, to read as
+3 follows:
+1 407.1503. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Dynamic pricing", a digital process that uses a
+4 software program to determine, adjust, or change the price
+5 of a good or service in real time displayed on an electronic
+6 shelving label in a store, rather than using fixed price
+7 lists;
+8 (2) "Electronic shelving label", a digital label or
+9 price tag used by a store that displays the price of a good
+10 or service offered for sale by the store. The term shall
+11 include any price displayed directly on a website, mobile
+12 app, online store, online marketplace, or digital platform;
+13 (3) "Store", any grocery store, retail store, online
+14 marketplace, online store, internet website, mobile app, or
+15 a digital platform that allows businesses or individuals to
+16 sell products or services to customers.
+17 2. It shall be unlawful in the state to use dynamic
+18 pricing on an electronic shelving label by a store to change
+
+SB 99 2
+19 the price of a good or service sold by the store by using
+20 personal data or purchasing patterns collected from
+21 customers or potential customers by the store, whether by a
+22 facial recognition system or any other digital or electronic
+23 process.
+24 3. If any personal data or purchasing patterns of
+25 customers are being collected by a store, the store shall
+26 inform the customers how the customers' personal data is
+27 collected and used by the store and with whom the
+28 information is shared. Stores shall provide customers with
+29 an option to opt out of the collection of personal data or
+30 purchasing patterns.
+31 4. Any person may report violations of this section to
+32 the attorney general. Any violation of this section shall
+33 be considered an unlawful practice pursuant to the Missouri
+34 merchandising practices act, as provided in section
+35 407.020. Provisions of this section shall be enforced
+36 pursuant to the provisions of sections 407.005 to 407.315.
+✓

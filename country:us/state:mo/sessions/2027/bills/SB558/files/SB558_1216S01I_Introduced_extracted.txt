@@ -1,0 +1,205 @@
+Title: 
+Official Title: 
+Source: versions - 1216S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 558
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR VOGEL.
+1216S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 407.828, RSMo, and to enact in lieu thereof one new section relating to the rights
+and obligations of parties to motor vehicle franchise agreements with respect to recall
+issues.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 407.828, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 407.828,
+3 to read as follows:
+1 407.828. 1. Notwithstanding any provision in a
+2 franchise to the contrary, each franchisor shall specify in
+3 writing to each of its franchisees in this state the
+4 franchisee's obligations for preparation, delivery, and
+5 warranty service on its products. The franchisor shall
+6 fairly and reasonably compensate the franchisee for
+7 preparation, delivery, and warranty service required of the
+8 franchisee by the franchisor. The franchisor shall provide
+9 the franchisee with the schedule of compensation to be paid
+10 to the franchisee for parts, labor, and service, and the
+11 time allowance for the performance of the labor and service
+12 for the franchisee's obligations for preparation, delivery,
+13 [and] warranty, and recall service.
+14 2. The schedule of compensation shall include
+15 reasonable compensation for diagnostic work, as well as
+16 repair service and labor for the franchisee to meet its
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 558 2
+17 obligations for preparation, delivery, and warranty
+18 service. The schedule shall also include reasonable and
+19 adequate time allowances for the diagnosis and performance
+20 of preparation, delivery, and warranty service to be
+21 performed in a careful and professional manner. In the
+22 determination of what constitutes reasonable compensation
+23 for labor and service pursuant to this section, the
+24 principal factor to be given consideration shall be the
+25 prevailing wage rates being charged for similar labor and
+26 service by the franchisee for similar labor and service to
+27 retail customers for nonwarranty labor and service. The
+28 primary factor in determining reasonable compensation for
+29 parts under this section shall be the amount charged by the
+30 franchisee for similar parts to retail customers for
+31 nonwarranty parts.
+32 3. A franchisor shall perform all warranty
+33 obligations, including recall notices; include in written
+34 notices of franchisor recalls to new motor vehicle owners
+35 and franchisees the expected date by which necessary parts
+36 and equipment will be available to franchisees for the
+37 correction of the defects; and compensate any of the
+38 franchisees in this state for repairs required by the
+39 recall. Compensation for parts and labor for recall repairs
+40 shall be determined under subsection 2 of this section.
+41 4. No franchisor shall require a franchisee to submit
+42 a claim authorized under this section sooner than thirty
+43 days after the franchisee completes the preparation,
+44 delivery, or warranty service authorizing the claim for
+45 preparation, delivery, or warranty service. All claims made
+46 by a franchisee under this section shall be paid within
+47 thirty days after their approval. All claims shall be
+48 either approved or disapproved by the franchisor within
+
+SB 558 3
+49 thirty days after their receipt on a proper form generally
+50 used by the franchisor and containing the usually required
+51 information therein. Any claims not specifically
+52 disapproved in writing within thirty days after the receipt
+53 of the form shall be considered to be approved and payment
+54 shall be made within fifteen days thereafter. A franchisee
+55 shall not be required to maintain defective parts for more
+56 than thirty days after submission of a claim.
+57 5. A franchisor shall compensate the franchisee for
+58 franchisor-sponsored sales or service promotion events,
+59 including but not limited to, rebates, programs, or
+60 activities in accordance with established written guidelines
+61 for such events, programs, or activities, which guidelines
+62 shall be provided to each franchisee.
+63 6. No franchisor shall require a franchisee to submit
+64 a claim authorized under subsection 5 of this section sooner
+65 than thirty days after the franchisee becomes eligible to
+66 submit the claim. All claims made by a franchisee pursuant
+67 to subsection 5 of this section for promotion events,
+68 including but not limited to rebates, programs, or
+69 activities shall be paid within ten days after their
+70 approval. All claims shall be either approved or
+71 disapproved by the franchisor within thirty days after their
+72 receipt on a proper form generally used by the franchisor
+73 and containing the usually required information therein.
+74 Any claim not specifically disapproved in writing within
+75 thirty days after the receipt of this form shall be
+76 considered to be approved and payment shall be made within
+77 fifteen days.
+78 7. In calculating the retail rate customarily charged
+79 by the franchisee for parts, service, and labor, the
+80 following work shall not be included in the calculation:
+
+SB 558 4
+81 (1) Repairs for franchisor, manufacturer, or
+82 distributor special events, specials, or promotional
+83 discounts for retail customer repairs;
+84 (2) Parts sold at wholesale;
+85 (3) Engine assemblies and transmission assemblies;
+86 (4) Routine maintenance not covered under any retail
+87 customer warranty, such as fluids, filters, and belts not
+88 provided in the course of repairs;
+89 (5) Nuts, bolts, fasteners, and similar items that do
+90 not have an individual part number;
+91 (6) Tires; and
+92 (7) Vehicle reconditioning.
+93 8. If a franchisor, manufacturer, importer, or
+94 distributor furnishes a part or component to a franchisee,
+95 at no cost, to use in performing repairs under a recall,
+96 campaign service action, or warranty repair, the franchisor
+97 shall compensate the franchisee for the part or component in
+98 the same manner as warranty parts compensation under this
+99 section by compensating the franchisee at the average markup
+100 on the cost for the part or component as listed in the price
+101 schedule of the franchisor, manufacturer, importer, or
+102 distributor, less the cost for the part or component. This
+103 subsection shall not apply to entire engine assemblies,
+104 propulsion engine assemblies, including electric vehicle
+105 batteries, or entire transmission assemblies.
+106 9. A franchisor shall not require a franchisee to
+107 establish the retail rate customarily charged by the
+108 franchisee for parts, service, or labor by an unduly
+109 burdensome or time-consuming method or by requiring
+110 information that is unduly burdensome or time consuming to
+111 provide, including, but not limited to, part-by-part or
+112 transaction-by-transaction calculations. A franchisee shall
+
+SB 558 5
+113 not request a franchisor to approve a different labor rate
+114 or parts rate more than [twice in one] once per calendar
+115 year.
+116 10. If a franchisee submits any claim under this
+117 section to a franchisor that is incomplete, inaccurate, or
+118 lacking any information usually required by the franchisor,
+119 then the franchisor shall promptly notify the franchisee,
+120 and the time limit to submit the claim shall be extended for
+121 a reasonable length of time, not less than five business
+122 days following notice by the franchisor to the franchisee,
+123 for the franchisee to provide the complete, accurate, or
+124 lacking information to the franchisor.
+125 11. (1) A franchisor may only audit warranty, sales,
+126 or incentive claims and charge-back to the franchisee
+127 unsubstantiated claims for a period of twelve months
+128 following payment, subject to all of the provisions of this
+129 section. Furthermore, if the franchisor has good cause to
+130 believe that a franchisee has submitted fraudulent claims,
+131 then the franchisor may only audit suspected fraudulent
+132 warranty, sales, or incentive claims and charge-back to the
+133 franchisee fraudulent claims for a period of two years
+134 following payment, subject to all provisions of this section.
+135 (2) A franchisor shall not require documentation for
+136 warranty, sales, or incentive claims more than twelve months
+137 after the claim was paid.
+138 (3) Prior to requiring any charge-back, reimbursement,
+139 or credit against a future transaction arising out of an
+140 audit, the franchisor shall submit written notice to the
+141 franchisee along with a copy of its audit and the detailed
+142 reason for each intended charge-back, reimbursement, or
+143 credit.
+
+SB 558 6
+144 12. A franchisee may file a complaint with the
+145 administrative hearing commission pursuant to section
+146 407.822 within sixty days after receipt of any written
+147 notice by a franchisor of any adverse decision on any claim
+148 for reimbursement submitted pursuant to this section,
+149 including, but not limited to, specific claims for
+150 reimbursement in individual warranty repair transactions,
+151 and requests for an increase in labor or parts rate. If a
+152 complaint is filed within the sixty days, then the denial or
+153 reduction of reimbursement, denial of a request for an
+154 increase in labor or parts rate, charge-back, or other
+155 determination by a franchisor which is adverse to a
+156 franchisee shall be stayed pending a hearing and
+157 determination of the matter under section 407.822. The
+158 franchisor shall file an answer to the complaint within
+159 thirty days after service of the complaint. If, following a
+160 hearing which shall be held within sixty days following
+161 service of the franchisor's answer, the administrative
+162 hearing commission determines that a franchisor has violated
+163 any requirements of this section, then the denial or
+164 reduction of reimbursement, denial of a request for an
+165 increase in labor or parts rate, or charge-back shall be
+166 void and the franchisor shall, within fifteen days of the
+167 commission's order, fairly compensate the franchisee as
+168 required by the provisions of this section. Section 407.835
+169 shall apply to proceedings pursuant to this section.
+✓

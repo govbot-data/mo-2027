@@ -1,0 +1,1128 @@
+Title: 
+Official Title: 
+Source: versions - 1121S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 79
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR DEERING.
+1121S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 523.001, 523.010, 523.020, 523.030, 523.039, 523.040, 523.045, 523.250,
+523.253, 523.256, and 523.265, RSMo, and section 523.061 as enacted by house bill
+no. 1606, one hundred first general assembly, second regular session, and section
+523.061 as enacted by house bill no. 1944, ninety-third general assembly, second
+regular session, and to enact in lieu thereof twelve new sections relating to
+condemnation proceedings, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 523.001, 523.010, 523.020, 523.030,
+2 523.039, 523.040, 523.045, 523.250, 523.253, 523.256, and
+3 523.265, RSMo, and section 523.061 as enacted by house bill no.
+4 1606, one hundred first general assembly, second regular
+5 session, and section 523.061 as enacted by house bill no. 1944,
+6 ninety-third general assembly, second regular session, are
+7 repealed and twelve new sections enacted in lieu thereof, to be
+8 known as sections 523.001, 523.010, 523.015, 523.030, 523.039,
+9 523.040, 523.045, 523.061, 523.250, 523.253, 523.256, and
+10 523.265, to read as follows:
+1 523.001. For the purposes of this chapter, the
+2 following terms shall mean:
+3 (1) "Beginning farmer or rancher", an individual or
+4 entity who:
+5 (a) Has not operated a farm or ranch, or who has
+6 operated a farm or ranch for not more than ten consecutive
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 79 2
+7 years. The requirement of this paragraph applies to all
+8 members of an entity;
+9 (b) Materially and substantially participates in the
+10 operation of the farm or ranch;
+11 (c) Is a resident of this state; and
+12 (d) Is a taxpayer who:
+13 a. Has filed at least one but not more than ten
+14 Internal Revenue Service Schedule F (Form 1040) Profit or
+15 Loss From Farming forms since turning eighteen years of age;
+16 or
+17 b. Is approved for a beginning farmer loan through the
+18 United States Department of Agriculture's Farm Service
+19 Agency beginning farmer direct or guaranteed loan program.
+20 For the purposes of the definition of a "beginning farmer or
+21 rancher" for this chapter, simply owning agricultural or
+22 horticultural real property and accepting lease payments
+23 from a tenant does not qualify as the operation of a farm or
+24 ranch;
+25 (2) "Beginning farmer taking", any taking of real
+26 property owned by a person qualified as a beginning farmer
+27 or rancher and such real property is currently being
+28 utilized as a farm or ranch by the beginning farmer or
+29 rancher;
+30 (3) "Farm or ranch", includes a producer raising or
+31 growing a product, selling that product, and that has not
+32 further processed or modified the product;
+33 (4) "Fair market value", the value of the property
+34 taken after considering comparable sales in the area,
+35 capitalization of income, and replacement cost less
+36 depreciation, singularly or in combination, as appropriate,
+37 and additionally considering the value of the property based
+
+SB 79 3
+38 upon its highest and best use, using generally accepted
+39 appraisal practices. If less than the entire property is
+40 taken, fair market value shall mean the difference between
+41 the fair market value of the entire property immediately
+42 prior to the taking and the fair market value of the
+43 remaining or burdened property immediately after the taking,
+44 including consideration of the damage the condemning
+45 authority's proposed use of the condemned property shall
+46 cause to the remaining or burdened property if such proposed
+47 use of the condemned property shall reduce the value of the
+48 remaining or burdened property. The term "fair market
+49 value" shall not include any increase in the value of the
+50 remaining or burdened property caused by the condemning
+51 authority's proposed use of the condemned property;
+52 [(2)] (5) "Heritage value", the value assigned to any
+53 real property, including but not limited to real property
+54 owned by a business enterprise with fewer than one hundred
+55 employees, that has been owned within the same family for
+56 [fifty] thirty or more years, such value to be fifty percent
+57 of fair market value;
+58 [(3)] (6) "Homestead taking", any taking of a dwelling
+59 owned by the property owner and functioning as the owner's
+60 primary place of residence or any taking of the owner's
+61 property within three hundred feet of the owner's primary
+62 place of residence [that prevents the owner from utilizing
+63 the property in substantially the same manner as it is
+64 currently being utilized]. The term "homestead taking"
+65 shall not apply if a property owner constructs their primary
+66 place of residence within three hundred feet of an existing
+67 easement right-of-way and a condemning authority
+68 subsequently condemns the owner's real property to increase,
+69 widen, or modify such easement right-of-way.
+
+SB 79 4
+1 523.010. 1. In case land, or other property, is
+2 sought to be appropriated by any road, railroad, street
+3 railway, telephone, telegraph or any electrical corporation
+4 organized for the manufacture or transmission of electric
+5 current for light, heat or power, including the
+6 construction, when that is the case, of necessary dams and
+7 appurtenant canals, flumes, tunnels and tailraces and
+8 including the erection, when that is the case, of necessary
+9 electric steam powerhouses, hydroelectric powerhouses and
+10 electric substations or any oil, pipeline or gas corporation
+11 engaged in the business of transporting or carrying oil,
+12 liquid fertilizer solutions, or gas by means of pipes or
+13 pipelines laid underneath the surface of the ground, or
+14 other corporation created under the laws of this state for
+15 public use, and such corporation and the owners cannot agree
+16 upon the proper compensation to be paid, or in the case the
+17 owner is incapable of contracting, be unknown, or be a
+18 nonresident of the state, such corporation may apply to the
+19 circuit court of the county of this state where such land or
+20 any part thereof lies by petition setting forth the general
+21 directions in which it is desired to construct its road,
+22 railroad, street railway, telephone, or telegraph line or
+23 electric line, including, when that is the case, the
+24 construction and maintenance of necessary dams and
+25 appurtenant canals, tunnels, flumes and tailraces and, when
+26 that is the case, the appropriation of land submerged by the
+27 construction of such dam, and including the erection and
+28 maintenance, when that is the case, of necessary electric
+29 steam powerhouses, hydroelectric powerhouses and electric
+30 substations, or oil, pipeline, liquid fertilizer solution
+31 pipeline, or gas line over or underneath the surface of such
+32 lands, a description of the real estate, or other property,
+
+SB 79 5
+33 which the company seeks to acquire; the names of the owners
+34 thereof, if known; or if unknown, a pertinent description of
+35 the property whose owners are unknown and praying the
+36 appointment of three disinterested residents of the county,
+37 as commissioners, or a jury, to assess the damages which
+38 such owners may severally sustain in consequence of the
+39 establishment, erection and maintenance of such road,
+40 railroad, street railway, telephone, telegraph line, or
+41 electrical line including damages from the construction and
+42 maintenance of necessary dams and the condemnation of land
+43 submerged thereby, and the construction and maintenance of
+44 appurtenant canals, flumes, tunnels and tailraces and the
+45 erection and maintenance of necessary electric steam
+46 powerhouses, hydroelectric powerhouses and electric
+47 substations, or oil, pipeline, or gas line over or
+48 underneath the surface of such lands; to which petition the
+49 owners of any or all as the plaintiff may elect of such
+50 parcels as lie within the county or circuit may be made
+51 parties defendant by names if the names are known, and by
+52 the description of the unknown owners of the land therein
+53 described if their names are unknown.
+54 2. If the proceedings seek to affect the lands of
+55 persons under conservatorship, the conservators must be made
+56 parties defendant. If the present owner of any land to be
+57 affected has less estate than a fee, the person having the
+58 next vested estate in remainder may at the option of the
+59 petitioners be made party defendant; but if such
+60 remaindermen are not made parties, their interest shall not
+61 be bound by the proceedings.
+62 3. It shall not be necessary to make any persons party
+63 defendants in respect to their ownership unless they are
+64 either in actual possession of the premises to be affected
+
+SB 79 6
+65 claiming title or having a title of the premises appearing
+66 of record upon the proper records of the county.
+67 4. Except as provided in subsection 5 of this section,
+68 nothing in this chapter shall be construed to give a public
+69 utility, as defined in section 386.020, or a rural electric
+70 cooperative, as provided in chapter 394, the power to
+71 condemn property which is currently used by another provider
+72 of public utility service, including a municipality or a
+73 special purpose district, when such property is used or
+74 useful in providing utility services, if the public utility
+75 or cooperative seeking to condemn such property, directly or
+76 indirectly, will use or proposes to use the property for the
+77 same purpose, or a purpose substantially similar to the
+78 purpose for which the property is being used by the provider
+79 of the public utility service.
+80 5. A public utility or a rural electric cooperative
+81 may only condemn the property of another provider of public
+82 utility service, even if the property is used or useful in
+83 providing utility services by such provider, if the
+84 condemnation is necessary for the public purpose of
+85 acquiring a nonexclusive easement or right-of-way across the
+86 property of such provider and only if the acquisition will
+87 not materially impair or interfere with the current use of
+88 such property by the utility or cooperative and will not
+89 prevent or materially impair such provider of public utility
+90 service from any future expansion of its facilities on such
+91 property.
+92 6. If a public utility or rural electric cooperative
+93 seeks to condemn the property of another provider of public
+94 utility service, and the conditions in subsection 4 of this
+95 section do not apply, this section does not limit the
+
+SB 79 7
+96 condemnation powers otherwise possessed by such public
+97 utility or rural electric cooperative.
+98 7. Suits in inverse condemnation or involving
+99 dangerous conditions of public property against a municipal
+100 corporation established under Article VI, Section 30(a) of
+101 the Missouri Constitution shall be brought only in the
+102 county where such land or any part thereof lies.
+103 8. For purposes of this chapter, the authority for an
+104 electrical corporation as defined in section 386.020, except
+105 for an electrical corporation operating under a cooperative
+106 business plan as described in section 393.110, to condemn
+107 property for purposes of constructing an electric plant
+108 subject to a certificate of public convenience and necessity
+109 under subsection 1 of section 393.170 shall not extend to
+110 the construction of a merchant transmission line with
+111 Federal Energy Regulatory Commission negotiated rate
+112 authority unless such line has a substation or converter
+113 station located in Missouri which is capable of delivering
+114 an amount of its electrical capacity to electrical customers
+115 in this state that is greater than or equal to the
+116 proportionate number of miles of the line that passes
+117 through the state. The provisions of this subsection shall
+118 not apply to applications filed pursuant to section 393.170
+119 prior to August 28, 2022.
+120 9. For purposes of this chapter, the authority of any
+121 corporation set forth in subsection 1 of this section to
+122 condemn property shall not extend to:
+123 (1) The construction or erection of any plant, tower,
+124 panel, or facility that utilizes, captures, or converts wind
+125 or air currents to generate, manufacture, or store
+126 electricity; or
+
+SB 79 8
+127 (2) The construction or erection of any plant, tower,
+128 panel, or facility that utilizes, captures, or converts the
+129 light or heat generated by the sun to generate, manufacture,
+130 or store electricity.
+131 10. Subject to the provisions of subsection 8 of this
+132 section, but notwithstanding the provisions of subsection 9
+133 of this section to the contrary, the authority of any
+134 corporation set forth in subsection 1 of this section to
+135 condemn property shall extend to acquisition of rights
+136 needed to construct, operate, and maintain collection lines,
+137 distribution lines, transmission lines, communications
+138 lines, substations, switchyards, and other facilities needed
+139 to collect and deliver energy generated or manufactured by
+140 the facilities described in subsection 9 of this section to
+141 the distribution or transmission grid.
+1 523.015. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Condemning authority", any corporation, political
+4 subdivision, cooperative, or person with the authority to
+5 condemn real property pursuant to this chapter or any other
+6 provision of law;
+7 (2) "Political subdivision":
+8 (a) Any agency or unit of this state;
+9 (b) Any county of this state;
+10 (c) Any municipality of this state;
+11 (d) Any agency or unit authorized to levy taxes or
+12 empowered to cause taxes to be levied which now is, or
+13 hereafter shall be, authorized to acquire real property by
+14 eminent domain;
+15 (e) Any township, city, town, village, school, road,
+16 drainage, sewer, and levee district, and any other public
+
+SB 79 9
+17 subdivision, public corporation, or public quasi-corporation
+18 having the power to tax; or
+19 (f) Any other entity empowered to exercise eminent
+20 domain authority pursuant to this chapter or any other
+21 provision of law;
+22 (3) "Vegetation", woody vegetation such as trees,
+23 shrubs, brush, and other woody plant growth. The term
+24 "vegetation" shall not include grasses or other herbaceous
+25 plants.
+26 2. (1) If any condemning authority acquires any
+27 easement in this state by voluntary means or by
+28 condemnation, the condemning authority shall give adequate
+29 written notice that such condemning authority, or its
+30 agents, employees, contractors, or surveyors will enter upon
+31 the easement before entering such easement, unless the
+32 condemning authority has to enter onto such real property in
+33 an emergency to make repairs to avoid or remedy disruptions
+34 of utility service, or to prevent any threat to the life or
+35 property of any person.
+36 (2) For purposes of this subsection, a condemning
+37 authority provides adequate written notice when it delivers,
+38 or attempts to deliver, notice by mail, electronic
+39 communication, personal delivery, conspicuous posting on the
+40 affected real property, or, for work affecting multiple
+41 contiguous properties, standardized posting at the beginning
+42 and end of the work area and at such additional locations as
+43 are reasonably necessary. Notice mailed to the address
+44 shown in the condemning authority's records or the most
+45 recently available public property or tax records shall be
+46 deemed sufficient. A condemning authority is not required
+47 to conduct a title examination or research beyond its
+48 existing records and readily accessible public records
+
+SB 79 10
+49 solely to identify or locate a real property owner. The
+50 inability to identify, locate, or obtain a response from a
+51 real property owner after reasonable diligence does not
+52 delay or prohibit otherwise lawful work. This section does
+53 not modify an express notice requirement contained in a
+54 recorded easement or written agreement known to the
+55 condemning authority, convert a notice into a requirement to
+56 obtain consent, or restrict emergency work necessary to
+57 protect public safety, restore service, or preserve the
+58 safety and reliability of the utility or infrastructure
+59 system.
+60 3. If any condemning authority acquires any easement
+61 in this state by voluntary means or by condemnation, and
+62 subsequently cuts, clears, or otherwise kills any trees or
+63 vegetation upon or within the easement, the condemning
+64 authority which actually commits the cutting, clearing, or
+65 killing of the trees or vegetation shall, within a
+66 reasonable period of time no more than one hundred eighty
+67 days after the cutting, clearing, or killing and at its own
+68 expense, entirely remove all such trees or vegetation from
+69 the easement, unless otherwise agreed in writing with the
+70 owner of the real property over which the easement exists.
+71 4. If any condemning authority acquires any easement
+72 in this state by voluntary means or by condemnation, and
+73 subsequently cuts, clears, or otherwise kills any trees or
+74 vegetation upon or within the easement, the condemning
+75 authority which actually commits the cutting, clearing, or
+76 killing of the trees or vegetation shall, within a
+77 reasonable period of time no more than one hundred eighty
+78 days after the cutting, clearing, or killing and at its own
+79 expense, cut or grind all stumps in the easement to at least
+80 ground surface level and treat the stumps to prevent
+
+SB 79 11
+81 regrowth consistent with industry best practices, unless
+82 otherwise agreed in writing with the owner of the real
+83 property over which the easement exists.
+84 5. (1) If any condemning authority acquires any
+85 easement in this state by voluntary means or by
+86 condemnation, and subsequently disturbs, causes damage by
+87 equipment or machinery, or cuts, clears, or otherwise kills
+88 any tree, vegetation, grass, crops, earthwork, or terrace
+89 within the easement, or creates or causes any ruts, the
+90 condemning authority which actually commits the disturbance,
+91 damage, cutting, clearing, or killing of the trees,
+92 vegetation, grass, crops, earthwork, or terrace shall, at
+93 its own expense, repair the damage and reseed any affected
+94 area within a reasonable period of time no more than one
+95 hundred eighty days after the damage is caused, utilizing
+96 best practices for erosion control as set forth by the state
+97 soil and water districts commission, unless otherwise agreed
+98 in writing with the owner of the real property over which
+99 the easement exists.
+100 (2) For purposes of this subsection, if the damage is
+101 caused during the initial construction of the project, the
+102 condemning authority which actually commits the disturbance,
+103 damage, cutting, clearing, or killing shall repair the
+104 damage and reseed any affected area within a reasonable
+105 period of time no more than one hundred eighty days after
+106 the project is placed in service. As used in this
+107 subdivision, the term "placed in service" means the date of
+108 the initial:
+109 (a) Energization of an electric line;
+110 (b) Activation of a natural gas line; or
+111 (c) Opening of the project for public use.
+
+SB 79 12
+112 6. If any condemning authority acquires any easement
+113 in this state by voluntary means or by condemnation, and
+114 subsequently abandons or ceases to utilize or maintain any
+115 plant, pipe, line, tower, or any other facility built upon
+116 such easement for a period of ten consecutive years unless
+117 the condemning authority is able to make a reasonable
+118 showing that it has good faith plans to make future use of
+119 the easement, the condemning authority shall, at its own
+120 expense, remove from the real property all above ground
+121 components of such plant, pipe, line, tower, or any other
+122 facility, and shall repair and reseed any affected area
+123 utilizing best practices for erosion control as set forth by
+124 the state soil and water districts commission, unless
+125 otherwise agreed in writing with the owner of the real
+126 property over which the easement exists.
+127 7. (1) If any condemning authority acquires any
+128 easement in this state by voluntary means or by
+129 condemnation, and subsequently abandons or ceases to utilize
+130 or maintain any plant, pipe, line, or any other facility
+131 built upon such easement for a period of ten consecutive
+132 years unless the condemning authority is able to make a
+133 showing that it has good faith plans to make future use of
+134 the easement, the condemning authority shall:
+135 (a) Decommission the plant, pipe, line, or any other
+136 facility in a manner that renders it safe and prevents the
+137 accumulation, release, or migration of hazardous or
+138 potentially hazardous substances. Such decommissioning
+139 shall include, as applicable, emptying, purging, blowing
+140 out, or otherwise removing residual contents from the plant,
+141 pipe, line, or any other facility and taking any other
+142 measures reasonably necessary to ensure the pipeline or
+
+SB 79 13
+143 facility does not pose a threat to public health, safety, or
+144 property; and
+145 (b) Upon notification from the owner of the real
+146 property over which the easement exists that the plant,
+147 pipe, line, or any other facility, or a portion thereof is
+148 exposed, uncovered, or otherwise situated such that its
+149 presence and location are readily observable or detectable
+150 by a person exercising ordinary visual observation, without
+151 the need for excavation, specialized equipment, or
+152 subsurface locating technology, at its own expense, within a
+153 reasonable period of time following notification of the
+154 owner no later than one hundred eighty days after receipt of
+155 the owner's notification, using industry best practices,
+156 remove from the real property all components of such plant,
+157 pipe, line, tower, or any other facility located between
+158 ground surface and at least eighteen inches of depth below
+159 ground, and shall repair and reseed any affected area
+160 utilizing best practices for erosion control as set forth by
+161 the state soil and water districts commission, unless
+162 otherwise agreed in writing with the owner of the real
+163 property over which the easement exists.
+164 (2) If any condemning authority acquires any easement
+165 in this state by voluntary means or by condemnation, and
+166 does not abandon or cease to utilize or maintain any plant,
+167 pipe, line, or any other facility built upon such easement
+168 and is otherwise active and operational, and receives
+169 notification from the owner of the real property over which
+170 the easement exists that the plant, pipe, line, or any other
+171 facility, or a portion thereof is exposed, uncovered, or
+172 otherwise situated such that its presence and location are
+173 readily observable or detectable by a person exercising
+174 ordinary visual observation, without the need for
+
+SB 79 14
+175 excavation, specialized equipment, or subsurface locating
+176 technology, the condemning authority shall repair, secure,
+177 or otherwise remediate the exposed plant, pipe, line, or any
+178 other facility to a depth of at least eighteen inches below
+179 ground level within a reasonable period of time following
+180 notification from the owner no later than ninety days after
+181 receipt of the owner's notification, unless otherwise agreed
+182 in writing with the owner of the real property over which
+183 the easement exists.
+184 (3) For purposes of this subsection, if a portion of
+185 the plant, pipe, line, or any other facility is
+186 intentionally exposed or uncovered, including, but not
+187 limited to, features such as waterway or ditch crossings,
+188 the condemning authority need not repair, secure, or
+189 otherwise remediate the facilities as set forth in this
+190 subsection.
+191 8. If any condemning authority acquires any easement
+192 in this state by voluntary means or by condemnation, and
+193 subsequently disturbs, causes damage to, or removes any
+194 fence, or portion thereof, owned by the real property owner
+195 to access the easement area, the condemning authority shall
+196 pay within thirty days the owner of the real property over
+197 which the easement exists the cost to repair the fence based
+198 on a written estimate of a contractor unless otherwise
+199 agreed in writing with the owner of the real property over
+200 which the easement exists. Any condemning authority shall,
+201 at its cost, make such temporary repairs to the fence
+202 necessary for the keeping or turning of livestock until
+203 payment for permanent repairs can be made to the owner of
+204 the real property over which the easement exists.
+205 9. (1) Any condemning authority that violates in any
+206 material respect the provisions of this section shall be
+
+SB 79 15
+207 liable for a civil penalty of up to one thousand dollars for
+208 each violation for each day such violation persists beyond
+209 the time to cure the damage or violation as set forth in
+210 subdivision (4) of this subsection, except that the maximum
+211 penalty for violation of the provisions of this section
+212 shall not exceed one hundred thousand dollars for any
+213 related series of violations occurring on such easement.
+214 (2) An action to recover such civil penalty may be
+215 brought by any aggrieved owner of the real property over
+216 which an easement exists, or by the attorney general or by a
+217 prosecuting attorney or circuit attorney on behalf of any
+218 aggrieved owner of the real property over which an easement
+219 exists, in the circuit court of the county where such real
+220 property is located.
+221 (3) Prior to bringing any such action, the owner of
+222 the real property shall provide written notice to the
+223 condemning authority who holds the easement, reasonably
+224 identifying the damage or violation that occurred and
+225 providing the condemning authority who holds the easement
+226 the opportunity to cure the damage or violation within sixty
+227 days from the date of the written notice, unless otherwise
+228 agreed in writing with the owner of the real property over
+229 which the easement exists. The owner of the real property
+230 may provide such written notice directly to the condemning
+231 authority's registered agent or the official secretary for a
+232 political subdivision, or the owner of the real property may
+233 alternatively submit the written notice to the office of
+234 ombudsman for property rights, which shall assist the owner
+235 of the real property in transmitting the written notice to
+236 the condemning authority who holds the easement. Notice
+237 transmitted by the office of ombudsman for property rights
+238 to the condemning authority on behalf of the aggrieved owner
+
+SB 79 16
+239 shall satisfy the notice requirement of this subsection.
+240 For notices transmitted by the office of ombudsman for
+241 property rights, the sixty-day opportunity to cure will
+242 begin to accrue once the written notice from the office of
+243 ombudsman for property rights is sent to the condemning
+244 authority.
+245 (4) If the damage or violation cannot be cured due to
+246 a particular law or regulation within sixty days after the
+247 written notice set forth in subdivision (3) of this
+248 subsection, the condemning authority who holds the easement
+249 shall notify the real property owner of the particular law
+250 or regulation requiring a delay in curing the damage or
+251 violation and shall act to remedy the damage or violation in
+252 accordance with that particular law or regulation. If the
+253 damage or violation is not cured within sixty days, or in
+254 accordance with the applicable law or regulation, then the
+255 daily civil penalty shall start to accrue.
+256 (5) All revenues from such violations collected
+257 pursuant to this subsection shall be sent to the director of
+258 the department of revenue and shall be distributed annually
+259 to the office of ombudsman for property rights.
+260 10. (1) Any owner of the real property over which an
+261 easement exists, or the attorney general or a prosecuting
+262 attorney or circuit attorney, may bring an action in the
+263 circuit court of the county where such real property is
+264 located for equitable relief to redress or restrain a
+265 violation by any condemning authority of any provision of
+266 this section. The court may grant such relief as is
+267 necessary or appropriate, including mandatory or prohibitive
+268 injunctive relief, temporary or permanent.
+269 (2) This subsection shall not apply during active
+270 construction of the project for which the condemning
+
+SB 79 17
+271 authority obtained the easement over the owner's real
+272 property.
+273 (3) As used in this subsection, the term
+274 "construction" means the actual physical activities
+275 necessary to build, install, or initially place into service
+276 the project for which the easement was obtained, including
+277 clearing, grading, excavation, trenching, installation,
+278 assembly, and initial restoration of the real property
+279 disturbed by such activities. The term "construction" shall
+280 not include routine maintenance, inspection, repair,
+281 replacement, operation, or use of the completed project or
+282 facilities.
+1 523.030. 1. Upon the filing of the petition, a
+2 summons shall be issued, giving such owner at least [ten]
+3 thirty days' notice from the date of the service of such
+4 petition of the time when said petition will be heard, which
+5 summons shall be served by the sheriff of the county, in the
+6 same manner as writs of summons are or may be by law
+7 required to be served. Such petition shall not be heard
+8 less than thirty days from the date such summons is served.
+9 If the name or residence of the owner is unknown, or if the
+10 owners, or any of them, do not reside within the state,
+11 notice of the time of hearing the petition, reciting the
+12 substance of the petition and the day fixed for the hearing
+13 thereof, shall be given by publication once each week for
+14 three consecutive weeks prior to the time of hearing the
+15 petition, in a newspaper published in the county in which
+16 the proceedings are pending, if one is published in the
+17 county, or if no newspaper is published in the county, or
+18 the publisher shall refuse to publish the same on tender of
+19 his usual charges for advertising, then by posting up said
+20 notice for three consecutive weeks at the door of the
+
+SB 79 18
+21 courthouse of the county wherein the lands or any portion of
+22 them lie.
+23 2. Upon service of the summons as set forth in
+24 subsection 1 of this section, the owner served shall have
+25 thirty days after the date of service of the summons to
+26 answer the petition by affirmation or denial of the
+27 assertions set forth therein and assert all available
+28 counterclaims and affirmative defenses. The owner may
+29 assert affirmative defenses for fraud, bad faith, and lack
+30 of statutory authority and against any ultra vires or
+31 legally unauthorized act or omission by the condemning
+32 authority, and shall have the standing to assert and
+33 prosecute claims or counterclaims for the same. If the
+34 owner answers or sets forth counterclaims or affirmative
+35 defenses to the petition, all rights of full discovery shall
+36 be afforded to the parties as those set forth for civil
+37 cases under the Missouri supreme court rules of civil
+38 procedure. All discovery shall be completed within sixty
+39 days after the date of service of the summons, provided that
+40 such discovery shall be served upon a party to the court
+41 proceeding within thirty days after the date of the service
+42 of summons. The court may extend discovery for an
+43 additional period not to exceed thirty days upon a showing
+44 of good cause. No further extensions shall be granted by
+45 the court except upon a finding of extraordinary
+46 circumstances.
+47 3. Failure of an owner to answer a petition filed
+48 pursuant to subsection 2 of this section within thirty days
+49 of service of the summons shall not be deemed a default of
+50 the owner's rights to a hearing pursuant to this section and
+51 section 523.040.
+
+SB 79 19
+52 4. At the initial hearing of the petition as set forth
+53 in the summons required by this section, the condemning
+54 authority shall have the burden to prove by clear and
+55 convincing evidence that the condemning authority has the
+56 statutory authority to condemn the real property at issue in
+57 such petition and that, more likely than not, such
+58 condemning authority has followed its own enacting and
+59 empowering statutes, rules, bylaws, and if applicable,
+60 tariffs, area certificates, and certificates of convenience
+61 and necessity as approved by the public service commission
+62 in pursuing condemnation of the owner's property.
+63 5. It is the public policy of this state that the
+64 rights of private property owners be protected against
+65 unlawful or abusive exercises of condemnation authority.
+66 This chapter shall be liberally construed in favor of the
+67 private property owner and against condemning authorities to
+68 promote this public policy.
+1 523.039. 1. In all eminent domain proceedings filed
+2 after December 31, 2006, except as otherwise provided
+3 elsewhere in this chapter, just compensation for condemned
+4 property shall be determined under one of the [three] four
+5 following subdivisions, whichever yields the highest
+6 compensation, as applicable to the particular type of
+7 property and taking:
+8 (1) An amount equivalent to the fair market value of
+9 such property, plus compensation equal to the amount of any
+10 federal, state, or local property taxes or capital gains
+11 taxes owed by owner of the condemned property as a
+12 consequence of the eminent domain proceeding;
+13 (2) For condemnations that result in a homestead
+14 taking, an amount equivalent to the fair market value of
+15 such property multiplied by one hundred twenty-five percent,
+
+SB 79 20
+16 plus compensation equal to the amount of any federal, state,
+17 or local property taxes or capital gains taxes owed by owner
+18 of the condemned property as a consequence of the eminent
+19 domain proceeding; [or]
+20 (3) For condemnations of property [that result in any
+21 taking that prevents the owner from utilizing property in
+22 substantially the same manner as it was currently being
+23 utilized on the day of the taking and] involving property
+24 owned within the same family for [fifty] thirty or more
+25 years, an amount equivalent to the sum of the fair market
+26 value and heritage value, plus compensation equal to the
+27 amount of any federal, state, or local property taxes or
+28 capital gains taxes owed by owner of the condemned property
+29 as a consequence of the eminent domain proceeding. For the
+30 purposes of this subdivision, family ownership of property
+31 may be established through evidence of ownership by
+32 children, grandchildren, siblings, or nephews or nieces of
+33 the family member owning the property [fifty] thirty years
+34 prior to the taking; and in addition, may be established
+35 through marriage or adoption by such family members. If any
+36 entity owns the real property, members of the family shall
+37 have an ownership interest in more than fifty percent of the
+38 entity in order to be within the family line of ownership
+39 for the purposes of this subdivision. The property owner
+40 shall have the burden of proving to the commissioners or
+41 court that the property has been owned within the same
+42 family for [fifty] thirty or more years; or
+43 (4) For condemnations that result in a beginning
+44 farmer taking, an amount equivalent to the fair market value
+45 of such property multiplied by one hundred twenty-five
+46 percent plus compensation equal to the amount of any
+47 federal, state, or local property taxes or capital gains
+
+SB 79 21
+48 taxes owed by the owner of the condemned property as a
+49 consequence of the eminent domain proceeding.
+50 2. (1) For all eminent domain proceedings filed by
+51 the state highways and transportation commission prior to
+52 December 31, 2031, just compensation for condemned property
+53 shall be determined under one of the three following
+54 paragraphs, whichever yields the highest compensation, as
+55 applicable to the particular type of property and taking:
+56 (a) An amount equivalent to the fair market value of
+57 such property;
+58 (b) For condemnations that result in a homestead
+59 taking, an amount equivalent to the fair market value of
+60 such property multiplied by one hundred twenty-five percent;
+61 or
+62 (c) For condemnations of property that result in any
+63 taking that prevents the owner from utilizing property in
+64 substantially the same manner as it was currently being
+65 utilized on the day of the taking and involving property
+66 owned within the same family for fifty or more years, an
+67 amount equivalent to the sum of the fair market value and
+68 heritage value, with heritage value in this subdivision
+69 being based upon the property being owned within the same
+70 family for fifty or more years. For the purposes of this
+71 subdivision, family ownership of property may be established
+72 through evidence of ownership by children, grandchildren,
+73 siblings, or nephews or nieces of the family member owning
+74 the property fifty years prior to the taking; and in
+75 addition, may be established through marriage or adoption by
+76 such family members. If any entity owns the real property,
+77 members of the family shall have an ownership interest in
+78 more than fifty percent of the entity in order to be within
+79 the family line of ownership for the purposes of this
+
+SB 79 22
+80 subdivision. The property owner shall have the burden of
+81 proving to the commissioners or court that the property has
+82 been owned within the same family for fifty or more years.
+83 (2) For all eminent domain proceedings filed by the
+84 state highways and transportation commission prior to
+85 December 31, 2031, no determination or compensation shall be
+86 made for a beginning farmer taking.
+87 (3) For any eminent domain proceedings filed by the
+88 state highways and transportation commission on or after
+89 January 1, 2032, just compensation shall be determined
+90 pursuant to subsection 1 of this section.
+91 3. For eminent domain proceedings of any agricultural
+92 or horticultural property by an electrical corporation as
+93 defined in section 386.020, except for an electrical
+94 corporation operating under a cooperative business plan as
+95 described in section 393.110, for the purposes of
+96 constructing an electric plant subject to a certificate of
+97 convenience and necessity under subsection 1 of section
+98 393.170 just compensation shall be an amount equivalent to
+99 fair market value multiplied by one hundred fifty percent,
+100 as determined by the court, plus compensation equal to the
+101 amount of any federal, state, or local property taxes or
+102 capital gains taxes owed by owner of the condemned property
+103 as a consequence of the eminent domain proceeding. The
+104 provisions of this subsection shall not apply to
+105 applications filed pursuant to section 393.170 prior to
+106 August 28, 2022.
+1 523.040. 1. The court, or judge thereof in vacation,
+2 on being satisfied that due notice of the pendency of the
+3 petition has been given, and that the condemning authority
+4 has proven by clear and convincing evidence that the
+5 condemning authority has the statutory authority to condemn
+
+SB 79 23
+6 the property at issue in such petition and, more likely than
+7 not, that such condemning authority has followed its own
+8 enacting and empowering statutes, rules, bylaws, and if
+9 applicable, tariffs, area certificates, and certificates of
+10 convenience and necessity as approved by the public service
+11 commission in pursuing condemnation of the owner's property
+12 as set forth in section 523.030, shall appoint three
+13 disinterested commissioners, who shall be residents of the
+14 county in which the real estate or a part thereof is
+15 situated, and in any city not within a county, any county
+16 with a charter form of government and with more than one
+17 million inhabitants, or any county with a charter form of
+18 government and with more than six hundred thousand but fewer
+19 than seven hundred thousand inhabitants at least one of the
+20 commissioners shall be either a licensed real estate broker
+21 or a state-licensed or state-certified real estate
+22 appraiser, to assess the damages which the owners may
+23 severally sustain by reason of such appropriation, who,
+24 within forty-five days after appointment by the court, which
+25 forty-five days may be extended by the court to a date
+26 certain with good cause shown, after applying the definition
+27 of fair market value contained in subdivision (1) of section
+28 523.001, and after having viewed the property, shall return
+29 to the clerk of such court, under oath, their report in
+30 duplicate of such assessment of damages, setting forth the
+31 amount of damages allowed to the person or persons named as
+32 owning or claiming the tract of land condemned, and should
+33 more than one tract be condemned in the petition, then the
+34 damages allowed to the owner, owners, claimant or claimants
+35 of each tract, respectively, shall be stated separately,
+36 together with a specific description of the tracts for which
+37 such damages are assessed; and the clerk shall file one copy
+
+SB 79 24
+38 of said report in his office and record the same in the
+39 order book of the court, and he shall deliver the other
+40 copy, duly certified by him, to the recorder of deeds of the
+41 county where the land lies (or to the recorder of deeds of
+42 the City of St. Louis, if the land lies in said city) who
+43 shall record the same in his office, and index each tract
+44 separately as provided in section 59.440, and the fee for so
+45 recording shall be taxed by the clerk as costs in the
+46 proceedings; and thereupon such company shall pay to the
+47 clerk the amount thus assessed for the party in whose favor
+48 such damages have been assessed; and on making such payment
+49 it shall be lawful for such company to hold the interest in
+50 the property so appropriated for the uses prescribed in this
+51 section; and upon failure to pay the assessment, the court
+52 may, upon motion and notice by the party entitled to such
+53 damages, enforce the payment of the same by execution,
+54 unless the said company shall, within ten days from the
+55 return of such assessment, elect to abandon the proposed
+56 appropriation of any parcel of land, by an instrument in
+57 writing to that effect, to be filed with the clerk of the
+58 court, and entered on the minutes of the court, and as to so
+59 much as is thus abandoned, the assessment of damages shall
+60 be void.
+61 2. Prior to the issuance of any report under
+62 subsection 1 of this section, a commissioner shall notify
+63 all parties named in the condemnation petition no less than
+64 ten days prior to the commissioners' viewing of the property
+65 of the named parties' opportunity to accompany the
+66 commissioners on the commissioners' viewing of the property
+67 and of the named parties' opportunity to present information
+68 to the commissioners.
+
+SB 79 25
+69 3. The commissioners shall view the property, hear
+70 arguments, and review other relevant information that may be
+71 offered by the parties.
+72 4. In any eminent domain proceeding involving
+73 agricultural or horticultural property, for purposes of
+74 constructing an electric plant subject to a certificate of
+75 convenience and necessity under subsection 1 of section
+76 393.170 at least one of the disinterested commissioners
+77 appointed by the court shall be a farmer who has been
+78 engaged in farming, as defined in section 350.010, for a
+79 minimum of ten years in the county where such property is
+80 situated. The provisions of this subsection shall not apply
+81 to applications filed pursuant to section 393.170 prior to
+82 August 28, 2022.
+1 523.045. If, within thirty days after the filing of
+2 any condemnation commissioners' report under the provisions
+3 of section 523.040, the condemnor shall have neither paid
+4 the amount of the commissioners' award to the persons named
+5 in the petition as owning or claiming any property or rights
+6 or to the clerk of the court for such named persons nor
+7 timely filed its written election to abandon the proposed
+8 appropriation of said property or rights, then interest on
+9 the amount of any subsequent verdict for said named persons,
+10 or if there be no such verdict, then on the amount of the
+11 award, at the rate of six percent per annum from the date of
+12 filing the report shall be added to said verdict or award
+13 and paid to said named person or to the clerk for them. If,
+14 within thirty days after the filing of any such
+15 commissioners' report the condemnor shall have paid the
+16 amount of any commissioners' award to the persons named in
+17 the petition as owning or claiming any property or rights or
+18 to the clerk of the court for them and the amount of such
+
+SB 79 26
+19 award shall be superseded by a subsequent verdict or amount
+20 larger than the award paid, then interest on the amount by
+21 which such verdict exceeds the award, at the rate of six
+22 percent per annum from the date of filing the report, shall
+23 be added to the amount of the verdict; but if the amount of
+24 the award shall be superseded by a subsequent verdict or
+25 amount smaller than the award paid, then [judgment shall be
+26 entered against] said persons named shall be ordered to
+27 repay to condemnor the amount by which the award paid
+28 exceeds the amount of the verdict[, with six percent
+29 interest on such excess payment from the date of the payment
+30 of the award]. If, within thirty days after the filing of
+31 any such commissioners' report, the condemnor shall have
+32 neither paid the amount of the award to said persons or to
+33 the clerk for them nor filed its written election to abandon
+34 the appropriation, but shall thereafter timely file such
+35 written election to abandon, then the court may, upon motion
+36 filed by said persons within ten days after the filing of
+37 said election, assess against the condemnor six percent
+38 interest on the amount of the award from the date of the
+39 filing of the commissioners' report to the date of the
+40 filing of such election, enter judgment thereon and enforce
+41 payment thereof by execution or other appropriate proceeding.
+1 [523.061. After the filing of the
+2 commissioners' report pursuant to section
+3 523.040, the circuit judge presiding over the
+4 condemnation proceeding shall apply the
+5 provisions of section 523.039 and shall
+6 determine whether a homestead taking has
+7 occurred and shall determine whether heritage
+8 value is payable and shall increase the
+9 commissioners' award to provide for the
+10 additional compensation due where a homestead
+11 taking occurs or where heritage value applies,
+12 in accordance with the just compensation
+
+SB 79 27
+13 provisions of section 523.039. If a jury trial
+14 of exceptions occurs under section 523.060 and
+15 the circuit judge presiding over the
+16 condemnation proceeding has determined that a
+17 homestead taking has occurred or heritage value
+18 is payable, the circuit judge presiding over the
+19 condemnation proceeding shall apply the
+20 provisions of section 523.039 and shall increase
+21 the jury verdict to provide for the additional
+22 compensation due where a homestead taking occurs
+23 or where heritage value applies, in accordance
+24 with the just compensation provisions of section
+25 523.039. Notwithstanding any other provision of
+26 law in sections 523.001 to 523.286 to the
+27 contrary, a circuit judge who determines that
+28 heritage value is payable as provided in this
+29 section shall not increase the commissioners'
+30 award or jury verdict to provide for the
+31 additional compensation due where heritage value
+32 applies if the plaintiff is a city, town, or
+33 village that is incorporated in accordance with
+34 the laws of this state and the plaintiff moves
+35 for exclusion of the heritage value and shows
+36 after an evidentiary hearing by a preponderance
+37 of the evidence that the property taken has been:
+38 (1) Abandoned;
+39 (2) Declared a nuisance and been ordered
+40 to be vacated;
+41 (3) Demolished or repaired after notice
+42 and hearing; or
+43 (4) Materially and negatively contributed
+44 to a blighted area as that term is defined in
+45 section 99.805.]
+1 523.061. After the filing of the commissioners' report
+2 pursuant to section 523.040, the circuit judge presiding
+3 over the condemnation proceeding shall apply the provisions
+4 of section 523.039 and shall determine whether a homestead
+5 taking or beginning farmer taking has occurred and shall
+6 determine whether heritage value is payable and shall
+7 increase the commissioners' award to provide for the
+
+SB 79 28
+8 additional compensation due where a homestead taking or
+9 beginning farmer taking occurs or where heritage value
+10 applies, in accordance with the just compensation provisions
+11 of section 523.039. If a jury trial of exceptions occurs
+12 under section 523.060 and the circuit judge presiding over
+13 the condemnation proceeding has determined that a homestead
+14 taking or beginning farmer taking has occurred or that the
+15 heritage value is payable, the circuit judge presiding over
+16 the condemnation proceeding shall apply the provisions of
+17 section 523.039 and [shall determine whether a homestead
+18 taking has occurred and shall determine whether heritage
+19 value is payable and] shall increase the jury verdict to
+20 provide for the additional compensation due where a
+21 homestead taking or beginning farmer taking occurs or where
+22 heritage value applies, in accordance with the just
+23 compensation provisions of section 523.039.
+1 523.250. 1. At least sixty days before filing of a
+2 condemnation petition seeking to acquire an interest in real
+3 property, the condemning authority shall provide the owner
+4 of record of such property with a written notice concerning
+5 the intended acquisition. Such notice shall include:
+6 (1) Identification of the interest in real property to
+7 be acquired and a statement of the legal description or
+8 commonly known location of the property, including a map or
+9 exhibit of the real property with a visual depiction of the
+10 real property to be acquired;
+11 (2) The purpose or purposes for which the property is
+12 to be acquired;
+13 (3) A statement that the property owner has the right
+14 to:
+15 (a) Seek legal counsel at the owner's expense;
+
+SB 79 29
+16 (b) Make a counteroffer and engage in further
+17 negotiations;
+18 (c) Obtain such owner's own appraisal of just
+19 compensation;
+20 (d) Have just compensation determined preliminarily by
+21 court-appointed condemnation commissioners and, ultimately,
+22 by a jury;
+23 (e) Seek assistance from the office of [the] ombudsman
+24 for property rights created under section 523.277;
+25 (f) Contest the right to condemn in the condemnation
+26 proceeding; [and]
+27 (g) Exercise the rights to request vacation of an
+28 easement under the procedures and circumstances provided for
+29 in section 527.188;
+30 (h) Seek an award for heritage value, a homestead
+31 taking, or a beginning farmer taking pursuant to sections
+32 523.001, 523.039, and 523.061; and
+33 (i) Seek attorney's fees pursuant to section 523.253
+34 if the amount awarded to the property owner by the
+35 commissioners or jury is fifty percent greater than the
+36 offer made by the condemning authority; and
+37 (4) A copy of section 523.015 or a complete list of
+38 the obligations and remedies set forth in section 523.015.
+39 An owner may waive the requirements of this subsection
+40 prescribed above in a writing executed by the owner.
+41 2. The written notice required by this section shall
+42 be deposited in the United States mail, certified or
+43 registered, and with postage prepaid, addressed to the owner
+44 of record as listed in the office of the city or county
+45 assessor for the city or county in which the property is
+46 located. The receipt issued to the condemning authority by
+
+SB 79 30
+47 the United States Post Office for certified or registered
+48 mail shall constitute proof of compliance with this notice
+49 requirement; provided, however, that nothing in this section
+50 shall preclude a condemning authority from proving
+51 compliance with this notice requirement by other competent
+52 evidence.
+1 523.253. 1. A condemning authority shall present a
+2 written offer to all owners of record of the property. The
+3 offer must be made at least thirty days before filing a
+4 condemnation petition and shall be held open for the thirty-
+5 day period unless an agreement is reached sooner. The
+6 written offer presented pursuant to this section shall also
+7 include a notice that all owners of record may seek an award
+8 for heritage value, a homestead taking, or a beginning
+9 farmer taking pursuant to sections 523.001, 523.039, and
+10 523.061, a notice that all owners of record have the right
+11 to pursue attorney's fees pursuant to subsection 3 of this
+12 section, and a copy of section 523.015 or a complete list of
+13 the obligations and remedies set forth in section 523.015.
+14 The offer shall be deposited in the United States mail,
+15 certified or registered, and with postage prepaid, addressed
+16 to the owner of record as listed in the office of the city
+17 or county assessor for the city or county in which the
+18 property is located. The receipt issued to the condemning
+19 authority by the United States [Post Office] Postal Service
+20 for certified or registered mail shall constitute proof of
+21 compliance with this requirement; provided, however, that
+22 nothing in this section shall preclude a condemning
+23 authority from proving compliance with this requirement by
+24 other competent evidence. Nothing in this section shall
+25 prohibit the parties from negotiating during the thirty-day
+26 period.
+
+SB 79 31
+27 2. (1) Any condemning authority shall, at the time of
+28 the offer, provide the property owner with an appraisal or
+29 an explanation with supporting financial data for its
+30 determination of the value of the property for purposes of
+31 the offer made in subsection 1 of this section.
+32 (2) Any appraisal referred to in this section shall be
+33 made by a state-licensed or state-certified appraiser using
+34 generally accepted appraisal practices.
+35 3. In any condemnation proceeding, if the amount of
+36 just compensation awarded by the commissioners or jury is
+37 fifty percent greater than the offer made by the condemning
+38 authority prior to the condemning authority filing a
+39 petition pursuant to this section, the court shall award the
+40 just compensation award and order the condemning authority
+41 to pay to the real property owner reasonable attorney's fees
+42 incurred by the real property owner.
+1 523.256. Before a court may enter an order of
+2 condemnation, the court shall find that the condemning
+3 authority engaged in good faith negotiations prior to filing
+4 the condemnation petition. A condemning authority shall be
+5 deemed to have engaged in good faith negotiations if:
+6 (1) It has properly and timely given all notices to
+7 owners required by this chapter;
+8 (2) Its offer under section 523.253 was no lower than
+9 the amount reflected in an appraisal performed by a state-
+10 licensed or state-certified appraiser for the condemning
+11 authority, provided an appraisal is given to the owner
+12 pursuant to subsection 2 of section 523.253 or, in other
+13 cases, the offer is no lower than the amount provided in the
+14 basis for its determination of the value of the property as
+15 provided to the owner under subsection 2 of section 523.253;
+
+SB 79 32
+16 (3) For condemnation of any agricultural or
+17 horticultural property for the construction of an electrical
+18 transmission line [designed to transmit electricity at three
+19 hundred forty-five kilovolts or greater], but not for
+20 condemnation of such property by an electrical corporation
+21 operating under a cooperative business plan as described in
+22 section 393.110, for the purposes of constructing an
+23 electric plant subject to a certificate of convenience and
+24 necessity under subsection 1 of section 393.170, the total
+25 compensation package offered was no lower than the amount
+26 reflected in an appraisal performed by a state-licensed or
+27 state-certified appraiser for the condemning authority
+28 multiplied by one hundred fifty percent. The provisions of
+29 this subdivision shall not apply to applications filed
+30 pursuant to section 393.170 prior to August 28, 2022;
+31 (4) The owner has been given an opportunity to obtain
+32 his or her own appraisal from a state-licensed or state-
+33 certified appraiser of his or her choice; and
+34 (5) Where applicable, it has considered an alternate
+35 location suggested by the owner under section 523.265.
+36 If the court does not find that good faith negotiations have
+37 occurred, the court shall dismiss the condemnation petition,
+38 without prejudice, and shall order the condemning authority
+39 to reimburse the owner for his or her actual reasonable
+40 attorneys' fees and costs incurred with respect to the
+41 condemnation proceeding which has been dismissed.
+1 523.265. With regard to property interests acquired by
+2 condemnation or negotiations in lieu of the exercise
+3 thereof, within thirty days of receiving a written notice
+4 sent under section 523.250, the landowner may propose to the
+5 condemning authority in writing, or by depiction on a map or
+
+SB 79 33
+6 exhibit, an alternative location for the property to be
+7 condemned, which alternative location shall be on the same
+8 parcel of the landowner's property as the property the
+9 condemning authority seeks to condemn. The proposal shall
+10 describe, or depict on a map or exhibit, the alternative
+11 location in such detail that the alternative location is
+12 clearly defined or depicted for the condemning authority.
+13 The condemning authority shall consider all such alternative
+14 locations. This section shall not apply to takings of an
+15 entire parcel of land. A written statement shall be
+16 provided by the condemning authority to the landowner that
+17 it has considered all such alternative locations, [and
+18 briefly stating] setting forth with specificity why they
+19 were rejected or accepted, and containing a visual depiction
+20 of the condemning authority's proposed original location and
+21 the landowner's provided alternative location or locations.
+22 Such written statement is conclusive evidence that
+23 sufficient consideration was given to the alternative
+24 locations. Any rejection of the landowner's suggested
+25 alternative location shall not be arbitrary or capricious or
+26 induced by fraud, collusion, or bad faith and shall be
+27 supported by substantial evidence. A condemning authority
+28 or the affected landowner may seek a determination through a
+29 declaratory judgment claim or counterclaim as to whether
+30 these standards have been met by a court of competent
+31 jurisdiction in any condemnation action filed to acquire the
+32 owner's property.
+1 [523.020. Any number of owners, residents
+2 in the same county or circuit, may be joined in
+3 one petition, and the damages to each shall be
+4 separately assessed by the same commissioners.]
+✓

@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - 1255S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 393
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1255S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 630, RSMo, by adding thereto three new sections relating to alternative
+therapies.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 630, RSMo, is amended by adding thereto
+2 three new sections, to be known as sections 630.1173, 630.1175,
+3 and 630.1177, to read as follows:
+1 630.1173. 1. This section and sections 630.1175 to
+2 630.1177 shall be known and may be cited as the "Veterans
+3 and First Responders Access to Innovative Medicine (AIM)
+4 Act".
+5 2. The department of mental health shall establish a
+6 three-year treatment access pilot program. The program
+7 shall prioritize Missouri veterans and current and former
+8 first responders with mental health or substance use
+9 conditions. The department shall collaborate with the
+10 department of health and senior services, the department of
+11 social services, the MO HealthNet division, the department
+12 of public safety, and the Missouri veterans' commission in
+13 the implementation and administration of the program.
+14 3. The program shall seek to facilitate patient access
+15 to qualifying treatments. A "qualifying treatment" shall be
+16 a psychedelic or entactogenic drug approved by the U.S. Food
+
+SB 393 2
+17 and Drug Administration for mental health or substance use
+18 conditions, excluding ketamine and esketamine.
+19 4. The department shall select clinical centers of
+20 excellence to participate in the program. These centers
+21 shall be partnerships led by institutions of higher
+22 education in this state with demonstrated clinical and
+23 research capacity, including, but not limited to, health
+24 systems, community clinics, and veteran-serving or safety
+25 net providers. These centers shall demonstrate an intent to
+26 serve veteran populations outside of U.S. Department of
+27 Veterans Affairs health systems, as well as first responder
+28 populations.
+29 5. The selected clinical centers shall be eligible for
+30 grants issued under section 630.1175. The grants may be
+31 used for:
+32 (1) Lawful clinical trials and other studies involving
+33 qualifying treatments;
+34 (2) Treatment and related care, including preparation,
+35 monitoring, integration, and follow-up care, in addition to
+36 related costs such as transportation and lodging related to
+37 treatment; and
+38 (3) Education, clinician training scholarships, and
+39 workforce readiness, with an emphasis on underserved
+40 populations.
+41 6. (1) Patient treatment under the provisions of the
+42 pilot program shall not be conditioned on affiliation with
+43 an institution of higher education or participation in
+44 research.
+45 (2) Treatment access under this program shall comply
+46 with applicable state and federal law and any product-
+47 specific requirements imposed by the U.S. Food and Drug
+48 Administration.
+
+SB 393 3
+49 7. The pilot program shall begin its three-year
+50 duration on the date of the first grant awarded under
+51 section 630.1175. The department shall publish its start
+52 and end dates on its website, along with information about
+53 the pilot program and grant awards.
+54 8. The department shall submit a report to the
+55 governor and general assembly by the end of the pilot
+56 program summarizing the department's efforts to facilitate
+57 patient access to qualifying treatments, what obstacles
+58 exist in preventing or reducing access, grants disbursed
+59 under section 630.1175, and what legislative and other
+60 policy recommendations the department may have to facilitate
+61 patient access to qualifying treatments statewide outside of
+62 a pilot program. Nothing in the report shall include any
+63 identifiable patient information.
+1 630.1175. 1. There is hereby created in the state
+2 treasury the "Veterans and First Responders Breakthrough
+3 Mental Health Treatment Access Fund", which shall consist of
+4 moneys appropriated by the general assembly and any gifts,
+5 grants, donations, or bequests. The state treasurer shall
+6 be custodian of the fund. In accordance with sections
+7 30.170 and 30.180, the state treasurer may approve
+8 disbursements. The fund shall be a dedicated fund and, upon
+9 appropriation, moneys in this fund shall be used solely by
+10 the department of mental health to support patient access to
+11 qualifying treatments, as such term is defined in section
+12 630.1173, research and evaluation of qualifying treatments,
+13 and education and workforce readiness for qualifying
+14 treatments. The department shall have the authority to
+15 award competitive grants to further the goals of the fund,
+16 with priority given to any patients, providers, or
+
+SB 393 4
+17 organizations participating in the pilot program established
+18 under section 630.1173.
+19 2. Notwithstanding the provisions of section 33.080 to
+20 the contrary, any moneys remaining in the fund at the end of
+21 the biennium shall not revert to the credit of the general
+22 revenue fund.
+23 3. The state treasurer shall invest moneys in the fund
+24 in the same manner as other funds are invested. Any
+25 interest and moneys earned on such investments shall be
+26 credited to the fund.
+1 630.1177. The department of mental health shall
+2 establish a task force to advise the department on the
+3 implementation and administration of sections 630.1173 to
+4 630.1177. The task force shall be convened no later than
+5 December 1, 2027, and shall consist of members from partner
+6 agencies, veterans, first responders, researchers,
+7 clinicians, and community providers. No later than July 1,
+8 2028, the task force shall submit recommendations to the
+9 department on the following:
+10 (1) Education and workforce priorities for clinical
+11 adoption;
+12 (2) Payment options for treatments and support
+13 services, including MO HealthNet coverage and reimbursement;
+14 and
+15 (3) Steps to reduce access barriers for patients.
+✓

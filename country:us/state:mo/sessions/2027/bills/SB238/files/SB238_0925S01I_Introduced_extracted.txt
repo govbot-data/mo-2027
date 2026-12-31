@@ -1,0 +1,455 @@
+Title: 
+Official Title: 
+Source: versions - 0925S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 238
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+0925S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 196, RSMo, by adding thereto fifteen new sections relating to licensing of
+mobile food vendors.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 196, RSMo, is amended by adding thereto
+2 fifteen new sections, to be known as sections 196.3070,
+3 196.3073, 196.3076, 196.3079, 196.3082, 196.3085, 196.3088,
+4 196.3091, 196.3094, 196.3097, 196.3100, 196.3103, 196.3106,
+5 196.3109, and 196.3112, to read as follows:
+1 196.3070. As used in sections 196.3070 to 196.3112,
+2 the following terms mean:
+3 (1) "Applicant", a person who applies to the
+4 department to receive a license to operate as a mobile food
+5 vendor;
+6 (2) "Department", the department of health and senior
+7 services;
+8 (3) "License holder", a person who holds a mobile food
+9 vendor license issued under sections 196.3070 to 196.3112;
+10 (4) "Local authority", any municipality, county,
+11 public health authority, or other political subdivision of
+12 this state;
+13 (5) "Mobile food unit", any vehicle, trailer, cart, or
+14 other conveyance that operates as a food service
+15 establishment and that is designed to be readily movable;
+
+SB 238 2
+16 (6) "Mobile food vendor" or "vendor", any person who
+17 dispenses food or beverages from a mobile food unit for
+18 immediate service or consumption;
+19 (7) "Municipality", any city, town, or village located
+20 wholly or partially within a county;
+21 (8) "Prepackaged food", any commercially labeled and
+22 processed food that is prepackaged to prevent direct human
+23 contact with the food product on distribution from the
+24 manufacturer, food facility, or other approved source.
+1 196.3073. 1. Notwithstanding any authority granted
+2 under chapter 192 or any other provision of law to the
+3 contrary, sections 196.3070 to 196.3112 preempt any local
+4 ordinance, resolution, rule, or regulation concerning the
+5 licensing or permitting of mobile food vendors or the
+6 operation of mobile food units.
+7 2. A local authority shall not require a mobile food
+8 vendor holding a valid statewide mobile food vendor license
+9 to obtain an additional local license or permit as a
+10 condition of operating a mobile food unit.
+11 3. A local authority shall not adopt or enforce any
+12 regulation that conflicts with or imposes requirements
+13 inconsistent with sections 196.3070 to 196.3112.
+1 196.3076. 1. A person shall not operate as a mobile
+2 food vendor in this state unless the person holds a mobile
+3 food vendor license issued by the department. A separate
+4 license is required for each mobile food unit a mobile food
+5 vendor operates.
+6 2. A mobile food vendor license issued by the
+7 department is valid throughout the state and authorizes
+8 operation in any jurisdiction, subject to compliance with
+9 state law.
+
+SB 238 3
+10 3. A local authority shall not prohibit the operation
+11 in its jurisdiction of a mobile food vendor who holds a
+12 mobile food vendor license and complies with all other state
+13 and local laws not in conflict with sections 196.3070 to
+14 196.3112.
+1 196.3079. 1. The department shall prescribe a written
+2 application for a mobile food vendor license. The
+3 department shall make the application available to
+4 applicants in person and on the department's website.
+5 2. An applicant for a mobile food vendor license shall
+6 submit an application to the department on the form the
+7 department prescribes. The application shall contain the
+8 following information:
+9 (1) The applicant's name, address, and telephone
+10 number;
+11 (2) The name, address, and telephone number of any
+12 associated entity or organization the applicant is
+13 representing and copies of documents verifying that
+14 relationship;
+15 (3) The applicant's primary residences and business
+16 addresses during the twelve months preceding the date of the
+17 application;
+18 (4) The food or beverages the applicant proposes to
+19 sell to enable the department to establish the applicant's
+20 food type classification;
+21 (5) A statement of whether the applicant has
+22 previously been denied a mobile food vendor license, or had
+23 a mobile food vendor license suspended or revoked, in
+24 another state or local jurisdiction and the reasons for any
+25 denial, suspension, or revocation; and
+26 (6) For each mobile food unit the applicant is
+27 applying for a license to operate, the vehicle license
+
+SB 238 4
+28 number, description, identification number, registration,
+29 proof of vehicle insurance, and proof of any additional
+30 licenses or permits required by this state.
+31 3. The department may require an applicant to submit
+32 additional information.
+33 4. An applicant may submit one application for all
+34 mobile food units to be licensed under sections 196.3070 to
+35 196.3112.
+36 5. An applicant's failure to submit a complete
+37 application may result in denial of a license.
+38 6. A person shall not intentionally provide false
+39 information or intentionally omit requested information on
+40 an application.
+41 7. The department shall develop a guide on the mobile
+42 food vendor licensing procedures. The guide shall be
+43 available at the department's office and on the department's
+44 website. The guide shall include the following information:
+45 (1) Instructions for obtaining, maintaining, and
+46 renewing a mobile food vendor license; and
+47 (2) A description of the department's standards for
+48 inspecting a mobile food unit.
+1 196.3082. 1. Within fourteen days after the date the
+2 department receives a complete mobile food vendor license
+3 application, the department or a local authority acting
+4 under a collaborative agreement as provided by section
+5 196.3100 shall conduct a health inspection of each of the
+6 applicant's mobile food units listed on the application.
+7 The department shall not issue a license to operate any
+8 mobile food unit that does not pass a health inspection.
+9 2. The department shall ensure that an applicant's
+10 mobile food unit is safe for preparing, handling, and
+
+SB 238 5
+11 selling food and that an applicant is in compliance with all
+12 applicable laws and rules.
+1 196.3085. 1. The department shall issue a mobile food
+2 vendor license to an applicant who submits a complete
+3 application, pays any required fee, and meets the
+4 department's licensing requirements and whose mobile food
+5 unit passes a health inspection.
+6 2. A license issued under this section expires on the
+7 first anniversary of the date of issuance.
+8 3. Before expiration of a license, the department
+9 shall send notice of the expiration to the mobile food
+10 vendor. The vendor shall submit a license renewal
+11 application before the date the license expires.
+12 4. A licensed mobile food vendor may continue to
+13 operate while the vendor's application for license renewal
+14 is pending with the department.
+1 196.3088. 1. A mobile food vendor license issued
+2 under sections 196.3070 to 196.3112 is not transferable and
+3 does not authorize the activities of any person other than
+4 the person who holds the license.
+5 2. The sale of one mobile food unit identified in a
+6 mobile food vendor license application, when replaced by
+7 another mobile food unit, does not invalidate the license or
+8 require issuance of a new license.
+9 3. A license holder who replaces a mobile food unit
+10 with another unit shall provide to the department the
+11 information required by section 196.3079 for the replacement
+12 unit and ensure the replacement unit is inspected as
+13 required by section 196.3082. The health inspection shall
+14 be conducted as soon as practicable but not later than the
+15 fourteenth calendar day after the date the department
+16 receives the information required under this section.
+
+SB 238 6
+17 4. The recipient of transferred mobile food vendor
+18 business assets shall apply for and obtain a new mobile food
+19 vendor license before operating as a mobile food vendor.
+1 196.3091. 1. The department may charge a fee for each
+2 mobile food vendor license application submitted and each
+3 license issued or renewed under sections 196.3070 to
+4 196.3112. The department may establish a schedule of fees
+5 based on the license classifications described in section
+6 196.3097. The department may set the fees in amounts
+7 necessary to cover the costs of administering sections
+8 196.3070 to 196.3112.
+9 2. The department may charge a fee for a health
+10 inspection of an applicant's mobile food unit required under
+11 section 196.3082. The department shall set the fee in an
+12 amount that covers the cost of conducting a health
+13 inspection under that section.
+14 3. At the time the department issues or renews a
+15 mobile food vendor license, the department shall charge a
+16 fee for a health inspection required under section
+17 196.3100. The department shall set the fee in an amount
+18 based on the average cost of conducting a health inspection
+19 multiplied by the number of annual health inspections
+20 required during the next year for the mobile food vendor
+21 classification type as described by section 196.3097.
+22 4. The department shall deposit all fees collected
+23 under this section into a separate account in the Missouri
+24 public health services fund established in section 192.900
+25 to be used for the administration of sections 196.3070 to
+26 196.3112.
+1 196.3094. A mobile food vendor shall:
+2 (1) Submit to and pass any required health inspection
+3 conducted under section 196.3100;
+
+SB 238 7
+4 (2) Comply with all laws and rules regarding food
+5 safety; and
+6 (3) Display the mobile food vendor license and health
+7 inspection certificate in a conspicuous location for public
+8 view.
+1 196.3097. 1. The department shall establish by rule
+2 classifications of mobile food vendors for purposes of
+3 conducting health inspections as follows:
+4 (1) Mobile food type I vendor for a vendor who
+5 dispenses prepackaged foods, who does not dispense beverages
+6 that require time or temperature control for safety, and who
+7 poses a low risk of harm to the public;
+8 (2) Mobile food type II vendor for a vendor who
+9 dispenses food that requires limited handling and
+10 preparation; and
+11 (3) Mobile food type III vendor for a vendor who
+12 prepares, cooks, holds, and serves food from a mobile food
+13 unit.
+14 2. The rules adopted under this section shall specify
+15 the categories of foods or beverages that mobile food
+16 vendors in each classification may serve.
+17 3. A mobile food vendor who seeks to serve food or
+18 beverages that may require the vendor's reclassification
+19 shall notify the department of the nature of the food or
+20 beverages to be sold. The department, or a local authority
+21 in a collaborative agreement with the department under
+22 section 196.3100, may conduct a health inspection and
+23 reclassify the vendor in accordance with the rules adopted
+24 under this section.
+1 196.3100. 1. The department shall ensure ongoing,
+2 randomized inspections are conducted on each mobile food
+
+SB 238 8
+3 vendor based on the mobile food vendor's classification and
+4 previous health inspection results.
+5 2. Upon request by a local authority, the department
+6 may enter into a collaborative agreement with the local
+7 authority for conducting health inspections. The department
+8 shall reimburse the local authority acting under a
+9 collaborative agreement for the cost of conducting a health
+10 inspection from the separate account in the Missouri public
+11 health services fund established in section 196.3091.
+12 3. At a frequency to be determined by the department,
+13 a mobile food vendor shall make available to the department
+14 a list of all locations at which the vendor intends to
+15 operate, to the best of the vendor's knowledge.
+1 196.3103. 1. The department or a local authority may
+2 investigate a mobile food vendor if there is reasonable
+3 suspicion to believe the vendor is violating the law or upon
+4 receipt of a health or safety complaint. The local
+5 authority shall report suspected violations of state law to
+6 the department and may recommend the department suspend or
+7 revoke a mobile food vendor license.
+8 2. The mobile food vendor shall cooperate with the
+9 department or local authority during an investigation.
+10 Failure to cooperate with the department or local authority
+11 may result in suspension or revocation of a license.
+12 3. Sections 196.3070 to 196.3112 shall not be
+13 construed to impede an investigation of a reported foodborne
+14 illness by the department or local authority.
+1 196.3106. 1. The department may refuse to issue or
+2 renew a mobile food vendor license for one or any
+3 combination of causes stated in subsection 2 of this
+4 section. The department shall notify the applicant in
+5 writing of the reasons for the refusal and shall advise the
+
+SB 238 9
+6 applicant of his or her right to file a complaint with the
+7 administrative hearing commission as provided by chapter 621.
+8 2. The department may cause a complaint to be filed
+9 with the administrative hearing commission as provided by
+10 chapter 621 against any license holder or any person who has
+11 failed to renew or has surrendered his or her mobile food
+12 vendor license for any one or any combination of the
+13 following causes:
+14 (1) Violation of any provision of sections 196.3070 to
+15 196.3112 or any rule adopted under sections 196.3070 to
+16 196.3112;
+17 (2) Obtaining a license by means of fraud,
+18 misrepresentation, or concealment of a material fact;
+19 (3) Use of fraud or misrepresentation or the making of
+20 a false statement in connection with the sale of food or
+21 beverages while operating as a mobile food vendor;
+22 (4) Three or more citations during a twelve-month
+23 period for a violation of any provision of sections 196.3070
+24 to 196.3112 or any rules adopted under sections 196.3070 to
+25 196.3112; or
+26 (5) Other material facts or conditions related to the
+27 applicant or application that provide reasonable
+28 justification for the denial, suspension, or revocation of
+29 the license, as determined by the department.
+30 3. The department shall not deny, suspend, or revoke a
+31 mobile food vendor license for any cause not stated in
+32 subsection 2 of this section.
+33 4. After the filing of such complaint, the proceedings
+34 shall be conducted in accordance with the provisions of
+35 chapter 621. Upon a finding by the administrative hearing
+36 commission that the grounds provided in subsection 2 of this
+37 section for disciplinary action are met, the department may,
+
+SB 238 10
+38 singly or in combination, censure or place the person named
+39 in the complaint on probation or suspension or revoke the
+40 mobile food vendor license on such terms and conditions as
+41 the department deems appropriate.
+42 5. A license holder who continues to operate after the
+43 department suspends or revokes the license holder's mobile
+44 food vendor license is subject to an administrative penalty
+45 in an amount to be determined by the department.
+1 196.3109. 1. The department may apply to the
+2 administrative hearing commission for an emergency
+3 suspension or restriction of a mobile food vendor license if
+4 the department has reasonable cause to believe that the
+5 license holder's operations pose an imminent threat to
+6 public health and safety.
+7 2. The department shall submit to the administrative
+8 hearing commission supporting affidavits and records,
+9 together with a complaint alleging the facts in support of
+10 the department's request for an emergency suspension or
+11 restriction of a license, and shall supply the
+12 administrative hearing commission with the last home or
+13 business addresses on file with the department for the
+14 license holder. Within one business day of the filing of
+15 the complaint, the administrative hearing commission shall
+16 return a service packet to the department. The service
+17 packet shall include the department's complaint and any
+18 affidavits or records the department intends to rely on that
+19 have been filed with the administrative hearing commission.
+20 The service packet may contain other information in the
+21 discretion of the administrative hearing commission. Within
+22 twenty-four hours of receiving the packet, the department
+23 shall either personally serve the license holder the service
+24 packet or leave a copy of the service packet at all of the
+
+SB 238 11
+25 license holder's current addresses on file with the
+26 department.
+27 3. Within five days of the department's filing of the
+28 complaint, the administrative hearing commission shall
+29 review the information submitted by the department and shall
+30 issue its findings of fact and conclusions of law. If the
+31 administrative hearing commission finds that there is
+32 reasonable cause for the department to believe that the
+33 license holder's operations pose an imminent threat to
+34 public health and safety, the administrative hearing
+35 commission shall enter the order requested by the
+36 department. The order shall be effective upon personal
+37 service or by leaving a copy at all of the license holder's
+38 current addresses on file with the department.
+39 4. (1) The administrative hearing commission shall
+40 hold an evidentiary hearing on the record within forty-five
+41 days of the department's filing of the complaint to
+42 determine if cause for discipline exists under the
+43 provisions of sections 196.3070 to 196.3112 and to determine
+44 whether the initial order entered by the commission shall
+45 continue in effect. Prior to the hearing, the license
+46 holder may file affidavits and certified court records for
+47 consideration by the administrative hearing commission. The
+48 administrative hearing commission may grant a request for a
+49 continuance but shall in any event hold the hearing within
+50 one hundred twenty days of the department's initial filing.
+51 The department shall be granted leave to amend its complaint
+52 if it is more than thirty days prior to the hearing, or
+53 within thirty days prior to the hearing upon a showing of
+54 good cause.
+55 (2) If no cause for discipline is found following an
+56 evidentiary hearing, the administrative hearing commission
+
+SB 238 12
+57 shall issue findings of fact, conclusions of law, and an
+58 order terminating the commission's initial order imposing an
+59 emergency suspension or restriction of the license.
+60 (3) If the administrative hearing commission finds
+61 cause for discipline following an evidentiary hearing, the
+62 commission shall issue findings of fact and conclusions of
+63 law and order the emergency suspension or restriction to
+64 remain in full force and effect pending a disciplinary
+65 hearing before the department. The department shall hold a
+66 hearing following the certification of the record by the
+67 administrative hearing commission and may impose discipline
+68 otherwise authorized by state law.
+69 5. Any action under this section shall be in addition
+70 to and not in lieu of any discipline otherwise in the
+71 department's power to impose and may be brought concurrently
+72 with other actions.
+73 6. If the administrative hearing commission does not
+74 grant an initial order imposing an emergency suspension or
+75 restriction of the license as described in subsection 3 of
+76 this section, the department shall remove all reference to
+77 such emergency suspension or restriction from its public
+78 records.
+1 196.3112. 1. The department may adopt rules to
+2 implement sections 196.3070 to 196.3112. The rules shall be
+3 narrowly tailored to address a demonstrable health or safety
+4 risk.
+5 2. The department shall not adopt rules that serve to:
+6 (1) Limit the number of mobile food vendor licenses
+7 the department may issue;
+8 (2) Address the hours of operation for mobile food
+9 vendors;
+
+SB 238 13
+10 (3) Restrict a mobile food vendor's propane capacity
+11 below the capacity state law allows for commercial vehicles;
+12 (4) Require a mobile food vendor to operate outside a
+13 specific perimeter of a commercial establishment or
+14 restaurant;
+15 (5) Require a mobile food vendor to enter into any
+16 agreement with a commercial establishment or restaurant
+17 except as necessary to properly dispose of grease and other
+18 cooking waste;
+19 (6) Require a mobile food unit to have an operational
+20 handwashing sink if the vendor sells only prepackaged food;
+21 (7) Require a mobile food vendor to associate with a
+22 commissary if the mobile food unit carries the equipment
+23 necessary to comply with state law and properly disposes of
+24 grease and other cooking waste;
+25 (8) Require a mobile food unit to be in constant
+26 motion except when serving customers;
+27 (9) Require a mobile food vendor to submit a mobile
+28 food unit to an additional fire inspection if the vendor
+29 demonstrates that the mobile food unit passed a state or
+30 local fire inspection within the preceding twelve months;
+31 (10) Require a mobile food vendor to submit to health
+32 inspections other than an inspection the department, or a
+33 local authority under a collaborative agreement, conducts
+34 unless the department is investigating a reported foodborne
+35 illness; or
+36 (11) Impose inspection, equipment, or operational
+37 requirements beyond those established by the department
+38 under state law.
+39 3. Any rule or portion of a rule, as that term is
+40 defined in section 536.010, that is created under the
+41 authority delegated in this section shall become effective
+
+SB 238 14
+42 only if it complies with and is subject to all of the
+43 provisions of chapter 536 and, if applicable, section
+44 536.028. This section and chapter 536 are nonseverable and
+45 if any of the powers vested with the general assembly
+46 pursuant to chapter 536 to review, to delay the effective
+47 date, or to disapprove and annul a rule are subsequently
+48 held unconstitutional, then the grant of rulemaking
+49 authority and any rule proposed or adopted after August 28,
+50 2027, shall be invalid and void.
+✓

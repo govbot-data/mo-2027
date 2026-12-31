@@ -1,0 +1,357 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 617
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE BANDERMAN.
+1617H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 115.642, 347.179, 347.740, 351.127, 355.021, 355.023, 356.233, 358.440,
+359.651, 359.653, 400.9-528, 417.018, and 417.220, RSMo, and to enact in lieu
+thereof thirteen new sections relating to functions of the secretary of state.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 115.642, 347.179, 347.740, 351.127, 355.021, 355.023, 356.233,
+2 358.440, 359.651, 359.653, 400.9-528, 417.018, and 417.220, RSMo, are repealed and
+3 thirteen new sections enacted in lieu thereof, to be known as sections 115.642, 347.179,
+4 347.740, 351.127, 355.021, 355.023, 356.233, 358.440, 359.651, 359.653, 400.9-528,
+5 417.018, and 417.220, to read as follows:
+115.642. 1. Any person may file a complaint with the secretary of state stating the
+2 name of any person who has violated any of the provisions of sections 115.629 to 115.646 and
+3 stating the facts of the alleged offense, sworn to, under penalty of perjury.
+4 2. Within thirty days of receiving a complaint, the secretary of state shall notify the
+5 person filing the complaint whether or not the secretary has dismissed the complaint or will
+6 commence an investigation. The secretary of state shall dismiss frivolous complaints. For
+7 purposes of this subsection, "frivolous complaint" shall mean an allegation clearly lacking
+8 any basis in fact or law. Any person who makes a frivolous complaint pursuant to this section
+9 shall be liable for actual and compensatory damages to the alleged violator for holding the
+10 alleged violator before the public in a false light. If reasonable grounds appear that the
+11 alleged offense was committed, the secretary of state may issue a probable cause statement.
+12 If the secretary of state issues a probable cause statement, he or she may refer the offense to
+13 the appropriate prosecuting attorney.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 617 2
+14 3. Notwithstanding the provisions of section 27.060, 56.060, or 56.430 to the
+15 contrary, when requested by the prosecuting attorney or circuit attorney, the secretary of state
+16 or his or her authorized representatives may aid any prosecuting attorney or circuit attorney in
+17 the commencement and prosecution of election offenses as provided in sections 115.629 to
+18 115.646.
+19 4. (1) The secretary of state may investigate any suspected violation of any of the
+20 provisions of sections 115.629 to 115.646.
+21 (2) (a) The secretary of state or an authorized representative of the secretary of state
+22 shall have the power to require the production of books, papers, correspondence, memoranda,
+23 contracts, agreements, and other records by subpoena or otherwise when necessary to conduct
+24 an investigation under this section. Such powers shall be exercised only at the specific
+25 written direction of the secretary of state or his or her chief deputy.
+26 (b) If any person refuses to comply with a subpoena issued under this [subsection]
+27 subdivision, the secretary of state may seek to enforce the subpoena before a court of
+28 competent jurisdiction to require the production of books, papers, correspondence,
+29 memoranda, contracts, agreements, and other records. The court may issue an order
+30 requiring the person to produce records relating to the matter under investigation or in
+31 question. Any person who fails to comply with the order may be held in contempt of court.
+32 [(c) The provisions of this subdivision shall expire on August 28, 2025.]
+347.179. 1. The secretary shall charge and collect:
+2 (1) For filing the original articles of organization, a fee of one hundred dollars;
+3 (2) For filing the original articles of organization online, in an electronic format
+4 prescribed by the secretary of state, a fee of forty-five dollars;
+5 (3) Applications for registration of foreign limited liability companies and issuance of
+6 a certificate of registration to transact business in this state, a fee of one hundred dollars;
+7 (4) Amendments to and restatements of articles of limited liability companies to
+8 application for registration of a foreign limited liability company or any other filing otherwise
+9 provided for, a fee of twenty dollars;
+10 (5) Articles of termination of limited liability companies or cancellation of
+11 registration of foreign limited liability companies, a fee of twenty dollars;
+12 (6) For filing notice of merger or consolidation, a fee of twenty dollars;
+13 (7) For filing a notice of winding up, a fee of twenty dollars;
+14 (8) For issuing a certificate of good standing, a fee of five dollars;
+15 (9) For a notice of the abandonment of merger or consolidation, a fee of twenty
+16 dollars;
+17 (10) For furnishing a copy of any document or instrument, a fee of fifty cents per
+18 page;
+
+HB 617 3
+19 (11) For accepting an application for reservation of a name, or for filing a notice of
+20 the transfer or cancellation of any name reservation, a fee of twenty dollars;
+21 (12) For filing a statement of change of address of registered office or registered
+22 agent, or both, a fee of five dollars;
+23 (13) For any service of notice, demand, or process upon the secretary as resident
+24 agent of a limited liability company, a fee of twenty dollars, which amount may be recovered
+25 as taxable costs by the party instituting such suit, action, or proceeding causing such service
+26 to be made if such party prevails therein;
+27 (14) For filing an amended certificate of registration a fee of twenty dollars; and
+28 (15) For filing a statement of correction a fee of five dollars.
+29 2. Fees mandated in subdivisions (1) and (2) of subsection 1 of this section and for
+30 application for reservation of a name in subdivision (11) of subsection 1 of this section shall
+31 be waived if an organizer who is listed as a member in the operating agreement of the limited
+32 liability company is a veteran, as that term is defined in section 42.002, ora member of the
+33 Missouri National Guard or any other active duty military, resides in the state of Missouri,
+34 and provides proof of such service to the secretary of state.
+347.740. The secretary of state may collect an additional fee of five dollars on each
+2 and every fee required in this chapter. All fees collected as provided in this section shall be
+3 deposited in the state treasury and credited to the secretary of state's technology trust fund
+4 account. The provisions of this section shall expire on December 31, [2026] 2031.
+351.127. The secretary of state may collect an additional fee of five dollars on each
+2 and every fee required in this chapter, provided that the secretary of state may collect an
+3 additional fee of ten dollars on each corporate registration report fee filed under section
+4 351.122. All fees collected as provided in this section shall be deposited in the state treasury
+5 and credited to the secretary of state's technology trust fund account. The provisions of this
+6 section shall expire on December 31, [2026] 2031.
+355.021. 1. The secretary of state shall collect the following fees when the
+2 documents described in this subsection are delivered for filing:
+3 (1) Articles of incorporation, twenty dollars;
+4 (2) Application for reserved name, twenty dollars;
+5 (3) Notice of transfer of reserved name, two dollars;
+6 (4) Application for renewal of reserved name, twenty dollars;
+7 (5) Corporation's statement of change of registered agent or registered office or both,
+8 five dollars;
+9 (6) Agent's statement of change of registered office for each affected corporation, five
+10 dollars;
+11 (7) Agent's statement of resignation, five dollars;
+
+HB 617 4
+12 (8) Amendment of articles of incorporation, five dollars;
+13 (9) Restatement of articles of incorporation with amendments, five dollars;
+14 (10) Articles of merger, five dollars;
+15 (11) Articles of dissolution, five dollars;
+16 (12) Articles of revocation of dissolution, five dollars;
+17 (13) Application for reinstatement following administrative dissolution, twenty
+18 dollars;
+19 (14) Application for certificate of authority, twenty dollars;
+20 (15) Application for amended certificate of authority, five dollars;
+21 (16) Application for certificate of withdrawal, five dollars;
+22 (17) Corporate registration report filed annually, ten dollars if filed in a written format
+23 or five dollars if filed electronically in a format prescribed by the secretary of state;
+24 (18) Corporate registration report filed biennially, twenty dollars if filed in a written
+25 format or ten dollars if filed electronically in a format prescribed by the secretary of state;
+26 (19) Articles of correction, five dollars;
+27 (20) Certificate of existence or authorization, five dollars;
+28 (21) Any other document required or permitted to be filed by this chapter, five
+29 dollars.
+30 2. The secretary of state shall collect a fee of ten dollars upon being served with
+31 process under this chapter. The party to a proceeding causing service of process is entitled to
+32 recover the fee paid the secretary of state as costs if the party prevails in the proceeding.
+33 3. The secretary of state shall collect the following fees for copying and certifying the
+34 copy of any filed document relating to a domestic or foreign corporation: in a written format
+35 fifty cents per page plus five dollars for certification, or in an electronic format five dollars for
+36 certification and copies.
+37 4. Fees mandated in subdivisions (1) and (2) of subsection 1 of this section shall be
+38 waived if an initial officer or director of the nonprofit corporation is a veteran, as that term
+39 is defined in section 42.002, ora member of the Missouri National Guard or any other active
+40 duty military, resides in the state of Missouri, and provides proof of such service to the
+41 secretary of state.
+355.023. The secretary of state may collect an additional fee of five dollars on each
+2 and every fee required in this chapter. All fees collected as provided in this section shall be
+3 deposited in the state treasury and credited to the secretary of state's technology trust fund
+4 account. The provisions of this section shall expire on December 31, [2026] 2031.
+356.233. The secretary of state may collect an additional fee of five dollars on each
+2 and every fee required in this chapter. All fees collected as provided in this section shall be
+
+HB 617 5
+3 deposited in the state treasury and credited to the secretary of state's technology trust fund
+4 account. The provisions of this section shall expire on December 31, [2026] 2031.
+358.440. 1. To register as a limited liability partnership pursuant to this section, a
+2 written application shall be filed with the office of the secretary of state. The application shall
+3 set forth:
+4 (1) The name of the partnership;
+5 (2) The address of a registered office and the name and address of a registered agent
+6 for service of process required to be maintained by section 358.470;
+7 (3) The number of partners in the partnership at the date of application;
+8 (4) A brief statement of the principal business in which the partnership engages;
+9 (5) That the partnership thereby applies for registration as a registered limited liability
+10 partnership; and
+11 (6) Any other information the partnership determines to include in the application.
+12 2. The application shall be signed on behalf of the partnership by a majority of the
+13 partners or by one or more partners authorized by a majority in interest of the partners to sign
+14 the application on behalf of the partnership.
+15 3. The application shall be accompanied by a fee payable to the secretary of state of
+16 twenty-five dollars for each partner of the partnership, but the fee shall not exceed one
+17 hundred dollars. All moneys from the payment of this fee shall be deposited into the general
+18 revenue fund.
+19 4. A person who files a document according to this section as an agent or fiduciary
+20 need not exhibit evidence of the partner's authority as a prerequisite to filing. Any signature
+21 on such document may be a facsimile. If the secretary of state finds that the filing conforms
+22 to law, the secretary of state shall:
+23 (1) Endorse on the copy the word "Filed" and the month, day and year of the filing;
+24 (2) File the original in the secretary of state's office; and
+25 (3) Return the copy to the person who filed it or to the person's representative.
+26 5. A partnership becomes a registered limited liability partnership on the date of the
+27 filing in the office of the secretary of state of an application that, as to form, meets the
+28 requirements of subsections 1 and 2 of this section and that is accompanied by the fee
+29 specified in subsection 3 of this section, or at any later time specified in the application.
+30 6. An initial application filed under subsection 1 of this section by a partnership
+31 registered by the secretary of state as a limited liability partnership expires one year after the
+32 date of registration unless earlier withdrawn or revoked or unless renewed in accordance with
+33 subsection 9 of this section.
+34 7. If a person is included in the number of partners of a registered limited liability
+35 partnership set forth in an application, a renewal application or a certificate of amendment of
+
+HB 617 6
+36 an application or a renewal application, the inclusion of such person shall not be admissible as
+37 evidence in any action, suit or proceeding, whether civil, criminal, administrative or
+38 investigative, for the purpose of determining whether such person is liable as a partner of such
+39 registered limited liability partnership. The status of a partnership as a registered limited
+40 liability partnership and the liability of a partner of such registered limited liability
+41 partnership shall not be adversely affected if the number of partners stated in an application, a
+42 renewal application or a certificate of amendment of an application or a renewal application is
+43 erroneously stated provided that the application, renewal application or certificate of
+44 amendment of an application or a renewal application was filed in good faith.
+45 8. Any person who files an application or a renewal application in the office of the
+46 secretary of state pursuant to this section shall not be required to file any other documents
+47 pursuant to chapter 417 which requires filing for fictitious names.
+48 9. An effective registration may be renewed before its expiration by filing in duplicate
+49 with the secretary of state an application containing current information of the kind required
+50 in an initial application, including the registration number as assigned by the secretary of
+51 state. The renewal application shall be accompanied by a fee of one hundred dollars on the
+52 date of renewal plus, if the renewal increases the number of partners, fifty dollars for each
+53 partner added, but the fee shall not exceed two hundred dollars. All moneys from such fees
+54 shall be deposited into the general revenue fund. A renewal application filed under this
+55 section continues an effective registration for one year after the date the effective registration
+56 would otherwise expire.
+57 10. A registration may be withdrawn by filing with the secretary of state a written
+58 withdrawal notice signed on behalf of the partnership by a majority of the partners or by one
+59 or more partners authorized by a majority of the partners to sign the notice on behalf of the
+60 partnership. A withdrawal notice shall include the name of the partnership, the date of
+61 registration of the partnership's last application under this section, and a current street address
+62 of the partnership's principal office in this state or outside the state, as applicable. A
+63 withdrawal notice terminates the registration of the partnership as a limited liability
+64 partnership as of the date of filing the notice in the office of the secretary of state. The
+65 withdrawal notice shall be accompanied by a filing fee of twenty dollars.
+66 11. If a partnership that has registered pursuant to this section ceases to be registered
+67 as provided in subsection 6 or 10 of this section, that fact shall not affect the status of the
+68 partnership as a registered limited liability partnership prior to the date the partnership ceased
+69 to be registered pursuant to this section.
+70 12. A document filed under this section may be amended or corrected by filing with
+71 the secretary of state articles of amendment, signed by a majority of the partners or by one or
+
+HB 617 7
+72 more partners authorized by a majority of the partners. The articles of amendment shall
+73 contain:
+74 (1) The name of the partnership;
+75 (2) The identity of the document being amended;
+76 (3) The part of the document being amended; and
+77 (4) The amendment or correction.
+78
+79 The articles of amendment shall be accompanied by a filing fee of twenty dollars plus, if the
+80 amendment increases the number of partners, fifty dollars for each partner added, but the fee
+81 shall not exceed two hundred dollars; provided that no amendment of an application or a
+82 renewal application is required as a result of a change after the application or renewal
+83 application is filed in the number of partners of the registered limited liability partnership or
+84 in the business in which the registered limited liability partnership engages. All moneys from
+85 such fees shall be deposited into the general revenue fund. The status of a partnership as a
+86 registered limited liability partnership shall not be affected by changes after the filing of an
+87 application or a renewal application in the information stated in the application or renewal
+88 application.
+89 13. No later than ninety days after the happening of any of the following events, an
+90 amendment to an application or a renewal application reflecting the occurrence of the event or
+91 events shall be executed and filed by a majority in interest of the partners or by one or more
+92 partners authorized by a majority of the partners to execute an amendment to the application
+93 or renewal application:
+94 (1) A change in the name of the registered limited liability partnership;
+95 (2) Except as provided in subsections 2 and 3 of section 358.470, a change in the
+96 address of the registered office or a change in the name or address of the registered agent of
+97 the registered limited liability partnership.
+98 14. Unless otherwise provided in this chapter or in the certificate of amendment of an
+99 application or a renewal application, a certificate of amendment of an application or a renewal
+100 application or a withdrawal notice of an application or a renewal application shall be effective
+101 at the time of its filing with the secretary of state.
+102 15. The secretary of state may provide forms for the application specified in
+103 subsection 1 of this section, the renewal application specified in subsection 9 of this section,
+104 the withdrawal notice specified in subsection 10 of this section, and the amendment or
+105 correction specified in subsection 12 of this section.
+106 16. The secretary of state may remove from its active records the registration of a
+107 partnership whose registration has been withdrawn, revoked or has expired.
+
+HB 617 8
+108 17. The secretary of state may revoke the filing of a document filed under this section
+109 if the secretary of state determines that the filing fee for the document was paid by an
+110 instrument that was dishonored when presented by the state for payment. The secretary of
+111 state shall return the document and give notice of revocation to the filing party by regular
+112 mail. Failure to give or receive notice does not invalidate the revocation. A revocation of a
+113 filing does not affect an earlier filing.
+114 18. If any person signs a document required or permitted to be filed pursuant to
+115 sections 358.440 to 358.500 which the person knows is false in any material respect with the
+116 intent that the document be delivered on behalf of a partnership to the secretary of state for
+117 filing, such person shall be guilty of a class A misdemeanor. Unintentional errors in the
+118 information set forth in an application filed pursuant to subsection 1 of this section, or
+119 changes in the information after the filing of the application, shall not affect the status of a
+120 partnership as a registered limited liability partnership.
+121 19. Before transacting business in this state, a foreign registered limited liability
+122 partnership shall:
+123 (1) Comply with any statutory or administrative registration or filing requirements
+124 governing the specific type of business in which the partnership is engaged; and
+125 (2) Register as a limited liability partnership as provided in this section by filing an
+126 application which shall, in addition to the other matters required to be set forth in such
+127 application, include a statement:
+128 (a) That the secretary is irrevocably appointed the agent of the foreign limited liability
+129 partnership for service of process if the limited liability partnership fails to maintain a
+130 registered agent in this state or if the agent cannot be found or served with the exercise of
+131 reasonable diligence; and
+132 (b) Of the address of the office required to be maintained in the jurisdiction of its
+133 organization by the laws of that jurisdiction or, if not so required, of the principal office of the
+134 foreign limited liability partnership.
+135 20. A partnership that registers as a limited liability partnership shall not be deemed
+136 to have dissolved as a result thereof and is for all purposes the same partnership that existed
+137 before the registration and continues to be a partnership under the laws of this state. If a
+138 registered limited liability partnership dissolves, a partnership which is a successor to such
+139 registered limited liability partnership and which intends to be a registered limited liability
+140 partnership shall not be required to file a new registration and shall be deemed to have filed
+141 any documents required or permitted under this chapter which were filed by the predecessor
+142 partnership.
+143 21. Fees mandated in subsection 3 of this section shall be waived if a general partner
+144 of the partnership is a veteran, as such term is defined in section 36.020, or a member of
+
+HB 617 9
+145 the Missouri National Guard or any other active duty military, resides in the state of Missouri,
+146 and provides proof of such service to the secretary of state.
+359.651. 1. The secretary of state shall charge the fee specified for filing the
+2 following:
+3 (1) Certificates of limited partnership: one hundred dollars;
+4 (2) Applications for registration of foreign limited partnerships and issuance of a
+5 certificate of registration to transact business in this state: one hundred dollars;
+6 (3) Amendments to and restatements of certificates of limited partnerships or to
+7 applications for registration of foreign limited partnerships or any other filing not otherwise
+8 provided for: twenty dollars;
+9 (4) Cancellations of certificates of limited partnerships or of registration of foreign
+10 limited partnerships: twenty dollars;
+11 (5) A consent required to be filed under this chapter: twenty dollars;
+12 (6) A change of address of registered agent, or change of registered agent, or both:
+13 five dollars;
+14 (7) A partner list: one dollar each page;
+15 (8) Reservation of name: twenty dollars;
+16 (9) Rescission fee: one hundred dollars.
+17 2. Fees mandated in subdivision (1) of subsection 1 of this section shall be waived if a
+18 general partner of the partnership is a veteran, as that term is defined in section 42.002, or
+19 a member of the Missouri National Guard or any other active duty military, resides in the state
+20 of Missouri, and provides proof of such service to the secretary of state.
+359.653. The secretary of state may collect an additional fee of five dollars on each
+2 and every fee required in this chapter. All fees collected as provided in this section shall be
+3 deposited in the state treasury and credited to the secretary of state's technology trust fund
+4 account. The provisions of this section shall expire on December 31, [2026] 2031.
+400.9-528. The secretary of state may collect an additional fee of five dollars on each
+2 and every fee paid to the secretary of state as required in chapter 400.9. All fees collected as
+3 provided in this section shall be deposited in the state treasury and credited to the secretary of
+4 state's technology trust fund account. The provisions of this section shall expire on December
+5 31, [2026] 2031.
+417.018. The secretary of state may collect an additional fee of five dollars on each
+2 and every fee required in this chapter. All fees collected as provided in this section shall be
+3 deposited in the state treasury and credited to the secretary of state's technology trust fund
+4 account. The provisions of this section shall expire on December 31, [2026] 2031.
+417.220. 1. For the registration or renewal of each fictitious name under sections
+2 417.200 to 417.230 there shall be paid to the state director of revenue a fee of two dollars if
+
+HB 617 10
+3 filed electronically in a format prescribed by the secretary of state or if filed in a written
+4 format prescribed by the secretary of state.
+5 2. Fees mandated in subsection 1 of this section shall be waived if a party owning any
+6 interest or part in the business is a veteran, as such term is defined in section 42.002, or a
+7 member of the Missouri National Guard or any other active duty military, resides in the state
+8 of Missouri, and provides proof of such service to the secretary of state.
+�

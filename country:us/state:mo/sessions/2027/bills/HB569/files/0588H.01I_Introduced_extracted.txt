@@ -1,0 +1,138 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 569
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE TITUS.
+0588H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 170, RSMo, by adding thereto one new section relating to the use of
+artificial intelligence in public schools.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 170, RSMo, is amended by adding thereto one new section, to be
+2 known as section 170.262, to read as follows:
+170.262. 1. For the purposes of this section, the following terms mean:
+2 (1) "AI chatbot", an artificial intelligence system with a natural language
+3 interface that provides adaptive, human-like responses to user inputs and is capable of
+4 meeting a user's social needs, which includes exhibiting anthropomorphic features and
+5 sustaining a relationship across multiple interactions;
+6 (2) "AI personal companion", an artificial intelligence chatbot designed for the
+7 primary purpose of simulating interpersonal and emotional interaction, friendship,
+8 companionship, romantic relationships, or therapeutic relationships with a user;
+9 (3) "AI tool", an engineered or machine-based system that varies in its level of
+10 autonomy and that can infer from the input it receives how to generate outputs to assist
+11 the user in streamlining or completing a task;
+12 (4) "Artificial intelligence" or "AI", any software, machine, or system capable of
+13 simulating human-like cognitive functions including, but not limited to, learning or
+14 problem solving, and producing outputs based on data-driven algorithms, rules-based
+15 logic, or other computational methods;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 569 2
+16 (5) "Generative AI", the technology or software that creates any image, video, or
+17 audio recording that has been wholly or substantially created, altered, or synthesized by
+18 automated or algorithmic means with or without user input.
+19 2. Each school district that elects to allow student use of AI tools shall offer basic
+20 techniques or guidance for students through classroom instruction on how to effectively
+21 and safely use AI tools, including:
+22 (1) Drafting proper prompts for AI tools;
+23 (2) Generating media, including images, audio, video, and data visualizations,
+24 for academic projects;
+25 (3) Editing student research and writing;
+26 (4) Detecting and identifying bias, hallucinations, and inaccuracies;
+27 (5) Fact-checking AI responses, including cross-referencing sources for AI-
+28 generated information;
+29 (6) Creating a subject-specific or task-oriented agent; and
+30 (7) Evaluating the strengths and weaknesses of different models for different
+31 tasks.
+32 3. The state legislature of Missouri prohibits the use of AI personal companions
+33 on school-issued devices and networks.
+34 4. Each school district shall adopt policies that:
+35 (1) Specify whether student use of AI for schoolwork and homework and on
+36 school-issued devices and networks is allowed;
+37 (2) Allow student use of AI for schoolwork and homework only when teachers
+38 permit such use;
+39 (3) Instruct students regarding use of AI chatbots for assignments, including
+40 whether they are permitted or not;
+41 (4) Require students to explain how AI was used to complete a school assignment
+42 as part of that assignment;
+43 (5) Require schools to evaluate current privacy rules and, if they find them
+44 lacking, to create new rules for AI uses;
+45 (6) Require schools to obtain verifiable parental or guardian consent after
+46 providing documentation containing clear and conspicuous information about the AI
+47 tool, what it is used for, what data are collected, and how they are stored and shared
+48 before allowing students to use AI tools for schoolwork and within classroom and
+49 library settings;
+50 (7) Provide alternative means for students whose parents or guardians do not
+51 consent to AI use to complete their academic assignments including, but not limited to,
+52 internet search engines, word processing tools, handwriting tools, and library access;
+
+HB 569 3
+53 (8) Allow the use of AI tools by teachers and school administrators to assist with
+54 monitoring academic progress, developing lesson plans, and personalizing student
+55 learning plans with such AI tools to be consistent with prohibitions listed under this
+56 section;
+57 (9) Require that teachers review AI-generated materials and grading before
+58 finalizing and distributing materials and grades to students and their parents or
+59 guardians; and
+60 (10) Are consistent with state data privacy laws, including prohibitions on:
+61 (a) Vendors engaging in targeted advertising on an operator's site or application;
+62 (b) Vendor use of student information, including unique identifiers, created or
+63 gathered by an operator's site, service, or application to amass a profile about a student
+64 except in furtherance of school purposes; and
+65 (c) Schools and vendors selling or renting a student's information including
+66 covered information.
+67 5. The department of elementary and secondary education shall provide
+68 guidelines to school districts on the use of AI tools that:
+69 (1) Prioritize human-centered learning and oversight, transparency, safety, and
+70 data security;
+71 (2) Define appropriate and prohibited uses of generative AI for instructional,
+72 administrative, and communication purposes;
+73 (3) Include safeguards for student privacy, data security, accessibility, and
+74 academic integrity;
+75 (4) Enable technology literacy rather than technology dependence;
+76 (5) Include generative AI literacy standards, including the knowledge and skills
+77 required to understand what generative AI is, how it works, age-appropriate uses,
+78 prohibited uses, and how to use generative AI ethically, securely, and transparently; and
+79 (6) Include a generative AI guidance document to support transparency and
+80 public understanding of generative AI in public education.
+81 6. All generative AI-related software, applications, and tools procured by school
+82 districts shall comply with state and federal data privacy laws, including the Family
+83 Educational Rights and Privacy Act (FERPA) 20 U.S.C. Section 1232g; the Children's
+84 Internet Protection Act (CIPA) 20 U.S.C. Section 9134; and the Children's Online
+85 Privacy Protection Act (COPPA), 15 U.S.C. Section 6501. Vendors shall disclose
+86 whether products use machine learning, predictive analytics, or generative AI and shall
+87 provide assurances regarding data protection, algorithmic transparency, and
+88 responsible use.
+89 7. The department of elementary and secondary education shall:
+
+HB 569 4
+90 (1) Collect from districts information on student use of AI including, but not
+91 limited to, time spent using AI, types of assignments involving AI use, the AI tools used,
+92 and frequency or number of assignments requiring AI;
+93 (2) Collect from districts information on evidence of student cheating using AI;
+94 and
+95 (3) Publish an annual report with findings and statistics on subdivisions (1) and
+96 (2) of this subsection.
+97 8. Nothing in this section shall be construed to require a school district to
+98 integrate AI into its instructional practices. Contents of this section shall not be
+99 construed to either require or prohibit the use of AI tools in public schools.
+100 9. The department of elementary and secondary education may promulgate all
+101 necessary rules and regulations for the administration of this section. Any rule or
+102 portion of a rule, as that term is defined in section 536.010, that is created under the
+103 authority delegated in this section shall become effective only if it complies with and is
+104 subject to all of the provisions of chapter 536 and, if applicable, section 536.028. This
+105 section and chapter 536 are nonseverable and if any of the powers vested with the
+106 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+107 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+108 rulemaking authority and any rule proposed or adopted after August 28, 2027, shall be
+109 invalid and void.
+�

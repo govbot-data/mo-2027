@@ -1,0 +1,106 @@
+Title: 
+Official Title: 
+Source: versions - 1626S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 166
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ALEXANDER.
+1626S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 393.135, RSMo, and to enact in lieu thereof two new sections relating to
+construction work in progress for public utilities.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 393.135, RSMo, is repealed and two new
+2 sections enacted in lieu thereof, to be known as sections
+3 393.135 and 393.2650, to read as follows:
+1 393.135. [1. Except as provided in subsection 2 of
+2 this section,] Any charge made or demanded by an electrical
+3 corporation for service, or in connection therewith, which
+4 is based on the costs of construction in progress upon any
+5 existing or new facility of the electrical corporation, or
+6 any other cost associated with owning, operating,
+7 maintaining, or financing any property before it is fully
+8 operational and used for service, is unjust and
+9 unreasonable, and is prohibited.
+10 [2. (1) An electrical corporation may be permitted,
+11 subject to the limitations in this subsection, to include
+12 construction work in progress for any new natural gas-
+13 generating unit in rate base. The inclusion of construction
+14 work in progress allowed under this subsection shall be in
+15 lieu of any otherwise applicable allowance for funds used
+16 during construction that would have accrued from and after
+17 the effective date of new base rates that reflect inclusion
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 166 2
+18 of the construction work in progress in rate base. The
+19 commission shall determine, in a proceeding under section
+20 393.170, the amount of construction work in progress that
+21 may be included in rate base. The amount shall be limited
+22 by:
+23 (a) The estimated cost of such project; and
+24 (b) Project expenditures made within the estimated
+25 construction period for such project.
+26 Base rate recoveries arising from inclusion of construction
+27 work in progress in rate base are subject to refund, with
+28 interest on the refunded amount at the same rate as the rate
+29 of interest for delinquent taxes determined by the director
+30 of revenue in accordance with section 32.065, if, and to the
+31 extent the commission determines, in a subsequent complaint
+32 or general rate proceeding, that construction costs giving
+33 rise to the construction work in progress included in rate
+34 base were imprudently incurred or if the project for which
+35 construction costs have been included in the rate base is
+36 not placed in service within a reasonable amount of time, as
+37 determined by the commission. Rate base used to determine
+38 return deferred under subdivision (2) of subsection 3 of
+39 section 393.1400 shall include an offset for rate base that
+40 has been used to determine return included in base rates as
+41 a result of construction work in progress inclusion in rate
+42 base under this subsection. The offset shall apply from and
+43 after the in-service date of the asset that has been used to
+44 determine return included in base rates as a result of
+45 construction work in progress inclusion in rate base under
+46 this subsection.
+47 (2) This subsection shall expire on December 31, 2035,
+48 unless the commission determines, after a hearing conducted
+
+SB 166 3
+49 in 2035, upon a submission from an electrical corporation of
+50 an application requesting and demonstrating that good cause
+51 exists to extend the effectiveness of this subsection
+52 through December 31, 2045. The secretary of the commission
+53 shall notify the revisor of statutes when the conditions set
+54 forth for the extension of this subsection have been met.]
+1 393.2650. 1. Notwithstanding any other provision of
+2 law to the contrary, a gas corporation, electrical
+3 corporation, water corporation, or sewer corporation shall
+4 not make or demand any charge that is based on the costs of
+5 construction in progress of any existing or new facility by
+6 the gas corporation, electrical corporation, water
+7 corporation, or sewer corporation, or any other cost
+8 associated with owning, operating, maintaining, or financing
+9 any property by the gas corporation, electrical corporation,
+10 water corporation, or sewer corporation before the property
+11 is fully operational and used to provide service to
+12 customers.
+13 2. Notwithstanding any other provision of law to the
+14 contrary, a gas corporation, electrical corporation, water
+15 corporation, or sewer corporation shall be solely
+16 responsible for any costs of construction in progress for
+17 any property owned by the gas corporation, electrical
+18 corporation, water corporation, or sewer corporation that is
+19 used to provide service to customers.
+20 3. For purposes of this section, the provisions of
+21 section 386.020 defining words, phrases, or terms shall
+22 apply to and determine the meaning of all such words,
+23 phrases, or terms herein.
+✓

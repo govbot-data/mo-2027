@@ -1,0 +1,691 @@
+Title: 
+Official Title: 
+Source: versions - 0532S.04I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 11
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ROBERTS.
+0532S.04I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 620, RSMo, by adding thereto seven new sections relating to grants for the
+attraction of certain large events.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 620, RSMo, is amended by adding thereto
+2 seven new sections, to be known as sections 620.060, 620.065,
+3 620.070, 620.075, 620.080, 620.085, and 620.090, to read as
+4 follows:
+1 620.060. As used in sections 620.060 to 620.090, the
+2 following terms mean:
+3 (1) "Baseline state general revenues", the amount of
+4 state general revenues that the department of revenue
+5 determines would reasonably have been generated within the
+6 event market area during the event impact period in the
+7 absence of the major event. The department of revenue shall
+8 determine baseline state general revenues using the average
+9 state general revenues actually received within the event
+10 market area during the corresponding event impact period for
+11 the three preceding calendar years, and may adjust that
+12 average only for documented changes in tax rates, material
+13 changes in economic conditions, extraordinary events, or
+14 changes in the composition of state general revenues. For a
+15 major event held in this state in one or more of the three
+16 preceding years, the department of revenue shall calculate
+
+SB 11 2
+17 the baseline as if the major event had not occurred in such
+18 prior year;
+19 (2) "Certified sports commission", a nonprofit
+20 organization located in this state that solicits and
+21 services sporting events, sports organizations, and other
+22 sports-related activities and that qualifies as a certified
+23 sponsor or active member under section 67.3000, or any
+24 successor provision;
+25 (3) "Destination event", a music, arts, entertainment,
+26 or cultural event that is not awarded through a competitive
+27 site selection process but that the division determines,
+28 based on the major event plan is a special, exclusive, or
+29 limited engagement, or a destination festival, that is not
+30 part of a touring production or regular commercial schedule;
+31 (4) "Director", the director of the division or the
+32 director's designee;
+33 (5) "Division", the division of tourism within the
+34 department of economic development;
+35 (6) "Eligible major event costs", costs that are
+36 required by a site selection organization or are reasonably
+37 necessary to secure, prepare for, conduct, or host a major
+38 event, including:
+39 (a) Bid, application, hosting, sanctioning,
+40 participation, and site selection organization fees;
+41 (b) Major event-specific costs for preliminary studies;
+42 (c) Financial guarantees, rights fees, performance
+43 bonds, and event insurance;
+44 (d) Facility rental and facility-use costs;
+45 (e) Public safety, security, and transportation costs,
+46 including net parking and transportation costs that exceed
+47 related revenues;
+
+SB 11 3
+48 (f) Temporary facilities and major event-specific
+49 retrofitting approved by the division;
+50 (g) Operations, production, and marketing expenses
+51 required by the site selection organization and outlined in
+52 the major event plan;
+53 (h) Reasonable salaries, wages, benefits, and other
+54 personnel costs of employees of the local entity or its
+55 event-management contractor for time devoted to the major
+56 event; reasonable event-management fees; and a reasonable,
+57 documented allocation of the local entity's overhead
+58 attributable to the major event. Where any such cost is
+59 paid to a person related to or affiliated with the local
+60 entity, the cost is eligible only to the extent it is
+61 reasonable, is supported by a written arrangement, and does
+62 not exceed the amount that would be charged in an arm's-
+63 length transaction;
+64 (i) Costs of an independent economic or fiscal impact
+65 analysis required under sections 620.060 to 620.090; and
+66 (j) Other obligations contained in a support agreement
+67 or approved major event plan.
+68 Eligible major event costs shall not include permanent
+69 capital improvements except for temporary or major event-
+70 specific retrofitting approved by the division, and shall
+71 not include any cost paid before August 28, 2027;
+72 (7) "Event impact period", the period designated by
+73 the division, in consultation with the department of
+74 revenue, during which state general revenues are reasonably
+75 anticipated to be directly attributable to the preparation
+76 for, presentation of, attendance at, or conclusion of a
+77 major event;
+
+SB 11 4
+78 (8) "Event market area", the geographic area
+79 designated by the division, in consultation with the
+80 department of revenue, in which substantial state general
+81 revenues are reasonably anticipated to occur as a direct
+82 result of a major event. The event market area shall be
+83 based on the factual showing in the major event plan and may
+84 include one or more municipalities or counties, and need not
+85 be contiguous, if the division determines that the proposed
+86 area reasonably reflects the location of lodging, dining,
+87 retail, transportation, entertainment, ancillary events, or
+88 other activity that would generate state general revenues
+89 related to the major event. The event market area shall not
+90 be limited to a fixed radius from the host facility;
+91 (9) "Event support agreement", a joinder agreement,
+92 award notification, bid agreement, hosting agreement,
+93 support contract, or other agreement between a local entity
+94 and a site selection organization that establishes
+95 obligations associated with securing or hosting a major
+96 event;
+97 (10) "Fund", the Missouri major events fund
+98 established in section 620.075;
+99 (11) "Incremental state general revenues", the amount
+100 by which state general revenues within the approved event
+101 market area during the approved event impact period exceed
+102 baseline state general revenues. Incremental state general
+103 revenues shall only include revenues to the extent the
+104 department of revenue determines each can be reasonably and
+105 administratively attributed to the major event.
+106 Where two or more major events occur within overlapping
+107 event market areas during overlapping event impact periods,
+108 the department of revenue shall attribute incremental state
+
+SB 11 5
+109 general revenues among them on a reasonable basis and shall
+110 not count the same revenue more than once;
+111 (12) "Local entity", a city, county, certified sports
+112 commission, local organizing committee, eligible convention
+113 or visitors commission, destination marketing organization
+114 designated by the division, host facility, or any
+115 combination thereof acting jointly;
+116 (13) "Local organizing committee", a nonprofit
+117 corporation or its successor in interest authorized by one
+118 or more local entities to:
+119 (a) Pursue, submit, negotiate, or enter into an
+120 agreement concerning a bid to host a major event; or
+121 (b) Secure, prepare for, conduct, or host a major
+122 event and incur and pay eligible major event costs.
+123 A local organizing committee need not be in existence at the
+124 time of any bid and may be formed before or after a major
+125 event is awarded;
+126 (14) "Major event", an entertainment, musical,
+127 sporting, theatrical, convention, cultural, or other event
+128 of regional, national, or international significance that:
+129 (a) Is expected to attract substantial attendance or
+130 spending from persons residing outside this state;
+131 (b) Is reasonably anticipated to generate incremental
+132 state general revenues;
+133 (c) Would not occur in this state without assistance
+134 from the fund; and
+135 (d) Satisfies at least one of the following:
+136 a. Is awarded or selected by a site selection
+137 organization through a competitive process in which at least
+138 one location outside this state was considered or was
+139 eligible to be considered; or
+
+SB 11 6
+140 b. Is a destination event;
+141 (15) "Major event plan", the application and
+142 supporting documentation submitted by a local entity under
+143 section 620.065;
+144 (16) "Projected incremental state general revenues",
+145 the amount of incremental state general revenues the
+146 department of revenue, in consultation with the division,
+147 reasonably estimates will be generated by a proposed major
+148 event based upon the major event plan, an independent
+149 economic or fiscal impact analysis, comparable-event data,
+150 and such other information as the division and the
+151 department of revenue deem appropriate;
+152 (17) "Qualified independent analyst", a person engaged
+153 by a local entity to prepare an economic or fiscal impact
+154 analysis who holds recognized professional qualifications in
+155 economics, public finance, or economic-impact analysis, who
+156 discloses in writing all compensation arrangements and any
+157 relationship with the local entity, the host facility, the
+158 site selection organization, or the event, and who certifies
+159 professional objectivity. A person is not disqualified as a
+160 qualified independent analyst merely because the person
+161 resides or is based in this state or in the event market
+162 area, or is compensated by the local entity for the
+163 analysis. A regional destination marketing organization,
+164 including a convention and visitors commission established
+165 under sections 67.601 to 67.626 or a convention and visitors
+166 bureau organized under chapter 355, is not disqualified from
+167 serving as the qualified independent analyst because the
+168 organization receives or may receive lodging tax or other
+169 public revenue as a result of economic activity attributable
+170 to the major event, provided that the organization receives
+171 no portion of the grant other than payment for the analysis
+
+SB 11 7
+172 and no payment contingent on the approval or amount of a
+173 grant. A person is disqualified if the person, or a member
+174 of the person's firm working on the analysis, has a
+175 financial interest in the award or disbursement of a grant
+176 or is compensated on a basis contingent on the approval or
+177 amount of a grant;
+178 (18) "Site selection organization", an organization
+179 responsible for determining the site of a major event,
+180 including organizations described in section 67.3000 and
+181 other regional, national, or international rights holders
+182 approved by the division;
+183 (19) "State general revenues":
+184 (a) The general revenue portion of state sales and use
+185 tax revenues received under section 144.020, excluding sales
+186 taxes that are constitutionally dedicated, taxes deposited
+187 to the school district trust fund in accordance with section
+188 144.701, sales and use taxes on motor vehicles, trailers,
+189 boats, and outboard motors;
+190 (b) The state income tax withheld on behalf of
+191 employees by an employer under section 143.221 that is
+192 attributable to employment related to the major event; and
+193 (c) The state income tax revenues attributable to
+194 compensation earned in this state by nonresident
+195 entertainers and nonresident members of professional
+196 athletic teams, as those terms are defined in section
+197 143.183, net of any portion of such revenues required by
+198 section 143.183 to be transferred from the general revenue
+199 fund to another fund;
+200 (20) "Verified incremental state general revenues",
+201 the amount of incremental state general revenues
+202 attributable to a major event as determined after the major
+203 event by the department of revenue using available tax data,
+
+SB 11 8
+204 the approved event market area and event impact period, the
+205 baseline state general revenues, and the methodology adopted
+206 by rule.
+1 620.065. 1. A local entity seeking assistance from
+2 the fund shall submit a major event plan to the division in
+3 the form and manner prescribed by the division. The plan
+4 shall include at least:
+5 (1) The name, nature, proposed dates, and location of
+6 the major event;
+7 (2) The identity of the applicant, host facility, site
+8 selection organization, and other material parties;
+9 (3) A copy or description of the request for proposal,
+10 bid specifications, support agreement, or other
+11 documentation establishing the requirements imposed by the
+12 site selection organization, or, for a destination event,
+13 documentation establishing that the event qualifies under
+14 section 620.060;
+15 (4) A description and itemization of eligible major
+16 event costs and the amount and timing of the requested grant;
+17 (5) Projected total attendance, projected attendance
+18 from outside Missouri, projected hotel room nights, and
+19 supporting comparable-event information;
+20 (6) Projected direct visitor and organizational
+21 spending, including lodging, food and beverage, retail,
+22 admissions and entertainment, transportation, and other
+23 material categories;
+24 (7) A proposed event market area and the factual
+25 basis, including comparable-event data, supporting the
+26 proposal;
+27 (8) A proposed event impact period and the factual
+28 basis supporting the proposal;
+
+SB 11 9
+29 (9) An independent economic or fiscal impact analysis
+30 prepared by a qualified independent analyst, in a form
+31 acceptable to the division, estimating projected incremental
+32 state general revenues and separately estimating total
+33 economic impact, together with the analyst's written
+34 disclosures and certification required under section 620.060;
+35 (10) A description of how assistance from the fund
+36 will support the attraction, retention, expansion, or
+37 successful hosting of the major event in this state;
+38 (11) A complete statement of all other state or local
+39 governmental assistance, including tax credits under
+40 sections 67.3000 and 67.3005 and grants under section
+41 620.1620, that the applicant or any participating party has
+42 sought, received, or expects to receive for the event, and a
+43 proposed allocation of other state assistance and the
+44 requested grant among eligible major event costs; and
+45 (12) Any additional information reasonably requested
+46 by the division or department of revenue to establish
+47 baseline state general revenues and projected incremental
+48 state general revenues.
+49 2. The division shall consult with the department of
+50 revenue concerning the proposed event market area, event
+51 impact period, baseline state general revenues, and
+52 projected incremental state general revenues. The division
+53 may approve, modify, or reject the proposed event market
+54 area or event impact period.
+55 3. The department of revenue shall review the
+56 independent economic or fiscal impact analysis and, in
+57 consultation with the division, shall certify the projected
+58 incremental state general revenues attributable to the major
+59 event. The department of revenue shall apply a consistent
+60 methodology adopted by rule and shall rely on the
+
+SB 11 10
+61 applicant's independent analysis to the extent the
+62 department of revenue finds it reasonable and consistent
+63 with that methodology. If the department of revenue
+64 disagrees with a material assumption or result in the
+65 applicant's analysis, it shall identify the disagreement in
+66 writing and determine the projected incremental state
+67 general revenues using its own methodology; a supplemental
+68 or duplicative study shall not be required as a matter of
+69 course.
+70 4. If a major event plan is incomplete, the division
+71 shall notify the applicant in writing of the deficiencies
+72 and afford the applicant a reasonable opportunity to cure
+73 before rejecting the plan.
+74 5. Notwithstanding section 32.057 or any other law to
+75 the contrary, the department of revenue shall, pursuant to
+76 an agreement as authorized by section 610.032, disclose to
+77 the division or its duly authorized employees information
+78 from reports or returns to the extent necessary to
+79 establish, calculate, verify, administer, audit, or enforce
+80 baseline, projected, or verified incremental state general
+81 revenues. Any information so disclosed shall remain
+82 confidential, shall be used solely for the administration of
+83 sections 620.060 to 620.090, and shall be subject to the
+84 penalties of section 32.057 in the hands of any recipient.
+85 Any public report or output derived from such information
+86 shall be presented only in aggregate or summary form and
+87 shall not disclose confidential taxpayer information or
+88 identify any individual taxpayer. Nothing in sections
+89 620.060 to 620.090 shall require any person to obtain or
+90 disclose taxpayer-level information that an agency may not
+91 lawfully disclose.
+
+SB 11 11
+92 6. Notwithstanding any provision of chapter 610 to the
+93 contrary, records submitted to or held by the division, the
+94 department of economic development, or the department of
+95 revenue under sections 620.060 to 620.090, and records
+96 relating to the proposed major event held by an applicant
+97 that is a city or county, may be closed to the extent they
+98 would disclose the identity of the applicant or any other
+99 party identified in the major event plan, or the bid,
+100 proposal, or negotiating terms for the major event, until
+101 the later of the date the site selection organization makes
+102 its site selection decision or the date negotiations
+103 concerning the major event conclude. A conditional
+104 commitment under section 620.080 shall not, by itself, end
+105 the period of closure. Thereafter, such records shall be
+106 open to the extent otherwise provided by chapter 610, and
+107 nothing in this subsection shall authorize closing the
+108 identity of a grant recipient, the major event, or the
+109 amount of state assistance committed or disbursed after that
+110 period ends.
+1 620.070. 1. Subject to appropriation and availability
+2 of moneys in the fund, the division may award a grant to a
+3 local entity to secure, prepare for, conduct, or host an
+4 approved major event.
+5 2. Before approving a major event plan and issuing a
+6 certificate of approval, the division shall find that:
+7 (1) The event is a major event;
+8 (2) The major event is expected to provide a material
+9 economic benefit to this state, including increased visitor
+10 spending, employment, tourism, or other economic activity;
+11 (3) Assistance from the fund will support the
+12 attraction, retention, expansion, or successful hosting of
+
+SB 11 12
+13 the major event in this state, as documented in the major
+14 event plan;
+15 (4) The applicant has demonstrated the capability to
+16 perform its financial and operational obligations;
+17 (5) The projected incremental state general revenues,
+18 as certified by the department of revenue, equal or exceed
+19 the proposed grant;
+20 (6) The major event is reasonably anticipated to
+21 generate positive statewide or regional tourism,
+22 promotional, or economic-development benefits; and
+23 (7) The applicant has disclosed all other state
+24 assistance, and the division has reduced the grant as
+25 provided in subsection 4 of this section so that no eligible
+26 cost is reimbursed more than once from state sources.
+27 3. The amount of a grant shall not exceed the lesser
+28 of:
+29 (1) The projected incremental state general revenues
+30 attributable to the major event, as certified by the
+31 department of revenue; or
+32 (2) Twenty-five percent of the uncommitted balance of
+33 the fund, as determined under subsection 5 of section
+34 620.075 immediately before the division approves the grant,
+35 per major event.
+36 4. Receipt of assistance under sections 620.060 to
+37 620.090 shall not by itself make a major event ineligible
+38 for another Missouri program; however, no portion of an
+39 eligible cost shall be reimbursed more than once from state
+40 sources. Subject to the terms of the other assistance, the
+41 division may approve a grant for the portion of an eligible
+42 cost that is not paid or reasonably expected to be paid from
+43 another state source. In approving the allocation, the
+44 division shall account for any tax credit under section
+
+SB 11 13
+45 67.3000 attributable to the eligible cost and any net
+46 proceeds of donations qualifying under section 67.3005
+47 allocated to that cost. For purposes of this subsection,
+48 net proceeds are the eligible donations less the related
+49 payments required from the sponsor or local organizing
+50 committee under section 67.3005. A major event receiving a
+51 grant under this section shall not also receive a grant
+52 under section 620.1620.
+53 5. The division may enter into a multiparty agreement
+54 with the local entity, site selection organization, host
+55 facility, or other participating parties. The agreement
+56 shall identify approved uses of grant proceeds, disbursement
+57 conditions, reporting requirements, audit rights, repayment
+58 obligations, and remedies.
+59 6. (1) A major event shall be eligible for assistance
+60 under sections 620.060 to 620.090 if it is awarded,
+61 selected, or scheduled on or after January 1, 2027,
+62 including a major event awarded before August 28, 2027,
+63 provided that the major event and the applicant satisfy all
+64 substantive requirements of sections 620.060 to 620.090.
+65 (2) Eligibility based on an award occurring before
+66 August 28, 2027, shall not entitle any person to a grant,
+67 shall not create a vested right, and shall not authorize
+68 reimbursement of any cost incurred before August 28, 2027,
+69 or before the event was awarded. No grant shall be paid
+70 except upon a certificate of approval issued under section
+71 620.080 and subject to appropriation and availability of
+72 moneys in the fund.
+1 620.075. 1. (1) There is hereby created in the state
+2 treasury the "Missouri Major Events Fund", which shall
+3 consist of moneys appropriated or transferred to the fund,
+4 including amounts transferred under subsection 3 of this
+
+SB 11 14
+5 section, refunds and repayments received under section
+6 620.085, and any gifts, contributions, grants, or bequests
+7 received from federal, private, or other sources. The fund
+8 shall be administered by the division. The state treasurer
+9 shall be custodian of the fund. In accordance with sections
+10 30.170 and 30.180, the state treasurer may approve
+11 disbursements. The fund shall be a dedicated fund and, upon
+12 appropriation, moneys in the fund shall be used solely for
+13 the purposes of sections 620.060 to 620.090 and for the
+14 administration of such sections.
+15 (2) Notwithstanding the provisions of section 33.080
+16 to the contrary, any moneys remaining in the fund at the end
+17 of the biennium shall not revert to the credit of the
+18 general revenue fund. The state treasurer shall invest
+19 moneys in the fund in the same manner as other funds are
+20 invested. Any interest and moneys earned on such
+21 investments shall be credited to the fund.
+22 2. Upon certification by the department of revenue
+23 under section 620.085 of the verified incremental state
+24 general revenues attributable to a major event, an amount
+25 equal to the lesser of the following shall, subject to
+26 appropriation, be transferred from the general revenue fund
+27 to the fund:
+28 (1) The amount of the grant disbursed for the major
+29 event; or
+30 (2) The verified incremental state general revenues
+31 attributable to the major event.
+32 3. Nothing in this section shall be construed to
+33 create a continuing appropriation.
+1 620.080. 1. Upon approval of a major event plan, the
+2 director shall issue a certificate of approval stating the
+3 maximum grant amount, approved eligible costs, approved
+
+SB 11 15
+4 event market area, approved event impact period, projected
+5 incremental state general revenues, the payment schedule,
+6 and conditions of disbursement.
+7 2. (1) A certificate of approval shall be a binding
+8 commitment of the state only to the extent that moneys are
+9 available in the fund and appropriated for the grant. To
+10 the extent a grant, or a scheduled payment of a grant,
+11 depends on moneys not yet available or appropriated, the
+12 certificate shall expressly designate that grant or payment
+13 as a conditional commitment, contingent on future
+14 appropriation and availability of moneys in the fund.
+15 (2) A conditional commitment shall not constitute a
+16 debt or liability of the state, shall not pledge the credit
+17 of the state, and shall create no obligation to
+18 appropriate. The division shall state in each certificate
+19 the extent to which the commitment is binding and the extent
+20 to which it is conditional, so that the local entity may
+21 accurately represent to a site selection organization the
+22 assistance the state has committed and the assistance that
+23 remains subject to future appropriation.
+24 (3) For a major event scheduled more than one year in
+25 the future, the division may reserve capacity in the fund
+26 under a conditional commitment, establish a multi-year
+27 payment schedule, and specify the consequences of material
+28 changes in the major event, the applicant, or the projected
+29 incremental state general revenues, including modification,
+30 suspension, or cancellation of the commitment.
+31 3. No grant shall be disbursed unless the division has
+32 received sufficient evidence that the site selection
+33 organization has awarded, conditionally awarded, or entered
+34 into a support agreement for the major event or, for a
+35 destination event, that the major event has been scheduled
+
+SB 11 16
+36 and committed; except that an earlier payment required by
+37 the site selection organization as a condition of submitting
+38 or maintaining a competitive bid may be disbursed if
+39 specifically approved in writing by the division. If the
+40 bid is unsuccessful, the recipient shall return any unused
+41 or refunded amounts and document any approved nonrefundable
+42 payment retained by the site selection organization.
+43 4. Grant proceeds shall be deposited into a separate,
+44 segregated account and may be disbursed before or during the
+45 major event solely for eligible major event costs approved
+46 in the major event plan. The division may authorize staged
+47 disbursements based upon contractual milestones, invoices,
+48 guarantees, or other documented obligations.
+49 5. The division shall retain not less than ten percent
+50 of the approved grant until submission of the report and
+51 verification required under section 620.085, and may require
+52 other security reasonably necessary to protect the state's
+53 repayment rights.
+54 6. The division shall not newly commit more than fifty
+55 percent of the uncommitted balance of the fund to any single
+56 major event in any fiscal year unless the general assembly
+57 specifically appropriates or authorizes a greater amount for
+58 that major event.
+59 7. A grant or commitment under this section shall not
+60 constitute a state guarantee of any obligation of a local
+61 entity, host facility, site selection organization, or other
+62 party.
+1 620.085. 1. Within one hundred eighty days after
+2 conclusion of a major event, the grant recipient shall
+3 submit a final report containing:
+4 (1) Documentation reasonably sufficient to establish
+5 that grant proceeds were used for eligible major event costs;
+
+SB 11 17
+6 (2) Actual attendance, hotel room nights, and direct
+7 visitor and organizational spending to the extent available,
+8 as may be provided in an independent economic or fiscal
+9 analysis if required by the division; and
+10 (3) Other information required by the division.
+11 The division shall not require cost documentation solely to
+12 enforce a matching requirement or a percentage-of-cost
+13 limitation, neither of which shall apply under sections
+14 620.060 to 620.090.
+15 2. The department of revenue, in consultation with the
+16 division, shall determine and certify the verified
+17 incremental state general revenues attributable to the major
+18 event using the approved baseline, event market area, event
+19 impact period, available tax data, and the methodology
+20 adopted for the program. This determination shall reconcile
+21 the projected incremental state general revenues against the
+22 verified incremental state general revenues.
+23 3. The reconciliation under subsection 2 of this
+24 section shall govern only the amount deposited to the fund
+25 under section 620.075 and shall not, by itself, create any
+26 obligation of the grant recipient to repay any portion of a
+27 grant.
+28 4. A grant recipient shall refund to the state
+29 treasurer for deposit into the fund any amount that the
+30 division, after written notice and a reasonable opportunity
+31 to respond and, where appropriate, to cure, determines to be:
+32 (1) Expended for purposes other than eligible major
+33 event costs, or otherwise misused;
+34 (2) Obtained as a result of fraud or a material
+35 misrepresentation or material omission in the major event
+36 plan or final report, meaning a misstatement or omission of
+
+SB 11 18
+37 fact that, if accurately stated, would reasonably have
+38 affected the division's decision to approve the plan or the
+39 amount of the grant;
+40 (3) Attributable to the recipient's material failure
+41 to perform an obligation under the support agreement or
+42 grant agreement, meaning a failure that defeats a material
+43 purpose of the agreement;
+44 (4) Remaining unexpended after satisfaction of all
+45 approved eligible major event costs;
+46 (5) Attributable to the major event not occurring,
+47 except to the extent the division determines that
+48 nonperformance resulted from a natural disaster, act of the
+49 site selection organization, or other extraordinary
+50 circumstance beyond the recipient's reasonable control and
+51 not within the recipient's fault; or
+52 (6) Duplicative of any other state reimbursement or
+53 assistance for the same portion of an eligible cost, as
+54 determined under subsection 5 of section 620.070.
+55 5. A grant recipient that has complied with the
+56 approved major event plan and grant agreement shall not be
+57 required to repay any portion of a grant solely because
+58 verified incremental state general revenues are less than
+59 projected incremental state general revenues. The risk that
+60 actual state revenues differ from a projection approved by
+61 the department of revenue shall not, by itself, create a
+62 repayment obligation.
+63 6. A remedy under subsection 4 of this section shall
+64 be proportionate to the amount improperly obtained, misused,
+65 unexpended, or duplicated, and to the materiality of the
+66 nonperformance.
+
+SB 11 19
+67 7. No new grant shall be disbursed to a local entity
+68 that has failed to make a refund or repayment finally
+69 determined to be due under subsection 4 of this section.
+70 8. The division and department of revenue may audit
+71 any grant recipient and may require records reasonably
+72 necessary to verify the use of grant proceeds, compliance,
+73 and the fiscal impact of a major event.
+1 620.090. 1. The division shall administer the
+2 program, including receipt and approval of major event
+3 plans, issuance of certificates of approval, and
+4 disbursement of grants. The department of revenue shall
+5 establish the baseline, certify projected incremental state
+6 general revenues, and determine and certify verified
+7 incremental state general revenues. The commissioner of
+8 administration and the state treasurer shall perform the
+9 deposit, transfer, and custodial functions assigned by
+10 sections 620.060 to 620.090. The division may promulgate
+11 rules necessary to implement sections 620.060 to 620.090,
+12 including application procedures, methodology, deadlines,
+13 standard grant agreements, payment milestones, and
+14 procedures for material event changes. Any rule or portion
+15 of a rule, as that term is defined in section 536.010, that
+16 is created under the authority delegated in this section
+17 shall become effective only if it complies with and is
+18 subject to all of the provisions of chapter 536 and, if
+19 applicable, section 536.028. This section and chapter 536
+20 are nonseverable and if any of the powers vested with the
+21 general assembly pursuant to chapter 536 to review, to delay
+22 the effective date, or to disapprove and annul a rule are
+23 subsequently held unconstitutional, then the grant of
+24 rulemaking authority and any rule proposed or adopted after
+25 August 28, 2027, shall be invalid and void.
+
+SB 11 20
+26 2. (1) The division shall approve or deny a complete
+27 major event plan within ninety days, unless the applicant
+28 agrees to an extension.
+29 (2) The division shall establish an expedited
+30 procedure to decide a complete major event plan before a
+31 genuine bid or site selection deadline identified by the
+32 applicant, where reasonably practicable.
+33 3. By September first of each year, the division shall
+34 submit a report to the governor, president pro tempore of
+35 the senate, and speaker of the house of representatives and
+36 make the report publicly available. The report shall
+37 include:
+38 (1) Each grant approved, committed, and disbursed, and
+39 each conditional commitment outstanding;
+40 (2) The recipient, location, event market area, event
+41 impact period, and amount of each grant;
+42 (3) Projected and verified incremental state general
+43 revenues for each completed event;
+44 (4) Grant proceeds disbursed and any refund or
+45 repayment;
+46 (5) Estimated direct spending and broader economic
+47 impact, reported separately from verified incremental state
+48 general revenues;
+49 (6) The amount deposited to the fund for each major
+50 event and the amount of incremental general revenue, if any,
+51 remaining with the state above the grant amount;
+52 (7) The geographic distribution of grants throughout
+53 Missouri;
+54 (8) The status of approved major events not yet held;
+55 (9) All other state assistance associated with each
+56 major event; and
+
+SB 11 21
+57 (10) All applications, including those not approved
+58 and whether a site selection organization located the major
+59 event in this state regardless of whether a grant was
+60 awarded, to the extent disclosure does not reveal
+61 confidential information.
+62 4. The division shall report economic impact
+63 separately from fiscal impact and shall not characterize
+64 indirect or induced economic activity as state tax revenue.
+65 5. By January first of every fourth year after August
+66 28, 2027, the division, in consultation with the department
+67 of revenue, shall submit to the general assembly a review of
+68 the program's operation, fiscal results, and
+69 recommendations. Sections 620.060 to 620.090 shall remain
+70 in effect unless amended or repealed by the general assembly
+71 and shall not be subject to the provisions of section 23.253.
+✓

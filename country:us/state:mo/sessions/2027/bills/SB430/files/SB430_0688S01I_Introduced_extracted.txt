@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - 0688S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 430
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+0688S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 135, RSMo, by adding thereto one new section relating to a tax credit for certain
+stillbirths.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 135, RSMo, is amended by adding thereto
+2 one new section, to be known as section 135.342, to read as
+3 follows:
+1 135.342. 1. For the purposes of this section, the
+2 following terms shall mean:
+3 (1) "Department", the Missouri department of revenue;
+4 (2) "Stillbirth", a birth for which a certificate of
+5 birth resulting in stillbirth has been issued pursuant to
+6 section 193.165;
+7 (3) "Tax credit", a credit against the tax otherwise
+8 due under chapter 143, excluding withholding tax imposed
+9 under sections 143.191 to 143.265.
+10 2. For all tax years beginning on or after January 1,
+11 2028, a taxpayer shall be allowed to claim a tax credit in
+12 the amount of two thousand two hundred dollars for each
+13 stillbirth, provided that the tax credit shall be claimed
+14 only during the tax year in which the stillbirth occurred,
+15 and further provided that the child otherwise would have
+16 been a dependent of the taxpayer, as defined in 26 U.S.C.
+17 Section 152.
+
+SB 430 2
+18 3. A tax credit authorized by this section shall be
+19 claimed by a taxpayer at the time such taxpayer files a
+20 return. Any amount of the tax credit which exceeds the tax
+21 due shall be considered an overpayment and shall be refunded
+22 to the taxpayer. Tax credits authorized by this section
+23 shall not be transferable.
+24 4. Notwithstanding any provision of this section or
+25 chapter 143 to the contrary, a taxpayer shall not claim a
+26 tax credit pursuant to this section and an exemption
+27 pursuant to subsection 3 of section 143.161 for the same
+28 stillbirth.
+29 5. The department shall promulgate any rules necessary
+30 to implement the provisions of this section. Any rule or
+31 portion of a rule, as that term is defined in section
+32 536.010, that is created under the authority delegated in
+33 this section shall become effective only if it complies with
+34 and is subject to all of the provisions of chapter 536 and,
+35 if applicable, section 536.028. This section and chapter
+36 536 are nonseverable and if any of the powers vested with
+37 the general assembly pursuant to chapter 536 to review, to
+38 delay the effective date, or to disapprove and annul a rule
+39 are subsequently held unconstitutional, then the grant of
+40 rulemaking authority and any rule proposed or adopted after
+41 August 28, 2027, shall be invalid and void.
+✓
