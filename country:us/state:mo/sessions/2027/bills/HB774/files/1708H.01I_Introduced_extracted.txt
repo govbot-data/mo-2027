@@ -1,0 +1,160 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 774
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE MILLER.
+1708H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 170, RSMo, by adding thereto one new section relating to the use of
+artificial intelligence in public schools.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 170, RSMo, is amended by adding thereto one new section, to be
+2 known as section 170.262, to read as follows:
+170.262. 1. For the purposes of this section, the following terms mean:
+2 (1) "AI chatbot", any interactive computer service or software application that:
+3 (a) Generates responses that are not fully predetermined;
+4 (b) Accepts open-ended, natural-language, or multimodal user input and
+5 produces adaptive or context-responsive output;
+6 (c) Does not include an interactive computer service or software application
+7 that:
+8 a. The responses of which are limited to contextualized replies;
+9 b. Is unable to respond on a range of topics outside of a narrowly specified
+10 purpose; and
+11 c. Does not include a tutoring system that assists students with problem-solving
+12 practice, provides feedback on specific steps and submitted answers, and personalizes
+13 problem sets, tasks, and assignments;
+14 (2) "AI personal companion", an artificial intelligence chatbot designed for the
+15 primary purpose of simulating interpersonal and emotional interaction, friendship,
+16 companionship, romantic relationships, or therapeutic relationships with a user;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 774 2
+17 (3) "AI tool", artificial intelligence technology including, but not limited to, a
+18 machine-based system that uses natural language processing, responds to prompts, and
+19 makes predictions and recommendations;
+20 (4) "Artificial intelligence" or "AI", any software, machine, or system capable of
+21 simulating human-like cognitive functions including, but not limited to, learning or
+22 problem solving, and producing outputs based on data-driven algorithms, rules-based
+23 logic, or other computational methods;
+24 (5) "Generative systems" or "generative AI", artificial intelligence models that
+25 use machine learning, are trained on large volumes of data, and can generate new
+26 content. When prompted, generative AI can create various outputs including text,
+27 images, videos, computer code, and music;
+28 (6) "Local education agency", a school district or charter school that is a
+29 political subdivision of this state with geographic boundaries organized to administer
+30 and operate the public schools in this state.
+31 2. (1) Each local education agency that elects to allow student use of AI tools
+32 shall offer basic techniques or guidance for students through classroom instruction on
+33 how to effectively and safely use AI tools, including:
+34 (a) Drafting proper prompts for AI tools;
+35 (b) Generating media, including images, audio, video, and data visualizations,
+36 for academic projects;
+37 (c) Editing student research and writing;
+38 (d) Detecting and identifying bias, hallucinations, and inaccuracies;
+39 (e) Fact checking AI responses, including cross referencing sources for AI-
+40 generated information;
+41 (f) Creating a subject specific or task oriented agent; and
+42 (g) Evaluating the strengths and weaknesses of different models for different
+43 tasks.
+44 (2) Each local education agency that elects to allow student use of AI tools shall
+45 offer professional development for teachers that includes basic techniques consistent
+46 with this subsection.
+47 3. Each local education agency shall adopt policies that:
+48 (1) Determine and specify whether student use of AI for schoolwork and
+49 homework and on school-issued devices and networks is allowed;
+50 (2) Allow student use of AI for schoolwork and homework only when teachers
+51 permit such use;
+52 (3) Administer student use of AI chatbots for assignments, provided that local
+53 education agencies shall not be required to permit use of AI chatbots;
+
+HB 774 3
+54 (4) Require students to explain how AI was used to complete a school assignment
+55 as part of that assignment;
+56 (5) Are consistent with state data privacy laws including prohibitions on:
+57 (a) Vendors engaging in advertising on an operator's site or application;
+58 (b) Vendor use of student information, including unique identifiers, created or
+59 gathered by an operator's site, service, or application to amass a profile about a student
+60 except in furtherance of school purposes; and
+61 (c) Schools or vendors selling or renting a student's information including
+62 covered information;
+63 (6) Require local education agencies to evaluate current privacy rules and, if
+64 they find them lacking, to create new rules for AI uses;
+65 (7) Require local education agencies to provide to parents, at least once per
+66 semester or upon any changes to AI uses, documentation containing clear and
+67 conspicuous information about the AI tool, what it is used for, what data is collected,
+68 and how they are stored and shared before allowing students to use AI tools for
+69 schoolwork and within classroom and library settings;
+70 (8) Allow parents to opt out of AI uses where feasible and allow alternative
+71 methods or tools for schoolwork;
+72 (9) Permit use of AI tools by teachers and school administrators to assist with
+73 monitoring academic progress, developing lesson plans, and personalizing student
+74 learning plans with such AI tools; and
+75 (10) Require that teachers review AI-generated materials and grading before
+76 finalizing and distributing materials and grades to students and their parents or
+77 guardians.
+78 4. The department of elementary and secondary education shall prohibit the use
+79 of AI personal companions on school-issued devices and networks.
+80 5. The department of elementary and secondary education shall provide
+81 guidelines to local education agencies on the use of AI tools that:
+82 (1) Prioritize human-centered learning and oversight, transparency, safety, and
+83 data security;
+84 (2) Define appropriate and prohibited uses of generative AI for instructional,
+85 administrative, and communication purposes;
+86 (3) Include safeguards for student privacy, data security, accessibility, and
+87 academic integrity;
+88 (4) Enable technology literacy rather than technology dependence;
+
+HB 774 4
+89 (5) Include generative AI literacy standards, including the knowledge and skills
+90 required to understand what generative AI is, how it works, age-appropriate uses,
+91 prohibited uses, and how to use generative AI ethically, securely, and transparently; and
+92 (6) Include a generative AI guidance document to support transparency and
+93 public understanding of generative AI in public education.
+94 6. All generative AI-related software, applications, and tools procured by local
+95 education agencies shall comply with state and federal data privacy laws, including the
+96 Family Educational Rights and Privacy Act (FERPA) 20 U.S.C. Section 1232g; the
+97 Children's Internet Protection Act (CIPA) 20 U.S.C. Section 9134; and the Children's
+98 Online Privacy Protection Act (COPPA), 15 U.S.C. Section 6501. Vendors shall:
+99 (1) Disclose whether products use machine learning, predictive analytics, or
+100 generative AI and shall provide assurances regarding data protection, algorithmic
+101 transparency, and responsible use.
+102 (2) Not be used while they are on the Federal Foreign Adversaries list according
+103 to CFR 791.4 or succeeding document;
+104 (3) Be considered on the basis of the location or country of their headquarters
+105 and the nationality or registration of the majority of ownership shares.
+106
+107 Vendors in conflict with any of the provisions of this subsection shall have their product
+108 disqualified from subsequent use by the local education agency.
+109 7. The department of elementary and secondary education shall:
+110 (1) Collect information from districts on student use of AI including, but not
+111 limited to, time spent using AI, types of assignments involving AI use, the AI tools used,
+112 and frequency or number of assignments requiring AI;
+113 (2) Collect information from districts on evidence of student cheating using AI;
+114 and
+115 (3) Publish an annual report with findings and statistics on subdivisions (1) and
+116 (2) of this subsection.
+117 8. Nothing in this section shall be construed to require a local educational agency
+118 to integrate AI into its instructional practices. Contents of this section shall not be
+119 construed to either require or prohibit the use of AI tools in public schools.
+120 9. The department of elementary and secondary education may promulgate all
+121 necessary rules and regulations for the administration of this section. Any rule or
+122 portion of a rule, as that term is defined in section 536.010, that is created under the
+123 authority delegated in this section shall become effective only if it complies with and is
+124 subject to all of the provisions of chapter 536 and, if applicable, section 536.028. This
+125 section and chapter 536 are nonseverable and if any of the powers vested with the
+
+HB 774 5
+126 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+127 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+128 rulemaking authority and any rule proposed or adopted after August 28, 2027, shall be
+129 invalid and void.
+�

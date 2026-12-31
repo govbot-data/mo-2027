@@ -1,0 +1,201 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 769
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE WORSHAM.
+1003H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 404, RSMo, by adding thereto one new section relating to durable powers
+of attorney.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 404, RSMo, is amended by adding thereto one new section, to be
+2 known as section 404.738, to read as follows:
+404.738. 1. As used in this section, the following terms mean:
+2 (1) "Attorney in fact", the same meaning as defined in section 404.703;
+3 (2) "Business or institution", an individual or entity that, in the ordinary course
+4 of its operations, holds, manages, administers, transfers, or provides access to a
+5 principal's money, property, accounts, benefits, or other interests, or routinely
+6 encounters powers of attorney in providing such services. "Business or institution"
+7 includes, but is not limited to, a sole proprietorship, corporation, joint-stock company,
+8 business partnership, business joint venture, limited liability company, trust, estate,
+9 cooperative, association, limited or general partnership engaged in a business activity,
+10 bank, credit union, financial institution, insurance company, title insurance company,
+11 issuer of securities, transfer agent, securities or commodities broker, real estate broker,
+12 benefit plan, legal representative as defined under section 404.703, custodian, or trustee;
+13 (3) "Court", the same meaning as defined in section 404.703;
+14 (4) "Occurrence", a separately requested transaction that is unlawfully refused
+15 or unreasonably delayed. An unlawful refusal and an unreasonable delay concerning
+16 the same transaction constitutes one occurrence. Repeated presentation of the same
+17 unresolved transaction request does not create a new occurrence;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 769 2
+18 (5) "Personal representative", the same meaning as defined in section 404.703;
+19 (6) "Power of attorney", a durable power of attorney as defined in subdivision
+20 (4) of section 404.703;
+21 (7) "Principal", an individual who grants authority under a power of attorney;
+22 (8) "Unlawful refusal", a refusal to complete a requested transaction, including
+23 a refusal to recognize the authority of the attorney in fact for such transaction, that does
+24 not comply with subsection 2 of this section, subject to subsection 6 of this section;
+25 (9) "Unreasonable delay", a delay in completing a requested transaction,
+26 including a delay in recognizing the authority of the attorney in fact for such
+27 transaction, without the specific statement required by subsection 3 of this section at the
+28 outset of the delay, or a delay that otherwise fails to comply with subsection 3 of this
+29 section. An independently authorized delay preserved under subsection 6 of this section
+30 is not an unreasonable delay to the extent and for the duration authorized by such other
+31 law. Time tolled or excluded under subdivision (4) of subsection 3 of this section is not
+32 an unreasonable delay whether the business or institution has opened an investigation.
+33 Time attributed solely to ordinary processing of the requested transaction by the
+34 business or institution that would apply if the principal made the same request is not, by
+35 itself, an unreasonable delay for purposes of subdivision (1) of subsection 4 of this
+36 section.
+37 2. (1) A business or institution shall not refuse to complete a requested
+38 transaction, including by refusing to recognize the authority of the attorney in fact for
+39 that transaction unless, at the time of refusal, the business or institution states to the
+40 attorney in fact a specific fact or circumstance that gives rise to a reasonable belief that
+41 one or more of the following grounds apply:
+42 (a) The requested transaction is unlawful;
+43 (b) The requested transaction is outside the authority granted to the attorney in
+44 fact under the power of attorney;
+45 (c) The power of attorney is fraudulent;
+46 (d) The request is fraudulent;
+47 (e) The power of attorney has been revoked, has expired, is not in effect, or is
+48 otherwise invalid; or
+49 (f) Refusal is otherwise authorized by applicable law. The business or institution
+50 shall identify the law authorizing the refusal.
+51 (2) A preference for the business's or institution's own form, or the absence of an
+52 account number in the power of attorney is not grounds for refusal or delay. A ground
+53 that concerns only a particular transaction shall not, by itself, justify refusing or
+54 delaying a different requested transaction.
+
+HB 769 3
+55 3. (1) When an attorney in fact requests a lawful transaction within the
+56 authority granted under a valid and effective power of attorney that has been presented
+57 to a business or institution, the business or institution shall recognize the authority of
+58 the attorney in fact for purposes of that transaction and complete the transaction
+59 without unreasonable delay, subject to subdivisions (2) and (5) of this subsection. The
+60 presentation of a power of attorney without a transaction request does not by itself give
+61 rise to a duty under this section.
+62 (2) A business or institution may delay completion of the transaction to
+63 investigate for up to three business days after it has received both the power of attorney
+64 and the transaction request only if, at the outset of the delay, the business or institution
+65 states to the attorney in fact the facts or circumstances supporting a ground under the
+66 reasonable-belief standard in subsection 2 of this section. Time spent by the business or
+67 institution in preparing a verification request does not extend the three-business-day
+68 window, or stop or restart the counting of the three-business-day time period, or give the
+69 business or institution an automatic, additional waiting period extension for its
+70 investigation. The business or institution shall investigate diligently and act without
+71 unreasonable delay once the basis for delay is resolved.
+72 (3) If, despite diligent investigation, the business or institution cannot complete
+73 its investigation within the initial three business days, it may extend the investigation for
+74 no more than ten additional business days. Before the initial period expires, the
+75 business or institution shall provide written or electronic notice to the attorney in fact
+76 stating the specific facts or circumstances that reasonably require the extension, stating
+77 when the extension shall end, subject to subdivision (4) of this subsection. The
+78 investigation shall not continue beyond the time reasonably necessary, and in no event
+79 beyond thirteen business days after receipt of both the power of attorney and the
+80 transaction request, except as provided in subdivision (4) of this subsection or
+81 subsection 6 of this section. A delay permitted under subdivision (2) of this subsection
+82 or this subdivision does not bar recovery of actual damages under subdivision (2) of
+83 subsection 4 of this section.
+84 (4) A time limit under this subsection is tolled only while the business or
+85 institution is unable to reasonably proceed without information or action from the
+86 attorney in fact. If no investigation period is ongoing, the time that would be tolled
+87 under this subdivision is excluded in determining whether the business or institution
+88 acted without unreasonable delay. The information or action shall be reasonably
+89 necessary for the requested transaction and lawful for the business or institution to
+90 require. Tolling begins when the attorney in fact receives a written or electronic request
+91 identifying what is required and why it is reasonably necessary. The time limit resumes
+
+HB 769 4
+92 with only the time remaining when the business or institution receives a response that
+93 reasonably satisfies the specific lawful request or when the information or action is no
+94 longer reasonably necessary, whichever occurs first. Resumption does not depend on the
+95 business or institution reviewing or approving the response. If the attorney in fact
+96 provides a response that on its face purports to supply the requested information or
+97 action but does not reasonably satisfy the request, time begins to run again upon receipt
+98 of that response. The time may be tolled or excluded again under this subdivision only
+99 from the time the attorney in fact receives written or electronic notice identifying the
+100 specific material deficiency and explaining why the missing information or action
+101 remains reasonably necessary. A notice of deficiency does not restore elapsed time. The
+102 business or institution shall diligently take any steps that can reasonably proceed while
+103 awaiting the response. This subdivision does not authorize an investigation in the
+104 absence of the grounds required by subsection 2 of this section or bar recovery of actual
+105 damages under subdivision (2) of subsection 4 of this section.
+106 (5) Neither internal routing nor requiring the attorney in fact to resubmit the
+107 same power of attorney or request tolls or restarts a period under this subsection. The
+108 investigation periods do not authorize a routine waiting period.
+109 4. (1) A business or institution that unlawfully refuses or unreasonably delays
+110 completion of a requested transaction is liable to the principal in the amount of five
+111 thousand dollars for each occurrence, without proof of actual harm, and for actual
+112 damages proved to have resulted from the refusal or delay. Actual damages shall not be
+113 multiplied under this section or recovered more than once for the same injury.
+114 (2) Subject to subsection 6 of this section, a business or institution that delays
+115 completion of a lawful, nonfraudulent transaction authorized under a power of attorney
+116 that was valid and effective when the transaction was requested is liable to the principal
+117 for actual damages proved to have resulted from the delay, regardless of whether the
+118 delay was permitted under subdivision (2) or subdivision (3) of subsection 3 of this
+119 section or the institution subsequently completed the transaction. A delay permitted
+120 under either subdivision (2) or (3) of subsection 3 of this section does not, by itself, give
+121 rise to the five-thousand-dollar recovery under subdivision (1) of this subsection. Time
+122 attributable solely to ordinary processing that would have applied had the principal
+123 made the same request is not a delay under this subdivision. Actual damages are not
+124 recoverable to the extent attributable to a period during which the transaction could no
+125 longer lawfully be completed because the attorney in fact's authority had ceased. The
+126 cessation of authority does not bar recovery of actual damages caused by an earlier
+127 delay.
+
+HB 769 5
+128 5. (1) The principal, the attorney in fact acting within his or her authority on
+129 behalf of the principal, or the principal's guardian or conservator acting within the
+130 scope of such fiduciary's authority may bring an action against the business or
+131 institution in a court of competent jurisdiction in this state to compel compliance with
+132 respect to the requested transaction or to recover the amounts provided under
+133 subsection 4 of this section. The personal representative may pursue a surviving claim
+134 on behalf of the principal's estate.
+135 (2) A court shall give a request to compel compliance expedited consideration
+136 and after reasonable notice to the business or institution hold a prompt hearing. Proof
+137 of actual damages is not required for an order compelling compliance.
+138 (3) The court shall award reasonable attorney's fees and costs to a claimant who
+139 obtains an order compelling compliance or recovers under subsection 4 of this section.
+140 6. (1) This section applies only to durable powers of attorney. It does not create
+141 or enlarge an attorney in fact's authority or alter the law governing the validity,
+142 effectiveness, termination, or exercise of that authority. This section does not impair
+143 good-faith reliance protected under subsections 1 and 2 of section 404.719 or the binding
+144 effect of acts and transactions under subsection 2 of section 404.721. Such protections
+145 do not excuse a delay or refusal otherwise subject to liability under this section. Notice
+146 procedures and verification otherwise permitted under subsection 4 of section 404.719
+147 remain available but do not extend a deadline except as provided in subdivision (4) of
+148 subsection 3 of this section, or otherwise authorize delay or refusal inconsistent with this
+149 section.
+150 (2) Nothing in this section requires action prohibited by federal or state law or a
+151 court order, or limits a hold independently authorized by such law or order. A hold
+152 shall apply only to the transaction and for the time independently authorized. If
+153 applicable law or a court order prohibits disclosure to the attorney in fact, the business
+154 or institution shall provide the statement or notice otherwise required under this section
+155 to the extent permitted. This subdivision does not itself authorize a hold.
+156 (3) This section does not govern a decision concerning health care under sections
+157 404.800 to 404.872 or access to medical records under section 404.840. A health care
+158 provider that otherwise qualifies as a business or institution remains subject to this
+159 section when it receives a request under a power of attorney for a transaction involving
+160 financial or property matters.
+161 (4) An account agreement or other agreement, including an agreement under
+162 subsection 3 of section 404.721, is unenforceable to the extent it waives or limits a right
+163 or remedy, reduces a duty, extends a deadline, or permits a refusal or delay in a manner
+164 inconsistent with this section.
+
+HB 769 6
+165 7. This section applies to requests for transactions received on or after August
+166 28, 2027, including requests under powers of attorney executed or presented before that
+167 date. This section does not impose liability for conduct occurring before its effective
+168 date.
+�
