@@ -1,0 +1,189 @@
+Title: 
+Official Title: 
+Source: versions - 1646S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 617
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1646S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 160.066, RSMo, and to enact in lieu thereof one new section relating to public
+school finances.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 160.066, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 160.066,
+3 to read as follows:
+1 160.066. 1. (1) By September 1, 2019, each public
+2 school district and each charter school shall develop,
+3 maintain, and make publicly available, at a minimum, a
+4 searchable expenditure and revenue document or database
+5 detailing actual income, expenditures, and disbursements for
+6 the current calendar or fiscal year on its district or
+7 school website, which may be in the format of a searchable
+8 PDF, document, or spreadsheet.
+9 (2) For the 2028-29 school year and all subsequent
+10 school years, the database required under subdivision (1) of
+11 this subsection shall include at least the following data
+12 related to expenditures in an open-structured data format
+13 that may be downloaded by the user and that allows the user
+14 to systematically sort, search, and access all such data:
+15 (a) The name and principal location or address of the
+16 school district or charter school receiving moneys, except
+17 that information concerning a payment to an employee of the
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 617 2
+18 school district or charter school shall identify the
+19 individual employee by name and business address or location
+20 only;
+21 (b) A complete list of every administrative position
+22 with the following:
+23 a. The job title, full job description, and primary
+24 duties of each administrative position;
+25 b. The total compensation for each employee in an
+26 administrative position with the following:
+27 (i) Base salary;
+28 (ii) Stipends;
+29 (iii) Bonuses; and
+30 (iv) Benefits value; and
+31 c. The business office location of each employee in an
+32 administrative position;
+33 (c) a. Each active contract with a vendor,
+34 consultant, nonprofit entity, or outside organization with
+35 the following:
+36 (i) The contract amount, duration, renewal terms, and
+37 purpose;
+38 (ii) A plain-language description of what the vendor
+39 or contractor actually does; and
+40 (iii) A statement identifying how the purchased
+41 service benefits student learning outcomes;
+42 b. Any contract related to social services; social-
+43 emotional learning; behavioral health; diversity, equity,
+44 and inclusion; or other noninstructional programs shall
+45 include:
+46 (i) Measurable performance metrics;
+47 (ii) An annual evaluation report; and
+48 (iii) The total cost per student served; and
+
+SB 617 3
+49 c. All expenditures for noninstructional programs
+50 shall include:
+51 (i) The purpose of the program;
+52 (ii) Measurable outcomes;
+53 (iii) The total annual cost;
+54 (iv) The cost per participating student; and
+55 (v) The source of funding for each program;
+56 (d) The range of the salaries of active teachers
+57 employed by the school district or charter school, listed
+58 from the lowest to the highest salary paid, and a listing of
+59 the salaries of active teachers in one-thousand-dollar
+60 increments with each increment containing the number of
+61 teachers paid a salary within that increment;
+62 (e) The amount of expended moneys;
+63 (f) The funding source of the expended moneys;
+64 (g) The date of the expenditure;
+65 (h) The name of the budget program, activity, or
+66 category supporting the expenditure;
+67 (i) A description of the purpose for the expenditure;
+68 and
+69 (j) To the extent possible, a unique identifier for
+70 each expenditure.
+71 (3) (a) For the 2028-29 school year and all
+72 subsequent school years, each school district and charter
+73 school shall annually publish a one-page budget summary that
+74 is prominently identified on the school district's or
+75 charter school's website home page.
+76 (b) Such one-page budget summary shall be distributed
+77 at every public meeting of the district's school board and
+78 of the charter school's governing board at which school
+79 finance is discussed.
+
+SB 617 4
+80 (c) The one-page budget summary shall include per-
+81 pupil expenditures for the current budget year and actual
+82 expenditures for the two preceding school years and shall
+83 include spending from all funding sources net of transfers.
+84 (d) Per-pupil expenditures shall be calculated based
+85 on full-time equivalent (FTE) enrollment and itemized as
+86 follows:
+87 a. Instruction;
+88 b. Student support;
+89 c. Instructional staff support;
+90 d. Administration;
+91 e. Operation and maintenance;
+92 f. Transportation;
+93 g. Food service;
+94 h. All other current spending;
+95 i. Capital outlay;
+96 j. Debt service; and
+97 k. Total expenditures, which is the sum of amounts
+98 listed in subparagraphs a. to j. of this paragraph.
+99 (4) (a) Each school district and charter school shall
+100 annually publish a list of all unencumbered carryover cash
+101 balances for each fund maintained.
+102 (b) The unencumbered carryover cash balance report
+103 shall be prominently identified on the school district's or
+104 charter school's website home page and provided to each
+105 member of the district's school board and the charter
+106 school's governing board within forty-five days after the
+107 close of the budget year.
+108 (5) If the public school district or charter school
+109 does not provide the aforementioned detailed financial and
+110 budgetary information on its website, then a direct link to
+111 the department of elementary and secondary education's
+
+SB 617 5
+112 website, which has detailed financial and budgetary
+113 information about the public school district or charter
+114 school including, but not limited to, the data described in
+115 subdivisions (2) to (4) of this subsection, shall be
+116 provided on the district's website.
+117 (6) The site shall contain only information that is a
+118 public record or that is not confidential or otherwise
+119 protected from public disclosure under state or federal law.
+120 2. The public school district or charter school shall,
+121 to the extent practicable, update the financial data
+122 contained on the site no less frequently than every
+123 [quarter] month and provide the data in [a structured] an
+124 open-structured, machine-readable format. The public school
+125 district or charter school shall archive the financial data,
+126 which shall remain accessible and searchable, for a minimum
+127 of ten years.
+128 3. By January 1, 2019, the department of elementary
+129 and secondary education shall create a template for
+130 voluntary use by school districts needing assistance with
+131 the online posting of the information specified in
+132 subsection 1 of this section. The template may include both
+133 the type of electronic file posted as well as the
+134 information to be included in the posting. The department
+135 may take into consideration any existing templates or
+136 reports developed by the department for purposes of
+137 financial reporting. In the event that a school district or
+138 charter school does not maintain a website, this information
+139 shall be accessible through the department.
+140 4. Nothing in this section shall direct or require a
+141 school district or charter school to post online any
+142 personal information relating to payroll including, but not
+143 limited to, payroll deductions, payroll contributions, or
+
+SB 617 6
+144 any other information that is confidential or otherwise
+145 protected from public disclosure under state or federal law.
+146 5. A school district's or charter school's failure to
+147 comply with a requirement of this section shall result in
+148 the following:
+149 (1) Mandatory notification to the department of
+150 elementary and secondary education;
+151 (2) Required corrective action; and
+152 (3) Withholding of administrative funds if
+153 noncompliance continues for more than one hundred eighty
+154 days.
+✓

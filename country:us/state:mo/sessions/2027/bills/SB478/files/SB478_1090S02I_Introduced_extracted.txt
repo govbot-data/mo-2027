@@ -1,0 +1,97 @@
+Title: 
+Official Title: 
+Source: versions - 1090S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 478
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1090S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 301, RSMo, by adding thereto one new section relating to Missouri blackout
+special license plates.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 301, RSMo, is amended by adding thereto
+2 one new section, to be known as section 301.3177, to read as
+3 follows:
+1 301.3177. 1. The director of revenue shall establish
+2 and issue, upon application, a special "Missouri Blackout"
+3 license plate to an eligible owner of a motor vehicle
+4 registered in this state who makes a one-time contribution
+5 of one thousand dollars for each original plate entitlement
+6 under this section.
+7 2. The director shall collect or verify payment of the
+8 contribution and shall ensure that the full contribution is
+9 deposited into the state treasury to the credit of the
+10 Public Safety Recruitment and Retention Fund established in
+11 subsection 12 of section 173.2655. Registration,
+12 production, personalization, replacement and other lawful
+13 fees shall be separate from such contribution.
+14 3. Notwithstanding contrary color, slogan,
+15 organizational-emblem or white-registration-background
+16 requirements in sections 301.130 and 301.3150, the plate
+17 shall display a visually uniform black background without a
+
+SB 478 2
+18 contrasting decorative border, logo, emblem, or slogan,
+19 together with the word "MISSOURI" and exactly five centrally
+20 displayed numeric registration characters, including leading
+21 zeros where assigned. The director may display mandatory
+22 registration validation, manufacturing, and security
+23 markings.
+24 4. The director shall establish a dedicated
+25 registration series consisting solely of five numeric
+26 characters and shall not assign a registration combination
+27 already in use for another plate type unless the
+28 department's registration and law-enforcement systems can
+29 unambiguously distinguish it. The director shall verify
+30 compatibility with the United States Department of Homeland
+31 Security's State, Local, and Regional Fusion Center
+32 Initiative as defined in 6 U.S.C. Section 124h, leading-zero
+33 retention, patrol lookup systems, and automated plate-
+34 reading systems before issuance.
+35 5. The registration characters and state name shall be
+36 printed in reflective white, or in another color or finish
+37 approved by the director after consultation with the state
+38 highway patrol and the plate manufacturer, provided the
+39 plate meets applicable visibility, legibility, durability,
+40 and identification standards.
+41 6. A qualifying owner who has made the contribution
+42 shall not be required to repeat it solely to transfer the
+43 license plate to another eligible motor vehicle owned by
+44 that person. The license plate shall not transfer to an
+45 unrelated purchaser of a vehicle. The director shall
+46 establish procedures for replacement, surrender, transfer,
+47 and confirmation of the license plate.
+
+SB 478 3
+48 7. A qualifying owner who has made the contribution
+49 shall be required to make an additional contribution of two
+50 hundred and fifty dollars every two years upon renewal.
+51 8. Plates issued under this section shall be made
+52 through the state's applicable flat-plate manufacturing and
+53 motor vehicle registration systems, as determined by the
+54 director. Nothing in this section shall require alteration
+55 of the design or implementation schedule for standard plates
+56 or authorized specialty plates.
+57 9. The director may promulgate rules and prescribe
+58 forms to implement this section subject to applicable
+59 rulemaking requirements. Any rule or portion of a rule, as
+60 that term is defined in section 536.010, that is created
+61 under the authority delegated in this section shall become
+62 effective only if it complies with and is subject to all of
+63 the provisions of chapter 536 and, if applicable, section
+64 536.028. This section and chapter 536 are nonseverable and
+65 if any of the powers vested with the general assembly
+66 pursuant to chapter 536 to review, to delay the effective
+67 date, or to disapprove and annul a rule are subsequently
+68 held unconstitutional, then the grant of rulemaking
+69 authority and any rule proposed or adopted after August 28,
+70 2027, shall be invalid and void.
+✓

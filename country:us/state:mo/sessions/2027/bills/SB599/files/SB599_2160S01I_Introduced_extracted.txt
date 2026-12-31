@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - 2160S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 599
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOSLEY.
+2160S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 376, RSMo, by adding thereto one new section relating to insurance coverage
+of biomarker testing for preeclampsia.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 376, RSMo, is amended by adding thereto
+2 one new section, to be known as section 376.1242, to read as
+3 follows:
+1 376.1242. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Biomarker", a characteristic that is objectively
+4 measured and evaluated as an indicator of normal biological
+5 processes, pathogenic processes, or pharmacologic responses
+6 to a specific therapeutic intervention, known as gene-drug
+7 interactions for medications being considered for use or
+8 already being administered. Biomarkers include, but are not
+9 limited to, gene mutations, characteristics of genes, or
+10 protein expression;
+11 (2) "Biomarker testing", the analysis of a patient's
+12 tissue, blood, or other biospecimen for the presence of a
+13 biomarker. Biomarker testing includes, but is not limited
+14 to, single-analyte tests, multiplex panel tests, protein
+15 expression, whole exome, whole genome, whole transcriptome
+16 sequencing, and other genomic or molecular sequencing;
+17 (3) "Cost-sharing requirement", the same meaning as in
+18 section 376.1183;
+
+SB 599 2
+19 (4) "Health benefit plan", the same meaning as in
+20 section 376.1350. The term health benefit plan shall also
+21 include MO HealthNet and any health benefit plan with a
+22 managed care component;
+23 (5) "Health carrier", the same meaning as in section
+24 376.1350. The term health carrier shall also include the MO
+25 HealthNet division and any Medicaid managed care
+26 organization, as defined in section 208.431.
+27 2. Each health carrier or health benefit plan that
+28 offers or issues health benefit plans that are delivered,
+29 issued for delivery, continued, or renewed in this state on
+30 or after January 1, 2028, shall provide coverage, and shall
+31 not impose any cost-sharing requirement for preeclampsia
+32 biomarker testing for predictive screening in asymptomatic
+33 individuals, or for diagnosis and management when symptoms
+34 are present.
+35 3. The director of the department of commerce and
+36 insurance may promulgate rules as necessary for the
+37 implementation of this section. Any rule or portion of a
+38 rule, as that term is defined in section 536.010, that is
+39 created under the authority delegated in this section shall
+40 become effective only if it complies with and is subject to
+41 all of the provisions of chapter 536 and, if applicable,
+42 section 536.028. This section and chapter 536 are
+43 nonseverable and if any of the powers vested with the
+44 general assembly pursuant to chapter 536 to review, to delay
+45 the effective date, or to disapprove and annul a rule are
+46 subsequently held unconstitutional, then the grant of
+47 rulemaking authority and any rule proposed or adopted after
+48 August 28, 2027, shall be invalid and void.
+✓

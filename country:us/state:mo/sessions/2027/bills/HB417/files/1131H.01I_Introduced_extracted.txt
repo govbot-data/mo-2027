@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 417
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE STEPHENS.
+1131H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 162, RSMo, by adding thereto one new section relating to required
+disclosures for certain special school districts.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 162, RSMo, is amended by adding thereto one new section, to be
+2 known as section 162.842, to read as follows:
+162.842. 1. A special school district in a county with more than one million
+2 inhabitants shall include in a separate, publicly accessible section of its annual budget
+3 the following information:
+4 (1) The amount of its revenue attributable to each school district within its
+5 boundaries, including local property tax revenue and other identifiable funding sources;
+6 and
+7 (2) The number of full-time equivalent employees of the special school district
+8 assigned to each school district within its boundaries, categorized by employee
+9 classification.
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

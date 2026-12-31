@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - 1353S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 436
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1353S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 191, RSMo, by adding thereto one new section relating to nucleic acid synthesis,
+with penalty provisions and an effective date.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 191, RSMo, is amended by adding thereto
+2 one new section, to be known as section 191.1180, to read as
+3 follows:
+1 191.1180. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Department", the department of health and senior
+4 services;
+5 (2) "Framework", the National Policy for Nucleic Acid
+6 Synthesis Screening issued in accordance with Executive
+7 Order 14292, signed by the President of the United States on
+8 May 5, 2025;
+9 (3) "Relevant entity", a customer, manufacturer,
+10 screener, supplier, or third-party vendor, as such terms are
+11 described in the framework;
+12 (4) "Subsequent framework", any federal law,
+13 ordinance, guidance, or other official document that
+14 replaces, preempts, or otherwise supersedes the framework.
+15 2. In order to operate in this state or to conduct
+16 business relating to nucleic acid synthesis with individuals
+17 or organizations in this state, a relevant entity shall:
+
+SB 436 2
+18 (1) Comply with any provision of the framework
+19 requiring an action to be taken as a condition of receiving
+20 federal funding, regardless of whether the relevant entity
+21 actually receives federal funding; and
+22 (2) Attest, in the manner described by the framework,
+23 that the relevant entity complies with subdivision (1) of
+24 this subsection. This attestation shall be submitted to the
+25 department and posted on the department's publicly
+26 accessible website.
+27 3. No later than a year after the effective date of
+28 this section, and biennially thereafter, the department
+29 shall submit a report to the governor and the general
+30 assembly that identifies any subsequent framework and
+31 recommends whether changes to this section should be made to
+32 ensure that relevant entities adhere to the most recent
+33 federal nucleic acid synthesis safety guidelines.
+34 4. The attorney general may bring an action in a
+35 circuit court where jurisdiction may be proper to recover a
+36 civil penalty against any relevant entity that violates the
+37 provisions of this section for an amount of no more than
+38 five thousand dollars for each day that the relevant entity
+39 is in violation of this section.
+1 Section B. The provisions of section A of this act
+2 shall become effective on the date the framework is fully
+3 implemented, or January 1, 2028, whichever occurs sooner.
+4 The director of the department of health and senior services
+5 shall notify the revisor of statutes of the date the
+6 framework becomes fully implemented.
+✓

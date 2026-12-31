@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 603
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GREEN (146).
+1989H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 197, RSMo, by adding thereto one new section relating to hospital
+outpatient charge estimates for self-pay patients.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 197, RSMo, is amended by adding thereto one new section, to be
+2 known as section 197.1048, to read as follows:
+197.1048. 1. As used in this section, the following terms mean:
+2 (1) "Collection agency", the same meaning given to the term in section 197.1040;
+3 (2) "Consumer reporting agency", the same meaning given to the term in section
+4 197.1040;
+5 (3) "Debt", the same meaning given to the term in section 197.1040;
+6 (4) "Emergency service", the same meaning given to the term in section
+7 376.1350;
+8 (5) "Facility fee", any charge imposed by a hospital that is separate from, and in
+9 addition to, the professional fee charged by a physician or other licensed health care
+10 provider for the same health care service;
+11 (6) "Health care service", the same meaning given to the term in section
+12 376.1350;
+13 (7) "Health coverage", coverage of health care services by a health coverage
+14 carrier;
+15 (8) "Health coverage carrier", any entity or state or federal program that
+16 provides, delivers, arranges for, pays for, or reimburses any of the costs of health care
+17 services including, but not limited to, a health carrier as defined in section 376.1350;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 603 2
+18 (9) "Hospital", a hospital licensed under this chapter;
+19 (10) "Hospital-based outpatient setting", any facility or location, whether on or
+20 off the main campus of a hospital, at which outpatient health care services are provided,
+21 that is owned or operated by a hospital or by a parent organization or subsidiary of a
+22 hospital, and from which the hospital bills a facility fee;
+23 (11) "Self-pay patient", a patient who has no health coverage for a health care
+24 service or who elects to pay for the health care service without submitting a claim to the
+25 patient's health coverage carrier.
+26 2. At or before the time a self-pay patient registers for an outpatient health care
+27 service at a hospital-based outpatient setting, the hospital shall provide the patient with
+28 a written estimate, in plain language, of:
+29 (1) The facility fee;
+30 (2) The hospital's charge for the health care service, separate from any
+31 professional fee billed by the treating or ordering health care provider; and
+32 (3) The total amount the patient is expected to owe the hospital.
+33 3. This section shall not apply to emergency services.
+34 4. Nothing in this section shall be construed to modify or limit the requirements
+35 of section 191.875 or 45 CFR 149.610, and a good faith estimate furnished to the patient
+36 under 45 CFR 149.610 that states the facility fee shall satisfy the requirements of
+37 subsection 2 of this section.
+38 5. A hospital that fails to provide the estimate required by subsection 2 of this
+39 section for a health care service shall not take any of the following actions in order to
+40 collect the facility fee for that health care service:
+41 (1) Sue the patient;
+42 (2) Refer the debt to a collection agency; or
+43 (3) Report the debt to a consumer reporting agency.
+44 6. This section shall apply only to health care services provided on or after
+45 January 1, 2028.
+�

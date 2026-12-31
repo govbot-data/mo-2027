@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - 0592S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 320
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BECK.
+0592S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 324, RSMo, by adding thereto one new section relating to administrative rules
+for prescriptive authority of certain health care professionals.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 324, RSMo, is amended by adding thereto
+2 one new section, to be known as section 324.049, to read as
+3 follows:
+1 324.049. 1. The state board of registration for the
+2 healing arts, the Missouri dental board, the Missouri state
+3 board of nursing, and the board of pharmacy shall not grant
+4 any regulatory mitigation or waive or modify any rules
+5 related to dispensing, prescribing including renewing
+6 prescriptions, administering, or otherwise distributing
+7 medications or controlled substances to a person or business
+8 developing, creating, or generating artificial intelligence
+9 for the use of dispensing, prescribing including renewing
+10 prescriptions, administering, or otherwise distributing
+11 medications or controlled substances.
+12 2. As used in this section, the term "artificial
+13 intelligence" means an artificial intelligence technology
+14 system that:
+15 (1) Is trained on data;
+16 (2) Is designed to simulate human conversation with a
+17 consumer through text, audio, or visual communication; and
+
+SB 320 2
+18 (3) Generates nonscripted outputs similar to outputs
+19 created by a human, with limited or no human oversight.
+✓

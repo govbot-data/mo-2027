@@ -1,0 +1,362 @@
+Title: 
+Official Title: 
+Source: versions - 1564S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 77
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ALEXANDER.
+1564S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 260.215, 260.220, and 260.310, RSMo, and to enact in lieu thereof three new
+sections relating to solid waste management.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 260.215, 260.220, and 260.310, RSMo,
+2 are repealed and three new sections enacted in lieu thereof, to
+3 be known as sections 260.215, 260.220, and 260.310, to read as
+4 follows:
+1 260.215. 1. [Except as provided in subsection 4 of
+2 this section, each city and each county or a combination of
+3 cities and counties shall provide individually or
+4 collectively for the collection and disposal of solid wastes
+5 for those areas within its boundaries that are to be served
+6 by the solid waste management system; shall be responsible
+7 for implementing their approved plan required by section
+8 260.220 as it relates to the storage, collection,
+9 transportation, processing, and disposal of their solid
+10 wastes; and may purchase all necessary equipment, acquire
+11 all necessary land, build any necessary buildings,
+12 incinerators, transfer stations, or other structures, lease
+13 or otherwise acquire the right to use land or equipment.
+14 Each city and county may levy and collect charges for the
+15 necessary cost of providing such services, and may levy an
+16 annual tax not to exceed ten cents on the one hundred
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 77 2
+17 dollars assessed valuation, as authorized by Article X,
+18 Section 11(c), of the Constitution for public health
+19 purposes to implement a plan for solid waste management, and
+20 to do all other things necessary to provide for a proper and
+21 effective solid waste management system; except that, the
+22 county may not levy a service charge or annual tax upon the
+23 inhabitants of any incorporated city, town or village that
+24 has an approved plan for solid waste management, unless the
+25 city, town or village contracts with the county for solid
+26 waste management and consents to the county service charge
+27 or tax levy. The tax or service charge authorized by this
+28 section shall not be levied if the tax or service charge is
+29 levied pursuant to some other provision of law, but if a tax
+30 is levied for the operation of a sanitary landfill and such
+31 tax is less than the maximum amount authorized by this
+32 section, a tax in an amount equal to the difference between
+33 such tax and that authorized in this section may be levied
+34 and collected.
+35 2. Any city or county may adopt ordinances or orders,
+36 rules, regulations, or standards for the storage,
+37 collection, transportation, processing or disposal of solid
+38 wastes which shall be in conformity with the rules and
+39 regulations adopted by the department for solid waste
+40 management systems. Nothing in sections 260.200 to 260.245
+41 shall usurp the legal right of a city or county from
+42 adopting and enforcing local ordinances, rules, regulations,
+43 or standards for the storage, collection, transportation,
+44 processing, or disposal of solid wastes equal to or more
+45 stringent than the rules or regulations adopted by the
+46 department pursuant to sections 260.200 to 260.245. Any
+47 county or city which adopts orders or ordinances for the
+48 management of solid waste shall ensure that such orders or
+
+SB 77 3
+49 ordinances provide for safe and adequate management of solid
+50 waste pursuant to an approved plan under section 260.220 and
+51 are not substantially inconsistent with the requirements of
+52 sections 260.200 and 260.245 and the rules and regulations
+53 promulgated pursuant thereto.
+54 3. (1) Cities or counties may contract as provided in
+55 chapter 70 with any person, city, county, common sewer
+56 district, political subdivision, state agency or authority
+57 in this or other states to carry out their responsibilities
+58 for the storage, collection, transportation, processing, or
+59 disposal of solid wastes.
+60 (2) The board of trustees of any common sewer district
+61 incorporated pursuant to sections 204.250 to 204.470 may
+62 petition the circuit court of the judicial circuit in which
+63 is located the county containing the largest portion of the
+64 land area in the district to amend the decree of
+65 incorporation to permit the common sewer district to engage
+66 in the construction, operation and maintenance of a solid
+67 waste disposal facility to serve properties within the
+68 common sewer district. The petition shall be filed by the
+69 board of trustees and all proceedings shall be conducted in
+70 the same manner as in an action for the initial formation of
+71 a common sewer district pursuant to sections 204.250 to
+72 204.470, except that no vote of the residents of the
+73 district shall be required. The construction, operation and
+74 maintenance of a solid waste disposal facility by a common
+75 sewer district shall comply with the provisions of sections
+76 204.250 to 204.470 in the same manner as they shall comply
+77 to like functions relating to sewer facilities, and comply
+78 with the provisions of this chapter relating to solid waste
+79 disposal.
+
+SB 77 4
+80 4. (1) Nothing contained in this section and section
+81 260.220 shall apply to any unincorporated area in all
+82 second, third and fourth class counties or any county of the
+83 first class with a population of less than one hundred
+84 thousand in accordance with the most recent decennial census
+85 or to any incorporated city having a population of five
+86 hundred or less located in such counties; except that any
+87 exempted city, village or county may, after public hearing
+88 held on not less than twenty days' public notice by
+89 publishing a copy of the notice in some newspaper qualified
+90 to publish legal notices under chapter 493 and having a
+91 general circulation within the city, village or county once
+92 each week for three consecutive weeks, elect through its
+93 governing body to purchase equipment, acquire land, build
+94 buildings, incinerators, transfer stations or other
+95 structures, lease or otherwise acquire the right to use land
+96 or equipment, levy and collect charges for services, levy an
+97 annual tax, and do all other things necessary to provide for
+98 a proper and effective solid waste management system, as
+99 provided in subsection 1 of this section, and may adopt
+100 ordinances, rules, regulations or standards as provided in
+101 subsection 2 of this section, and may contract as provided
+102 in subsection 3 of this section.
+103 (2) No city or county shall be required itself to
+104 operate or contract for the operation of solid waste
+105 collection, transportation or disposal services, or to
+106 collect service charges therefor, except to the extent that
+107 the department finds after public notice and public hearing,
+108 that privately owned and operated services are not
+109 reasonably available on a voluntary basis by contract or
+110 otherwise, or that the use of or failure to use such
+111 privately owned services has substantially endangered the
+
+SB 77 5
+112 public health or has resulted in a substantial public
+113 nuisance. Upon such a finding by the department, such city
+114 or county shall itself operate or contract for the operation
+115 of such solid waste collection, transportation and disposal
+116 services as may be reasonably necessary to remedy such
+117 danger to the public health or to abate such public
+118 nuisance, until such city or county, by its solid waste
+119 management plan, demonstrates that the storage, collection,
+120 transportation, processing and disposal of solid wastes will
+121 by other means be carried out in a manner which protects the
+122 public health, prevents the creation of public nuisances,
+123 and prevents the pollution of the land, air and water of the
+124 state. Any person aggrieved by the finding of the
+125 department, including any city or county or any privately
+126 owned or operated service, may appeal as provided in chapter
+127 536.
+128 5. Any city or county which establishes a service
+129 charge for solid waste collection services shall state the
+130 service charge separately from any other charge of any
+131 kind. No city or county shall withhold, or authorize the
+132 withholding of, any other utility service for failure to
+133 collect the separately stated service charge.
+134 6. Any city or county may contract with any municipal
+135 utility, investor owned utility, REA co-op, public water
+136 supply district, county sewer district, or any other type of
+137 utility to collect monthly service fees for the collection
+138 of solid waste.] Notwithstanding any other provision of law
+139 to the contrary, a city or county or a combination of cities
+140 and counties shall not individually or collectively
+141 transport or dispose of any solid waste originating in such
+142 city or county outside the geographical borders of the
+
+SB 77 6
+143 county or the county where the city is located, except as
+144 provided in subsection 5 of this section.
+145 2. Notwithstanding any other provision of law to the
+146 contrary, each city or county shall be individually
+147 responsible by rule or regulation for implementing the city
+148 or county's own plan for the storage, collection,
+149 transportation, processing, or disposal of solid waste
+150 within the geographical borders of the county or the county
+151 where the city is located. Nothing in this section shall
+152 preclude a city or county from adopting and enforcing local
+153 ordinances, rules, regulations, or standards for the
+154 storage, collection, transportation, processing, or disposal
+155 of solid waste so long as such ordinances, rules,
+156 regulations, or standards are in accordance with the
+157 provisions of this section.
+158 3. Any city or county which establishes a service
+159 charge for solid waste collection services shall state the
+160 service charge separately from any other charge of any
+161 kind. No city or county shall withhold, or authorize the
+162 withholding of, any other utility service for failure to
+163 collect the separately stated solid waste collection service
+164 charge.
+165 4. Any city or county may contract with any municipal
+166 utility, public utility as defined in section 386.020, rural
+167 electric cooperative, public water supply district, county
+168 sewer district, or any other type of utility to collect
+169 monthly service fees for the collection of solid waste under
+170 this section.
+171 5. A city or county shall be required to demonstrate
+172 to the department adequate disposal capacity for the
+173 collection and disposal of solid waste under this section.
+174 If a city or county demonstrates insufficient disposal
+
+SB 77 7
+175 capacity, the city or county may contract with any other
+176 city or county within the solid waste management district to
+177 provide all or part of the solid waste management services
+178 to the city or county, approved by the department. Before
+179 the department's approval under this subsection, the city or
+180 county where the solid waste originated and the city or
+181 county where the solid waste is proposed to be transported
+182 and disposed shall hold a thirty-day public comment period
+183 to receive comments and shall send the comments to the
+184 department for consideration during the approval process.
+185 6. The department shall have the authority to enforce
+186 the provisions of this section. If the department finds
+187 that a violation occurred, the department may petition a
+188 court of competent jurisdiction for damages, injunctive
+189 relief, attorney's fees, and any such other relief the court
+190 finds appropriate.
+191 7. The department may promulgate rules to implement
+192 the provisions of this section. Any rule or portion of a
+193 rule, as that term is defined in section 536.010, that is
+194 created under the authority delegated in this section shall
+195 become effective only if it complies with and is subject to
+196 all of the provisions of chapter 536 and, if applicable,
+197 section 536.028. This section and chapter 536 are
+198 nonseverable and if any of the powers vested with the
+199 general assembly pursuant to chapter 536 to review, to delay
+200 the effective date, or to disapprove and annul a rule are
+201 subsequently held unconstitutional, then the grant of
+202 rulemaking authority and any rule proposed or adopted after
+203 August 28, 2027, shall be invalid and void.
+1 260.220. 1. [Except as otherwise provided by
+2 subsection 4] Subject to the provisions of section 260.215,
+3 [on or before January 1, 1976,] each county and city shall
+
+SB 77 8
+4 submit to the department an officially adopted plan for a
+5 solid waste management system or systems serving areas
+6 within its jurisdiction and shall, from time to time, submit
+7 each such revision of said plan as it deems necessary or as
+8 the department may require, but this provision shall not
+9 prohibit cities and counties to contract as provided in
+10 chapter 70 for development and submission of a joint plan or
+11 to authorize their respective regional planning commission
+12 to develop and submit the required plan.
+13 2. Every plan shall:
+14 (1) Delineate areas within the jurisdiction of the
+15 political subdivision where solid waste management systems
+16 are in existence and areas where the solid waste management
+17 systems are planned to be available within a ten-year period;
+18 (2) Reasonably conform to the rules and regulations
+19 adopted by the department for implementation of sections
+20 260.200 to 260.245;
+21 (3) Provide for the orderly extension of solid waste
+22 management systems in a manner consistent with the needs and
+23 plans of the whole area, and in a manner which will minimize
+24 pollution of the waters or air of the state, prevent public
+25 nuisances or health hazards and shall otherwise provide for
+26 the safe and sanitary disposal of solid waste;
+27 (4) Take into consideration existing comprehensive
+28 plans, population trend projections, solid waste disposal
+29 capacity within a county's geographical borders, engineering
+30 and economics so as to delineate with practicable precision
+31 those portions of the area which may reasonably be expected
+32 to be served by a solid waste management system;
+33 (5) Take into consideration existing acts and
+34 regulations affecting the development, use and protection of
+35 air, water or land resources;
+
+SB 77 9
+36 (6) Establish a time schedule and proposed method of
+37 financing for the development, construction and operation of
+38 the planned solid waste management systems together with the
+39 estimated cost thereof; [and]
+40 (7) Include such other reasonable information as the
+41 department shall require;
+42 (8) Provide a showing that a city or county is capable
+43 of utilizing available, permitted, and environmentally
+44 compliant local solid waste disposal areas or is capable of
+45 constructing a local solid waste disposal area subject to
+46 subdivision (3) of this subsection;
+47 (9) Provide a showing that a city or county shall
+48 establish measurable recycling, composting, and waste
+49 reduction objectives;
+50 (10) Establish a mechanism for environmental
+51 monitoring and remediation costs associated with solid waste
+52 transportation and disposal; and
+53 (11) Implement any other requirement the department
+54 deems necessary for the implementation of the provisions of
+55 this section.
+56 3. The plan shall be reviewed by appropriate official
+57 planning agencies within the area covered by the plan for
+58 consistency with programs of comprehensive planning for the
+59 area, and all such reviews shall be transmitted to the
+60 department with the proposed plan.
+61 4. In the event any plan or part thereof is
+62 disapproved, the department shall furnish any and all
+63 reasons for such disapproval, and any city, county, or
+64 regional planning commission whose plan is disapproved shall
+65 within sixty days revise and resubmit the plan for approval
+66 or may request a hearing in accordance with section 260.235.
+
+SB 77 10
+67 5. The department may provide technical assistance to
+68 counties, cities, and regional planning commissions in
+69 coordinating plans for solid waste management systems
+70 required by sections 260.200 to 260.245, including revisions
+71 of such plans.
+72 6. The director may institute appropriate action under
+73 section 260.230 to compel submission of plans in accordance
+74 with sections 260.200 to 260.245 and the rules and
+75 regulations adopted pursuant to sections 260.200 to 260.245.
+1 260.310. 1. The authority of the district shall not
+2 extend to any county within the region which has not joined
+3 the district.
+4 2. The district may enter into a contract with any
+5 city or county within the district to provide all or part of
+6 the solid waste management services for the city or county,
+7 if the city or county demonstrated insufficient disposal
+8 capacity. A city or county shall not be required to meet
+9 the provisions of section 260.220 or of section 260.325 if a
+10 district includes the city or county within its solid waste
+11 plan and the city or county has by contract given the
+12 district complete authority for managing the solid waste of
+13 the city or county.
+14 3. Subject to section 260.215, the district and the
+15 counties and cities within the district may enter into
+16 whatever contracts or agreements they deem necessary to
+17 fulfill their responsibilities under this chapter. [Nothing
+18 in this section shall preclude the transfer of solid waste
+19 outside the boundaries of the district.]
+20 4. Contracts issued for the collection or disposal of
+21 solid waste in cities, counties, and districts shall not
+22 require either security instruments or performance bonds in
+23 excess of twenty percent of the total cost of the contract.
+
+SB 77 11
+24 5. Any county or counties which are within a solid
+25 waste management district may, in cooperation with the
+26 district, require by ordinance or order that any solid waste
+27 transported from outside the district to a solid waste
+28 processing facility or solid waste disposal area within the
+29 district be subject to the same requirements as solid waste
+30 originating from within the district as set forth in the
+31 solid waste management plan under section 260.325, including
+32 the separation of recyclable or compostable materials from
+33 the solid waste stream before entering a district's solid
+34 waste management system.
+35 6. A solid waste management district may be created
+36 and incorporated in each solid waste management region as
+37 provided in sections 260.200 to 260.345 and may exercise the
+38 powers granted to it in sections 260.200 to 260.345.
+✓

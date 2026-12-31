@@ -1,0 +1,141 @@
+Title: 
+Official Title: 
+Source: versions - 1141S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 582
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HARDWICK.
+1141S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 161, RSMo, by adding thereto one new section relating to special education
+records.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 161, RSMo, is amended by adding thereto
+2 one new section, to be known as section 161.854, to read as
+3 follows:
+1 161.854. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Individualized education program" or "IEP", a
+4 written statement for a child with a disability that is
+5 developed, reviewed, and revised in accordance with 34 CFR
+6 300.320 to 300.324 and under 20 U.S.C. Section 1401, et
+7 seq., as amended;
+8 (2) "Local educational agency" or "LEA", a public
+9 school or other political subdivision of the state serving
+10 any student with an IEP;
+11 (3) "Parent", as defined in 34 CFR 300.30, or an
+12 emancipated child acting on the child's own behalf;
+13 (4) "Placement", the setting in which a student with a
+14 disability will receive such student's special education and
+15 related services;
+16 (5) "Public school", the same definition as in section
+17 160.011;
+
+SB 582 2
+18 (6) "School day", the same definition as in section
+19 160.041.
+20 2. Each local educational agency shall implement
+21 parental consent procedures as described in 34 CFR 300.300
+22 and this section.
+23 3. (1) Each local educational agency shall obtain
+24 written or electronic parental consent for the following
+25 placements, removals, additions, changes, or reductions of
+26 services in the individualized education program of a child
+27 with disabilities prior to such placement, removal,
+28 addition, change, or reduction:
+29 (a) Initial IEP placement and services;
+30 (b) A placement change;
+31 (c) The removal of a service or services; and
+32 (d) The reduction or addition of service minutes of a
+33 service by more than twenty-five percent.
+34 (2) The LEA shall maintain written documentation of
+35 the date and signature of parental consent for annual
+36 placement or revision to the IEP.
+37 4. (1) (a) If the parents and local educational
+38 agency fail to reach an agreement on the child's
+39 individualized education program within ten school days but
+40 reach an agreement on certain IEP services or interim
+41 placement:
+42 a. The child's current agreed-upon IEP shall be
+43 amended to include such areas of agreement until the areas
+44 of disagreement are resolved; and
+45 b. The local educational agency and the parents shall
+46 include an addendum in the IEP that specifies the date by
+47 which the areas of disagreement shall be resolved, provided
+48 that such date shall be within twenty school days of the
+49 initial meeting and may be extended an additional twenty
+
+SB 582 3
+50 school days with consent from both parties if sufficient
+51 progress is made or additional agreements are reached.
+52 (b) If the local educational agency or the parents
+53 fail to reach an agreement at any time during the IEP
+54 process, either party may request a dispute resolution
+55 option including, but not limited to:
+56 a. A facilitated IEP meeting;
+57 b. A child complaint investigation;
+58 c. State-paid mediation;
+59 d. A due process complaint and hearing; or
+60 e. Other dispute resolution options as outlined in the
+61 procedural safeguards notice under 34 CFR 300.504.
+62 (2) A local educational agency shall not proceed with
+63 implementing a child's individualized education program
+64 without parental consent unless the LEA documents reasonable
+65 efforts of attempts to arrange a mutually agreed-upon time
+66 and place, in accordance with 34 CFR 300.322(d), and the
+67 parents have refused to attend or the LEA obtains approval
+68 through a due process complaint and hearing in which the
+69 hearing officer or commissioner finds that the IEP with the
+70 proposed change or changes provides for a free appropriate
+71 public education for the student in accordance with 34 CFR
+72 300.507 to 300.513.
+73 5. Parents have the right to visit any program or
+74 classroom proposed for their child before consenting to IEP
+75 changes if the child is identified as eligible for special
+76 education services. A visit occurring under this subsection
+77 shall be scheduled before or after regular school hours or
+78 at a mutually agreed-upon time to ensure that instruction is
+79 not interrupted.
+80 6. (1) The department of elementary and secondary
+81 education shall create or establish a parental consent model
+
+SB 582 4
+82 form that each local educational agency shall use for any
+83 action related to a child's individualized education
+84 program. Such form shall be provided to the parents in the
+85 parent's native language, as described in 34 CFR 300.503,
+86 and shall include at least the following:
+87 (a) A "Does consent" box, signature line, and date
+88 line;
+89 (b) A "Does NOT consent" box, signature line, and date
+90 line as well as a box accompanying a statement that a parent
+91 who does not consent understands that the LEA is relieved of
+92 any future claims related to nonprovision of any services
+93 not consented to by the parent; and
+94 (c) A "Partial consent" box, signature line, date
+95 line, and space for indicating the areas of agreement.
+96 (2) (a) A parental consent form shall not be required
+97 in situations where a placement, removal, addition, change,
+98 or reduction of services in the IEP of a child with
+99 disabilities occurs because of a violation of a code of
+100 student conduct in accordance with 34 CFR 300.530.
+101 (b) On the date on which such placement, removal,
+102 addition, change, or reduction of services in the IEP of a
+103 child with a disability occurs because of a violation of a
+104 code of student conduct, the LEA shall notify the parents of
+105 that decision and provide the parents with notice in
+106 accordance with 34 CFR 300.504.
+107 7. This section shall not be construed to abrogate any
+108 parental right identified in the federal Individuals with
+109 Disabilities Education Act (IDEA) and such act's
+110 implementing regulations.
+111 8. The provisions of this section shall become
+112 effective on July 1, 2028.
+✓

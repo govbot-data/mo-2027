@@ -1,0 +1,237 @@
+Title: 
+Official Title: 
+Source: versions - 1068S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 234
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SHARPE.
+1068S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 100.050 and 100.059, RSMo, and to enact in lieu thereof two new sections
+relating to certain local economic development projects.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 100.050 and 100.059, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 100.050 and 100.059, to read as follows:
+1 100.050. 1. Any municipality proposing to carry out a
+2 project for industrial development shall first, by majority
+3 vote of the governing body of the municipality, approve the
+4 plan for the project. The plan shall include the following
+5 information pertaining to the proposed project:
+6 (1) A description of the project;
+7 (2) An estimate of the cost of the project;
+8 (3) A statement of the source of funds to be expended
+9 for the project;
+10 (4) A statement of the terms upon which the facilities
+11 to be provided by the project are to be leased or otherwise
+12 disposed of by the municipality; [and]
+13 (5) For any plan approved after August 28, 2027, a
+14 statement of the public benefits and public costs expected
+15 to result from the project, which shall include, at a
+16 minimum:
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 234 2
+17 (a) The number of new full-time jobs expected to be
+18 created at the project, the average annual wage of such
+19 jobs, and the period of time over which such jobs are
+20 expected to be created;
+21 (b) The number of existing full-time jobs expected to
+22 be retained at the project as a result of the project;
+23 (c) The total amount of private investment expected to
+24 be made in the project, including the amount of such
+25 investment attributable to real property and to personal
+26 property;
+27 (d) The total estimated amount of ad valorem property
+28 taxes that would otherwise be levied on the project property
+29 during the term of the plan but that will be abated or
+30 exempted as a result of the plan, stated separately for each
+31 school district, community college district, ambulance
+32 district board operating under chapter 190, fire protection
+33 district board operating under chapter 321, county, or city
+34 in which the project is located;
+35 (e) The estimated value of any sales and use tax
+36 exemption on the purchase of construction materials for the
+37 project;
+38 (f) The total amount of payments in lieu of taxes
+39 expected to be made during the term of the plan;
+40 (g) The estimated cost of any public infrastructure,
+41 public services, or other expenditures by the municipality
+42 or by any school district, community college district,
+43 ambulance district board operating under chapter 190, fire
+44 protection district board operating under chapter 321,
+45 county, or city in which the project is located that are
+46 required to serve the project; and
+47 (h) The term of the plan and of any abatement or
+48 exemption of ad valorem taxes provided under the plan; and
+
+SB 234 3
+49 (6) Such other information necessary to meet the
+50 requirements of sections 100.010 to 100.200.
+51 2. If the plan for the project is approved after
+52 August 28, 2003, and the project plan involves issuance of
+53 revenue bonds or involves conveyance of a fee interest in
+54 property to a municipality, the project plan shall
+55 additionally include the following information:
+56 (1) A statement identifying each school district,
+57 community college district, ambulance district board
+58 operating under chapter 190, fire protection district board
+59 operating under chapter 321, county, or city affected by
+60 such project except property assessed by the state tax
+61 commission pursuant to chapters 151 and 153;
+62 (2) The most recent equalized assessed valuation of
+63 the real property and personal property included in the
+64 project, and an estimate as to the equalized assessed
+65 valuation of real property and personal property included in
+66 the project after development;
+67 (3) An analysis of the costs and benefits of the
+68 project on each school district, community college district,
+69 ambulance district board operating under chapter 190, fire
+70 protection district board operating under chapter 321,
+71 county, or city; and
+72 (4) Identification of any payments in lieu of taxes
+73 expected to be made by any lessee of the project, and the
+74 disposition of any such payments by the municipality.
+75 3. If the plan for the project is approved after
+76 August 28, 2003, any payments in lieu of taxes expected to
+77 be made by any lessee of the project shall be applied in
+78 accordance with this section. The lessee may reimburse the
+79 municipality for its actual costs of issuing the bonds and
+80 administering the plan. All amounts paid in excess of such
+
+SB 234 4
+81 actual costs shall, immediately upon receipt thereof, be
+82 disbursed by the municipality's treasurer or other financial
+83 officer to each school district, community college district,
+84 ambulance district board operating under chapter 190, fire
+85 protection district board operating under chapter 321,
+86 county, or city in proportion to the current ad valorem tax
+87 levy of each school district, community college district,
+88 ambulance district board operating under chapter 190, fire
+89 protection district board operating under chapter 321,
+90 county, or city; however, in any county of the first
+91 classification with more than ninety-three thousand eight
+92 hundred but fewer than ninety-three thousand nine hundred
+93 inhabitants, or any county of the first classification with
+94 more than one hundred thirty-five thousand four hundred but
+95 fewer than one hundred thirty-five thousand five hundred
+96 inhabitants, if the plan for the project is approved after
+97 May 15, 2005, such amounts shall be disbursed by the
+98 municipality's treasurer or other financial officer to each
+99 affected taxing entity in proportion to the current ad
+100 valorem tax levy of each affected taxing entity.
+101 4. Notwithstanding the provisions of subsection 3 of
+102 this section to the contrary, beginning August 28, 2018, any
+103 district or county imposing a property tax for the purposes
+104 of providing emergency services under chapter 190 or 321 to
+105 the project area shall be entitled to be reimbursed in an
+106 amount that is at least fifty percent but not more than one
+107 hundred percent of the amount of ad valorem property tax
+108 revenues that such district or county would have received in
+109 the absence of a tax abatement or exemption provided to
+110 property included in the project. An ambulance district
+111 board operating under chapter 190, a fire protection
+112 district board operating under chapter 321, or the governing
+
+SB 234 5
+113 body of a county operating a 911 center providing emergency
+114 or dispatch services under chapter 190 or 321 shall annually
+115 set the reimbursement rate provided in this subsection prior
+116 to the time the assessment is determined by the assessor of
+117 the county in which the project is located, or, if not
+118 located within a county, then the assessor of such city. If
+119 the plan is amended by ordinance or by any other means after
+120 August 28, 2018, the ambulance or fire protection district
+121 or the governing body of a county operating a 911 center
+122 providing emergency or dispatch services under chapter 190
+123 or 321 shall have the right to recalculate the reimbursement
+124 rate pursuant to this subsection.
+125 5. For any plan approved after August 28, 2027, the
+126 governing body of the municipality shall hold a public
+127 hearing on the proposed plan before approving the plan. At
+128 the public hearing, any interested person or any school
+129 district, community college district, ambulance district
+130 board operating under chapter 190, fire protection district
+131 board operating under chapter 321, county, or city in which
+132 the project is located may be heard orally or may file
+133 written comments concerning the proposed plan, and the
+134 governing body shall consider all such comments before
+135 voting on the plan. Notice of the public hearing shall be
+136 given as provided in section 100.059. The hearing may be
+137 continued to another date without further notice other than
+138 a motion entered upon the minutes fixing the time and place
+139 of the continued hearing.
+1 100.059. 1. The governing body of any municipality
+2 proposing a project for industrial development which
+3 involves issuance of revenue bonds or involves conveyance of
+4 a fee interest in property to a municipality shall, not less
+5 than twenty days before approving the plan for a project as
+
+SB 234 6
+6 required by section 100.050, provide notice of the proposed
+7 project to the county in which the municipality is located
+8 and any school district that is a school district, community
+9 college district, ambulance district board operating under
+10 chapter 190, fire protection district board operating under
+11 chapter 321, county, or city; however, in any county of the
+12 first classification with more than ninety-three thousand
+13 eight hundred but fewer than ninety-three thousand nine
+14 hundred inhabitants, or any county of the first
+15 classification with more than one hundred thirty-five
+16 thousand four hundred but fewer than one hundred thirty-five
+17 thousand five hundred inhabitants, if the plan for the
+18 project is approved after May 15, 2005, such notice shall be
+19 provided to all affected taxing entities in the county.
+20 Such notice shall include the information required in
+21 section 100.050, shall state the date on which the governing
+22 body of the municipality will first consider approval of the
+23 plan, shall state, for any plan approved after August 28,
+24 2027, the date, time, and place of the public hearing
+25 required under subsection 5 of section 100.050, and shall
+26 invite such school districts, community college districts,
+27 ambulance district board operating under chapter 190, fire
+28 protection district board operating under chapter 321,
+29 counties, or cities to submit comments to the governing body
+30 and the comments shall be fairly and duly considered.
+31 2. Notwithstanding any other provisions of this
+32 section to the contrary, for purposes of determining the
+33 limitation on indebtedness of local government pursuant to
+34 Section 26(b), Article VI, Constitution of Missouri, the
+35 current equalized assessed value of the property in an area
+36 selected for redevelopment attributable to the increase
+37 above the total initial equalized assessed valuation shall
+
+SB 234 7
+38 be included in the value of taxable tangible property as
+39 shown on the last completed assessment for state or county
+40 purposes.
+41 3. The county assessor shall include the current
+42 assessed value of all property within the school district,
+43 community college district, ambulance district board
+44 operating under chapter 190, fire protection district board
+45 operating under chapter 321, county, or city in the
+46 aggregate valuation of assessed property entered upon the
+47 assessor's book and verified pursuant to section 137.245,
+48 and such value shall be utilized for the purpose of the debt
+49 limitation on local government pursuant to Section 26(b),
+50 Article VI, Constitution of Missouri.
+51 4. This section is applicable only if the plan for the
+52 project is approved after August 28, 2003.
+53 5. For any plan approved after August 28, 2027, notice
+54 of the public hearing required under subsection 5 of section
+55 100.050 shall be published at least once in a newspaper of
+56 general circulation in the municipality not less than ten
+57 days nor more than thirty days before the date of the
+58 hearing. Such notice shall state the date, time, and place
+59 of the hearing, provide a general description of the project
+60 and its location, and state where a copy of the proposed
+61 plan may be reviewed.
+✓

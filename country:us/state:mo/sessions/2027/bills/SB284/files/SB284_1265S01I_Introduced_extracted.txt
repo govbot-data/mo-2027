@@ -1,0 +1,199 @@
+Title: 
+Official Title: 
+Source: versions - 1265S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 284
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1265S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 193.145, RSMo, and to enact in lieu thereof one new section relating to death
+certificates.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 193.145, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 193.145,
+3 to read as follows:
+1 193.145. 1. A certificate of death for each death
+2 which occurs in this state shall be filed with the local
+3 registrar, or as otherwise directed by the state registrar,
+4 within five days after death and shall be registered if such
+5 certificate has been completed and filed pursuant to this
+6 section. All data providers in the death registration
+7 process, including, but not limited to, the state registrar,
+8 local registrars, the state medical examiner, county medical
+9 examiners, coroners, funeral directors or persons acting as
+10 such, embalmers, sheriffs, attending physicians and resident
+11 physicians, physician assistants, assistant physicians,
+12 advanced practice registered nurses, and the chief medical
+13 officers of licensed health care facilities, and other
+14 public or private institutions providing medical care,
+15 treatment, or confinement to persons, shall be required to
+16 use and utilize any electronic death registration system
+17 required and adopted under subsection 1 of section 193.265
+
+SB 284 2
+18 within six months of the system being certified by the
+19 director of the department of health and senior services, or
+20 the director's designee, to be operational and available to
+21 all data providers in the death registration process.
+22 2. If the place of death is unknown but the dead body
+23 is found in this state, the certificate of death shall be
+24 completed and filed pursuant to the provisions of this
+25 section. The place where the body is found shall be shown
+26 as the place of death. The date of death shall be the date
+27 on which the remains were found.
+28 3. When death occurs in a moving conveyance in the
+29 United States and the body is first removed from the
+30 conveyance in this state, the death shall be registered in
+31 this state and the place where the body is first removed
+32 shall be considered the place of death. When a death occurs
+33 on a moving conveyance while in international waters or air
+34 space or in a foreign country or its air space and the body
+35 is first removed from the conveyance in this state, the
+36 death shall be registered in this state but the certificate
+37 shall show the actual place of death if such place may be
+38 determined.
+39 4. The funeral director or person in charge of final
+40 disposition of the dead body shall file the certificate of
+41 death. The funeral director or person in charge of the
+42 final disposition of the dead body shall obtain or verify
+43 and enter into the electronic death registration system:
+44 (1) The personal data from the next of kin or the best
+45 qualified person or source available;
+46 (2) The medical certification from the person
+47 responsible for such certification if designated to do so
+48 under subsection 5 of this section; and
+
+SB 284 3
+49 (3) Any other information or data that may be required
+50 to be placed on a death certificate or entered into the
+51 electronic death certificate system including, but not
+52 limited to, the name and license number of the embalmer.
+53 5. The medical certification shall be completed,
+54 attested to its accuracy either by signature or an
+55 electronic process approved by the department, and returned
+56 to the funeral director or person in charge of final
+57 disposition within seventy-two hours after death by the
+58 physician, physician assistant, assistant physician, or
+59 advanced practice registered nurse in charge of the
+60 patient's care for the illness or condition which resulted
+61 in death. In the absence of the physician, physician
+62 assistant, assistant physician, or advanced practice
+63 registered nurse or with the physician's, physician
+64 assistant's, assistant physician's, or advanced practice
+65 registered nurse's approval the certificate may be completed
+66 and attested to its accuracy either by signature or an
+67 approved electronic process by the physician's associate
+68 physician, the chief medical officer of the institution in
+69 which death occurred, or the physician who performed an
+70 autopsy upon the decedent, provided such individual has
+71 access to the medical history of the case, views the
+72 deceased at or after death and death is due to natural
+73 causes. The person authorized to complete the medical
+74 certification may, in writing, designate any other person to
+75 enter the medical certification information into the
+76 electronic death registration system if the person
+77 authorized to complete the medical certificate has
+78 physically or by electronic process signed a statement
+79 stating the cause of death. Any persons completing the
+80 medical certification or entering data into the electronic
+
+SB 284 4
+81 death registration system shall be immune from civil
+82 liability for such certification completion, data entry, or
+83 determination of the cause of death, absent gross negligence
+84 or willful misconduct. The state registrar may approve
+85 alternate methods of obtaining and processing the medical
+86 certification and filing the death certificate. The Social
+87 Security number of any individual who has died shall be
+88 placed in the records relating to the death and recorded on
+89 the death certificate.
+90 6. When death occurs from natural causes more than
+91 thirty-six hours after the decedent was last treated by a
+92 physician, physician assistant, assistant physician, or
+93 advanced practice registered nurse, the case shall be
+94 referred to the county medical examiner or coroner or
+95 physician or local registrar for investigation to determine
+96 and certify the cause of death. If the death is determined
+97 to be of a natural cause, the medical examiner or coroner or
+98 local registrar shall refer the certificate of death to the
+99 attending physician, physician assistant, assistant
+100 physician, or advanced practice registered nurse for such
+101 certification. If the attending physician, physician
+102 assistant, assistant physician, or advanced practice
+103 registered nurse refuses or is otherwise unavailable, the
+104 medical examiner or coroner or local registrar shall attest
+105 to the accuracy of the certificate of death either by
+106 signature or an approved electronic process within thirty-
+107 six hours.
+108 7. If the circumstances suggest that the death was
+109 caused by other than natural causes, the medical examiner or
+110 coroner shall determine the cause of death and shall, either
+111 by signature or an approved electronic process, complete and
+
+SB 284 5
+112 attest to the accuracy of the medical certification within
+113 seventy-two hours after taking charge of the case.
+114 8. If the cause of death cannot be determined within
+115 seventy-two hours after death, the attending medical
+116 examiner, coroner, attending physician, physician assistant,
+117 assistant physician, advanced practice registered nurse, or
+118 local registrar shall give the funeral director, or person
+119 in charge of final disposition of the dead body, notice of
+120 the reason for the delay, and final disposition of the body
+121 shall not be made until authorized by the medical examiner,
+122 coroner, attending physician, physician assistant, assistant
+123 physician, advanced practice registered nurse, or local
+124 registrar.
+125 9. When a death is presumed to have occurred within
+126 this state but the body cannot be located, a death
+127 certificate may be prepared by the state registrar upon
+128 receipt of an order of a court of competent jurisdiction
+129 which shall include the finding of facts required to
+130 complete the death certificate. Such a death certificate
+131 shall be marked "Presumptive", show on its face the date of
+132 registration, and identify the court and the date of decree.
+133 10. (1) The department of health and senior services
+134 shall notify all physicians, physician assistants, assistant
+135 physicians, and advanced practice registered nurses licensed
+136 under chapters 334 and 335 of the requirements regarding the
+137 use of the electronic vital records system provided for in
+138 this section.
+139 (2) On or before August 30, 2015, the department of
+140 health and senior services, division of community and public
+141 health shall create a working group comprised of
+142 representation from the Missouri electronic vital records
+143 system users and recipients of death certificates used for
+
+SB 284 6
+144 professional purposes to evaluate the Missouri electronic
+145 vital records system, develop recommendations to improve the
+146 efficiency and usability of the system, and to report such
+147 findings and recommendations to the general assembly no
+148 later than January 1, 2016.
+149 11. Notwithstanding any provision of law to the
+150 contrary, if a coroner or deputy coroner is not current with
+151 or is without the approved training under chapter 58, the
+152 department of health and senior services shall prohibit such
+153 coroner from attesting to the accuracy of a certificate of
+154 death. No person elected or appointed to the office of
+155 coroner can assume such elected office until the training
+156 required under section 58.030 has been completed and a
+157 certificate of completion has been issued. In the event a
+158 coroner cannot fulfill his or her duties or is no longer
+159 qualified to attest to the accuracy of a death certificate,
+160 the sheriff of the county shall appoint a medical
+161 professional to attest death certificates until such time as
+162 the coroner can resume his or her duties or another coroner
+163 is appointed or elected to the office.
+164 12. All certificates of death shall include an
+165 indication whether the decedent was a current or retired law
+166 enforcement officer.
+✓

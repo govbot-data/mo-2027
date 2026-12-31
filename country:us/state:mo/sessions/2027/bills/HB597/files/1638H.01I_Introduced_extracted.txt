@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 597
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PLANK.
+1638H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 386, RSMo, by adding thereto one new section relating to renewable
+energy generation systems.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 386, RSMo, is amended by adding thereto one new section, to be
+2 known as section 386.862, to read as follows:
+386.862. 1. Subject to the requirements of this section, adjoining property
+2 owners shall be allowed to share renewable energy generation systems, including
+3 systems that create energy from any of the following resources:
+4 (1) Wind; or
+5 (2) Solar photovoltaic cells and panels.
+6 2. A renewable energy generation system shall meet the following requirements
+7 in order to be eligible for sharing by adjoining property owners:
+8 (1) The system shall generate electricity using only solar photovoltaic cells and
+9 panels or wind turbines;
+10 (2) The system shall have an electrical generating capacity of no more than 100
+11 kW;
+12 (3) The system shall be located on the premises owned, leased, or otherwise
+13 controlled by one of the connected users;
+14 (4) The connected users shall enter into a written agreement; and
+15 (5) The system shall meet all applicable safety, performance, interconnection,
+16 and reliability standards established by the National Electrical Code, the National
+17 Electrical Safety Code, the Institute of Electrical and Electronics Engineers,
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 597 2
+18 Underwriters Laboratories, the Federal Energy Regulatory Commission, and any local
+19 governing authorities.
+20 3. Property owners sharing a renewable energy generation system shall not
+21 participate in any net metering under the provisions of section 386.890; however,
+22 property owners may also be connected to a retail electric supplier, as such term is
+23 defined in section 386.890, to receive supplemental power.
+24 4. Renewable energy generation systems under this section shall not be regulated
+25 by the public service commission.
+�

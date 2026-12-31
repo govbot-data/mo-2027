@@ -1,0 +1,338 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 119
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE MURRAY (78).
+1140H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 590, RSMo, by adding thereto ten new sections relating to artificial
+intelligence surveillance technology, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 590, RSMo, is amended by adding thereto ten new sections, to be
+2 known as sections 590.1900, 590.1902, 590.1904, 590.1906, 590.1908, 590.1910, 590.1912,
+3 590.1914, 590.1916, and 590.1918, to read as follows:
+590.1900. Sections 590.1900 to 590.1918 shall be known and may be cited as the
+2 "Missouri Artificial Intelligence Surveillance Accountability and Civil Liberties
+3 Protection Act".
+590.1902. As used in sections 590.1900 to 590.1918, the following terms mean:
+2 (1) "Agency", the state, any political subdivision, police department, sheriff,
+3 prosecutor, public safety office, fusion center, real-time crime center, or other public
+4 entity, and any contractor, agent, task-force participant, or private person acting at the
+5 request of or on behalf of any such entity; the term "agency" does not include federal
+6 agencies or federal employees;
+7 (2) "AI-driven surveillance network", two or more connected sensors,
+8 databases, or software services, or any single system capable of persistent or
+9 retrospective cross-time identification, that uses automated analysis, algorithmic
+10 matching, or machine learning to recognize, locate, associate, score, predict, trace, or
+11 reidentify a person or vehicle across time, cameras, locations, records, or databases;
+12 (3) "Automated license plate reader" or "ALPR", any fixed, mobile, aerial, or
+13 privately operated camera, sensor, or software that automatically captures, reads,
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 119 2
+14 extracts, compares, indexes, or searches a registration plate, vehicle image, vehicle
+15 attribute, location, or associated timestamp;
+16 (4) "Biometric tracking", automated or semiautomated identification,
+17 verification, categorization, or tracking based on facial geometry, facial recognition,
+18 gait, body shape, fingerprint, iris, retina, voice, behavioral signature, or other
+19 measurable physical or behavioral characteristic, whether alone or linked to
+20 additional records;
+21 (5) "Bulk data harvesting", persistent or indiscriminate acquisition, ingestion,
+22 scraping, copying, purchasing, retaining, or indexing of identifiable data about persons
+23 or vehicles not specifically identified in a valid warrant, including collection by
+24 geographic dragnet, reverse-search, or broad third-party access;
+25 (6) "Covered data", license plate numbers, images, audio, video, biometric
+26 templates, digital identifiers, device or vehicle characteristics, dates, times, locations,
+27 cross-camera matches, algorithmic inferences, association graphs, and data capable of
+28 identifying or reidentifying a person or vehicle;
+29 (7) "Digital identity mapping", creating, maintaining, or querying a linked
+30 profile, graph, score, or pattern-of-life representation that connects a person or vehicle
+31 to locations, devices, persons, relationships, transactions, or events, including through
+32 pseudonymous identifiers;
+33 (8) "Integration", automated or routine sharing, federating, indexing, cross-
+34 matching, searching, remote accessing, synchronizing, alerting, or analytical combining,
+35 whether occurring directly, by application programming interface, vendor portal,
+36 common login, third-party intermediary, or manual transfer designed to circumvent
+37 these sections;
+38 (9) "Judicial warrant", an order issued by a neutral judge on a written, sworn
+39 showing of probable cause that specifically identifies a person or vehicle, criminal
+40 offense or imminent life-safety threat, data sources, geographic and temporal scope,
+41 analytical functions, minimization procedures, and date of expiration;
+42 (10) "Real-time crime center" or "RTCC", a law enforcement command,
+43 intelligence, fusion, or operations center that receives or analyzes live or historical data
+44 from cameras, ALPRs, drones, databases, or surveillance software, regardless of its
+45 name;
+46 (11) "Targeted use", a limited, particularized acquisition or search for covered
+47 data identified by a judicial warrant and technically restricted to the approved target,
+48 scope, duration, and purpose;
+
+HB 119 3
+49 (12) "Vendor", a person or business that designs, leases, sells, hosts, operates,
+50 integrates, or supports a covered surveillance technology or has access to covered data,
+51 whether directly or through a subcontractor.
+590.1904. 1. No agency shall purchase, establish, activate, operate, or participate
+2 in an AI-driven surveillance network for the purpose or effect of continuously or
+3 retrospectively identifying, tracking, profiling, or mapping members of the public
+4 without individualized judicial warrants.
+5 2. No agency or RTCC shall connect, federate, query, or combine an ALPR,
+6 facial-recognition system, biometric tracking tool, digital identity map, commercial data
+7 broker database, or bulk location repository to generate identities, movement histories,
+8 associations, or automated person-specific alerts except as narrowly authorized for a
+9 targeted use under section 590.1906 or section 590.1908.
+10 3. Notwithstanding an agency policy, consent from a surveillance vendor, local
+11 resolution, subpoena, grant award, or contract, the following actions by an agency shall
+12 be prohibited:
+13 (1) Indiscriminate bulk data harvesting or retention of historical travel records
+14 of persons not named in a judicial warrant;
+15 (2) Continuous facial, gait, voice, or other biometric recognition across public
+16 streets, sidewalks, transit, public gatherings, or otherwise publicly accessible spaces;
+17 (3) Mass reverse searches, geofence sweeps, automated association graphs,
+18 social-network mapping, and so-called pattern-of-life or predictive risk scoring applied
+19 to persons without particularized judicial warrants;
+20 (4) Creation of a permanent searchable repository combining ALPR
+21 observations, facial images, biometric templates, and identities of persons not named
+22 in judicial warrants;
+23 (5) Surveillance of persons based solely on speech, association, petitioning,
+24 religious activity, attendance at protests, use of medical services, or another activity
+25 protected by law;
+26 (6) Procurement or use of information from private-camera networks, vendors,
+27 data brokers, or other agencies that would be unlawful for the agency to acquire
+28 directly;
+29 (7) Using an algorithmic match, inferred association, or risk score as the sole
+30 basis for probable cause, arrest, detention, search, or enforcement action; and
+31 (8) Contracting for functions described by this subsection through foreign or
+32 out-of-state systems as a means of avoiding these restrictions.
+33 4. A generalized warrant, administrative subpoena, contract term, interagency
+34 memorandum of understanding, or agencywide approval shall not authorize a
+
+HB 119 4
+35 prohibited dragnet or bulk repository. A warrant shall not authorize the targeted
+36 monitoring of unrelated persons merely because they pass within the view of the same
+37 sensor.
+38 5. This section does not prohibit ordinary nonidentifying live viewing of a scene,
+39 manual review of relevant evidence lawfully obtained in a specific incident, acoustic
+40 detection that does not identify or record individuals, or aggregate traffic or safety
+41 analytics incapable of identifying or reidentifying persons or vehicles. Such activities
+42 shall not be used as a pretext to circumvent sections 590.1900 to 590.1918.
+590.1906. 1. Except as expressly permitted by section 590.1908, before any
+2 agency uses covered technology to identify, search for, follow, or reconstruct the
+3 movements or associations of a person or vehicle, including by retrospective ALPR
+4 query or biometric identification, the agency shall obtain a judicial warrant supported
+5 by probable cause that an identified felony or other serious offense has occurred or that
+6 an identified person is in imminent danger of death or serious physical injury. Ordinary
+7 reasonable suspicion, a request for intelligence, or a blanket authorization shall be
+8 insufficient.
+9 2. In addition to requirements otherwise imposed by chapter 542, the sworn
+10 application shall state:
+11 (1) Facts establishing probable cause independently corroborated apart from an
+12 unverified AI match;
+13 (2) The target person, vehicle, or unique identifier, or why the identity is
+14 unknown but a specific evidentiary image can be identified;
+15 (3) The offense or threat;
+16 (4) Every database, camera network, vendor, and analytical capability sought;
+17 (5) The specific geographical area and relevant historical interval;
+18 (6) Requested duration, not exceeding seven days for prospective tracking;
+19 (7) A minimization, non-target deletion, access, and disclosure plan; and
+20 (8) Whether less intrusive methods have been considered and why they are
+21 inadequate.
+22 3. The issuing judge shall make written findings of probable cause, necessity,
+23 particularity, and reasonable minimization. Authorization for prospective tracking
+24 expires after seven days and may be renewed only by a fresh sworn showing.
+25 Retrospective searches shall be confined to the shortest interval reasonably necessary.
+26 No authorization shall validate unrelated bulk harvesting.
+27 4. A warrant issued under this section shall authorize access only by named
+28 personnel, shall require immutable access logs, and shall prohibit use of any resulting
+29 data for unrelated investigations unless a new warrant is obtained. Authorized
+
+HB 119 5
+30 personnel shall document any mistaken identity or false positive and shall not make an
+31 arrest or conduct a stop solely on the basis of an algorithmic match.
+32 5. Warrant application, issuance, service, return, and suppression shall be
+33 governed by sections 542.271, 542.276, and 542.296, except where the more protective
+34 requirements of sections 590.1900 to 590.1918 apply.
+590.1908. 1. An agency may conduct the least intrusive targeted use otherwise
+2 requiring a warrant only when a supervisor makes a contemporaneous written
+3 determination, based upon specific and articulable facts, that:
+4 (1) An imminent danger of death or serious physical injury exists for an
+5 identifiable person, including a qualifying missing or abducted person;
+6 (2) Delay to obtain a warrant would materially increase the danger; and
+7 (3) The action is limited in target, scope, and duration to the emergency.
+8 2. Emergency authority shall terminate at the earlier of the end of the emergency
+9 or six hours after activation. The agency shall apply to a judge for review and a warrant
+10 as soon as practicable and in no event later than twenty-four hours after initial access.
+11 An adverse judicial finding shall require cessation, sealing pending judicial order,
+12 destruction of unlawfully acquired information unless preservation is necessary for
+13 defense or a claim, and exclusion under section 590.1914.
+14 3. An emergency shall not be invoked for routine patrol, general public safety
+15 intelligence, proactive crime prediction, civil immigration enforcement, or events
+16 involving only property. Every emergency invocation shall be separately reported and
+17 audited.
+590.1910. 1. Nontarget information incidentally captured during otherwise
+2 lawful targeted use shall not be searched, profiled, disclosed, or used to identify another
+3 person and shall be automatically and irreversibly deleted within twenty-four hours
+4 unless a judge orders narrowly tailored preservation for a separately established lawful
+5 basis. A vendor or agency shall not create a duplicate backup to evade deletion. Audit
+6 records may be kept without identifying nontarget persons.
+7 2. Target data collected under a warrant may be retained only for the authorized
+8 investigation and applicable evidence-preservation and discovery obligations.
+9 Continued investigative retention beyond ninety days following the warrant's
+10 expiration requires a written certification of necessity, reviewed every thirty days;
+11 information not placed into a case file or subject to a lawful hold shall be destroyed
+12 within thirty days after the investigation closes. Nothing in this section requires the
+13 destruction of exculpatory evidence or material subject to a litigation hold.
+14 3. Every contract shall:
+
+HB 119 6
+15 (1) Make government-generated covered data subject to agency custody and
+16 audit;
+17 (2) Prohibit vendor sale, monetization, advertising, model training, reuse,
+18 unrelated access, or disclosure;
+19 (3) Require encryption, role-based access, a complete query log, and
+20 independent security testing;
+21 (4) Allow immediate agency retrieval and verified deletion on termination;
+22 (5) Require breach notice to the agency within twenty-four hours; and
+23 (6) Prohibit vendor access by default except documented support sessions that
+24 cannot view unmasked data unless separately authorized by a judge.
+25 4. No state or local agency shall grant standing access, cross-jurisdictional search
+26 credentials, automated data exports, or bulk feeds to federal, foreign, out-of-state, or
+27 private entities. Case-specific disclosure to another agency requires a warrant under
+28 sections 590.1900 to 590.1918, written purpose limitation, an auditable transfer, and a
+29 binding prohibition on redisclosure or use for civil immigration enforcement or lawful
+30 activities protected under the Constitution of the United States or the Constitution of
+31 Missouri.
+32 5. A task-force assignment, federal grant, federal contract, memorandum of
+33 understanding, or vendor-hosted national search network shall not exempt a state or
+34 local agency or its personnel from the provisions of sections 590.1900 to 590.1918, except
+35 to the extent an applicable federal law expressly preempts the particular restriction. No
+36 state or local officer shall request a federal or private intermediary to perform a search
+37 the officer could not lawfully perform.
+590.1912. 1. Prior to procuring or materially expanding any covered
+2 surveillance technology, an agency shall publish a surveillance impact assessment
+3 identifying the specific use, cost and source of funding, proposed vendor, categories and
+4 sources of data, algorithmic capabilities, retention rules, cybersecurity risks, potential
+5 disparate impacts, and less intrusive alternatives. The agency shall provide at least
+6 thirty days for public comment and obtain approval by recorded vote of its governing
+7 public body. Such approval shall not substitute for any individual warrant.
+8 2. The agency shall maintain an inventory of all covered technologies, material
+9 integrations, data-sharing arrangements, and public-camera locations except narrowly
+10 designated undercover placements for which a judge has made a specific written safety
+11 finding. Contracts, aggregate audit results, policies, and non-sensitive annual reports
+12 shall be public records subject to the personal-privacy and investigative safeguards of
+13 chapter 610.
+
+HB 119 7
+14 3. Every query and access attempt shall create a tamper-evident record showing
+15 user, target, case number, warrant or emergency authority, date and time, source
+16 systems, purpose, datasets touched, export and dissemination, result, and supervisor
+17 review. Logs shall be retained for at least three years and preserved longer when
+18 otherwise specified under state law.
+19 4. The department of public safety shall:
+20 (1) Establish minimum security, auditing, algorithmic performance-testing, and
+21 vendor-certification standards;
+22 (2) Conduct or commission independent annual audits;
+23 (3) Refer suspected violations to the attorney general and applicable licensing
+24 authorities; and
+25 (4) Publish an annual statewide report by July first.
+26
+27 Agencies shall report camera counts, warrants sought and issued, emergency uses,
+28 scans, false matches, unlawful access, cross-agency disclosures, deletions, arrests and
+29 prosecutions, expenditures, and complaints using aggregated information that does not
+30 identify innocent persons.
+31 5. Except when the court enters a particularized temporary nondisclosure order
+32 necessary to protect an ongoing investigation or a person's safety, the agency shall
+33 provide an affected target with notice of access within ninety days after the warrant
+34 expires, with an opportunity to request the warrant, audit record, and an inventory of
+35 retained data. A delay order shall expire in ninety days unless extended upon new
+36 findings.
+37 6. The obligations of this section shall be interpreted consistently with sections
+38 610.021 and 610.100; they do not compel disclosure of nontarget biometric or location
+39 information to the general public.
+590.1914. 1. Any evidence, testimony, location history, identification,
+2 investigative lead, algorithmic inference, or other information acquired, generated,
+3 accessed, or materially derived in violation of sections 590.1900 to 590.1918 shall be
+4 inadmissible against any person in any criminal, juvenile, civil, forfeiture, or
+5 administrative proceeding under the laws of this state, including through the
+6 testimony of an officer or vendor employee.
+7 2. Good-faith reliance upon vendor assertions, an internal agency policy, a
+8 nonjudicial process, or an unauthorized interagency agreement shall not be a defense.
+9 Evidence obtained from a wholly independent lawful source not resulting from or
+10 exploiting the violation is not barred solely because the same fact was also found
+
+HB 119 8
+11 unlawfully. Evidence may be offered by an aggrieved person solely to prove a violation
+12 or secure relief under sections 590.1900 to 590.1918.
+13 3. Before any evidence derived from covered technology is offered, the
+14 prosecuting or offering party shall disclose to the accused or opposing party the specific
+15 technologies, vendors, data sources, warrant or emergency authorization, relevant
+16 query and audit logs, and validation information sufficient to test the legality and
+17 reliability of the evidence, subject to appropriate protective orders. A person against
+18 whom such evidence is offered may move to suppress; once a credible statutory violation
+19 is shown, the government bears the burden of establishing compliance by clear and
+20 convincing evidence.
+21 4. The provisions of this section shall supplement rather than limit the remedies
+22 and procedures under section 542.296 and any other laws relating to discovery and due
+23 process.
+590.1916. 1. A person whose covered data was unlawfully identified, accessed,
+2 retained, searched, shared, or used may bring an action against the offending agency or
+3 vendor in the circuit court for declaratory relief, a temporary or permanent injunction,
+4 deletion subject to preservation duties, actual damages, or statutory damages of one
+5 thousand dollars per knowing violation, whichever is greater, together with reasonable
+6 attorney's fees and litigation costs. For purposes of actions against a public entity under
+7 this subsection only, sovereign immunity is expressly waived to the extent of the relief
+8 authorized. Punitive damages shall not be assessed against a public entity.
+9 2. Any public officer or vendor employee who knowingly obtains, searches,
+10 rediscloses, retains, or deploys covered data in violation of section 590.1904, 590.1906, or
+11 590.1910 commits a class A misdemeanor; a subsequent knowing violation or a knowing
+12 violation committed for stalking, personal financial gain, or political retaliation is a class
+13 E felony. This subsection does not preclude prosecution under section 576.050 or other
+14 applicable law.
+15 3. On credible evidence of knowing misuse by a licensed peace officer, the agency
+16 shall promptly refer the matter for investigation and possible discipline under sections
+17 590.070 and 590.080, in addition to required notice to a prosecutor and affected person
+18 where appropriate.
+19 4. A public entity that knowingly operates a prohibited integrated network after
+20 written notice and thirty days to cure shall be ineligible for new state discretionary
+21 grants for surveillance technology until an independent audit certifies compliance. The
+22 department of public safety may suspend access to statewide data-sharing platforms
+23 and shall establish a compliant alternative for urgent life-safety requests. No funding
+24 sanction shall diminish victims' services or other nonsurveillance services.
+
+HB 119 9
+25 5. No state or local public funds, whether appropriated, donated, or received
+26 through federal awards, shall be expended to create or maintain a prohibited network.
+27 Before accepting or expending an award for surveillance technology, the recipient shall
+28 document compliance with sections 590.1900 to 590.1918 and the award's federal
+29 conditions; if a conflict arises, the agency shall seek permissible reprogramming or
+30 decline the noncompliant expenditure rather than repurpose restricted federal funds
+31 without authorization.
+590.1918. 1. The prohibitions on acquisition or activation of a new prohibited
+2 integrated network shall apply beginning January 1, 2028. Every agency operating an
+3 existing covered network shall:
+4 (1) Disable prohibited automated identification, bulk ingestion, and cross-
+5 database integration within ninety days;
+6 (2) Terminate or amend noncompliant contracts within one hundred eighty
+7 days; and
+8 (3) Certify compliance to the department of public safety.
+9 2. No agency shall destroy material reasonably subject to a criminal discovery
+10 obligation, court order, pending challenge, records-preservation obligation, or
+11 preservation request by an affected person. The court may order secure segregated
+12 retention of such information without continued operational use.
+13 3. Nothing in sections 590.1900 to 590.1918 shall prohibit ordinary investigation
+14 not using covered surveillance technology, valid forensic examination of lawfully
+15 obtained specific case evidence, judicially authorized targeted searches, or genuinely
+16 anonymized traffic analytics; nor shall sections 590.1900 to 590.1918 be construed to
+17 interfere with federal officers acting solely under federal authority. More protective
+18 provisions of any state law shall control.
+19 4. The provisions of these sections are severable. If any provision or its
+20 application is held invalid, the remaining provisions shall remain in effect to the fullest
+21 extent possible.
+�

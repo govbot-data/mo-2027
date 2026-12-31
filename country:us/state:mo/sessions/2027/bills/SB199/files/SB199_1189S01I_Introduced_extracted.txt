@@ -1,0 +1,415 @@
+Title: 
+Official Title: 
+Source: versions - 1189S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 199
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR CARTER.
+1189S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 338.600 and 376.387, RSMo, and to enact in lieu thereof three new sections
+relating to pharmacy benefits managers.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 338.600 and 376.387, RSMo, are
+2 repealed and three new sections enacted in lieu thereof, to be
+3 known as sections 338.600, 376.387, and 376.399, to read as
+4 follows:
+1 338.600. 1. As used in this section, the following
+2 terms shall mean:
+3 (1) "Audit", any review, inspection, investigation,
+4 examination, or analysis conducted by a pharmacy benefits
+5 manager (PBM) or its representative of a pharmacy's records,
+6 claims, practices, or compliance with contractual
+7 obligations or legal requirements, which may result in
+8 recoupment, repayment demand, chargeback, penalty, or other
+9 financial adjustment. Routine verification or inquiry
+10 regarding claim elements or documentation shall not
+11 constitute an audit; however, no recoupment, repayment
+12 demand, chargeback, penalty, or financial adjustment shall
+13 be based upon or initiated through such inquiry unless the
+14 inquiry is converted to an audit and conducted in compliance
+15 with the requirements of this section;
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 199 2
+16 (2) "Entity", a managed care company, insurance
+17 company, or third-party payor; or representative of a
+18 managed care company, insurance company, or third-party
+19 payor; or a pharmacy benefits manager or a subcontractor of
+20 a pharmacy benefits manager.
+21 2. Notwithstanding any other provision of law to the
+22 contrary, when an audit of the records of a pharmacy
+23 licensed in this state is conducted by a managed care
+24 company, insurance company, third-party payor, or any entity
+25 that represents such companies or groups, such audit shall
+26 be conducted in accordance with the following:
+27 (1) The entity conducting the initial on-site audit
+28 shall provide the pharmacy with notice at least [one week]
+29 fourteen days prior to conducting the initial on-site audit
+30 for each audit cycle and shall specify specific
+31 prescriptions to be audited which may or may not include the
+32 final two digits of the prescription numbers. The notice
+33 required under this subsection shall be in writing and shall
+34 be sent by means that allows tracking of delivery to the
+35 pharmacist or pharmacy not later than the fourteenth day
+36 before the date on which the on-site audit is scheduled to
+37 occur. A pharmacy benefit manager is not required to
+38 provide notice before conducting an audit if, after
+39 reviewing claims data, written or oral statements of
+40 pharmacy staff, wholesalers, or other investigative
+41 information, including patient referrals, the plan issuer or
+42 pharmacy benefit manager suspects the pharmacist or pharmacy
+43 subject to the audit committed fraud or made an intentional
+44 misrepresentation related to the pharmacy business, which
+45 cause and suspicion shall be disclosed to pharmacy upon
+46 initiation of the audit;
+
+SB 199 3
+47 (2) Any audit which involves clinical judgment shall
+48 be conducted by or in consultation with a [licensed]
+49 pharmacist licensed by the Missouri board of pharmacy, and
+50 said pharmacist shall be made available to the audited
+51 pharmacy to discuss clinical rationale and Missouri legal
+52 requirements;
+53 (3) Any clerical error, record-keeping error,
+54 typographical error, or scrivener's error regarding a
+55 required document or record shall not constitute fraud or
+56 grounds for recoupment, so long as the prescription was
+57 otherwise legally dispensed and the claim was otherwise
+58 materially correct; except that, such claims may be
+59 otherwise subject to recoupment of overpayments or payment
+60 of any discovered underpayment. No claim arising under this
+61 subdivision shall be subject to criminal penalties without
+62 proof of intent to commit fraud. The pharmacy shall have
+63 the right to submit amended claims within thirty days of the
+64 discovery of an error to correct clerical or recordkeeping
+65 errors in lieu of recoupment if the prescription was
+66 dispensed according to requirements set forth in state or
+67 federal law;
+68 (4) A pharmacy may use the records of a hospital,
+69 physician, or other authorized practitioner of the healing
+70 arts involving drugs or medicinal supplies written or
+71 transmitted by any means of communication for purposes of
+72 validating the pharmacy record with respect to orders or
+73 refills of a legend or narcotic drug. Electronically stored
+74 images of prescriptions, electronically created annotations
+75 and other related supporting documentation shall be
+76 considered valid prescription records. Hard copy and
+77 electronic signature logs that indicate the delivery of
+
+SB 199 4
+78 pharmacy services shall be considered valid proof of receipt
+79 of such services by a program enrollee;
+80 (5) A finding of an overpayment or underpayment may be
+81 a projection based on the number of patients served and
+82 having a similar diagnosis or on the number of similar
+83 orders or refills for similar drugs; except that, recoupment
+84 of claims shall be based on the actual overpayment or
+85 underpayment unless the projection for overpayment or
+86 underpayment is part of a settlement as agreed to by the
+87 pharmacy;
+88 (6) Each pharmacy shall be audited under the same
+89 standards and parameters as other pharmacies audited by the
+90 entity;
+91 (7) A pharmacy shall be allowed at least thirty days
+92 following receipt of the preliminary audit report in which
+93 to produce documentation to address any discrepancy found
+94 during an audit;
+95 (8) An audit shall be limited to forty unique
+96 prescriptions, with a maximum of two hundred separately
+97 adjudicated claims, that have been randomly selected, and
+98 such randomness shall be reflected by auditing a similar
+99 type of prescriptions as are collectively adjudicated.
+100 (a) If an audit reveals the necessity for a review of
+101 additional claims, the audit shall be conducted on site.
+102 (b) An entity shall not initiate an audit of a
+103 pharmacy more than two times in a calendar year, unless
+104 fraud is suspected as described in subdivision (1) of this
+105 subsection; such audit of pharmacy records includes any
+106 prescription information request by an auditing entity that
+107 could result in recoupment.
+108 (c) The list of the claims subject to an on-site audit
+109 shall be provided in the notice under paragraph (a) of this
+
+SB 199 5
+110 subdivision to the pharmacist or pharmacy and shall identify
+111 the claims only by the prescription numbers or a date range
+112 for prescriptions subject to the audit. The last two digits
+113 of the prescription numbers provided may be omitted;
+114 (9) A recoupment shall not be based on a requirement
+115 that a pharmacy or pharmacist perform a professional duty in
+116 addition to or exceeding professional duties prescribed by
+117 the Missouri board of pharmacy;
+118 (10) Recoupment shall only occur following the
+119 correction of a claim and shall be limited to amounts
+120 adjudicated by a pharmacy benefits manager;
+121 (11) Except for MO HealthNet claims, approval of drug,
+122 prescriber, or patient eligibility upon adjudication of a
+123 claim shall not be reversed unless the pharmacy or
+124 pharmacist obtained the adjudication by fraud, abuse, waste,
+125 a misrepresentation of claim elements, or claims that were
+126 not properly rendered or billed by a pharmacy or pharmacist,
+127 or otherwise in accordance with state pharmacy audit laws.
+128 (a) This subdivision does not preclude a pharmacy
+129 benefits manager from engaging in claims reconciliation
+130 activities if the activities do not result in a retroactive
+131 reduction or recoupment of payment to the pharmacist or
+132 pharmacy for a previously adjudicated covered claim:
+133 (b) A pharmacy benefits manager may not charge a
+134 pharmacy or pharmacist a fee relating to the adjudication of
+135 a claim;
+136 (12) Any entity conducting an audit shall not be
+137 compensated, nor shall any of its employees be compensated,
+138 directly or indirectly, based on any amounts recouped;
+139 (13) An entity shall not charge a fee for conducting
+140 an on-site or a desk audit unless there is a finding of
+141 actual fraud;
+
+SB 199 6
+142 (14) The period covered by the audit shall not exceed
+143 a two-year period beginning [two years prior to the initial
+144 date of the on-site portion of the audit unless otherwise
+145 provided by contractual agreement or if] the date the claim
+146 was submitted for payment unless there has been a previous
+147 finding of fraud or as otherwise provided by state or
+148 federal law;
+149 [(9)] (15) An audit shall not be initiated or
+150 scheduled during the first [three] five business days of any
+151 month due to the high volume of prescriptions filled during
+152 such time unless otherwise consented to by the pharmacy;
+153 [(10)] (16) The preliminary audit report shall be
+154 delivered to the pharmacy within one hundred twenty days
+155 [after conclusion of the audit] from the date the pharmacy
+156 submits the audit information to the pharmacy benefits
+157 manager, with reasonable extensions permitted. A final
+158 audit report shall be delivered to the pharmacy within six
+159 months of receipt by the pharmacy of the preliminary audit
+160 report or final appeal, as provided for in subsection 3 of
+161 this section, whichever is later. Audit reports not
+162 delivered to the pharmacy in this timeline shall be deemed
+163 to have no discrepancies and no recoupment shall be made;
+164 [(11)] (17) Notwithstanding any other provision in
+165 this subsection, the entity conducting the audit shall not
+166 use the accounting practice of extrapolation in calculating
+167 recoupments or penalties for audits, except as otherwise
+168 authorized under subdivision (5) of this subsection;
+169 (18) The days' supply for unit-of-use items, such as
+170 topicals, drops, vials, and inhalants, shall not be limited
+171 beyond manufacturer recommendations;
+172 (19) If the only commercially available package size
+173 exceeds an entity's maximum days' supply, the dispensing of
+
+SB 199 7
+174 such package size shall be accepted by the entity and shall
+175 not be the basis for recoupment;
+176 (20) If the only commercially available package size
+177 exceeds an entity's maximum days' supply and the entity
+178 accepts the refill of such prescription, the entity shall
+179 not recoup such claim as an early refill;
+180 (21) The failure of a pharmacy to collect a copayment
+181 shall not be the basis for recoupment if the pharmacy
+182 provides documentation of billing of the claim and a
+183 reasonable attempt to collect the copayment; and
+184 (22) In a wholesale invoice audit conducted by an
+185 entity:
+186 (a) An entity shall not audit the claims of another
+187 entity;
+188 (b) The following shall not form the basis for
+189 recoupment:
+190 a. The national drug code for the dispensed drug is in
+191 a quantity that is a sub-unit or multiple of the purchased
+192 drug as reflected on a supporting wholesale invoice;
+193 b. The correct quantity dispensed is reflected on the
+194 audited pharmacy claim; or
+195 c. The drug dispensed by the pharmacy on an audited
+196 pharmacy claim is identical to the strength and dosage form
+197 of the drug purchased;
+198 (c) The entity shall accept as evidence:
+199 a. Supplier invoices issued prior to the date of
+200 dispensing the drug underlying the audited claim;
+201 b. Invoices from any supplier authorized by law to
+202 transfer ownership of the drug acquired by the audited
+203 pharmacy;
+204 c. Copies of supplier invoices in the possession of
+205 the audited pharmacy; and
+
+SB 199 8
+206 d. Reports required by any state board or agency; and
+207 (d) Within five business days of a request by the
+208 audited pharmacy, the entity shall provide supporting
+209 documentation provided to the entity by the audited
+210 pharmacy's suppliers.
+211 [2.] 3. Recoupments of any disputed moneys shall only
+212 occur after final internal disposition of the audit,
+213 including the appeals process set forth in subsection 3 of
+214 this section. Should the identified discrepancy for an
+215 individual audit exceed twenty-five thousand dollars, future
+216 payments to the pharmacy in excess of twenty-five thousand
+217 dollars may be withheld pending finalization of the audit.
+218 [3.] 4. Each entity conducting an audit shall
+219 establish an appeals process, lasting no longer than six
+220 months, under which a licensed pharmacy may appeal an
+221 unfavorable preliminary audit report to the entity. If,
+222 following such appeal, the entity finds that an unfavorable
+223 audit report or any portion thereof is unsubstantiated, the
+224 entity shall dismiss the audit report or such portion
+225 without the necessity of any further proceedings.
+226 [4.] 5. Each entity conducting an audit shall provide
+227 a copy of the final audit report, after completion of any
+228 appeal process, to the plan sponsor. Such report shall
+229 include the total amount of recoupment returned to the plan
+230 sponsor, if any.
+231 [5.] 6. This section shall not apply to any
+232 investigative audit that involves probable fraud, willful
+233 misrepresentation, or abuse.
+234 [6.] 7. This section shall not apply to any audit
+235 conducted as part of any inspection or investigation
+236 conducted by any governmental entity or law enforcement
+237 agency.
+
+SB 199 9
+1 376.387. 1. For purposes of [this section] sections
+2 376.387 to 376.399, the following terms shall mean:
+3 (1) "Contracted pharmacy", a pharmacy located in
+4 Missouri participating in the network of a pharmacy benefits
+5 manager through a direct or indirect contract;
+6 (2) "Covered person", the same meaning as such term is
+7 defined in section 376.1257;
+8 [(2)] (3) "Health benefit plan", the same meaning as
+9 such term is defined in section 376.1350;
+10 [(3)] (4) "Health carrier" [or "carrier", the same
+11 meaning as such term is defined in section 376.1350], an
+12 entity subject to the insurance laws and regulations of this
+13 state that contracts or offers to contract to provide,
+14 deliver, arrange for, pay for, or reimburse any of the costs
+15 of health care services, including a sickness and accident
+16 insurance company, a health maintenance organization, a
+17 nonprofit hospital and health service corporation, or any
+18 other entity providing a plan of health insurance, health
+19 benefits, or health services, except that such plan shall
+20 not include any coverage pursuant to a liability insurance
+21 policy, workers' compensation insurance policy, or medical
+22 payments insurance issued as a supplement to a liability
+23 policy;
+24 [(4)] (5) "Pharmacy", the same meaning as such term is
+25 defined in chapter 338;
+26 [(5)] (6) "Pharmacy benefits manager", [the same
+27 meaning as such term is defined in section 376.388] an
+28 entity that contracts with pharmacies on behalf of health
+29 carriers or health benefit plans to provide prescription
+30 drug and pharmacist services;
+31 (7) "Pharmacy benefits manager affiliate", a pharmacy
+32 or pharmacist that directly or indirectly, through one or
+
+SB 199 10
+33 more intermediaries, owns or controls, is owned or
+34 controlled by, or is under common ownership or control with
+35 a pharmacy benefits manager;
+36 (8) "Plan sponsor", the sponsor of the health benefit
+37 plans.
+38 2. No pharmacy benefits manager, or prescription
+39 claims processor of any kind, shall include a provision in a
+40 contract entered into or modified on or after August 28,
+41 2018, with a pharmacy or pharmacist that requires a covered
+42 person to make a payment for a prescription drug at the
+43 point of sale in an amount that exceeds the lesser of:
+44 (1) The copayment amount as required under the health
+45 benefit plan; or
+46 (2) The amount an individual would pay for a
+47 prescription if that individual paid with cash; or
+48 (3) The contracted rate the pharmacy would be
+49 reimbursed for the drug.
+50 3. A pharmacy or pharmacist shall have the right to
+51 provide to a covered person information regarding the amount
+52 of the covered person's cost share for a prescription drug,
+53 the covered person's cost of an alternative drug, and the
+54 covered person's cost of the drug without adjudicating the
+55 claim through the pharmacy benefits manager. Neither a
+56 pharmacy nor a pharmacist shall be proscribed by a pharmacy
+57 benefits manager from discussing any such information or
+58 from selling a more affordable alternative to the covered
+59 person.
+60 4. No pharmacy benefits manager shall, directly or
+61 indirectly, charge or hold a pharmacist or pharmacy
+62 responsible for any fee amount related to a claim that is
+63 not known at the time of the claim's adjudication, unless
+
+SB 199 11
+64 the amount is a result of improperly paid claims or charges
+65 for administering a health benefit plan.
+66 5. This section shall not apply with respect to claims
+67 under Medicare Part D, or any other plan administered or
+68 regulated solely under federal law, and to the extent this
+69 section may be preempted under the Employee Retirement
+70 Income Security Act of 1974 for self-funded employer-
+71 sponsored health benefit plans.
+72 6. A pharmacy benefits manager shall notify in writing
+73 any health carrier with which it contracts if the pharmacy
+74 benefits manager has a conflict of interest, any commonality
+75 of ownership, or any other relationship, financial or
+76 otherwise, between the pharmacy benefits manager and any
+77 other health carrier with which the pharmacy benefits
+78 manager contracts.
+79 7. [The department of commerce and insurance shall
+80 enforce this section] The pharmacy benefits manager or plan
+81 sponsor shall provide the plan sponsor documentation of any
+82 benefit design that encourages or requires enrollees to fill
+83 prescriptions at affiliated pharmacies.
+84 8. A pharmacy benefits manager shall exercise good
+85 faith and fair dealing in the administration of pharmacy
+86 benefits and shall ensure that any conflicts of interest
+87 that may clinically or financially impact covered persons or
+88 the health benefit plan sponsor in a negative manner are
+89 disclosed.
+90 9. All disclosures required under this section shall
+91 be provided to the plan sponsor or its authorized agent in a
+92 universal manner.
+93 10. If a pharmacy benefits manager or health carrier
+94 has an affiliated pharmacy or a pharmacy under common
+
+SB 199 12
+95 ownership, the pharmacy benefits manager shall disclose to
+96 the plan sponsor:
+97 (1) The amount charged per dosage unit to the
+98 affiliated pharmacy; and
+99 (2) The median amount charged per dosage unit at
+100 nonaffiliated, in-network pharmacies.
+101 11. The department of commerce and insurance shall
+102 enforce this section and may audit a pharmacy benefits
+103 manager to ensure compliance with this section.
+1 376.399. 1. Health carriers shall comply with H.R.
+2 7148, the Consolidated Appropriations Act, by September 1,
+3 2028.
+4 2. The department of commerce and insurance shall
+5 enforce this section.
+6 3. Nothing in this section or sections 338.600 and
+7 376.387, shall apply with respect to claims under Medicare
+8 Part D, or any other plan administered or regulated solely
+9 under federal law, and to the extent these sections may be
+10 preempted under the Employee Retirement Income Security Act
+11 of 1974 for self-funded employer-sponsored health benefit
+12 plans.
+13 4. The director may promulgate rules to effectuate the
+14 provisions of this section. Any rule or portion of a rule,
+15 as that term is defined in section 536.010, that is created
+16 under the authority delegated in this section shall become
+17 effective only if it complies with and is subject to all of
+18 the provisions of chapter 536 and, if applicable, section
+19 536.028. This section and chapter 536 are nonseverable, and
+20 if any of the powers vested with the general assembly
+21 pursuant to chapter 536 to review, to delay the effective
+22 date, or to disapprove and annul a rule are subsequently
+23 held unconstitutional, then the grant of rulemaking
+
+SB 199 13
+24 authority and any rule proposed or adopted after August 28,
+25 2027, shall be invalid and void.
+✓

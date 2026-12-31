@@ -1,0 +1,26 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 591
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE DOLAN.
+1440H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 544, RSMo, by adding thereto one new section relating to pretrial release.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 544, RSMo, is amended by adding thereto one new section, to be
+2 known as section 544.001, to read as follows:
+544.001. Under the authority granted under Article V, Section 5 of the
+2 Constitution of Missouri, to annul or amend rules of the Missouri supreme court by a
+3 law limited to that purpose, Missouri supreme court rule 33.01 relating to the right to
+4 release and conditions of pretrial release is hereby expressly annulled and abrogated.
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

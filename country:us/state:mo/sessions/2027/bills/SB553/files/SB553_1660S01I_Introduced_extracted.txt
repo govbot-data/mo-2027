@@ -1,0 +1,238 @@
+Title: 
+Official Title: 
+Source: versions - 1660S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 553
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+1660S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 572.010, RSMo, and to enact in lieu thereof two new sections relating to private
+social poker clubs, with a severability clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 572.010, RSMo, is repealed and two new
+2 sections enacted in lieu thereof, to be known as sections
+3 572.010 and 572.130, to read as follows:
+1 572.010. As used in this chapter the following terms
+2 mean:
+3 (1) "Advance gambling activity", a person advances
+4 gambling activity if, acting other than as a player, he or
+5 she engages in conduct that materially aids any form of
+6 gambling activity. Conduct of this nature includes but is
+7 not limited to conduct directed toward the creation or
+8 establishment of the particular game, lottery, contest,
+9 scheme, device or activity involved, toward the acquisition
+10 or maintenance of premises, paraphernalia, equipment or
+11 apparatus therefor, toward the solicitation or inducement of
+12 persons to participate therein, toward the actual conduct of
+13 the playing phases thereof, toward the arrangement or
+14 communication of any of its financial or recording phases,
+15 or toward any other phase of its operation. A person
+16 advances gambling activity if, having substantial
+17 proprietary control or other authoritative control over
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 553 2
+18 premises being used with his or her knowledge for purposes
+19 of gambling activity, he or she permits that activity to
+20 occur or continue or makes no effort to prevent its
+21 occurrence or continuation. The supplying, servicing and
+22 operation of a licensed excursion gambling boat under
+23 sections 313.800 to 313.840 does not constitute advancing
+24 gambling activity. A private social poker club that
+25 complies with section 572.130 does not advance gambling
+26 activity solely by hosting poker games in accordance with
+27 that section;
+28 (2) "Bookmaking", advancing gambling activity by
+29 unlawfully accepting bets from members of the public as a
+30 business, rather than in a casual or personal fashion, upon
+31 the outcomes of future contingent events;
+32 (3) "Contest of chance", any contest, game, gaming
+33 scheme or gaming device in which the outcome depends in a
+34 material degree upon an element of chance, notwithstanding
+35 that the skill of the contestants may also be a factor
+36 therein;
+37 (4) "Gambling", a person engages in gambling when he
+38 or she stakes or risks something of value upon the outcome
+39 of a contest of chance or a future contingent event not
+40 under his or her control or influence, upon an agreement or
+41 understanding that he or she will receive something of value
+42 in the event of a certain outcome. Gambling does not
+43 include bona fide business transactions valid under the law
+44 of contracts, including but not limited to contracts for the
+45 purchase or sale at a future date of securities or
+46 commodities, and agreements to compensate for loss caused by
+47 the happening of chance, including but not limited to
+48 contracts of indemnity or guaranty and life, health or
+49 accident insurance; nor does gambling include playing an
+
+SB 553 3
+50 amusement device that confers only an immediate right of
+51 replay not exchangeable for something of value. Gambling
+52 does not include any licensed activity, or persons
+53 participating in such games which are covered by sections
+54 313.800 to 313.840;
+55 (5) "Gambling device", any device, machine,
+56 paraphernalia or equipment that is used or usable in the
+57 playing phases of any gambling activity, whether that
+58 activity consists of gambling between persons or gambling by
+59 a person with a machine. However, lottery tickets, policy
+60 slips and other items used in the playing phases of lottery
+61 and policy schemes are not gambling devices within this
+62 definition;
+63 (6) "Gambling record", any article, instrument,
+64 record, receipt, ticket, certificate, token, slip or
+65 notation used or intended to be used in connection with
+66 unlawful gambling activity;
+67 (7) "Gratuity", a voluntary payment made directly by a
+68 player to an employee of a private social poker club for
+69 services rendered in connection with a poker game, that is
+70 not calculated as a percentage of, or otherwise correlated
+71 to, the amount wagered, the size of any pot, or the outcome
+72 of the game;
+73 (8) "Lottery" or "policy", an unlawful gambling scheme
+74 in which for a consideration the participants are given an
+75 opportunity to win something of value, the award of which is
+76 determined by chance;
+77 [(8)] (9) "Player", a person who engages in any form
+78 of gambling solely as a contestant or bettor, without
+79 receiving or becoming entitled to receive any profit
+80 therefrom other than personal gambling winnings, and without
+81 otherwise rendering any material assistance to the
+
+SB 553 4
+82 establishment, conduct or operation of the particular
+83 gambling activity. A person who gambles at a social game of
+84 chance on equal terms with the other participants therein
+85 does not otherwise render material assistance to the
+86 establishment, conduct or operation thereof by performing,
+87 without fee or remuneration, acts directed toward the
+88 arrangement or facilitation of the game, such as inviting
+89 persons to play, permitting the use of premises therefor and
+90 supplying cards or other equipment used therein. A person
+91 who engages in "bookmaking" as defined in subdivision (2) of
+92 this section is not a player;
+93 [(9)] (10) "Private social poker club", a bona fide
+94 private club, social club, country club, veterans' or
+95 fraternal organization, or similar membership organization,
+96 or a stand-alone private establishment operated for the
+97 purpose of hosting poker games, that:
+98 (a) Limits participation in poker games held on its
+99 premises to members and their bona fide guests;
+100 (b) May offer ancillary amenities, including food and
+101 beverage service; and
+102 (c) Receives no economic benefit from poker games held
+103 on its premises other than a membership fee, a seat fee, or
+104 a gratuity;
+105 (11) "Professional player", a player who engages in
+106 gambling for a livelihood or who has derived at least twenty
+107 percent of his or her income in any one year within the past
+108 five years from acting solely as a player;
+109 [(10)] (12) "Profit from gambling activity", a person
+110 profits from gambling activity if, other than as a player,
+111 he or she accepts or receives money or other property
+112 pursuant to an agreement or understanding with any person
+
+SB 553 5
+113 whereby he participates or is to participate in the proceeds
+114 of gambling activity;
+115 [(11)] (13) "Rake", any fee, commission, percentage,
+116 or other economic benefit collected from, or calculated by
+117 reference to, the amount wagered, the size of a pot, or the
+118 outcome of a poker game;
+119 (14) "Seat fee", a fee charged for the use of a seat,
+120 table, or playing space at a poker game, assessed on a flat,
+121 hourly, or other time-elapsed basis and calculated without
+122 regard to the amount wagered, the size of any pot, or the
+123 outcome of the game;
+124 (15) "Slot machine", a gambling device that as a
+125 result of the insertion of a coin or other object operates,
+126 either completely automatically or with the aid of some
+127 physical act by the player, in such a manner that, depending
+128 upon elements of chance, it may eject something of value. A
+129 device so constructed or readily adaptable or convertible to
+130 such use is no less a slot machine because it is not in
+131 working order or because some mechanical act of manipulation
+132 or repair is required to accomplish its adaptation,
+133 conversion or workability. Nor is it any less a slot
+134 machine because apart from its use or adaptability as such
+135 it may also sell or deliver something of value on a basis
+136 other than chance;
+137 [(12)] (16) "Something of value", any money or
+138 property, any token, object or article exchangeable for
+139 money or property, or any form of credit or promise directly
+140 or indirectly contemplating transfer of money or property or
+141 of any interest therein or involving extension of a service,
+142 entertainment or a privilege of playing at a game or scheme
+143 without charge;
+
+SB 553 6
+144 [(13)] (17) "Unlawful", not specifically authorized by
+145 law.
+1 572.130. 1. Notwithstanding any other provision of
+2 this chapter to the contrary, a private social poker club,
+3 and its owners, operators, and employees, do not advance
+4 gambling activity, promote gambling under section 572.030 or
+5 572.040, or profit from gambling activity under this chapter
+6 solely by hosting poker games for the club's members and
+7 their bona fide guests in compliance with this section.
+8 2. A private social poker club, and any owner,
+9 operator, or employee thereof, shall not:
+10 (1) Charge, collect, or receive a rake;
+11 (2) Receive any economic benefit from a poker game
+12 held on its premises other than a membership fee, a seat
+13 fee, or a gratuity;
+14 (3) Participate, directly or indirectly, as a player
+15 in a poker game held on the club's premises while on the
+16 clock, or otherwise acquire a financial interest in the
+17 outcome of such a game; provided that an owner, operator, or
+18 employee may participate as a player while not on the clock;
+19 (4) Permit a person to play who is not a member, or a
+20 bona fide guest of a member; a club may offer membership of
+21 any duration, including a single-day or tournament
+22 membership purchased immediately before play;
+23 (5) Advertise or solicit the general public to attend
+24 or participate in poker games, provided that a club may
+25 advertise its membership generally and its amenities as a
+26 private club;
+27 (6) Require, solicit, or accept a gratuity calculated
+28 as a percentage of, or otherwise correlated to, the amount
+29 wagered, the size of any pot, or the outcome of a poker
+30 game; or
+
+SB 553 7
+31 (7) Price or condition the sale of any other good or
+32 service, including food or beverage, on participation in, or
+33 the outcome of, a poker game.
+34 3. A private social poker club, or an owner, operator,
+35 or employee thereof, who violates subsection 2 of this
+36 section is subject to prosecution under section 572.030 or
+37 572.040, as applicable, notwithstanding subsection 1 of this
+38 section.
+39 4. This section does not authorize any form of
+40 gambling not otherwise permitted by law, including slot
+41 machines, table games other than poker, or wagering on
+42 sporting or other events.
+1 Section B. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+✓

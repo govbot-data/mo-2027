@@ -1,0 +1,89 @@
+Title: 
+Official Title: 
+Source: versions - 0725S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 263
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+0725S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 208 and 376, RSMo, by adding thereto two new sections relating to insurance
+coverage for treatment of perinatal depression of certain persons.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 208 and 376, RSMo, are amended by
+2 adding thereto two new sections, to be known as sections
+3 208.1213 and 376.1213, to read as follows:
+1 208.1213. 1. Subject to approval of any necessary
+2 state plan amendments, waivers, or appropriations, the MO
+3 HealthNet program shall provide coverage for evidence-based
+4 behavioral health counseling interventions, such as
+5 cognitive behavioral therapy and interpersonal
+6 psychotherapy, designed to prevent or treat perinatal
+7 depression for certain individuals.
+8 2. Eligible individuals shall include pregnant persons
+9 assessed at an increased risk for perinatal depression,
+10 postpartum persons within the first twelve months following
+11 childbirth, and individuals who experience a pregnancy loss,
+12 including miscarriage, ectopic pregnancy, or stillbirth.
+13 3. Coverage for preventive counseling sessions that
+14 align with preventive care parity standards shall not be
+15 subject to annual deductibles, coinsurance, and copayments.
+
+SB 263 2
+16 4. Prior authorization and the use of fail-first
+17 protocols shall not be required for outpatient counseling
+18 during the perinatal or post-loss period.
+19 5. The MO HealthNet program shall reimburse enrollees
+20 for perinatal counseling delivered via telehealth at parity
+21 with in-person sessions.
+22 6. The MO HealthNet program shall provide for
+23 reimbursement of any services that are in the lawful scope
+24 of practice of licensed professional counselors, licensed
+25 clinical social workers, licensed marriage and family
+26 therapists, and clinical psychologists who possess
+27 recognized perinatal mental health training.
+1 376.1213. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Health benefit plan", the same meaning given to
+4 the term in section 376.1350; and
+5 (2) "Health carrier", the same meaning given to the
+6 term in section 376.1350.
+7 2. Each health carrier or health benefit plan that
+8 offers or issues health benefit plans that are delivered,
+9 issued for delivery, continued, or renewed in this state on
+10 or after January 1, 2028, shall provide coverage for
+11 evidence-based behavioral health counseling interventions,
+12 such as cognitive behavioral therapy and interpersonal
+13 psychotherapy, designed to prevent or treat perinatal
+14 depression for certain individuals.
+15 3. Eligible individuals shall include pregnant persons
+16 assessed at an increased risk for perinatal depression,
+17 postpartum persons within the first twelve months following
+18 childbirth, and individuals who experience a pregnancy loss,
+19 including miscarriage, ectopic pregnancy, or stillbirth.
+
+SB 263 3
+20 4. Coverage for preventive counseling sessions that
+21 align with preventive care parity standards shall not be
+22 subject to annual deductibles, coinsurance, and copayments.
+23 5. Prior authorization and the use of fail-first
+24 protocols shall not be required for outpatient counseling
+25 during the perinatal or post-loss period.
+26 6. Health carriers and health benefit plans shall
+27 reimburse enrollees for perinatal counseling delivered via
+28 telehealth at parity with in-person sessions.
+29 7. Health benefit plans subject to the provisions of
+30 subsection 2 of this section shall provide for reimbursement
+31 of any services that are in the lawful scope of practice of
+32 licensed professional counselors, licensed clinical social
+33 workers, licensed marriage and family therapists, and
+34 clinical psychologists who possess recognized perinatal
+35 mental health training.
+✓

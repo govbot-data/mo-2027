@@ -1,0 +1,205 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 689
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE CATON.
+1614H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 320, RSMo, by adding thereto one new section relating to fire dampers,
+with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 320, RSMo, is amended by adding thereto one new section, to be
+2 known as section 320.103, to read as follows:
+320.103. 1. This section shall be known and may be cited as the "Fire Life-Safety
+2 Damper Inspection Verification Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Accredited certification body", an organization accredited by ANAB to
+5 ISO/IEC 17024, whose accreditation includes the certification of persons performing
+6 fire life-safety damper inspection and testing;
+7 (2) "ANAB", the ANSI National Accreditation Board, the accreditation body of
+8 the American National Standards Institute that accredits organizations operating the
+9 certification of persons under ISO/IEC 17024;
+10 (3) "Ceiling radiation damper", a listed device installed in the ceiling membrane
+11 of a fire-resistance-rated floor-ceiling or roof-ceiling assembly that is designed to
+12 automatically limit radiative heat transfer through an air inlet or outlet opening;
+13 (4) "Combination fire-and-smoke damper", a device that meets the
+14 requirements of both a fire damper and a smoke damper;
+15 (5) "Enforcing agency", the most immediate functional authority among the
+16 state fire marshal, the Missouri department of public safety, and the applicable officer
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 689 2
+17 or agency of a city, county, fire protection district, or other political subdivision charged
+18 with enforcement of an adopted building or fire code where one exists;
+19 (6) "Fire damper", a device installed in a duct or air-transfer opening that is
+20 designed to close automatically upon detection of heat in order to restrict the passage of
+21 flame, including a dynamic fire damper rated for closure under airflow at elevated
+22 temperature;
+23 (7) "Fire life-safety damper", any fire damper, smoke damper, combination fire-
+24 and-smoke damper, or ceiling radiation damper;
+25 (8) "Fire life-safety damper testing", the physical and visual inspection,
+26 operational testing, and documentation of a fire life-safety damper required by this
+27 section and by the standards identified in subsection 5 of this section;
+28 (9) "HVAC", heating, ventilation, and air conditioning;
+29 (10) "Owner", the same as defined in section 320.200;
+30 (11) "Smoke damper", a device installed in a duct or air-transfer opening that is
+31 designed to resist the passage of smoke and that operates automatically upon actuation
+32 by a smoke detection system.
+33 3. (1) This section shall apply to every fire life-safety damper that is required by,
+34 or was installed pursuant to, a code or standard adopted by this state or by any city,
+35 county, fire protection district, or other political subdivision of this state.
+36 (2) This section establishes minimum standards. To the extent any law, charter
+37 provision, ordinance, or code sets more stringent requirements, such requirements are
+38 not affected by this section and shall continue to apply.
+39 (3) This section shall not apply to a fire life-safety damper in a one- or two-
+40 family dwelling or in a townhouse three stories or fewer above grade plane.
+41 4. The owner of a building containing a fire life-safety damper subject to this
+42 section shall cause each such damper to be tested and inspected:
+43 (1) Within twelve months after the acceptance testing performed upon
+44 completion of its installation; and
+45 (2) Not less than once every four years thereafter, except that, in a building
+46 containing a hospital, such periodic testing and inspection shall be performed not less
+47 than once every six years.
+48 5. (1) All testing and inspection required by this section shall be performed in
+49 accordance with the applicable requirements of National Fire Protection Association
+50 Standard 80, Standard for Fire Doors and Other Opening Protectives, and National Fire
+51 Protection Association Standard 105, Standard for Smoke Door Assemblies and Other
+52 Opening Protectives, as adopted by this state or by the applicable political subdivision.
+
+HB 689 3
+53 (2) Notwithstanding any provision of a standard identified in subdivision (1) of
+54 this subsection that permits remote inspection, no remote, electronic, or camera-based
+55 method shall be substituted for physical operational testing and visual inspection of the
+56 damper, its actuator, and its installation.
+57 (3) Where a standard identified in subdivision (1) of this subsection, or any other
+58 code or standard adopted by this state or by a political subdivision, requires more
+59 frequent testing or inspection, a longer period of record retention, or documentation
+60 additional to that required by this section, the more stringent requirement shall apply.
+61 (4) An alternative inspection, testing, or maintenance interval established under
+62 a performance-based provision of a standard identified in subdivision (1) of this
+63 subsection shall not satisfy the requirements of subsection 4 of this section unless the
+64 enforcing agency has approved the alternative interval in writing.
+65 6. The following qualifications are required to perform fire life-safety damper
+66 testing under this section:
+67 (1) A contractor providing fire life-safety damper testing shall hold a current fire
+68 and smoke damper contractor certification issued by an accredited certification body;
+69 (2) An individual performing fire life-safety damper testing shall:
+70 (a) Hold a current fire and smoke damper technician certification issued by an
+71 accredited certification body; and
+72 (b) Be employed by a contractor certified under subdivision (1) of this
+73 subsection;
+74 (3) An individual who does not hold the certification described in paragraph (a)
+75 of subdivision (2) of this subsection may assist in the performance of fire life-safety
+76 damper testing only while under the direct on-site supervision of an individual who
+77 holds that certification. Such an individual shall not execute a compliance certification
+78 or a deficiency report under this section.
+79 7. If, upon the testing and inspection required by this section, a fire life-safety
+80 damper passes the applicable tests and inspections, the individual performing the testing
+81 or inspection shall execute a compliance certification that shall verify such compliance
+82 and shall contain:
+83 (1) The name of each individual conducting the testing or inspection;
+84 (2) The employer of each such individual;
+85 (3) The name of the building owner and the address of the building;
+86 (4) The location of each fire life-safety damper tested or inspected; and
+87 (5) The date of the testing or inspection.
+88 8. If the testing and inspection required by this section reveal a deficiency in a
+89 fire life-safety damper, each individual who conducted the testing or inspection shall
+
+HB 689 4
+90 prepare and deliver to the building owner, within ten business days, a deficiency report
+91 that shall verify the deficiency and shall contain:
+92 (1) The name of each individual conducting the testing or inspection;
+93 (2) The employer of each such individual;
+94 (3) The name of the building owner and the address of the building;
+95 (4) The location and identification of each deficient fire life-safety damper and
+96 the nature of and reason for the deficiency; and
+97 (5) The date of the testing or inspection.
+98 9. Upon receipt of a deficiency report under subsection 8 of this section, the
+99 building owner shall promptly take the steps necessary to have the deficient equipment
+100 repaired or replaced and retested and shall implement such interim measures as the
+101 enforcing agency may require pending correction. An owner who has not achieved
+102 compliance within ninety days after receipt of the deficiency report shall be in violation
+103 of this section, except that the enforcing agency may grant an extension of that period
+104 upon a showing that the owner has contracted for the necessary work and that the delay
+105 is attributable to the availability of parts or labor or to the need to perform the work
+106 during a scheduled facility shutdown.
+107 10. (1) The owner shall maintain at the building, in paper or electronic form
+108 accessible at the building, a record of all fire life-safety damper testing, inspection,
+109 maintenance, and repair. The record shall consist of each compliance certification and
+110 deficiency report executed under this section and, for each deficiency identified, the date
+111 on which and the manner in which the deficiency was corrected.
+112 (2) The record required by subdivision (1) of this subsection shall be retained for
+113 not less than three testing and inspection cycles and in no event for less than three years.
+114 (3) The record required by subdivision (1) of this subsection shall be produced to
+115 an enforcing agency, and a copy furnished to that agency, within ten business days after
+116 a written request. The record may also be inspected and reviewed by an enforcing
+117 agency in the course of any inspection of the building conducted by that agency.
+118 (4) A political subdivision that determines a building to be noncompliant with
+119 this section shall report that determination to the state fire marshal and to the
+120 department of public safety.
+121 11. (1) The state fire marshal and the Missouri department of public safety shall
+122 have the authority to enforce this section, including investigation, subpoena, and
+123 rulemaking, in addition to any authority conferred by law and shall not be construed to
+124 limit the authority or obligations of a political subdivision.
+125 (2) In the exercise of the authority granted by subdivision (1) of this subsection,
+126 the enforcing agency may:
+
+HB 689 5
+127 (a) Request, receive, and review the records, compliance certifications, and
+128 deficiency reports required by subsection 10 of this section;
+129 (b) Investigate alleged noncompliance with this section; and
+130 (c) Assess the civil penalties provided by this section.
+131 (3) Upon receipt of a written complaint, a report submitted under subdivision (4)
+132 of subsection 10 of this section, or other information indicating that a building is not in
+133 compliance with this section, the enforcing agency shall determine whether a violation of
+134 this section has occurred and, upon finding a violation, shall proceed under this
+135 subsection.
+136 (4) Any failure to comply with a requirement of this section shall constitute a
+137 violation of this section. A civil penalty of not more than one thousand dollars may be
+138 assessed against the person responsible for the violation for each violation and for each
+139 day the violation continues. In the case of a violation consisting of a deficiency identified
+140 in a deficiency report under subsection 8 of this section, no penalty shall accrue until the
+141 period for correction under subsection 9 of this section has expired. In the case of any
+142 other violation, no penalty shall accrue until ten days after written notice of the violation
+143 has been given to the person responsible. A civil penalty assessed under this subdivision
+144 may be collected in a civil action brought by the attorney general, or as otherwise
+145 provided by law.
+146 (5) The enforcing agency may deny, ignore, suspend, or revoke any license,
+147 certificate, approval, or other authorization issued under, by, or through, its authority
+148 when the holder of such license, certificate, approval, or other authorization fails to
+149 comply with this section.
+150 (6) The enforcing agency may seek injunctive relief in a court of competent
+151 jurisdiction to restrain any continuing condition that presents an imminent danger to
+152 life or property.
+153 (7) Any administrative penalty order issued under this subsection shall state the
+154 violation, the amount of the penalty, and the right to request a hearing under the
+155 provisions of chapter 536.
+156 (8) Nothing in this section shall be construed to require the enforcing agency to
+157 conduct routine, periodic, or building-by-building inspections or to expend any funds
+158 not otherwise appropriated for that purpose. This subdivision shall not be construed to
+159 limit the duty imposed by subdivision (3) of this subsection.
+160 (9) Nothing in this section shall deny or diminish the enforcement powers or
+161 obligations of a political subdivision.
+162 12. This section shall not be construed to require any new appropriation,
+163 position, database, or registry.
+
+HB 689 6
+164 13. In the event that any section, provision, clause, phrase, or word of this act or
+165 the application thereof is declared invalid under the Constitution of the United States or
+166 the Constitution of Missouri, whether on procedural or substantive grounds, it is the
+167 intent of the general assembly that the remaining sections of this act remain in force and
+168 effect as far as they are capable of being carried into execution as intended by the
+169 general assembly. The general assembly hereby declares that it would have passed each
+170 section, provision, clause, phrase, or word thereof, irrespective of the fact that any one
+171 or more sections, provisions, clauses, phrases, or words of this act or the application of
+172 this act would be declared unenforceable, unconstitutional, or invalid.
+�

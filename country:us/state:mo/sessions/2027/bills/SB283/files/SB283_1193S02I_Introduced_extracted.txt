@@ -1,0 +1,236 @@
+Title: 
+Official Title: 
+Source: versions - 1193S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 283
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1193S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 589, RSMo, by adding thereto five new sections relating to misuse of automated
+license plate reader cameras, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 589, RSMo, is amended by adding thereto
+2 five new sections, to be known as sections 589.1000, 589.1001,
+3 589.1002, 589.1003, and 589.1004, to read as follows:
+1 589.1000. For the purposes of sections 589.1000 to
+2 589.1004 the following terms shall mean:
+3 (1) "Administration of criminal justice", as defined
+4 in section 43.500 and to further include actions taken:
+5 (a) To assist in the location of a missing or
+6 endangered person, including, but not limited to, Amber
+7 alerts issued under section 210.1012;
+8 (b) To enforce commercial motor vehicle rules and
+9 regulations; or
+10 (c) In relation to an investigation of wrongdoing by a
+11 peace officer or other employee of a law enforcement agency
+12 or a person under contract with such agency;
+13 (2) "Automated license plate reader system", a system
+14 of one or more mobile or fixed automated high-speed cameras
+15 used in combination with computer algorithms to convert
+16 images of license plates and vehicles into computer-readable
+
+SB 283 2
+17 data where the primary purpose of the system is furthering
+18 the administration of criminal justice;
+19 (3) "Criminal justice information system", the
+20 Missouri Uniform Law Enforcement System (MULES), National
+21 Crime Information Center (NCIC), the Interstate
+22 Identification Index System (III), any system created or
+23 maintained under chapter 43, or any other information system
+24 with a primary purpose to collect, store, and disseminate
+25 information for the administration of criminal justice. The
+26 definition of criminal justice information system shall
+27 include automated license plate reader systems under this
+28 section;
+29 (4) "Hotlist", a list of particular vehicles or
+30 license plates that are of interest in connection with a
+31 criminal investigation contained in an automated license
+32 plate reader system, regardless of whether queried from a
+33 criminal justice information system or directly entered into
+34 the system by a law enforcement officer;
+35 (5) "Image data", the global positioning device
+36 coordinates, date and time, photograph, license plate
+37 number, and any other data captured by or derived from any
+38 automated license plate reader system. Image data does not
+39 include metadata;
+40 (6) "Metadata", noncontent information that describes
+41 the history, structure, context, or routing of an electronic
+42 file or communication, to the exclusion of the actual
+43 information or communication itself. It shall include logs
+44 relating to access of information or communications;
+45 (7) "User data", all digital information relating to
+46 users of a system, including, but not limited to, username,
+47 password, access records, and any unique identifiers of
+48 devices or access points utilized by the user.
+
+SB 283 3
+1 589.1001. 1. Sections 589.1000 to 589.1004 shall
+2 govern use of automated license plate reader systems by law
+3 enforcement agencies of this state. No law enforcement
+4 agency of this state shall build, maintain, or utilize an
+5 automated license plate reader system, except as permitted
+6 under this section.
+7 2. Law enforcement agencies shall:
+8 (1) Delete image data collected by cameras owned or
+9 leased by the agency at the conclusion of one hundred eighty
+10 days;
+11 (2) Collect, store, access, and disseminate image data
+12 only for the administration of criminal justice;
+13 (3) Obtain a search warrant for any query of image
+14 data older than one hundred eighty days stored in a system
+15 not governed by this section, unless an exception to the
+16 search warrant requirement applies;
+17 (4) Restrict automated license plate reader system
+18 access to individuals with a bona fide need for the
+19 administration of criminal justice;
+20 (5) Ensure all individuals utilizing the system have a
+21 unique user identifier; and
+22 (6) Ensure all users have completed training on
+23 appropriate uses approved by the Missouri peace officer
+24 standards and training commission prior to granting access
+25 to any such system. This requirement shall take effect
+26 ninety days after a training is approved.
+27 3. Law enforcement agencies shall not:
+28 (1) Operate any system which integrates software
+29 intended to automatically identify faces into the automatic
+30 capture of images by an automated license plate reader
+31 system;
+
+SB 283 4
+32 (2) Use image data as the sole basis for an
+33 enforcement action;
+34 (3) Install cameras, except in locations where the
+35 agency has express authority; or
+36 (4) Disclose image data for any purpose, except the
+37 administration of criminal justice.
+38 4. Notwithstanding subsection 2 of this section, image
+39 data, which becomes part of an investigation for the
+40 administration of criminal justice, shall be kept in
+41 accordance with generally accepted practices for the
+42 preservation of evidence. Once image data becomes part of
+43 an investigation, it shall be open or closed in accordance
+44 with chapter 610 provisions relating to investigative files
+45 the image data is contained within. Nothing in this
+46 subsection shall change the requirement that image data be
+47 removed from the automated license plate reader system at
+48 the conclusion of one hundred eighty days.
+1 589.1002. 1. Agencies operating systems under
+2 sections 589.1000 to 589.1004 shall have a written policy
+3 governing automated license plate reader system
+4 transparency, which shall be an open record under chapter
+5 610 and detail how the agency will comply with sections
+6 589.1000 to 589.1004.
+7 2. Agencies shall designate an automated license plate
+8 reader coordinator within the agency.
+9 3. Agencies shall ensure the following is recorded for
+10 every search conducted in the system:
+11 (1) The user attempting to access image data;
+12 (2) The purpose for the access, in enough detail to
+13 ensure the use is the administration of criminal justice;
+14 (3) The time, date, and method of access; and
+15 (4) The query made.
+
+SB 283 5
+16 Information recorded for searches conducted under this
+17 subsection shall be kept for at least three years from the
+18 date of the query.
+19 4. Agencies shall implement a program for identifying
+20 problematic search behaviors which shall include a
+21 requirement that all such behaviors are documented and
+22 investigated by the agency. Investigations under this
+23 subsection shall be kept for at least three years from the
+24 date of the investigation.
+25 5. Law enforcement agencies shall ensure that all
+26 hotlist entries are verified for accuracy and investigative
+27 need at regular intervals by a supervisor;
+28 6. On or before February first each year, agencies
+29 shall prepare a written audit of system use for the prior
+30 calendar year which shall at a minimum document the
+31 following actions have occurred:
+32 (1) Select ten random searches conducted by every user
+33 and ensure compliance with sections 589.1000 to 589.1004;
+34 (2) Review agency policies for compliance with
+35 sections 589.1000 to 589.1004 and the corresponding
+36 regulations, document any deficiencies, and detail a
+37 remediation plan; and
+38 (3) Provide a summary of any agency submission
+39 required under subsection 5 of section 589.1003 and any
+40 remedial action taken by the agency.
+41 7. Audit reports created under this section shall be
+42 kept for a minimum of three years and shall be made
+43 available for inspection by the department of public safety
+44 upon request.
+45 8. The director of the department of public safety may
+46 suspend access to department grants to a law enforcement
+47 agency during any period where the director finds that an
+
+SB 283 6
+48 agency is not in compliance with the requirements of
+49 sections 589.1000 to 589.1004.
+50 9. The department of public safety shall have the
+51 authority to promulgate rules and regulations establishing
+52 additional transparency and agency audit requirements in
+53 accordance with this section. Any rule or portion of a
+54 rule, as that term is defined in section 536.010, that is
+55 created under the authority delegated in this section shall
+56 become effective only if it complies with and is subject to
+57 all of the provisions of chapter 536 and, if applicable,
+58 section 536.028. This section and chapter 536 are
+59 nonseverable and if any of the powers vested with the
+60 general assembly pursuant to chapter 536 to review, to delay
+61 the effective date, or to disapprove and annul a rule are
+62 subsequently held unconstitutional, then the grant of
+63 rulemaking authority and any rule proposed or adopted after
+64 August 28, 2027, shall be invalid and void.
+1 589.1003. 1. A person commits the offense of misuse
+2 of automated license plate reader systems if he or she is a
+3 peace officer, an employee of a law enforcement agency, or
+4 under contract with a law enforcement agency and knowingly:
+5 (1) Accesses image data with the intention to access
+6 image data and the access is for a purpose other than in
+7 relation to the person's duties;
+8 (2) Enters data into a hotlist with the intention to
+9 access image data and the access is for a purpose other than
+10 in relation to the person's duties; or
+11 (3) Sells, markets, or otherwise monetizes image data,
+12 metadata, or user data obtained by way of a relationship
+13 with a law enforcement agency, except when such activity is
+14 solely for the administration of criminal justice.
+
+SB 283 7
+15 2. The offense of misuse of automated license plate
+16 reader data is a class A misdemeanor unless such access was
+17 made for the purpose of stalking under section 565.225 or
+18 256.227, cyberstalking under section 565.405,
+19 cyberharassment under section 565.400, harassment under
+20 section 565.090, or any other felony offense, in which case
+21 it is a class D felony.
+22 3. Any time a law enforcement agency has probable
+23 cause to show misuse by an employee under this section, the
+24 agency shall give notice to the prosecuting attorney having
+25 jurisdiction and, if the employee is a licensed peace
+26 officer, the department of public safety peace officer
+27 standards and training (POST) program. Upon receipt of a
+28 notification under this subsection, the POST program shall
+29 investigate for disciplinary action up to and including
+30 revocation of the officer's peace officer license.
+1 589.1004. 1. All metadata relating to data contained
+2 in criminal justice information systems shall be a closed
+3 record under chapter 610 and shall not be disclosed, except
+4 as provided in this section.
+5 2. All user data relating to users of criminal justice
+6 information systems shall be a closed record under chapter
+7 610 and shall not be disclosed, except as provided in
+8 sections 589.1000 to 589.1004.
+9 3. Metadata and user data closed under this section
+10 shall be available to criminal justice agencies for the
+11 administration of criminal justice.
+✓

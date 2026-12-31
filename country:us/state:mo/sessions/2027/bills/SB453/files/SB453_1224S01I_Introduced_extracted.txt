@@ -1,0 +1,148 @@
+Title: 
+Official Title: 
+Source: versions - 1224S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 453
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+1224S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 630.1150, RSMo, and to enact in lieu thereof one new section relating to the
+boarding of patients at hospitals.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 630.1150, RSMo, is repealed and one
+2 new section enacted in lieu thereof, to be known as section
+3 630.1150, to read as follows:
+1 630.1150. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Boarding", any stay in a hospital setting where
+4 the patient does not meet the criteria for care in the
+5 current setting but cannot be discharged due to reasons
+6 outside of the hospital's control;
+7 (2) "Hospital", the same meaning given to the term in
+8 section 197.020.
+9 2. There is hereby created the "Task Force on Hospital
+10 Boarding" to consist of the following members:
+11 (1) Two members of the senate, one appointed by the
+12 president pro tempore of the senate and one appointed by the
+13 minority floor leader of the senate;
+14 (2) Two members of the house of representatives, one
+15 appointed by the speaker of the house of representatives and
+16 one appointed by the minority floor leader of the house of
+17 representatives;
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 453 2
+18 (3) A representative of a hospital, appointed by the
+19 governor;
+20 (4) A representative of a law enforcement agency,
+21 appointed by the governor;
+22 (5) A representative knowledgeable of emergency
+23 services, including, but not limited to, medical and
+24 ambulance services, appointed by the director of the
+25 department of health and senior services;
+26 (6) A representative who offers psychiatric services
+27 to individuals, appointed by the president of the board of
+28 registration for the healing arts;
+29 (7) A representative who offers psychological services
+30 to individuals, appointed by the chairperson of the state
+31 committee of psychologists;
+32 (8) A representative of the courts, appointed by the
+33 chief justice of the Missouri supreme court;
+34 (9) The director of the department of social services,
+35 or the director's designee, who shall serve as an ex officio
+36 nonvoting member; and
+37 (10) The director of the department of mental health,
+38 or the director's designee, who shall serve as an ex officio
+39 nonvoting member.
+40 3. Members of the task force shall be appointed on or
+41 before September 30, 2027. Vacancies shall be filled in the
+42 same manner as the original appointment. The task force
+43 shall elect a chair and vice chair from among its members.
+44 4. Members of the task force shall serve without
+45 compensation but may, subject to appropriations, be
+46 reimbursed for actual and necessary expenses incurred in the
+47 performance of their official duties as members of the task
+48 force.
+
+SB 453 3
+49 5. The [department of mental health and the department
+50 of social services shall oversee and implement a
+51 collaborative project to] task force shall:
+52 (1) Assess the incidence and implications of continued
+53 hospitalization of foster children and clients of the
+54 department of mental health that occurs without medical
+55 justification because appropriate postdischarge placement
+56 options are unavailable;
+57 (2) Assess the incidence and implications of continued
+58 hospitalization of foster children with mental illnesses,
+59 mental disorders, intellectual disabilities, and
+60 developmental disabilities that occurs without medical
+61 justification because they are awaiting screening for
+62 appropriateness of residential services; [and]
+63 (3) Assess the incidence and implications of boarding
+64 a patient who is a danger to other patients or hospital
+65 staff;
+66 (4) Assess the incidence and implications of boarding
+67 patients that prevents the hospital from admitting
+68 additional patients, including the resulting harm to those
+69 patients; and
+70 (5) Develop legislative recommendations to ensure that
+71 patients described in this subsection receive treatment in
+72 the most cost-effective and efficacious settings, consistent
+73 with federal and state standards for treatment in the least
+74 restrictive environment in order to prevent the boarding
+75 conditions described in subdivisions (3) and (4) of this
+76 subsection and to significantly reduce the estimated cost to
+77 hospitals of more than one hundred fifty million dollars
+78 annually for boarding patients.
+79 [2.] 6. The [departments] task force shall solicit and
+80 consider data and recommendations from [foster children,
+
+SB 453 4
+81 clients of the department of mental health, and other]
+82 stakeholders [who may provide or coordinate treatment, or
+83 have responsibility, for such children or patients],
+84 including:
+85 (1) Hospital social workers and discharge planners;
+86 (2) Health insurers;
+87 (3) Psychiatrists and psychologists;
+88 (4) Hospitals, as defined in section 197.020;
+89 (5) Skilled nursing facilities and intermediate care
+90 facilities licensed under chapter 198;
+91 (6) Vendors, as defined in section 630.005;
+92 (7) Vulnerable persons or persons under the care and
+93 custody of the children's division of the department of
+94 social services;
+95 (8) Consumers;
+96 (9) Public elementary and secondary schools;
+97 (10) Family support teams and case workers; [and]
+98 (11) The courts; and
+99 (12) Public administrators.
+100 7. The departments of mental health and social
+101 services and the office of state courts administrator shall
+102 provide the task force with such information and assistance
+103 as the task force may request, consistent with applicable
+104 state and federal confidentiality laws. The task force may
+105 also request and consider information from hospitals,
+106 associations, and other persons.
+107 [3.] 8. The [departments] task force shall [issue
+108 interim reports by December 31, 2023, and July 1, 2024, and
+109 a final report by December 1, 2024. Copies of each report
+110 shall be submitted concurrently to the general assembly]
+111 submit a report to the governor and the general assembly no
+
+SB 453 5
+112 later than December 31, 2028. The report shall include the
+113 task force's findings and legislative recommendations.
+114 [4.] 9. The [provisions of this section] task force
+115 shall expire on January 1, [2025] 2029.
+✓

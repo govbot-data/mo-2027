@@ -1,0 +1,95 @@
+Title: 
+Official Title: 
+Source: versions - 1464S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 88
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MITTEN.
+1464S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 338, RSMo, by adding thereto one new section relating to prescription
+dispensing by pharmacies.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 338, RSMo, is amended by adding thereto
+2 one new section, to be known as section 338.144, to read as
+3 follows:
+1 338.144. 1. Notwithstanding any other provision of
+2 law to the contrary, a pharmacy technician, as registered
+3 pursuant to section 338.013, or intern pharmacist, as
+4 licensed pursuant to section 338.035, may provide a new or
+5 refill prescription or medication order to a patient or the
+6 patient's authorized designee when a pharmacist is absent
+7 off-site from the pharmacy if:
+8 (1) The pharmacy has provided written policies and
+9 procedures authorizing prescription dispensing during the
+10 off-site absence of the pharmacist that comply with
+11 subsection 4 of this section;
+12 (2) The pharmacy has maintained security of the
+13 pharmacy and of medication inventory and such security will
+14 be maintained during the off-site absence of the pharmacist;
+15 (3) The prescription or medication order is completed,
+16 labeled, sealed, and verified by a pharmacist;
+
+SB 88 2
+17 (4) The pharmacist is immediately available through
+18 the use of electronic technology that allows communication
+19 between the pharmacist and the pharmacy technician or intern
+20 pharmacist in a manner that is sufficient to provide the
+21 personal assistance, direction, and approval required to
+22 verify and ensure delegated tasks are safely and properly
+23 performed;
+24 (5) The patient is offered patient counseling, except
+25 patient counseling to a patient shall be provided for remote
+26 dispensing site pharmacies as provided in section 338.215.
+27 If the patient:
+28 (a) Declines patient counseling, the refusal of
+29 patient counseling shall be manually or electronically
+30 documented in the pharmacy's prescription records; or
+31 (b) Requests patient counseling, the patient shall be
+32 asked to wait for the pharmacist to return to the pharmacy
+33 or asked to leave a telephone number for the pharmacist to
+34 contact the patient. A pharmacist shall promptly call the
+35 patient at the provided telephone number to offer patient
+36 counseling, but in no event later than twenty-four hours
+37 after dispensing. In the event of an emergency, a
+38 pharmacist shall call the patient to offer patient
+39 counseling as soon as reasonably practicable.
+40 2. No manual intervention with the prescription or
+41 medication order may occur after the pharmacist verification
+42 occurs under subdivision (3) of subsection 1 of this
+43 section. For purposes of this section, manual intervention
+44 does not include preparing a finished prescription for
+45 mailing, delivery, or storage.
+46 3. A pharmacist shall be considered to be absent off-
+47 site from the prescription department if the pharmacist is
+48 not within the confines of the permitted pharmacy or the
+
+SB 88 3
+49 confines of the dispensing area. An authorized off-site
+50 absence under this section shall not exceed more than five
+51 miles. A sign stating that no pharmacist is on duty shall
+52 be posted at the pharmacy during the pharmacist's off-site
+53 absence.
+54 4. In order for a pharmacy technician or intern
+55 pharmacist to provide a new or refill prescription or
+56 medication order under this section, the pharmacy shall have
+57 current and documented policies and procedures governing
+58 authorized activities, including, but not limited to:
+59 (1) Authorized dispensing;
+60 (2) Security requirements;
+61 (3) Restricting sale or dispensing of a prescription
+62 or medication order if deemed necessary or appropriate by a
+63 pharmacist;
+64 (4) Staff training;
+65 (5) Offering and documenting patient counseling and
+66 pharmacist telephone contact requirements; and
+67 (6) Contacting a pharmacist in the event of an
+68 emergency or when necessary or appropriate.
+✓
