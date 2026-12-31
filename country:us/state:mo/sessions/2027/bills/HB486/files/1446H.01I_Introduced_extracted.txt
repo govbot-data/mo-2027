@@ -1,0 +1,747 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 486
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HALEY.
+1446H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 30.756, 173.095, 173.100, 173.105, 173.110, 173.115, 173.125, 173.130,
+173.141, 173.150, 173.160, 173.170, 173.180, 173.186, 173.187, 173.236, 173.262,
+173.264, 173.265, 173.385, and 173.475, RSMo, and to enact in lieu thereof one new
+section relating to delegation of duties in student loan oversight.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 30.756, 173.095, 173.100, 173.105, 173.110, 173.115, 173.125,
+2 173.130, 173.141, 173.150, 173.160, 173.170, 173.180, 173.186, 173.187, 173.236, 173.262,
+3 173.264, 173.265, 173.385, and 173.475, RSMo, are repealed and one new section enacted in
+4 lieu thereof, to be known as section 30.756, to read as follows:
+30.756. 1. An eligible lending institution that desires to receive a linked deposit shall
+2 accept and review applications for linked deposit loans from eligible multitenant enterprises,
+3 eligible farming operations, eligible alternative energy consumers, eligible alternative energy
+4 operations, eligible locally owned businesses, eligible small businesses, eligible job
+5 enhancement businesses, eligible marketing enterprises, eligible agribusinesses, eligible
+6 beginning farmers, eligible livestock operations, eligible residential property developers,
+7 eligible residential property owners, eligible governmental entities, eligible student
+8 borrowers, eligible facility borrowers, and eligible water supply systems. An eligible
+9 residential property owner shall certify on his or her loan application that the reduced rate
+10 loan will be used exclusively to purchase, develop or rehabilitate a multifamily residential
+11 property. The lending institution shall apply all usual lending standards to determine the
+12 creditworthiness of each eligible multitenant enterprise, eligible farming operation, eligible
+13 alternative energy operation, eligible alternative energy consumer, eligible locally owned
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 486 2
+14 business, eligible small business, eligible job enhancement business, eligible marketing
+15 enterprise, eligible residential property developer, eligible residential property owner, eligible
+16 governmental entities, eligible agribusiness, eligible beginning farmer, eligible livestock
+17 operation, eligible student borrower, eligible facility borrower, or eligible water supply
+18 system. No linked deposit loan made to any eligible multitenant development enterprise,
+19 eligible farming operation, eligible alternative energy operation, eligible alternative energy
+20 consumer, eligible locally owned business, eligible livestock operation, eligible agribusiness,
+21 eligible beginning farmer, eligible job enhancement business, eligible marketing enterprise,
+22 eligible residential property developer, eligible residential property owner, eligible
+23 governmental entity, eligible student borrower, eligible water supply system, or eligible
+24 small business shall exceed a dollar limit determined by the state treasurer in the state
+25 treasurer's best judgment, except as otherwise limited. Any link deposit loan made to an
+26 eligible facility borrower shall be in accordance with the loan amount and loan term
+27 requirements in section 30.860.
+28 2. An eligible farming operation, small business or job enhancement business shall
+29 certify on its loan application that the reduced rate loan will be used exclusively for necessary
+30 production expenses or the expenses listed in subsection 2 of section 30.753 or the
+31 refinancing of an existing loan for production expenses or the expenses listed in subsection 2
+32 of section 30.753 of an eligible farming operation, small business or job enhancement
+33 business. Whoever knowingly makes a false statement concerning such application is guilty
+34 of a class A misdemeanor. An eligible water supply system shall certify on its loan
+35 application that the reduced rate loan shall be used exclusively to pay the costs of upgrading
+36 or repairing an existing water system, constructing a new water system, or making other
+37 capital improvements to a water system which are necessary to improve the service capacity
+38 of the system.
+39 3. In considering which eligible farming operations should receive reduced-rate loans,
+40 the eligible lending institution shall give priority to those farming operations which have
+41 suffered reduced yields due to drought or other natural disasters and for which the receipt of a
+42 reduced-rate loan will make a significant contribution to the continued operation of the
+43 recipient farming operation.
+44 4. In considering which eligible small businesses should receive reduced-rate loans,
+45 the eligible lending institution shall give priority to those small businesses that are owned by
+46 veterans.
+47 5. The eligible financial institution shall forward to the state treasurer a linked deposit
+48 loan package, in the form and manner as prescribed by the state treasurer. The package shall
+49 include such information as required by the state treasurer, including the amount of each loan
+50 requested. The institution shall certify that each applicant is an eligible multitenant
+
+HB 486 3
+51 development enterprise, eligible farming operation, eligible alternative energy operation,
+52 eligible alternative energy consumer, eligible locally owned business, eligible small business,
+53 eligible job enhancement business, eligible marketing enterprise, eligible residential property
+54 developer, eligible residential property owner, eligible governmental entity, eligible
+55 agribusiness, eligible beginning farmer, eligible livestock operation, eligible student
+56 borrower, eligible facility borrower, or eligible water supply system, and shall, for each
+57 eligible multitenant development enterprise, eligible farming operation, eligible alternative
+58 energy operation, eligible alternative energy consumer, eligible small business, eligible job
+59 enhancement business, eligible marketing enterprise, eligible residential property developer,
+60 eligible residential property owner, eligible governmental entity, eligible agribusiness,
+61 eligible beginning farmer, eligible livestock operation, eligible student borrower, eligible
+62 facility borrower, or eligible water supply system, certify the present borrowing rate
+63 applicable.
+64 6. The eligible lending institution shall be responsible for determining if a student
+65 borrower is an eligible student borrower. A student borrower shall be eligible for an initial or
+66 renewal reduced-rate loan only if, at the time of the application for the loan, the student is a
+67 citizen or permanent resident of the United States, a resident of the state of Missouri as
+68 defined by the coordinating board for higher education, is enrolled or has been accepted for
+69 enrollment in an eligible higher education institution, and establishes that the student has
+70 financial need. In considering which eligible student borrowers may receive reduced-rate
+71 loans, the eligible lending institution may give priority to those eligible student borrowers
+72 whose income, or whose family income, if the eligible student borrower is a dependent, is
+73 such that the eligible student borrower does not qualify for need-based student financial aid
+74 pursuant to 20 U.S.C. Section 1078, as amended (the Higher Education Amendments of
+75 1986). The eligible lending institution shall require the eligible student borrower to document
+76 that the student has applied for and has obtained all need-based student financial aid for which
+77 the student is eligible prior to application for a reduced-rate loan pursuant to this section. In
+78 no case shall the combination of all financial aid awarded to any student in any particular
+79 enrollment period exceed the total cost of attendance at the institution in which the student is
+80 enrolled. No eligible lending institution shall charge any additional fees, including but not
+81 limited to an origination, service or insurance fee on any loan agreement under the provisions
+82 of sections 30.750 to 30.765.
+83 7. The eligible lending institution making an initial loan to an eligible student
+84 borrower may make a renewal loan or loans to the student. The total of such reduced-rate
+85 loans from eligible lending institutions made pursuant to this section to any individual student
+86 shall not exceed the cumulative totals established by 20 U.S.C. Section 1078, as amended.
+87 An eligible student borrower shall certify on his or her loan application that the reduced-rate
+
+HB 486 4
+88 loan shall be used exclusively to pay the costs of tuition, incidental fees, books and academic
+89 supplies, room and board and other fees directly related to enrollment in an eligible higher
+90 education institution. The eligible lending institution shall make the loan payable to the
+91 eligible student borrower and the eligible higher education institution as co-payees. The
+92 method of repayment of the loan shall be the same as for repayment of loans [made pursuant
+93 to sections 173.095 to 173.186] of a similar nature as determined by the state treasurer.
+94 8. Beginning August 28, 2005, in considering which eligible multitenant enterprise,
+95 eligible farming operation, eligible alternative energy operation, eligible alternative energy
+96 consumer, eligible locally owned business, eligible small business, eligible job enhancement
+97 business, eligible marketing enterprise, eligible residential property developer, eligible
+98 residential property owner, eligible governmental entity, eligible agribusiness, eligible
+99 beginning farmer, eligible livestock operation, eligible student borrower, eligible facility
+100 borrower, or eligible water supply system should receive reduced-rate loans, the eligible
+101 lending institution shall give priority to an eligible multitenant enterprise, eligible farming
+102 operation, eligible alternative energy operation, eligible alternative energy consumer, eligible
+103 locally owned business, eligible small business, eligible job enhancement business, eligible
+104 marketing enterprise, eligible residential property developer, eligible residential property
+105 owner, eligible governmental entity, eligible agribusiness, eligible beginning farmer, eligible
+106 livestock operation, eligible student borrower, eligible facility borrower, or eligible water
+107 supply system that has not previously received a reduced-rate loan through the linked deposit
+108 program. However, nothing shall prohibit an eligible lending institution from making a
+109 reduced-rate loan to any entity that previously has received such a loan, if such entity
+110 otherwise qualifies for such a reduced-rate loan.
+[173.095. In recognition of the role of education in modern society and
+2 its influence upon whether or not a citizen will beneficially contribute to his
+3 state and community by his talents and developed abilities, and in recognition
+4 that educational opportunity should not be limited by the financial means of
+5 the student, and in further recognition of the public purposes designated by the
+6 United States through the Higher Education Act of 1965, P.L. 89-329, as
+7 amended, and the National Vocational Student Loan Insurance Act of 1965,
+8 P.L. 89-287, the general assembly of the state of Missouri declares that state
+9 assistance to postsecondary students will benefit the state economically and
+10 culturally and is a public purpose of great importance.]
+[173.100. As used in sections 173.095 to 173.187 the following terms
+2 mean:
+3 (1) "Board", the Missouri coordinating board for higher education;
+4 (2) "Borrower", any person who has become legally obligated to repay
+5 a loan made under the student loan program or that person's guardian, trustee,
+
+HB 486 5
+6 estate, or other person legally responsible for defending against or satisfying
+7 borrower's obligations under the student loan program;
+8 (3) "Department", the Missouri department of higher education and
+9 workforce development;
+10 (4) "Earnings", compensation paid or payable for personal services,
+11 whether denominated wages, salary, commission, bonus, or otherwise;
+12 (5) "Eligible borrower", any person attending or the parent of a
+13 dependent attending an eligible institution;
+14 (6) "Eligible institution", any institution of postsecondary education,
+15 including a university, college, vocational and technical school, and other
+16 postsecondary institution, which has been approved for purposes of
+17 participation in the Missouri student loan program by the department and
+18 the United States Secretary of Education;
+19 (7) "Eligible lender", any bank, savings and loan association, credit
+20 union, insurance company, pension fund, eligible educational institution
+21 lender, or the department, or the federal Student Loan Marketing Association
+22 or other secondary market operation;
+23 (8) "Employer", any person, partnership, association, corporation,
+24 institution, governmental body, unit or agency, school district or municipal
+25 corporation, or any other entity employing one or more persons for a salary,
+26 wage, commission or other compensation, or any self-employed borrower;
+27 (9) "Fund", the state guaranty student loan fund;
+28 (10) "LLR fund", the lender of last resort revolving fund established in
+29 section 173.187;
+30 (11) "Program", the Missouri guaranteed student loan program.]
+[173.105. 1. The board shall determine the basic policies for the loan
+2 program and shall promulgate rules and regulations necessary to establish the
+3 loan program and to carry out the purposes of sections 173.095 to 173.180.
+4 The basic policies of the board and all rules and regulations promulgated
+5 pursuant to sections 173.095 to 173.180 shall be designed to encourage
+6 maximum involvement and participation by lenders and financial institutions
+7 in the student loan program. Lenders and financial institutions shall be
+8 encouraged by institutions of higher education to maximize the number of
+9 loans available to students. It shall be the responsibility of the coordinating
+10 board for higher education to establish guidelines and criteria for institutions
+11 of higher education for usage in maximizing the availability of student loans.
+12 The department shall be the administrative agency for the implementation of
+13 the program, and may employ such personnel as is necessary, in excess of the
+14 number provided in subsection 2 of section 6 of the omnibus state
+15 reorganization act of 1974, to administer the provisions of sections 173.095
+16 to 173.230.
+17 2. All reports relating to the program which are now or may hereafter
+18 be required by the federal government shall also be submitted to the director of
+19 the office of administration and to the senate and house appropriations
+20 committees.]
+
+HB 486 6
+[173.110. 1. The department is authorized to issue certificates of
+2 guarantee covering student loans by eligible lenders which meet the
+3 requirements of sections 173.095 to 173.180 and the regulations of the
+4 board adopted hereunder to eligible borrowers, and to pay from the fund to an
+5 eligible lender the amount established by federal law in the event the student
+6 defaults. Upon payment of the loss the department shall be subrogated to all
+7 the rights of the eligible lender.
+8 2. The department shall charge for each guaranteed loan a special loan
+9 insurance premium established by federal law which shall be paid to the
+10 department by the borrower. Amounts so received shall be used by the
+11 department to pay the costs of administering the program and to guarantee
+12 student loans.
+13 3. The department is authorized to originate loans, including lender of
+14 last resort loans. All moneys to originate loans, including lender of last resort
+15 loans, shall be paid from a fund established for that purpose, including the
+16 lender of last resort revolving fund created under section 173.187.
+17 4. The total outstanding guaranteed loans shall at no time exceed an
+18 amount which, according to sound actuarial judgment as determined by the
+19 state auditor, can be guaranteed by the fund.]
+[173.115. 1. After the department has paid a loss on a defaulted loan
+2 and has entered a statement of claim in which it determines and sets forth the
+3 existence, nature and amount of the money due it by the defaulting borrower
+4 and a proposed payment schedule, the department may issue an order directing
+5 any employer of the borrower to withhold or pay over to the department
+6 money due or to become due to the department.
+7 2. Before issuing the order as provided in subsection 1 of this section,
+8 the department shall serve on the borrower the statement of claim and shall
+9 inform the borrower that the department intends to initiate proceedings to
+10 collect the debt through deductions from earnings. The department shall also
+11 provide a copy of this section or an explanation of the borrower's rights under
+12 this section.
+13 3. The department shall provide the borrower with an opportunity to
+14 inspect and copy records related to the defaulted loans.
+15 4. The department shall provide the borrower with the opportunity to
+16 enter into a written agreement with the department under terms agreeable to
+17 the department to establish a schedule for the repayment of the debt.
+18 5. The department shall provide the borrower with the opportunity to
+19 have a hearing before an impartial hearing officer appointed by the department
+20 but who is not under the control or supervision of the board or department.
+21 The procedures for the hearing shall be the same as those for contested cases
+22 under chapter 536. Upon the borrower's filing of a request for a hearing in
+23 compliance with the rules of the board, the department shall stay the
+24 commencement of collection proceedings for the debt described in the
+25 statement of claim until the department issues an order provided for in
+26 subsection 6, 7, or 8, of this section.
+27 6. At the earliest practicable date but not later than sixty days after the
+28 filing of the request for the hearing, the hearing officer shall file with the
+
+HB 486 7
+29 department his written decision which states specifically his findings in regard
+30 to those matters set forth in the department's statement of claim. The hearing
+31 officer shall also determine and include in his decision the terms of the
+32 repayment schedule which shall be the same as that set forth by the department
+33 in its statement of claim unless he finds no good cause to enter that schedule.
+34 Upon receipt of the hearing officer's decision, the department shall issue an
+35 order to pay debt which adopts the findings in the decision as to the existence,
+36 nature and amount of the debt and as to the repayment schedule.
+37 7. When a borrower properly requests a hearing under the board's rules
+38 and when the hearing officer does not issue a decision within sixty days of the
+39 department's having received the request for the hearing, the department shall
+40 issue an order withdrawing the statement of claim and serve it upon the
+41 borrower with a copy of this subsection. After such an order is entered, the
+42 department shall not use the provisions of this section in regard to the loans set
+43 forth in the statement of claim, but may use any other remedy provided by law
+44 to recover the moneys owed the department. The order issued by the
+45 department shall not have the effect of precluding any other administrative or
+46 judicial tribunal from deciding any claim brought by the department or other
+47 party against the borrower or from deciding any factual or legal issue relevant
+48 to such claim.
+49 8. When a borrower does not make a proper timely request for a
+50 hearing, the department may issue and serve on the borrower an order to pay
+51 debt which contains as its provisions the content of the statement of claim
+52 including the proposed repayment schedule.
+53 9. The borrower may seek judicial review of any order to pay debt
+54 under sections 536.100 to 536.140.
+55 10. Upon issuing an order to pay debt, but not less than thirty days
+56 after the statement of claim was served on the borrower, the department may
+57 issue an order to withhold earnings which directs any employer of the
+58 borrower to withhold and pay over to the department money due or to become
+59 due the borrower. The employer shall withhold from the earnings the amount
+60 specified in the order, except that the total amount withheld shall not exceed
+61 ten percent of the borrower's earnings after deduction from those earnings of
+62 any amount required by law to be withheld. When the borrower voluntarily
+63 makes a written request that money due or to become due him be withheld or
+64 applied to the debt or that more than the ten percent maximum be withheld
+65 from his earnings, the employer shall comply with that request as if so ordered
+66 by the department.
+67 11. Subject to the provisions of section 454.505, an order to withhold
+68 earnings shall have the same force and effect in regard to the employer as any
+69 other garnishment.
+70 12. No employer or other payor who complies with an order to
+71 withhold earnings shall be liable to the borrower, or to any other person
+72 claiming rights derived from the borrower, for wrongful withholding. An
+73 employer who fails or refuses to withhold or pay the amounts as ordered under
+74 this section shall be liable to the department in an amount equal to the amount
+75 which became due the department during the relevant period and which, under
+76 the order, should have been withheld and paid over.
+
+HB 486 8
+77 13. An employer shall not discharge, refuse to hire or otherwise
+78 discipline an employee as a result of an order to withhold and pay over certain
+79 money authorized by this section. Any employer who does so is guilty of an
+80 infraction.
+81 14. Service on the borrower or on the employer pursuant to this section
+82 or pursuant to rules promulgated under this section may be made on the
+83 borrower or employer, respectively or on other party in the manner provided
+84 for service of process in a civil action by a duly authorized process server
+85 appointed by the department, or by certified mail, return receipt requested, to
+86 the borrower's last known address or to the employer's address. The
+87 department may appoint any disinterested party, including, but not necessarily
+88 limited to, employees of the department, to serve such process. For purposes
+89 of this section, a borrower or an employer who does not accept receipt of
+90 service by certified mail or a borrower who has not provided the department
+91 his new or correct address is deemed to have been served as of the date on
+92 which the certified mail is mailed.
+93 15. The board may promulgate rules to carry out the provisions of this
+94 section, including, but not limited to, rules pertaining to proceedings before the
+95 hearing officer and before the department and rules pertaining to procedures to
+96 be followed by employers to comply with the order to withhold and pay over
+97 earnings.]
+[173.125. As a condition of receiving state funds, every public
+2 institution of higher education shall agree to submit to binding dispute
+3 resolution with regard to disputes among public institutions of higher
+4 education that involve jurisdictional boundaries or the use or expenditure of
+5 any state resources whatsoever, as determined by the coordinating board. In
+6 all cases, the arbitrator shall be the commissioner of higher education or his or
+7 her designee, whose decision shall be binding on all parties. Any institution
+8 aggrieved by a decision of the commissioner may appeal such decision, in
+9 which instance the case shall be reviewed by the full coordinating board, at
+10 which time the full coordinating board shall have the authority to make a
+11 binding and final decision, by means of a majority vote, regarding the matter.]
+[173.130. Moneys in the fund, both unobligated and obligated as a
+2 reserve, which in the judgment of the board are not currently needed for the
+3 payment of defaults of guaranteed loans, may be invested by the state
+4 treasurer, and any income therefrom shall be deposited to the credit of the
+5 fund.]
+[173.141. The board may:
+2 (1) Enter into agreements with and receive grants from the United
+3 States government in connection with federal programs of assistance to
+4 students of postsecondary education;
+5 (2) Contract with public agencies or private persons or organizations
+6 for the purpose of carrying out the administrative functions imposed upon it by
+7 sections 173.095 to 173.180;
+
+HB 486 9
+8 (3) Call upon agencies of the state which have actuarial or financial
+9 expertise for consultation and advice, and upon any agency of the state for
+10 assistance in the location of delinquent borrowers.]
+[173.150. The board, by rules and regulations, shall determine the
+2 policy of collections and recovery of loans, including the use of private
+3 collection agencies or assigning loans to the United States Secretary of
+4 Education. Pursuant to the rules and regulations of the board the department
+5 may institute action to recover any amount due the program in any loan
+6 transaction, use private collection agencies, or otherwise carry out the policy
+7 set by the board.]
+[173.160. The board shall adopt and promulgate regulations
+2 establishing standards for determining eligible institutions, eligible lenders,
+3 and eligible borrowers under sections 173.095 to 173.180. These standards
+4 shall include, but are not limited to, the following:
+5 (1) The student's enrollment in an eligible institution, where his good
+6 standing and workload meet the criteria of the institution;
+7 (2) The total guaranteed loans made to a student for one academic
+8 year;
+9 (3) The aggregate insured unpaid principal of all guaranteed loans
+10 made to any student;
+11 (4) The loans received by the student other than those guaranteed
+12 under the provisions of sections 173.095 to 173.180;
+13 (5) The need of the student for the loan;
+14 (6) The proportion of guaranteed outstanding student loans in default
+15 or potential default status from individual institutions or lenders;
+16 (7) The percentage of the enrolled students at an institution who have
+17 guaranteed student loans and then withdraw; and
+18 (8) The proportion of students at an institution having received
+19 guaranteed loans.]
+[173.170. 1. The board shall adopt regulations establishing standards
+2 for determining eligibility of loan agreements to be guaranteed under the
+3 provisions of sections 173.095 to 173.180. The regulations shall provide for,
+4 but shall not be limited to, the following:
+5 (1) The requirement or nonrequirement of security or endorsement;
+6 (2) The manner and time of repayment of the principal and interest;
+7 (3) The maximum rate of interest;
+8 (4) The right of the borrower to accelerate payments without penalty;
+9 (5) The amount of the guarantee charge;
+10 (6) The effective period of the guarantee;
+11 (7) The percent of the loan covered by the guarantee;
+12 (8) The assignability of loans by the lender;
+13 (9) Procedures in the event of default by the borrower;
+14 (10) The due diligence effort on the part of lenders for collection of
+15 guaranteed loans;
+
+HB 486 10
+16 (11) Collection assistance and supplemental preclaims assistance to be
+17 provided to lenders; and
+18 (12) The extension of the guarantee in consideration of eligible
+19 deferments or forbearances.
+20 2. The eligibility of any person for a student loan under the provisions
+21 of sections 173.095 to 173.180 shall not be determined or otherwise affected
+22 by any considerations of that person's race, religion, sex, creed, color, location
+23 of residence, or choice of eligible institution.]
+[173.180. The regulations of the board for the program shall be filed
+2 with the secretary of state as provided by statute before they shall become
+3 effective.]
+[173.186. Independent or private guarantors of student loans of
+2 Missouri residents attending Missouri postsecondary educational institutions
+3 shall be subject to the following provisions in order to be eligible to guaranty
+4 such loans:
+5 (1) No such loan shall be guaranteed for attendance at a
+6 correspondence school, at a school which has been suspended or terminated
+7 from eligibility for the Missouri guaranteed student loan program by the
+8 Missouri guaranty agency, at a school which is not designated as an eligible
+9 institution for the Missouri guaranteed student loan program by the Missouri
+10 guaranty agency or at a school which has been designated as an eligible
+11 institution but does not participate;
+12 (2) Each such guarantor of student loans shall file an annual report by
+13 each August fifteenth with the Missouri coordinating board for higher
+14 education giving, for the immediately preceding period of July first through
+15 June thirtieth and for each month therein and for each Missouri postsecondary
+16 institution attended by Missouri residents for which loans were guaranteed, the
+17 total number of loans guaranteed and the total dollar amount of such loans;
+18 (3) The coordinating board for higher education shall develop and
+19 promulgate rules pursuant to and shall administer the provisions of these
+20 requirements. The coordinating board shall take reasonable action to identify
+21 and notify affected guaranty agencies, lenders and postsecondary educational
+22 institutions.]
+[173.187. 1. The "Lender of Last Resort Revolving Fund" is hereby
+2 established in the state treasury and shall consist of funds received from the
+3 United States Secretary of Education, charges, gifts, grants, and bequests from
+4 federal, private or other sources made for the purpose of assisting students in
+5 financing their education. No portion of the fund shall be transferred to the
+6 general revenue fund.
+7 2. The fund shall be administered by the program.]
+[173.236. 1. As used in this section, unless the context clearly requires
+2 otherwise, the following terms mean:
+3 (1) "Board", the coordinating board for higher education;
+
+HB 486 11
+4 (2) "Grant", the Vietnam veteran's survivors grant as established in this
+5 section;
+6 (3) "Institution of postsecondary education", any approved public or
+7 private institution as defined in section 173.205;
+8 (4) "Survivor", a child or spouse of a Vietnam veteran as defined in
+9 this section;
+10 (5) "Tuition", any tuition or incidental fee or both charged by an
+11 institution of postsecondary education, as defined in this section, for
+12 attendance at the institution by a student as a resident of this state;
+13 (6) "Vietnam veteran", a person who served in the military in Vietnam
+14 or the war zone in Southeast Asia and to whom the following criteria shall
+15 apply:
+16 (a) The veteran was a Missouri resident when first entering the
+17 military service and at the time of death;
+18 (b) The veteran's death was attributable to illness that could possibly
+19 be a result of exposure to toxic chemicals during the Vietnam Conflict; and
+20 (c) The veteran served in the Vietnam theater between 1961 and 1972.
+21 2. Within the limits of the amounts appropriated therefor, the
+22 coordinating board for higher education shall award annually up to twelve
+23 grants to survivors of Vietnam veterans to attend institutions of postsecondary
+24 education in this state. If the waiting list of eligible survivors exceeds fifty, the
+25 coordinating board may petition the general assembly to expand the quota. If
+26 the quota is not expanded the eligibility of survivors on the waiting list shall be
+27 extended.
+28 3. A survivor may receive a grant pursuant to this section only so long
+29 as the survivor is enrolled in a program leading to a certificate, or an associate
+30 or baccalaureate degree. In no event shall a survivor receive a grant beyond
+31 the completion of the first baccalaureate degree, regardless of age. No
+32 survivor shall receive more than one hundred percent of tuition when
+33 combined with similar funds made available to such survivor.
+34 4. The coordinating board for higher education shall:
+35 (1) Promulgate all necessary rules and regulations for the
+36 implementation of this section;
+37 (2) Determine minimum standards of performance in order for a
+38 survivor to remain eligible to receive a grant under this program;
+39 (3) Make available on behalf of a survivor an amount toward the
+40 survivor's tuition which is equal to the grant to which the survivor is entitled
+41 under the provisions of this section;
+42 (4) Provide the forms and determine the procedures necessary for a
+43 survivor to apply for and receive a grant under this program.
+44 5. In order to be eligible to receive a grant pursuant to this section, a
+45 survivor shall be certified as eligible by a Missouri state veterans service
+46 officer. Such certification shall be made upon qualified medical certification
+47 by a Veterans Administration medical authority that exposure to toxic
+48 chemicals contributed to or was the cause of death of the veteran, as defined in
+49 subsection 1 of this section.
+50 6. A survivor who is enrolled or has been accepted for enrollment as
+51 an undergraduate postsecondary student at an approved institution of
+
+HB 486 12
+52 postsecondary education shall receive a grant in an amount not to exceed the
+53 least of the following:
+54 (1) The actual tuition, as defined in this section, charged at an
+55 approved institution where the child is enrolled or accepted for enrollment; or
+56 (2) The average amount of tuition charged a Missouri resident at the
+57 institutions identified in section 174.020 for attendance as a full-time student,
+58 as defined in section 173.205.
+59 7. A survivor who is a recipient of a grant may transfer from one
+60 approved public or private institution of postsecondary education to another
+61 without losing his entitlement under this section. The board shall make
+62 necessary adjustments in the amount of the grant. If a grant recipient at any
+63 time withdraws from the institution of postsecondary education so that under
+64 the rules and regulations of that institution he is entitled to a refund of any
+65 tuition, fees, or other charges, the institution shall pay the portion of the refund
+66 to which he is entitled attributable to the grant for that semester or similar
+67 grading period to the board.
+68 8. If a survivor is granted financial assistance under any other student
+69 aid program, public or private, the full amount of such aid shall be reported to
+70 the board by the institution and the eligible survivor.
+71 9. Nothing in this section shall be construed as a promise or guarantee
+72 that a person will be admitted to an institution of postsecondary education or to
+73 a particular institution of postsecondary education, will be allowed to continue
+74 to attend an institution of postsecondary education after having been admitted,
+75 or will be graduated from an institution of postsecondary education.
+76 10. The benefits conferred by this section shall be available to any
+77 academically qualified surviving children and spouses of Vietnam veterans as
+78 defined in subsection 1 of this section, regardless of the survivor's age, until
+79 December 31, 1995. After December 31, 1995, the benefits conferred by this
+80 section shall not be available to such persons who are twenty-five years of age
+81 or older, except spouses will remain eligible until the fifth anniversary after the
+82 death of the veteran.
+83 11. This section shall expire on December 31, 2015.]
+[173.262. 1. There is hereby established the "Marguerite Ross Barnett
+2 Competitiveness Scholarship Program", and any moneys appropriated by the
+3 general assembly for this program shall be used to provide scholarships for
+4 Missouri citizens to attend a Missouri college or university of their choice
+5 pursuant to the provisions of this section.
+6 2. The definitions of terms set forth in section 173.205 shall be
+7 applicable to such terms as used in this section. The term "competitiveness
+8 scholarship" means an amount of money paid by the state of Missouri to a
+9 qualified college or university student pursuant to the provisions of this
+10 section.
+11 3. The coordinating board for higher education shall be the
+12 administrative agency for the implementation of the program established by
+13 this section, and shall:
+14 (1) Promulgate reasonable rules and regulations for the exercise of its
+15 functions and the effectuation of the purposes of this section;
+
+HB 486 13
+16 (2) Prescribe the form and the time and method of awarding
+17 competitiveness scholarships, and shall supervise the processing thereof; and
+18 (3) Select qualified recipients to receive competitiveness scholarships,
+19 make such awards of competitiveness scholarships to qualified recipients and
+20 determine the manner and method of payment to the recipient.
+21 4. A student shall be eligible for initial or renewed competitiveness
+22 scholarship if, at the time of his application and throughout the period during
+23 which he is receiving such assistance, he is a part-time student who:
+24 (1) Is eighteen years of age or older;
+25 (2) Is employed twenty hours or more per week;
+26 (3) Is a citizen or a permanent resident of the United States;
+27 (4) Is a resident of the state of Missouri, as determined by reference to
+28 standards promulgated pursuant to section 173.140;
+29 (5) Is enrolled, or has been accepted for enrollment, as a part-time
+30 undergraduate student in an approved private or public institution; and
+31 (6) Establishes financial need.
+32 5. A recipient of competitiveness scholarship awarded under the
+33 provisions of this section may transfer from one approved Missouri public or
+34 private institution to another without losing eligibility for the scholarship. If a
+35 recipient of the scholarship at any time withdraws from an approved private or
+36 public institution so that under the rules and regulations of that institution he is
+37 entitled to a refund of any tuition, fees or other charges, the institution shall
+38 pay the portion of the refund attributable to the scholarship for that term to the
+39 coordinating board for higher education.]
+[173.264. There is hereby established as a pilot project the
+2 "International Economic Development Exchange Program". The department
+3 of economic development, with the advice of the advisory committee
+4 established in section 173.265, shall administer the program, except that the
+5 department shall administer the program without additional staff or salary for
+6 such program. The program shall be established to encourage international
+7 exchanges at industrial and commercial business enterprises for students
+8 enrolled in institutions of higher education. Full-time students who attend
+9 institutions of higher education in this state shall be eligible for financial
+10 assistance to attend the student internship exchange portion of the program in
+11 eligible countries other than the United States. Priority shall be given to
+12 business internship exchange programs of public and private institutions of
+13 higher education in this state, where such programs have been in existence for
+14 at least ten successive years prior to December 23, 1997. The program shall
+15 include an inventory of the number of students involved in such programs,
+16 which shall be maintained by the advisory committee. The program shall also
+17 include the development of methods for fostering international trade through
+18 exchange programs and through business and entrepreneurial training
+19 programs. The program may include the provision of scholarships and
+20 other financial assistance in cooperation with the federal government, public
+21 and private institutions of higher education, and businesses, to enable students
+22 and business people from eligible countries to study and attend training
+23 programs in the United States.]
+
+HB 486 14
+[173.265. 1. There is hereby created an "International Economic
+2 Development Exchange Program Advisory Committee", which shall consist of
+3 five members, to be appointed by the director of the department of economic
+4 development. The committee shall include two persons associated with
+5 institutions of higher education in this state and one resident business person
+6 who deals with international business. Of the five members, all shall be
+7 residents of the state, at least one member shall be a resident of one of the two
+8 largest metropolitan areas of this state, and at least one member shall not be a
+9 resident of one of the two largest metropolitan areas of this state. The
+10 members shall serve three-year terms. The committee shall meet only in
+11 Jefferson City. The committee shall review the administration of the
+12 international economic development exchange program by the department of
+13 economic development. The director of the department of economic
+14 development shall make an annual report of the program's activities to the
+15 governor, the speaker of the house of representatives and the president pro tem
+16 of the senate. Members of the committee shall serve without compensation
+17 but may be reimbursed for ordinary and necessary expenses incurred in the
+18 performance of their official duties.
+19 2. The program may receive grants, loans and other funding from the
+20 federal government and from private sources. In addition, the general
+21 assembly may appropriate up to one hundred thousand dollars in each fiscal
+22 year for the program; however, such appropriation shall not exceed an amount
+23 equal to the amounts contributed to the program from nongovernmental
+24 sources.]
+[173.385. 1. The authority shall have the following powers, together
+2 with all powers incidental thereto or necessary for the performance thereof:
+3 (1) To have perpetual succession as a body politic and corporate;
+4 (2) To adopt bylaws for the regulation of its affairs and the conduct of
+5 its business;
+6 (3) To sue and be sued and to prosecute and defend, at law or in equity,
+7 in any court having jurisdiction of the subject matter and of the parties;
+8 (4) To have and to use a corporate seal and to alter the same at
+9 pleasure;
+10 (5) To maintain an office at such place or places in the state of
+11 Missouri as it may designate;
+12 (6) To issue bonds or other forms of indebtedness to obtain funds to
+13 purchase student loan notes or finance student loans, or both, including those
+14 which are guaranteed under the provisions of sections 173.095 to 173.187, or
+15 under the provisions of the federal Higher Education Act of 1965, as amended,
+16 or secondary education loans, or scholarships which have been converted to
+17 loans under the Missouri teacher education scholarship program provided for
+18 in sections 160.276 to 160.283. Such bonds or other forms of indebtedness
+19 shall be payable from and secured by a pledge of revenues derived from or by
+20 reason of the ownership of student loan notes or financing of student loans, or
+21 both, and investment income or shall be payable from and secured as may be
+22 designated in a bond resolution authorized by the authority. Such bonds or
+
+HB 486 15
+23 other forms of indebtedness shall not constitute a debt or liability of the state
+24 of Missouri or of any political subdivision thereof;
+25 (7) To cause proceeds of any bond or any other form of indebtedness
+26 to be used to purchase student loan notes or finance student loans, or both,
+27 including those which are guaranteed under section 173.110, or guaranteed
+28 under the federal Higher Education Act of 1965, as amended, or secondary
+29 education loans, or scholarships which have been converted to loans under the
+30 Missouri teacher education scholarship program provided for in sections
+31 160.276 to 160.283;
+32 (8) To sell or enter into agreements to sell student loan notes acquired
+33 pursuant to subdivision (7) of this section, and any agreement to sell student
+34 loan notes guaranteed under section 173.110 shall be subject to prior approval
+35 of the department. Such agreements to sell student loan notes shall be limited
+36 only by the terms of the bond resolution authorizing the issue of the bonds or
+37 other forms of indebtedness, but shall not be limited by any other provision of
+38 law limiting the sale of such student loan notes;
+39 (9) To transfer assets of the authority to the Lewis and Clark discovery
+40 fund established in section 173.392;
+41 (10) To accept appropriations, gifts, grants, bequests, and devises and
+42 to utilize or dispose of the same to carry out its purpose;
+43 (11) To make and execute contracts, releases, compromises, and other
+44 instruments necessary or convenient for the exercise of its powers, or to carry
+45 out its purpose;
+46 (12) To collect reasonable fees and charges in connection with making
+47 and servicing its loans, notes, bonds, obligations, commitments, and other
+48 evidences of indebtedness, and in connection with providing technical,
+49 consultative and project assistant services. Such fees and charges shall be used
+50 to pay the costs of the authority;
+51 (13) To invest any funds not required for immediate disbursement in
+52 obligations of the state of Missouri or of the United States government or any
+53 instrumentality thereof, the principal and interest of which are guaranteed by
+54 the state of Missouri, or the United States government or any instrumentality
+55 thereof, or certificates of deposit or time deposits of federally insured banks, or
+56 federally insured savings and loan associations or of insured credit unions, or,
+57 with respect to moneys pledged or held under a trust estate or otherwise
+58 available for the owners of bonds or other forms of indebtedness, any
+59 investment authorized under the bond resolution governing the security and
+60 payment of such obligations or repurchase agreements for the specified
+61 investments;
+62 (14) To acquire, hold and dispose of personal property to carry out its
+63 purposes;
+64 (15) To enter into agreements or other transactions with any federal or
+65 state agency, any person and any domestic or foreign partnership, corporation,
+66 association or organization;
+67 (16) To take any necessary actions to be qualified to issue tax-exempt
+68 bonds or other forms of tax-exempt indebtedness pursuant to the applicable
+69 provisions of the Internal Revenue Code of 1986, as amended, including the
+
+HB 486 16
+70 issuance of such bonds to fulfill the obligations of the authority under
+71 subsection 2 of this section;
+72 (17) To take any necessary actions to be qualified to issue bonds or
+73 other forms of indebtedness, the interest on which is not exempt from federal
+74 income taxation, including the issuance of such bonds to fulfill the obligations
+75 of the authority under subsection 2 of this section;
+76 (18) To service student loans for any owner thereof, regardless of
+77 whether such student loans are originated in this state or out of this state;
+78 (19) To create, acquire, contribute to, or invest in any type of financial
+79 aid program that provides grants and scholarships to students.
+80 2. The authority shall distribute three hundred fifty million dollars of
+81 assets of the authority to the Lewis and Clark discovery fund established in
+82 section 173.392 as follows: two hundred thirty million dollars no later than
+83 September 15, 2007; five million dollars by December 31, 2007; and five
+84 million dollars each quarter thereafter ending September 30, 2013. Any
+85 investment earnings on the moneys in the Lewis and Clark discovery fund
+86 shall be credited against the next distribution by the authority and shall thereby
+87 reduce the amount of any such distribution by the authority. The authority
+88 shall make any distributions to the Lewis and Clark discovery fund pursuant to
+89 the dates scheduled in this subsection, provided, however, that the date of any
+90 such distribution may be delayed by the authority if the authority determines
+91 that any such distribution may materially adversely effect the services and
+92 benefits provided Missouri students or residents in the ordinary course of the
+93 authority's business, the borrower benefit programs of the authority, or the
+94 economic viability of the authority. Notwithstanding the ability of the
+95 authority to delay any distribution required by this subsection, the distribution
+96 of the entire three hundred fifty million dollars of assets by the authority to the
+97 Lewis and Clark discovery fund shall be completed no later than September
+98 30, 2013, unless otherwise approved by the authority and the commissioner of
+99 the office of administration.
+100 3. No member of the authority who lawfully acts or votes on any
+101 agreement or other matter authorized under the powers granted to the authority
+102 under this section shall incur any personal liability as a result of such lawful
+103 deliberations, acts, or votes, and such members shall be immune from suit for
+104 such deliberations, acts, or votes. In no event shall such deliberations, acts, or
+105 votes constitute a conflict of interest under section 173.380.
+106 4. Notwithstanding any provision of law to the contrary, in the event of
+107 the initial distribution of two hundred thirty million dollars of assets by the
+108 authority to the Lewis and Clark discovery fund created in section 173.392, the
+109 director of the department of economic development shall allocate to and
+110 reserve for the authority during the year of such first distribution and in at least
+111 each of the next fourteen years thereafter a percentage of the state ceiling
+112 under sections 108.500 to 108.532, which percentage shall at a minimum be
+113 equal to one and one-half percent less than the average percentage of the
+114 authority's allocation of state ceiling for the two calendar years 2005 and 2006
+115 calculated annually. The dollar amount of state ceiling to be received by the
+116 authority as determined under the provisions of this subsection for calendar
+117 year 2014 and later years, not to exceed calendar year 2021, shall be reduced
+
+HB 486 17
+118 in any calendar year by the percentage of the three hundred fifty million
+119 dollars not yet distributed by the authority to the Lewis and Clark discovery
+120 fund by the preceding calendar year end.]
+[173.475. Notwithstanding any provision of law or policy of a public
+2 institution of higher education to the contrary, no public college or university,
+3 as defined in section 173.355, shall reject an applicant for a faculty position
+4 based solely on the applicant having not earned a graduate degree, provided
+5 that the applicant has earned an undergraduate baccalaureate degree and has
+6 served for at least eight years in the general assembly.]
+�

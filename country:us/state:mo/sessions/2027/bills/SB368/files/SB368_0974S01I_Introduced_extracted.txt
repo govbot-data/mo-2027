@@ -1,0 +1,226 @@
+Title: 
+Official Title: 
+Source: versions - 0974S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 368
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+0974S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 190.131 and 190.142, RSMo, and to enact in lieu thereof two new sections
+relating to training requirements for emergency medical personnel.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 190.131 and 190.142, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 190.131 and 190.142, to read as follows:
+1 190.131. 1. The department shall accredit or certify
+2 training entities for emergency medical responders,
+3 emergency medical dispatchers, and emergency medical
+4 technicians, for a period of five years, if the applicant
+5 meets the requirements established pursuant to sections
+6 190.001 to 190.245.
+7 2. Such rules promulgated by the department shall set
+8 forth the minimum requirements for entrance criteria,
+9 training program curricula, instructors, facilities,
+10 equipment, medical oversight, record keeping, and
+11 reporting. The training program curricula for initial
+12 courses of instruction for emergency medical technicians,
+13 advanced emergency medical technicians, and paramedics
+14 offered on or after January 1, 2029, shall include the
+15 dementia training required under section 190.142.
+16 3. Application for training entity accreditation or
+17 certification shall be made upon such forms as prescribed by
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 368 2
+18 the department in rules adopted pursuant to sections 190.001
+19 to 190.245. The application form shall contain such
+20 information as the department deems reasonably necessary to
+21 make a determination as to whether the training entity meets
+22 all requirements of sections 190.001 to 190.245 and rules
+23 promulgated pursuant to sections 190.001 to 190.245.
+24 4. Upon receipt of such application for training
+25 entity accreditation or certification, the department shall
+26 determine whether the training entity, its instructors,
+27 facilities, equipment, curricula and medical oversight meet
+28 the requirements of sections 190.001 to 190.245 and rules
+29 promulgated pursuant to sections 190.001 to 190.245.
+30 5. Upon finding these requirements satisfied, the
+31 department shall issue a training entity accreditation or
+32 certification in accordance with rules promulgated by the
+33 department pursuant to sections 190.001 to 190.245.
+34 6. Subsequent to the issuance of a training entity
+35 accreditation or certification, the department shall cause a
+36 periodic review of the training entity to assure continued
+37 compliance with the requirements of sections 190.001 to
+38 190.245 and all rules promulgated pursuant to sections
+39 190.001 to 190.245.
+40 7. No person or entity shall hold itself out or
+41 provide training required by this section without
+42 accreditation or certification by the department.
+1 190.142. 1. (1) For applications submitted before
+2 the recognition of EMS personnel licensure interstate
+3 compact under sections 190.900 to 190.939 takes effect, the
+4 department shall, within a reasonable time after receipt of
+5 an application, cause such investigation as it deems
+6 necessary to be made of the applicant for an emergency
+7 medical technician's license.
+
+SB 368 3
+8 (2) For applications submitted after the recognition
+9 of EMS personnel licensure interstate compact under sections
+10 190.900 to 190.939 takes effect, an applicant for initial
+11 licensure as an emergency medical technician in this state
+12 shall submit to a background check by the Missouri state
+13 highway patrol and the Federal Bureau of Investigation
+14 through a process approved by the department of health and
+15 senior services. Such processes may include the use of
+16 vendors or systems administered by the Missouri state
+17 highway patrol. The department may share the results of
+18 such a criminal background check with any emergency services
+19 licensing agency in any member state, as that term is
+20 defined under section 190.900, in recognition of the EMS
+21 personnel licensure interstate compact. The department
+22 shall not issue a license until the department receives the
+23 results of an applicant's criminal background check from the
+24 Missouri state highway patrol and the Federal Bureau of
+25 Investigation, but, notwithstanding this subsection, the
+26 department may issue a temporary license as provided under
+27 section 190.143. Any fees due for a criminal background
+28 check shall be paid by the applicant.
+29 (3) The director may authorize investigations into
+30 criminal records in other states for any applicant.
+31 2. The department shall issue a license to all levels
+32 of emergency medical technicians, for a period of five
+33 years, if the applicant meets the requirements established
+34 pursuant to sections 190.001 to 190.245 and the rules
+35 adopted by the department pursuant to sections 190.001 to
+36 190.245. The department may promulgate rules relating to
+37 the requirements for an emergency medical technician
+38 including but not limited to:
+39 (1) Age requirements;
+
+SB 368 4
+40 (2) Emergency medical technician and paramedic
+41 education and training requirements based on respective
+42 National Emergency Medical Services Education Standards and
+43 any modification to such curricula specified by the
+44 department through rules adopted pursuant to sections
+45 190.001 to 190.245. The department shall require any
+46 initial training offered on or after January 1, 2029, to
+47 include at least three hours of instruction on dementia.
+48 The department shall establish a dementia training program
+49 by rule for the administration of this requirement. The
+50 department may develop its own training, procure or
+51 otherwise obtain training developed or provided by outside
+52 organizations, or approve existing training for use in the
+53 dementia training program. The department shall consult
+54 experts within its division of senior and disability
+55 services to develop the dementia training requirements. The
+56 dementia training shall include, but not be limited to,
+57 interaction with persons with Alzheimer's disease and other
+58 dementias and instruction on techniques for recognizing
+59 symptoms, communicating effectively, employing alternatives
+60 to physical restraints, and identifying signs of abuse,
+61 neglect, or exploitation;
+62 (3) Paramedic accreditation requirements. Paramedic
+63 training programs shall be accredited as required by the
+64 National Registry of Emergency Medical Technicians;
+65 (4) Initial licensure testing requirements. Initial
+66 paramedic licensure testing shall be through the national
+67 registry of EMTs;
+68 (5) [(a)] Continuing education requirements. The
+69 department shall require each emergency medical technician,
+70 as defined in section 190.100, advanced emergency medical
+
+SB 368 5
+71 technician, as defined in section 190.100, and paramedic, as
+72 defined in section 190.100, to complete:
+73 (a) A one-time four-hour course of training on sex and
+74 human trafficking as a condition of relicensure. The
+75 following provisions shall be applicable to such requirement:
+76 [(b)] a. The training may be conducted online, shall
+77 be consistent with the guidelines established in section
+78 210.1505, and shall be available at no cost to the personnel
+79 identified in this section and all ambulance services and
+80 fire departments. The training may be counted toward
+81 elective topics as determined by the department, provided
+82 that the content is approved by the department as
+83 established by regulation[.];
+84 [(c)] b. This requirement shall apply to any
+85 relicensure with an effective date after March 31, 2027.
+86 The department shall promulgate any rules necessary to
+87 implement and document compliance with this requirement[.];
+88 and
+89 [(d)] c. This [provision] paragraph shall expire
+90 December 31, 2032; and
+91 (b) At least two hours of training on dementia-
+92 specific topics as a condition of relicensure. The
+93 following provisions shall be applicable to such requirement:
+94 a. The training may be completed in a single session
+95 or in multiple sessions or modules, may be conducted online,
+96 and shall be counted toward elective continuing education
+97 hours as determined by the department, provided that the
+98 content is approved by the department;
+99 b. The training may include, but not be limited to,
+100 reinforcement of the topics included in the dementia
+101 training required for initial licensure under subdivision
+102 (2) of this subsection; and
+
+SB 368 6
+103 c. This requirement shall apply to any relicensure
+104 with an effective date on or after July 1, 2028. The
+105 department shall promulgate any rules necessary to implement
+106 and document compliance with this requirement, including
+107 rules addressing the approval and availability of qualifying
+108 training; and
+109 (6) Ability to speak, read and write the English
+110 language.
+111 3. Application for all levels of emergency medical
+112 technician license shall be made upon such forms as
+113 prescribed by the department in rules adopted pursuant to
+114 sections 190.001 to 190.245. The application form shall
+115 contain such information as the department deems necessary
+116 to make a determination as to whether the emergency medical
+117 technician meets all the requirements of sections 190.001 to
+118 190.245 and rules promulgated pursuant to sections 190.001
+119 to 190.245.
+120 4. All levels of emergency medical technicians may
+121 perform only that patient care which is:
+122 (1) Consistent with the training, education and
+123 experience of the particular emergency medical technician;
+124 (2) Consistent with the current National EMS Scope of
+125 Practice Model. The state EMS medical director's advisory
+126 committee, under section 190.103, may add to this scope of
+127 practice for advanced emergency medical technicians and the
+128 local medical director may add to this scope of practice for
+129 paramedics at the agency or individual clinician level; and
+130 (3) Ordered by a physician or set forth in protocols
+131 approved by the medical director.
+132 5. No person shall hold themselves out as an emergency
+133 medical technician or provide the services of an emergency
+
+SB 368 7
+134 medical technician unless such person is licensed by the
+135 department.
+136 6. Any rule or portion of a rule, as that term is
+137 defined in section 536.010, that is created under the
+138 authority delegated in this section shall become effective
+139 only if it complies with and is subject to all of the
+140 provisions of chapter 536 and, if applicable, section
+141 536.028. This section and chapter 536 are nonseverable and
+142 if any of the powers vested with the general assembly
+143 pursuant to chapter 536 to review, to delay the effective
+144 date, or to disapprove and annul a rule are subsequently
+145 held unconstitutional, then the grant of rulemaking
+146 authority and any rule proposed or adopted after August 28,
+147 2002, shall be invalid and void.
+✓

@@ -1,0 +1,268 @@
+Title: 
+Official Title: 
+Source: versions - 1407S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 141
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BURGER.
+1407S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 304.022, RSMo, and to enact in lieu thereof two new sections relating to
+emergency warning equipment used in connection with intercollegiate football team
+transportation, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 304.022, RSMo, is repealed and two new
+2 sections enacted in lieu thereof, to be known as sections
+3 304.022 and 304.036, to read as follows:
+1 304.022. 1. Upon the immediate approach of an
+2 emergency vehicle giving audible signal by siren or while
+3 having at least one lighted lamp exhibiting red light
+4 visible under normal atmospheric conditions from a distance
+5 of five hundred feet to the front of such vehicle or a
+6 flashing blue light authorized by section 307.175, the
+7 driver of every other vehicle shall yield the right-of-way
+8 and shall immediately drive to a position parallel to, and
+9 as far as possible to the right of, the traveled portion of
+10 the highway and thereupon stop and remain in such position
+11 until such emergency vehicle has passed, except when
+12 otherwise directed by a police or traffic officer.
+13 2. Upon approaching a stationary vehicle displaying
+14 lighted red or red and blue lights, or a stationary vehicle
+15 displaying lighted amber or amber and white lights, the
+16 driver of every motor vehicle shall:
+
+SB 141 2
+17 (1) Proceed with caution and yield the right-of-way,
+18 if possible with due regard to safety and traffic
+19 conditions, by making a lane change into a lane not adjacent
+20 to that of the stationary vehicle, if on a roadway having at
+21 least four lanes with not less than two lanes proceeding in
+22 the same direction as the approaching vehicle; or
+23 (2) Proceed with due caution and reduce the speed of
+24 the vehicle, maintaining a safe speed for road conditions,
+25 if changing lanes would be unsafe or impossible.
+26 3. The motorman of every streetcar shall immediately
+27 stop such car clear of any intersection and keep it in such
+28 position until the emergency vehicle has passed, except as
+29 otherwise directed by a police or traffic officer.
+30 4. An "emergency vehicle" is a vehicle of any of the
+31 following types:
+32 (1) A vehicle operated by the state highway patrol,
+33 the state water patrol, the Missouri capitol police, a
+34 conservation agent, or a state or a county or municipal park
+35 ranger, those vehicles operated by enforcement personnel of
+36 the state highways and transportation commission, police or
+37 fire department, sheriff, constable or deputy sheriff,
+38 federal law enforcement officer authorized to carry firearms
+39 and to make arrests for violations of the laws of the United
+40 States, traffic officer, coroner, medical examiner, or
+41 forensic investigator of the county medical examiner's
+42 office, or by a privately owned emergency vehicle company;
+43 (2) A vehicle operated as an ambulance or operated
+44 commercially for the purpose of transporting emergency
+45 medical supplies or organs;
+46 (3) Any vehicle qualifying as an emergency vehicle
+47 pursuant to section 307.175;
+
+SB 141 3
+48 (4) Any wrecker, or tow truck or a vehicle owned and
+49 operated by a public utility or public service corporation
+50 while performing emergency service;
+51 (5) Any vehicle transporting equipment designed to
+52 extricate human beings from the wreckage of a motor vehicle;
+53 (6) Any vehicle designated to perform emergency
+54 functions for a civil defense or emergency management agency
+55 established pursuant to the provisions of chapter 44;
+56 (7) Any vehicle operated by an authorized employee of
+57 the department of corrections who, as part of the employee's
+58 official duties, is responding to a riot, disturbance,
+59 hostage incident, escape or other critical situation where
+60 there is the threat of serious physical injury or death,
+61 responding to mutual aid call from another criminal justice
+62 agency, or in accompanying an ambulance which is
+63 transporting an offender to a medical facility;
+64 (8) Any vehicle designated to perform hazardous
+65 substance emergency functions established pursuant to the
+66 provisions of sections 260.500 to 260.550;
+67 (9) Any vehicle owned by the state highways and
+68 transportation commission and operated by an authorized
+69 employee of the department of transportation that is marked
+70 as a department of transportation emergency response or
+71 motorist assistance vehicle; or
+72 (10) Any vehicle owned and operated by the civil
+73 support team of the Missouri National Guard while in
+74 response to or during operations involving chemical,
+75 biological, or radioactive materials or in support of
+76 official requests from the state of Missouri involving
+77 unknown substances, hazardous materials, or as may be
+78 requested by the appropriate state agency acting on behalf
+79 of the governor.
+
+SB 141 4
+80 5. (1) The driver of any vehicle referred to in
+81 subsection 4 of this section shall not sound the siren
+82 thereon or have the front red lights or blue lights on
+83 except when such vehicle is responding to an emergency call
+84 or when in pursuit of an actual or suspected law violator,
+85 or when responding to, but not upon returning from, a fire,
+86 or as expressly authorized under section 304.036.
+87 (2) The driver of an emergency vehicle may:
+88 (a) Park or stand irrespective of the provisions of
+89 sections 304.014 to 304.025;
+90 (b) Proceed past a red or stop signal or stop sign,
+91 but only after slowing down as may be necessary for safe
+92 operation;
+93 (c) Exceed the prima facie speed limit so long as the
+94 driver does not endanger life or property;
+95 (d) Disregard regulations governing direction of
+96 movement or turning in specified directions.
+97 (3) The exemptions granted to an emergency vehicle
+98 pursuant to subdivision (2) of this subsection shall apply
+99 only when the driver of any such vehicle while in motion
+100 sounds audible signal by bell, siren, or exhaust whistle as
+101 may be reasonably necessary, and when the vehicle is
+102 equipped with at least one lighted lamp displaying a red
+103 light or blue light visible under normal atmospheric
+104 conditions from a distance of five hundred feet to the front
+105 of such vehicle, except that an authorized emergency vehicle
+106 operated as a police vehicle is not required to use an
+107 audible signal or display a visual signal when the vehicle
+108 is being used to:
+109 (a) Obtain evidence of a speeding violation on a
+110 maintained federal or state highway and where the speed
+111 limit is set by state statute;
+
+SB 141 5
+112 (b) Respond to a suspected crime in progress when use
+113 of an audible or visual signal, or both, could reasonably
+114 result in the destruction of evidence or escape of a
+115 suspect; or
+116 (c) Conduct surveillance of a vehicle or the
+117 passengers of a vehicle who are suspected of involvement in
+118 a crime.
+119 6. No person shall purchase an emergency light as
+120 described in this section without furnishing the seller of
+121 such light an affidavit stating that the light will be used
+122 exclusively for emergency vehicle purposes.
+123 7. Violation of this section shall be deemed a class A
+124 misdemeanor.
+1 304.036. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Designated football event", a regularly scheduled
+4 or postseason intercollegiate football game in which the
+5 University of Missouri-Columbia is a participating
+6 institution and in which the game requires travel within the
+7 state of Missouri;
+8 (2) "Escort", the planned accompaniment, traffic
+9 control, or route management provided by one or more members
+10 of the Missouri state highway patrol for an official
+11 motorcoach or other official ground-transportation vehicle
+12 carrying the visiting or home intercollegiate football team,
+13 its coaches, team personnel, or equipment;
+14 (3) "Official team transportation", a motorcoach or
+15 other ground-transportation vehicle designated by the
+16 institution or its authorized representative for
+17 transportation of the intercollegiate football team to or
+18 from a designated football event;
+19 (4) "University", the University of Missouri-Columbia.
+
+SB 141 6
+20 2. The Missouri state highway patrol shall provide an
+21 escort for official team transportation for every designated
+22 football event. The university shall provide the Missouri
+23 state highway patrol with the anticipated arrival,
+24 departure, lodging, and stadium-movement schedule not later
+25 than three days before the designated football event or, for
+26 a game scheduled fewer than three days before the event, as
+27 soon as practicable after the game is scheduled.
+28 3. The escort required under subsection 2 of this
+29 section shall include, as applicable:
+30 (1) Transportation between an airport located in the
+31 state of Missouri and a lodging location designated for the
+32 team;
+33 (2) Transportation between the lodging location
+34 designated for the team and the designated stadium; and
+35 (3) Transportation between the designated stadium and
+36 an airport located in the state of Missouri or the lodging
+37 location designated for the team.
+38 4. In providing an escort required under this section,
+39 a member of the Missouri state highway patrol or other law
+40 enforcement agency acting in conjunction with the Missouri
+41 state highway patrol to provide an escort may activate and
+42 use the vehicle's front red lights, blue lights, and audible
+43 warning equipment as reasonably necessary to:
+44 (1) Safely regulate traffic;
+45 (2) Provide route security;
+46 (3) Facilitate the movement of official visiting team
+47 transportation; and
+48 (4) Protect the safety of the traveling party, other
+49 motorists, pedestrians, and members of the public.
+
+SB 141 7
+50 The activation and use of warning equipment authorized under
+51 this subsection is authorized notwithstanding subsection 5
+52 of section 304.022 and section 307.175.
+53 5. The director of the Missouri department of public
+54 safety, or the director's designee, may determine the number
+55 of officers assigned, the route, the timing, the traffic-
+56 control measures, and the manner in which emergency warning
+57 equipment is deployed for an escort required under this
+58 section, provided that such escort shall include at least
+59 two patrol vehicles. Such authority shall not be construed
+60 to authorize the Missouri state highway patrol to deny,
+61 cancel, or fail to provide an escort required under
+62 subsection 2 of this section.
+63 6. An escort provided under this section shall not
+64 authorize the driver of an emergency vehicle or the driver
+65 of official visiting team transportation to operate in a
+66 reckless manner or with disregard for the safety of any
+67 person or property. The privileges and exemptions provided
+68 under subdivision (2) of subsection 5 of section 304.022
+69 shall apply only when the member of the Missouri state
+70 highway patrol determines that their use is reasonably
+71 necessary for the safe and efficient performance of the
+72 escort.
+73 7. The Missouri department of public safety may
+74 promulgate rules and regulations necessary to administer
+75 this section. Any rule or portion of a rule, as that term
+76 is defined in section 536.010, that is created under the
+77 authority delegated in this section shall become effective
+78 only if it complies with and is subject to all of the
+79 provisions of chapter 536 and, if applicable, section
+80 536.028. This section and chapter 536 are nonseverable, and
+81 if any of the powers vested with the general assembly
+
+SB 141 8
+82 pursuant to chapter 536 to review, to delay the effective
+83 date, or to disapprove and annul a rule are subsequently
+84 held unconstitutional, then the grant of rulemaking
+85 authority and any rule proposed or adopted after August 28,
+86 2027, shall be invalid and void.
+87 8. Nothing in this section shall:
+88 (1) Require the Missouri state highway patrol to
+89 provide an escort for a private, commercial, political,
+90 entertainment, or other non-university event;
+91 (2) Create a cause of action, civil liability, or
+92 enforceable duty against the state, the department of public
+93 safety, the director of the Missouri department of public
+94 safety, the Missouri state highway patrol, the
+95 superintendent of the Missouri state highway patrol, or any
+96 officer, employee, or agent thereof based on the route,
+97 timing, staffing configuration, traffic-control measure, or
+98 warning-equipment deployment selected for an escort under
+99 this section;
+100 (3) Require any local law enforcement agency, airport
+101 authority, political subdivision, or other public entity to
+102 provide personnel, traffic control, or other assistance; or
+103 (4) Limit the authority of any local law enforcement
+104 agency, campus police department, or airport authority to
+105 provide traffic management, security, or other assistance
+106 under any other provision of law.
+✓

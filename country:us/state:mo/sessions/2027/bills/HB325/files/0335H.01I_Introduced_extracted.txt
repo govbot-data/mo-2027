@@ -1,0 +1,239 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 325
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE VERNETTI.
+0335H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 407, RSMo, by adding thereto eight new sections relating to resale of ticket
+practices, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 407, RSMo, is amended by adding thereto eight new sections, to
+2 be known as sections 407.3000, 407.3001, 407.3002, 407.3003, 407.3004, 407.3005,
+3 407.3006, and 407.3007, to read as follows:
+407.3000. Sections 407.3000 to 407.3007 shall be known and may be cited as the
+2 "Restricting Egregious Scalping Against Live Entertainment (RESALE) Act".
+407.3001. As used in sections 407.3000 to 407.3007, the following terms mean:
+2 (1) "Resale", the second or subsequent sale of a ticket by any method, including
+3 in-person transactions, telephone, mail, email, facsimile, or electronic means through a
+4 website or mobile application;
+5 (2) "Reseller", a person engaged in the resale of tickets;
+6 (3) "Secondary ticket exchange", an electronic marketplace that enables a
+7 person to sell, purchase, and resell tickets on the website, application, phone system, or
+8 other technology platform used to sell tickets;
+9 (4) "Speculative ticket", a ticket that is not in the actual or constructive
+10 possession of a reseller at the time of listing, sale, resale, or advertisement, including
+11 tickets that are not owned by the reseller and tickets that are under contract to be
+12 transferred to the reseller;
+13 (5) "Ticket", any form of physical, electronic, or other evidence that grants the
+14 possessor of the evidence license to enter a place of entertainment for one or more
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 325 2
+15 events, including live concerts, theatrical performances, shows, or similarly scheduled
+16 live activities, at a specified date and time; provided, that the event is not a sporting
+17 event organized by a professional or intercollegiate sports team located in the state or by
+18 a professional athletic association with an event located in the state. Such event or
+19 events shall not include motion picture screenings;
+20 (6) "Ticket issuer", a person or their agent who issues tickets for initial sale
+21 including, but not limited to, musicians, venues, promoters, theater companies, and
+22 marketplaces for initial purchases;
+23 (7) "Ticket purchasing software", any machine, device, computer program, or
+24 computer software that, on its own or with human assistance, bypasses security
+25 measures or access control systems on a retail ticket purchasing platform, or other
+26 controls or measures on a retail ticket purchasing platform that assist in implementing a
+27 limit on the number of tickets that can be purchased, to purchase tickets.
+407.3002. 1. The listing for a ticket and each step of a transaction to purchase a
+2 ticket shall clearly and conspicuously disclose:
+3 (1) The total price of the ticket, including all fees and taxes other than shipping
+4 costs that are not determinable at each step in the transaction;
+5 (2) An itemized listing of all charges that comprise the total price of the ticket,
+6 including all fees and taxes; and
+7 (3) The seat number, zone, and section, to the extent applicable to the seat and
+8 venue.
+9 2. (1) The total price of a ticket disclosed under subsection 1 of this section may
+10 be increased in a noninitial step of a transaction by the amount of reasonable shipping
+11 costs for physically delivered tickets.
+12 (2) The shipping costs allowed under subdivision (1) of this subsection may vary
+13 with the consumer's location relative to the shipment's location of origin and the
+14 delivery method selected by the consumer.
+15 (3) The total price of the ticket, including all fees, taxes, and shipping costs, shall
+16 be clearly and conspicuously disclosed prior to final purchase of the ticket.
+17 3. (1) A secondary ticket exchange shall, prior to a ticket being resold or offered
+18 to be resold:
+19 (a) Verify that the reseller meets all registration and bonding requirements
+20 under section 407.3005; and
+21 (b) Disclose the original purchase price of the ticket, including all fees and taxes
+22 in connection with the initial purchase price of the ticket.
+23 (2) Except as provided in subdivision (3) of this subsection, a reseller or
+24 secondary ticket exchange shall not sell or offer to sell a ticket that exceeds the total
+
+HB 325 3
+25 price of the initial ticket, including all fees and taxes in connection with the initial ticket,
+26 plus up to ten percent of the total price of the initial ticket, including all fees and taxes in
+27 connection with the initial ticket.
+28 (3) A secondary ticket exchange may charge a fee for the service of providing a
+29 marketplace for the resale of a ticket, which may be in addition to any fees described in
+30 subdivision (2) of this subsection, provided that the fee shall not exceed ten percent of
+31 the total price of the initial ticket, including all fees and taxes in connection with the
+32 initial ticket.
+33 4. (1) A ticket issuer, secondary ticket exchange, or reseller directly engaged in a
+34 transaction with a consumer shall provide a full refund, including all fees and taxes, if
+35 the:
+36 (a) Ticket is counterfeit;
+37 (b) Event is canceled and not rescheduled;
+38 (c) Ticket does not conform to the description provided at the time of purchase;
+39 or
+40 (d) Consumer returns the ticket and requests a cancellation of the sale within
+41 thirty-six hours from the time of purchasing the ticket and if such return is made more
+42 than seventy-two hours preceding the event.
+43 (2) Refunds shall be issued within ten days of the event's cancellation or
+44 discovery of nonconformance.
+45 5. It shall be unlawful for a ticket issuer, reseller, or secondary ticket exchange to
+46 advertise, sell, resell, or offer to sell or resell speculative tickets.
+407.3003. 1. It shall be unlawful for any person, firm, corporation, or other
+2 entity to utilize ticket purchasing software to purchase tickets.
+3 2. It shall be unlawful for any person, firm, corporation, or other entity to
+4 knowingly resell or offer to resell a ticket that such person, firm, corporation, or other
+5 entity knows was obtained using ticket purchasing software and was not obtained for
+6 their own use or the use of their invitees, employees, or agents.
+7 3. Any person, firm, corporation, or other entity who knowingly utilizes ticket
+8 purchasing software in order to purchase tickets shall be subject to a civil penalty in an
+9 amount of no less than one thousand dollars and no more than two thousand five
+10 hundred dollars for each such violation and shall forfeit all profits made from the sale of
+11 any such unlawfully obtained tickets.
+12 4. Any person, firm, corporation, or other entity who intentionally maintains
+13 any interest in or maintains any control of the operation of ticket purchasing software to
+14 purchase tickets shall be subject to a civil penalty in an amount of no less than one
+15 thousand dollars and no more than two thousand five hundred dollars for each such
+
+HB 325 4
+16 violation and shall forfeit all profits made from the sale of any such unlawfully obtained
+17 tickets.
+18 5. Any person, firm, corporation, or other entity who knowingly resells or offers
+19 to resell a ticket that such person, firm, corporation, or other entity knows was obtained
+20 using ticket purchasing software and was not obtained for their own use or the use of
+21 their invitees, employees, or agents shall be subject to a civil penalty in an amount of no
+22 less than one thousand dollars and no more than two thousand five hundred dollars for
+23 each such violation and shall forfeit all profits made from the sale of any such
+24 unlawfully obtained ticket.
+25 6. The attorney general shall have jurisdiction to enforce the provisions of this
+26 section in accordance with the powers granted under sections 407.010 to 407.145.
+407.3004. 1. Except as provided in subsection 3 of this section, a ticket issuer,
+2 reseller, or secondary ticket exchange shall not use personally identifiable information
+3 collected through electronic surveillance technology, technological methods, systems, or
+4 tools, including sensors, cameras, device tracking, biometric monitoring, or other forms
+5 of observation or data collection capable of gathering personally identifiable
+6 information about a consumer's behavior, characteristics, location, or other personal
+7 attributes, whether in physical or digital environments, to set a price, fee, or discount for
+8 a ticket covered under sections 407.3000 to 407.3007.
+9 2. For the purposes of this section, the term "personally identifiable
+10 information" means information that can be used to distinguish or trace an
+11 individual's identity either alone or when combined with other personal or
+12 identifying information that is linked or linkable to a specific individual.
+13 3. (1) The prohibition described in subsection 1 of this section shall not apply
+14 where a reduction in the price or fees for a ticket covered under sections 407.3000 to
+15 407.3007 is:
+16 (a) Set based on publicly available eligibility criteria that any consumer can
+17 satisfy on equal terms, including, voluntarily:
+18 a. Signing up for a mailing list;
+19 b. Enrolling in a loyalty, membership, or rewards program;
+20 c. Registering for promotional communications; or
+21 d. Participating in a promotional event;
+22 (b) Provided to members of a broadly defined group, such as teachers, active or
+23 retired military, senior citizens, students, members of a loyalty or membership program,
+24 or group purchasers, so long as consumers voluntarily and knowingly provide
+25 information sufficient to identify their membership in such group, including
+26 presentation of a student or military identification card; or
+
+HB 325 5
+27 (c) Provided to recipients of a publicly established need-based program.
+28 (2) Notwithstanding the provisions in subdivision (1) of this subsection, any
+29 reduction in the price or fees for a ticket covered under sections 407.3000 to 407.3007
+30 shall be:
+31 (a) Specified in terms and eligibility criteria that are clearly and conspicuously
+32 disclosed; and
+33 (b) Provided to a consumer without the use of personally identifiable
+34 information other than the use of personally identifiable information permitted under
+35 this subsection.
+36 4. The prohibition in subsection 1 of this section shall not prohibit the use of
+37 location data to determine jurisdiction-specific requirements for offering or providing
+38 consumers with a ticket covered under sections 407.3000 to 407.3007, including to
+39 calculate taxes.
+407.3005. 1. It shall be unlawful for any reseller that posts fifty or more ticket
+2 resale listings in a year to operate in the state without being properly registered with the
+3 office of the attorney general. If a reseller lists a single ticket for resale across multiple
+4 secondary ticket exchange platforms, the total number of listings for the ticket shall
+5 count toward the fifty or more ticket resale listings threshold.
+6 2. The registration required under subsection 1 of this section shall be
+7 accompanied by a fee of one hundred dollars per registration and shall include:
+8 (1) The full legal name and any aliases or usernames used in the resale of tickets;
+9 (2) The reseller's contact information, including a physical street address, email
+10 address, and phone number;
+11 (3) All associated entities involved in the resale of tickets;
+12 (4) Proof of current surety bond as required under subsection 4 of this section;
+13 and
+14 (5) Any additional information required by the office of the attorney general.
+15 3. All entities under common ownership or control of a person shall be
+16 considered one reseller for the purposes of the registration requirements imposed under
+17 this section.
+18 4. (1) A reseller that lists fifty or more tickets for resale in a year shall maintain
+19 a surety bond of twenty-five thousand dollars to ensure compensation to consumers in
+20 cases where the reseller fails to deliver purchased tickets or engages in fraudulent
+21 activities.
+22 (2) The surety bond shall cover compensation for lost funds by the consumer,
+23 including travel expenses incurred by the consumer if the reseller fails to deliver the
+24 purchased tickets.
+
+HB 325 6
+25 (3) The office of the attorney general shall promulgate rules relating to the bond
+26 requirements.
+27 5. It shall be unlawful for a secondary ticket exchange that posts fifty or more
+28 ticket resale listings in a year to operate in the state without first satisfying the
+29 requirements set out in subsections 1 to 4 of this section.
+407.3006. 1. Every reseller and secondary ticket exchange shall at all times keep
+2 full and accurate sets of records showing:
+3 (1) The prices at which all tickets have been bought and sold; and
+4 (2) The names and addresses of the persons, firms, or corporations from whom
+5 the tickets were bought.
+6 2. The records required under subsection 1 of this section shall be made
+7 available upon request to the office of the attorney general or other governmental body
+8 with the express authority to enforce the provisions of sections 407.3000 to 407.3007;
+9 provided, however, that the records required to be maintained under this section shall
+10 be considered proprietary in nature and shall be governed by the protections under
+11 applicable federal and state laws.
+12 3. The records shall be retained for a period of not less than three years.
+407.3007. 1. The attorney general shall have all powers, rights, and duties as are
+2 provided in sections 407.010 to 407.145, to seek penalties, remedies, and procedures that
+3 are provided in such sections against any reseller or secondary ticket exchange that is
+4 engaged in practices that are unlawful according to the provisions of this chapter.
+5 2. In any prosecution under sections 407.3000 to 407.3007, the attorney general
+6 shall have concurrent jurisdiction with any prosecuting attorney and in any such
+7 prosecution the attorney general or his or her deputy shall exercise all the powers and
+8 perform all the duties which the prosecuting attorney would otherwise be authorized to
+9 exercise or perform therein.
+10 3. All fees and civil penalties collected under sections 407.3000 to 407.3007 shall
+11 be deposited to the credit of the "Merchandising Practices Revolving Fund" created
+12 under section 407.140.
+13 4. The attorney general shall have the authority to promulgate, in accordance
+14 with the provisions of chapter 536, all rules necessary to the administration and
+15 enforcement of the provisions of sections 407.3000 to 407.3007. Any rule or portion of a
+16 rule, as that term is defined in section 536.010, that is created under the authority
+17 delegated in this section shall become effective only if it complies with and is subject to
+18 all of the provisions of chapter 536 and, if applicable, section 536.028. This section and
+19 chapter 536 are nonseverable and if any of the powers vested with the general assembly
+20 pursuant to chapter 536 to review, to delay the effective date, or to disapprove and annul
+
+HB 325 7
+21 a rule are subsequently held unconstitutional, then the grant of rulemaking authority
+22 and any rule proposed or adopted after August 28, 2027, shall be invalid and void.
+�

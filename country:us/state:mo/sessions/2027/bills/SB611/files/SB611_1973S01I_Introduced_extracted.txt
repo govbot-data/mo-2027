@@ -1,0 +1,72 @@
+Title: 
+Official Title: 
+Source: versions - 1973S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 611
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SCHNELTING.
+1973S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 44.091, RSMo, and to enact in lieu thereof one new section relating to emergency
+mutual-aid agreements.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 44.091, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 44.091,
+3 to read as follows:
+1 44.091. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Law enforcement officer", any public servant
+4 having both the power and duty to make arrests for
+5 violations of any ordinance or law of this state, any state
+6 in the United States, and any federal law enforcement
+7 officer authorized to carry firearms and to make arrests for
+8 violations of the laws of the United States;
+9 (2) "Requesting entity", any law enforcement agency or
+10 entity within this state empowered by law to maintain a law
+11 enforcement agency;
+12 (3) "Sending agency", a law enforcement agency that
+13 has been requested to provide assistance by a requesting
+14 entity.
+15 2. Whenever any law enforcement agency enters into a
+16 mutual-aid arrangement or agreement with another entity as
+17 provided in section 44.090, any law enforcement officer
+
+SB 611 2
+18 assisting the requesting entity shall have the same powers
+19 of arrest as he or she has in his or her own jurisdiction
+20 and the same powers of arrest as officers of the requesting
+21 entity. Such powers shall be limited to the location where
+22 such services are requested to be provided, for the duration
+23 of the specific event, and while acting under the direction
+24 of the requesting entity's chief law enforcement officer or
+25 his or her designee.
+26 3. Any law enforcement officer assisting a requesting
+27 entity under a mutual-aid arrangement or agreement under
+28 section 44.090 shall be deemed an employee of the sending
+29 agency and shall be subject to the workers' compensation,
+30 overtime, and expense reimbursement provisions provided to
+31 him or her as an employee of the sending agency.
+32 4. Any law enforcement officer assisting a requesting
+33 entity under a mutual-aid arrangement or agreement under
+34 section 44.090 shall enjoy the same legal immunities as an
+35 officer of the requesting entity, including sovereign
+36 immunity, official immunity, and the public duty doctrine.
+37 5. All activities performed under this section are
+38 deemed to be governmental functions. The requesting entity
+39 and the sending agency, unless otherwise agreed on, shall
+40 hold harmless and indemnify each other from any and all
+41 third party liability for or on account of any death or
+42 injury to a person, or damage to property arising out of any
+43 action by the parties involved, except in cases of willful
+44 misconduct, gross negligence, or bad faith.
+45 6. Nothing in this section shall be construed to limit
+46 the powers of arrest provided to a law enforcement officer
+47 by any other law.
+✓

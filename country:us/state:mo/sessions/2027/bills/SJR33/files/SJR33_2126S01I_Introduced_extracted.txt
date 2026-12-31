@@ -1,0 +1,139 @@
+Title: 
+Official Title: 
+Source: versions - 2126S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE JOINT RESOLUTION NO. 33
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+2126S.01I KRISTINA MARTIN, Secretary
+JOINT RESOLUTION
+Submitting to the qualified voters of Missouri, an amendment repealing section 15 of article IV of
+the Constitution of Missouri, and adopting one new section in lieu thereof relating to
+the state treasurer's ability to invest.
+Be it resolved by the Senate, the House of Representatives concurring therein:
+1 That at the next general election to be held in the
+2 state of Missouri, on Tuesday next following the first Monday
+3 in November, 2028, or at a special election to be called by
+4 the governor for that purpose, there is hereby submitted to
+5 the qualified voters of this state, for adoption or
+6 rejection, the following amendment to article IV of the
+7 Constitution of the state of Missouri:
+1 Section A. Section 15, article IV, Constitution of
+2 Missouri, is repealed and one new section adopted in lieu
+3 thereof, to be known as section 15, to read as follows:
+1 Section 15. The state treasurer shall be custodian of
+2 all state funds and funds received from the United States
+3 government. The department of revenue shall take custody of
+4 and invest nonstate funds as defined herein, and other
+5 moneys authorized to be held by the department of revenue.
+6 All revenue collected and moneys received by the state which
+7 are state funds or funds received from the United States
+8 government shall go promptly into the state treasury. All
+9 revenue collected and moneys received by the department of
+10 revenue which are nonstate funds as defined herein shall be
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SJR 33 2
+11 promptly credited to the fund provided by law for that type
+12 of money. Immediately upon receipt of state or United
+13 States funds the state treasurer shall deposit all moneys in
+14 the state treasury in banking institutions selected by [him]
+15 them and approved by the governor and state auditor, and
+16 [he] they shall hold them for the benefit of the respective
+17 funds to which they belong and disburse them as provided by
+18 law. Unless otherwise provided by law, all interest
+19 received on nonstate funds shall be credited to such funds.
+20 The state treasurer shall determine by the exercise of [his]
+21 their best judgment the amount of moneys in [his] their
+22 custody that are not needed for current expenses and shall
+23 place all such moneys on time deposit, bearing interest, in
+24 banking institutions in this state selected by the state
+25 treasurer and approved by the governor and state auditor or
+26 in obligations of the United States government or any agency
+27 or instrumentality thereof maturing and becoming payable not
+28 more than [five] seven years from the date of purchase. In
+29 addition the treasurer may enter into repurchase agreements
+30 maturing and becoming payable within ninety days secured by
+31 United States Treasury obligations or obligations of United
+32 States government agencies or instrumentalities of any
+33 maturity, as provided by law. The treasurer may also invest
+34 in banker's acceptances issued by domestic commercial banks
+35 possessing the highest rating issued by a nationally
+36 recognized rating agency and in commercial paper issued by
+37 domestic corporations which has received the highest rating
+38 issued by a nationally recognized rating agency. The
+39 treasurer may also invest in municipal securities possessing
+40 one of the five highest long term ratings or the highest
+41 short term rating issued by a nationally recognized rating
+42 agency and maturing and becoming payable not more than five
+
+SJR 33 3
+43 years from the date of purchase. The treasurer may also
+44 invest in other reasonable and prudent financial instruments
+45 and securities as otherwise provided by law and approved by
+46 the governor and state auditor. Investments in banker's
+47 acceptances shall mature and become payable not more than
+48 one hundred and eighty days from the date of purchase and
+49 investments in commercial paper shall mature and become
+50 payable not more than [one hundred eighty] two hundred
+51 seventy days from the date of purchase[,]. Investments in
+52 banker's acceptances and commercial paper shall maintain the
+53 highest rating throughout the duration of the investment and
+54 meet any other requirements provided by law. The state
+55 treasurer shall prepare, maintain and adhere to a written
+56 investment policy which shall include an asset allocation
+57 plan limiting the total amount of state money which may be
+58 invested in each investment category authorized by this
+59 section. The investment and deposit of state, United States
+60 and nonstate funds shall be subject to such restrictions and
+61 requirements as may be prescribed by law. Banking
+62 institutions in which state and United States funds are
+63 deposited by the state treasurer shall give security
+64 satisfactory to the governor, state auditor and state
+65 treasurer for the safekeeping and payment of the deposits
+66 and interest thereon pursuant to deposit agreements made
+67 with the state treasurer pursuant to law. No duty shall be
+68 imposed on the state treasurer by law which is not related
+69 to the receipt, investment, custody and disbursement of
+70 state funds and funds received from the United States
+71 government. As used in the section, the term "banking
+72 institutions" shall include banks, trust companies, savings
+73 and loan associations, credit unions, production credit
+74 associations authorized by act of the United States
+
+SJR 33 4
+75 Congress, and other financial institutions which are
+76 authorized by law to accept funds for deposit or which in
+77 the case of production credit associations, issues
+78 securities. As used in this section, the term "nonstate
+79 funds" shall include all taxes and fees imposed by political
+80 subdivisions and collected by the department of revenue; all
+81 taxes which are imposed by the state, collected by the
+82 department of revenue and distributed by the department of
+83 revenue to political subdivisions; and all other moneys
+84 which are hereafter designated as "nonstate funds" to be
+85 administered by the department of revenue.
+1 Section B. Pursuant to chapter 116, and other
+2 applicable constitutional provisions and laws of this state
+3 allowing the general assembly to adopt ballot language for
+4 the submission of this joint resolution to the voters of
+5 this state, the official summary statement of this
+6 resolution shall be as follows:
+7 "Shall the Missouri Constitution be amended to:
+8 (1) Allow the state treasurer to invest in
+9 municipal securities possessing high credit
+10 ratings; and
+11 (2) Allow the state treasurer to invest in
+12 other reasonable and prudent financial
+13 instruments and securities, as otherwise
+14 provided by law and approved by the governor and
+15 state auditor?".
+✓

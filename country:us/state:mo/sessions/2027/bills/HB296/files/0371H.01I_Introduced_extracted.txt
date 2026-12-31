@@ -1,0 +1,213 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 296
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PHELPS.
+0371H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 565.079, RSMo, and section 565.002 as enacted by house bill nos. 2637 &
+3155 merged with senate bill no. 999, one hundred third general assembly, second
+regular session, and to enact in lieu thereof three new sections relating to assault on a
+health care provider, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 565.079, RSMo, and section 565.002 as enacted by house bill nos.
+2 2637 & 3155 merged with senate bill no. 999, one hundred third general assembly, second
+3 regular session, are repealed and three new sections enacted in lieu thereof, to be known as
+4 sections 565.002, 565.077, and 565.079, to read as follows:
+565.002. As used in this chapter, unless a different meaning is otherwise plainly
+2 required the following terms mean:
+3 (1) "Adequate cause", cause that would reasonably produce a degree of passion in a
+4 person of ordinary temperament sufficient to substantially impair an ordinary person's
+5 capacity for self-control;
+6 (2) "Bodily harm", physical pain or injury, illness, or any impairment of physical
+7 condition;
+8 (3) "Child", a person under eighteen years of age;
+9 (4) "Conduct", includes any act or omission;
+10 (5) "Course of conduct", a pattern of conduct composed of two or more acts, which
+11 may include communication by any means, over a period of time, however short, evidencing
+12 a continuity of purpose. Constitutionally protected activity is not included within the
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 296 2
+13 meaning of course of conduct. Such constitutionally protected activity includes picketing or
+14 other organized protests;
+15 (6) "Deliberation", cool reflection for any length of time no matter how brief;
+16 (7) "Domestic victim", a household or family member as the term "family" or
+17 "household member" is defined in section 455.010, including any child who is a member of
+18 the household or family;
+19 (8) "Emotional distress", something markedly greater than the level of uneasiness,
+20 nervousness, unhappiness, or the like which are commonly experienced in day-to-day living;
+21 (9) "Full or partial nudity", the showing of all or any part of the human genitals, pubic
+22 area, buttock, or any part of the nipple of the breast of any female person, with less than a
+23 fully opaque covering;
+24 (10) "Great bodily harm", bodily injury which creates a high probability of death, or
+25 which causes serious permanent or protracted loss or impairment of function of any bodily
+26 member or organ, or other serious bodily harm;
+27 (11) "Legal custody", the right to the care, custody and control of a child;
+28 (12) "Parent", either a biological parent or a parent by adoption;
+29 (13) "Person having a right of custody", a parent or legal guardian of the child;
+30 (14) "Photographs" or "films", the making of any photograph, motion picture film,
+31 videotape, or any other recording or transmission of the image of a person;
+32 (15) "Place where a person would have a reasonable expectation of privacy", any
+33 place where a reasonable person would believe that a person could disrobe in privacy, without
+34 being concerned that the person's undressing was being viewed, photographed or filmed by
+35 another;
+36 (16) "Special victim", any of the following:
+37 (a) A law enforcement officer assaulted in the performance of his or her official
+38 duties or as a direct result of such official duties;
+39 (b) [Emergency personnel, any paid or volunteer firefighter, emergency room,
+40 hospital, or trauma center personnel, or emergency medical technician, assaulted in the
+41 performance of his or her official duties or as a direct result of such official duties;
+42 (c)] A probation and parole officer assaulted in the performance of his or her official
+43 duties or as a direct result of such official duties;
+44 [(d)] (c) An elderly person;
+45 [(e)] (d) A person with a disability;
+46 [(f)] (e) A vulnerable person;
+47 [(g)] (f) Any jailer or corrections officer of the state or one of its political subdivisions
+48 assaulted in the performance of his or her official duties or as a direct result of such official
+49 duties;
+
+HB 296 3
+50 [(h)] (g) A highway worker in a construction or work zone as the terms "highway
+51 worker", "construction zone", and "work zone" are defined under section 304.580;
+52 [(i)] (h) Any utility worker, meaning any employee of a utility that provides gas, heat,
+53 electricity, water, steam, telecommunications services, or sewer services, whether privately,
+54 municipally, or cooperatively owned, while in the performance of his or her job duties,
+55 including any person employed under a contract;
+56 [(j)] (i) Any cable worker, meaning any employee of a cable operator, as such term is
+57 defined in section 67.2677, including any person employed under contract, while in the
+58 performance of his or her job duties; and
+59 [(k)] (j) Any employee of a mass transit system, including any employee of public
+60 bus or light rail companies, while in the performance of his or her job duties;
+61 (17) "Substantial bodily harm", bodily injury which involves a temporary but
+62 substantial disfigurement, or which causes temporary but substantial loss or impairment of the
+63 function of any bodily member or organ, or which causes a fracture of any bodily member;
+64 (18) "Sudden passion", passion directly caused by and arising out of provocation by
+65 the victim or another acting with the victim which passion arises at the time of the offense and
+66 is not solely the result of former provocation;
+67 (19) "Technological abuse conduct", an act or pattern of behavior that is intended to
+68 harm, threaten, intimidate, control, stalk, harass, monitor, except as otherwise permitted by
+69 law, another person, that occurs using any form of technology, including internet enabled
+70 devices, online platforms, computers, mobile devices, cameras and imaging programs, apps,
+71 location tracking devices, or any other emerging technologies;
+72 (20) "Trier", the judge or jurors to whom issues of fact, guilt or innocence, or the
+73 assessment and declaration of punishment are submitted for decision;
+74 (21) "Views", the looking upon of another person, with the unaided eye or with any
+75 device designed or intended to improve visual acuity, for the purpose of arousing or gratifying
+76 the sexual desire of any person.
+565.077. 1. A person commits the offense of assault on a health care provider if
+2 he or she:
+3 (1) Attempts to cause or recklessly causes physical pain to a health care
+4 provider;
+5 (2) Attempts to cause physical injury to a health care provider;
+6 (3) Knowingly causes physical pain to a health care provider;
+7 (4) Recklessly causes physical injury to a health care provider;
+8 (5) Knowingly causes physical injury to a health care provider;
+9 (6) Recklessly causes serious physical injury to a health care provider;
+10 (7) Knowingly causes serious physical injury to a health care provider; or
+
+HB 296 4
+11 (8) Attempts to cause serious physical injury to a health care provider
+12
+13 while the health care provider is performing his or her official duties or as a direct result
+14 of such official duties.
+15 2. The offense of assault on a health care provider is a:
+16 (1) Class A misdemeanor for a violation under subdivision (1) of subsection 1 of
+17 this section;
+18 (2) Class E felony for a violation under subdivision (2), (3), or (4) of subsection 1
+19 of this section;
+20 (3) Class D felony for a violation under subdivision (5) or (6) of subsection 1 of
+21 this section; or
+22 (4) Class A felony for a violation under subdivision (7) or (8) of subsection 1 of
+23 this section.
+24 3. No person who is found guilty of the offense of assault on a health care
+25 provider under subdivision (3) of subsection 1 of this section shall be granted probation
+26 or parole until he or she has served a minimum of fifteen days of incarceration for a first
+27 offense, sixty days for a second offense, or one hundred eighty days for a third or
+28 subsequent offense.
+29 4. No person who is found guilty of the offense of assault on a health care
+30 provider under subdivision (5) of subsection 1 of this section shall be granted probation
+31 or parole until he or she has served a minimum of sixty days of incarceration for a first
+32 offense or one year of incarceration for a second or subsequent offense.
+33 5. No person found guilty of the offense of assault on a health care provider
+34 under subdivision (7) of subsection 1 of this section shall be granted probation or parole
+35 until he or she has served a minimum of ten years of incarceration.
+36 6. As used in this section, the term "health care provider" means any registered
+37 nurse, nurse's assistant, physician's assistant, physician, pharmacist, psychologist,
+38 psychiatrist, emergency medical technician, advanced emergency medical technician,
+39 paramedic, firefighter, or other hospital, medical clinic, or urgent care center employee,
+40 who provides health care services or support to others who provide health care services.
+565.079. 1. As used in this section, the following terms mean:
+2 (1) "Assault offense", the offenses of murder in the first degree, murder in the second
+3 degree, voluntary manslaughter, involuntary manslaughter in the first degree, assault in the
+4 first degree, assault in the second degree, assault in the third degree, assault in the fourth
+5 degree, domestic assault in the first degree, domestic assault in the second degree, domestic
+6 assault in the third degree, domestic assault in the fourth degree, assault on a health care
+7 provider, or an attempt to commit any of these offenses, or the commission of an offense in
+
+HB 296 5
+8 another jurisdiction that if committed in this state would constitute the commission of any of
+9 the listed offenses;
+10 (2) "Persistent assault offender", a person who has been found guilty of two or more
+11 assault offenses, where such two or more offenses occurred within ten years of the occurrence
+12 of the assault offense for which the person is charged;
+13 (3) "Prior assault offender", a person who has been found guilty of one assault
+14 offense, where such prior offense occurred within five years of the occurrence of the assault
+15 offense for which the person is charged.
+16 2. No court shall suspend the imposition of sentence as to a prior or persistent assault
+17 offender pursuant to this section nor sentence such person to pay a fine in lieu of a term of
+18 imprisonment, section 557.011 to the contrary notwithstanding, nor shall such person be
+19 eligible for parole or probation until such person has served a minimum of six months'
+20 imprisonment.
+21 3. The court shall find the defendant to be a prior assault offender or persistent assault
+22 offender, if:
+23 (1) The indictment or information, original or amended, or the information in lieu of
+24 an indictment pleads all essential facts warranting a finding that the defendant is a prior
+25 assault offender or persistent assault offender; and
+26 (2) Evidence is introduced that establishes sufficient facts pleaded to warrant a
+27 finding beyond a reasonable doubt the defendant is a prior assault offender or persistent
+28 assault offender; and
+29 (3) The court makes findings of fact that warrant a finding beyond a reasonable doubt
+30 by the court that the defendant is a prior assault offender or persistent assault offender.
+31 4. In a jury trial, such facts shall be pleaded, established and found prior to
+32 submission to the jury outside of its hearing.
+33 5. In a trial without a jury or upon a plea of guilty, the court may defer the proof in
+34 findings of such facts to a later time, but prior to sentencing.
+35 6. The defendant shall be accorded full rights of confrontation and cross-examination,
+36 with the opportunity to present evidence, at such hearings.
+37 7. The defendant may waive proof of the facts alleged.
+38 8. Nothing in this section shall prevent the use of presentence investigations or
+39 commitments.
+40 9. At the sentencing hearing both the state and the defendant shall be permitted to
+41 present additional information bearing on the issue of sentence.
+42 10. The findings of guilt shall be prior to the date of commission of the present
+43 offense.
+
+HB 296 6
+44 11. The court shall not instruct the jury as to the range of punishment or allow the
+45 jury, upon a finding of guilt, to assess and declare the punishment as part of its verdict in
+46 cases of prior assault offenders or persistent assault offenders.
+47 12. Evidence of prior convictions shall be heard and determined by the trial court out
+48 of the hearing of the jury prior to the submission of the case to the jury, and shall include but
+49 not be limited to evidence of convictions received by a search of the records of the Missouri
+50 uniform law enforcement system maintained by the Missouri state highway patrol. After
+51 hearing the evidence, the court shall enter its findings thereon.
+52 13. The court shall sentence a person who has been found to be a prior assault
+53 offender and is found guilty of a class B, C, or D felony under this chapter to the authorized
+54 term of imprisonment for the class one class step higher than the offense for which the person
+55 was found guilty.
+56 14. The court shall sentence a person who has been found to be a persistent assault
+57 offender and is found guilty of a class C or D felony under this chapter to the authorized term
+58 of imprisonment for the class two steps higher than the offense for which the person was
+59 found guilty. A person found to be a persistent assault offender who is found guilty of a class
+60 B felony shall be sentenced to the authorized term of imprisonment for a class A felony.
+�

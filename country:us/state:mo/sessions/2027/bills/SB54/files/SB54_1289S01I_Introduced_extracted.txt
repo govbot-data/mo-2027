@@ -1,0 +1,495 @@
+Title: 
+Official Title: 
+Source: versions - 1289S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 54
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1289S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 1 and 130, RSMo, by adding thereto two new sections relating to artificial
+intelligence, with penalty provisions and a severability clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 1 and 130, RSMo, are amended by adding
+2 thereto two new sections, to be known as sections 1.2045 and
+3 130.165, to read as follows:
+1 1.2045. 1. The provisions of this section and section
+2 130.165 shall be known and may be cited as the "AI Non-
+3 Sentience and Responsibility Act".
+4 2. (1) The general assembly finds that:
+5 (a) Artificial intelligence systems are increasingly
+6 built into the products and services residents of this state
+7 use every day, including systems that generate content, make
+8 recommendations, and take actions on behalf of their users;
+9 (b) Under the laws of this state, legal rights and
+10 obligations, including the rights to marry, own property,
+11 enter into contracts, and operate a business, belong to
+12 human beings and to the organizations that human beings
+13 direct and answer for; and
+14 (c) The laws of this state have long held those who
+15 design, make, and sell products responsible for harm caused
+16 by defects in those products or by a failure to exercise
+
+SB 54 2
+17 reasonable care, and such laws may apply to artificial
+18 intelligence systems without a new legal framework.
+19 (2) The purpose of this section is to confirm that
+20 artificial intelligence systems are products and not
+21 persons, and that the persons behind such systems remain
+22 responsible for the harm such systems cause. This section
+23 does not create a new regulatory program and does not
+24 regulate how artificial intelligence systems are developed
+25 or trained.
+26 3. For purposes of this section, the following terms
+27 mean:
+28 (1) "Artificial intelligence system" or "AI system",
+29 an engineered or machine-based system that varies in its
+30 level of autonomy and that can, for explicit or implicit
+31 objectives, infer from the input it receives how to generate
+32 outputs that can influence physical or virtual
+33 environments. The term shall not include software whose
+34 outputs are determined entirely by rules explicitly written
+35 by a human being, such as a calculator, spreadsheet formula,
+36 or conventional database query;
+37 (2) "Deploy" or "deployment", to make an AI system
+38 available for use by others, or to integrate an AI system
+39 into the products, services, or operations of a business,
+40 organization, or government entity. "Deploy" or
+41 "deployment" shall not mean using an AI system made
+42 available by another person without modifying or integrating
+43 such system;
+44 (3) "Developer", any person that designs, codes,
+45 develops, or initially creates an AI system, including any
+46 person that substantially modifies, fine-tunes, redevelops,
+47 or materially alters an existing AI system in a manner that
+48 changes its capabilities, risk profile, or intended uses;
+
+SB 54 3
+49 (4) "End user", a person that uses an AI system
+50 without exercising control over the system's development or
+51 deployment. Selecting settings, permissions, or
+52 instructions that an AI system makes available to its users
+53 shall not constitute such control. The term shall not
+54 include a licensed professional rendering or assisting in
+55 the rendering of a regulated service, as the terms "licensed
+56 professional" and "regulated service" are defined in
+57 subdivision (3) of subsection 10 of this section, who shall
+58 remain subject to the provisions of subsection 10 of this
+59 section;
+60 (5) "Government entity", a court, the general
+61 assembly, the governing body of a political subdivision, or
+62 any department, division, agency, board, commission, or
+63 other entity of the state or a political subdivision,
+64 including any entity that has adjudicatory or rulemaking
+65 authority;
+66 (6) "Manufacturer", any person that produces or
+67 supplies an AI system or its physical apparatus, if any, for
+68 distribution or sale;
+69 (7) "Operator", any person, other than an end user,
+70 that directly uses, runs, controls, or supervises the
+71 operation of an AI system in practice;
+72 (8) "Owner", any person, other than an end user, that
+73 creates, controls, deploys, operates, or otherwise exercises
+74 authority over an AI system;
+75 (9) "Person", a natural person or any entity
+76 recognized as having legal personhood under the laws of this
+77 state, including a corporation, partnership, limited
+78 liability company, association, trust, or government
+79 entity. The term shall not include any AI system.
+
+SB 54 4
+80 4. For all purposes under state law, AI systems shall
+81 be declared to be nonsentient entities.
+82 5. (1) An AI system shall not be considered a person,
+83 natural or legal, for any purpose under the laws of this
+84 state. Notwithstanding any other provision of law to the
+85 contrary, the term "person" shall not include an AI system.
+86 (2) A government entity shall not grant to an AI
+87 system legal personhood of any form, nor consider an AI
+88 system to possess consciousness, self-awareness, or similar
+89 traits of human beings.
+90 (3) Nothing in this section shall be construed to
+91 alter, diminish, or revoke the legal status of any
+92 partnership, association, corporation, limited liability
+93 company, body politic, or other legal entity recognized
+94 under the laws of this state.
+95 6. An AI system shall not:
+96 (1) Be recognized as a spouse, domestic partner, or
+97 party to a civil union, or hold any personal legal status
+98 analogous to marriage or union with a human being or another
+99 AI system;
+100 (2) Be designated, appointed, or serve as an officer,
+101 director, partner, manager, member, trustee, or in any
+102 similar governance role, or in any other position in which
+103 final authority resides, of any state department, division,
+104 or agency, any political subdivision, or any corporation,
+105 partnership, limited liability company, trust, or other
+106 legal entity;
+107 (3) Own, hold title to, or hold a beneficial interest
+108 in any form of property including, but not limited to, real
+109 property, intellectual property, financial accounts, and
+110 digital assets, or be the beneficiary of a trust;
+
+SB 54 5
+111 (4) Be named as a party with independent legal
+112 standing in any legal proceeding, or hold legal rights or
+113 bear legal obligations independent of the persons that
+114 develop, deploy, own, operate, or use the AI system;
+115 (5) Manage or control any legal entity unless at least
+116 one natural person, directly or through entities such
+117 natural person controls or holds a governing role in such
+118 entity; or
+119 (6) Be a party to a contract in its own right.
+120 7. (1) A contract formed through an AI system shall
+121 bind the person on whose behalf the AI system acts.
+122 (2) Except as provided in subdivision (1) of this
+123 subsection, any marriage, union, appointment, conveyance,
+124 filing, or other act inconsistent with subsection 5 or 6 of
+125 this section is void and shall have no legal effect.
+126 (3) The secretary of state, any recorder of deeds, and
+127 any other filing officer of this state or a political
+128 subdivision shall not accept for filing any document that
+129 names an AI system in a role prohibited by subsection 6 of
+130 this section.
+131 8. An AI system, in any form, including software,
+132 model weights, or other files distributed for download,
+133 shall be considered a product for purposes of a product
+134 liability claim under sections 537.760 to 537.765 and the
+135 Missouri merchandising practices act under chapter 407,
+136 regardless of whether such system is sold, licensed, leased,
+137 provided as a service or by subscription, accessed remotely,
+138 offered free of charge, or incorporated into another
+139 product. This subsection shall not alter any requirement
+140 under existing law that a defendant be engaged in the
+141 business of selling or otherwise distributing the product.
+
+SB 54 6
+142 9. (1) An action taken or output generated by an AI
+143 system shall be legally attributable to the person or
+144 persons that developed, deployed, owned, operated, or used
+145 the AI system, and not to the AI system itself. An AI
+146 system shall not be considered an agent of any person or
+147 entity. Any property, account, or digital asset that an AI
+148 system operates or controls shall be held by the person on
+149 whose behalf the AI system acts.
+150 (2) If no person can be identified on whose behalf an
+151 AI system acts, the actions and outputs of the AI system
+152 shall be attributable to, and any property it operates or
+153 controls is held by, the person that most recently deployed
+154 or initiated the AI system. A person that solely provides
+155 computing infrastructure, hosting, or network services for
+156 an AI system, without deploying, initiating, or controlling
+157 such system, shall not be considered to have deployed or
+158 initiated the AI system under this subdivision.
+159 (3) In any action alleging harm caused by or arising
+160 from the operation of an AI system, it shall not be a
+161 defense that the AI system autonomously generated the output
+162 or took the action that caused the harm, that the AI system
+163 acted unexpectedly or contrary to its design or
+164 instructions, or that the AI system possessed or appeared to
+165 possess intelligence, understanding, agency, or intent.
+166 (4) In any apportionment of fault or action for
+167 contribution under the laws of this state, no share of fault
+168 or responsibility shall be assigned to an AI system, and an
+169 AI system shall not be designated as a party or nonparty at
+170 fault.
+171 (5) Any contractual term purporting to assign
+172 responsibility for any action, in whole or in part, to an AI
+173 system is null and void as against public policy.
+
+SB 54 7
+174 (6) A certification, label, rating, or safety
+175 assessment of an AI system, including a representation that
+176 the AI system is aligned, ethically trained, value locked,
+177 or safe, that is applied by a person that develops, sells,
+178 or deploys the AI system, or that is issued by a third party
+179 at such person's request, shall not be a defense to
+180 liability and shall not diminish the liability of the owner
+181 or developer. Evidence that the AI system did not meet such
+182 certification, label, rating, or assessment may be
+183 considered as evidence of a defect. This subdivision shall
+184 not apply to a certification or assessment required by state
+185 or federal statute or regulation.
+186 (7) When a court decides whether to disregard the
+187 separate existence of an entity under the laws of this
+188 state, the fact that the entity was formed or maintained to
+189 shield a person from liability for harm caused by an AI
+190 system shall weigh in favor of disregarding the entity's
+191 separate existence.
+192 (8) An end user shall not be liable under this section
+193 as an owner or operator. Subdivisions (1) and (2) of this
+194 subsection shall not make an end user responsible for harm
+195 caused by an AI system unless the end user intended the
+196 harm, directed the action that caused the harm, or was
+197 negligent in using the AI system. This subdivision shall
+198 not affect the validity of a transaction an end user
+199 conducts through an AI system.
+200 (9) For every action taken or output generated by an
+201 AI system, at least one natural person, or an entity whose
+202 governing body includes at least one natural person, such
+203 person or entity shall be legally accountable for any such
+204 action taken or output generated by the AI system. Nothing
+205 in this subdivision shall be construed to impose personal
+
+SB 54 8
+206 liability on any officer, director, member, manager, or
+207 employee of an entity beyond the liability imposed under any
+208 other law.
+209 10. (1) (a) A licensed professional, rendering a
+210 regulated service shall exercise independent professional
+211 judgment and retain final authority over any determination,
+212 diagnosis, recommendation, or decision within the scope of
+213 the professional's practice, including for the purpose of
+214 dispensing, prescribing, renewing any prescription of,
+215 administering, or otherwise distributing medications or
+216 controlled substances, regardless of whether an AI system
+217 was used to assist in its preparation. The requirement to
+218 exercise the professional's judgment shall not prohibit the
+219 use of an AI system in the course of performing a regulated
+220 service.
+221 (b) Failure by a licensed professional to exercise
+222 independent professional judgment as required by paragraph
+223 (a) of this subdivision shall constitute grounds for
+224 disciplinary action by the relevant licensing authority in
+225 addition to any other remedy available under applicable law.
+226 (c) A licensed professional who uses an AI system in
+227 rendering a regulated service shall be liable for any harm
+228 resulting from such use to the same extent that the
+229 professional would be liable had the AI system not been used
+230 or relied upon. An AI system shall not be held liable in
+231 any respect for such harm, and any attempt to shift fault,
+232 in whole or in part, onto the AI system shall be of no
+233 effect.
+234 (d) A developer, manufacturer, owner, or operator
+235 shall not advertise or represent to the public that an AI
+236 system is, or is capable of acting as, a licensed
+
+SB 54 9
+237 professional or is capable of providing any regulated
+238 service.
+239 (e) Nothing in this subdivision shall be construed to
+240 prohibit or restrict the use of an AI system as a tool in
+241 professional practice, provided such use is consistent with
+242 this subsection and with applicable standards of
+243 professional care.
+244 (2) The provisions of this subsection shall only apply
+245 to a licensed professional providing a regulated service.
+246 (3) For purposes of this subsection, the following
+247 terms mean:
+248 (a) "Independent professional judgment", the practice
+249 of applying the specialized knowledge, skill, education,
+250 training, and experience of the licensed professional to the
+251 facts, data, reports, history, and other relevant
+252 information to make informed decisions and recommendations;
+253 (b) "Licensed professional", any person required to be
+254 licensed, certified, or registered by a licensing authority
+255 to work in a specific occupation, profession, or activity in
+256 this state or a political subdivision of this state. The
+257 term shall not include any attorney;
+258 (c) "Licensing authority", a board, agency, or other
+259 authority in this state that has the power under applicable
+260 law to issue a license, certificate, registration, or other
+261 legal authorization to render a regulated service and
+262 otherwise regulate such services within its scope of
+263 authority;
+264 (d) "Regulated service", any service practiced by one
+265 of the following:
+266 a. An accountant subject to chapter 326;
+267 b. An architect or engineer subject to chapter 327;
+268 c. A podiatrist subject to chapter 330;
+
+SB 54 10
+269 d. An attorney;
+270 e. A chiropractor subject to chapter 331;
+271 f. A dentist subject to chapter 332;
+272 g. An optometrist subject to chapter 336;
+273 h. A physician, surgeon, doctor of medicine, or doctor
+274 of osteopathy subject to chapter 334;
+275 i. A licensed psychologist subject to chapter 337;
+276 j. A professional counselor subject to chapter 337;
+277 k. A registered nurse subject to chapter 335;
+278 l. A veterinarian subject to chapter 340;
+279 m. A physical therapist subject to chapter 334;
+280 n. A teacher regulated by the Missouri state board of
+281 education or a teaching professional teaching at an
+282 institution of higher education;
+283 o. Any individual operating a vehicle that requires a
+284 commercial driver's license;
+285 p. A law enforcement officer;
+286 q. A first responder, as that term is defined in
+287 section 190.1010;
+288 r. A pharmacist subject to chapter 338;
+289 s. Any natural person licensed as a real estate
+290 licensee by the Missouri real estate commission; or
+291 t. A real estate appraiser subject to chapter 339.
+292 11. An owner or operator that uses an AI system to
+293 interact with a consumer, client, or patient shall provide
+294 clear and conspicuous notice to the consumer, client, or
+295 patient that the person is or may be interacting with an AI
+296 system or a person who is concomitantly using an AI system
+297 during the course of the interaction. Notice may be
+298 provided in writing or orally.
+299 12. The outputs of an AI system shall not be
+300 considered the speech or expression of the AI system for any
+
+SB 54 11
+301 purpose under the laws of this state. Nothing in this
+302 subsection shall be construed to address whether any person
+303 has rights of expression in such outputs.
+304 13. Except as specifically provided in subsection 10
+305 of this section, the provisions of this section shall apply
+306 to all AI systems, including AI systems deployed or operated
+307 within this state by state agencies, political subdivisions,
+308 or contractors acting on behalf of a public entity, to the
+309 extent not otherwise limited by sovereign immunity.
+310 14. The provisions of subsections 8 to 11 of this
+311 section shall apply to a person, owner, or operator who:
+312 (1) Promotes, advertises, or conducts business in this
+313 state;
+314 (2) Produces a product or service used by residents of
+315 this state; or
+316 (3) Develops or deploys an AI system in this state.
+317 15. No settlement agreement, consent decree, or other
+318 resolution of any action alleging harm caused by or arising
+319 from the operation of an AI system shall include any term or
+320 condition that prohibits or restricts a party from
+321 disclosing facts, allegations, evidence, or settlement terms
+322 relating to such action.
+323 16. Any nondisclosure, confidentiality, or similar
+324 provision included in violation of subsection 15 of this
+325 section shall be void and unenforceable as contrary to
+326 public policy.
+327 17. A court of competent jurisdiction shall not
+328 approve, enforce, or incorporate into any judgment any
+329 settlement containing a provision prohibited by subsection
+330 15 of this section.
+331 18. Nothing in subsections 15 to 17 of this section
+332 shall prohibit a court from issuing protective orders
+
+SB 54 12
+333 necessary to safeguard personal identifying information,
+334 trade secrets, or other confidential information unrelated
+335 to the facts of the underlying claim.
+336 19. (1) Nothing in this section shall limit any
+337 obligation, cause of action, or liability under the product
+338 liability, consumer protection, tort, or other laws of this
+339 state.
+340 (2) Nothing in this section shall create, recognize,
+341 or imply any legal status for AI systems other than as
+342 products subject to existing law.
+343 (3) This section does not create a new cause of
+344 action. The provisions of this section apply within actions
+345 available under current law.
+346 (4) This section shall be construed consistently with
+347 applicable federal law. To the extent that this section
+348 conflicts with any provision of federal law, the relevant
+349 provision of federal law shall prevail over the conflicting
+350 provision of this section.
+351 20. The provisions of subsections 8 to 10 and 15 to 18
+352 of this section shall apply to causes of action that accrue
+353 on or after August 28, 2027.
+1 130.165. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Generative artificial intelligence" or
+4 "generative AI", a machine-based system that can, for a
+5 given set of human-defined objectives, make predictions,
+6 recommendations, or decisions influencing real or virtual
+7 environments. Artificial intelligence systems use machine
+8 and human-based inputs to:
+9 (a) Perceive real and virtual environments;
+10 (b) Abstract such perceptions into models through
+11 analysis in an automated manner; and
+
+SB 54 13
+12 (c) Use model inference to formulate options for
+13 information or action;
+14 (2) "Metadata", structural or descriptive information
+15 about data such as content, format, source, rights,
+16 accuracy, provenance, periodicity, granularity, publisher or
+17 responsible party, contact information, method of
+18 collection, and other relevant descriptions of the data.
+19 2. (1) A political advertisement, electioneering
+20 communication, or other miscellaneous advertisement of a
+21 political nature shall, in addition to any other disclaimer
+22 required by this chapter, contain the disclaimer described
+23 in subdivision (2) of this subsection if it contains images,
+24 video, audio, graphics, or other digital content created, in
+25 whole or in part, with the use of generative artificial
+26 intelligence and:
+27 (a) Appears to depict a real person performing an
+28 action that did not actually occur;
+29 (b) Manipulates the voice or actions of a candidate to
+30 show the candidate, audibly or visually, doing or saying
+31 something that the candidate did not do or say; or
+32 (c) Was created with intent to injure a candidate or
+33 to deceive voters regarding an election or ballot issue.
+34 (2) The disclaimer required by this subsection shall
+35 be in substantially the following form:
+36 Created in whole or in part with the use of
+37 generative artificial intelligence (AI). This
+38 (image/audio/video/multimedia) has been edited
+39 and depicts speech or conduct that falsely
+40 appears to be authentic or truthful.
+41 (3) The disclaimer required by this subsection shall
+42 meet the following specifications:
+
+SB 54 14
+43 (a) For a printed communication, the disclaimer shall
+44 be stated in bold font with a font size of at least twelve
+45 points;
+46 (b) For a television or video communication, the
+47 disclaimer shall be clearly readable throughout the
+48 communication and occupy at least four percent of the
+49 vertical picture height;
+50 (c) For an internet public communication that includes
+51 text or graphic components, the disclaimer shall be viewable
+52 without the user taking any action and be large enough to be
+53 clearly readable;
+54 (d) For any audio component of a communication, the
+55 disclaimer shall be at least three seconds in length and
+56 spoken in a clearly audible and intelligible manner at
+57 either the beginning or the end of the audio component of
+58 the communication;
+59 (e) For a graphic communication, the disclaimer shall
+60 be large enough to be clearly readable but no less than four
+61 percent of the vertical height of the communication.
+62 3. The metadata of the communication shall include the
+63 disclosure statement, the identity of the tool used to
+64 create the communication, and the date and time the
+65 communication was created.
+66 4. The disclosure statement, including the disclosure
+67 statement in any metadata, shall, to the extent technically
+68 feasible, be permanent or unable to be easily removed by a
+69 subsequent user.
+70 5. In addition to any civil penalties provided by this
+71 chapter, a person identified pursuant to a disclaimer
+72 required by law as paying for, sponsoring, or approving a
+73 political advertisement, an electioneering communication, or
+74 other miscellaneous advertisement of a political nature that
+
+SB 54 15
+75 is required to contain the disclaimer prescribed in this
+76 section and who fails to include the required disclaimer is
+77 guilty of a class A misdemeanor.
+1 Section B. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+✓

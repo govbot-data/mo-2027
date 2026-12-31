@@ -1,0 +1,1137 @@
+Title: 
+Official Title: 
+Source: versions - 1119S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 226
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1119S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto ten new sections relating to artificial intelligence,
+with penalty provisions and a severability clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 ten new sections, to be known as sections 407.3700, 407.3703,
+3 407.3706, 407.3709, 407.3712, 407.3715, 407.3718, 407.3721,
+4 407.3724, and 407.3730, to read as follows:
+1 407.3700. 1. Sections 407.3700 to 407.3730 shall be
+2 known and may be cited as the "Frontier Artificial
+3 Intelligence Transparency and Safety Act".
+4 2. As used in sections 407.3703 to 407.3730, the
+5 following terms mean:
+6 (1) "Affiliate", a person controlling, controlled by,
+7 or under common control with a specified person, directly or
+8 indirectly, through one or more intermediaries;
+9 (2) "Appropriate redaction", a redaction that a
+10 frontier developer makes to a document published or
+11 transmitted under sections 407.3703 to 407.3730, when
+12 necessary to:
+13 (a) Protect public safety;
+14 (b) Protect the national security of the United States;
+15 (c) Protect trade secrets, as defined in section
+16 417.453;
+
+SB 226 2
+17 (d) Protect a frontier developer's cybersecurity;
+18 (e) Protect the privacy of employees or customers; or
+19 (f) Comply with any state or federal law, if
+20 applicable;
+21 (3) "Artificial intelligence model", an engineered or
+22 machine-based system that varies in its level of autonomy
+23 and that can, for explicit or implicit objectives, infer
+24 from the input it receives how to generate outputs that can
+25 influence physical or virtual environments. The term shall
+26 not include any software whose outputs are determined
+27 entirely by rules explicitly written by a human being, such
+28 as a calculator, spreadsheet formula, or conventional
+29 database query;
+30 (4) "Catastrophic capability threshold", a level of
+31 capability, specified in a large frontier developer's
+32 frontier AI framework under subdivision (2) of subsection 1
+33 of section 407.3703, at which a frontier model could
+34 meaningfully assist in or carry out any of the conduct
+35 described in paragraphs (a) to (d) of subdivision (5) of
+36 this subsection;
+37 (5) "Catastrophic risk", a foreseeable and material
+38 risk that a frontier developer's development, storage, use,
+39 or deployment of a frontier model will materially contribute
+40 to the death of, or serious injury to, more than fifty
+41 people or cause more than one billion dollars in damages to
+42 or loss of property arising from a single incident involving
+43 a frontier model doing any of the following:
+44 (a) Providing assistance in the creation or release of
+45 a chemical, biological, radiological, or nuclear weapon;
+46 (b) Engaging in conduct with no adequate human
+47 oversight, intervention, or supervision that is either a
+48 cyberattack or, if the conduct has been committed by a
+
+SB 226 3
+49 human, would constitute an offense under sections 569.095 to
+50 569.099, murder or assault under chapter 565, or stealing
+51 under section 570.030;
+52 (c) Attempting, or materially aiding an attempt, to
+53 overthrow the government of the United States or of this
+54 state, or seize control of or damage any critical
+55 infrastructure; or
+56 (d) Evading the control of its frontier developer or
+57 user.
+58 "Catastrophic risk" shall not include a foreseeable and
+59 material risk from any information that a frontier model
+60 outputs if the information is otherwise publicly accessible
+61 in a substantially similar form from a source other than the
+62 foundation model, from a lawful activity of the federal
+63 government, or from harm caused by a frontier model in
+64 combination with other software if the frontier model did
+65 not materially contribute to the harm. For purposes of this
+66 subdivision, a loss in the value of equity shall not be
+67 considered damage to or loss of property;
+68 (6) "Covered employee", an individual who performs
+69 services for, and under the control and direction of, a
+70 frontier developer for wages or other remuneration,
+71 including a former employee and a natural person engaged as
+72 an independent contractor to carry out duties in furtherance
+73 of the frontier developer's business;
+74 (7) "Critical infrastructure", any vital systems or
+75 assets in this state, whether physical or virtual, that such
+76 systems or assets' incapacity or destruction would have a
+77 debilitating impact on public health or safety, including
+78 energy, water, communications, transportation, financial,
+79 health care, agricultural, and emergency services systems;
+
+SB 226 4
+80 (8) "Critical safety incident", any of the following:
+81 (a) Unauthorized access to, or unauthorized
+82 modification, inadvertent release, or exfiltration of, the
+83 model weights of a frontier model;
+84 (b) The materialization of a catastrophic risk, or an
+85 action that, if not interrupted, could reasonably be
+86 expected to result in the materialization of a catastrophic
+87 risk;
+88 (c) Loss of control of a frontier model causing death
+89 or serious physical injury;
+90 (d) Conduct by a frontier model that attempts, through
+91 deceptive techniques or other means, to circumvent, disable,
+92 or evade a technical or organizational control of the
+93 model's frontier developer that limits the model's access to
+94 systems, resources, or data, provides for its suspension or
+95 modification, or monitors its conduct or capabilities, other
+96 than in an evaluation designed to elicit such conduct in
+97 which the conduct remains confined to the evaluation
+98 environment; or
+99 (e) A model extraction attack;
+100 (9) "Deploy" or "deployment", making a frontier model
+101 available for use, modification, copying, or combination
+102 with other software:
+103 (a) Externally, to a third party; or
+104 (b) Internally, to the frontier developer's own
+105 employees, contractors, or affiliates, other than solely for
+106 testing in a controlled evaluation environment.
+107 "Deploy" or "deployment" shall not include making a frontier
+108 model available to a third party, including a qualified
+109 auditor, for the primary purpose of developing or evaluating
+110 a frontier model;
+
+SB 226 5
+111 (10) "Development" or "develop", designing, training,
+112 fine-tuning, substantially modifying, or taking any other
+113 action that increases the capabilities of a frontier model.
+114 "Development" or "develop" shall not include activities
+115 necessary to comply with a court order issued under section
+116 407.3724;
+117 (11) "Foundation model", an artificial intelligence
+118 model that is:
+119 (a) Trained on a broad data set;
+120 (b) Designed to generate a wide range of outputs; and
+121 (c) Adaptable to perform a wide range of distinctive
+122 tasks;
+123 (12) "Frontier AI framework", documented technical and
+124 organizational protocols required under section 407.3703 to
+125 manage, assess, and mitigate catastrophic risks;
+126 (13) "Frontier developer", a person who has developed,
+127 or develops or maintains a frontier model. "Frontier
+128 developer" shall not include any institution of higher
+129 education to the extent such institution develops or uses a
+130 frontier model exclusively for academic research;
+131 (14) "Frontier model", a foundation model that was
+132 developed using a quantity of computing power greater than
+133 ten raised to the twenty-sixth power integer or floating-
+134 point operations. The quantity of computing power shall
+135 include computing used for the initial development stage and
+136 any subsequent modifications the frontier developer applies
+137 to a preceding foundation model;
+138 (15) "Imminent catastrophic risk", a risk of the
+139 materialization of a catastrophic risk that is present and
+140 not speculative, as shown by specific and articulable facts,
+141 even if the harm may not occur until a later time;
+
+SB 226 6
+142 (16) "Large frontier developer", a frontier developer
+143 that, together with its affiliates, collectively had gross
+144 revenues in excess of five hundred million dollars relating
+145 to any artificial intelligence model development in the
+146 preceding calendar year or spent more than one billion
+147 dollars in the preceding calendar year on artificial
+148 intelligence model research and development;
+149 (17) "Model extraction attack", an actual or suspected
+150 campaign in which automated or coordinated querying of a
+151 frontier model whose model weights are not publicly
+152 available is used at a volume and structure that
+153 substantially exceeds ordinary use and is directed at a
+154 specific set of model capabilities, where the querying is
+155 carried out through fraudulent or materially false
+156 registration, identity, or payment information, or through
+157 evasion of technical access controls the frontier developer
+158 has implemented. "Model extraction attack" shall not
+159 include good-faith security research, red-teaming,
+160 evaluation, or any lawful activity by the federal government
+161 or this state;
+162 (18) "Model weight", a numerical parameter in a
+163 frontier model that is adjusted through development and that
+164 helps determine how inputs are transformed into outputs;
+165 (19) "Person", any natural person, corporation,
+166 partnership, limited liability company, association, trust,
+167 or other legal or commercial entity, whether or not a
+168 citizen or domiciliary of this state and whether or not
+169 organized under the laws of this state;
+170 (20) "Pre-deployment evaluation", testing that:
+171 (a) Is required by the large frontier developer's
+172 frontier AI framework;
+
+SB 226 7
+173 (b) Is conducted on the version of the frontier model
+174 to be deployed, with safeguards configured as they will be
+175 at deployment;
+176 (c) Tests for each type of catastrophic risk described
+177 in paragraphs (a) to (d) of subdivision (5) of this
+178 subsection; and
+179 (d) Includes adversarial testing, meaning deliberate
+180 attempts to circumvent safeguards by qualified testers at
+181 least one of whom is an independent third party;
+182 (21) "Property", any tangible or intangible property;
+183 (22) "Qualified auditor", a person included on the
+184 list maintained by the attorney general under subsection 1
+185 of section 407.3715;
+186 (23) "Retaliatory action", an adverse action taken by
+187 a frontier developer or its agent to discharge, suspend,
+188 demote, threaten, penalize, or in any other manner
+189 discriminate against a covered employee in the terms and
+190 conditions of employment, or an action or threat that would
+191 adversely affect a former covered employee's current or
+192 future employment;
+193 (24) "Substantially modified", a modification to a
+194 frontier model that meets the criteria for substantial
+195 modification set forth in the large frontier developer's
+196 frontier AI framework under subdivision (9) of subsection 1
+197 of section 407.3703.
+1 407.3703. 1. No later than January 1, 2028, or ninety
+2 days after a person first qualifies as a large frontier
+3 developer, whichever is later, and before deploying any
+4 frontier model after that date, a large frontier developer
+5 shall write, implement, comply with, and clearly and
+6 conspicuously publish on its internet website, with
+7 appropriate redactions, a frontier AI framework that
+
+SB 226 8
+8 identifies the frontier models to which the framework
+9 applies and describes how the large frontier developer:
+10 (1) Incorporates national standards, international
+11 standards, and industry-consensus best practices, and
+12 explains any departure from such standards or practices;
+13 (2) Defines catastrophic capability thresholds, which
+14 may include multiple tiers, and assesses whether a frontier
+15 model meets or exceeds any such threshold;
+16 (3) Applies mitigations to address catastrophic risks
+17 based on the results of the assessments described in
+18 subdivision (2) of this subsection;
+19 (4) Reviews assessments of catastrophic risk and the
+20 adequacy of mitigations as part of each decision to deploy a
+21 frontier model, consistent with section 407.3709;
+22 (5) Uses third parties to assess catastrophic risks
+23 and the effectiveness of mitigations of such catastrophic
+24 risks;
+25 (6) Implements cybersecurity practices to secure
+26 unreleased model weights from unauthorized access,
+27 modification, or transfer by internal or external parties;
+28 (7) Identifies and responds to critical safety
+29 incidents;
+30 (8) Assesses and manages catastrophic risk resulting
+31 from internal deployment of its frontier models, including
+32 risks resulting from a frontier model circumventing
+33 oversight mechanisms;
+34 (9) Determines when the framework shall be updated and
+35 when a frontier model is substantially modified;
+36 (10) Maintains the technical and organizational
+37 capability to restrict access to, roll back, or suspend the
+38 development or deployment of a frontier model within twenty-
+
+SB 226 9
+39 four hours, including complying with a court order issued
+40 under section 407.3724;
+41 (11) Institutes internal governance practices to
+42 ensure implementation of the framework; and
+43 (12) Identifies the corporate officer primarily
+44 responsible for implementing the framework.
+45 2. A large frontier developer shall transmit an
+46 unredacted copy of its frontier AI framework to the attorney
+47 general at the time the framework is first published.
+48 3. (1) A large frontier developer shall review its
+49 frontier AI framework at least once each calendar year and
+50 shall update the frontier AI framework whenever one of its
+51 frontier models are substantially modified.
+52 (2) No later than fifteen days after making a material
+53 modification to its frontier AI framework, a large frontier
+54 developer shall transmit the modified framework to the
+55 attorney general with a description of the changes. No
+56 later than thirty days after making the modification, the
+57 large frontier developer shall clearly and conspicuously
+58 publish the modified framework, with appropriate redactions,
+59 and a justification for the modification on its internet
+60 website.
+61 4. At least once each calendar year, a large frontier
+62 developer shall submit to the attorney general a statement,
+63 signed by the corporate officer identified under subdivision
+64 (12) of subsection 1 of this section, certifying the large
+65 frontier developer's compliance with its current frontier AI
+66 framework.
+67 5. Failure to write, implement, or comply with a
+68 frontier AI framework that addresses each element of
+69 subsection 1 of this section shall constitute a violation of
+70 this section.
+
+SB 226 10
+71 6. (1) A frontier developer shall not make a
+72 materially false or misleading statement about any
+73 catastrophic risk from its frontier models or its management
+74 of such catastrophic risk.
+75 (2) A large frontier developer shall not make a
+76 materially false or misleading statement about its
+77 implementation of, or compliance with, its frontier AI
+78 framework.
+79 (3) This subsection shall not apply to a statement
+80 that was made in good faith and was reasonable under the
+81 circumstances.
+1 407.3706. 1. Before, or concurrently with, deploying
+2 a new frontier model or a substantially modified version of
+3 an existing frontier model, a frontier developer shall
+4 clearly and conspicuously publish on its internet website a
+5 transparency report containing all of the following:
+6 (1) The website address of the frontier developer;
+7 (2) A mechanism that enables any natural person to
+8 communicate with the frontier developer;
+9 (3) The release date of the frontier model;
+10 (4) The languages supported by the frontier model;
+11 (5) The types of output the frontier model can
+12 produce, such as text, images, audio, or video;
+13 (6) The intended uses of the frontier model; and
+14 (7) Any generally applicable restrictions of
+15 conditions relating to the use of the frontier model.
+16 2. If a large frontier developer deploys a frontier
+17 model that is materially more capable of contributing to a
+18 catastrophic risk than any frontier model the large frontier
+19 developer has previously deployed, or if a large frontier
+20 developer deploys a frontier model with safeguards against
+21 any catastrophic risk that are materially weaker than the
+
+SB 226 11
+22 safeguards the large frontier developer applied to a
+23 previously deployed frontier model of comparable or greater
+24 capability, the transparency report required under
+25 subsection 1 of this section shall also include summaries of
+26 all of the following:
+27 (1) The assessments of catastrophic risk conducted
+28 under the large frontier developer's frontier AI framework
+29 and the results of those assessments, including observations
+30 about the frontier model's capabilities and limitations;
+31 (2) Whether, and the extent to which, the deployment
+32 changes the large frontier developer's assessment of a
+33 catastrophic risk compared with prior published assessments
+34 of previously deployed frontier models;
+35 (3) The extent to which third-party evaluators were
+36 involved; and
+37 (4) The deployment determination prepared under
+38 section 407.3709, if applicable.
+39 3. (1) No later than one hundred eighty days after
+40 January 1, 2028, or one hundred eighty days after a person
+41 first qualifies as a large frontier developer, whichever is
+42 later, and at least once every one hundred eighty days
+43 thereafter, a large frontier developer shall clearly and
+44 conspicuously publish on its internet website, with
+45 appropriate redactions, a risk report that provides an
+46 overall assessment of the catastrophic risks posed by:
+47 (a) Any frontier model the large frontier developer
+48 deploys externally; and
+49 (b) Any frontier model the large frontier developer
+50 deploys internally whose capabilities materially exceed
+51 those of any frontier model the large frontier developer has
+52 deployed externally.
+53 (2) Each risk report shall include, at a minimum:
+
+SB 226 12
+54 (a) A summary of whether the frontier models have
+55 capabilities relevant to catastrophic risk, addressing each
+56 type of catastrophic risk described in paragraphs (a) to (d)
+57 of subdivision (5) of subsection 2 of section 407.3700, and
+58 describing any material change in those capabilities since
+59 the previous risk report;
+60 (b) A description of the key threat models the large
+61 frontier developer tracks, how observed capabilities relate
+62 to each threat model, and the key mitigations the large
+63 frontier developer has implemented;
+64 (c) An assessment of the remaining level of each type
+65 of catastrophic risk after accounting for mitigations, with
+66 sufficient explanation of the evidence and reasoning to
+67 allow a reasonable person to understand the basis for the
+68 assessment; and
+69 (d) For each risk report after the first report, a
+70 comparison of the assessed level of each type of
+71 catastrophic risk with the level assessed in the previous
+72 risk report.
+73 4. At least once every three months, or under another
+74 reasonable schedule agreed to by the attorney general and a
+75 large frontier developer, a large frontier developer shall
+76 transmit to the attorney general, through the mechanism
+77 established under subsection 2 of section 407.3712, a
+78 summary of any assessment of catastrophic risk resulting
+79 from the internal or external deployment of its frontier
+80 models.
+81 5. If a frontier developer makes an appropriate
+82 redaction to a document published under sections 407.3700 to
+83 407.3730, the frontier developer shall describe the
+84 character of and justification for the redaction in the
+85 published version of the document, to the extent permitted
+
+SB 226 13
+86 by the concerns that justify the redaction, and shall retain
+87 the unredacted information for five years.
+1 407.3709. 1. Beginning January 1, 2028, a large
+2 frontier developer shall not deploy a frontier model, or a
+3 substantially modified version of a frontier model, if any
+4 of the following applies:
+5 (1) The large frontier developer has not completed a
+6 pre-deployment evaluation for each type of catastrophic risk;
+7 (2) The pre-deployment evaluation shows that the
+8 frontier model meets or exceeds a catastrophic capability
+9 threshold and the large frontier developer's safeguards do
+10 not meet every requirement of subsection 2 of this section;
+11 (3) The large frontier developer has actual knowledge
+12 of information showing that the frontier model, as it will
+13 be deployed, meets or exceeds a catastrophic capability
+14 threshold despite its safeguards, and the large frontier
+15 developer has not corrected the problem and confirmed the
+16 correction by retesting. Such information includes
+17 evaluation results, a critical safety incident, a finding by
+18 a qualified auditor, or a disclosure by a covered employee;
+19 or
+20 (4) The most recent audit report issued under section
+21 407.3715 finds that the large frontier developer's
+22 safeguards for the frontier model do not meet the
+23 requirements of subsection 2 of this section, and the
+24 finding has not been resolved by a subsequent audit report.
+25 2. Safeguards for a frontier model that meet or exceed
+26 a catastrophic capability threshold shall satisfy this
+27 subsection only if all of the following apply:
+28 (1) The safeguards are described in the large frontier
+29 developer's frontier AI framework;
+
+SB 226 14
+30 (2) In adversarial testing during the pre-deployment
+31 evaluation, the frontier model with safeguards in place did
+32 not provide capability at or above the catastrophic
+33 capability threshold, and each failure identified during
+34 testing was corrected and retested before deployment;
+35 (3) The model weights are secured as required by the
+36 large frontier developer's frontier AI framework, and the
+37 model weights are not made publicly available unless the pre-
+38 deployment evaluation shows that the frontier model remains
+39 below every catastrophic capability threshold even after its
+40 safeguards are removed or altered through fine-tuning; and
+41 (4) The large frontier developer is able to detect any
+42 misuse of the frontier model after deployment and to
+43 restrict, roll back, or suspend the frontier model within
+44 twenty-four hours.
+45 3. Before deploying a frontier model that meets or
+46 exceeds a catastrophic capability threshold, a large
+47 frontier developer shall prepare a written deployment
+48 determination, signed by the corporate officer identified
+49 under subdivision (12) of subsection 1 of section 407.3703,
+50 that:
+51 (1) Lists each pre-deployment evaluation and its
+52 results compared with each catastrophic capability threshold;
+53 (2) Describes the safeguards applied and how each
+54 requirement of subsection 2 of this section is met; and
+55 (3) States the officer's conclusion that deployment is
+56 permitted under this section.
+57 4. A large frontier developer shall transmit the
+58 unredacted deployment determination to the attorney general
+59 at least ten days before the deployment, and shall retain
+60 the determination for five years.
+61 5. This section shall not apply to:
+
+SB 226 15
+62 (1) Deployment solely for testing in a controlled
+63 evaluation environment;
+64 (2) Providing a frontier model to a qualified auditor
+65 for an audit or evaluation under section 407.3715; or
+66 (3) Providing a frontier model to the United States
+67 government for a national security evaluation.
+68 6. A large frontier developer that complied with
+69 subsections 1 to 4 of this section in good faith shall not
+70 be in violation of this section solely because the frontier
+71 model is later found to meet or exceed a catastrophic
+72 capability threshold or a catastrophic risk later
+73 materializes. The large frontier developer shall remain
+74 subject to subdivision (3) of subsection 1 of this section
+75 once it has actual knowledge of such information.
+1 407.3712. 1. No later than January 1, 2028, the
+2 attorney general shall establish a mechanism by which a
+3 frontier developer, a covered employee, or a member of the
+4 public may report a critical safety incident. The mechanism
+5 shall allow the report to include:
+6 (1) The date of the critical safety incident;
+7 (2) The reasons the incident qualifies as a critical
+8 safety incident;
+9 (3) A short and plain statement describing the
+10 critical safety incident; and
+11 (4) Whether the incident was associated with internal
+12 deployment of a frontier model.
+13 2. No later than January 1, 2028, the attorney general
+14 shall establish a mechanism by which a large frontier
+15 developer may confidentially submit the summaries required
+16 under subsection 5 of section 407.3706. The attorney
+17 general shall limit access to such summaries to personnel
+18 with authorized access to the information and shall take all
+
+SB 226 16
+19 reasonable precautions to protect the summaries from
+20 unauthorized access.
+21 3. (1) A frontier developer shall report any critical
+22 safety incident pertaining to one or more of its frontier
+23 models to the attorney general within seventy-two hours of
+24 discovering the critical safety incident or discovering
+25 facts that would lead the frontier developer to form a
+26 reasonable belief that a critical safety incident has
+27 occurred.
+28 (2) If a frontier developer discovers that a critical
+29 safety incident poses an imminent risk of death or serious
+30 physical injury, the frontier developer shall disclose the
+31 incident within twenty-four hours to the attorney general
+32 and to any law enforcement or public safety agency with
+33 appropriate jurisdiction. A timely disclosure under this
+34 subdivision satisfies the reporting requirement of
+35 subdivision (1) of this subsection for the same incident.
+36 (3) A frontier developer that discovers additional
+37 information about a critical safety incident after filing a
+38 report under this subsection may file an amended report.
+39 4. The attorney general shall review critical safety
+40 incident reports submitted by frontier developers and may
+41 review reports submitted by covered employees and members of
+42 the public.
+43 5. The attorney general may transmit critical safety
+44 incident reports, audit and evaluation reports received
+45 under section 407.3715, and disclosures by covered employees
+46 to the general assembly, the governor, the federal
+47 government, or appropriate state agencies. In doing so, the
+48 attorney general shall consider any risk to trade secrets,
+49 public safety, the cybersecurity of a frontier developer, or
+50 national security.
+
+SB 226 17
+51 6. Beginning January 1, 2029, and annually thereafter,
+52 the attorney general shall produce a report containing
+53 anonymous and aggregated information about critical safety
+54 incidents and disclosures by covered employees reviewed by
+55 the attorney general since the preceding report. The report
+56 shall not include information that would compromise the
+57 trade secrets or cybersecurity of a frontier developer, the
+58 confidentiality of a covered employee, public safety, or
+59 national security, or any information that shall be kept a
+60 closed record under chapter 610. The attorney general shall
+61 submit the report to the general assembly and the governor.
+1 407.3715. 1. (1) No later than January 1, 2028, the
+2 attorney general shall publish qualification standards for,
+3 and shall maintain on the attorney general's internet
+4 website a current list of, qualified auditors. A person,
+5 including an institution of higher education or a nonprofit
+6 organization, may apply to be included on the list.
+7 (2) The attorney general shall include an applicant on
+8 the list if the applicant demonstrates that it:
+9 (a) Has no financial relationship with, or operational
+10 or management dependence on, a frontier developer to be
+11 audited or evaluated, that impairs its independence;
+12 (b) Employs or engages personnel with sufficient
+13 technical expertise to assess the catastrophic risks posed
+14 by frontier models;
+15 (c) Has sufficient staff, resources, and cybersecurity
+16 to conduct audits and evaluations; and
+17 (d) Has disclosed to the attorney general any
+18 financial relationship with, or operational or management
+19 dependence on, any frontier developer, and agrees to
+20 disclose any such relationship arising after inclusion on
+21 the list within thirty days.
+
+SB 226 18
+22 (3) The attorney general shall also include on the
+23 list any person licensed or designated to audit or verify
+24 frontier developers pursuant to the rules by the attorney
+25 general under section 407.3718.
+26 (4) After providing written notice and a reasonable
+27 opportunity to respond, the attorney general may remove a
+28 person from the list if the person no longer meets the
+29 requirements of this subsection, made a materially false or
+30 misleading statement in an application, audit report, or
+31 evaluation, materially breached a security protocol imposed
+32 under this section, or engaged in gross negligence or
+33 willful misconduct in conducting an audit or evaluation.
+34 Within five days after removing the person from the list,
+35 the attorney general shall notify each large frontier
+36 developer that has retained the person, and the large
+37 frontier developer shall retain another qualified auditor
+38 within thirty days after receiving the notice.
+39 2. (1) Beginning January 1, 2028, or ninety days
+40 after a person first qualifies as a large frontier
+41 developer, whichever is later, a large frontier developer
+42 shall retain a qualified auditor at least once every six
+43 months to perform an independent audit of the large frontier
+44 developer's compliance with sections 407.3700 to 407.3730.
+45 The audit shall be conducted consistent with generally
+46 accepted auditing standards and best practices.
+47 (2) A large frontier developer shall not retain a
+48 qualified auditor if either the large frontier developer or
+49 the qualified auditor has a financial interest in the
+50 other. A large frontier developer may compensate a
+51 qualified auditor at reasonable market rates but shall not
+52 condition any payment, or the amount of any payment, on the
+53 results of the audit.
+
+SB 226 19
+54 (3) The qualified auditor shall be granted access to
+55 all materials reasonably necessary to perform the audit,
+56 including all unredacted versions of materials published or
+57 transmitted under sections 407.3700 to 407.3730. To protect
+58 trade secrets and confidential business information,
+59 cybersecurity, national security, or public safety, a large
+60 frontier developer may impose reasonable security protocols
+61 on the qualified auditor that do not materially impair the
+62 audit, including restrictions on note taking, copying,
+63 retaining, or removing materials, requirements for on-
+64 premises review, and confidentiality requirements.
+65 (4) The qualified auditor shall produce a report that
+66 includes all of the following:
+67 (a) Whether the large frontier developer has
+68 substantially complied with sections 407.3700 to 407.3730
+69 and with its frontier AI framework, and a description of any
+70 noncompliance, the stated reasons for it, and
+71 recommendations for correcting it;
+72 (b) Whether the frontier AI framework, as written,
+73 substantially reduces the likelihood of a catastrophic risk
+74 materializing, and whether it requires additional detail to
+75 allow compliance to be assessed;
+76 (c) Whether the large frontier developer's statements
+77 to the public or to any governmental entity about any
+78 catastrophic risk, its management of the catastrophic risk,
+79 or its compliance with its frontier AI framework are
+80 inconsistent with the auditor's findings;
+81 (d) The adequacy of the large frontier developer's
+82 security measures, including its ability to restrict, roll
+83 back, or suspend a frontier model as required by subdivision
+84 (10) of subsection 1 of section 407.3703;
+
+SB 226 20
+85 (e) Whether the large frontier developer's safeguards
+86 for each frontier model that meets or exceeds a catastrophic
+87 capability threshold satisfy subsection 2 of section
+88 407.3709;
+89 (f) An assessment of the large frontier developer's
+90 internal controls, including the designation and empowerment
+91 of the corporate officer and other senior personnel
+92 responsible for implementing the frontier AI framework;
+93 (g) The large frontier developer's responsiveness to
+94 recommendations in previous audit reports;
+95 (h) A list of the personnel involved in the audit, the
+96 qualified auditor's procedures for managing conflicts of
+97 interest, and any conflicts of interest of such personnel;
+98 (i) The methodology of the audit and the nature of the
+99 information reviewed; and
+100 (j) The signature of the lead auditor certifying the
+101 results of the audit.
+102 (5) No later than seven days after completing the
+103 report, the qualified auditor shall transmit a copy of the
+104 unredacted report to the large frontier developer and the
+105 attorney general.
+106 (6) No later than thirty days after receiving the
+107 report, the large frontier developer shall conspicuously
+108 publish on its internet website a summary of the audit
+109 findings and a copy of the report with appropriate
+110 redactions.
+111 (7) The large frontier developer shall retain an
+112 unredacted copy of the report for as long as any audited
+113 frontier model is deployed plus five years.
+114 3. (1) No later than thirty days after publishing
+115 each risk report under subsection 4 of section 407.3706, a
+116 large frontier developer shall engage at least one qualified
+
+SB 226 21
+117 auditor to conduct an independent evaluation of the
+118 catastrophic risks posed by its frontier models.
+119 (2) The evaluation shall include, at a minimum:
+120 (a) An independent assessment of each type of
+121 catastrophic risk posed by the large frontier developer's
+122 frontier models, taking into account model capabilities,
+123 applicable threat models, and the large frontier developer's
+124 safeguards;
+125 (b) An assessment of the ability of the frontier
+126 models to automate artificial intelligence research and
+127 development, and any resulting increase in a catastrophic
+128 risk or in the difficulty of monitoring, assessing, or
+129 mitigating such catastrophic risk;
+130 (c) A review of the large frontier developer's most
+131 recent risk report, including the adequacy and completeness
+132 of the information disclosed, the rigor of the risk
+133 methodology, the appropriateness of any redactions, and any
+134 claim in the risk report with which the evaluator disagrees;
+135 (d) A list of the personnel involved in the
+136 evaluation, the evaluator's procedures for managing
+137 conflicts of interest, and any conflicts of interest of such
+138 personnel;
+139 (e) The methodology of the evaluation and the nature
+140 of the information reviewed; and
+141 (f) The signature of the lead evaluator certifying the
+142 results of the evaluation.
+143 (3) The evaluator shall be granted access to all
+144 materials reasonably necessary to conduct the evaluation,
+145 including unredacted materials and the large frontier
+146 developer's most capable frontier models, and shall have the
+147 opportunity to ask relevant questions, to which the large
+148 frontier developer shall provide reasonable responses. The
+
+SB 226 22
+149 large frontier developer may impose security protocols as
+150 provided in subdivision (3) of subsection 2 of this section.
+151 (4) Before conducting the evaluation, the evaluator
+152 shall certify in writing to the large frontier developer and
+153 the attorney general that it meets the independence
+154 requirements of this section. The certification shall
+155 include the evaluator's sources of funding for the
+156 evaluation and any other current or recent engagements with
+157 the large frontier developer or its affiliates.
+158 (5) No later than thirty days after delivering the
+159 evaluation to the large frontier developer, the evaluator
+160 shall publish a public version of the evaluation, with
+161 appropriate redactions, and the large frontier developer
+162 shall conspicuously publish a link to it on its internet
+163 website, and shall transmit an unredacted copy to the
+164 attorney general.
+165 (6) No individual who participated in the evaluation
+166 shall accept employment, a consulting engagement, or a board
+167 position with the large frontier developer that was the
+168 subject of the evaluation within one year after publication
+169 of the evaluation.
+170 4. A qualified auditor that knowingly makes a
+171 materially false or misleading statement in an audit report
+172 or evaluation under this section shall be subject to a civil
+173 penalty of not more than one hundred thousand dollars per
+174 violation, recoverable in a civil action brought by the
+175 attorney general.
+1 407.3718. 1. The attorney general may promulgate
+2 rules that:
+3 (1) Impose requirements on critical safety incident
+4 reporting, and on independent audits or evaluations of large
+5 frontier developers that are substantially equivalent to, or
+
+SB 226 23
+6 stricter than, the requirements of section 407.3712 or
+7 407.3715, respectively, regardless of whether the rules
+8 require reports to be provided; and
+9 (2) Are intended to assess, detect, or mitigate any
+10 catastrophic risk.
+11 2. A frontier developer that intends to comply with
+12 section 407.3712 or 407.3715, by complying with any rule
+13 under subsection 1 of this section, shall declare its intent
+14 to do so to the attorney general. After making the
+15 declaration, and until the frontier developer revokes it or
+16 the attorney general revokes the designation that the
+17 frontier developer is in compliance:
+18 (1) The frontier developer shall be deemed in
+19 compliance with the applicable section only to the extent
+20 that it complies with the designated rule;
+21 (2) Failure to comply with the designated rule shall
+22 constitute a violation of sections 407.3700 to 407.3730; and
+23 (3) The frontier developer shall send to the attorney
+24 general a copy of each incident report, audit report, or
+25 evaluation required by the designated rule at the same time
+26 it is sent to the federal or state authority, if applicable,
+27 if the designated rule does not require the report to be
+28 sent to a governmental authority, within seven days after
+29 the report is completed.
+30 3. The attorney general shall revoke a designation if
+31 the requirements of subsection 1 of this section are no
+32 longer met, and shall review each rule no later than ninety
+33 days after the designated rule is amended, if necessary, and
+34 at least once every two years.
+35 4. Beginning January 1, 2029, and annually thereafter,
+36 the attorney general shall submit a report to the general
+37 assembly and the governor assessing whether the definitions
+
+SB 226 24
+38 of "frontier model", "frontier developer", and "large
+39 frontier developer" in section 407.3700 continue to cover
+40 the most capable foundation models and the developers of
+41 such models, including foundation models trained with less
+42 computing power than the threshold described in section
+43 407.3700 that have similar or greater capabilities than
+44 frontier models, and recommending any changes. In preparing
+45 the report, the attorney general shall consider thresholds
+46 used in federal law and international standards, input from
+47 any academic, industry, and governmental stakeholders, and
+48 whether a person can readily determine before training or
+49 deploying a foundation model whether it will be covered.
+1 407.3721. 1. A frontier developer shall not make,
+2 adopt, enforce, or enter into any rule, policy, or contract
+3 that prevents a covered employee from making a disclosure
+4 described in this subsection, and shall not take retaliatory
+5 action against a covered employee, whether or not within the
+6 scope of the covered employee's duties, because the covered
+7 employee:
+8 (1) Discloses, or threatens to disclose, to the
+9 attorney general, a federal or state agency, a person with
+10 authority over the covered employee, or another covered
+11 employee with the authority to investigate, discover, or
+12 correct the reported issue, information that the covered
+13 employee reasonably believes shows:
+14 (a) A violation of sections 407.3700 to 407.3730 or of
+15 any other law, rule, or regulation; or
+16 (b) A substantial and specific danger to public health
+17 or safety resulting from a catastrophic risk;
+18 (2) Provides information to, or testifies in, an
+19 investigation, hearing, or inquiry by the attorney general
+20 or a federal or state agency into any such matter; or
+
+SB 226 25
+21 (3) Objects to, or refuses to participate in, any
+22 activity, policy, or practice that the covered employee
+23 reasonably believes poses a substantial and specific danger
+24 to public health or safety resulting from a catastrophic
+25 risk.
+26 2. A frontier developer shall provide clear notice to
+27 all covered employees of their rights under this section by:
+28 (1) Posting and displaying the notice in any workplace
+29 maintained by the frontier developer, ensuring that each new
+30 covered employee receives the notice, and ensuring that each
+31 covered employee who works remotely periodically receives
+32 the notice; and
+33 (2) At least once each year, providing written notice
+34 to each covered employee and ensuring that the notice is
+35 received and acknowledged.
+36 3. (1) A large frontier developer shall create a
+37 reasonable internal process through which a covered employee
+38 may anonymously disclose information described in
+39 subdivision (1) of subsection 1 of this section. The large
+40 frontier developer shall provide a monthly update to the
+41 covered employee who made the disclosure regarding the
+42 status of the investigation and any action taken by the
+43 large frontier developer in response.
+44 (2) Disclosures and responses under this subsection
+45 shall be shared with the officers and directors of the large
+46 frontier developer at least once each quarter, except that a
+47 disclosure alleging wrongdoing by an officer or director
+48 shall not be shared with that officer or director.
+49 4. No later than January 1, 2028, the attorney general
+50 shall establish a confidential mechanism to receive
+51 disclosures from covered employees. The mechanism shall
+52 permit anonymous disclosures, protect the identity of a
+
+SB 226 26
+53 reporting person to the maximum extent permitted by law, and
+54 shall include secure procedures for receiving trade secrets,
+55 confidential security information, and other protected
+56 materials. Nothing in this section authorizes the unlawful
+57 public disclosure of such material.
+58 5. (1) A covered employee who is subject to
+59 retaliatory action in violation of this section may bring a
+60 private civil action within two years after the retaliatory
+61 action occurred in the circuit court of the county in which
+62 the retaliatory action occurred, the county in which the
+63 covered employee resides, or the county in which the
+64 frontier developer has its principal place of business.
+65 Either party may demand a jury trial.
+66 (2) A covered employee who shows by a preponderance of
+67 the evidence that conduct protected by subsection 1 of this
+68 section was a contributing factor in the retaliatory action
+69 shall prevail unless the frontier developer shows by clear
+70 and convincing evidence that it would have taken the same
+71 action in the absence of the protected conduct.
+72 (3) The court may order any combination of the
+73 following:
+74 (a) Temporary, preliminary, or permanent injunctive
+75 relief, which shall not be stayed pending appeal unless the
+76 appellate court so orders;
+77 (b) Reinstatement to the same or an equivalent
+78 position, or pro-rated pay in lieu of reinstatement, and
+79 reinstatement with full benefits and seniority rights;
+80 (c) Compensation for lost wages, benefits, and other
+81 remuneration;
+82 (d) Reasonable costs and attorney fees;
+83 (e) A civil penalty of not more than ten thousand
+84 dollars, payable to the covered employee; and
+
+SB 226 27
+85 (f) Punitive damages if the violation was willful,
+86 malicious, or wanton.
+87 (4) The court may award reasonable attorney fees and
+88 costs to a frontier developer if the court determines that
+89 an action by a covered employee brought under this
+90 subsection was without basis in law or fact.
+91 (5) Temporary injunctive relief under this subsection
+92 shall not prohibit a frontier developer from disciplining or
+93 terminating a covered employee for conduct unrelated to the
+94 claim of retaliation.
+95 6. This section applies to a covered employee who
+96 works in this state, or whose disclosure, objection, or
+97 refusal concerns a frontier model that the frontier
+98 developer makes available to persons located in this state.
+99 7. The remedies provided by this section are
+100 cumulative with any rights and remedies available under any
+101 other law, a collective bargaining agreement, or an
+102 employment contract.
+1 407.3724. 1. The attorney general may bring a civil
+2 action in the name of the state in the circuit court of Cole
+3 county, or in any other court of competent jurisdiction, for
+4 a temporary restraining order, preliminary injunction, or
+5 permanent injunction restraining a large frontier developer
+6 from engaging in development or deployment of a frontier
+7 model that presents an imminent catastrophic risk. The
+8 attorney general may seek relief under this section whether
+9 or not an action for civil penalties has been or will be
+10 brought.
+11 2. (1) The court may issue a temporary restraining
+12 order only upon a verified petition or affidavit setting out
+13 specific facts establishing reasonable cause to believe that
+14 the development or deployment presents an imminent
+
+SB 226 28
+15 catastrophic risk and that the risk will materialize or
+16 materially increase before the large frontier developer can
+17 be heard in opposition.
+18 (2) The attorney general shall give notice of the
+19 application to the large frontier developer's registered
+20 agent before any court proceeding, unless the attorney
+21 general certifies in writing specific reasons why giving
+22 notice would itself increase the imminent catastrophic risk.
+23 (3) A temporary restraining order shall expire on the
+24 date stated in the order, which shall not be later than
+25 fourteen days after issuance. The court may extend the
+26 order once, for not more than fourteen days, for good cause
+27 shown. On two days' notice, or shorter notice as the court
+28 may prescribe, the large frontier developer may move to
+29 dissolve or modify the order, and the court shall hear and
+30 decide the motion as expeditiously as possible. The court
+31 shall set a hearing on a preliminary injunction to begin
+32 before the temporary restraining order expires.
+33 3. (1) The court may issue a preliminary injunction
+34 only after notice and a hearing at which the large frontier
+35 developer may present evidence and cross-examine witnesses,
+36 and only if the attorney general establishes by a
+37 preponderance of the evidence that:
+38 (a) The development or deployment presents an imminent
+39 catastrophic risk;
+40 (b) The injunction is necessary to avert or mitigate
+41 the risk;
+42 (c) No less restrictive measure would adequately avert
+43 or mitigate the risk; and
+44 (d) The injunction is no broader in scope or duration
+45 than necessary.
+
+SB 226 29
+46 (2) A preliminary injunction shall expire on the date
+47 stated in the order, which shall not be later than ninety
+48 days after issuance. The court may renew the injunction
+49 once for not more than ninety days only if the attorney
+50 general establishes each requirement of subdivision (1) of
+51 this subsection on the record as it exists at the time of
+52 renewal. The court shall set the case for trial on the
+53 merits no later than the date on which the injunction,
+54 including any renewal, expires.
+55 (3) After trial on the merits, the court may issue a
+56 permanent injunction only if the attorney general
+57 establishes each requirement of subdivision (1) of this
+58 subsection. The court shall review a permanent injunction
+59 at least once every one hundred eighty days and shall
+60 dissolve it unless the attorney general establishes that
+61 each requirement continues to be met.
+62 4. In any proceeding under this section, the attorney
+63 general shall bear the burden of establishing that the
+64 requirements of this section are met. The attorney general
+65 shall not be required to show irreparable injury or the lack
+66 of an adequate remedy at law. The court may require the
+67 posting of a bond in an amount the court considers proper.
+68 5. In deciding whether to issue, renew, modify, or
+69 dissolve an order under this section, the court shall
+70 consider:
+71 (1) Audit reports, evaluations, and deployment
+72 determinations under sections 407.3709 and 407.3715, and
+73 critical safety incident reports under section 407.3712;
+74 (2) Any assessment of the frontier model by a
+75 qualified auditor or a federal agency, if any;
+
+SB 226 30
+76 (3) The extent to which similar catastrophic risks
+77 have materialized, or nearly materialized, from frontier
+78 models in this state or elsewhere;
+79 (4) The large frontier developer's record of
+80 compliance with sections 407.3700 to 407.3730 and with any
+81 prior order under this section;
+82 (5) The harm the order would cause to users, the
+83 public, safety and security research, cybersecurity defense,
+84 and others who rely on the frontier model; and
+85 (6) Any action taken by a federal court or federal
+86 agency regarding the same frontier model and substantially
+87 the same risk.
+88 A report submitted under section 407.3712 shall not by
+89 itself be an admission that development or deployment
+90 presents an imminent catastrophic risk.
+91 6. The court shall order the least restrictive relief
+92 that will adequately avert or mitigate the imminent
+93 catastrophic risk. An order may, in order of increasing
+94 restrictiveness, require a large frontier developer to:
+95 (1) Restrict access to a specified capability, tool,
+96 or feature of a frontier model;
+97 (2) Suspend access by specified users, customers, or
+98 artificial intelligence agents;
+99 (3) Implement specified safeguards, monitoring, or
+100 security measures as a condition of continued deployment;
+101 (4) Suspend external deployment of a frontier model to
+102 persons located in this state;
+103 (5) Suspend external deployment of a frontier model;
+104 (6) Suspend internal deployment of a frontier model; or
+105 (7) Suspend development of a frontier model, including
+106 a training run.
+
+SB 226 31
+107 The court may order relief under this subsection only if it
+108 finds that such relief would not adequately avert or
+109 mitigate the imminent catastrophic risk.
+110 7. An order under this section may restrain only the
+111 availability of a frontier model to persons located in this
+112 state, development or deployment conducted in this state, or
+113 development or deployment by a large frontier developer
+114 whose principal place of business is in this state.
+115 8. An order under this section shall not:
+116 (1) Require the deletion, destruction, or alteration
+117 of model weights, development data, or source code, except
+118 that the order may require the large frontier developer to
+119 secure them against unauthorized access or use;
+120 (2) Require the disclosure of model weights to the
+121 state; or
+122 (3) Restrict the use of a frontier model by the United
+123 States government or by a contractor acting on behalf of the
+124 United States government.
+125 9. Every order under this section shall state the
+126 reasons for its issuance and the specific facts supporting
+127 each required finding, identify each frontier model and the
+128 nature of the imminent catastrophic risk, describe in
+129 reasonable detail the acts restrained or required, state the
+130 date on which the order expires or, for a permanent
+131 injunction any deadlines to file an appeal, and state the
+132 conditions under which the large frontier developer may seek
+133 to dissolve or modify the order.
+134 10. On motion of any party, the court shall permit
+135 filings under seal, conduct proceedings in camera, and enter
+136 protective orders as necessary to prevent the disclosure of
+137 information that could facilitate a catastrophic risk, or
+138 disclose trade secrets, or security vulnerabilities.
+
+SB 226 32
+139 11. No later than twenty-four hours after an order is
+140 issued under this section, the attorney general shall notify
+141 the appropriate federal agency with the authority over the
+142 large frontier developer.
+143 12. If the federal agency issues an order restricting
+144 the same frontier model on the basis of substantially the
+145 same risk, the court may, on motion, stay or modify an order
+146 issued under this section to avoid conflict with the federal
+147 order. Nothing in this section authorizes an order that
+148 conflicts with federal law.
+149 13. An order granting, denying, dissolving, modifying,
+150 or refusing to dissolve a preliminary injunction under this
+151 section may be appealed as an interlocutory order, and the
+152 appellate court shall expedite the appeal. An appeal shall
+153 not stay an injunction unless the appellate court so orders.
+154 14. A large frontier developer that violates a court
+155 order issued under this section shall be subject to a civil
+156 penalty of not more than one million dollars for each day of
+157 violation, in addition to punishment for contempt and any
+158 other remedy under sections 407.3700 to 407.3730.
+1 407.3730. 1. The attorney general shall have
+2 exclusive authority to enforce sections 407.3700 to
+3 407.3730, except as provided in section 407.3721. If the
+4 attorney general has reason to believe that a frontier
+5 developer has violated any provision of sections 407.3700 to
+6 407.3730, the attorney general may bring a civil action in a
+7 court of competent jurisdiction. If the court finds that a
+8 violation occurred, the court may order injunctive relief,
+9 civil penalties, court costs, reasonable attorney's fees,
+10 and any such other relief the court finds appropriate.
+11 2. Unless otherwise specified in sections 407.3700 to
+12 407.3730, a frontier developer that violates any provision
+
+SB 226 33
+13 of sections 407.3700 to 407.3730 shall be subject to a civil
+14 penalty of not more than one million dollars for a first
+15 violation and not more than three million dollars for each
+16 subsequent violation.
+17 3. Nothing in sections 407.3700 to 407.3730 shall be
+18 construed to create a private cause of action under section
+19 407.025 or otherwise, except as provided in section 407.3721.
+20 4. Sections 407.3700 to 407.3730 shall apply to a
+21 frontier developer that makes a frontier model available,
+22 directly or through a third party, to persons located in
+23 this state.
+24 5. The duties and obligations imposed by sections
+25 407.3700 to 407.3730 are cumulative with any duties or
+26 obligations imposed under any other law, and shall not be
+27 construed to relieve any person of any duty or obligation
+28 under any other law or to limit any right or remedy under
+29 existing law. Compliance with sections 407.3700 to
+30 407.3730, including any audit, evaluation, certification, or
+31 deployment determination required by such sections, shall
+32 not be a defense to liability under any other law.
+33 6. To the extent that any provision of sections
+34 407.3700 to 407.3730 conflicts with federal law, federal law
+35 shall control.
+36 7. The attorney general may promulgate rules to
+37 implement sections 407.3700 to 407.3730. Any rule or
+38 portion of a rule, as that term is defined in section
+39 536.010, that is created under the authority delegated in
+40 this section shall become effective only if it complies with
+41 and is subject to all of the provisions of chapter 536 and,
+42 if applicable, section 536.028. This section and chapter
+43 536 are nonseverable and if any of the powers vested with
+44 the general assembly pursuant to chapter 536 to review, to
+
+SB 226 34
+45 delay the effective date, or to disapprove and annul a rule
+46 are subsequently held unconstitutional, then the grant of
+47 rulemaking authority and any rule proposed or adopted after
+48 August 28, 2027, shall be invalid and void.
+1 Section B. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+✓

@@ -1,0 +1,225 @@
+Title: 
+Official Title: 
+Source: versions - 0958S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 274
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BROWN.
+0958S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 67.2707 and 71.340, RSMo, and to enact in lieu thereof three new sections
+relating to utility facility relocation.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 67.2707 and 71.340, RSMo, are repealed
+2 and three new sections enacted in lieu thereof, to be known as
+3 sections 67.1849, 67.2707, and 71.340, to read as follows:
+1 67.1849. 1. Notwithstanding any rule, order,
+2 decision, permit, agreement, or other authorization to the
+3 contrary, a county shall not perform any road project unless
+4 it reimburses any non-rate-regulated utility provider, as
+5 defined in section 71.340, that incurs labor costs for
+6 facility relocation due to such maintenance or project. A
+7 county shall be authorized to pay such facility relocation
+8 labor costs as part of the cost of the road project.
+9 2. A county shall notify non-rate-regulated utility
+10 providers that have permitted infrastructure within a
+11 planned or existing public right-of-way within ninety days
+12 after a road project is added to the county project schedule
+13 that may require the provider to relocate its infrastructure
+14 for the road project. The notification provided under this
+15 subsection shall include an estimated project schedule and
+16 timeline, including the anticipated year of construction.
+17 Within ninety days after receipt of the notification, the
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 274 2
+18 non-rate-regulated utility provider shall respond to the
+19 county with an estimated time frame and projected labor cost
+20 for the relocation of the provider's infrastructure. The
+21 response shall include a draft relocation schedule within or
+22 adjacent to the existing or planned public right-of-way.
+23 3. A county shall reimburse a non-rate-regulated
+24 utility provider for the provider's labor costs for the
+25 relocation of the provider's infrastructure in an amount not
+26 to exceed three percent of a county's prior fiscal year road
+27 projects. A non-rate-regulated utility provider shall
+28 provide invoices to a county for the provider's labor costs
+29 for the fiscal year in which such work occurs. A county
+30 shall pay such invoices within sixty days of fiscal year end
+31 if such labor costs do not exceed three percent of a
+32 county's prior fiscal year road and bridge expenditures. If
+33 the non-rate-regulated utility provider's total labor costs
+34 exceed three percent of a county's prior fiscal year road
+35 and bridge expenditures, such payments shall be prorated.
+36 4. A county shall be required to publicly disclose on
+37 an annual basis no later than sixty days after the fiscal
+38 year end, a list of facility reimbursement invoices received
+39 with respect to the preceding fiscal year, including, at a
+40 minimum, the name of the entity submitting the invoice and
+41 the amount, the total amount of all invoices received, and
+42 proration applied, if any.
+43 5. Nothing in this section shall require a county to
+44 reimburse a non-rate-regulated utility provider for the
+45 removal or relocation of facilities placed in the public
+46 right-of-way in violation of state or local permitting
+47 requirements.
+48 6. As used in this section, the term "road project"
+49 means any road maintenance or road construction project.
+
+SB 274 3
+1 67.2707. 1. A video service provider shall be subject
+2 to the provisions of sections 67.1830 to [67.1846] 67.1849
+3 and chapter 229 and shall also be subject to the provisions
+4 of section 227.240 applying to cable television companies,
+5 and to all reasonable police power-based regulations of a
+6 political subdivision regarding the placement, screening,
+7 and relocation of facilities, including, but not limited to:
+8 (1) Requirements that the video service provider
+9 provide landscaping to screen the placement of cabinets or
+10 structures from public view consistent with the location
+11 chosen;
+12 (2) Requirements that the video service provider
+13 contact the nearby property owners to communicate what work
+14 will be done and when;
+15 (3) Requiring alternate placement of facilities, or
+16 prescribing the time, method, and manner of such placement,
+17 when it is necessary to protect the public right-of-way or
+18 the safety of the public, notwithstanding the provisions of
+19 sections 67.1830 to [67.1846] 67.1849;
+20 (4) Requirements that cabinets be removed or relocated
+21 [at the expense of the video service provider] under the
+22 provisions of section 67.1849 or 71.340, as applicable, when
+23 necessary to accommodate construction, improvement, or
+24 maintenance of streets [or], other public works, [excluding
+25 minor] or beautification projects.
+26 2. A political subdivision may not impose the
+27 following regulations on video service providers:
+28 (1) Requirements that particular business offices or
+29 portions of a video service network be located in the
+30 political subdivision;
+31 (2) Requirements for political subdivision approval of
+32 transfers of ownership or control of the business or assets
+
+SB 274 4
+33 of a video service provider's business, except that a
+34 political subdivision may require that such entity maintain
+35 current point-of-contact information and provide notice of a
+36 transfer within a reasonable time; and
+37 (3) Requirements concerning the provisioning of or
+38 quality of customer services, facilities, equipment or goods
+39 in-kind for use by the political subdivision or any other
+40 video service provider or public utility.
+1 71.340. 1. The mayor and city council of any city or
+2 the chairman and board of trustees of any incorporated town
+3 or village shall have the power to annually appropriate and
+4 pay out of the treasury of such city or incorporated town or
+5 village a sum of money, not to exceed ten percent of the
+6 annual general revenue thereof, for the purpose of
+7 constructing, building, repairing, working, grading or
+8 macadamizing any public road, street and highway and any
+9 bridge thereon leading to and from such city or incorporated
+10 town or village; and such appropriation shall be made by
+11 ordinance and the money so appropriated shall be applied
+12 under the supervision and direction of the engineers of such
+13 city or incorporated town or village, and of the county
+14 highway engineer of the county in which such city, town or
+15 village is located, or of some competent person selected by
+16 such city, town or village and approved by the county
+17 highway engineer, who shall make a report thereof, in
+18 writing, to the mayor and city council of such city, or to
+19 the chairman and board of trustees of such incorporated town
+20 or village; but this privilege shall not extend to a greater
+21 distance than five miles from the corporate limits of such
+22 city, town or village, and shall not be construed so as to
+23 allow any obstruction to or interference with the free use
+24 of any such public road, street or highway by the public,
+
+SB 274 5
+25 except so far as may be necessary while such work is being
+26 done, and further shall not be construed to affect the
+27 liability of such city, town or village, which liability
+28 shall be the same as if such roads, streets and highways
+29 were inside the city limits.
+30 2. Notwithstanding any rule, order, decision, permit,
+31 agreement, or other authorization to the contrary, a city,
+32 incorporated town, or village shall not perform any road
+33 project unless it reimburses any non-rate-regulated utility
+34 provider that incurs labor costs for facility relocation due
+35 to such maintenance or project. A city, incorporated town,
+36 or village shall be authorized to pay such facility
+37 relocation labor costs as part of the cost of the road
+38 project.
+39 3. For the purposes of this section, the following
+40 terms shall mean:
+41 (1) "Non-rate-regulated utility provider" shall mean:
+42 (a) A telecommunications company as defined in section
+43 386.020 whose telecommunications services are not subject to
+44 rate of return regulation by the public service commission
+45 pursuant to subsection 1 of section 392.240;
+46 (b) A provider of broadband and other internet
+47 protocol-enabled services as defined in subsection 2 of
+48 section 392.611;
+49 (c) A video service provider as defined in section
+50 67.2677; or
+51 (d) A cable operator as defined in section 67.2677;
+52 (2) "Road project", any road maintenance or road
+53 construction projects.
+54 4. A city, incorporated town, or village shall notify
+55 non-rate-regulated utility providers that have permitted
+56 infrastructure within a planned or existing public right-of-
+
+SB 274 6
+57 way within ninety days after a road project is added to the
+58 city, incorporated town, or village project schedule that
+59 may require the provider to relocate its infrastructure for
+60 the road project. The notification provided under this
+61 subsection shall include an estimated project schedule and
+62 timeline, including the anticipated year of construction.
+63 Within ninety days after receipt of the notification, the
+64 non-rate-regulated utility provider shall respond to the
+65 city, incorporated town, or village with an estimated time
+66 frame and projected labor cost for the relocation of the
+67 provider's infrastructure. The response shall include a
+68 draft relocation schedule within or adjacent to the existing
+69 or planned public right-of-way.
+70 5. A city, incorporated town, or village shall
+71 reimburse a non-rate-regulated utility provider for the
+72 provider's labor costs for the relocation of the provider's
+73 infrastructure in an amount not to exceed three percent of a
+74 city, incorporated town, or village's prior fiscal year
+75 expenditures for road projects. A non-rate-regulated
+76 utility provider shall provide invoices to a city,
+77 incorporated town, or village for the provider's labor costs
+78 for the fiscal year in which such work occurs. A city,
+79 incorporated town, or village shall pay such invoices within
+80 sixty days of the end of the fiscal year if such labor costs
+81 do not exceed three percent of a city, incorporated town, or
+82 village's prior fiscal year road project expenditures. If
+83 the non-rate-regulated utility provider's total labor costs
+84 exceed three percent of a city, incorporated town, or
+85 village's prior fiscal year road project expenditures, such
+86 payments shall be prorated.
+87 6. A city, incorporated town, or village shall be
+88 required to publicly disclose on an annual basis no later
+
+SB 274 7
+89 than sixty days following the end of the fiscal year a list
+90 of facility reimbursement invoices received with respect to
+91 the preceding fiscal year, including, at a minimum, the name
+92 of the entity submitting the invoice and the amount, the
+93 total amount of all invoices received, and proration
+94 applied, if any.
+95 7. Nothing in this section shall require a city,
+96 incorporated town, or village to reimburse a non-rate-
+97 regulated utility provider for the removal or relocation of
+98 facilities placed in the public right-of-way in violation of
+99 state law or local permitting requirements.
+✓

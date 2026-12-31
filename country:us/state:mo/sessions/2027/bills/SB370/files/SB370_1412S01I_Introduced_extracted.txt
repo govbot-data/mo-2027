@@ -1,0 +1,36 @@
+Title: 
+Official Title: 
+Source: versions - 1412S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 370
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+1412S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 233, RSMo, by adding thereto one new section relating to dissolution or
+disincorporation of special road districts.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 233, RSMo, is amended by adding thereto
+2 one new section, to be known as section 233.298, to read as
+3 follows:
+1 233.298. 1. "Governing authority", as used in this
+2 section, is the commission, council, or other body which
+3 directs the affairs of a special road district.
+4 2. A special road district which is located, in whole
+5 or in part, in any county with more than one hundred
+6 thousand but fewer than one hundred twenty thousand
+7 inhabitants with a county seat with more than nine thousand
+8 but fewer than eleven thousand inhabitants may be
+9 disincorporated by the vote of the governing authority. As
+10 an alternative to dissolution of a special road district
+11 provided in sections 233.290 and 233.295, a governing
+12 authority may vote to dissolve the special road district
+13 within its jurisdiction.
+✓

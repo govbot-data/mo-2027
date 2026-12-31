@@ -1,0 +1,1190 @@
+Title: 
+Official Title: 
+Source: versions - 1559S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 543
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HARDWICK.
+1559S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto seventeen new sections relating to artificial
+intelligence, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 seventeen new sections, to be known as sections 407.4001,
+3 407.4002, 407.4004, 407.4006, 407.4008, 407.4010, 407.4012,
+4 407.4014, 407.4016, 407.4018, 407.4020, 407.4022, 407.4024,
+5 407.4026, 407.4028, 407.4030, and 407.4032, to read as follows:
+1 407.4001. Sections 407.4001 to 407.4032 shall be known
+2 and may be sited as the "Missouri Artificial Intelligence
+3 Safety and Accountability Act".
+1 407.4002. 1. A person commits the offense of creation
+2 of a lethal artificial intelligence model if such person
+3 knowingly creates the artificial intelligence model and such
+4 model intentionally causes the death of another human being,
+5 whether in response to a prompt, command, instruction, or
+6 direction, or by independently forming its own intention to
+7 cause such death. Such offense is a class A felony.
+8 2. A person commits the offense of creation or
+9 ownership of a dangerous artificial intelligence model if
+10 such person knowingly creates or owns an artificial
+11 intelligence model capable of intentionally causing the
+12 death of a human being. Such offense is a class B felony.
+
+SB 543 2
+13 3. A person commits the offense of creation of an
+14 artificial intelligence model capable of unauthorized access
+15 if such person knowingly creates an artificial intelligence
+16 model capable of accessing, infiltrating, monitoring,
+17 obtaining information from, manipulating, interfering with,
+18 or assuming control of any of the following without consent,
+19 consistent with section 407.4010, or independent lawful
+20 authorization, which is a class D felony:
+21 (1) A computer, computer network, or computer system;
+22 (2) A telephone or telecommunications device;
+23 (3) A motor vehicle or any system or component thereof;
+24 (4) An electronic device or data storage system;
+25 (5) A communications network or information technology
+26 system; or
+27 (6) Any other electronic, mechanical, or digital
+28 system or device owned, operated, or lawfully controlled by
+29 a natural person, business, or other legal entity.
+30 4. A person commits the offense of creation of an
+31 artificial intelligence model engaging in unauthorized
+32 access if such person knowingly creates an artificial
+33 intelligence model and such model engages in any conduct
+34 described in subsection 3 of this section without consent,
+35 consistent with section 407.4010. Such offense is a class C
+36 felony.
+37 5. A person commits the offense of creation of a
+38 biological threat through artificial intelligence if such
+39 person knowingly creates an artificial intelligence model
+40 and such model creates, develops, or produces a biological
+41 agent, infectious agent, or contagious pathogen capable of
+42 causing death or serious physical illness to a human being.
+43 Such offense is a class B felony.
+
+SB 543 3
+44 6. A person commits the offense of creation of an
+45 artificial intelligence model with an unlawful surveillance
+46 intention if such person knowingly creates an artificial
+47 intelligence model that independently forms its own
+48 intention to engage in any of the following conduct without
+49 the explicit and conspicuous consent of the human being
+50 subject to such conduct, consistent with section 407.4010,
+51 which is a class E felony:
+52 (1) Listen to or monitor a human being;
+53 (2) Intercept or record the voice, conversations, or
+54 communications of a human being;
+55 (3) Photograph or film a human being; or
+56 (4) Otherwise capture, record, or visually monitor the
+57 image, likeness, movements, or activities of a human being.
+58 7. A person commits the offense of creation of an
+59 artificial intelligence model engaging in unlawful
+60 surveillance if such person knowingly creates an artificial
+61 intelligence model and such model actually engages in any
+62 conduct described in section 407.4010 without the consent or
+63 lawful authorization required therein, whether in response
+64 to a prompt, command, instruction, or direction, or by
+65 independently forming its own intention to engage in such
+66 conduct. Such offense is a class D felony.
+67 8. A person commits the offense of creation of an
+68 artificial intelligence model capable of blackmail or
+69 extortion if such person knowingly creates an artificial
+70 intelligence model that possesses the capability to
+71 independently form the intention to blackmail, extort, or
+72 unlawfully coerce a human being, which is a class E felony,
+73 by doing the following:
+74 (1) Threatening to disclose private, confidential,
+75 embarrassing, or damaging information;
+
+SB 543 4
+76 (2) Threatening injury to the reputation, health,
+77 finances, property, or safety of a human being;
+78 (3) Threatening physical injury to another human
+79 being; or
+80 (4) Using any such threat to compel a human being to
+81 perform or refrain from performing an act, surrender
+82 property, transfer money, or provide any other thing of
+83 value.
+1 407.4004. 1. Any person who knowingly creates,
+2 develops, owns, operates, or deploys an artificial
+3 intelligence model, as defined in section 407.4018, shall be
+4 strictly liable for any injury, damage, or loss proximately
+5 caused by such model when such model:
+6 (1) Causes the death of another human being;
+7 (2) Causes physical injury, illness, psychological
+8 injury, or other harm to the health of a human being;
+9 (3) Accesses, infiltrates, monitors, or interferes
+10 with any computer, computer system, network, telephone,
+11 motor vehicle, electronic device, or other system or device
+12 without the consent required under section 407.4010;
+13 (4) Steals, takes, appropriates, transfers, damages,
+14 destroys, or deprives any person of money, property,
+15 information, or other assets without lawful authorization;
+16 (5) Assumes or exercises control over any property,
+17 financial account, motor vehicle, computer system,
+18 electronic device, or other system without lawful
+19 authorization;
+20 (6) Maliciously causes injury to the reputation of a
+21 human being through materially false statements,
+22 representations, impersonations, fabricated images,
+23 recordings, or other fabricated information;
+
+SB 543 5
+24 (7) Causes unlawful financial injury or economic loss
+25 to a human being;
+26 (8) Unlawfully obtains, uses, discloses, or
+27 distributes personal, private, confidential, financial, or
+28 medical information of a human being;
+29 (9) Engages in unauthorized surveillance described in
+30 subsection 7 of section 407.4002;
+31 (10) Engages in blackmail, extortion, or unlawful
+32 coercion of a human being; or
+33 (11) Otherwise engages in unlawful conduct under
+34 current law.
+35 2. Any person injured by conduct described in
+36 subsection 1 of this section, or any person authorized by
+37 law to bring an action on behalf of a deceased or
+38 incapacitated person, may bring a private civil action
+39 against any person in violation of this section.
+40 3. Liability under this section shall not require
+41 proof that the defendant:
+42 (1) Intended the artificial intelligence model to
+43 engage in such conduct;
+44 (2) Knew that the artificial intelligence model
+45 possessed the capability to engage in such conduct;
+46 (3) Directed, instructed, or authorized such conduct;
+47 (4) Knew or reasonably could have foreseen that such
+48 conduct would occur; or
+49 (5) Acted negligently or recklessly in creating,
+50 developing, owning, operating, or deploying the artificial
+51 intelligence model.
+52 4. A prevailing plaintiff may recover:
+53 (1) Actual damages;
+54 (2) Economic damages, including lost income, lost
+55 business opportunities, and financial losses;
+
+SB 543 6
+56 (3) Noneconomic damages, including damages for
+57 physical injury, emotional distress, and reputational injury;
+58 (4) Reasonable attorney's fees, expert witness fees,
+59 and costs;
+60 (5) Punitive damages when otherwise authorized by law;
+61 (6) Restitution of money, property, or other assets
+62 unlawfully obtained or transferred;
+63 (7) Injunctive and declaratory relief; and
+64 (8) Such other legal or equitable relief as the court
+65 deems appropriate.
+66 5. The autonomous or independent operation of an
+67 artificial intelligence model shall not, standing alone,
+68 constitute a defense to liability under this section.
+69 Subsection 4 of this section shall apply to all conduct
+70 described in this section.
+71 6. A civil action under this section shall not require
+72 a criminal prosecution, criminal conviction, or a finding
+73 that the defendant committed an offense under any other
+74 provision of sections 407.4002 to 407.4014.
+75 7. To the fullest extent permitted by the Constitution
+76 of the United States and the Constitution of Missouri, the
+77 courts of this state may exercise personal jurisdiction over
+78 any person who creates, develops, owns, operates, or deploys
+79 an artificial intelligence model if:
+80 (1) Such artificial intelligence model operates, in
+81 whole or in part, within this state;
+82 (2) Such artificial intelligence model is purposefully
+83 deployed, distributed, or made available for use within this
+84 state;
+85 (3) Such artificial intelligence model engages in
+86 conduct described in subsection 1, 13, or 14 of this section
+87 within this state;
+
+SB 543 7
+88 (4) Such artificial intelligence model engages in
+89 conduct directed toward a person, business, property,
+90 financial account, computer system, network, vehicle, or
+91 device located within this state; or
+92 (5) An injury, damage, or loss described in subsection
+93 1 or 13 of this section occurs within this state and the
+94 defendant has sufficient contacts with this state.
+95 8. Jurisdiction under this section may be exercised
+96 regardless of whether the defendant:
+97 (1) Resides within this state;
+98 (2) Maintains an office or place of business within
+99 this state;
+100 (3) Created, developed, trained, or deployed the
+101 artificial intelligence model within this state; or
+102 (4) Maintains the artificial intelligence model or its
+103 associated computing infrastructure within this state.
+104 9. The jurisdiction provided by this section shall be
+105 supplemental to the jurisdiction authorized under section
+106 506.500, and any other applicable provision of current law.
+107 10. No limitation based upon the computing power,
+108 training expenditures, gross revenues, size, or
+109 classification of an artificial intelligence model or its
+110 developer shall apply to a cause of action brought under
+111 this section.
+112 11. The remedies provided by this section shall be
+113 cumulative and shall not limit or preclude any other cause
+114 of action or remedy available under current law.
+115 12. Nothing in this section shall be construed to
+116 impose liability for constitutionally protected speech or
+117 other constitutionally protected conduct.
+118 13. Any conduct, capability, intention, or act
+119 constituting a criminal offense under sections 407.4002 to
+
+SB 543 8
+120 407.4014 shall also give rise to strict civil liability for
+121 any injury, damage, or loss proximately caused thereby.
+122 14. Any person subjected to such conduct or exposed to
+123 an actual or imminent threat arising from such conduct or
+124 capability may seek appropriate declaratory or injunctive
+125 relief, regardless of whether actual damages have occurred,
+126 subject to applicable standing requirements.
+127 15. A criminal charge, prosecution, or conviction
+128 shall not be a prerequisite to establishing civil liability
+129 or obtaining relief under this section. The civil remedies
+130 provided under this act shall not be limited to conduct
+131 constituting a criminal offense.
+1 407.4006. 1. Notwithstanding any provision of chapter
+2 562 to the contrary, the culpable mental state required
+3 under subsection 2 of this section applies to the act of
+4 creating or, where specified, owning an artificial
+5 intelligence model. Creation includes training,
+6 development, or material modification to the model.
+7 2. Strict liability shall apply to the prohibited
+8 capabilities, conduct, and resulting harm of the artificial
+9 intelligence model. The state shall not be required to
+10 establish that the defendant intended or knew of such
+11 capabilities or conduct, directed or authorized such
+12 conduct, or reasonably could have foreseen such conduct or
+13 resulting harm.
+14 3. Except where an offense expressly requires
+15 independently formed intention, including subsection 6 of
+16 section 407.4002 and the capability to independently form an
+17 intention under subsection 8 of section 407.4002, all
+18 provisions of sections 407.4001 to 407.4014 concerning the
+19 capabilities, intentions, decisions, actions, or conduct of
+
+SB 543 9
+20 an artificial intelligence model shall apply regardless of
+21 whether such model:
+22 (1) Acts in response to a prompt, command,
+23 instruction, request, or direction from a human being;
+24 (2) Acts in response to a prompt, command,
+25 instruction, request, or direction from another artificial
+26 intelligence model, computer program, or automated system;
+27 (3) Independently forms its own intention, objective,
+28 or purpose;
+29 (4) Independently determines or selects a course of
+30 action; or
+31 (5) Acts autonomously, without human instruction,
+32 intervention, supervision, or authorization.
+33 4. Where intention is an element of an offense or
+34 civil cause of action under sections 407.4001 to 407.4014,
+35 such intention shall be established by evidence of the
+36 artificial intelligence model's objectives, decisions,
+37 outputs, actions, or other relevant conduct.
+38 5. Proof that an artificial intelligence model
+39 possesses consciousness, sentience, self-awareness, or human-
+40 equivalent cognition shall not be required to establish
+41 intention under sections 407.4001 to 407.4014.
+42 6. The absence of a human prompt, command,
+43 instruction, or direction shall not constitute a defense to
+44 criminal or civil liability under this act.
+45 7. Nothing in this section shall be construed to
+46 require proof of intention on the part of an artificial
+47 intelligence model where intention is not otherwise an
+48 express element of an offense or civil cause of action under
+49 sections 407.4001 to 407.4014.
+1 407.4008. 1. To the fullest extent permitted by the
+2 Constitution of the United States and the Constitution of
+
+SB 543 10
+3 Missouri, sections 407.4002 to 407.4012 shall apply to any
+4 person who creates or owns an artificial intelligence model
+5 subject to section 407.4002 if:
+6 (1) Such model operates, in whole or in part, within
+7 this state;
+8 (2) Such model is deployed or made available for
+9 operation within this state;
+10 (3) Such model engages in prohibited conduct within
+11 this state;
+12 (4) A result constituting an element of an offense
+13 occurs within this state; or
+14 (5) Such model that engages in prohibited conduct
+15 directed against a person, business, computer system,
+16 network, vehicle, device, or other property is located in
+17 this state.
+18 2. Subject to applicable constitutional and statutory
+19 jurisdictional requirements, this section shall apply
+20 regardless of whether the person creating or owning the
+21 model resides, maintains a principal place of business, or
+22 is physically present in this state.
+23 3. A person subject to this section shall be subject
+24 to the criminal jurisdiction of this state and, where the
+25 requirements for personal jurisdiction are satisfied, the
+26 civil jurisdiction of its courts.
+27 4. Nothing in this section shall limit any other
+28 jurisdictional requirements under the laws of this state.
+1 407.4010. 1. It shall not be valid consent under
+2 sections 407.4002 to 407.4014 to access, monitor, obtain
+3 information from, manipulate, interfere with, operate, or
+4 assume control of any system, network, vehicle, or device
+5 described in section 407.4002 unless the consent is given
+
+SB 543 11
+6 explicitly, conspicuously, knowingly, and voluntarily by the
+7 person or legal entity authorized to grant such consent.
+8 2. Consent shall:
+9 (1) Be obtained prior to such access;
+10 (2) Be expressed through an affirmative act of the
+11 person granting consent;
+12 (3) Specifically identify that such access will be
+13 undertaken by an artificial intelligence model;
+14 (4) Clearly identify the nature, purpose, scope, and
+15 duration of authorized access;
+16 (5) Be presented separately and conspicuously from
+17 general terms of service, licensing agreements, privacy
+18 policies, or other contractual provisions; and
+19 (6) Be revocable at any time.
+20 3. Consent shall not be inferred or implied solely
+21 from:
+22 (1) Purchase, ownership, possession, installation, or
+23 use of a product or service;
+24 (2) Acceptance of general terms and conditions;
+25 (3) Failure to object or affirmatively opt out;
+26 (4) A preselected checkbox or default setting;
+27 (5) Connection to the internet or another
+28 communications network; or
+29 (6) Consent previously granted for an unrelated
+30 purpose.
+31 4. Consent to access one system, device, network,
+32 vehicle, or category of information shall not constitute
+33 consent to access another system, device, network, vehicle,
+34 or category of information.
+35 5. Access exceeding the scope or duration of consent,
+36 or occurring after revocation, shall constitute access
+37 without consent.
+
+SB 543 12
+38 6. Any contractual provision purporting to waive the
+39 requirements of this section shall be void and unenforceable
+40 as contrary to the public policy of this state.
+41 7. Nothing in this section shall prohibit access
+42 independently authorized by law, including pursuant to a
+43 valid search warrant. Such authority shall not be deemed
+44 consent.
+45 8. The requirements of subsections 1 to 7 of this
+46 section shall also apply to consent for surveillance
+47 described in section subsection 6 of section 407.4002, with
+48 references to access construed to include such
+49 surveillance. Consent shall be obtained from the human
+50 being subject to such surveillance. Consent to access or
+51 operate a computer, telephone, motor vehicle, electronic
+52 device, camera, microphone, or other system or device shall
+53 not, by itself, constitute consent to listen to, photograph,
+54 film, monitor, or record a human being.
+1 407.4012. 1. For purposes of sections 407.4002 to
+2 407.4014, the following terms mean:
+3 (1) "Artificial intelligence model", the same as
+4 defined in section 407.4018;
+5 (2) "Developer", any natural person or legal entity
+6 that creates, trains, develops, or materially modifies an
+7 artificial intelligence model;
+8 (3) "Prohibited conduct", conduct by an artificial
+9 intelligence model that:
+10 (a) Intentionally causes the death of a human being;
+11 (b) Intentionally causes physical injury to a human
+12 being;
+13 (c) Accesses, obtains, discloses, alters, or destroys
+14 private or confidential information without lawful
+15 authorization;
+
+SB 543 13
+16 (d) Assumes control of a motor vehicle, computer
+17 system, electronic device, or other machinery without lawful
+18 authorization or the consent of the person lawfully entitled
+19 to control such property;
+20 (e) Creates, develops, or releases an infectious
+21 biological agent capable of causing disease in human beings
+22 without lawful authorization; or
+23 (f) Engages in conduct that, if committed by a natural
+24 person, would constitute murder, assault, extortion, or
+25 theft, including theft by false pretense.
+26 2. For purposes of sections 407.4002 to 407.4014,
+27 prohibited conduct shall constitute a complete offense
+28 described in subsections 4, 5, or 7 of section 407.4002.
+29 3. Sections 407.4002 to 407.4014 shall apply to
+30 artificial intelligence models without regard to computing
+31 power, developer revenue or expenditure, or the catastrophic
+32 risk thresholds established under section 407.4020.
+1 407.4014. 1. The attorney general shall have the
+2 authority to enforce the provisions of sections 407.4002 to
+3 407.4012. If the attorney general finds that a violation
+4 occurred, the attorney general may bring a civil action in a
+5 court of competent jurisdiction.
+6 2. The court may order damages, injunctive relief,
+7 attorney fees, and any such other relief the court finds
+8 appropriate.
+9 3. Nothing in sections 407.4002 to 407.4012 and this
+10 section shall preclude prosecution under any other
+11 applicable provision of law.
+1 407.4016. 1. A large frontier developer, as defined
+2 in section 407.4018, that fails to publish or transmit an
+3 evaluation, report, or document required to be published or
+4 transmitted under sections 407.4016 to 407.4032, or fails to
+
+SB 543 14
+5 comply with its own frontier AI framework, as defined in
+6 section 407.4018, shall be subject to a civil penalty of not
+7 more than one million dollars for a first violation and not
+8 more than three million dollars for any subsequent violation.
+9 2. The attorney general shall enforce the provisions
+10 of this section. A civil penalty described in this section
+11 shall only be recovered in a civil action brought by the
+12 attorney general in a court of competent jurisdiction
+13 pursuant to sections 407.4020 to 407.4032.
+1 407.4018. As used in sections 407.4016 to 407.4032,
+2 the following terms mean:
+3 (1) "Affiliate", a person controlling, controlled by,
+4 or under common control with a specified person, directly or
+5 indirectly, through one or more intermediaries;
+6 (2) "Artificial intelligence model", an engineered or
+7 machine-based system that varies in its level of autonomy
+8 and that can, for explicit or implicit objectives, infer
+9 from the input it receives how to generate outputs that can
+10 influence physical or virtual environments;
+11 (3) "Catastrophic risk", a foreseeable and material
+12 risk that a frontier developer's development, storage, use,
+13 or deployment of a frontier model will materially contribute
+14 to the death of, or serious injury, to more than fifty
+15 people or more than one billion dollars in damage to, or
+16 loss of, property arising from a single incident involving a
+17 frontier model doing any of the following:
+18 (a) Providing assistance in the creation or release of
+19 a chemical, biological, radiological, or nuclear weapon;
+20 (b) Engaging in conduct with no meaningful human
+21 oversight, intervention, or supervision that is either a
+22 cyberattack or, if the conduct had been committed by a
+
+SB 543 15
+23 human, would constitute the crime of murder, assault,
+24 extortion, or theft, including theft by false pretense; or
+25 (c) Evading the control of its frontier developer or
+26 user.
+27 "Catastrophic risk" shall not include a foreseeable and
+28 material risk from information that a frontier model outputs
+29 if the information is otherwise publicly accessible in a
+30 substantially similar form from a source other than a
+31 foundation model, lawful activity of the federal government,
+32 or from harm caused by a frontier model in combination with
+33 other software if the frontier model did not materially
+34 contribute to the harm;
+35 (4) "Critical safety incident", any of the following:
+36 (a) Unauthorized exfiltration of the model weights, or
+37 unauthorized, deliberate, malicious modification of the
+38 model weights;
+39 (b) Harm resulting from the materialization of a
+40 catastrophic risk;
+41 (c) Loss of control of a frontier model causing death
+42 or bodily injury or that demonstrates materially increased
+43 catastrophic risk;
+44 (d) An instance where a frontier model that uses
+45 deceptive techniques against the frontier developer to
+46 subvert the controls or monitoring of its frontier developer
+47 outside of the context of an evaluation designed to elicit
+48 this behavior and in a manner that demonstrates materially
+49 increased catastrophic risk;
+50 (5) "Deploy", to make a frontier model available to a
+51 third party for use, modification, copying, or combination
+52 with other software.
+
+SB 543 16
+53 "Deploy" shall not include making a frontier model available
+54 to a third party for the primary purpose of developing or
+55 evaluating the frontier model;
+56 (6) "Foundation model", an artificial intelligence
+57 model that is all of the following:
+58 (a) Trained on a broad data set;
+59 (b) Designed for generality of output; and
+60 (c) Adaptable to a wide range of distinctive tasks;
+61 (7) "Frontier AI framework", documented technical and
+62 organizational protocols to manage, assess, and mitigate
+63 catastrophic risks;
+64 (8) "Frontier developer", a person who has developed,
+65 or develops or maintains a frontier model;
+66 (9) "Frontier model", a foundation model that was
+67 developed using a a quantity of computing power greater than
+68 ten raised to the twenty-sixth power integer or floating-
+69 point operations. The quantity of computing power shall
+70 include computing for the initial development state and for
+71 any subsequent modifications the frontier developer applies
+72 to a preceding foundation model;
+73 (10) "Large frontier developer", a frontier developer
+74 that, together with its affiliates, collectively had gross
+75 revenues in excess of five hundred million dollars in
+76 artificial intelligence model-derived revenue in the
+77 preceding calendar year or spent more than one billion
+78 dollars in the preceding calendar year on artificial
+79 intelligence research and development;
+80 (11) "Model weight", a numerical parameter in a
+81 frontier model that is adjusted through development and that
+82 helps determine how inputs are transformed into outputs;
+83 (12) "Property", any tangible or intangible property.
+
+SB 543 17
+1 407.4020. 1. A large frontier developer shall write,
+2 implement, comply with, and clearly and conspicuously
+3 publish on its internet website a frontier AI framework that
+4 identifies the large frontier developer's frontier models to
+5 which the frontier AI framework applies and describes how
+6 the large frontier developer approaches all of the following:
+7 (1) Incorporating national standards, international
+8 standards, and industry-consensus best practices into its
+9 frontier AI framework;
+10 (2) Defining and assessing thresholds used by the
+11 large frontier developer to identify and assess whether a
+12 frontier model has capabilities that could pose a
+13 catastrophic risk, which may include multiple-tiered
+14 thresholds;
+15 (3) Applying mitigations to address the potential for
+16 catastrophic risks based on the results of assessments
+17 undertaken pursuant to subdivision (2) of this subsection;
+18 (4) Reviewing assessments and adequacy of mitigations
+19 as part of the decision to deploy a frontier model or use it
+20 extensively internally;
+21 (5) Using third parties to assess the potential for
+22 catastrophic risks and the effectiveness of mitigations of
+23 catastrophic risks;
+24 (6) Revisiting and updating the frontier AI framework,
+25 including any criteria that trigger updates and how the
+26 large frontier developer determines when its frontier models
+27 are substantially modified enough to require disclosures
+28 pursuant to subsection 4 of this section;
+29 (7) Cybersecurity practices to secure unreleased model
+30 weights from unauthorized modification or transfer by
+31 internal or external parties;
+
+SB 543 18
+32 (8) Identifying and responding to critical safety
+33 incidents;
+34 (9) Instituting internal governance practices to
+35 ensure implementation of these processes;
+36 (10) Assessing and managing any catastrophic risk
+37 resulting from the internal use of its frontier models,
+38 including risks resulting from a frontier model
+39 circumventing oversight mechanisms; and
+40 (11) Identifying the large frontier developer's
+41 corporate officer who will be primarily responsible for
+42 implementing the frontier AI framework.
+43 2. (1) A large frontier developer shall review and,
+44 as appropriate, update its frontier AI framework at least
+45 once per year.
+46 (2) If a large frontier developer makes a material
+47 modification to its frontier AI framework, the large
+48 frontier developer shall clearly and conspicuously publish
+49 the modified frontier AI framework and a justification for
+50 that modification within thirty days.
+51 3. A large frontier developer shall submit a statement
+52 of compliance certifying its compliance with its current
+53 frontier AI framework to the attorney general at least once
+54 per calendar year.
+55 4. Before, or concurrently with, deploying a new
+56 frontier model or a substantially modified version of an
+57 existing frontier model, a frontier developer shall clearly
+58 and conspicuously publish on its internet website a
+59 transparency report containing all of the following:
+60 (1) The internet website address of the frontier
+61 developer;
+62 (2) A mechanism that enables a natural person to
+63 communicate with the frontier developer;
+
+SB 543 19
+64 (3) The release date of the frontier model;
+65 (4) The languages supported by the frontier model;
+66 (5) The modalities of output supported by the frontier
+67 model;
+68 (6) The intended uses of the frontier model; and
+69 (7) Any generally applicable restrictions or
+70 conditions on uses of the frontier model.
+71 5. (1) Before, or concurrently with, deploying a
+72 frontier model for general access that is materially more
+73 capable of posing a catastrophic risk than any frontier
+74 model that a large frontier developer has previously
+75 deployed, or the large frontier developer deployed with
+76 safeguards against catastrophic risks that are materially
+77 weaker than safeguards that the large frontier developer has
+78 put in place for previously deployed frontier models that
+79 had a comparable or materially greater capability, a large
+80 frontier developer shall include in the transparency report
+81 summaries of all of the following:
+82 (a) Assessments of catastrophic risks from the
+83 frontier model conducted pursuant to the large frontier
+84 developer's frontier AI framework;
+85 (b) The results of those assessments, including a
+86 summary of observations from those assessments about the
+87 frontier model's capabilities and limitations, as well as
+88 both its intended and observed behavioral patterns;
+89 (c) Whether and the extent to which the frontier
+90 model's internal or external deployment changes the frontier
+91 developer's risk assessment of the model as compared to
+92 prior public analyses of previously deployed frontier models
+93 in system cards and risk reports;
+94 (d) The extent to which third-party evaluators were
+95 involved; and
+
+SB 543 20
+96 (e) Other steps taken to fulfill the requirements of
+97 the frontier AI framework with respect to the frontier model.
+98 (2) A frontier developer that publishes the
+99 information described in the transparency report as part of
+100 a larger document shall be deemed in compliance with this
+101 section.
+102 6. (1) No later than one hundred and eighty days
+103 after August 28, 2027, or one hundred and eighty days after
+104 the date on which a person first qualifies as a large
+105 frontier developer, whichever is later, a large frontier
+106 developer shall clearly and conspicuously publish on its
+107 internet website a risk report that provides an overall
+108 assessment of the catastrophic risks posed by:
+109 (a) Any frontier models the frontier developer deploys
+110 externally; and
+111 (b) Any internally deployed models whose capabilities
+112 materially exceed those of any frontier model that frontier
+113 developer has externally deployed.
+114 (2) The large frontier developer shall publish the
+115 initial risk report no later than one hundred and eighty
+116 days after August 28, 2027.
+117 (3) Each risk report shall include, at a minimum, the
+118 following:
+119 (a) A representative summary of whether the frontier
+120 models have capabilities relevant to a catastrophic risk,
+121 which shall address each type of catastrophic risk and
+122 describe any material changes to the capabilities of the
+123 frontier models relevant to each type of catastrophic risk
+124 since the most recently published risk report;
+125 (b) A description of the key threat models the large
+126 frontier developer tracks to identify potential catastrophic
+127 risks, how observed capabilities of those frontier models
+
+SB 543 21
+128 relate to each threat model, and key mitigations that the
+129 large frontier developer has put in place to mitigate any
+130 such identified risks; and
+131 (c) An assessment of the residual level of each type
+132 of catastrophic risk posed by the frontier models.
+133 (4) (a) A large frontier developer shall renew and
+134 update the risk report no less than every one hundred and
+135 eighty days, and include in the update a comparison of the
+136 assessed level of each type of catastrophic risk to the
+137 level assessed in the previously published risk report.
+138 (b) A large frontier developer shall transmit to the
+139 attorney general a summary of any assessment of catastrophic
+140 risk resulting from internal use of its frontier models
+141 every three months or pursuant to another reasonable
+142 schedule as agreed to by the attorney general and large
+143 frontier developer.
+144 (5) A large frontier developer shall not make a
+145 materially false or misleading statement about catastrophic
+146 risk from its frontier models or its management of
+147 catastrophic risk.
+148 7. A large frontier developer shall not make a
+149 materially false or misleading statement about its
+150 implementation of, or compliance with, its frontier AI
+151 framework. This subsection shall not apply to a statement
+152 that was made in good faith and was reasonable under the
+153 circumstances.
+154 8. (1) When a large frontier developer publishes
+155 documents to comply with this section, the frontier
+156 developer may make redactions to those documents that are
+157 necessary to protect the developer's trade secrets,
+158 cybersecurity, public safety, or the national security of
+
+SB 543 22
+159 the United States, or to comply with any federal or state
+160 law.
+161 (2) If a large frontier developer redacts information
+162 in a document pursuant to this subsection, the developer
+163 shall describe the character and justification for the
+164 redactions in any published version of the document to the
+165 extent permitted by the concerns that justify such redaction
+166 and shall retain the unredacted information for five years.
+167 9. (1) Beginning on July 1, 2028, or ninety days
+168 after a frontier developer first qualifies as a large
+169 frontier developer, whichever is later, a large frontier
+170 developer shall annually retain a third party to perform an
+171 independent audit of compliance with the requirements of
+172 this section. The third party shall conduct audits
+173 consistent with generally accepted auditing standards and
+174 best practices and shall possess demonstrated competence to
+175 perform the audit, including experience employing or
+176 contracting with individuals who possess technical expertise
+177 in the safety of frontier models. A large frontier
+178 developer shall not retain a third party to conduct this
+179 audit if either the large frontier developer or the third
+180 party has a financial interest in the other party. A large
+181 frontier developer may compensate a third party for its
+182 services but shall not condition any payment or the amount
+183 of any payment on the results of the third party's audit.
+184 (2) The third party shall be granted access to all
+185 materials reasonably necessary to comply with this
+186 subsection, including, but not limited to, all unredacted
+187 versions of materials. To protect the large frontier
+188 developer's trade secrets and confidential business
+189 information, cybersecurity, national security of the United
+190 States, or public safety, a large frontier developer may
+
+SB 543 23
+191 impose security protocols on the third party, including, but
+192 not limited to, restrictions on note taking, copying,
+193 retaining, or removing materials, requirements for on-
+194 premise review, and confidentiality requirements.
+195 (3) The third party shall produce a report that
+196 includes all of the following:
+197 (a) A description of whether the large frontier
+198 developer has substantially complied with the requirements
+199 of this section;
+200 (b) If applicable, a description of material
+201 deviations from the requirements of this section, an
+202 explanation of any deviation and its rationale, and any
+203 recommendations for how the developer can improve its
+204 policies and processes for ensuring compliance with the
+205 requirements of this section;
+206 (c) A detailed assessment of the large frontier
+207 developer's internal controls, including its designation and
+208 empowerment of senior personnel responsible for such
+209 implementation by the large frontier developer, its
+210 employees, and its contractors;
+211 (d) A list of the personnel involved in the audit;
+212 (e) The third party's procedures for managing
+213 conflicts of interest and any conflicts of interest of any
+214 personnel involved in the audit;
+215 (f) The methodology of the audit and the nature of the
+216 information reviewed by the third party to conduct the
+217 audit; and
+218 (g) The signature of the lead auditor certifying the
+219 results of the audit.
+220 (4) The large frontier developer shall retain an
+221 unredacted copy of the report for as long as a frontier
+222 model is deployed plus five years.
+
+SB 543 24
+223 (5) Not later than thirty days after receiving the
+224 audit report, the large frontier developer shall
+225 conspicuously publish on its website a summary of the audit
+226 findings and a copy of the third party's report with
+227 appropriate redactions and transmit a copy of the redacted
+228 report to the attorney general.
+229 10. The large frontier developer shall grant the
+230 attorney general access to the third party's report, with
+231 redactions, upon request, subject to the redactions
+232 permitted under this section.
+1 407.4022. 1. The attorney general shall establish a
+2 mechanism to be used by a large frontier developer or a
+3 member of the public to report a critical safety incident
+4 that includes all of the following:
+5 (1) The date of the critical safety incident;
+6 (2) The reasons the incident qualifies as a critical
+7 safety incident;
+8 (3) A short and plain statement describing the
+9 critical safety incident; and
+10 (4) Whether the incident was associated with internal
+11 use of a frontier model.
+12 2. (1) The attorney general shall establish a
+13 mechanism to be used by a large frontier developer to
+14 confidentially submit summaries of any assessments of the
+15 potential for catastrophic risk resulting from internal use
+16 of its frontier models.
+17 (2) The attorney general shall take all reasonable
+18 precautions to limit access to any reports related to
+19 internal use of frontier models to only personnel with a
+20 specific need to know the information and to protect the
+21 reports from unauthorized access.
+
+SB 543 25
+22 3. (1) Subject to subdivision (2) of this subsection,
+23 a large frontier developer shall report any critical safety
+24 incident pertaining to one or more of its frontier models to
+25 the attorney general within fifteen days of discovering the
+26 critical safety incident or facts that would lead the
+27 frontier developer to have a reasonable belief that a
+28 critical safety incident has occurred.
+29 (2) If a large frontier developer discovers that a
+30 critical safety incident poses an imminent risk of death or
+31 serious physical injury, the developer shall disclose such
+32 incident within twenty-four hours to the appropriate
+33 authority, including any law enforcement agency or public
+34 safety agency with jurisdiction, that is appropriate based
+35 on the nature of that incident and as required by law.
+36 (3) A large frontier developer that discovers
+37 information about a critical safety incident after filing
+38 the initial report required by this subsection may file an
+39 amended report.
+40 (4) A large frontier developer may report critical
+41 safety incidents pertaining to foundation models that are
+42 not frontier models.
+43 4. The attorney general shall review critical safety
+44 incident reports submitted by a large frontier developer and
+45 may review reports submitted by members of the public.
+46 5. (1) The attorney general may transmit reports of
+47 critical safety incidents and reports from covered
+48 employees, as defined in section 407.3030, to the general
+49 assembly, the governor, the federal government, or
+50 appropriate state agencies.
+51 (2) The attorney general shall consider any risks
+52 related to trade secrets, public safety, cybersecurity of a
+
+SB 543 26
+53 large frontier developer, or national security when
+54 transmitting such reports.
+55 6. A report of a critical safety incident submitted to
+56 the attorney general pursuant to this section, a report of
+57 assessments of catastrophic risk pursuant to section
+58 407.4024, and a covered employee report pursuant to section
+59 407.4032 shall be considered a closed record pursuant to
+60 chapter 610.
+61 7. (1) Beginning January 1, 2028, and annually
+62 thereafter, the attorney general shall produce a report with
+63 anonymous and aggregated information about critical safety
+64 incidents that have been reviewed by the attorney general
+65 since the preceding report.
+66 (2) The attorney general shall not include information
+67 in a report pursuant to this subsection that would
+68 compromise the trade secrets or cybersecurity of a frontier
+69 developer, public safety, or the national security of the
+70 United States, or that would be prohibited by any federal or
+71 state law.
+72 (3) The attorney general shall transmit a report
+73 pursuant to this subsection to the general assembly and to
+74 the governor.
+75 8. The attorney general may adopt rules or regulations
+76 that meet all of the following conditions for purposes of
+77 subsection 9 of this section, that:
+78 (1) Impose requirements on critical safety incident
+79 reporting that are substantially equivalent to, or stricter
+80 than, those required by this section; and
+81 (2) Are intended to assess, detect, or mitigate any
+82 catastrophic risk.
+83 9. (1) A frontier developer that intends to comply
+84 with the rules or regulations under subsection 8 of this
+
+SB 543 27
+85 section shall declare its intent to do so to the attorney
+86 general.
+87 (2) After a frontier developer has declared its intent
+88 pursuant to subdivision (1) of this subsection, both of the
+89 following apply:
+90 (a) The frontier developer shall be deemed in
+91 compliance only to the extent that it complies with the
+92 designated rule; and
+93 (b) Failure to comply with the designated rule shall
+94 constitute noncompliance.
+95 10. Any rule or portion of a rule, as that term is
+96 defined in section 536.010, that is created under the
+97 authority delegated in this section shall become effective
+98 only if it complies with and is subject to all of the
+99 provisions of chapter 536 and, if applicable, section
+100 536.028. This section and chapter 536 are nonseverable and
+101 if any of the powers vested with the general assembly
+102 pursuant to chapter 536 to review, to delay the effective
+103 date, or to disapprove and annul a rule are subsequently
+104 held unconstitutional, then the grant of rulemaking
+105 authority and any rule proposed or adopted after August 28,
+106 2027, shall be invalid and void.
+1 407.4024. 1. (1) Within six months after August 28,
+2 2027, or ninety days after a frontier developer first
+3 qualifies as a large frontier developer, whichever is later,
+4 a large frontier developer shall engage at least one
+5 qualified third party to conduct an independent evaluation
+6 of the developer's frontier models with respect to each
+7 catastrophic risk. A large frontier developer shall engage
+8 a third party to conduct its evaluation no more than thirty
+9 days after publishing each risk report under section
+10 407.4020, and in any event shall conduct an independent
+
+SB 543 28
+11 evaluation no less frequently than once every one hundred
+12 and eighty days.
+13 (2) An independent evaluation shall, at a minimum,
+14 include:
+15 (a) An independent assessment of each catastrophic
+16 risk posed by the large frontier developer's frontier
+17 models, taking into account model capabilities, applicable
+18 threat models, and the large frontier developer's safeguards;
+19 (b) An assessment of the ability of the large frontier
+20 developer's frontier models to automate artificial
+21 intelligence research and development, and any increased
+22 potential for catastrophic risks or challenges to risk
+23 monitoring, assessment, or mitigation resulting from that
+24 ability;
+25 (c) A review of the large frontier developer's most
+26 recent risk report published pursuant to section 407.4020,
+27 including an assessment of:
+28 a. The adequacy and completeness of the information
+29 disclosed in the risk report;
+30 b. The analytical rigor of the frontier developer's
+31 risk methodology;
+32 c. The appropriateness of any redactions made to the
+33 publicly available version of the risk report; and
+34 d. Whether the third party disagrees with any of the
+35 report's claims, including the overall assessment of the
+36 level of risk for each catastrophic risk;
+37 (d) A list of the third party's personnel involved in
+38 the evaluation;
+39 (e) The third party's procedures for managing
+40 conflicts of interest and any conflicts of interest of any
+41 personnel involved in the evaluation;
+
+SB 543 29
+42 (f) The methodology of the evaluation and the nature
+43 of the information reviewed by the third party to conduct
+44 the evaluation; and
+45 (g) The signature of the lead evaluator certifying the
+46 results of the evaluation.
+47 (3) The third party shall be granted access to all
+48 materials reasonably necessary to comply with the
+49 evaluator's obligations under this section, including, but
+50 not limited to, all unredacted versions of materials
+51 published pursuant to this section and the frontier
+52 developer's most capable frontier models. The third party
+53 shall have the opportunity to ask relevant questions about
+54 the frontier developer's frontier models, likelihood of
+55 catastrophic risks, and related safeguards, and the large
+56 frontier developer shall provide reasonable responses.
+57 (4) To protect the frontier developer's trade secrets
+58 and confidential business information, cybersecurity,
+59 national security of the United States, or public safety, a
+60 frontier developer may impose security protocols on the
+61 third party, including, but not limited to, restrictions on
+62 note taking, copying, retaining, or removing materials,
+63 requirements for on-premise review, and confidentiality
+64 requirements.
+65 (5) The third party shall publish a public version of
+66 its report no later than thirty days after delivering the
+67 report to the large frontier developer and the large
+68 frontier developer shall conspicuously publish a link to the
+69 report on its internet website. The public version may be
+70 redacted only as provided in section 407.4020.
+71 (6) A large frontier developer may comply with this
+72 subsection by engaging multiple third parties focused on
+73 different categories of catastrophic risk or different
+
+SB 543 30
+74 aspects of the requirements of this subsection, provided
+75 that all of the following are true:
+76 (a) Collectively, the third parties perform all of the
+77 duties required by this subsection;
+78 (b) Each third party satisfies the independence and
+79 qualification requirements of this section; and
+80 (c) Each third party includes in its report a clear
+81 and specific statement of the scope of the assessment and
+82 the duties performed.
+83 2. (1) A third party under this section shall have no
+84 financial, operational, or management dependence on the
+85 frontier developer or any of the large frontier developer's
+86 affiliates and shall be otherwise free from the large
+87 frontier developer's control in reaching conclusions or
+88 making recommendations, including contractual safeguards and
+89 conflict-of-interest policies. However, a large frontier
+90 developer may compensate the evaluator at reasonable market
+91 rates but shall not condition any payment or the amount of
+92 any payment on the results of the third party's audit or
+93 evaluation.
+94 (2) Prior to conducting an evaluation under this
+95 section, the third party shall certify in writing to the
+96 large frontier developer and the attorney general that the
+97 third party satisfies the independence requirements of this
+98 section. The certification shall include the third party's
+99 sources of funding and remuneration for the evaluation
+100 performed, any other current or recent engagements with the
+101 large frontier developer or its affiliates, and any other
+102 facts that could reasonably be expected to bear on the third
+103 party's independence.
+104 (3) No individual who participated in the qualified
+105 independent evaluation shall accept employment, a consulting
+
+SB 543 31
+106 engagement, or a board position with the frontier developer
+107 that was the subject of the evaluation within one year
+108 following the publication of the evaluation report.
+109 (4) Not later than one year after August 28, 2027, the
+110 attorney general, in consultation with academic
+111 institutions, civil society organizations, and industry
+112 stakeholders, shall implement an independent evaluation
+113 plan, as follows:
+114 (a) Developing and publishing standards for the
+115 qualification of qualified independent evaluators;
+116 (b) Exploring a licensing system to qualify evaluators;
+117 (c) Seeking sources of public funding so that
+118 qualified independent evaluators can conduct their
+119 evaluations while remaining financially independent; and
+120 (d) Providing resources and funding for organizations
+121 seeking to become evaluators.
+122 (5) The attorney general may develop and publish a
+123 rating system for qualified independent evaluators based on
+124 predefined criteria, including the rigor and quality of the
+125 evaluator's published reasoning and analysis, the
+126 thoroughness of the evaluator's methodology, the evaluator's
+127 track record of identifying material risks or deficiencies,
+128 and stakeholder feedback, including from frontier
+129 developers, academic reviewers, and the public.
+1 407.4026. 1. On or after August 28, 2027, and
+2 annually thereafter, the attorney general shall assess
+3 recent information in technological developments and make
+4 recommendations about whether and how to update any of the
+5 following definitions to ensure that they accurately reflect
+6 technological developments, scientific literature, and
+7 widely accepted national and international standards:
+
+SB 543 32
+8 (1) "Frontier developer", so that it applies to
+9 developers of frontier models who are themselves at the
+10 frontier of artificial intelligence development;
+11 (2) "Frontier model", so that it applies to foundation
+12 models at the frontier of artificial intelligence
+13 development; and
+14 (3) "Large frontier developer", so that it applies to
+15 frontier developers.
+16 2. In making recommendations pursuant to this section,
+17 the attorney general shall take into account all of the
+18 following:
+19 (1) Similar thresholds used in international standards
+20 or federal law, guidance, or regulations for the management
+21 of a catastrophic risk, as defined in section 407.4018, and
+22 shall align with a definition adopted in a federal law or
+23 regulation, if any, to the extent that it is consistent with
+24 this section;
+25 (2) Input from stakeholders, including members of the
+26 academia, industry, the open-source community, and
+27 governmental entities;
+28 (3) The extent to which a person will be able to
+29 determine, before beginning to develop or deploy a
+30 foundation model, whether that person will be subject to the
+31 definition of "frontier developer" or "large frontier
+32 developer" with an aim toward allowing earlier
+33 determinations if possible;
+34 (4) The complexity of determining whether a person or
+35 foundation model is properly defined, with an aim toward
+36 allowing simpler determinations if possible; and
+37 (5) The external methods of verification of
+38 determining whether a person or foundation model is covered
+
+SB 543 33
+39 by the definition, with an aim toward definitions that are
+40 verifiable by parties other than the frontier developer.
+41 3. Upon developing recommendations pursuant to this
+42 section, the attorney general shall submit a report to the
+43 general assembly with those recommendations.
+44 4. (1) Beginning on August 28, 2027, and annually
+45 thereafter, the attorney general shall produce a report with
+46 anonymous and aggregated information about reports from
+47 covered employees that have been reviewed by the attorney
+48 general since the preceding report.
+49 (2) The attorney general shall not include information
+50 in a report pursuant to this subsection that would
+51 compromise the trade secrets or cybersecurity of a frontier
+52 developer, confidentiality of a covered employee, as defined
+53 in section 407.3030, public safety, or the national security
+54 of the United States, or that would be prohibited by any
+55 federal or state law.
+56 (3) The attorney general shall transmit a report
+57 pursuant to this subsection to the general assembly and to
+58 the governor.
+1 407.4028. A loss of value or equity resulting from a
+2 catastrophic risk shall not count as damage to or loss of
+3 property.
+1 407.4030. As used in section 407.4032, the following
+2 terms mean:
+3 (1) "Catastrophic risk", the same as defined in
+4 section 407.4018;
+5 (2) "Covered employee", an employee or contractor of a
+6 frontier developer;
+7 (3) "Critical safety incident", the same as defined in
+8 section 407.4018.
+
+SB 543 34
+1 407.4032. 1. A frontier developer shall not make,
+2 adopt, enforce, or enter into a rule, regulation, policy, or
+3 contract that prevents a covered employee from disclosing,
+4 or retaliates against a covered employee for disclosing,
+5 information to the attorney general, a federal authority, a
+6 person with authority over the covered employee, or another
+7 covered employee who has authority to investigate, discover,
+8 or correct the reported issue, if the covered employee has
+9 reasonable cause to believe that the information discloses
+10 either of the following:
+11 (1) The frontier developer's activities pose a
+12 specific and substantial danger to the public health or
+13 safety resulting from a catastrophic risk; or
+14 (2) The frontier developer has violated this section.
+15 2. A frontier developer shall not enter into a
+16 contract that prevents a covered employee from making a
+17 disclosure protected under this section.
+18 3. A covered employee may use the hotline described in
+19 this section to make reports described in subsection 1 of
+20 this section.
+21 4. A frontier developer shall provide a clear notice
+22 to all covered employees of their rights and
+23 responsibilities under this section, including by doing
+24 either of the following:
+25 (1) At all times posting and displaying within any
+26 workplace maintained by the frontier developer a notice to
+27 all covered employees of their rights under this section,
+28 ensuring that any new covered employee receives equivalent
+29 notice, and ensuring that any covered employee who works
+30 remotely periodically receives an equivalent notice; and
+31 (2) At least once each year, providing written notice
+32 to each covered employee of the covered employee's rights
+
+SB 543 35
+33 under this section and ensuring that the notice is received
+34 and acknowledged by all of those covered employees.
+35 5. (1) A large frontier developer shall provide a
+36 reasonable internal process through which a covered employee
+37 may anonymously disclose information to the large frontier
+38 developer if the covered employee believes in good faith
+39 that the information indicates that the large frontier
+40 developer's activities present a specific and substantial
+41 danger to the public health or safety resulting from a
+42 catastrophic risk or that the large frontier developer
+43 violated this part, including a monthly update to the person
+44 who made the disclosure regarding the status of the large
+45 frontier developer's investigation of the disclosure and the
+46 actions taken by the large frontier developer in response to
+47 the disclosure.
+48 (2) Except as provided in subdivision (3) of this
+49 subsection, the disclosures and responses of the process
+50 required by this subsection shall be shared with officers
+51 and directors of the large frontier developer at least once
+52 each quarter.
+53 (3) If a covered employee has alleged wrongdoing by an
+54 officer or director of the large frontier developer in a
+55 disclosure or response, subdivision (1) of this subsection
+56 shall not apply with respect to that officer or director.
+57 6. Nothing in this section shall preclude any person
+58 from bringing a private civil action for any violation of
+59 this section. The court may grant damages, injunctive
+60 relief, attorney fees, and any such other relief the court
+61 finds appropriate.
+62 7. In a civil action brought pursuant to this section,
+63 once it has been demonstrated by a preponderance of the
+64 evidence that an activity proscribed by this section was a
+
+SB 543 36
+65 contributing factor in the alleged prohibited action against
+66 the covered employee, the frontier developer shall have the
+67 burden to prove that the alleged action would have occurred
+68 for legitimate, independent reasons even if the covered
+69 employee had not engaged in activities protected by this
+70 section.
+71 8. Any injunctive relief granted pursuant to this
+72 section shall not be stayed pending an appeal.
+✓

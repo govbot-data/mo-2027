@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - 1058S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 295
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BURGER.
+1058S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 536.032 and 536.033, RSMo, and to enact in lieu thereof two new sections
+relating to administrative rules.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 536.032 and 536.033, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 536.032 and 536.033, to read as follows:
+1 536.032. Upon the filing of a request by a state
+2 agency with the joint committee on administrative rules and
+3 the secretary of state concurrently, and after publication
+4 in the Missouri Register, the secretary of state shall have
+5 the authority to make nonsubstantive changes to the code of
+6 state regulations to update changes in department or
+7 division name information in response to statutory changes
+8 or executive orders[, or to]; changes in state agency
+9 addresses, state agency telephone numbers, email addresses,
+10 or state agency website addresses; or changes in
+11 intersectional references.
+1 536.033. 1. Copies or subscription of the register or
+2 code shall be made available to the public by the secretary
+3 of state upon request for a reasonable charge to be
+4 established by the secretary of state, not to exceed the
+5 actual cost of publishing and delivery.
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 295 2
+6 2. All fees collected from the sale of the Missouri
+7 Register or the code of state regulations by the secretary
+8 of state shall be deposited to general revenue.
+9 3. The secretary of state may correct typographical or
+10 spelling errors or intersectional references in the
+11 publication of any rule, notice of proposed rulemaking, or
+12 order of rulemaking.
+✓

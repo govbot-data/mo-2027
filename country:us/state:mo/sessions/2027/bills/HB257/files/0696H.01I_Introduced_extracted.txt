@@ -1,0 +1,896 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 257
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HEWKIN.
+0696H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 332, RSMo, by adding thereto one new section relating to licensure of
+dentists and dental hygienists.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 332, RSMo, is amended by adding thereto one new section, to be
+2 known as section 332.700, to read as follows:
+332.700. SECTION 1. TITLE AND PURPOSE
+2 This statute shall be known and cited as the Dentist and Dental Hygienist
+3 Compact. The purposes of this Compact are to facilitate the interstate practice of
+4 dentistry and dental hygiene and improve public access to dentistry and dental hygiene
+5 services by providing Dentists and Dental Hygienists licensed in a Participating State
+6 the ability to practice in Participating States in which they are not licensed. The
+7 Compact does this by establishing a pathway for Dentists and Dental Hygienists licensed
+8 in a Participating State to obtain a Compact Privilege that authorizes them to practice
+9 in another Participating State in which they are not licensed. The Compact enables
+10 Participating States to protect the public health and safety with respect to the practice of
+11 such Dentists and Dental Hygienists, through the State's authority to regulate the
+12 practice of dentistry and dental hygiene in the State. The Compact:
+13 A. Enables Dentists and Dental Hygienists who qualify for a Compact Privilege
+14 to practice in other Participating States without satisfying burdensome and duplicative
+15 requirements associated with securing a License to practice in those States;
+16 B. Promotes mobility and addresses workforce shortages through each
+17 Participating State's acceptance of a Compact Privilege to practice in that State;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 257 2
+18 C. Increases public access to qualified, licensed Dentists and Dental Hygienists
+19 by creating a responsible, streamlined pathway for Licensees to practice in Participating
+20 States;
+21 D. Enhances the ability of Participating States to protect the public's health and
+22 safety;
+23 E. Does not interfere with licensure requirements established by a Participating
+24 State;
+25 F. Facilitates the sharing of licensure and disciplinary information among
+26 Participating States;
+27 G. Requires Dentists and Dental Hygienists who practice in a Participating State
+28 pursuant to a Compact Privilege to practice within the Scope of Practice authorized in
+29 that State;
+30 H. Extends the authority of a Participating State to regulate the practice of
+31 dentistry and dental hygiene within its borders to Dentists and Dental Hygienists who
+32 practice in the State through a Compact Privilege;
+33 I. Promotes the cooperation of Participating States in regulating the practice of
+34 dentistry and dental hygiene within those States;
+35 J. Facilitates the relocation of military members and their spouses who are
+36 licensed to practice dentistry or dental hygiene.
+37 SECTION 2. DEFINITIONS
+38 As used in this Compact, unless the context requires otherwise, the following
+39 definitions shall apply:
+40 A. "Active Military Member" means any person with full-time duty status in the
+41 armed forces of the United States, including members of the National Guard and
+42 Reserve.
+43 B. "Adverse Action" means disciplinary action or encumbrance imposed on a
+44 License or Compact Privilege by a State Licensing Authority.
+45 C. "Alternative Program" means a non-disciplinary monitoring or practice
+46 remediation process applicable to a Dentist or Dental Hygienist approved by a State
+47 Licensing Authority of a Participating State in which the Dentist or Dental Hygienist is
+48 licensed. This includes, but is not limited to, programs to which Licensees with
+49 substance abuse or addiction issues are referred in lieu of Adverse Action.
+50 D. "Clinical Assessment" means examination or process, required for licensure
+51 as a Dentist or Dental Hygienist as applicable, that provides evidence of clinical
+52 competence in dentistry or dental hygiene.
+53 E. "Commissioner" means the individual appointed by a Participating State to
+54 serve as the member of the Commission for that Participating State.
+
+HB 257 3
+55 F. "Compact" means this Dentist and Dental Hygienist Compact.
+56 G. "Compact Privilege" means the authorization granted by a Remote State to
+57 allow a Licensee from a Participating State to practice as a Dentist or Dental Hygienist
+58 in a Remote State.
+59 H. "Continuing Professional Development" means a requirement, as a condition
+60 of License renewal to provide evidence of successful participation in educational or
+61 professional activities relevant to practice or area of work.
+62 I. "Criminal Background Check" means the submission of fingerprints or other
+63 biometric-based information for a License applicant for the purpose of obtaining that
+64 applicant's criminal history record information, as defined in 28 C.F.R. § 20.3(d) from
+65 the Federal Bureau of Investigation and the State's criminal history record repository as
+66 defined in 28 C.F.R. § 20.3(f).
+67 J. "Data System" means the Commission's repository of information about
+68 Licensees, including but not limited to examination, licensure, investigative, Compact
+69 Privilege, Adverse Action, and Alternative Program.
+70 K. "Dental Hygienist" means an individual who is licensed by a State Licensing
+71 Authority to practice dental hygiene.
+72 L. "Dentist" means an individual who is licensed by a State Licensing Authority
+73 to practice dentistry.
+74 M. "Dentist and Dental Hygienist Compact Commission" or "Commission"
+75 means a joint government agency established by this Compact comprised of each State
+76 that has enacted the Compact and a national administrative body comprised of a
+77 Commissioner from each State that has enacted the Compact.
+78 N. "Encumbered License" means a License that a State Licensing Authority has
+79 limited in any way other than through an Alternative Program.
+80 O. "Executive Board" means the Chair, Vice Chair, Secretary and Treasurer
+81 and any other Commissioners as may be determined by Commission Rule or bylaw.
+82 P. "Jurisprudence Requirement" means the assessment of an individual's
+83 knowledge of the laws and Rules governing the practice of dentistry or dental hygiene,
+84 as applicable, in a State.
+85 Q. "License" means current authorization by a State, other than authorization
+86 pursuant to a Compact Privilege, or other privilege, for an individual to practice as a
+87 Dentist or Dental Hygienist in that State.
+88 R. "Licensee" means an individual who holds an unrestricted License from a
+89 Participating State to practice as a Dentist or Dental Hygienist in that State.
+
+HB 257 4
+90 S. "Model Compact" means the model for the Dentist and Dental Hygienist
+91 Compact on file with the Council of State Governments or other entity as designated by
+92 the Commission.
+93 T. "Participating State" means a State that has enacted the Compact and been
+94 admitted to the Commission in accordance with the provisions herein and Commission
+95 Rules.
+96 U. "Qualifying License" means a License that is not an Encumbered License
+97 issued by a Participating State to practice dentistry or dental hygiene.
+98 V. "Remote State" means a Participating State where a Licensee who is not
+99 licensed as a Dentist or Dental Hygienist is exercising or seeking to exercise the Compact
+100 Privilege.
+101 W. "Rule" means a regulation promulgated by an entity that has the force of
+102 law.
+103 X. "Scope of Practice" means the procedures, actions, and processes a Dentist or
+104 Dental Hygienist licensed in a State is permitted to undertake in that State and the
+105 circumstances under which the Licensee is permitted to undertake those procedures,
+106 actions and processes. Such procedures, actions and processes and the circumstances
+107 under which they may be undertaken may be established through means, including, but
+108 not limited to, statute, regulations, case law, and other processes available to the State
+109 Licensing Authority or other government agency.
+110 Y. "Significant Investigative Information" means information, records, and
+111 documents received or generated by a State Licensing Authority pursuant to an
+112 investigation for which a determination has been made that there is probable cause to
+113 believe that the Licensee has violated a statute or regulation that is considered more
+114 than a minor infraction for which the State Licensing Authority could pursue Adverse
+115 Action against the Licensee.
+116 Z. "State" means any state, commonwealth, district, or territory of the United
+117 States of America that regulates the practices of dentistry and dental hygiene.
+118 AA. "State Licensing Authority" means an agency or other entity of a State that
+119 is responsible for the licensing and regulation of Dentists or Dental Hygienists.
+120 SECTION 3. STATE PARTICIPATION IN THE COMPACT
+121 A. In order to join the Compact and thereafter continue as a Participating State,
+122 a State must:
+123 1. Enact a compact that is not materially different from the Model Compact as
+124 determined in accordance with Commission Rules;
+125 2. Participate fully in the Commission's Data System;
+
+HB 257 5
+126 3. Have a mechanism in place for receiving and investigating complaints about
+127 its Licensees and License applicants;
+128 4. Notify the Commission, in compliance with the terms of the Compact and
+129 Commission Rules, of any Adverse Action or the availability of Significant Investigative
+130 Information regarding a Licensee and License applicant;
+131 5. Fully implement a Criminal Background Check requirement, within a time
+132 frame established by Commission Rule, by receiving the results of a qualifying Criminal
+133 Background Check;
+134 6. Comply with the Commission Rules applicable to a Participating State;
+135 7. Accept the National Board Examinations of the Joint Commission on National
+136 Dental Examinations or another examination accepted by Commission Rule as a
+137 licensure examination;
+138 8. Accept for licensure that applicants for a Dentist License graduate from a
+139 predoctoral dental education program accredited by the Commission on Dental
+140 Accreditation, or another accrediting agency recognized by the United States
+141 Department of Education for the accreditation of dentistry and dental hygiene
+142 education programs, leading to the Doctor of Dental Surgery (D.D.S.) or Doctor of
+143 Dental Medicine (D.M.D.) degree;
+144 9. Accept for licensure that applicants for a Dental Hygienist License graduate
+145 from a dental hygiene education program accredited by the Commission on Dental
+146 Accreditation or another accrediting agency recognized by the United States
+147 Department of Education for the accreditation of dentistry and dental hygiene
+148 education programs;
+149 10. Require for licensure that applicants successfully complete a Clinical
+150 Assessment;
+151 11. Have Continuing Professional Development requirements as a condition for
+152 License renewal; and
+153 12. Pay a participation fee to the Commission as established by Commission
+154 Rule.
+155 B. Providing alternative pathways for an individual to obtain an unrestricted
+156 License does not disqualify a State from participating in the Compact.
+157 C. When conducting a Criminal Background Check the State Licensing
+158 Authority shall:
+159 1. Consider that information in making a licensure decision;
+160 2. Maintain documentation of completion of the Criminal Background Check
+161 and background check information to the extent allowed by State and federal law; and
+
+HB 257 6
+162 3. Report to the Commission whether it has completed the Criminal Background
+163 Check and whether the individual was granted or denied a License.
+164 D. A Licensee of a Participating State who has a Qualifying License in that State
+165 and does not hold an Encumbered License in any other Participating State, shall be
+166 issued a Compact Privilege in a Remote State in accordance with the terms of the
+167 Compact and Commission Rules. If a Remote State has a Jurisprudence Requirement a
+168 Compact Privilege will not be issued to the Licensee unless the Licensee has satisfied the
+169 Jurisprudence Requirement.
+170 SECTION 4. COMPACT PRIVILEGE
+171 A. To obtain and exercise the Compact Privilege under the terms and provisions
+172 of the Compact, the Licensee shall:
+173 1. Have a Qualifying License as a Dentist or Dental Hygienist in a Participating
+174 State;
+175 2. Be eligible for a Compact Privilege in any Remote State in accordance with
+176 subsections D, G, and H of this section;
+177 3. Submit to an application process whenever the Licensee is seeking a Compact
+178 Privilege;
+179 4. Pay any applicable Commission and Remote State fees for a Compact
+180 Privilege in the Remote State;
+181 5. Meet any Jurisprudence Requirement established by a Remote State in which
+182 the Licensee is seeking a Compact Privilege;
+183 6. Have passed a National Board Examination of the Joint Commission on
+184 National Dental Examinations or another examination accepted by Commission Rule;
+185 7. For a Dentist, have graduated from a predoctoral dental education program
+186 accredited by the Commission on Dental Accreditation, or another accrediting agency
+187 recognized by the United States Department of Education for the accreditation of
+188 dentistry and dental hygiene education programs, leading to the Doctor of Dental
+189 Surgery (D.D.S.) or Doctor of Dental Medicine (D.M.D.) degree;
+190 8. For a Dental Hygienist, have graduated from a dental hygiene education
+191 program accredited by the Commission on Dental Accreditation or another accrediting
+192 agency recognized by the United States Department of Education for the accreditation
+193 of dentistry and dental hygiene education programs;
+194 9. Have successfully completed a Clinical Assessment for licensure;
+195 10. Report to the Commission Adverse Action taken by any non-Participating
+196 State when applying for a Compact Privilege and, otherwise, within thirty (30) days
+197 from the date the Adverse Action is taken;
+
+HB 257 7
+198 11. Report to the Commission when applying for a Compact Privilege the
+199 address of the Licensee's primary residence and thereafter immediately report to the
+200 Commission any change in the address of the Licensee's primary residence; and
+201 12. Consent to accept service of process by mail at the Licensee's primary
+202 residence on record with the Commission with respect to any action brought against the
+203 Licensee by the Commission or a Participating State, and consent to accept service of a
+204 subpoena by mail at the Licensee's primary residence on record with the Commission
+205 with respect to any action brought or investigation conducted by the Commission or a
+206 Participating State.
+207 B. The Licensee must comply with the requirements of subsection A of this
+208 section to maintain the Compact Privilege in the Remote State. If those requirements
+209 are met, the Compact Privilege will continue as long as the Licensee maintains a
+210 Qualifying License in the State through which the Licensee applied for the Compact
+211 Privilege and pays any applicable Compact Privilege renewal fees.
+212 C. A Licensee providing dentistry or dental hygiene in a Remote State under the
+213 Compact Privilege shall function within the Scope of Practice authorized by the Remote
+214 State for a Dentist or Dental Hygienist licensed in that State.
+215 D. A Licensee providing dentistry or dental hygiene pursuant to a Compact
+216 Privilege in a Remote State is subject to that State's regulatory authority. A Remote
+217 State may, in accordance with due process and that State's laws, by Adverse Action
+218 revoke or remove a Licensee's Compact Privilege in the Remote State for a specific
+219 period of time and impose fines or take any other necessary actions to protect the health
+220 and safety of its citizens. If a Remote State imposes an Adverse Action against a
+221 Compact Privilege that limits the Compact Privilege, that Adverse Action applies to all
+222 Compact Privileges in all Remote States. A Licensee whose Compact Privilege in a
+223 Remote State is removed for a specified period of time is not eligible for a Compact
+224 Privilege in any other Remote State until the specific time for removal of the Compact
+225 Privilege has passed and all encumbrance requirements are satisfied.
+226 E. If a License in a Participating State is an Encumbered License, the Licensee
+227 shall lose the Compact Privilege in a Remote State and shall not be eligible for a
+228 Compact Privilege in any Remote State until the License is no longer encumbered.
+229 F. Once an Encumbered License in a Participating State is restored to good
+230 standing, the Licensee must meet the requirements of subsection A of this section to
+231 obtain a Compact Privilege in a Remote State.
+232 G. If a Licensee's Compact Privilege in a Remote State is removed by the
+233 Remote State, the individual shall lose or be ineligible for the Compact Privilege in any
+234 Remote State until the following occur:
+
+HB 257 8
+235 1. The specific period of time for which the Compact Privilege was removed has
+236 ended; and
+237 2. All conditions for removal of the Compact Privilege have been satisfied.
+238 H. Once the requirements of subsection G of this section have been met, the
+239 Licensee must meet the requirements in subsection A of this section to obtain a Compact
+240 Privilege in a Remote State.
+241 SECTION 5. ACTIVE MILITARY MEMBER OR THEIR SPOUSES
+242 An Active Military Member and their spouse shall not be required to pay to the
+243 Commission for a Compact Privilege the fee otherwise charged by the Commission. If a
+244 Remote State chooses to charge a fee for a Compact Privilege, it may choose to charge a
+245 reduced fee or no fee to an Active Military Member and their spouse for a Compact
+246 Privilege.
+247 SECTION 6. ADVERSE ACTIONS
+248 A. A Participating State in which a Licensee is licensed shall have exclusive
+249 authority to impose Adverse Action against the Qualifying License issued by that
+250 Participating State.
+251 B. A Participating State may take Adverse Action based on the Significant
+252 Investigative Information of a Remote State, so long as the Participating State follows its
+253 own procedures for imposing Adverse Action.
+254 C. Nothing in this Compact shall override a Participating State's decision that
+255 participation in an Alternative Program may be used in lieu of Adverse Action and that
+256 such participation shall remain non-public if required by the Participating State's laws.
+257 Participating States must require Licensees who enter any Alternative Program in lieu
+258 of discipline to agree not to practice pursuant to a Compact Privilege in any other
+259 Participating State during the term of the Alternative Program without prior
+260 authorization from such other Participating State.
+261 D. Any Participating State in which a Licensee is applying to practice or is
+262 practicing pursuant to a Compact Privilege may investigate actual or alleged violations
+263 of the statutes and regulations authorizing the practice of dentistry or dental hygiene in
+264 any other Participating State in which the Dentist or Dental Hygienist holds a License or
+265 Compact Privilege.
+266 E. A Remote State shall have the authority to:
+267 1. Take Adverse Actions as set forth in Section 4.D against a Licensee's Compact
+268 Privilege in the State;
+269 2. In furtherance of its rights and responsibilities under the Compact and the
+270 Commission's Rules issue subpoenas for both hearings and investigations that require
+271 the attendance and testimony of witnesses, and the production of evidence. Subpoenas
+
+HB 257 9
+272 issued by a State Licensing Authority in a Participating State for the attendance and
+273 testimony of witnesses, or the production of evidence from another Participating State,
+274 shall be enforced in the latter State by any court of competent jurisdiction, according to
+275 the practice and procedure of that court applicable to subpoenas issued in proceedings
+276 pending before it. The issuing authority shall pay any witness fees, travel expenses,
+277 mileage, and other fees required by the service statutes of the State where the witnesses
+278 or evidence are located; and
+279 3. If otherwise permitted by State law, recover from the Licensee the costs of
+280 investigations and disposition of cases resulting from any Adverse Action taken against
+281 that Licensee.
+282 F. Joint Investigations
+283 1. In addition to the authority granted to a Participating State by its Dentist or
+284 Dental Hygienist licensure act or other applicable State law, a Participating State may
+285 jointly investigate Licensees with other Participating States.
+286 2. Participating States shall share any Significant Investigative Information,
+287 litigation, or compliance materials in furtherance of any joint or individual investigation
+288 initiated under the Compact.
+289 G. Authority to Continue Investigation
+290 1. After a Licensee's Compact Privilege in a Remote State is terminated, the
+291 Remote State may continue an investigation of the Licensee that began when the
+292 Licensee had a Compact Privilege in that Remote State.
+293 2. If the investigation yields what would be Significant Investigative Information
+294 had the Licensee continued to have a Compact Privilege in that Remote State, the
+295 Remote State shall report the presence of such information to the Data System as
+296 required by Section 8.B.6 as if it was Significant Investigative Information.
+297 SECTION 7. ESTABLISHMENT AND OPERATION OF THE COMMISSION
+298 A. The Compact Participating States hereby create and establish a joint
+299 government agency whose membership consists of all Participating States that have
+300 enacted the Compact. The Commission is an instrumentality of the Participating States
+301 acting jointly and not an instrumentality of any one State. The Commission shall come
+302 into existence on or after the effective date of the Compact as set forth in Section 11.A.
+303 B. Participation, Voting, and Meetings
+304 1. Each Participating State shall have and be limited to one (1) Commissioner
+305 selected by that Participating State's State Licensing Authority or, if the State has more
+306 than one State Licensing Authority, selected collectively by the State Licensing
+307 Authorities.
+
+HB 257 10
+308 2. The Commissioner shall be a member or designee of such Authority or
+309 Authorities.
+310 3. The Commission may by Rule or bylaw establish a term of office for
+311 Commissioners and may by Rule or bylaw establish term limits.
+312 4. The Commission may recommend to a State Licensing Authority or
+313 Authorities, as applicable, removal or suspension of an individual as the State's
+314 Commissioner.
+315 5. A Participating State's State Licensing Authority, or Authorities, as
+316 applicable, shall fill any vacancy of its Commissioner on the Commission within sixty
+317 (60) days of the vacancy.
+318 6. Each Commissioner shall be entitled to one vote on all matters that are voted
+319 upon by the Commission.
+320 7. The Commission shall meet at least once during each calendar year.
+321 Additional meetings may be held as set forth in the bylaws. The Commission may meet
+322 by telecommunication, video conference or other similar electronic means.
+323 C. The Commission shall have the following powers:
+324 1. Establish the fiscal year of the Commission;
+325 2. Establish a code of conduct and conflict of interest policies;
+326 3. Adopt Rules and bylaws;
+327 4. Maintain its financial records in accordance with the bylaws;
+328 5. Meet and take such actions as are consistent with the provisions of this
+329 Compact, the Commission's Rules, and the bylaws;
+330 6. Initiate and conclude legal proceedings or actions in the name of the
+331 Commission, provided that the standing of any State Licensing Authority to sue or be
+332 sued under applicable law shall not be affected;
+333 7. Maintain and certify records and information provided to a Participating
+334 State as the authenticated business records of the Commission, and designate a person
+335 to do so on the Commission's behalf;
+336 8. Purchase and maintain insurance and bonds;
+337 9. Borrow, accept, or contract for services of personnel, including, but not
+338 limited to, employees of a Participating State;
+339 10. Conduct an annual financial review;
+340 11. Hire employees, elect or appoint officers, fix compensation, define duties,
+341 grant such individuals appropriate authority to carry out the purposes of the Compact,
+342 and establish the Commission's personnel policies and programs relating to conflicts of
+343 interest, qualifications of personnel, and other related personnel matters;
+
+HB 257 11
+344 12. As set forth in the Commission Rules, charge a fee to a Licensee for the grant
+345 of a Compact Privilege in a Remote State and thereafter, as may be established by
+346 Commission Rule, charge the Licensee a Compact Privilege renewal fee for each
+347 renewal period in which that Licensee exercises or intends to exercise the Compact
+348 Privilege in that Remote State. Nothing herein shall be construed to prevent a Remote
+349 State from charging a Licensee a fee for a Compact Privilege or renewals of a Compact
+350 Privilege, or a fee for the Jurisprudence Requirement if the Remote State imposes such
+351 a requirement for the grant of a Compact Privilege;
+352 13. Accept any and all appropriate gifts, donations, grants of money, other
+353 sources of revenue, equipment, supplies, materials, and services, and receive, utilize, and
+354 dispose of the same; provided that at all times the Commission shall avoid any
+355 appearance of impropriety and/or conflict of interest;
+356 14. Lease, purchase, retain, own, hold, improve, or use any property, real,
+357 personal, or mixed, or any undivided interest therein;
+358 15. Sell, convey, mortgage, pledge, lease, exchange, abandon, or otherwise
+359 dispose of any property real, personal, or mixed;
+360 16. Establish a budget and make expenditures;
+361 17. Borrow money;
+362 18. Appoint committees, including standing committees, which may be
+363 composed of members, State regulators, State legislators or their representatives, and
+364 consumer representatives, and such other interested persons as may be designated in
+365 this Compact and the bylaws;
+366 19. Provide and receive information from, and cooperate with, law enforcement
+367 agencies;
+368 20. Elect a Chair, Vice Chair, Secretary and Treasurer and such other officers of
+369 the Commission as provided in the Commission's bylaws;
+370 21. Establish and elect an Executive Board;
+371 22. Adopt and provide to the Participating States an annual report;
+372 23. Determine whether a State's enacted compact is materially different from the
+373 Model Compact language such that the State would not qualify for participation in the
+374 Compact; and
+375 24. Perform such other functions as may be necessary or appropriate to achieve
+376 the purposes of this Compact.
+377 D. Meetings of the Commission
+378 1. All meetings of the Commission that are not closed pursuant to this subsection
+379 shall be open to the public. Notice of public meetings shall be posted on the
+380 Commission's website at least thirty (30) days prior to the public meeting.
+
+HB 257 12
+381 2. Notwithstanding subsection D.1 of this section, the Commission may convene
+382 an emergency public meeting by providing at least twenty-four (24) hours prior notice
+383 on the Commission's website, and any other means as provided in the Commission's
+384 Rules, for any of the reasons it may dispense with notice of proposed rulemaking under
+385 Section 9.M. The Commission's legal counsel shall certify that one of the reasons
+386 justifying an emergency public meeting has been met.
+387 3. Notice of all Commission meetings shall provide the time, date, and location of
+388 the meeting, and if the meeting is to be held or accessible via telecommunication, video
+389 conference, or other electronic means, the notice shall include the mechanism for access
+390 to the meeting through such means.
+391 4. The Commission may convene in a closed, non-public meeting for the
+392 Commission to receive legal advice or to discuss:
+393 a. Non-compliance of a Participating State with its obligations under the
+394 Compact;
+395 b. The employment, compensation, discipline or other matters, practices or
+396 procedures related to specific employees or other matters related to the Commission's
+397 internal personnel practices and procedures;
+398 c. Current or threatened discipline of a Licensee or Compact Privilege holder by
+399 the Commission or by a Participating State's Licensing Authority;
+400 d. Current, threatened, or reasonably anticipated litigation;
+401 e. Negotiation of contracts for the purchase, lease, or sale of goods, services, or
+402 real estate;
+403 f. Accusing any person of a crime or formally censuring any person;
+404 g. Trade secrets or commercial or financial information that is privileged or
+405 confidential;
+406 h. Information of a personal nature where disclosure would constitute a clearly
+407 unwarranted invasion of personal privacy;
+408 i. Investigative records compiled for law enforcement purposes;
+409 j. Information related to any investigative reports prepared by or on behalf of or
+410 for use of the Commission or other committee charged with responsibility of
+411 investigation or determination of compliance issues pursuant to the Compact;
+412 k. Legal advice;
+413 l. Matters specifically exempted from disclosure to the public by federal or
+414 Participating State law; and
+415 m. Other matters as promulgated by the Commission by Rule.
+
+HB 257 13
+416 5. If a meeting, or portion of a meeting, is closed, the presiding officer shall state
+417 that the meeting will be closed and reference each relevant exempting provision, and
+418 such reference shall be recorded in the minutes.
+419 6. The Commission shall keep minutes that fully and clearly describe all matters
+420 discussed in a meeting and shall provide a full and accurate summary of actions taken,
+421 and the reasons therefor, including a description of the views expressed. All documents
+422 considered in connection with an action shall be identified in such minutes. All minutes
+423 and documents of a closed meeting shall remain under seal, subject to release only by a
+424 majority vote of the Commission or order of a court of competent jurisdiction.
+425 E. Financing of the Commission
+426 1. The Commission shall pay, or provide for the payment of, the reasonable
+427 expenses of its establishment, organization, and ongoing activities.
+428 2. The Commission may accept any and all appropriate sources of revenue,
+429 donations, and grants of money, equipment, supplies, materials, and services.
+430 3. The Commission may levy on and collect an annual assessment from each
+431 Participating State and impose fees on Licensees of Participating States when a
+432 Compact Privilege is granted, to cover the cost of the operations and activities of the
+433 Commission and its staff, which must be in a total amount sufficient to cover its annual
+434 budget as approved each fiscal year for which sufficient revenue is not provided by
+435 other sources. The aggregate annual assessment amount for Participating States shall
+436 be allocated based upon a formula that the Commission shall promulgate by Rule.
+437 4. The Commission shall not incur obligations of any kind prior to securing the
+438 funds adequate to meet the same; nor shall the Commission pledge the credit of any
+439 Participating State, except by and with the authority of the Participating State.
+440 5. The Commission shall keep accurate accounts of all receipts and
+441 disbursements. The receipts and disbursements of the Commission shall be subject
+442 to the financial review and accounting procedures established under its bylaws. All
+443 receipts and disbursements of funds handled by the Commission shall be subject to an
+444 annual financial review by a certified or licensed public accountant, and the report of
+445 the financial review shall be included in and become part of the annual report of the
+446 Commission.
+447 F. The Executive Board
+448 1. The Executive Board shall have the power to act on behalf of the Commission
+449 according to the terms of this Compact. The powers, duties, and responsibilities of the
+450 Executive Board shall include:
+
+HB 257 14
+451 a. Overseeing the day-to-day activities of the administration of the Compact
+452 including compliance with the provisions of the Compact and the Commission's Rules
+453 and bylaws;
+454 b. Recommending to the Commission changes to the Rules or bylaws, changes to
+455 this Compact legislation, fees charged to Compact Participating States, fees charged to
+456 Licensees, and other fees;
+457 c. Ensuring Compact administration services are appropriately provided,
+458 including by contract;
+459 d. Preparing and recommending the budget;
+460 e. Maintaining financial records on behalf of the Commission;
+461 f. Monitoring Compact compliance of Participating States and providing
+462 compliance reports to the Commission;
+463 g. Establishing additional committees as necessary;
+464 h. Exercising the powers and duties of the Commission during the interim
+465 between Commission meetings, except for adopting or amending Rules, adopting or
+466 amending bylaws, and exercising any other powers and duties expressly reserved to the
+467 Commission by Rule or bylaw; and
+468 i. Other duties as provided in the Rules or bylaws of the Commission.
+469 2. The Executive Board shall be composed of up to seven (7) members:
+470 a. The Chair, Vice Chair, Secretary and Treasurer of the Commission and any
+471 other members of the Commission who serve on the Executive Board shall be voting
+472 members of the Executive Board; and
+473 b. Other than the Chair, Vice Chair, Secretary, and Treasurer, the Commission
+474 may elect up to three (3) voting members from the current membership of the
+475 Commission.
+476 3. The Commission may remove any member of the Executive Board as
+477 provided in the Commission's bylaws.
+478 4. The Executive Board shall meet at least annually.
+479 a. An Executive Board meeting at which it takes or intends to take formal action
+480 on a matter shall be open to the public, except that the Executive Board may meet in a
+481 closed, non-public session of a public meeting when dealing with any of the matters
+482 covered under subsection D.4.
+483 b. The Executive Board shall give five (5) business days' notice of its public
+484 meetings, posted on its website and as it may otherwise determine to provide notice to
+485 persons with an interest in the public matters the Executive Board intends to address at
+486 those meetings.
+
+HB 257 15
+487 5. The Executive Board may hold an emergency meeting when acting for the
+488 Commission to:
+489 a. Meet an imminent threat to public health, safety, or welfare;
+490 b. Prevent a loss of Commission or Participating State funds; or
+491 c. Protect public health and safety.
+492 G. Qualified Immunity, Defense, and Indemnification
+493 1. The members, officers, executive director, employees and representatives of
+494 the Commission shall be immune from suit and liability, both personally and in their
+495 official capacity, for any claim for damage to or loss of property or personal injury or
+496 other civil liability caused by or arising out of any actual or alleged act, error, or
+497 omission that occurred, or that the person against whom the claim is made had a
+498 reasonable basis for believing occurred within the scope of Commission employment,
+499 duties or responsibilities; provided that nothing in this paragraph shall be construed to
+500 protect any such person from suit or liability for any damage, loss, injury, or liability
+501 caused by the intentional or willful or wanton misconduct of that person. The
+502 procurement of insurance of any type by the Commission shall not in any way
+503 compromise or limit the immunity granted hereunder.
+504 2. The Commission shall defend any member, officer, executive director,
+505 employee, and representative of the Commission in any civil action seeking to impose
+506 liability arising out of any actual or alleged act, error, or omission that occurred within
+507 the scope of Commission employment, duties, or responsibilities, or as determined by
+508 the Commission that the person against whom the claim is made had a reasonable basis
+509 for believing occurred within the scope of Commission employment, duties, or
+510 responsibilities; provided that nothing herein shall be construed to prohibit that
+511 person from retaining their own counsel at their own expense; and provided further,
+512 that the actual or alleged act, error, or omission did not result from that person's
+513 intentional or willful or wanton misconduct.
+514 3. Notwithstanding subsection G.1 of this section, should any member, officer,
+515 executive director, employee, or representative of the Commission be held liable for the
+516 amount of any settlement or judgment arising out of any actual or alleged act, error, or
+517 omission that occurred within the scope of that individual's employment, duties, or
+518 responsibilities for the Commission, or that the person to whom that individual is liable
+519 had a reasonable basis for believing occurred within the scope of the individual's
+520 employment, duties, or responsibilities for the Commission, the Commission shall
+521 indemnify and hold harmless such individual, provided that the actual or alleged act,
+522 error, or omission did not result from the intentional or willful or wanton misconduct of
+523 the individual.
+
+HB 257 16
+524 4. Nothing herein shall be construed as a limitation on the liability of any
+525 Licensee for professional malpractice or misconduct, which shall be governed solely by
+526 any other applicable State laws.
+527 5. Nothing in this Compact shall be interpreted to waive or otherwise abrogate a
+528 Participating State's state action immunity or state action affirmative defense with
+529 respect to antitrust claims under the Sherman Act, Clayton Act, or any other State or
+530 federal antitrust or anticompetitive law or regulation.
+531 6. Nothing in this Compact shall be construed to be a waiver of sovereign
+532 immunity by the Participating States or by the Commission.
+533 SECTION 8. DATA SYSTEM
+534 A. The Commission shall provide for the development, maintenance, operation,
+535 and utilization of a coordinated database and reporting system containing licensure,
+536 Adverse Action, and the presence of Significant Investigative Information on all
+537 Licensees and applicants for a License in Participating States.
+538 B. Notwithstanding any other provision of State law to the contrary, a
+539 Participating State shall submit a uniform data set to the Data System on all individuals
+540 to whom this Compact is applicable as required by the Rules of the Commission,
+541 including:
+542 1. Identifying information;
+543 2. Licensure data;
+544 3. Adverse Actions against a Licensee, License applicant or Compact Privilege
+545 and information related thereto;
+546 4. Non-confidential information related to Alternative Program participation,
+547 the beginning and ending dates of such participation, and other information related to
+548 such participation;
+549 5. Any denial of an application for licensure, and the reason(s) for such denial
+550 (excluding the reporting of any criminal history record information where prohibited by
+551 law);
+552 6. The presence of Significant Investigative Information; and
+553 7. Other information that may facilitate the administration of this Compact or
+554 the protection of the public, as determined by the Rules of the Commission.
+555 C. The records and information provided to a Participating State pursuant to
+556 this Compact or through the Data System, when certified by the Commission or an
+557 agent thereof, shall constitute the authenticated business records of the Commission,
+558 and shall be entitled to any associated hearsay exception in any relevant judicial, quasi-
+559 judicial or administrative proceedings in a Participating State.
+
+HB 257 17
+560 D. Significant Investigative Information pertaining to a Licensee in any
+561 Participating State will only be available to other Participating States.
+562 E. It is the responsibility of the Participating States to monitor the database to
+563 determine whether Adverse Action has been taken against a Licensee or License
+564 applicant. Adverse Action information pertaining to a Licensee or License applicant in
+565 any Participating State will be available to any other Participating State.
+566 F. Participating States contributing information to the Data System may
+567 designate information that may not be shared with the public without the express
+568 permission of the contributing State.
+569 G. Any information submitted to the Data System that is subsequently expunged
+570 pursuant to federal law or the laws of the Participating State contributing the
+571 information shall be removed from the Data System.
+572 SECTION 9. RULEMAKING
+573 A. The Commission shall promulgate reasonable Rules in order to effectively
+574 and efficiently implement and administer the purposes and provisions of the Compact.
+575 A Commission Rule shall be invalid and have no force or effect only if a court of
+576 competent jurisdiction holds that the Rule is invalid because the Commission exercised
+577 its rulemaking authority in a manner that is beyond the scope and purposes of the
+578 Compact, or the powers granted hereunder, or based upon another applicable standard
+579 of review.
+580 B. The Commission shall promulgate Rules in accordance with the authority
+581 granted under this Compact. All Commission Rules shall be consistent with the
+582 Constitution of the United States and, to the extent applicable, the constitutions of
+583 Participating States, and shall further the purposes and intent of this Compact. Any
+584 Rule adopted by the Commission that exceeds the scope of the Commission's authority
+585 or is otherwise inconsistent with this Compact or applicable constitutional requirements
+586 shall be subject to challenge and determination in accordance with the dispute
+587 resolution and enforcement provisions under Section 10 of this Compact.
+588 C. The Rules of the Commission shall have the force of law in each Participating
+589 State, provided however that where the Rules of the Commission conflict with the laws
+590 of the Participating State that establish the Participating State's Scope of Practice as
+591 held by a court of competent jurisdiction, the Rules of the Commission shall be
+592 ineffective in that State to the extent of the conflict.
+593 D. The Commission shall exercise its Rulemaking powers pursuant to the
+594 criteria set forth in this section and the Rules adopted thereunder. Rules shall become
+595 binding as of the date specified by the Commission for each Rule.
+
+HB 257 18
+596 E. If a majority of the legislatures of the Participating States rejects a
+597 Commission Rule or portion of a Commission Rule, by enactment of a statute or
+598 resolution in the same manner used to adopt the Compact, within four (4) years of the
+599 date of adoption of the Rule, then such Rule shall have no further force and effect in any
+600 Participating State or to any State applying to participate in the Compact.
+601 F. Rules shall be adopted at a regular or special meeting of the Commission.
+602 G. Prior to adoption of a proposed Rule, the Commission shall hold a public
+603 hearing and allow persons to provide oral and written comments, data, facts, opinions,
+604 and arguments.
+605 H. Prior to adoption of a proposed Rule by the Commission, and at least thirty
+606 (30) days in advance of the meeting at which the Commission will hold a public hearing
+607 on the proposed Rule, the Commission shall provide a Notice of Proposed Rulemaking:
+608 1. On the website of the Commission or other publicly accessible platform;
+609 2. To persons who have requested notice of the Commission's notices of proposed
+610 rulemaking; and
+611 3. In such other way(s) as the Commission may by Rule specify.
+612 I. The Notice of Proposed Rulemaking shall include:
+613 1. The time, date, and location of the public hearing at which the Commission
+614 will hear public comments on the proposed Rule and, if different, the time, date, and
+615 location of the meeting where the Commission will consider and vote on the proposed
+616 Rule;
+617 2. If the hearing is held via telecommunication, video conference, or other
+618 electronic means, the Commission shall include the mechanism for access to the hearing
+619 in the Notice of Proposed Rulemaking;
+620 3. The text of the proposed Rule and the reason therefor;
+621 4. A request for comments on the proposed Rule from any interested person;
+622 and
+623 5. The manner in which interested persons may submit written comments.
+624 J. All hearings will be recorded. A copy of the recording and all written
+625 comments and documents received by the Commission in response to the proposed Rule
+626 shall be available to the public.
+627 K. Nothing in this section shall be construed as requiring a separate hearing on
+628 each Commission Rule. Rules may be grouped for the convenience of the Commission
+629 at hearings required by this section.
+630 L. The Commission shall, by majority vote of all Commissioners, take final
+631 action on the proposed Rule based on the rulemaking record.
+
+HB 257 19
+632 1. The Commission may adopt changes to the proposed Rule provided the
+633 changes do not enlarge the original purpose of the proposed Rule.
+634 2. The Commission shall provide an explanation of the reasons for substantive
+635 changes made to the proposed Rule as well as reasons for substantive changes not made
+636 that were recommended by commenters.
+637 3. The Commission shall determine a reasonable effective date for the Rule.
+638 Except for an emergency as provided in subsection M, the effective date of the Rule shall
+639 be no sooner than thirty (30) days after the Commission issuing the notice that it
+640 adopted or amended the Rule.
+641 M. Upon determination that an emergency exists, the Commission may consider
+642 and adopt an emergency Rule with 24 hours' notice, with opportunity to comment,
+643 provided that the usual rulemaking procedures provided in the Compact and in this
+644 section shall be retroactively applied to the Rule as soon as reasonably possible, in no
+645 event later than ninety (90) days after the effective date of the Rule. For the purposes of
+646 this provision, an emergency Rule is one that must be adopted immediately in order to:
+647 1. Meet an imminent threat to public health, safety, or welfare;
+648 2. Prevent a loss of Commission or Participating State funds;
+649 3. Meet a deadline for the promulgation of a Rule that is established by federal
+650 law or rule; or
+651 4. Protect public health and safety.
+652 N. The Commission or an authorized committee of the Commission may direct
+653 revisions to a previously adopted Rule for purposes of correcting typographical errors,
+654 errors in format, errors in consistency, or grammatical errors. Public notice of any
+655 revisions shall be posted on the website of the Commission. The revision shall be subject
+656 to challenge by any person for a period of thirty (30) days after posting. The revision
+657 may be challenged only on grounds that the revision results in a material change to a
+658 Rule. A challenge shall be made in writing and delivered to the Commission prior to the
+659 end of the notice period. If no challenge is made, the revision will take effect without
+660 further action. If the revision is challenged, the revision may not take effect without the
+661 approval of the Commission.
+662 O. No Participating State's rulemaking requirements shall apply under this
+663 Compact.
+664 SECTION 10. OVERSIGHT, DISPUTE RESOLUTION, AND ENFORCEMENT
+665 A. Oversight
+666 1. The executive and judicial branches of State government in each Participating
+667 State shall enforce this Compact and take all actions necessary and appropriate to
+668 implement the Compact.
+
+HB 257 20
+669 2. Venue is proper and judicial proceedings by or against the Commission shall
+670 be brought solely and exclusively in a court of competent jurisdiction where the
+671 principal office of the Commission is located. The Commission may waive venue and
+672 jurisdictional defenses to the extent it adopts or consents to participate in alternative
+673 dispute resolution proceedings. Nothing herein shall affect or limit the selection or
+674 propriety of venue in any action against a Licensee for professional malpractice,
+675 misconduct or any such similar matter.
+676 3. The Commission shall be entitled to receive service of process in any
+677 proceeding regarding the enforcement or interpretation of the Compact or Commission
+678 Rule and shall have standing to intervene in such a proceeding for all purposes. Failure
+679 to provide the Commission service of process shall render a judgment or order void as
+680 to the Commission, this Compact, or promulgated Rules.
+681 B. Default, Technical Assistance, and Termination
+682 1. If the Commission determines that a Participating State has defaulted in the
+683 performance of its obligations or responsibilities under this Compact or the
+684 promulgated Rules, the Commission shall provide written notice to the defaulting
+685 State. The notice of default shall describe the default, the proposed means of curing the
+686 default, and any other action that the Commission may take, and shall offer training
+687 and specific technical assistance regarding the default.
+688 2. The Commission shall provide a copy of the notice of default to the other
+689 Participating States.
+690 C. If a State in default fails to cure the default, the defaulting State may be
+691 terminated from the Compact upon an affirmative vote of a majority of the
+692 Commissioners, and all rights, privileges and benefits conferred on that State by this
+693 Compact may be terminated on the effective date of termination. A cure of the default
+694 does not relieve the offending State of obligations or liabilities incurred during the
+695 period of default.
+696 D. Termination of participation in the Compact shall be imposed only after all
+697 other means of securing compliance have been exhausted. Notice of intent to suspend or
+698 terminate shall be given by the Commission to the governor, the majority and minority
+699 leaders of the defaulting State's legislature, the defaulting State's State Licensing
+700 Authority or Authorities, as applicable, and each of the Participating States' State
+701 Licensing Authority or Authorities, as applicable.
+702 E. A State that has been terminated is responsible for all assessments,
+703 obligations, and liabilities incurred through the effective date of termination, including
+704 obligations that extend beyond the effective date of termination.
+
+HB 257 21
+705 F. Upon the termination of a State's participation in this Compact, that State
+706 shall immediately provide notice to all Licensees of the State, including Licensees of
+707 other Participating States issued a Compact Privilege to practice within that State, of
+708 such termination. The terminated State shall continue to recognize all Compact
+709 Privileges then in effect in that State for a minimum of one hundred eighty (180) days
+710 after the date of said notice of termination.
+711 G. The Commission shall not bear any costs related to a State that is found to be
+712 in default or that has been terminated from the Compact, unless agreed upon in writing
+713 between the Commission and the defaulting State.
+714 H. The defaulting State may appeal the action of the Commission by petitioning
+715 the United States District Court for the District of Columbia or the federal district
+716 where the Commission has its principal offices. The prevailing party shall be awarded
+717 all costs of such litigation, including reasonable attorney's fees.
+718 I. Dispute Resolution
+719 1. Upon request by a Participating State, the Commission shall attempt to
+720 resolve disputes related to the Compact that arise among Participating States and
+721 between Participating States and non-Participating States.
+722 2. The Commission shall promulgate a Rule providing for both mediation and
+723 binding dispute resolution for disputes as appropriate.
+724 J. Enforcement
+725 1. The Commission, in the reasonable exercise of its discretion, shall enforce the
+726 provisions of this Compact and the Commission's Rules.
+727 2. By majority vote, the Commission may initiate legal action against a
+728 Participating State in default in the United States District Court for the District of
+729 Columbia or the federal district where the Commission has its principal offices to
+730 enforce compliance with the provisions of the Compact and its promulgated Rules. The
+731 relief sought may include both injunctive relief and damages. In the event judicial
+732 enforcement is necessary, the prevailing party shall be awarded all costs of such
+733 litigation, including reasonable attorney's fees. The remedies herein shall not be the
+734 exclusive remedies of the Commission. The Commission may pursue any other
+735 remedies available under federal or the defaulting Participating State's law.
+736 3. A Participating State may initiate legal action against the Commission in the
+737 United States District Court for the District of Columbia or the federal district where
+738 the Commission has its principal offices to enforce compliance with the provisions of the
+739 Compact and its promulgated Rules. The relief sought may include both injunctive
+740 relief and damages. In the event judicial enforcement is necessary, the prevailing party
+741 shall be awarded all costs of such litigation, including reasonable attorney's fees.
+
+HB 257 22
+742 4. No individual or entity other than a Participating State may enforce this
+743 Compact against the Commission.
+744 SECTION 11. EFFECTIVE DATE, WITHDRAWAL, AND AMENDMENT
+745 A. The Compact shall come into effect on the date on which the Compact statute
+746 is enacted into law in the seventh Participating State.
+747 1. On or after the effective date of the Compact, the Commission shall convene
+748 and review the enactment of each of the States that enacted the Compact prior to the
+749 Commission convening ("Charter Participating States") to determine if the statute
+750 enacted by each such Charter Participating State is materially different than the Model
+751 Compact.
+752 a. A Charter Participating State whose enactment is found to be materially
+753 different from the Model Compact shall be entitled to the default process set forth in
+754 Section 10.
+755 b. If any Participating State is later found to be in default, or is terminated or
+756 withdraws from the Compact, the Commission shall remain in existence and the
+757 Compact shall remain in effect even if the number of Participating States should be less
+758 than seven (7).
+759 2. Participating States enacting the Compact subsequent to the Charter
+760 Participating States shall be subject to the process set forth in Section 7.C.23 to
+761 determine if their enactments are materially different from the Model Compact and
+762 whether they qualify for participation in the Compact.
+763 3. All actions taken for the benefit of the Commission or in furtherance of the
+764 purposes of the administration of the Compact prior to the effective date of the Compact
+765 or the Commission coming into existence shall be considered to be actions of the
+766 Commission unless specifically repudiated by the Commission.
+767 4. Any State that joins the Compact subsequent to the Commission's initial
+768 adoption of the Rules and bylaws shall be subject to the Commission's Rules and bylaws
+769 as they exist on the date on which the Compact becomes law in that State. Any Rule
+770 that has been previously adopted by the Commission shall have the full force and effect
+771 of law on the day the Compact becomes law in that State.
+772 B. Any Participating State may withdraw from this Compact by enacting a
+773 statute repealing that State's enactment of the Compact.
+774 1. A Participating State's withdrawal shall not take effect until one hundred
+775 eighty (180) days after enactment of the repealing statute.
+776 2. Withdrawal shall not affect the continuing requirement of the withdrawing
+777 State's Licensing Authority or Authorities to comply with the investigative and Adverse
+778 Action reporting requirements of this Compact prior to the effective date of withdrawal.
+
+HB 257 23
+779 3. Upon the enactment of a statute withdrawing from this Compact, the State
+780 shall immediately provide notice of such withdrawal to all Licensees within that State.
+781 Notwithstanding any subsequent statutory enactment to the contrary, such withdrawing
+782 State shall continue to recognize all Compact Privileges to practice within that State
+783 granted pursuant to this Compact for a minimum of one hundred eighty (180) days after
+784 the date of such notice of withdrawal.
+785 C. Nothing contained in this Compact shall be construed to invalidate or prevent
+786 any licensure agreement or other cooperative arrangement between a Participating
+787 State and a non-Participating State that does not conflict with the provisions of this
+788 Compact.
+789 D. This Compact may be amended by the Participating States. No amendment
+790 to this Compact shall become effective and binding upon any Participating State until it
+791 is enacted into the laws of all Participating States.
+792 SECTION 12. CONSTRUCTION AND SEVERABILITY
+793 A. This Compact and the Commission's rulemaking authority shall be liberally
+794 construed so as to effectuate the purposes, and the implementation and administration
+795 of the Compact. Provisions of the Compact expressly authorizing or requiring the
+796 promulgation of Rules shall not be construed to limit the Commission's rulemaking
+797 authority solely for those purposes.
+798 B. The provisions of this Compact shall be severable and if any phrase, clause,
+799 sentence or provision of this Compact is held by a court of competent jurisdiction to be
+800 contrary to the constitution of any Participating State, a State seeking participation in
+801 the Compact, or of the United States, or the applicability thereof to any government,
+802 agency, person or circumstance is held to be unconstitutional by a court of competent
+803 jurisdiction, the validity of the remainder of this Compact and the applicability thereof
+804 to any other government, agency, person or circumstance shall not be affected thereby.
+805 C. Notwithstanding subsection B of this section, the Commission may deny a
+806 State's participation in the Compact or, in accordance with the requirements of Section
+807 10.B, terminate a Participating State's participation in the Compact, if it determines
+808 that a constitutional requirement of a Participating State is a material departure from
+809 the Compact. Otherwise, if this Compact shall be held to be contrary to the constitution
+810 of any Participating State, the Compact shall remain in full force and effect as to the
+811 remaining Participating States and in full force and effect as to the Participating State
+812 affected as to all severable matters.
+813 SECTION 13. CONSISTENT EFFECT AND CONFLICT WITH OTHER STATE
+814 LAWS
+
+HB 257 24
+815 A. Nothing herein shall prevent or inhibit the enforcement of any other law of a
+816 Participating State that is not inconsistent with the Compact.
+817 B. Except as explicitly permitted herein, nothing in this Compact, nor any Rule
+818 of the Commission, shall be construed to limit, restrict, or in any way reduce the ability
+819 of a Participating State to enact and enforce laws, regulations, or other rules related to
+820 the practice of dentistry and dental hygiene within such Participating State, including
+821 but not limited to standards of practice, Scope of Practice, office safety requirements,
+822 patient care standards, and all other aspects of professional practice occurring within
+823 such Participating State's borders.
+824 C. Any laws, statutes, regulations, or other legal requirements in a Participating
+825 State in conflict with the Compact are superseded to the extent of the conflict.
+826 D. All permissible agreements between the Commission and the Participating
+827 States are binding in accordance with their terms.
+�

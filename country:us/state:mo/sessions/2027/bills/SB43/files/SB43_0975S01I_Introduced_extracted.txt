@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - 0975S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 43
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SCHNELTING.
+0975S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 393, RSMo, by adding thereto one new section relating to a limit on utility rate
+increases.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 393, RSMo, is amended by adding thereto
+2 one new section, to be known as section 393.1903, to read as
+3 follows:
+1 393.1903. 1. Notwithstanding any other provision of
+2 law to the contrary, the public service commission shall not
+3 approve any rate increase in a general rate proceeding by a
+4 gas corporation, electrical corporation, water corporation,
+5 or sewer corporation for gas, electricity, water, sewer, or
+6 any service rendered or to be rendered to ratepayers. For
+7 purposes of this section, the provisions of section 386.020
+8 defining words, phrases, or terms shall apply to and
+9 determine the meaning of all such words, phrases, or terms
+10 herein.
+11 2. A general rate proceeding for any rate increase
+12 that commenced before, and is pending on, August 28, 2027,
+13 shall be suspended until the provisions of this section have
+14 expired.
+15 3. The provisions of this section shall expire on
+16 August 28, 2032.
+✓

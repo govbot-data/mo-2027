@@ -1,0 +1,304 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 550
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GALLICK.
+0199H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 105.485, 115.327, 115.349, and 115.389, RSMo, and to enact in lieu
+thereof four new sections relating to the publication of personally identifying
+information required by certain government forms, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 105.485, 115.327, 115.349, and 115.389, RSMo, are repealed and
+2 four new sections enacted in lieu thereof, to be known as sections 105.485, 115.327, 115.349,
+3 and 115.389, to read as follows:
+105.485. 1. Each financial interest statement required by sections 105.483 to 105.492
+2 shall be on a form prescribed by the commission and shall be signed and verified by a written
+3 declaration that it is made under penalties of perjury; provided, however, the form shall not
+4 seek information which is not specifically required by sections 105.483 to 105.492. The
+5 form shall include an option to redact the address of the person filing the form. If the
+6 person elects to have his or her address redacted, the Missouri ethics commission shall
+7 redact the address before making the financial interest statement available to the public.
+8 The Missouri ethics commission shall retain copies of the financial interest statement
+9 without the address redacted but shall not make such copies available to the public.
+10 2. Each person required to file a financial interest statement pursuant to subdivisions
+11 (1) to (12) of section 105.483 shall file the following information for himself or herself, his or
+12 her spouse and dependent children at any time during the period covered by the statement,
+13 whether singularly or collectively; provided, however, that said person, if he or she does not
+14 know and his or her spouse will not divulge any information required to be reported by this
+15 section concerning the financial interest of his or her spouse, shall state on his or her financial
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 550 2
+16 interest statement that he or she has disclosed that information known to him or her and that
+17 his or her spouse has refused or failed to provide other information upon his or her bona fide
+18 request, and such statement shall be deemed to satisfy the requirements of this section for
+19 such financial interest of his or her spouse; and provided further if the spouse of any person
+20 required to file a financial interest statement is also required by section 105.483 to file a
+21 financial interest statement, the financial interest statement filed by each need not disclose the
+22 financial interest of the other, provided that each financial interest statement shall state that
+23 the spouse of the person has filed a separate financial interest statement and the name under
+24 which the statement was filed:
+25 (1) The name and address of each of the employers of such person from whom
+26 income of one thousand dollars or more was received during the year covered by the
+27 statement;
+28 (2) The name and address of each sole proprietorship which he or she owned; the
+29 name, address and the general nature of the business conducted of each general partnership
+30 and joint venture in which he or she was a partner or participant; the name and address of
+31 each partner or coparticipant for each partnership or joint venture unless such names and
+32 addresses are filed by the partnership or joint venture with the secretary of state; the name,
+33 address and general nature of the business conducted of any closely held corporation or
+34 limited partnership in which the person owned ten percent or more of any class of the
+35 outstanding stock or limited partners' units; and the name of any publicly traded corporation
+36 or limited partnership which is listed on a regulated stock exchange or automated quotation
+37 system in which the person owned two percent or more of any class of outstanding stock,
+38 limited partnership units or other equity interests;
+39 (3) The name and address of any other source not reported pursuant to subdivisions
+40 (1) and (2) and subdivisions (4) to (9) of this subsection from which such person received one
+41 thousand dollars or more of income during the year covered by the statement, including, but
+42 not limited to, any income otherwise required to be reported on any tax return such person is
+43 required by law to file; except that only the name of any publicly traded corporation or limited
+44 partnership which is listed on a regulated stock exchange or automated quotation system need
+45 be reported pursuant to this subdivision;
+46 (4) The location by county, the subclassification for property tax assessment
+47 purposes, the approximate size and a description of the major improvements and use for each
+48 parcel of real property in the state, other than the individual's personal residence, having a fair
+49 market value of ten thousand dollars or more in which such person held a vested interest
+50 including a leasehold for a term of ten years or longer, and, if the property was transferred
+51 during the year covered by the statement, the name and address of the persons furnishing or
+52 receiving consideration for such transfer;
+
+HB 550 3
+53 (5) The name and address of each entity in which such person owned stock, bonds or
+54 other equity interest with a value in excess of ten thousand dollars; except that, if the entity is
+55 a corporation listed on a regulated stock exchange, only the name of the corporation need be
+56 listed; and provided that any member of any board or commission of the state or any political
+57 subdivision who does not receive any compensation for his or her services to the state or
+58 political subdivision other than reimbursement for his or her actual expenses or a per diem
+59 allowance as prescribed by law for each day of such service need not report interests in
+60 publicly traded corporations or limited partnerships which are listed on a regulated stock
+61 exchange or automated quotation system pursuant to this subdivision; and provided further
+62 that the provisions of this subdivision shall not require reporting of any interest in any
+63 qualified plan or annuity pursuant to the Employees' Retirement Income Security Act;
+64 (6) The name and address of each corporation for which such person served in the
+65 capacity of a director, officer or receiver;
+66 (7) The name and address of each not-for-profit corporation and each association,
+67 organization, or union, whether incorporated or not, except not-for-profit corporations formed
+68 to provide church services, fraternal organizations or service clubs from which the officer or
+69 employee draws no remuneration, in which such person was an officer, director, employee or
+70 trustee at any time during the year covered by the statement, and for each such organization, a
+71 general description of the nature and purpose of the organization;
+72 (8) The name and address of each source from which such person received a gift or
+73 gifts, or honorarium or honoraria in excess of two hundred dollars in value per source during
+74 the year covered by the statement other than gifts from persons within the third degree of
+75 consanguinity or affinity of the person filing the financial interest statement. For the purposes
+76 of this section, a "gift" shall not be construed to mean political contributions otherwise
+77 required to be reported by law or hospitality such as food, beverages or admissions to social,
+78 art, or sporting events or the like, or informational material. For the purposes of this section,
+79 a "gift" shall include gifts to or by creditors of the individual for the purpose of cancelling,
+80 reducing or otherwise forgiving the indebtedness of the individual to that creditor;
+81 (9) The lodging and travel expenses provided by any third person for expenses
+82 incurred outside the state of Missouri whether by gift or in relation to the duties of office of
+83 such official, except that such statement shall not include travel or lodging expenses:
+84 (a) Paid in the ordinary course of business for businesses described in subdivisions
+85 (1), (2), (5) and (6) of this subsection which are related to the duties of office of such official;
+86 or
+87 (b) For which the official may be reimbursed as provided by law; or
+88 (c) Paid by persons related by the third degree of consanguinity or affinity to the
+89 person filing the statement; or
+
+HB 550 4
+90 (d) Expenses which are reported by the campaign committee or candidate committee
+91 of the person filing the statement pursuant to the provisions of chapter 130; or
+92 (e) Paid for purely personal purposes which are not related to the person's official
+93 duties by a third person who is not a lobbyist, a lobbyist principal or member, or officer or
+94 director of a member, of any association or entity which employs a lobbyist. The statement
+95 shall include the name and address of such person who paid the expenses, the date such
+96 expenses were incurred, the amount incurred, the location of the travel and lodging, and the
+97 nature of the services rendered or reason for the expenses;
+98 (10) The assets in any revocable trust of which the individual is the settlor if such
+99 assets would otherwise be required to be reported under this section;
+100 (11) The name, position and relationship of any relative within the first degree of
+101 consanguinity or affinity to any other person who:
+102 (a) Is employed by the state of Missouri, by a political subdivision of the state or
+103 special district, as defined in section 115.013, of the state of Missouri;
+104 (b) Is a lobbyist; or
+105 (c) Is a fee agent of the department of revenue;
+106 (12) The name and address of each campaign committee, political committee,
+107 candidate committee, or continuing committee for which such person or any corporation
+108 listed on such person's financial interest statement received payment; and
+109 (13) For members of the general assembly or any statewide elected public official,
+110 their spouses, and their dependent children, whether any state tax credits were claimed on the
+111 member's, spouse's, or dependent child's most recent state income tax return.
+112 3. For the purposes of subdivisions (1), (2) and (3) of subsection 2 of this section, an
+113 individual shall be deemed to have received a salary from his or her employer or income from
+114 any source at the time when he or she shall receive a negotiable instrument whether or not
+115 payable at a later date and at the time when under the practice of his or her employer or the
+116 terms of an agreement he or she has earned or is entitled to anything of actual value whether
+117 or not delivery of the value is deferred or right to it has vested. The term income as used in
+118 this section shall have the same meaning as provided in the Internal Revenue Code of 1986,
+119 and amendments thereto, as the same may be or becomes effective, at any time or from time
+120 to time for the taxable year, provided that income shall not be considered received or earned
+121 for purposes of this section from a partnership or sole proprietorship until such income is
+122 converted from business to personal use.
+123 4. Each official, officer or employee or candidate of any political subdivision
+124 described in subdivision (11) of section 105.483 shall be required to file a financial interest
+125 statement as required by subsection 2 of this section, unless the political subdivision
+126 biennially adopts an ordinance, order or resolution at an open meeting by September fifteenth
+
+HB 550 5
+127 of the preceding year, which establishes and makes public its own method of disclosing
+128 potential conflicts of interest and substantial interests and therefore excludes the political
+129 subdivision or district and its officers and employees from the requirements of subsection 2 of
+130 this section. A certified copy of the ordinance, order or resolution shall be sent to the
+131 commission within ten days of its adoption. The commission shall assist any political
+132 subdivision in developing forms to complete the requirements of this subsection. The
+133 ordinance, order or resolution shall contain, at a minimum, the following requirements with
+134 respect to disclosure of substantial interests:
+135 (1) Disclosure in writing of the following described transactions, if any such
+136 transactions were engaged in during the calendar year:
+137 (a) For such person, and all persons within the first degree of consanguinity or
+138 affinity of such person, the date and the identities of the parties to each transaction with a total
+139 value in excess of five hundred dollars, if any, that such person had with the political
+140 subdivision, other than compensation received as an employee or payment of any tax, fee or
+141 penalty due to the political subdivision, and other than transfers for no consideration to the
+142 political subdivision;
+143 (b) The date and the identities of the parties to each transaction known to the person
+144 with a total value in excess of five hundred dollars, if any, that any business entity in which
+145 such person had a substantial interest, had with the political subdivision, other than payment
+146 of any tax, fee or penalty due to the political subdivision or transactions involving payment
+147 for providing utility service to the political subdivision, and other than transfers for no
+148 consideration to the political subdivision;
+149 (2) The chief administrative officer and chief purchasing officer of such political
+150 subdivision shall disclose in writing the information described in subdivisions (1), (2) and (6)
+151 of subsection 2 of this section;
+152 (3) Disclosure of such other financial interests applicable to officials, officers and
+153 employees of the political subdivision, as may be required by the ordinance or resolution;
+154 (4) Duplicate disclosure reports made pursuant to this subsection shall be filed with
+155 the commission and the governing body of the political subdivision. The clerk of such
+156 governing body shall maintain such disclosure reports available for public inspection and
+157 copying during normal business hours.
+158 5. The name and employer of dependent children under twenty-one years of age of
+159 each person required to file a financial interest form under this section shall be redacted and
+160 not made publicly available, upon the written request of such person to the commission.
+161 6. Nothing in subsection 5 of this section shall be construed to abate the responsibility
+162 of reporting the names and employers of dependent children of each person required to file a
+163 financial interest form.
+
+HB 550 6
+115.327. When submitted for filing, each petition for the nomination of an
+2 independent candidate or for the formation of a new political party shall be accompanied by a
+3 declaration of candidacy for each candidate to be nominated by the petition or by the party,
+4 respectively. The party's duly authorized chairman and treasurer shall also submit a certified
+5 complete list of the names and addresses of all their candidates and the office for which each
+6 seeks. The party shall nominate its candidates in the manner prescribed in the party's bylaws.
+7 If presidential electors are to be nominated, at least one qualified resident of each
+8 congressional district shall be named as a nominee for presidential elector. The number of
+9 candidates to be nominated shall equal the number of electors to which the state is entitled.
+10 Each declaration of candidacy for the office of presidential elector shall be in the form
+11 provided in section 115.399. Each declaration of candidacy for an office other than
+12 presidential elector shall state the candidate's full name, residence address, office for which he
+13 proposes to be a candidate, the party, if any, upon whose ticket he is to be a candidate and that
+14 if nominated and elected he will qualify. Each such declaration shall be in substantially the
+15 following form:
+16 I, ______, a resident and registered voter of the ______ precinct of the
+17 town of ______ or the ______ precinct of the ______ ward of the city
+18 of ______, or the ______ precinct of ______ township of the county of
+19 ______ and the state of Missouri, do announce myself a candidate for
+20 the office of ______ on the ______ ticket, to be voted for at the general
+21 (special) election to be held on the ______ day of ______, 20______,
+22 and I further declare that if nominated and elected I will qualify.
+23 _______________ Subscribed and sworn
+24 Signature of candidate to before me this
+25 ______ day of
+26 ______, 20______
+27 _______________ _______________
+28 Residence address Signature of election
+29 Redact my address official or officer
+30 authorized to
+31 administer oaths
+32
+33 Each such declaration shall be subscribed and sworn to by the candidate before the election
+34 official accepting the candidate's petition, a notary public or other officer authorized by law to
+35 administer oaths. The declaration of candidacy forms and petitions under this section
+36 shall provide the option to redact candidate addresses. If the candidate elects to have his
+37 or her address redacted, the local election authority shall redact the address before
+
+HB 550 7
+38 making the declaration of candidacy available to the public. The local election authority
+39 shall retain copies of the declaration of candidacy without the address redacted but shall
+40 not make such copies available to the public. Alternatively, the candidate may complete
+41 the declaration of candidacy form with an address that is not the candidate's primary
+42 residence and need not be located within the boundaries of the district the candidate
+43 seeks to represent, provided that the candidate completes a second declaration of
+44 candidacy form with the address of his or her primary residence that is located within
+45 the district boundaries to be kept on file with the election authority and not made
+46 available to the public.
+115.349. 1. Except as otherwise provided in sections 115.361 to 115.383, no
+2 candidate's name shall be printed on any official primary ballot unless the candidate has filed
+3 a written declaration of candidacy in the office of the appropriate election official by 5:00
+4 p.m. on the last Tuesday in March immediately preceding the primary election.
+5 2. No declaration of candidacy for nomination in a primary election shall be accepted
+6 for filing prior to 8:00 a.m. on the last Tuesday in February immediately preceding the
+7 primary election.
+8 3. Each declaration of candidacy for nomination in a primary election shall state the
+9 candidate's full name, residence address, office for which such candidate proposes to be a
+10 candidate, the party ticket on which he or she wishes to be a candidate and that if nominated
+11 and elected he or she will qualify. The declaration shall be in substantially the following
+12 form:
+13 I, ______, a resident and registered voter of the county of ______ and
+14 the state of Missouri, residing at ______, do announce myself a
+15 candidate for the office of ______ on the ______ party ticket, to be
+16 voted for at the primary election to be held on the ______ day of _____
+17 _, ______, and I further declare that if nominated and elected to such
+18 office I will qualify.
+19 ______________________ Subscribed and sworn to before
+20 Signature of candidate me this ______ day of ______,
+21 ______
+22 ______________________ ______________________
+23 Residence address Signature of election official or
+24 other officer authorized to
+25 administer oaths
+26 ______________________
+27 Mailing address (if different)
+
+HB 550 8
+28 ______________________
+29 Telephone Number (Optional)
+30 Redact my address
+31
+32 If the declaration is to be filed in person, it shall be subscribed and sworn to by the candidate
+33 before an official authorized to accept his or her declaration of candidacy. If the declaration is
+34 to be filed by certified mail pursuant to the provisions of subsection 2 of section 115.355, it
+35 shall be subscribed and sworn to by the candidate before a notary public or other officer
+36 authorized by law to administer oaths.
+37 4. The declaration of candidacy forms under this section shall provide the option
+38 to redact candidate addresses. If the candidate elects to have his or her address
+39 redacted, the local election authority shall redact the address before making the
+40 declaration of candidacy available to the public. The local election authority shall retain
+41 copies of the declaration of candidacy without the address redacted but shall not make
+42 such copies available to the public. Alternatively, the candidate may complete the
+43 declaration of candidacy form with an address that is not the candidate's primary
+44 residence and need not be located within the boundaries of the district the candidate
+45 seeks to represent, provided that the candidate completes a second declaration of
+46 candidacy form with the address of his or her primary residence that is located within
+47 the district boundaries to be kept on file with the election authority and not made
+48 available to the public.
+115.389. Upon receipt of the certified list from the secretary of state, each election
+2 authority shall publish, under the proper party designations, the title of each office, the name
+3 [and address] of each candidate for each office to be voted on within its jurisdiction, the date
+4 of the primary election and the hours the polls will be open. The notice shall be published in
+5 a newspaper of general circulation within the jurisdiction of the election authority. The
+6 election authority shall include in the notice the names [and addresses] of all candidates for
+7 political party committees who will be elected pursuant to the provisions of subsection 4 of
+8 section 115.613.
+�
