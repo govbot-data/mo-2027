@@ -1,0 +1,398 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 696
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE SMITH (68).
+1475H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapters 407 and 650, RSMo, by adding thereto three new sections relating to
+cybercrime prevention and victim protection, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapters 407 and 650, RSMo, are amended by adding thereto three new
+2 sections, to be known as sections 407.1115, 407.1530, and 650.127, to read as follows:
+407.1115. 1. This section, section 407.1530, and section 650.127 shall not be
+2 construed to diminish any rights or remedies otherwise available to subscribers under
+3 sections 407.1095 to 407.1110.
+4 2. The attorney general shall, using existing resources to the extent practicable,
+5 maintain publicly accessible information explaining how Missouri residents may report:
+6 (1) Suspected violations of Missouri's No-Call law;
+7 (2) Fraudulent telephone solicitations;
+8 (3) Fraudulent text messages;
+9 (4) Caller identification spoofing; and
+10 (5) Electronic communications involving suspected financial fraud or identity
+11 theft.
+12 3. The information under subsection 2 of this section shall distinguish prohibited
+13 telephone solicitations from suspected criminal fraud and shall identify appropriate
+14 authorities to whom the information shall be reported.
+15 4. This section shall not independently expand the definition of telephone
+16 solicitation or modify existing statutory exceptions.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 696 2
+17 5. The attorney general may coordinate complaint referrals with the department
+18 of public safety, Missouri state highway patrol, federal authorities, and other
+19 appropriate agencies as authorized by law.
+20 6. (1) The attorney general shall review available complaint and enforcement
+21 information concerning repeated knowing violations of sections 407.1098 and 407.1104.
+22 (2) The attorney general may provide the commission established under section
+23 650.127 with aggregate, nonconfidential information concerning complaint trends,
+24 repeated violations, enforcement obstacles, and recommended statutory improvements.
+25 7. Nothing in this section shall require the disclosure of confidential investigative
+26 information or establish a new civil cause of action.
+27 8. The current enforcement powers and consumer remedies under section
+28 407.1107 shall continue to apply according to their terms.
+407.1530. 1. As used in this section, the following terms mean:
+2 (1) "Electronic communication", text message, multimedia message, email,
+3 internet-based message, automated voice communication, or other substantially similar
+4 communication transmitted electronically;
+5 (2) "Fraudulent impersonation", the knowing and materially false
+6 representation through an electronic communication that the sender is another
+7 identifiable person, business, financial institution, governmental entity, or authorized
+8 representative thereof;
+9 (3) "Person", an individual, corporation, partnership, limited liability company,
+10 association, or other legal entity;
+11 (4) "Sensitive personal information", information capable of being used to
+12 access a financial account, obtain credit, assume another person's identity, or gain
+13 unauthorized access to a protected electronic system, including account credentials,
+14 authentication codes, and identifying information.
+15 2. (1) This section shall apply to fraudulent electronic communications
+16 transmitted from within Missouri or intentionally directed to a recipient within
+17 Missouri to the extent permitted by the Constitution of the United State and federal law.
+18 (2) Nothing in this section shall:
+19 (a) Impose a duty upon a communications service provider to monitor, screen, or
+20 review the content of electronic communications; or
+21 (b) Supersede applicable federal law governing telecommunications, electronic
+22 communications, or interstate commerce.
+23 3. A person shall not knowingly transmit, initiate, or cause to be transmitted an
+24 electronic communication that materially misrepresents the identity or authority of the
+25 sender with the intent to:
+
+HB 696 3
+26 (1) Obtain money, property, services, or another thing of value by deception;
+27 (2) Obtain sensitive personal information without lawful authorization;
+28 (3) Induce a recipient to disclose financial account credentials, authentication
+29 information, or other protected information through material deception;
+30 (4) Cause a recipient to transfer funds to an account or person through
+31 fraudulent impersonation; or
+32 (5) Induce a recipient to access a fraudulent website, telephone number, or other
+33 electronic resources for the purpose of conduct described in subdivisions (1) to (4) of this
+34 subsection.
+35 4. It shall be a violation of this section to use artificial intelligence, synthetic
+36 audio, voice cloning, automated messaging, or similar technology to facilitate conduct
+37 prohibited by subsection 3 of this section. The use of such technology alone shall not
+38 establish a violation absent the required knowledge, material misrepresentation, and
+39 fraudulent intent.
+40 5. Nothing in this section shall prohibit:
+41 (1) Lawful communications made with the authorization of the person or entity
+42 represented;
+43 (2) Clearly identified satire, parody, fictional expression, or artistic expression
+44 lacking fraudulent intent;
+45 (3) Lawful investigative activities conducted by authorized law enforcement
+46 agencies;
+47 (4) Good-faith cybersecurity testing, research, or fraud prevention activities
+48 conducted with lawful authorization;
+49 (5) Communications protected by the Constitution of the United States and the
+50 Constitution of Missouri; and
+51 (6) Good-faith transmission, routing, storage, or delivery of third-party
+52 electronic communications by a communications service provider that does not
+53 knowingly participate in the prohibited fraudulent conduct.
+54 6. (1) The attorney general shall investigate a violation under this section and
+55 seek appropriate civil relief in a court of competent jurisdiction.
+56 (2) The court may grant injunctive relief and restitution to affected consumers,
+57 in addition to a civil penalty not exceeding an amount of five thousand dollars for each
+58 knowing violation. In determining the amount of a civil penalty, the court shall consider
+59 the nature and seriousness of the violation, the number of affected persons, the
+60 defendant's history of violations, the degree of culpability, and any other relevant
+61 circumstances.
+
+HB 696 4
+62 (3) A person shall not be subjected to duplicate civil penalties under this section
+63 and another provision under chapter 407 for the same act based on the same underlying
+64 conduct.
+65 (4) Nothing in this section shall limit the authority of a prosecuting attorney or
+66 law enforcement agency to pursue a criminal offense under another applicable provision
+67 of law.
+68 (5) A violation involving conduct prohibited under section 407.020 may be
+69 pursued under such section, subject to its applicable requirements, limitations, and
+70 remedies.
+71 (6) The attorney general may coordinate with state, local, and federal authorities
+72 in investigating conduct prohibited under this section.
+650.127. 1. As used in this section, the following terms mean:
+2 (1) "Caller identification spoofing", the knowing transmission of misleading or
+3 inaccurate caller identification information with the intent to defraud, cause harm, or
+4 wrongfully obtain anything of value;
+5 (2) "Cybercrime", an offense committed through, directed against, or
+6 substantially facilitated by a computer, electronic communications network, digital
+7 information system, or related technology;
+8 (3) "Electronic communications fraud", the use of electronic messages,
+9 telephone calls, internet services, or digital technology to obtain or attempt to obtain
+10 money, property, identifying information, financial information, or other things of value
+11 through deception;
+12 (4) "Phishing", the transmission of a deceptive electronic communication
+13 intended to induce a recipient to disclose sensitive information, transfer money, provide
+14 access credentials, or access a fraudulent electronic resource;
+15 (5) "Smishing", phishing conducted through short message service, multimedia
+16 messaging service, or another substantially similar electronic messaging service;
+17 (6) "Technology-facilitated impersonation", the deceptive use of electronic
+18 communications, synthetic audio, artificial intelligence, or other digital technology to
+19 misrepresent the identity or authority of a person, business, or governmental entity;
+20 (7) "Victim", an individual, business, public entity, or organization that has
+21 sustained or is the intended target of harm arising from cybercrime or electronic
+22 communications fraud.
+23 2. (1) There is hereby established within the department of public safety the
+24 "Missouri Cybercrime Prevention and Victim Protection Commission", which shall
+25 hereafter be referred to as "the commission".
+
+HB 696 5
+26 (2) Members of the commission shall consist of nine voting members and shall
+27 include:
+28 (a) The director of the department of public safety or the director's designee;
+29 (b) The attorney general or the attorney general's designee;
+30 (c) The superintendent of the Missouri state highway patrol or the
+31 superintendent's designee;
+32 (d) One representative of local law enforcement with demonstrated experience
+33 investigating cybercrime, appointed by the governor;
+34 (e) One prosecuting attorney with experience prosecuting cybercrime, financial
+35 fraud, identity theft, or technology-related criminal offenses, appointed by the
+36 governor;
+37 (f) One individual with professional experience in cybersecurity, information
+38 security, or digital forensics, appointed by the governor;
+39 (g) One individual with expertise in consumer protection, telecommunications
+40 fraud, financial fraud, or identity theft prevention, appointed by the governor;
+41 (h) One representative of a victim assistance organization with experience
+42 serving victims of fraud, financial exploitation, cyberstalking, or technology-facilitated
+43 abuse, appointed by the governor; and
+44 (i) One representative of an accredited Missouri institution of higher education
+45 with expertise in cybersecurity education, digital forensics, or related workforce
+46 development, appointed by the governor.
+47 (3) In making appointments the governor shall consider geographic
+48 representation, professional qualifications, and the need to serve urban, suburban,
+49 and rural communities.
+50 (4) Members appointed by the governor shall serve three-year terms and may be
+51 reappointed for one additional consecutive term. Of the six members initially appointed
+52 by the governor, two shall serve initial terms of one year, two shall serve initial terms of
+53 two years, and two shall serve initial terms of three years. Thereafter, each appointed
+54 member shall serve a three-year term. Vacancies shall be filled by the original
+55 appointing authority for the remainder of the unexpired term. Members shall serve
+56 without compensation but may be reimbursed for necessary expenses, subject to
+57 appropriation.
+58 3. (1) The commission shall elect a chair and vice chair from among its
+59 members. The chair and vice chair shall serve one-year terms and may be reelected.
+60 Five voting members shall constitute a quorum. Official recommendations and actions
+61 shall require the affirmative vote of at least five members.
+
+HB 696 6
+62 (2) The commission shall meet at least quarterly. Meetings may be conducted
+63 electronically as permitted under chapter 610.
+64 (3) The department of public safety shall provide reasonable administrative
+65 support, including assistance with meeting coordination, recordkeeping, and
+66 preparation of reports, subject to appropriation. The commission shall not hire
+67 independent, permanent staff unless expressly authorized by law and supported by
+68 appropriation.
+69 (4) The appointing authorities shall make initial appointments no later than
+70 December 1, 2027. The commission shall hold its first meeting no later than January 31,
+71 2028, provided that the members have been appointed and a quorum established to
+72 conduct the meeting. Within ninety days after its first meeting, the commission shall
+73 adopt an initial action plan to identify:
+74 (a) The three highest-priority cybercrime and consumer fraud challenges
+75 requiring statewide coordination;
+76 (b) Existing state resources available to address each challenge;
+77 (c) Barriers to effective enforcement and victim assistance;
+78 (d) Proposed objectives and deadlines; and
+79 (e) Agencies or organizations responsible for potential implementation.
+80 (5) The commission shall establish no more than five principal objectives for
+81 each calendar year.
+82 4. The commission shall:
+83 (1) Examine the nature, prevalence, and reported financial impact of cybercrime
+84 affecting Missouri residents, businesses, educational institutions, and government
+85 entities;
+86 (2) Evaluate the effectiveness of Missouri laws governing electronic
+87 communications fraud, identity theft, fraudulent telephone solicitations, and related
+88 offenses;
+89 (3) Identify obstacles encountered by state and local law enforcement agencies in
+90 investigating and referring cybercrime cases for prosecution;
+91 (4) Develop recommendations to improve coordination among state, local, and
+92 federal law enforcement agencies;
+93 (5) Review opportunities to strengthen digital evidence preservation,
+94 investigative training, and forensic capabilities;
+95 (6) Identify available federal grants and other lawful funding sources supporting
+96 cybercrime prevention, law enforcement training, and victim assistance;
+97 (7) Recommend educational and workforce development initiatives addressing
+98 cybersecurity, digital forensics, and technology-related criminal investigations;
+
+HB 696 7
+99 (8) Examine emerging threats involving artificial intelligence, synthetic voice
+100 technology, deepfake impersonation, and automated fraudulent communications;
+101 (9) Identify opportunities for public education programs to reduce fraud
+102 victimization; and
+103 (10) Recommend legislative and administrative actions to strengthen Missouri's
+104 prevention, investigation, enforcement, and victim assistance capabilities.
+105 5. (1) The commission shall establish an initiative to evaluate and recommend
+106 improvements to Missouri's response to fraudulent electronic communications and
+107 unlawful telephone solicitations. The initiative shall examine:
+108 (a) Fraudulent text messages, including messages impersonating banks,
+109 government agencies, delivery services, transportation authorities, and other
+110 legitimate entities;
+111 (b) Fraudulent robocalls and telephone solicitations;
+112 (c) Caller identification spoofing;
+113 (d) Fraudulent electronic messages containing deceptive links or requests for
+114 personal information;
+115 (e) Artificial intelligence-generated voice impersonation and automated fraud;
+116 (f) Repeated unlawful solicitations directed to subscribers registered under
+117 Missouri's No-Call program; and
+118 (g) Unauthorized or deceptive electronic messages targeting older adults and
+119 other vulnerable consumers.
+120 (2) The commission shall:
+121 (a) Review the effectiveness of sections 407.1095 to 407.1110 and recommend
+122 measures to improve enforcement of existing consumer protections;
+123 (b) Evaluate opportunities to coordinate complaint information between the
+124 attorney general, department of public safety, Missouri state highway patrol, federal
+125 authorities, and participating telecommunications providers. Such coordination shall
+126 comply with applicable state and federal privacy, telecommunications, and investigative
+127 confidentiality requirements; and
+128 (c) Not require telecommunications providers to disclose protected subscriber
+129 information except as otherwise authorized by law.
+130 6. (1) The commission shall evaluate existing systems used by Missouri residents
+131 to report phishing, smishing, identity theft, fraudulent robocalls, caller identification
+132 spoofing, and unlawful telephone solicitations.
+133 (2) The commission shall recommend a coordinated consumer reporting and
+134 referral process using existing state agency resources whenever practicable. Such
+135 recommendations shall address:
+
+HB 696 8
+136 (a) Accessible online and telephone reporting options;
+137 (b) Clear identification of the appropriate agency to receive each complaint;
+138 (c) Referral procedures for suspected criminal conduct;
+139 (d) Methods for identifying repeated or coordinated fraudulent conduct;
+140 (e) Consumer guidance concerning the preservation of text messages, telephone
+141 records, electronic communications, and other relevant evidence;
+142 (f) Protection of consumer privacy and confidential investigative information;
+143 and
+144 (g) Accessibility for older adults, persons with disabilities, and persons with
+145 limited access to digital technology.
+146 (3) No new statewide complaint database shall be established solely under the
+147 authority of this section without further statutory authorization or other lawful
+148 administrative authority.
+149 (4) The commission shall submit an assessment of existing reporting systems and
+150 recommendations for improvement within twelve months after its first meeting.
+151 7. (1) The commission shall recommend a coordinated statewide approach for
+152 providing information and referrals to victims of cybercrime and electronic
+153 communications fraud. Such recommendations shall address:
+154 (a) Reporting suspected criminal activity;
+155 (b) Recovering from identity theft;
+156 (c) Preserving digital evidence;
+157 (d) Obtaining financial fraud assistance and referrals;
+158 (e) Protecting personal financial information;
+159 (f) Identifying and reporting fraudulent text messages and telephone calls; and
+160 (g) Accessing existing victim assistance and law enforcement resources.
+161 (2) The commission shall prioritize public education regarding scams affecting
+162 older adults, students, families, veterans, small businesses, and individuals with limited
+163 digital literacy.
+164 (3) Educational materials developed or recommended under this section shall be
+165 designed for public accessibility and may be distributed through libraries, community
+166 colleges, senior centers, community organizations, and participating government
+167 agencies.
+168 (4) The commission may recommend partnerships with private and nonprofit
+169 organizations for public education and victim assistance. Such partnerships shall
+170 comply with applicable state procurement, ethics, and confidentiality laws.
+171 8. With respect to sections 407.1095 to 407.1110, the commission shall:
+
+HB 696 9
+172 (1) Examine whether Missouri law adequately protects consumers who have
+173 withdrawn their consent to receive marketing telephone calls or text messages under
+174 sections 407.1095 to 407.1110;
+175 (2) Recommend statutory changes necessary to improve clarity, compliance, or
+176 enforcement, under sections 407.1095 to 407.1110 consistent with applicable federal law;
+177 and
+178 (3) Specifically examine whether additional measures are needed to address:
+179 (a) Repeated unlawful communications after an opt-out request;
+180 (b) Misleading representations of prior consumer consent;
+181 (c) Telephone number spoofing used to circumvent consumer protections; and
+182 (d) Automated text messages used for fraudulent commercial solicitation.
+183 9. (1) The commission may establish temporary advisory working groups to
+184 study specific cybercrime threats or consumer protection concerns;
+185 (2) Working groups may include representatives of telecommunications
+186 companies, financial institutions, technology companies, nonprofit organizations,
+187 consumer advocacy groups, and relevant federal agencies;
+188 (3) Working group participants shall serve in an advisory capacity and shall not
+189 have voting authority on the commission;
+190 (4) No working group shall independently exercise the authority of the
+191 commission; and
+192 (5) Working groups shall report findings and recommendations to the
+193 commission and shall terminate upon completion of their assigned work.
+194 10. (1) Beginning December 31, 2028, and annually thereafter, the commission
+195 shall submit a report to the governor, the speaker of the house of representatives, and
+196 the president pro tempore of the senate. The report shall include:
+197 (a) An assessment of cybercrime trends affecting Missouri;
+198 (b) Available aggregate data concerning consumer complaints involving
+199 phishing, fraudulent text messages, robocalls, and telephone solicitation violations;
+200 (c) Reported financial losses associated with cybercrime and electronic
+201 communications fraud, to the extent reliable data is available;
+202 (d) Identified gaps in state and local investigative capabilities;
+203 (e) Recommendations concerning criminal justice coordination and victim
+204 services;
+205 (f) Recommended statutory amendments;
+206 (g) Identified federal funding opportunities;
+207 (h) The status of previously submitted recommendations;
+208 (i) Estimated costs associated with proposed actions; and
+
+HB 696 10
+209 (j) Measurable accomplishments and outstanding challenges.
+210 (2) The commission shall distinguish verified data from estimates and shall
+211 identify material limitations with respect to available data.
+212 (3) The report shall not disclose personally identifiable victim information or
+213 information taken from protected investigative records.
+214 (4) The commission shall make a public version of its annual report available
+215 electronically.
+216 11. (1) The department of public safety shall administer the tasks and
+217 responsibilities of the commission using existing resources to the extent practicable,
+218 subject to appropriation. The department shall not incur any expenditure without an
+219 appropriation or other lawful spending authority. The department may apply for
+220 grants and accept lawful funding for commission-related activities in accordance with
+221 applicable state law.
+222 (2) The commission shall not establish fees, levy assessments, award grants, or
+223 enter binding financial agreements independently. The commission may recommend
+224 future appropriations for cybercrime training, enforcement coordination, consumer
+225 education, and victim assistance.
+226 12. (1) Nothing in this section shall authorize the commission to access private
+227 electronic communications, obtain telecommunications records, or compel the
+228 disclosure of confidential information without lawful authority. Confidential
+229 investigative records, personally identifiable victim information, and other records
+230 protected by state or federal law shall remain protected. The commission shall conduct
+231 its meetings and maintain its public records in compliance with chapter 610 and other
+232 applicable laws.
+233 (2) Nothing in this section shall alter the lawful investigative powers of the
+234 attorney general, law enforcement agencies, prosecuting attorneys, or federal
+235 authorities.
+236 13. The commission shall submit an evaluation of its effectiveness no later than
+237 December 31, 2030, to the governor and general assembly. Such evaluation shall
+238 address the number of recommendations implemented, improvements in interagency
+239 coordination, victim assistance initiatives, and measurable public benefits.
+240 14. The department of public safety may promulgate all necessary rules and
+241 regulations for the administration of this section. Any rule or portion of a rule, as that
+242 term is defined in section 536.010, that is created under the authority delegated in this
+243 section shall become effective only if it complies with and is subject to all of the
+244 provisions of chapter 536 and, if applicable, section 536.028. This section and chapter
+245 536 are nonseverable and if any of the powers vested with the general assembly
+
+HB 696 11
+246 pursuant to chapter 536 to review, to delay the effective date, or to disapprove and annul
+247 a rule are subsequently held unconstitutional, then the grant of rulemaking authority
+248 and any rule proposed or adopted after August 28, 2027, shall be invalid and void.
+249 15. Under section 23.253 of the Missouri sunset act:
+250 (1) The provisions of the new program authorized under this section shall sunset
+251 four years after the effective date of this section, unless reauthorized by an act of the
+252 general assembly; and
+253 (2) This section shall terminate on September first of the calendar year
+254 immediately following the calendar year in which the program authorized under this
+255 section is sunset.
+�

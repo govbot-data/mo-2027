@@ -1,0 +1,199 @@
+Title: 
+Official Title: 
+Source: versions - 1064S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 94
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+1064S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 162.821, RSMo, and to enact in lieu thereof two new sections relating to
+transparency of public school financial information.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 162.821, RSMo, is repealed and two new
+2 sections enacted in lieu thereof, to be known as sections
+3 162.192 and 162.821, to read as follows:
+1 162.192. 1. For purposes of this section, "financial
+2 ledger" means a searchable, machine-readable, publicly
+3 accessible database maintained by a school district or
+4 charter school that:
+5 (1) Sets forth all financial transactions conducted
+6 with school district or charter school funds, including, but
+7 not limited to, the school funds established pursuant to
+8 section 165.011;
+9 (2) Is available without login credentials,
+10 registration, or fees;
+11 (3) Is downloadable and exportable in formats
+12 including, but not limited to, comma-separated values (CSV)
+13 format and Microsoft Excel format;
+14 (4) Records all transactions using Missouri financial
+15 accounting manual classification categories, as applicable;
+16 and
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 94 2
+17 (5) Includes the following minimum required data
+18 fields for each financial transaction, and is searchable and
+19 filterable by such fields, at minimum:
+20 (a) Transaction date;
+21 (b) Transaction amount;
+22 (c) Revenue or expenditure designation;
+23 (d) Fund code;
+24 (e) Function code;
+25 (f) Object code;
+26 (g) Vendor or payee name; and
+27 (h) Description or memo field.
+28 2. Notwithstanding any provision of law to the
+29 contrary, each school district and charter school shall
+30 maintain a financial ledger on its publicly accessible
+31 website. The homepage of each public or charter school's
+32 website shall include a direct link to the financial ledger
+33 of the school district or charter school that has oversight
+34 responsibility for that public or charter school. The link
+35 shall make the financial ledger accessible within one click,
+36 shall be clearly labeled as a link to the school district's
+37 or charter school's financial ledger, and shall be
+38 functional and mobile-responsive. The department may
+39 provide standardized language or icons that public and
+40 charter schools may use for the purpose of ensuring
+41 compliance with this subsection.
+42 3. A school district's or charter school's financial
+43 ledger shall be updated at least monthly. Details of each
+44 calendar month's financial transactions shall be posted no
+45 later than forty-five days after the close of that calendar
+46 month.
+47 4. For historical recordkeeping purposes, a school
+48 district or charter school shall maintain complete financial
+
+SB 94 3
+49 ledger data on its publicly accessible website for no fewer
+50 than five prior fiscal years.
+51 5. A school district or charter school may redact
+52 protected personal information on the financial ledger only
+53 to the extent required by applicable law. Vendor names,
+54 amounts, and accounting codes shall not be redacted.
+55 Payroll data may be presented in aggregated form where
+56 disclosure of individual information is restricted.
+57 6. Debt obligations shall be posted in a separate
+58 section of the financial ledger, with disclosure of the
+59 following information:
+60 (1) Outstanding debt balances;
+61 (2) Issuance dates;
+62 (3) Repayment schedules;
+63 (4) Annual debt service amounts; and
+64 (5) Debt service as a percentage of total expenditures.
+65 7. The department may provide or approve standardized
+66 templates or platforms a school district or charter school
+67 may use to comply with the provisions of this section. A
+68 school district or charter school may use a third-party
+69 template or platform that is approved by the department.
+70 8. The department may provide guidance to assist
+71 school districts and charter schools in complying with the
+72 provisions of this section. Such guidance may include:
+73 (1) High-level expenditure summaries by classification
+74 category under the Missouri financial accounting manual;
+75 (2) Standardized definitions of terms to be used in
+76 the financial ledger; and
+77 (3) Clear explanations of methodology and limitations
+78 applicable to the compilation and presentation of financial
+79 ledger data.
+
+SB 94 4
+80 9. School districts and charter schools shall annually
+81 certify compliance with this section to the department. The
+82 department shall promulgate rules establishing procedures
+83 and timelines for school districts and charter schools to
+84 certify compliance.
+85 10. If the department finds that any school district
+86 or charter school has violated a provision of this section,
+87 the department may withhold up to one percent of the state
+88 aid to which the school district or charter school is
+89 entitled under chapter 160 or 163 for the current school
+90 year until the school district or charter school proves to
+91 the satisfaction of the department that the school district
+92 or charter school is no longer in violation of this section.
+93 11. The department shall establish a process for
+94 members of the public to file complaints with the department
+95 if they believe a school district or charter school has
+96 violated any provision of this section. The department may
+97 establish a public compliance dashboard on the department's
+98 website to enable members of the public to check whether a
+99 particular school district or charter school is certified as
+100 in compliance with the provisions of this section.
+101 12. The department shall promulgate rules to implement
+102 the provisions of this section. Any rule or portion of a
+103 rule, as that term is defined in section 536.010, that is
+104 created under the authority delegated in this section shall
+105 become effective only if it complies with and is subject to
+106 all of the provisions of chapter 536 and, if applicable,
+107 section 536.028. This section and chapter 536 are
+108 nonseverable and if any of the powers vested with the
+109 general assembly pursuant to chapter 536 to review, to delay
+110 the effective date, or to disapprove and annul a rule are
+111 subsequently held unconstitutional, then the grant of
+
+SB 94 5
+112 rulemaking authority and any rule proposed or adopted after
+113 August 28, 2027, shall be invalid and void.
+1 162.821. The district secretary shall keep a record of
+2 the proceedings of all annual and special elections of the
+3 voters of the district and of the proceedings of the board
+4 of education. He shall make copies of the election notices,
+5 contracts with teachers, certificates and all other papers
+6 relating to the business of the district, and securely keep
+7 the same. He shall maintain a correct plat of the district
+8 and shall promptly notify the department of elementary and
+9 secondary education and the county clerk of each county
+10 affected of all changes in the boundaries of the district.
+11 He shall transmit to the county commission and to the state
+12 department of elementary and secondary education, on or
+13 before the fifteenth day of August in each year, a report
+14 embracing the following items:
+15 (1) The number of children, male and female, attending
+16 the public schools during the year;
+17 (2) Total number of days' attendance by all such
+18 children;
+19 (3) The number of days the public schools of the
+20 district have been maintained during the school year;
+21 (4) The number of teachers employed, male and female,
+22 and the wages per month of each;
+23 (5) Estimated value of school property owned and
+24 managed by the district;
+25 (6) Assessed valuation of the district;
+26 (7) Rate of school tax on the assessed valuation of
+27 the district;
+28 (8) Cash on hand at the beginning of the year;
+29 (9) Tuition fees received and credited to the
+30 teachers' fund of the district;
+
+SB 94 6
+31 (10) Public funds received by county treasurer;
+32 (11) District tax received by county (or township)
+33 treasurer;
+34 (12) Amount paid on teachers' wages;
+35 (13) Amount paid for incidental expenses;
+36 (14) Amount expended for purchasing site, erecting
+37 schoolhouses, rent and repairs;
+38 (15) Amount expended in cancelling bonded indebtedness
+39 and paying interest on same;
+40 (16) Amount expended for library;
+41 (17) Amount expended for legal services. If the
+42 report does not include the amount expended for legal
+43 services, then the attorney general may investigate the
+44 violation of this subdivision and may bring a civil action,
+45 including an action for injunctive relief, against the
+46 school district or charter school. Such action shall be
+47 brought in the county where the school district or charter
+48 school is located;
+49 (18) Cash on hand at the end of the year;
+50 [(18)] (19) Such other information as may be required
+51 by the state board of education.
+✓

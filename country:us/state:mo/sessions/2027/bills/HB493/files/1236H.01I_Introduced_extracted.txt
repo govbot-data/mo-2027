@@ -1,0 +1,171 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 493
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE MURRAY (78).
+1236H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 441.510, RSMo, and to enact in lieu thereof two new sections relating to
+purchase of residential property, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 441.510, RSMo, is repealed and two new sections enacted in lieu
+2 thereof, to be known as sections 441.510 and 620.5000, to read as follows:
+441.510. 1. If any building or dwelling is found to be in violation of building or
+2 housing codes which the county, municipality, local housing corporation or neighborhood
+3 association in the exercise of reasonable discretion believes constitutes a threat to the public
+4 health, safety or welfare, and alleges the nature of such threat in its petition, the county,
+5 municipality, local housing corporation or neighborhood association, in addition to any other
+6 remedies available to it, may apply to a court of competent jurisdiction for the appointment of
+7 a receiver to perform an abatement.
+8 2. At least [sixty] thirtydays prior to the filing of an application for appointment of a
+9 receiver pursuant to sections 441.500 to 441.643, the county, municipality, local housing
+10 corporation or neighborhood association shall give written notice by regular mail to all
+11 interested parties of its intent to file the application and information relative to:
+12 (1) The identity of the property;
+13 (2) The violations of the building or housing codes giving rise to the application for
+14 the receiver;
+15 (3) The name, address and telephone number of the person or department where
+16 additional information can be obtained concerning violations and their remedy; and
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 493 2
+17 (4) The county, municipality, local housing corporation or neighborhood association
+18 which may seek the appointment of a receiver pursuant to sections 441.500 to 441.643 unless
+19 action is taken within [sixty] thirty days by an interested party.
+20 3. A county, municipality, local housing corporation or neighborhood association may
+21 not apply for the appointment of a receiver pursuant to sections 441.500 to 441.643 if an
+22 interested party has commenced and is then prosecuting in a timely fashion an action or other
+23 judicial or nonjudicial proceeding to foreclose a security interest on the property, or to obtain
+24 specific performance of a land sale contract, or to forfeit a purchaser's interest under a land
+25 sale contract.
+26 4. Notice of the application for the appointment of a receiver shall be served on all
+27 interested parties.
+28 5. If, following the application for appointment of a receiver, one or more of the
+29 interested parties elects to correct the conditions at the property giving rise to the application
+30 for the appointment of a receiver, the interested party shall submit a plan identifying the
+31 repairs to be made, the funding source to be used for the repairs, and a schedule for
+32 completion of the repairs for approval by the court. The party or parties shall be required
+33 to post security in an amount and character as the court deems appropriate to ensure timely
+34 performance of all work necessary to make the repairs and corrections, as well as such other
+35 conditions as the court deems appropriate to effect the timely completion of the repairs and
+36 corrections by the interested party or parties.
+37 6. In the event that no interested party elects to act pursuant to subsection 5 of this
+38 section or fails to timely perform work undertaken pursuant to subsection 5 of this section, the
+39 court shall make a determination that the property is in an unsafe or insanitary condition and
+40 appoint a receiver to complete the abatement.
+41 7. A receiver appointed by the court pursuant to sections 441.500 to 441.643 shall not
+42 be required to give security or bond of any sort prior to appointment.
+620.5000. 1. This section shall be known and may be cited as the "End Hedge
+2 Fund Control of American Homes Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Community-based entity", a nonprofit organization, community
+5 development corporation, or community land trust whose mission includes affordable
+6 housing or resident ownership;
+7 (2) "Covered residential property", includes:
+8 (a) A single-family home;
+9 (b) A two-family duplex, three-family triplex, or four-family quadplex dwelling
+10 unit; or
+
+HB 493 3
+11 (c) Any parcel zoned primarily for residential use containing up to four dwelling
+12 units;
+13 (3) "Department", the department of economic development;
+14 (4) "Individual owner", a natural person who holds title in his or her own name
+15 or in a revocable trust for his or her primary residence or family use;
+16 (5) "Institutional investor", any entity:
+17 (a) Including a hedge fund, private equity firm, real estate investment trust,
+18 corporation, partnership, or limited liability company, that owns, directly or indirectly,
+19 more than fifty residential properties within the United States; or
+20 (b) That manages assets on behalf of others with an aggregate value exceeding
+21 one hundred million dollars and engages in real estate investment as part of its business
+22 operations.
+23 3. (1) No institutional investor shall purchase, acquire, or take title to any
+24 covered residential property on or after August 28, 2027, except as provided in
+25 subsection 7 of this section.
+26 (2) No subsidiary, affiliate, shell company, or special-purpose entity created for
+27 the purpose of evading the provisions of this section shall be permitted to hold title to a
+28 covered residential property.
+29 4. Any transfer of ownership made by an institutional investor or its subsidiary,
+30 affiliate, shell company, or special-purpose entity in violation of this section shall be
+31 void, and title shall revert to the prior owner for resale to an eligible buyer.
+32 5. An institutional investor who currently holds covered residential property or
+33 properties as of August 28, 2027, shall:
+34 (1) Divest ownership in such properties within three years; and
+35 (2) Submit a divestment plan to the department by March first, outlining how
+36 the property or properties will be sold to an individual owner or to a community-based
+37 entity.
+38 6. The provisions of this section shall not apply to:
+39 (1) Nonprofit affordable housing providers or land trusts;
+40 (2) Public housing authorities;
+41 (3) Small businesses or local partnerships owning fewer than fifty residential
+42 units statewide; or
+43 (4) Financial institutions holding foreclosed properties for resale within twelve
+44 months of acquisition.
+45 7. An institutional investor may purchase a covered residential property for
+46 purposes of rehabilitation, provided that the institutional investor submits a plan
+47 establishing deadlines for completion of the rehabilitation to the department. The
+
+HB 493 4
+48 department shall be responsible for enforcing the completion of the rehabilitation within
+49 the established deadlines. An institutional investor shall sell a covered residential
+50 property that has been successfully rehabilitated to an individual or community-based
+51 buyer within three years after completing the rehabilitation. An institutional investor
+52 shall not use the covered residential property as a rental property during the three-year
+53 time period that the covered residential property is being rehabilitated.
+54 8. The department shall coordinate with each county recorder of deeds in the
+55 appropriate county office or use the county's official website portal to:
+56 (1) Create and maintain a registry of institutional investors and their residential
+57 property holdings in the state; and
+58 (2) Review recorded deeds and titles to ensure compliance with this section.
+59 9. The attorney general's office is authorized to enforce this section and shall
+60 bring a civil action including, but not limited to, forfeiture proceedings, in a court of
+61 competent jurisdiction in the county where all or part of the real property that is the
+62 subject of the violation is located.
+63 10. Any permanent injunction, judgment, or order of the court shall be prima
+64 facie evidence in an action brought under this section that the defendant engaged in an
+65 action or practice that is contrary to the state's prioritization for affordable housing or
+66 resident ownership.
+67 11. An institutional investor or entity that a court determines in an action
+68 brought under this section by the attorney general's office to have violated the
+69 provisions of this section shall be subject to:
+70 (1) A civil penalty or fines of up to fifty thousand dollars per property; and
+71 (2) Divestiture of property or properties unlawfully obtained through sale,
+72 termination of a leasehold, or other disposition of the interest in property.
+73 12. Any resident displaced by a violation under this section may bring a civil
+74 action in the circuit court where all or part of the real property that is the subject of the
+75 violation is located to seek injunctive relief and recover actual damages.
+76 13. (1) Beginning December 1, 2028, the department shall create and submit an
+77 annual report to the governor and general assembly including, but not limited to:
+78 (a) The covered residential properties that have been rehabilitated;
+79 (b) The occupancy rate of the covered residential properties that were divested;
+80 (c) The enforcement outcomes; and
+81 (d) Public costs, if any, that were incurred.
+82 (2) The annual report under subdivision (1) of this subsection shall be published
+83 and readily accessible on the department's website. The department shall make such
+84 reports available to the public for a period of at least two years.
+
+HB 493 5
+85 14. The department shall promulgate all necessary rules and regulations for the
+86 administration of this section including, but not limited to, the following:
+87 (1) Define compliance reporting standards;
+88 (2) Establish verification and audit procedures for institutional ownership; and
+89 (3) Develop guidelines for the resale of divested homes to individual and
+90 community-based buyers.
+91 15. Any rule or portion of a rule, as that term is defined in section 536.010, that
+92 is created under the authority delegated in this section shall become effective only if it
+93 complies with and is subject to all of the provisions of chapter 536 and, if applicable,
+94 section 536.028. This section and chapter 536 are nonseverable and if any of the powers
+95 vested with the general assembly pursuant to chapter 536 to review, to delay the
+96 effective date, or to disapprove and annul a rule are subsequently held unconstitutional,
+97 then the grant of rulemaking authority and any rule proposed or adopted after August
+98 28, 2027, shall be invalid and void.
+�

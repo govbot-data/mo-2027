@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 305
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PRICE.
+1234H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 409.605, RSMo, and to enact in lieu thereof one new section relating to
+qualified individuals under the senior savings protection act.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 409.605, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 409.605, to read as follows:
+409.605. As used in sections 409.600 to 409.630, the following terms shall mean:
+2 (1) "Agencies", the department of health and senior services and the commissioner of
+3 securities;
+4 (2) "Agent", shall have the same meaning as in section 409.1-102;
+5 (3) "Broker-dealer", shall have the same meaning as in section 409.1-102;
+6 (4) "Financial exploitation", the wrongful or unauthorized taking, withholding,
+7 appropriation, or use of money, real property, or personal property of a qualified adult;
+8 (5) "Immediate family member", a spouse, child, parent, or sibling of a qualified
+9 adult;
+10 (6) "Investment adviser", the same meaning as under section 409.1-102;
+11 (7) "Investment adviser representative", the same meaning as under section 409.1-
+12 102;
+13 (8) "Qualified adult":
+14 (a) A person sixty years of age or older; or
+15 (b) A person who:
+16 a. Has a disability as defined in section 192.2005; and
+17 b. Is between the ages of eighteen and fifty-nine;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 305 2
+18 (9) "Qualified individual":
+19 (a) A broker-dealer;
+20 (b) An investment adviser; [or]
+21 (c) A person associated with a broker-dealer or investment adviser who serves in a
+22 supervisory, compliance, or legal capacity as part of his or her job;
+23 (d) A commercial bank chartered pursuant to chapter 362;
+24 (e) A credit union organized pursuant to chapter 370; or
+25 (f) A savings and loan association incorporated pursuant to chapter 369.
+�

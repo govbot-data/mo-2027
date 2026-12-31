@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 299
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE DECLUE.
+0869H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 116, RSMo, by adding thereto one new section relating to the reading level
+of language appearing on the ballot.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 116, RSMo, is amended by adding thereto one new section, to be
+2 known as section 116.135, to read as follows:
+116.135. 1. For purposes of this section, "ballot language" means the summary
+2 statement portion of the official ballot title prepared under section 116.160 or section
+3 116.334 and the fiscal note summary portion prepared under section 116.170 or section
+4 116.175 for any statewide ballot measure including those proposed by initiative petition,
+5 referendum petition, the general assembly, or a constitutional convention.
+6 2. No summary statement or fiscal note summary shall be certified as part of an
+7 official ballot title unless it is written at or below an eighth-grade reading level.
+8 3. The reading level of a summary statement or fiscal note summary shall be
+9 determined using the Flesch-Kincaid Grade Level test. A calculated score of eight and
+10 zero-tenths or lower satisfies the requirement of subsection 2 of this section.
+11 4. (1) Before the secretary of state transmits a proposed summary statement to
+12 the attorney general under section 116.334 or prepares a summary statement under
+13 section 116.160, the secretary of state shall determine the Flesch-Kincaid Grade Level of
+14 the proposed language. If the grade level exceeds eighth grade, the secretary of state
+15 shall revise the language to meet the standard in subsection 2 of this section while
+16 remaining concise, accurate, and neither intentionally argumentative nor likely to create
+17 prejudice for or against the measure.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 299 2
+18 (2) The attorney general, in reviewing the legal content and form of a summary
+19 statement under section 116.334 or otherwise, shall also determine compliance with
+20 subsection 2 of this section. The attorney general shall not approve a summary
+21 statement that exceeds an eighth-grade reading level.
+22 (3) The state auditor, in preparing a fiscal note summary under section 116.170
+23 or section 116.175, shall ensure the fiscal note summary complies with subsection 2 of
+24 this section.
+25 5. If a proposed summary statement or fiscal note summary does not meet the
+26 readability standard after revision attempts, the secretary of state, attorney general, or
+27 state auditor, as applicable, shall not certify the official ballot title until the language is
+28 revised to comply. Nothing in this section authorizes a change that alters the meaning,
+29 legal effect, or fairness of the ballot language beyond what is required to meet the
+30 readability standard.
+31 6. This section does not apply to ballot titles certified by the secretary of state
+32 prior to August 28, 2027.
+33 7. The secretary of state may promulgate all necessary rules and regulations for
+34 the administration of this section. Any rule or portion of a rule, as that term is defined
+35 in section 536.010, that is created under the authority delegated in this section shall
+36 become effective only if it complies with and is subject to all of the provisions of chapter
+37 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+38 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+39 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+40 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+41 adopted after August 28, 2027, shall be invalid and void.
+�

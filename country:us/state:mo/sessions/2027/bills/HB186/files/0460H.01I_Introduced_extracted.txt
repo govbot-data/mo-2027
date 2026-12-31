@@ -1,0 +1,191 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 186
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE DOLL.
+0460H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 338.010, RSMo, and to enact in lieu thereof two new sections relating to the
+dispensing of insulin.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 338.010, RSMo, is repealed and two new sections enacted in lieu
+2 thereof, to be known as sections 338.010 and 338.740, to read as follows:
+338.010. 1. The "practice of pharmacy" includes:
+2 (1) The interpretation, implementation, and evaluation of medical prescription orders,
+3 including any legend drugs under 21 U.S.C. Section 353, and the receipt, transmission, or
+4 handling of such orders or facilitating the dispensing of such orders;
+5 (2) The designing, initiating, implementing, and monitoring of a medication
+6 therapeutic plan in accordance with the provisions of this section;
+7 (3) The compounding, dispensing, labeling, and administration of drugs and devices
+8 pursuant to medical prescription orders;
+9 (4) The ordering and administration of vaccines approved or authorized by the U.S.
+10 Food and Drug Administration, as of January 1, 2026, or thereafter, excluding vaccines for
+11 cholera, monkeypox, Japanese encephalitis, typhoid, rabies, yellow fever, tick-borne
+12 encephalitis, anthrax, tuberculosis, dengue, Hib, polio, rotavirus, smallpox, or any vaccine
+13 that is not jointly included by joint rules promulgated by the board of pharmacy and the state
+14 board of registration for the healing arts for vaccines approved by the federal U.S. Food and
+15 Drug Administration after January 1, 2026, to persons at least seven years of age or the age
+16 recommended by the Centers for Disease Control and Prevention, whichever is older,
+17 pursuant to joint promulgation of rules established by the board of pharmacy and the state
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 186 2
+18 board of registration for the healing arts unless rules are established under a state of
+19 emergency as described in section 44.100;
+20 (5) The participation in drug selection according to state law and participation in drug
+21 utilization reviews;
+22 (6) The proper and safe storage of drugs and devices and the maintenance of proper
+23 records thereof;
+24 (7) Consultation with patients and other health care practitioners, and veterinarians
+25 and their clients about legend drugs, about the safe and effective use of drugs and devices;
+26 (8) The prescribing and dispensing of any nicotine replacement therapy product under
+27 section 338.665;
+28 (9) The dispensing of HIV postexposure prophylaxis pursuant to section 338.730;
+29 [and]
+30 (10) The dispensing of an emergency supply of insulin under section 338.740;
+31 and
+32 (11) The offering or performing of those acts, services, operations, or transactions
+33 necessary in the conduct, operation, management and control of a pharmacy.
+34 2. No person shall engage in the practice of pharmacy unless he or she is licensed
+35 under the provisions of this chapter.
+36 3. This chapter shall not be construed to prohibit the use of auxiliary personnel under
+37 the direct supervision of a pharmacist from assisting the pharmacist in any of his or her duties.
+38 This assistance in no way is intended to relieve the pharmacist from his or her responsibilities
+39 for compliance with this chapter and he or she will be responsible for the actions of the
+40 auxiliary personnel acting in his or her assistance.
+41 4. This chapter shall not be construed to prohibit or interfere with any legally
+42 registered practitioner of medicine, dentistry, or podiatry, or veterinary medicine only for use
+43 in animals, or the practice of optometry in accordance with and as provided in sections
+44 195.070 and 336.220 in the compounding, administering, prescribing, or dispensing of his or
+45 her own prescriptions.
+46 5. A pharmacist with a certificate of medication therapeutic plan authority may
+47 provide medication therapy services pursuant to a written protocol from a physician licensed
+48 under chapter 334 to patients who have established a physician-patient relationship, as
+49 described in subdivision (1) of subsection 1 of section 191.1146, with the protocol physician.
+50 The written protocol authorized by this section shall come only from the physician and shall
+51 not come from a nurse engaged in a collaborative practice arrangement under section
+52 334.104, or from a physician assistant engaged in a collaborative practice arrangement under
+53 section 334.735.
+
+HB 186 3
+54 6. Nothing in this section shall be construed as to prevent any person, firm or
+55 corporation from owning a pharmacy regulated by sections 338.210 to 338.315, provided that
+56 a licensed pharmacist is in charge of such pharmacy.
+57 7. Nothing in this section shall be construed to apply to or interfere with the sale of
+58 nonprescription drugs and the ordinary household remedies and such drugs or medicines as
+59 are normally sold by those engaged in the sale of general merchandise.
+60 8. No health carrier as defined in chapter 376 shall require any physician with which
+61 they contract to enter into a written protocol with a pharmacist for medication therapeutic
+62 services.
+63 9. This section shall not be construed to allow a pharmacist to diagnose or
+64 independently prescribe pharmaceuticals except to the extent described under section
+65 338.740.
+66 10. The state board of registration for the healing arts, under section 334.125, and the
+67 state board of pharmacy, under section 338.140, shall jointly promulgate rules regulating the
+68 use of protocols for medication therapy services. Such rules shall require protocols to include
+69 provisions allowing for timely communication between the pharmacist and the protocol
+70 physician or similar body authorized by this section, and any other patient protection
+71 provisions deemed appropriate by both boards. In order to take effect, such rules shall be
+72 approved by a majority vote of a quorum of each board. Neither board shall separately
+73 promulgate rules regulating the use of protocols for medication therapy services. Any rule or
+74 portion of a rule, as that term is defined in section 536.010, that is created under the authority
+75 delegated in this section shall become effective only if it complies with and is subject to all of
+76 the provisions of chapter 536 and, if applicable, section 536.028. This section and chapter
+77 536 are nonseverable and if any of the powers vested with the general assembly pursuant to
+78 chapter 536 to review, to delay the effective date, or to disapprove and annul a rule are
+79 subsequently held unconstitutional, then the grant of rulemaking authority and any rule
+80 proposed or adopted after August 28, 2007, shall be invalid and void.
+81 11. The state board of pharmacy may grant a certificate of medication therapeutic
+82 plan authority to a licensed pharmacist who submits proof of successful completion of a
+83 board-approved course of academic clinical study beyond a bachelor of science in pharmacy,
+84 including but not limited to clinical assessment skills, from a nationally accredited college or
+85 university, or a certification of equivalence issued by a nationally recognized professional
+86 organization and approved by the board of pharmacy.
+87 12. Any pharmacist who has received a certificate of medication therapeutic plan
+88 authority may engage in the designing, initiating, implementing, and monitoring of a
+89 medication therapeutic plan as defined by a written protocol from a physician that may be
+90 specific to each patient for care by a pharmacist.
+
+HB 186 4
+91 13. Nothing in this section shall be construed to allow a pharmacist to make a
+92 therapeutic substitution of a pharmaceutical prescribed by a physician unless authorized by
+93 the written protocol or the physician's prescription order.
+94 14. "Veterinarian", "doctor of veterinary medicine", "practitioner of veterinary
+95 medicine", "DVM", "VMD", "BVSe", "BVMS", "BSe (Vet Science)", "VMB", "MRCVS", or
+96 an equivalent title means a person who has received a doctor's degree in veterinary medicine
+97 from an accredited school of veterinary medicine or holds an Educational Commission for
+98 Foreign Veterinary Graduates (EDFVG) certificate issued by the American Veterinary
+99 Medical Association (AVMA).
+100 15. In addition to other requirements established by the joint promulgation of rules by
+101 the board of pharmacy and the state board of registration for the healing arts:
+102 (1) A pharmacist shall administer vaccines by protocol in accordance with treatment
+103 guidelines established by the Centers for Disease Control and Prevention (CDC);
+104 (2) A pharmacist who is administering a vaccine shall request a patient to remain in
+105 the pharmacy a safe amount of time after administering the vaccine to observe any adverse
+106 reactions. Such pharmacist shall have adopted emergency treatment protocols.
+107 16. In addition to other requirements by the board, a pharmacist shall receive
+108 additional training as required by the board and evidenced by receiving a certificate from the
+109 board upon completion, and shall display the certification in his or her pharmacy where
+110 vaccines are delivered.
+111 17. A pharmacist shall inform the patient that the administration of a vaccine will be
+112 entered into the ShowMeVax system, as administered by the department of health and senior
+113 services. The patient shall attest to the inclusion of such information in the system by signing
+114 a form provided by the pharmacist. If the patient indicates that he or she does not want such
+115 information entered into the ShowMeVax system, the pharmacist shall provide a written
+116 report within fourteen days of administration of a vaccine to the patient's health care provider,
+117 if provided by the patient, containing:
+118 (1) The identity of the patient;
+119 (2) The identity of the vaccine or vaccines administered;
+120 (3) The route of administration;
+121 (4) The anatomic site of the administration;
+122 (5) The dose administered; and
+123 (6) The date of administration.
+124 18. A pharmacist licensed under this chapter may order and administer vaccines
+125 approved or authorized by the U.S. Food and Drug Administration to address a public health
+126 need, as lawfully authorized by the state or federal government, or a department or agency
+127 thereof, during a state or federally declared public health emergency.
+
+HB 186 5
+338.740. 1. Notwithstanding any other provision of law, a pharmacist may
+2 dispense an emergency supply of insulin to a patient without a current, valid
+3 prescription if:
+4 (1) The pharmacist makes every reasonable attempt but is unable to obtain
+5 authorization to refill the prescription from the prescribing health care provider or
+6 another health care provider responsible for the patient's care;
+7 (2) Either:
+8 (a) The pharmacist has a record of a prescription at the pharmacy or has been
+9 presented proof of a recent prescription for the insulin in the name of the patient who is
+10 requesting the emergency supply; or
+11 (b) In the pharmacist's professional judgment, the refusal to dispense an
+12 emergency supply of the insulin will endanger the patient's health or disrupt essential
+13 drug therapy for a chronic condition of the patient;
+14 (3) The amount of insulin dispensed does not exceed the amount of the most
+15 recent prescription or the standard quantity or unit-of-use package of the drug; and
+16 (4) The prescriber of the drug has not indicated that no emergency refills are
+17 authorized.
+18 2. A pharmacist, the pharmacist's employer, and the original prescriber of the
+19 drug are not civilly liable for an act or omission in connection with the dispensing of
+20 insulin under this section unless the act or omission constitutes negligence, recklessness,
+21 or willful or wanton misconduct.
+22 3. The board of pharmacy shall adopt rules, in consultation with the state board
+23 of registration for the healing arts and the state board of nursing, to establish standard
+24 procedures for pharmacists to follow in dispensing insulin under this section. The rules
+25 adopted shall include documentation requirements for a pharmacist to complete when
+26 dispensing insulin without a current prescription. Any rule or portion of a rule, as that
+27 term is defined in section 536.010, that is created under the authority delegated in this
+28 section shall become effective only if it complies with and is subject to all of the
+29 provisions of chapter 536 and, if applicable, section 536.028. This section and chapter
+30 536 are nonseverable and if any of the powers vested with the general assembly
+31 pursuant to chapter 536 to review, to delay the effective date, or to disapprove and annul
+32 a rule are subsequently held unconstitutional, then the grant of rulemaking authority
+33 and any rule proposed or adopted after August 28, 2027, shall be invalid and void.
+�

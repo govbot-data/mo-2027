@@ -1,0 +1,1895 @@
+Title: 
+Official Title: 
+Source: versions - 1677S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 585
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR CARTER.
+1677S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 37.013, 37.014, 37.016, 217.147, 217.151, 217.550, 217.555, 217.567, 226.805,
+261.450, 262.962, 273.352, 287.200, 287.223, 287.335, 313.510, 313.630, 348.407,
+414.420, 620.850, and 643.310, RSMo, and to enact in lieu thereof nine new sections
+relating to the repeal of certain obsolete administrative entities.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 37.013, 37.014, 37.016, 217.147,
+2 217.151, 217.550, 217.555, 217.567, 226.805, 261.450, 262.962,
+3 273.352, 287.200, 287.223, 287.335, 313.510, 313.630, 348.407,
+4 414.420, 620.850, and 643.310, RSMo, are repealed and nine new
+5 sections enacted in lieu thereof, to be known as sections
+6 37.013, 217.151, 217.550, 217.567, 262.962, 287.200, 313.630,
+7 348.407, and 643.310, to read as follows:
+1 37.013. As used in this section [and section 37.014]:
+2 (1) ["Commission" refers to the Missouri minority
+3 business advocacy commission established under section
+4 37.014;
+5 (2)] "Contract" means any contract awarded by a state
+6 agency for construction projects or the procurement of goods
+7 or services, including professional services;
+8 [(3)] (2) "Minority business enterprise" or "minority
+9 business" means an individual, partnership, corporation, or
+10 joint venture of any kind that is owned and controlled by
+11 one or more persons who are:
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 585 2
+12 (a) United States citizens; and
+13 (b) Members of a racial minority group;
+14 [(4)] (3) "Owned and controlled" means having:
+15 (a) Ownership of at least fifty-one percent of the
+16 enterprise, including corporate stock of a corporation;
+17 (b) Control over the management and day-to-day
+18 operations of the business; and
+19 (c) An interest in the capital, assets, and profits
+20 and losses of the business proportionate to the percentage
+21 of ownership;
+22 [(5)] (4) "Racial minority group" means:
+23 (a) Blacks;
+24 (b) American Indians;
+25 (c) Hispanics;
+26 (d) Asian Americans; and
+27 (e) Other similar racial minority groups;
+28 [(6)] (5) "State agency" refers to an authority,
+29 board, branch, commission, committee, department, division,
+30 or other instrumentality of the executive branch of state
+31 government.
+1 217.151. 1. As used in this section, the following
+2 terms shall mean:
+3 (1) "Extraordinary circumstance", a substantial flight
+4 risk or some other extraordinary medical or security
+5 circumstance that dictates restraints be used to ensure the
+6 safety and security of a pregnant offender in her third
+7 trimester, a postpartum offender forty-eight hours
+8 postdelivery, the staff of the correctional center or
+9 medical facility, other offenders, or the public;
+10 (2) "Labor", the period of time before a birth during
+11 which contractions are present;
+
+SB 585 3
+12 (3) "Postpartum", the period of recovery immediately
+13 following childbirth, which is six weeks for a vaginal birth
+14 or eight weeks for a cesarean birth, or longer if so
+15 determined by a physician or nurse;
+16 (4) "Restraints", any physical restraint or other
+17 device used to control the movement of a person's body or
+18 limbs.
+19 2. Unless extraordinary circumstances exist as
+20 determined by a corrections officer, a correctional center
+21 shall not use restraints on a pregnant offender in her third
+22 trimester during transportation to and from visits to health
+23 care providers or court proceedings, or during medical
+24 appointments and examinations, labor, delivery, or forty-
+25 eight hours postdelivery.
+26 3. In the event a corrections officer determines that
+27 extraordinary circumstances exist and restraints are
+28 necessary, the corrections officer shall fully document in
+29 writing within forty-eight hours of the incident the reasons
+30 he or she determined such extraordinary circumstances
+31 existed, the type of restraints used, and the reasons those
+32 restraints were considered the least restrictive available
+33 and the most reasonable under the circumstances. Such
+34 documents shall be kept on file by the correctional center
+35 for at least ten years from the date the restraints were
+36 used.
+37 4. Any time restraints are used on a pregnant offender
+38 in her third trimester or on a postpartum offender forty-
+39 eight hours postdelivery, the restraints shall be the least
+40 restrictive available and the most reasonable under the
+41 circumstances. In no case shall leg, ankle, or waist
+42 restraints or any mechanical restraints be used on any such
+43 offender, and if wrist restraints are used, such restraints
+
+SB 585 4
+44 shall be placed in the front of such offender's body to
+45 protect the offender and unborn child in the case of a
+46 forward fall.
+47 5. If a doctor, nurse, or other health care provider
+48 treating the pregnant offender in her third trimester or the
+49 postpartum offender forty-eight hours postdelivery requests
+50 that restraints not be used, the corrections officer
+51 accompanying such offender shall immediately remove all
+52 restraints.
+53 6. Pregnant offenders shall be transported in vehicles
+54 equipped with seatbelts.
+55 7. The [sentencing and corrections oversight
+56 commission established under section 217.147 and the]
+57 advisory committee established under section 217.015 shall
+58 conduct biannual reviews of every report written on the use
+59 of restraints on a pregnant offender in her third trimester
+60 or on a postpartum offender forty-eight hours postdelivery
+61 in accordance with subsection 3 of this section to determine
+62 compliance with this section. The written reports shall be
+63 kept on file by the department for ten years.
+64 8. The chief administrative officer, or equivalent
+65 position, of each correctional center shall:
+66 (1) Ensure that employees of the correctional center
+67 are provided with training, which may include online
+68 training, on the provisions of this section [and section
+69 217.147]; and
+70 (2) Inform female offenders, in writing and orally, of
+71 any policies and practices developed in accordance with this
+72 section upon admission to the correctional center, including
+73 policies and practices in any offender handbook, and post
+74 the policies and practices in locations in the correctional
+75 center where such notices are commonly posted and will be
+
+SB 585 5
+76 seen by female offenders, including common housing areas and
+77 health care facilities.
+78 9. The provisions of this section shall apply only to
+79 the department of corrections.
+1 217.550. 1. The department shall establish and
+2 operate at its correctional centers a vocational enterprise
+3 program which includes industries, services, vocational
+4 training, and agribusiness operations. The director shall
+5 have general supervision over planning, establishment and
+6 management of all vocational enterprise operations provided
+7 by and within the department and shall decide at which
+8 correctional center each vocational enterprise shall be
+9 located, taking into consideration the offender custody
+10 levels, the number of offenders in each correctional center
+11 so the best service or distribution of labor may be secured,
+12 location and convenience of the correctional centers in
+13 relation to the other correctional centers to be supplied or
+14 served and the machinery presently contained in each
+15 correctional center.
+16 2. [No service shall be established or renewed without
+17 prior approval by the advisory board of vocational
+18 enterprises program established by section 217.555. The
+19 board shall make a finding that the establishment of the
+20 service shall be beneficial to those offenders involved and
+21 shall not adversely affect any statewide economic group or
+22 industry.
+23 3.] The annual report of Missouri vocational
+24 enterprises submitted to the director shall include:
+25 (1) A list of the correctional industries, services,
+26 vocational training programs, and agribusinesses in
+27 operation;
+
+SB 585 6
+28 (2) A list of correctional industries, services,
+29 vocational training programs, and agribusinesses started,
+30 terminated, moved, expanded, or reduced during the period;
+31 (3) The average number of offenders employed in each
+32 correctional industry, service, vocational training program,
+33 or agribusiness operation;
+34 (4) The volume of sales of articles, services, and
+35 materials manufactured, grown, processed or provided;
+36 (5) An operating statement showing the profit or loss
+37 of each industry, service, vocational training program, and
+38 agribusiness operation;
+39 (6) The amount of sales to state agencies or
+40 institutions, to political subdivisions of the state, or any
+41 other entity with which the vocational enterprise program
+42 does business, and the amount of open market sales, if any;
+43 and
+44 (7) Such other information concerning the correctional
+45 industries, services, vocational training programs, and
+46 agribusiness operations as requested by the director.
+1 217.567. 1. Notwithstanding the provisions of any
+2 other law to the contrary, the director is hereby authorized
+3 to contract with a private individual, corporation,
+4 partnership or other lawful entity for inmate work or
+5 vocational training projects involving the manufacture and
+6 processing of goods, wares or merchandise, or any service-
+7 related business or commercial enterprise deemed by the
+8 director to be consistent with the proper employment,
+9 training and rehabilitation of offenders.
+10 2. Any contract authorized by this section shall be in
+11 compliance with federal law, shall be competitively
+12 negotiated by the department and the private entity, shall
+13 not result in the displacement of civilian workers employed
+
+SB 585 7
+14 in the community or state[, and shall be subject to the
+15 approval of the advisory board of vocational enterprises
+16 program created pursuant to section 217.555].
+17 3. The director may lease space in one or more
+18 buildings or portions of buildings on the grounds of any
+19 correctional center, together with the real estate needed
+20 for reasonable access to and egress from the leased premises
+21 to a private individual, corporation, partnership or other
+22 lawful entity for the purpose of establishing and operating
+23 a business enterprise. The enterprise shall at all times
+24 observe practices and procedures regarding security as the
+25 lease may specify or as the correctional center
+26 superintendent may temporarily stipulate during periods of
+27 emergency. The enterprise shall be deemed a private
+28 enterprise and is subject to all federal and state laws
+29 governing the operation of similar private business
+30 enterprises as specified by the authorized contract.
+31 4. Subject to the approval of the director and upon
+32 such terms as may be prescribed, any lessee operating such
+33 an enterprise may employ and discharge from employment
+34 selected offenders of the correctional center where the
+35 enterprise is operated or from other correctional centers in
+36 close proximity. Offenders assigned to such an enterprise
+37 are subject to all departmental and divisional rules in
+38 addition to rules and regulations promulgated by the
+39 authorized contractor. Offenders assigned to such an
+40 enterprise for employment purposes shall be required to pay
+41 a percentage of their wages as established by the director
+42 of not less than five percent nor more than twenty percent
+43 of gross wages to the crime victims' compensation fund,
+44 section 595.045.
+
+SB 585 8
+45 5. The director shall establish policies and
+46 procedures for determining the specific wages paid, workers'
+47 compensation benefits and deductions from wages to include
+48 room and board; federal, state and Social Security taxes;
+49 and family support. All deductions must not total more than
+50 eighty percent of gross wages. Provisions of the Fair Labor
+51 Standards Act shall apply to contractual offender workers.
+1 262.962. [1.] As used in this section, section
+2 262.960, and subsection 5 of section 348.407, the following
+3 terms shall mean:
+4 (1) "Institutions", facilities including, but not
+5 limited to, schools, correctional facilities, hospitals,
+6 nursing homes, long-term care facilities, and military bases;
+7 (2) "Locally grown agricultural products", food or
+8 fiber produced or processed by a small agribusiness or small
+9 farm;
+10 (3) "Participating institutions", institutions that
+11 voluntarily elect to participate in the farm-to-table
+12 program;
+13 (4) "Schools", includes any school in this state that
+14 maintains a food service program under the United States
+15 Department of Agriculture and administered by the school;
+16 (5) "Small agribusiness", a qualifying agribusiness as
+17 defined in section 348.400, and located in Missouri with
+18 gross annual sales of less than five million dollars;
+19 (6) "Small farm", a family-owned farm or family farm
+20 corporation as defined in section 350.010, and located in
+21 Missouri with less than two hundred fifty thousand dollars
+22 in gross sales per year.
+23 [2. There is hereby created a task force under the
+24 AgriMissouri marketing program established in section
+25 261.230, which shall be known as the "Farm-to-Table Task
+
+SB 585 9
+26 Force". The task force shall be made up of at least one
+27 representative from each of the following: the University
+28 of Missouri extension service, the department of
+29 agriculture, the department of corrections, the department
+30 of health and senior services, the department of elementary
+31 and secondary education, the office of administration, and a
+32 representative from one of the military bases in the state.
+33 In addition, the director of the department of agriculture
+34 shall appoint one person actively engaged in the practice of
+35 small agribusiness. In addition, the commissioner of
+36 education shall appoint one person from a school within the
+37 state who directs a food service program. The director of
+38 the department of corrections shall appoint one person
+39 employed as a correctional facility food service director.
+40 The director of the department of health and senior services
+41 shall appoint one person employed as a hospital or nursing
+42 home food service director. The director of the department
+43 of agriculture shall appoint one person who is a registered
+44 dietician under section 324.200. One representative for the
+45 department of agriculture shall serve as the chairperson for
+46 the task force and shall coordinate the task force
+47 meetings. The task force shall hold at least two meetings,
+48 but may hold more as it deems necessary to fulfill its
+49 requirements under this section. Staff of the department of
+50 agriculture may provide administrative assistance to the
+51 task force if such assistance is required.
+52 3. The mission of the task force is to provide
+53 recommendations for strategies that:
+54 (1) Allow institutions to more easily incorporate
+55 locally grown agricultural products into their cafeteria
+56 offerings, salad bars, and vending machines; and
+
+SB 585 10
+57 (2) Allow institutions to work with food service
+58 providers to ensure greater use of locally grown
+59 agricultural products by developing standardized language
+60 for food service contracts.
+61 4. In fulfilling its mission under this section, the
+62 task force shall review various food service contracts of
+63 institutions within the state to identify standardized
+64 language that could be included in such contracts to allow
+65 institutions to more easily procure and use locally grown
+66 agricultural products.
+67 5. The task force shall prepare a report containing
+68 its findings and recommendations and shall deliver such
+69 report to the governor, the general assembly, and to the
+70 director of each entity represented on the task force no
+71 later than December thirty-first of each year.
+72 6. In conducting its work, the task force may hold
+73 public meetings at which it may invite testimony from
+74 experts, or it may solicit information from any party it
+75 deems may have information relevant to its duties under this
+76 section.
+77 7. Nothing in this section shall require an
+78 institution to participate in the farm-to-table program, and
+79 the department shall not establish guidelines or promulgate
+80 rules that require institutions to participate in such
+81 program.]
+1 287.200. 1. Compensation for permanent total
+2 disability shall be paid during the continuance of such
+3 disability from the date of maximum medical improvement for
+4 the lifetime of the employee at the weekly rate of
+5 compensation in effect under this subsection on the date of
+6 the injury for which compensation is being made. The word
+7 "employee" as used in this section shall not include the
+
+SB 585 11
+8 injured worker's dependents, estate, or other persons to
+9 whom compensation may be payable as provided in subsection 1
+10 of section 287.020. The amount of such compensation shall
+11 be computed as follows:
+12 (1) For all injuries occurring on or after September
+13 28, 1983, but before September 28, 1986, the weekly
+14 compensation shall be an amount equal to sixty-six and two-
+15 thirds percent of the injured employee's average weekly
+16 earnings during the year immediately preceding the injury,
+17 as of the date of the injury; provided that the weekly
+18 compensation paid under this subdivision shall not exceed an
+19 amount equal to seventy percent of the state average weekly
+20 wage, as such wage is determined by the division of
+21 employment security, as of the July first immediately
+22 preceding the date of injury;
+23 (2) For all injuries occurring on or after September
+24 28, 1986, but before August 28, 1990, the weekly
+25 compensation shall be an amount equal to sixty-six and two-
+26 thirds percent of the injured employee's average weekly
+27 earnings during the year immediately preceding the injury,
+28 as of the date of the injury; provided that the weekly
+29 compensation paid under this subdivision shall not exceed an
+30 amount equal to seventy-five percent of the state average
+31 weekly wage, as such wage is determined by the division of
+32 employment security, as of the July first immediately
+33 preceding the date of injury;
+34 (3) For all injuries occurring on or after August 28,
+35 1990, but before August 28, 1991, the weekly compensation
+36 shall be an amount equal to sixty-six and two-thirds percent
+37 of the injured employee's average weekly earnings as of the
+38 date of the injury; provided that the weekly compensation
+
+SB 585 12
+39 paid under this subdivision shall not exceed an amount equal
+40 to one hundred percent of the state average weekly wage;
+41 (4) For all injuries occurring on or after August 28,
+42 1991, the weekly compensation shall be an amount equal to
+43 sixty-six and two-thirds percent of the injured employee's
+44 average weekly earnings as of the date of the injury;
+45 provided that the weekly compensation paid under this
+46 subdivision shall not exceed an amount equal to one hundred
+47 five percent of the state average weekly wage;
+48 (5) For all injuries occurring on or after September
+49 28, 1981, the weekly compensation shall in no event be less
+50 than forty dollars per week.
+51 2. Permanent total disability benefits that have
+52 accrued through the date of the injured employee's death are
+53 the only permanent total disability benefits that are to be
+54 paid in accordance with section 287.230. The right to
+55 unaccrued compensation for permanent total disability of an
+56 injured employee terminates on the date of the injured
+57 employee's death in accordance with section 287.230, and
+58 does not survive to the injured employee's dependents,
+59 estate, or other persons to whom compensation might
+60 otherwise be payable.
+61 3. All claims for permanent total disability shall be
+62 determined in accordance with the facts. When an injured
+63 employee receives an award for permanent total disability
+64 but by the use of glasses, prosthetic appliances, or
+65 physical rehabilitation the employee is restored to his or
+66 her regular work or its equivalent, the life payment
+67 mentioned in subsection 1 of this section shall be suspended
+68 during the time in which the employee is restored to his or
+69 her regular work or its equivalent. The employer and the
+70 division shall keep the file open in the case during the
+
+SB 585 13
+71 lifetime of any injured employee who has received an award
+72 of permanent total disability. In any case where the life
+73 payment is suspended under this subsection, the commission
+74 may at reasonable times review the case and either the
+75 employee or the employer may request an informal conference
+76 with the commission relative to the resumption of the
+77 employee's weekly life payment in the case.
+78 4. For all claims filed on or after January 1, 2014,
+79 for occupational diseases due to toxic exposure which result
+80 in a permanent total disability or death, benefits in this
+81 chapter shall be provided as follows:
+82 (1) Notwithstanding any provision of law to the
+83 contrary, such amount as due to the employee during said
+84 employee's life as provided for under this chapter for an
+85 award of permanent total disability and death, except such
+86 amount shall only be paid when benefits under subdivisions
+87 (2) and (3) of this subsection have been exhausted;
+88 (2) For occupational diseases due to toxic exposure,
+89 but not including mesothelioma, an amount equal to two
+90 hundred percent of the state's average weekly wage as of the
+91 date of diagnosis for one hundred weeks paid by the
+92 employer; and
+93 (3) In cases where occupational diseases due to toxic
+94 exposure are diagnosed to be mesothelioma:
+95 (a) For employers that have elected to accept
+96 mesothelioma liability under this subsection, an additional
+97 amount of three hundred percent of the state's average
+98 weekly wage for two hundred twelve weeks shall be paid by
+99 the employer or group of employers such employer is a member
+100 of. Employers that elect to accept mesothelioma liability
+101 under this subsection may do so by either insuring their
+102 liability, by qualifying as a self-insurer, or by becoming a
+
+SB 585 14
+103 member of a group insurance pool. A group of employers may
+104 enter into an agreement to pool their liabilities under this
+105 subsection. If such group is joined, individual members
+106 shall not be required to qualify as individual self-
+107 insurers. [Such group shall comply with section 287.223.]
+108 In order for an employer to make such an election, the
+109 employer shall provide the department with notice of such an
+110 election in a manner established by the department. The
+111 provisions of this paragraph shall expire on December 31,
+112 2038; or
+113 (b) For employers who reject mesothelioma under this
+114 subsection, then the exclusive remedy provisions under
+115 section 287.120 shall not apply to such liability. The
+116 provisions of this paragraph shall expire on December 31,
+117 2038; and
+118 (4) The provisions of subdivision (2) and paragraph
+119 (a) of subdivision (3) of this subsection shall not be
+120 subject to suspension of benefits as provided in subsection
+121 3 of this section; and
+122 (5) Notwithstanding any other provision of this
+123 chapter to the contrary, should the employee die before the
+124 additional benefits provided for in subdivision (2) and
+125 paragraph (a) of subdivision (3) of this subsection are
+126 paid, the additional benefits are payable to the employee's
+127 spouse or children, natural or adopted, legitimate or
+128 illegitimate, in addition to benefits provided under section
+129 287.240. If there is no surviving spouse or children and
+130 the employee has received less than the additional benefits
+131 provided for in subdivision (2) and paragraph (a) of
+132 subdivision (3) of this subsection the remainder of such
+133 additional benefits shall be paid as a single payment to the
+134 estate of the employee;
+
+SB 585 15
+135 (6) The provisions of subdivision (1) of this
+136 subsection shall not be construed to affect the employee's
+137 ability to obtain medical treatment at the employer's
+138 expense or any other benefits otherwise available under this
+139 chapter.
+140 5. Any employee who obtains benefits under subdivision
+141 (2) of subsection 4 of this section for acquiring asbestosis
+142 who later obtains an award for mesothelioma shall not
+143 receive more benefits than such employee would receive
+144 having only obtained benefits for mesothelioma under this
+145 section.
+1 313.630. In lieu of any state or local sales tax on
+2 the gross receipts from admissions paid by persons attending
+3 the races and in lieu of any state or local amusement or
+4 entertainment tax, there is hereby imposed on each
+5 organization licensed to conduct horse races under the
+6 provisions of sections [313.510] 313.520 to 313.710 a tax
+7 equal to ten percent of all moneys received each day from
+8 admissions paid by persons attending the races for deposit
+9 in the state treasury to the credit of the general revenue
+10 fund. The general assembly shall appropriate money from
+11 general revenue, up to one-half of the amount credited
+12 annually pursuant to this section, to municipalities and
+13 counties in the area in which races are conducted to assist
+14 the funding of services and facilities required by the
+15 conduct of racing in such municipality or county. Any
+16 county or municipal racing authority shall be subject to the
+17 rules and regulations of the commission.
+1 348.407. 1. The authority shall develop and implement
+2 agricultural products utilization grants as provided in this
+3 section.
+
+SB 585 16
+4 2. The authority may reject any application for grants
+5 pursuant to this section.
+6 3. The authority shall make grants, and may make loans
+7 or guaranteed loans from the grant fund to persons for the
+8 creation, development and operation, for up to three years
+9 from the time of application approval, of rural agricultural
+10 businesses whose projects add value to agricultural products
+11 and aid the economy of a rural community.
+12 4. The authority may make loan guarantees to qualified
+13 agribusinesses for agricultural business development loans
+14 for businesses that aid in the economy of a rural community
+15 and support production agriculture or add value to
+16 agricultural products by providing necessary products and
+17 services for production or processing.
+18 5. The authority may make grants, loans, or loan
+19 guarantees to Missouri businesses to access resources for
+20 accessing and processing locally grown agricultural products
+21 for use in institutions[, as defined in section 262.962,]
+22 within the state.
+23 6. The authority may, upon the provision of a fee by
+24 the requesting person in an amount to be determined by the
+25 authority, provide for a feasibility study of the person's
+26 rural agricultural business concept.
+27 7. Upon a determination by the authority that such
+28 concept is feasible and upon the provision of a fee by the
+29 requesting person, in an amount to be determined by the
+30 authority, the authority may then provide for a marketing
+31 study. Such marketing study shall be designed to determine
+32 whether such concept may be operated profitably.
+33 8. Upon a determination by the authority that the
+34 concept may be operated profitably, the authority may
+35 provide for legal assistance to set up the business. Such
+
+SB 585 17
+36 legal assistance shall include, but not be limited to,
+37 providing advice and assistance on the form of business
+38 entity, the availability of tax credits and other assistance
+39 for which the business may qualify as well as helping the
+40 person apply for such assistance.
+41 9. The authority may provide or facilitate loans or
+42 guaranteed loans for the business including, but not limited
+43 to, loans from the United States Department of Agriculture
+44 Rural Development Program, subject to availability. Such
+45 financial assistance may only be provided to feasible
+46 projects, and for an amount that is the least amount
+47 necessary to cause the project to occur, as determined by
+48 the authority. The authority may structure the financial
+49 assistance in a way that facilitates the project, but also
+50 provides for a compensatory return on investment or loan
+51 payment to the authority, based on the risk of the project.
+52 10. The authority may provide for consulting services
+53 in the building of the physical facilities of the business.
+54 11. The authority may provide for consulting services
+55 in the operation of the business.
+56 12. The authority may provide for such services
+57 through employees of the state or by contracting with
+58 private entities.
+59 13. The authority may consider the following in making
+60 the decision:
+61 (1) The applicant's commitment to the project through
+62 the applicant's risk;
+63 (2) Community involvement and support;
+64 (3) The phase the project is in on an annual basis;
+65 (4) The leaders and consultants chosen to direct the
+66 project;
+
+SB 585 18
+67 (5) The amount needed for the project to achieve the
+68 bankable stage; and
+69 (6) The project's planning for long-term success
+70 through feasibility studies, marketing plans, and business
+71 plans.
+72 14. The department of agriculture, the department of
+73 natural resources, the department of economic development
+74 and the University of Missouri may provide such assistance
+75 as is necessary for the implementation and operation of this
+76 section. The authority may consult with other state and
+77 federal agencies as is necessary.
+78 15. The authority may charge fees for the provision of
+79 any service pursuant to this section.
+80 16. The authority may adopt rules to implement the
+81 provisions of this section.
+82 17. Any rule or portion of a rule, as that term is
+83 defined in section 536.010, that is created under the
+84 authority delegated in sections 348.005 to 348.180 shall
+85 become effective only if it complies with and is subject to
+86 all of the provisions of chapter 536 and, if applicable,
+87 section 536.028. All rulemaking authority delegated prior
+88 to August 28, 1999, is of no force and effect and repealed.
+89 Nothing in this section shall be interpreted to repeal or
+90 affect the validity of any rule filed or adopted prior to
+91 August 28, 1999, if it fully complied with all applicable
+92 provisions of law. This section and chapter 536 are
+93 nonseverable and if any of the powers vested with the
+94 general assembly pursuant to chapter 536 to review, to delay
+95 the effective date or to disapprove and annul a rule are
+96 subsequently held unconstitutional, then the grant of
+97 rulemaking authority and any rule proposed or adopted after
+98 August 28, 1999, shall be invalid and void.
+
+SB 585 19
+1 643.310. 1. The commission may, by rule, establish a
+2 decentralized motor vehicle emissions inspection program
+3 pursuant to sections 643.300 to 643.355 for any portion of a
+4 nonattainment area located within the area described in
+5 subsection 1 of section 643.305. The decentralized motor
+6 vehicle emissions inspection program shall be implemented
+7 and applied in the same manner throughout every portion of a
+8 nonattainment area located within the area described in
+9 subsection 1 of section 643.305. The commission shall
+10 ensure that, for each nonattainment area, the state
+11 implementation plan established pursuant to subsection 1 of
+12 section 643.305 incorporates and receives all applicable
+13 credits allowed by the United States Environmental
+14 Protection Agency for emission reduction programs in other
+15 nonattainment areas of like designation in other states.
+16 The commission shall ensure that emission reduction amounts
+17 established pursuant to subsection 2 of section 643.305
+18 shall be consistent with and not exceed the emissions
+19 reduction amounts required by the United States
+20 Environmental Protection Agency for other nonattainment
+21 areas of like designation in other states. No motor vehicle
+22 emissions inspection program shall be required to comply
+23 with subsection 1 of section 643.305 unless the plan
+24 established thereunder takes full advantage of any changes
+25 in requirements or any agreements made or entered into by
+26 the United States Environmental Protection Agency and any
+27 entity or entities on behalf of a nonattainment area
+28 concerning compliance with National Ambient Air Quality
+29 Standards of the federal Clean Air Act, as amended, 42
+30 U.S.C. Section 7401, et seq., and the regulations
+31 promulgated thereunder.
+
+SB 585 20
+32 2. (1) The department, with the cooperation and
+33 approval of the commissioner of administration, shall select
+34 a person or persons to operate an inspection facility or
+35 inspection program pursuant to sections 643.300 to 643.355,
+36 under a bid procedure or under a negotiated process or a
+37 combination thereof based on criteria and expectations
+38 established by the department. This process may use either
+39 a licensing arrangement or contractual arrangement with the
+40 selected party or parties. The selection of persons to
+41 operate inspection facilities or inspection programs shall
+42 be exempt from the provisions of all site procurement laws.
+43 Each person who is authorized to operate a station pursuant
+44 to this section shall be capable of providing adequate and
+45 cost-effective service to customers.
+46 (2) Service management, coordination and data
+47 processing may be provided by the department or by another
+48 person, including a contractor or licensee, based upon the
+49 most cost-effective proposal for service.
+50 (3) A license or contract shall be for a period of up
+51 to seven years, consistent with the provisions of Article
+52 IV, Section 28 of the Missouri Constitution, and licenses or
+53 contracts shall be annually reviewed. A license or contract
+54 may be suspended or revoked if the licensee or contractor is
+55 not meeting the conditions of sections 643.300 to 643.355,
+56 all applicable rules, the license agreement or contract as
+57 determined by the department. A licensee or contractor
+58 found to have violated sections 643.300 to 643.355,
+59 applicable rules or the conditions of the license agreement
+60 or contract shall be in violation of section 643.151 and
+61 subject to the penalties provided thereunder.
+62 3. The commission, the department of economic
+63 development and the office of administration shall, in
+
+SB 585 21
+64 cooperation with the minority business advocacy commission,
+65 select the contractor or contractors to provide an
+66 inspection program which satisfies the minimum requirements
+67 of this section in accordance with the requirements of
+68 [section 37.014 and] chapter 34. The commission, the office
+69 of administration and the department of economic
+70 development, in cooperation with the minority business
+71 advocacy commission, shall ensure adequate minority business
+72 participation in the selection of the contractor or
+73 contractors to provide an inspection program pursuant to
+74 this section. The commission, the office of administration
+75 and the department of economic development shall ensure
+76 adequate participation of Missouri businesses in the
+77 selection of the contractor or contractors to provide an
+78 inspection program pursuant to this section.
+79 4. With approval of the commission and pursuant to
+80 rules adopted by the commission, an organization whose
+81 members are motor vehicle dealers or leasing companies may
+82 establish one or more additional emissions inspection
+83 facilities, which may be either mobile or stationary, to be
+84 used solely to inspect motor vehicles owned and held for
+85 sale or lease by the members of the organization. With
+86 approval of the commission and pursuant to rules adopted by
+87 the commission, any person operating a fleet of motor
+88 vehicles may establish one or more additional emissions
+89 inspection facilities, which may be either mobile or
+90 stationary, to be used solely to inspect motor vehicles
+91 owned or leased and operated by the person establishing the
+92 facility. The inspections performed in facilities
+93 established pursuant to this subsection shall be performed
+94 by a contractor selected by the commission pursuant to this
+95 section and the contractor performing such inspections shall
+
+SB 585 22
+96 be responsible solely to the department and shall satisfy
+97 all applicable requirements of sections 643.300 to 643.355.
+98 5. If the governor applies to the administrator of the
+99 Environmental Protection Agency to require federal
+100 reformulated gasoline in nonattainment areas, nothing in
+101 sections 643.300 to 643.355 shall prevent the storage of
+102 conventional gasoline in nonattainment areas which is
+103 intended for sale to agricultural, commercial or retail
+104 customers outside said nonattainment areas subject to
+105 reformulated gasoline.
+1 [37.014. 1. There is hereby established
+2 the "Missouri Minority Business Advocacy
+3 Commission". The commission shall consist of
+4 nine members:
+5 (1) The director of the department of
+6 economic development;
+7 (2) The commissioner of the office of
+8 administration;
+9 (3) Three minority business persons,
+10 appointed by the governor, one of whom shall be
+11 designated chairman of the commission;
+12 (4) Two members of the house of
+13 representatives appointed by the speaker of the
+14 house of representatives;
+15 (5) Two members of the senate appointed by
+16 the president pro tempore of the senate.
+17 No more than two of the three members appointed
+18 by the governor may be of the same political
+19 party. Appointed members of the commission
+20 shall serve four-year terms, except that of the
+21 initial appointments made by the governor, one
+22 shall be for a two-year term, one shall be for a
+23 three-year term and one shall be for a four-year
+24 term. A vacancy occurs if a legislative member
+25 leaves office for any reason. Any vacancy on
+26 the commission shall be filled in the same
+27 manner as the original appointment.
+28 2. Each member appointed by the governor
+29 shall receive as compensation a per diem of up
+30 to thirty-five dollars for each day devoted to
+
+SB 585 23
+31 the affairs of the commission and be reimbursed
+32 for his or her actual and necessary expenses
+33 incurred in the discharge of his or her official
+34 duties.
+35 3. Each legislative member of the
+36 commission is entitled to receive the same per
+37 diem, mileage, and travel allowances paid to
+38 members of the general assembly serving on
+39 interim committees. The allowances specified in
+40 this subsection shall be paid from the amounts
+41 appropriated for that purpose.
+42 4. The commission shall meet at least
+43 three times each year and at other times as the
+44 chairman deems necessary.
+45 5. The duties of the commission shall
+46 include, but not be limited to, the following:
+47 (1) Identify minority businesses in the
+48 state;
+49 (2) Assess the needs of minority
+50 businesses;
+51 (3) Initiate aggressive programs to assist
+52 minority businesses in obtaining state contracts
+53 and federal agency procurements;
+54 (4) Give special publicity to procurement,
+55 bidding, and qualifying procedures;
+56 (5) Include minority businesses on
+57 solicitation mailing lists;
+58 (6) Make recommendations regarding
+59 policies, programs and procedures to be
+60 implemented by the commissioner of the office of
+61 administration;
+62 (7) Prepare and maintain timely data on
+63 minority business qualified to bid on state and
+64 federal procurement projects;
+65 (8) Prepare a review of the commission and
+66 the various affected departments of government
+67 to be submitted to the governor and the general
+68 assembly on March first and October first of
+69 each year, evaluating progress made in the areas
+70 defined in this subsection;
+71 (9) Provide a focal point and assist and
+72 counsel minority small businesses in their
+73 dealings with federal, state and local
+74 governments regarding the obtaining of business
+
+SB 585 24
+75 licenses and permits, including, but not limited
+76 to, providing ready access to information
+77 regarding government requirements which affect
+78 minority small business;
+79 (10) Analyze current legislation and
+80 regulation as it affects minority business for
+81 the purpose of determining methods of
+82 elimination or simplification of unnecessary
+83 regulatory requirements;
+84 (11) Assist minority businesses in
+85 obtaining available technical and financial
+86 assistance;
+87 (12) Initiate and encourage minority
+88 business education programs, including programs
+89 in cooperation with various public and private
+90 educational institutions;
+91 (13) Receive complaints and
+92 recommendations concerning policies and
+93 activities of federal, state and local
+94 governmental agencies which affect minority
+95 small businesses, and develop, in cooperation
+96 with the agency involved, proposals for changes
+97 in policies or activities to alleviate any
+98 unnecessary adverse effects to minority small
+99 business.
+100 6. The office of administration shall
+101 furnish administrative support and staff for the
+102 effective operation of the commission.]
+1 [37.016. The minority business advocacy
+2 commission shall consult with the tourism
+3 commission in establishing rules and regulations
+4 for African-American and other minority business
+5 participation.]
+1 [217.147. 1. There is hereby created the
+2 "Sentencing and Corrections Oversight
+3 Commission". The commission shall be composed
+4 of thirteen members as follows:
+5 (1) A circuit court judge to be appointed
+6 by the chief justice of the Missouri supreme
+7 court;
+8 (2) Three members to be appointed by the
+9 governor with the advice and consent of the
+10 senate, one of whom shall be a victim's
+
+SB 585 25
+11 advocate, one of whom shall be a representative
+12 from the Missouri Sheriffs' Association, and one
+13 of whom shall be a representative of the
+14 Missouri Association of Counties;
+15 (3) The following shall be ex officio,
+16 voting members:
+17 (a) The chair of the senate judiciary
+18 committee, or any successor committee that
+19 reviews legislation involving crime and criminal
+20 procedure, who shall serve as co-chair of the
+21 commission and the ranking minority member of
+22 such senate committee;
+23 (b) The chair of the appropriations-public
+24 safety and corrections committee of the house of
+25 representatives, or any successor committee that
+26 reviews similar legislation, who shall serve as
+27 co-chair and the ranking minority member of such
+28 house committee;
+29 (c) The director of the Missouri state
+30 public defender system, or his or her designee
+31 who is a practicing public defender;
+32 (d) The executive director of the Missouri
+33 office of prosecution services, or his or her
+34 designee who is a practicing prosecutor;
+35 (e) The director of the department of
+36 corrections, or his or her designee;
+37 (f) The chairman of the board of probation
+38 and parole, or his or her designee;
+39 (g) The chief justice of the Missouri
+40 supreme court, or his or her designee.
+41 2. Beginning with the appointments made
+42 after August 28, 2012, the circuit court judge
+43 member shall be appointed for four years, two of
+44 the members appointed by the governor shall be
+45 appointed for three years, and one member
+46 appointed by the governor shall be appointed for
+47 two years. Thereafter, the members shall be
+48 appointed to serve four-year terms and shall
+49 serve until a successor is appointed. A vacancy
+50 in the office of a member shall be filled by
+51 appointment for the remainder of the unexpired
+52 term.
+53 3. The co-chairs are responsible for
+54 establishing and enforcing attendance and voting
+
+SB 585 26
+55 rules, bylaws, and the frequency, location, and
+56 time of meetings, and distributing meeting
+57 notices, except that the commission's first
+58 meeting shall occur by February 28, 2013, and
+59 the commission shall meet at least twice each
+60 calendar year.
+61 4. The duties of the commission shall
+62 include:
+63 (1) Monitoring and assisting the
+64 implementation of sections 217.703, 217.718, and
+65 subsection 4 of section 559.036, and evaluating
+66 recidivism reductions, cost savings, and other
+67 effects resulting from the implementation;
+68 (2) Determining ways to reinvest any cost
+69 savings to pay for the continued implementation
+70 of the sections listed in subdivision (1) of
+71 this subsection and other evidence-based
+72 practices for reducing recidivism; and
+73 (3) Examining the issue of restitution for
+74 crime victims, including the amount ordered and
+75 collected annually, methods and costs of
+76 collection, and restitution's order of priority
+77 in official procedures and documents.
+78 5. The department, board, and office of
+79 state courts administrator shall collect and
+80 report any data requested by the commission in a
+81 timely fashion.
+82 6. The commission shall issue a report to
+83 the speaker of the house of representatives,
+84 senate president pro tempore, chief justice of
+85 the Missouri supreme court, and governor on
+86 December 31, 2013, and annually thereafter,
+87 detailing the effects of the sections listed in
+88 subdivision (1) of subsection 4 and providing
+89 the data and analysis demonstrating those
+90 effects. The report may also recommend ways to
+91 reinvest any cost savings into evidence-based
+92 practices to reduce recidivism and possible
+93 changes to sentencing and corrections policies
+94 and statutes.
+95 7. The department of corrections shall
+96 provide administrative support to the commission
+97 to carry out the duties of this section.
+
+SB 585 27
+98 8. No member shall receive any
+99 compensation for the performance of official
+100 duties, but the members who are not otherwise
+101 reimbursed by their agency shall be reimbursed
+102 for travel and other expenses actually and
+103 necessarily incurred in the performance of their
+104 duties.
+105 9. The provisions of this section shall
+106 automatically expire on August 28, 2018.]
+1 [217.555. 1. There is hereby created and
+2 established an "Advisory Board of Vocational
+3 Enterprises Program" consisting of the director
+4 of the division of offender rehabilitative
+5 services or his designee, who shall serve as
+6 chairman, the vocational enterprises
+7 administrator and three members representing
+8 organized labor and three members representing
+9 manufacturing interests, one member who is
+10 qualified by education and experience in
+11 criminology, and one member who is qualified by
+12 education and experience in vocational
+13 rehabilitation. The public board members shall
+14 be appointed by the department director for a
+15 term of four years, with appointments to this
+16 board made so that two members' terms expire
+17 each year. The commissioner of administration
+18 or his designee, and the governor or his
+19 designee, shall serve as ex officio members of
+20 the board.
+21 2. The board shall meet at least quarterly
+22 at the call of the chairman.
+23 3. The board shall provide the director
+24 advice and counsel on proper planning and
+25 programs for the vocational enterprises program
+26 within the department and shall make
+27 recommendations concerning the services to be
+28 provided and the articles manufactured,
+29 including style, design, and quality, as well as
+30 for economy and efficiency in their
+31 manufacture. New industries and agribusiness
+32 operations may be established or terminated at
+33 the discretion of the director.
+
+SB 585 28
+34 4. The members of the board, other than
+35 the chairman, and ex officio members, shall
+36 receive compensation at the rate of one hundred
+37 dollars plus all actual and necessary expenses
+38 for each day they are engaged in the discharge
+39 of their official duties.]
+1 [226.805. 1. There is hereby created the
+2 "Interagency Committee on Special
+3 Transportation" within the Missouri department
+4 of transportation. The members of the committee
+5 shall be: the director of the Missouri
+6 department of transportation, or his or her
+7 designee; the deputy commissioner of the
+8 department of elementary and secondary
+9 education, responsible for special
+10 transportation, or his or her designee; the
+11 director of the division of senior and
+12 disability services of the department of health
+13 and senior services, or the director's designee;
+14 the director of the family support division of
+15 the department of social services, or the
+16 director's designee; the director of the
+17 division of developmental disabilities and the
+18 director of the division of administrative
+19 services of the department of mental health, or
+20 the directors' designees; the executive director
+21 of the governor's council on disability; and
+22 other state agency representatives as the
+23 governor deems appropriate for temporary or
+24 permanent membership by executive order.
+25 2. The interagency committee on special
+26 transportation shall:
+27 (1) Jointly designate substate special
+28 transportation planning and service areas within
+29 the state;
+30 (2) Jointly designate a special
+31 transportation planning council for each special
+32 transportation planning and service area. The
+33 special transportation planning council shall be
+34 composed of the area agency on aging, the
+35 regional center for developmental disabilities,
+36 the regional planning commission and other local
+37 organizations responsible for funding and
+
+SB 585 29
+38 organizing special transportation designated by
+39 the interagency committee. The special
+40 transportation planning councils will oversee
+41 and approve the preparation of special
+42 transportation plans. Staff support for the
+43 special transportation planning councils will be
+44 provided by the regional planning commissions
+45 serving the area with funds provided by the
+46 department of transportation for this purpose;
+47 (3) Jointly establish a uniform planning
+48 format and content;
+49 (4) Individually and jointly establish
+50 uniform budgeting and reporting standards for
+51 all transportation funds administered by the
+52 member agencies. These standards shall be
+53 adopted into the administrative rules of each
+54 member agency;
+55 (5) Individually establish annual
+56 allocations of funds to support special
+57 transportation services in each of the
+58 designated planning and service areas;
+59 (6) Individually and jointly adopt a five-
+60 year planning budget for the capital and
+61 operating needs of special transportation in
+62 Missouri;
+63 (7) Individually develop administrative
+64 and adopt rules for the substate division of
+65 special transportation funds;
+66 (8) Jointly review and accept annual
+67 capital and operating plans for the designated
+68 special transportation planning and service
+69 areas;
+70 (9) Individually submit proposed
+71 expenditures to the interagency committee for
+72 review as to conformity with the areas special
+73 transportation plans. All expenditures are to
+74 be made in accordance with the plans or by
+75 special action of the interagency committee.
+76 3. The assistant for transportation of the
+77 Missouri department of transportation shall
+78 serve as chairman of the committee.
+79 4. Staff for the committee shall be
+80 provided by the Missouri department of
+81 transportation.
+
+SB 585 30
+82 5. The committee shall meet on such a
+83 schedule and carry out its duties in such a way
+84 as to discharge its responsibilities over
+85 special transportation expenditures made for the
+86 state fiscal year beginning July 1, 1989, and
+87 all subsequent years.]
+1 [261.450. 1. There is hereby established
+2 the "Missouri Food Security Task Force".
+3 2. The task force shall be comprised of
+4 the following members:
+5 (1) Two members of the house of
+6 representatives, with one member to be appointed
+7 by the speaker of the house of representatives
+8 and one member to be appointed by the minority
+9 floor leader of the house of representatives;
+10 (2) Two members of the senate, with one
+11 member to be appointed by the president pro
+12 tempore of the senate and one member to be
+13 appointed by the minority floor leader of the
+14 senate;
+15 (3) The director of the department of
+16 agriculture, or the director's designee;
+17 (4) The director of the department of
+18 economic development, or the director's designee;
+19 (5) The director of the department of
+20 health and senior services, or the director's
+21 designee;
+22 (6) The director of the department of
+23 social services, or the director's designee;
+24 (7) One registered dietician, appointed by
+25 the Missouri Academy of Nutrition and Dietetics;
+26 (8) The commissioner of the department of
+27 elementary and secondary education, or the
+28 commissioner's designee;
+29 (9) Two representatives from institutions
+30 of higher education located in Missouri, with
+31 knowledge or experience with hunger on college
+32 campuses, with one representative from a four-
+33 year college or university and one
+34 representative from a two-year college;
+35 (10) One member representing a statewide
+36 association providing direct services to low-
+37 income Missourians experiencing food insecurity;
+
+SB 585 31
+38 (11) Two members representing advocacy
+39 organizations focused on addressing child hunger
+40 and family food insecurity;
+41 (12) One member representing food banks
+42 located in Missouri;
+43 (13) One member representing a business
+44 specializing in retail or direct food sales;
+45 (14) Two members representing a community
+46 development financial institution, one with
+47 experience in food retail financing and one with
+48 experience in consumers experiencing food
+49 insecurity;
+50 (15) Two members representing local food
+51 producers, with one representing an urban area
+52 and one representing a rural area;
+53 (16) Two members representing statewide
+54 farmer-led or farmer-based organizations;
+55 (17) One member representing a faith-based
+56 organization offering food security services; and
+57 (18) One member representing a nonprofit
+58 organization working in food systems to address
+59 food insecurity concerns.
+60 3. Members of the task force, other than
+61 the legislative members and directors of state
+62 agencies, shall be appointed by the director of
+63 the department of agriculture.
+64 4. The director of the department of
+65 agriculture shall ensure that the membership of
+66 the task force reflects the diversity of the
+67 state, with members on the task force
+68 representing urban and rural areas and various
+69 geographic regions of the state.
+70 5. The department of agriculture shall
+71 provide technical and administrative support as
+72 required by the task force to fulfill its duties.
+73 6. State departments shall provide
+74 relevant data as requested by the task force to
+75 fulfill its duties.
+76 7. Members of the task force shall serve
+77 without compensation but shall receive
+78 reimbursement for actual and necessary expenses
+79 incurred in attending meetings of the task force
+80 or any subcommittee thereof.
+
+SB 585 32
+81 8. The task force shall hold its first
+82 meeting within two months after August 28, 2021,
+83 and organize by selecting a chair and a vice
+84 chair.
+85 9. The mission of the task force shall be
+86 to:
+87 (1) Determine the ability of individuals
+88 located in urban and rural areas throughout the
+89 state to access healthy food and identify
+90 populations and areas in which access to food is
+91 limited or uncertain;
+92 (2) Identify ways in which the state could
+93 connect resources and individuals in an effort
+94 to ensure food security for all Missourians;
+95 (3) Evaluate the impact of tax increment
+96 financing projects and restrictive deed
+97 covenants imposed by grocery retailers on
+98 creating food deserts or prolonging existing
+99 food deserts;
+100 (4) Evaluate the potential impacts of
+101 online food retail on food insecurity throughout
+102 the state; and
+103 (5) Evaluate potential strategies to
+104 improve collaborations and efficiencies in
+105 federal and state nutrition safety net
+106 programming.
+107 10. The task force shall report a summary
+108 of its findings and recommendations to the
+109 governor's office and the general assembly by
+110 August twenty-eighth of each year.
+111 11. The task force shall be dissolved on
+112 December 31, 2023, unless extended until
+113 December 31, 2025, as determined necessary by
+114 the department of agriculture.]
+1 [273.352. 1. There is hereby established
+2 an advisory committee to assist the director in
+3 establishing rules under sections 273.350 and
+4 273.352 and to provide ongoing review of the
+5 administration of sections 273.325 to 273.357.
+6 The members of the advisory committee shall
+7 receive no compensation or reimbursement for
+8 their expenses incurred in the performance of
+9 their duties. The advisory committee shall
+
+SB 585 33
+10 consist of thirteen persons appointed by the
+11 director as follows:
+12 (1) One person who operates or supervises
+13 an animal shelter;
+14 (2) One person who operates or is employed
+15 by a pound or dog pound;
+16 (3) One person who operates a commercial
+17 kennel or a boarding kennel;
+18 (4) One person who operates a pet shop and
+19 who sells both dogs and cats;
+20 (5) One dealer;
+21 (6) One person who operates or is employed
+22 by an animal humane society or other humane
+23 organization;
+24 (7) One veterinarian licensed pursuant to
+25 chapter 340;
+26 (8) One person who is a commercial animal
+27 breeder, who breeds both dogs and cats;
+28 (9) One person representing the Missouri
+29 Animal Control Association;
+30 (10) One person representing professional
+31 cat breeders;
+32 (11) The state veterinarian of the
+33 department of agriculture;
+34 (12) The state public health veterinarian
+35 of the department of health and senior services;
+36 (13) One hobby or show breeder.
+37 2. No rule or portion of a rule
+38 promulgated under the authority of this chapter
+39 shall become effective unless it has been
+40 promulgated pursuant to the provisions of
+41 section 536.024.]
+1 [287.223. 1. There is hereby created the
+2 "Missouri Mesothelioma Risk Management Fund",
+3 which shall be a body corporate and politic.
+4 The board of trustees of this fund shall have
+5 the powers and duties specified in this section
+6 and such other powers as may be necessary or
+7 proper to enable it, its officers, employees and
+8 agents to carry out fully and effectively all
+9 the purposes of this section.
+
+SB 585 34
+10 2. Unless otherwise clearly indicated by
+11 the context, the following words and terms as
+12 used in this section mean:
+13 (1) "Board", the board of trustees of the
+14 Missouri mesothelioma risk management fund;
+15 (2) "Fund", the Missouri mesothelioma risk
+16 management fund established by subsection 1 of
+17 this section.
+18 3. Any employer may participate in the
+19 Missouri mesothelioma risk management fund and
+20 use funds collected under this section to pay
+21 mesothelioma awards made against an employer
+22 member of the fund.
+23 4. Employers who participate in the fund
+24 shall make annual contributions to the fund in
+25 the amount determined by the board in accordance
+26 with this section relating to rates established
+27 by insurers. Participation in the fund has the
+28 same effect as purchase of insurance by such
+29 employer, as otherwise provided by law, and
+30 shall have the same effect as a self-insurance
+31 plan. Moneys in the fund shall be available for:
+32 (1) The payment and settlement of all
+33 claims for which coverage has been obtained by
+34 any employer participating in the fund in
+35 accordance with coverages offered by the board
+36 relating to mesothelioma awards pursuant to
+37 paragraph (a) of subdivision (3) of subsection 4
+38 of section 287.200;
+39 (2) Attorney's fees and expenses incurred
+40 in the administration and representation of the
+41 fund.
+42 5. No amount in excess of the amount
+43 specified by paragraph (a) of subdivision (3) of
+44 subsection 4 of section 287.200 shall be paid
+45 from the fund for the payment of claims arising
+46 out of any award.
+47 6. The board of trustees of the fund shall
+48 issue payment of benefits in accordance with
+49 coverages offered by the board. For any year in
+50 which any employer does not make a yearly
+51 contribution to the fund, the board of trustees
+52 of the fund shall not be responsible, in any
+53 way, for payment of any claim arising from an
+
+SB 585 35
+54 occurrence in that year. Any employer which
+55 discontinues its participation in the fund may
+56 not resume participation in the fund for five
+57 calendar years after discontinuing
+58 participation. Should an employer fail to make
+59 a yearly contribution, such employer shall be
+60 liable pursuant to paragraph (b) of subdivision
+61 (3) of subsection 4 of section 287.200 if a
+62 claim is made in such year. If ongoing benefits
+63 are due by the fund for an employer who fails to
+64 make a yearly contribution, such employer shall
+65 be liable to the fund for the ongoing benefits.
+66 7. All staff for the fund shall be
+67 provided by the department of labor except as
+68 otherwise specifically determined by the board.
+69 The fund shall reimburse the department of labor
+70 for all costs of providing staff required by
+71 this subsection. Such reimbursement shall be
+72 made on an annual basis, pursuant to contract
+73 negotiated between the fund and the department
+74 of labor. The fund is a body corporate and
+75 politic, and the state of Missouri shall not be
+76 liable in any way with respect to claims made
+77 against the fund or against member employers
+78 covered by the fund, nor with respect to any
+79 expense of operation of the fund. Money in the
+80 fund is not state money nor is it money
+81 collected or received by the state.
+82 8. Each participating employer shall
+83 notify the board of trustees of the fund within
+84 seven working days of the time notice is
+85 received that a claim for benefits has been made
+86 against the employer. The employer shall supply
+87 information to the board of trustees of the fund
+88 concerning any claim upon request. It shall
+89 also notify the board of trustees of the fund
+90 upon the closing of any claim.
+91 9. The board may contract with independent
+92 insurance agents, authorizing such agents to
+93 accept contributions to the fund from employers
+94 on behalf of the board upon such terms and
+95 conditions as the board deems necessary, and may
+96 provide a reasonable method of compensating such
+
+SB 585 36
+97 agents. Such compensation shall not be
+98 additional to the contribution to the fund.
+99 10. There is hereby established a "Board
+100 of Trustees of the Missouri Mesothelioma Risk
+101 Management Fund", which shall consist of the
+102 director of the department of labor, and four
+103 members, appointed by the governor with the
+104 advice and consent of the senate, who are
+105 officers or employees of those employers
+106 participating in the fund. No more than two
+107 members appointed by the governor shall be of
+108 the same political party. The members appointed
+109 by the governor shall serve four-year terms,
+110 except that the original appointees shall be
+111 appointed for the following terms: one for one
+112 year, one for two years, one for three years,
+113 and one for four years. Any vacancies occurring
+114 on the board shall be filled in the same
+115 manner. In appointing the initial board of
+116 trustees the governor may anticipate which
+117 public entities will participate in the fund,
+118 and the appointees may serve the terms
+119 designated herein, unless they sooner resign or
+120 are removed in accordance with law.
+121 11. No trustee shall be liable personally
+122 in any way with respect to claims made against
+123 the fund or against member employers covered by
+124 the fund.
+125 12. The board shall elect one of their
+126 members as chairman. He or she shall preside
+127 over meetings of the board and perform such
+128 other duties as shall be required by action of
+129 the board.
+130 13. The chairman shall appoint another
+131 board member as vice chairman, and the vice
+132 chairman shall perform the duties of the
+133 chairman in the absence of the latter or upon
+134 his inability or refusal to act.
+135 14. The board shall appoint a secretary
+136 who shall have charge of the offices and records
+137 of the fund, subject to the direction of the
+138 board.
+139 15. The board shall meet in Jefferson
+140 City, Missouri, upon the written call of the
+
+SB 585 37
+141 chairman or by the agreement of any three
+142 members of the board. Notice of the meeting
+143 shall be delivered to all other trustees in
+144 person or by depositing notice in a United
+145 States post office in a properly stamped and
+146 addressed envelope not less than six days prior
+147 to the date fixed for the meeting. The board
+148 may meet at any time by unanimous mutual consent.
+149 16. Three trustees shall constitute a
+150 quorum for the transaction of business, and any
+151 official action of the board shall be based on a
+152 majority vote of the trustees present.
+153 17. The trustees shall serve without
+154 compensation but shall receive from the fund
+155 their actual and necessary expenses incurred in
+156 the performance of their duties for the board.
+157 18. Duties performed for the fund by any
+158 member of the board who is an employee of a
+159 member employer shall be considered duties in
+160 connection with the regular employment of such
+161 employer, and such person shall suffer no loss
+162 in regular compensation by reason of the
+163 performance of such duties.
+164 19. The board shall keep a complete record
+165 of all its proceedings.
+166 20. A statement covering the operations of
+167 the fund for the year, including income and
+168 disbursements, and of the financial condition of
+169 the fund at the end of the year, showing the
+170 valuation and appraisal of its assets and
+171 liabilities, as of July first, shall each year
+172 be delivered to the governor and be made readily
+173 available to public entities.
+174 21. The general administration of, and
+175 responsibility for, the proper operation of the
+176 fund, including all decisions relating to
+177 payments from the fund, are hereby vested in the
+178 board of trustees.
+179 22. The board shall determine and
+180 prescribe all rules, regulations, coverages to
+181 be offered, forms and rates to carry out the
+182 purposes of this section.
+
+SB 585 38
+183 23. The board shall have exclusive
+184 jurisdiction and control over the funds and
+185 property of the fund.
+186 24. No trustee or staff member of the fund
+187 shall receive any gain or profit from any moneys
+188 or transactions of the fund.
+189 25. Any trustee or staff member accepting
+190 any gratuity or compensation for the purpose of
+191 influencing his or her action with respect to
+192 the investment of the funds of the system or in
+193 the operations of the fund shall forfeit his or
+194 her office.
+195 26. The board shall have the authority to
+196 use moneys from the fund to purchase one or more
+197 policies of insurance or reinsurance to cover
+198 the liabilities of participating employers
+199 members which are covered by the fund. If such
+200 insurance can be procured, the board shall have
+201 the authority to procure insurance covering
+202 participating member employers per occurrence
+203 for liabilities covered by the fund. The costs
+204 of such insurance shall be considered in
+205 determining the contribution of each employer
+206 member.
+207 27. The board shall have the authority to
+208 use moneys from the fund to assist participating
+209 members in assessing and reducing the risk of
+210 liabilities which may be covered by the fund.
+211 28. The board shall set up and maintain a
+212 Missouri mesothelioma risk management fund
+213 account in which shall be placed all
+214 contributions, premiums, and income from all
+215 sources. All property, money, funds,
+216 investments, and rights which shall belong to,
+217 or be available for expenditure or use by, the
+218 fund shall be dedicated to and held in trust for
+219 the purposes set out in this section and no
+220 other. The board shall have power, in the name
+221 of and on behalf of the fund, to purchase,
+222 acquire, hold, invest, lend, lease, sell,
+223 assign, transfer, and dispose of all property,
+224 rights, and securities, and enter into written
+225 contracts, all as may be necessary or proper to
+226 carry out the purposes of this section.
+
+SB 585 39
+227 29. All moneys received by or belonging to
+228 the fund shall be paid to the secretary and
+229 deposited by him or her to the credit of the
+230 fund in one or more banks or trust companies.
+231 No such money shall be deposited in or be
+232 retained by any bank and trust company which
+233 does not have on deposit with the board at the
+234 time the kind and value of collateral required
+235 by section 30.270 for depositories of the state
+236 treasurer. The secretary shall be responsible
+237 for all funds, securities, and property
+238 belonging to the fund, and shall give such
+239 corporate surety bond for the faithful handling
+240 of the same as the board shall require.
+241 30. So far as practicable, the funds and
+242 property of the fund shall be kept safely
+243 invested so as to earn a reasonable return. The
+244 board may invest the funds of the fund as
+245 permitted by the laws of Missouri relating to
+246 the investment of the capital, reserve, and
+247 surplus funds of casualty insurance companies
+248 organized under the laws of Missouri.
+249 31. If contributions to the fund do not
+250 produce sufficient funds to pay any claims which
+251 may be due, the board shall assess and each
+252 member, including any member who has withdrawn
+253 but was a member in the year in which the
+254 assessment is required, shall pay such
+255 additional amounts which are each member's
+256 proportionate share of total claims allowed and
+257 due. The provisions of this subsection shall
+258 apply retroactively to the creation of the
+259 Missouri mesothelioma risk management fund.
+260 32. The board, in order to carry out the
+261 purposes for which the fund is established, may
+262 select and employ, or contract with, persons
+263 experienced in insurance underwriting,
+264 accounting, the servicing of claims, and
+265 ratemaking, who shall serve at the board's
+266 pleasure, as technical advisors in establishing
+267 the annual contribution, or may call upon the
+268 director of the department of commerce and
+269 insurance for such services.
+
+SB 585 40
+270 33. Nothing in this section shall be
+271 construed to broaden or restrict the liability
+272 of the member employers participating in the
+273 fund beyond the provisions of this section, nor
+274 to abolish or waive any defense at law which
+275 might otherwise be available to any employer
+276 member.
+277 34. If, at the end of any fiscal year, the
+278 fund has a balance exceeding projected needs,
+279 and adequate reserves, the board may in its
+280 discretion refund on a pro rata basis to all
+281 participating employer members an amount based
+282 on the contributions of the public entity for
+283 the immediately preceding year.]
+1 [287.335. 1. There is hereby established
+2 the "Workers' Compensation Determinations Review
+3 Board" within the department of commerce and
+4 insurance which shall exist to review
+5 determinations by an insurer or advisory
+6 organization regarding uniform code
+7 classifications, basic manual rule
+8 interpretations, uniform experience rating plan
+9 rule interpretations, calculations of an
+10 individual employer's modification factor,
+11 Missouri assigned risk plan underwriting rule
+12 interpretations, and any other related uniform
+13 rule interpretations not addressed by department
+14 rule or regulation. The board shall consist of
+15 five persons who shall be voting members
+16 appointed by the governor, with the advice and
+17 consent of the senate, who shall serve at the
+18 pleasure of the governor. Three members shall
+19 be representative of the interests of employers
+20 with at least one being representative of
+21 employers whose employees are represented by a
+22 labor union and at least one being
+23 representative of employers whose employees are
+24 not represented by a labor union. One member
+25 shall be a representative of the interests of
+26 insurers, and one member shall be a
+27 representative of the interests of independent
+28 insurance agents. One member representing
+29 employers shall act as chairman of the board
+
+SB 585 41
+30 elected by the board. Not more than three
+31 members of the board shall belong to the same
+32 political party. Each member shall serve for a
+33 term of three years, except that of the members
+34 first appointed, two shall be appointed for a
+35 term of one year, two for a term of two years,
+36 and one for a term of three years. Vacancies on
+37 the board shall be filled for the unexpired term
+38 in the same manner as original appointments are
+39 made. The state actuary and a representative of
+40 a rating organization licensed by the state
+41 shall be nonvoting members of the board, and
+42 their duties shall include advising the board on
+43 matters relating to code classifications,
+44 including the creation of new code
+45 classifications. The board members shall not
+46 receive any compensation, except that such
+47 members shall be reimbursed for actual and
+48 necessary expenses incurred in the performance
+49 of their duties. In addition, the board may
+50 employ staff to perform the administrative
+51 duties of the board. The department of commerce
+52 and insurance may charge a fee against the
+53 classification agent as the director deems
+54 appropriate.
+55 2. Upon application of any employer, the
+56 board shall review the code classification made
+57 on that employer. If the board determines that
+58 the classification was erroneous, it may change
+59 the classification by placing the employer under
+60 a different code classification already
+61 established or by creating a new classification
+62 code, if the board determines that there is
+63 sufficient experience to merit a new
+64 classification code. The establishment of the
+65 rate for a new classification code shall be
+66 filed with the director of the department of
+67 commerce and insurance by either the affected
+68 employer or employers or by any recognized
+69 rating organization within ninety days of the
+70 establishment of the new classification code by
+71 the board. The director of the department of
+72 commerce and insurance shall review the filed
+73 rate according to section 287.955. Upon
+
+SB 585 42
+74 application of any employer, the board shall
+75 review the calculation of an employer's
+76 experience modification factor and may order a
+77 recalculation in the experience modification
+78 factor if calculated erroneously under the
+79 formula as approved by the director of the
+80 department of commerce and insurance, including
+81 an adjustment for any recovery from a third
+82 party pursuant to the employer's right of
+83 subrogation. An appeal from the determination
+84 of an appropriate classification by the board
+85 may be made to the director of the department of
+86 commerce and insurance. The board may review
+87 code classifications of individual self-insured
+88 employers and self-insured employers in a group
+89 insurance arrangement.
+90 3. The board may also recommend changes to
+91 the uniform classification system.
+92 4. The advisory organization that makes a
+93 uniform classification system for use in setting
+94 rates in this state shall provide to the
+95 affected party or his designated agent, at a
+96 reasonable charge, information used or
+97 considered in determining the development
+98 purpose, scope and intended application of any
+99 classification comprising such uniform
+100 classification system.]
+1 [313.510. There is hereby created the
+2 "Missouri Horse Racing Commission", which shall
+3 consist of five members appointed by the
+4 governor with the advice and consent of the
+5 senate. The commission shall oversee the
+6 development and administration of the pari-
+7 mutuel horse racing industry in Missouri. The
+8 commission shall be assigned to the Missouri
+9 gaming commission.]
+1 [414.420. 1. As used in this section, the
+2 term "alternative fuel" shall have the same
+3 meaning as in section 414.400.
+4 2. There is hereby created the "Missouri
+5 Alternative Fuels Commission" composed of nine
+6 members, including two members of the senate of
+7 different political parties appointed by the
+
+SB 585 43
+8 president pro tem of the senate, two members of
+9 the house of representatives of different
+10 political parties appointed by the speaker of
+11 the house, and five other persons appointed by
+12 the governor, with the advice and consent of the
+13 senate. The members appointed by the governor
+14 shall be persons engaged in industries that
+15 produce alternative fuels, wholesale alternative
+16 fuels, or retail alternative fuels, and no more
+17 than two of such members shall represent an
+18 alternative fuel producer, retailer, or
+19 wholesaler and no more than three of such
+20 members shall be of the same political party.
+21 The members appointed by the governor shall be
+22 appointed for a term of four years. Vacancies
+23 in the membership of the commission shall be
+24 filled in the same manner as the original
+25 appointments. The commission shall elect a
+26 member of its own group as chairman at the first
+27 meeting, which shall be called by the governor.
+28 The commission shall meet at least four times in
+29 a calendar year at the call of the chairman.
+30 Members of the commission shall serve without
+31 compensation but shall be reimbursed for actual
+32 and necessary expenses incurred in the
+33 performance of their duties.
+34 3. The commission shall:
+35 (1) Make recommendations to the governor
+36 and general assembly on changes to state law to
+37 facilitate the sale and distribution of
+38 alternative fuels and alternative fuel vehicles;
+39 (2) Promote the development, sale,
+40 distribution, and consumption of alternative
+41 fuels;
+42 (3) Promote the development and use of
+43 alternative fuel vehicles and technology that
+44 will enhance the use of alternative and
+45 renewable transportation fuels;
+46 (4) Educate consumers about alternative
+47 fuels, including but not limited to ethanol and
+48 biodiesel;
+49 (5) Develop a long-range plan for the
+50 state to reduce consumption of petroleum fuels;
+51 and
+
+SB 585 44
+52 (6) Submit an annual report to the
+53 governor and the general assembly.]
+1 [620.850. 1. This section shall be known
+2 and may be cited as the "Citizen's Land
+3 Development Cooperative Act".
+4 2. As used in this section, the following
+5 terms shall mean:
+6 (1) "Commission", the citizen's land
+7 development cooperative commission established
+8 in subsection 3 of this section;
+9 (2) "Citizen's land development
+10 cooperative", a for-profit, citizen-owned,
+11 professionally managed real estate planning and
+12 development corporation or land cooperative that
+13 may:
+14 (a) Receive title to land, natural
+15 resources, physical infrastructure, or
+16 facilities donated by a not-for-profit
+17 organization or government entity;
+18 (b) Borrow money on behalf of its
+19 shareholders to purchase land, plan its use, and
+20 develop the land and natural resources for
+21 productive and ecologically suitable purposes;
+22 and
+23 (c) Enable each citizen whose principal
+24 residence is situated in a local or regional
+25 area for which future development will be
+26 controlled by a citizen's land development
+27 cooperative to acquire, free as a right of
+28 citizenship, an equal, lifetime,
+29 nontransferable, private property ownership
+30 stake in local land use and infrastructure
+31 development, share profits from land rentals,
+32 natural resource use or extraction revenues, and
+33 infrastructure user fees, and have a voice as an
+34 owner in the governance of future land
+35 development in the community;
+36 (3) "Department", the Missouri department
+37 of economic development.
+38 3. (1) There is hereby established within
+39 the department the "Citizen's Land Development
+40 Cooperative Commission".
+
+SB 585 45
+41 (2) The commission shall consist of eleven
+42 members to be appointed by the governor, with
+43 the advice and consent of the senate, one of
+44 whom shall be designated as chair of the
+45 commission at the time of appointment.
+46 (3) Of the members initially appointed,
+47 three members shall serve a term of one year,
+48 three members shall serve a term of two years,
+49 three members shall serve a term of three years,
+50 and two members, one of whom shall be the chair,
+51 shall serve a term of four years. Thereafter,
+52 all terms shall be for four years.
+53 4. (1) The commission may begin to
+54 conduct business upon the appointment of a
+55 majority of the voting members, including the
+56 chair. The commission may adopt bylaws, and may
+57 establish committees and officers as it deems
+58 necessary.
+59 (2) A majority of members of the
+60 commission shall constitute a quorum, and
+61 meetings of the commission shall be subject to
+62 the provisions of chapter 610. The commission
+63 shall afford an opportunity for public comment
+64 at each public meeting.
+65 (3) All members of the commission shall
+66 serve without compensation for such service, but
+67 shall be reimbursed for all necessary and actual
+68 expenses incurred by them in the performance of
+69 their official duties.
+70 (4) Subject to appropriation, the
+71 department shall provide staff and
+72 administrative support services to the
+73 commission.
+74 5. The commission shall gather information
+75 and make annual reports of recommendations to
+76 the governor and to the general assembly
+77 regarding the establishment and operation of
+78 citizen's land development cooperatives. The
+79 reports shall include recommendations
+80 concerning, without limitation:
+81 (1) The establishment of policies
+82 regarding citizen's land development
+83 cooperatives;
+
+SB 585 46
+84 (2) The approval of citizen's land
+85 development cooperatives throughout the state;
+86 (3) The establishment of guidelines for
+87 citizens of localities to petition for local
+88 referenda to create citizen's land development
+89 cooperatives and to determine the participation
+90 plan for allocation, shareholder governance, and
+91 ownership rights, the issuance and cancellation
+92 of shares of citizen's land development
+93 cooperatives, and the disposition of assets in
+94 the event of the dissolution of a citizen's land
+95 development cooperative;
+96 (4) The establishment of tax reforms that
+97 encourage the use and effectiveness of citizen's
+98 land development cooperatives through the
+99 exemption from all state and local taxes on the
+100 holdings of land, natural resources,
+101 improvements, other tangible and intangible
+102 assets, undistributed capital gains, and
+103 undistributed profits, provided that at least
+104 ninety percent of the annual profits are
+105 distributed as taxable dividends, other forms of
+106 taxable distributions to its shareholders and
+107 workers, and debt service payments on its loans;
+108 (5) The rendering of assistance to
+109 localities on problems, concerns, and issues
+110 related to the development of citizen's land
+111 development cooperatives;
+112 (6) The undertaking of studies and
+113 gathering information and data to accomplish the
+114 purposes as set forth in this section and to
+115 formulate and present recommendations to the
+116 governor and the general assembly;
+117 (7) Applying for, accepting, and expending
+118 gifts, grants, loans, or donations from public,
+119 quasi-public, or private sources, including any
+120 matching funds as may be designated in an
+121 appropriation to the department, to enable the
+122 commission to carry out its purpose; and
+123 (8) Accounting annually on its fiscal
+124 activities, including any matching funds
+125 received or expended by the commission.
+126 6. (1) Subject to appropriation, the
+127 department shall develop and maintain a program
+
+SB 585 47
+128 to make grants to communities seeking to
+129 establish citizen's land development
+130 cooperatives and encourage them to become self-
+131 sustaining from land rentals and other fees
+132 within the first five years of their formation.
+133 The procedures for grant application shall be
+134 established by the department by rule.
+135 (2) The commission shall seek funding from
+136 local, state, federal, and private sources to
+137 make grants and loans and otherwise enhance the
+138 development of citizen's land development
+139 cooperatives. The department shall advise the
+140 commission of all available sources of funding
+141 for economic development that it is aware of and
+142 shall assist the commission and citizen's land
+143 development cooperatives in securing such
+144 funding.
+145 (3) Funds received pursuant to this
+146 section shall be deposited into the "Citizen's
+147 Land Development Cooperative Fund", which is
+148 hereby created in the state treasury. The state
+149 treasurer shall be custodian of the fund. In
+150 accordance with sections 30.170 and 30.180, the
+151 state treasurer may approve disbursements.
+152 Notwithstanding the provisions of section 33.080
+153 to the contrary, any moneys remaining in the
+154 fund at the end of the biennium shall not revert
+155 to the credit of the general revenue fund. The
+156 state treasurer shall invest moneys in the fund
+157 in the same manner as other funds are invested.
+158 Any interest and moneys earned on such
+159 investments shall be credited to the fund.
+160 Moneys in the fund shall be expended solely for
+161 the purposes of this section.
+162 7. The department shall establish rules to
+163 implement the provisions of this section. Any
+164 rule or portion of a rule, as that term is
+165 defined in section 536.010, that is created
+166 under the authority delegated in this section
+167 shall become effective only if it complies with
+168 and is subject to all of the provisions of
+169 chapter 536 and, if applicable, section
+170 536.028. This section and chapter 536 are
+171 nonseverable and if any of the powers vested
+
+SB 585 48
+172 with the general assembly pursuant to chapter
+173 536 to review, to delay the effective date, or
+174 to disapprove and annul a rule are subsequently
+175 held unconstitutional, then the grant of
+176 rulemaking authority and any rule proposed or
+177 adopted after August 28, 2022, shall be invalid
+178 and void.]
+✓

@@ -1,0 +1,263 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 334
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HRUZA.
+1054H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 197, RSMo, by adding thereto seven new sections relating to licensure of
+medical spas, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 197, RSMo, is amended by adding thereto seven new sections, to
+2 be known as sections 197.1100, 197.1103, 197.1106, 197.1109, 197.1112, 197.1115, and
+3 197.1118, to read as follows:
+197.1100. As used in sections 197.1100 to 197.1118, the following terms mean:
+2 (1) "Delegate", a nonphysician professional tasked with performing procedures
+3 at a medical spa under the supervision of a medical director;
+4 (2) "Department", the department of health and senior services;
+5 (3) "Health care service", the same meaning given to the term in section
+6 376.1350;
+7 (4) "Medical director", a physician licensed under chapter 334 who assumes the
+8 role of, or holds oneself out as, the medical director of a medical spa and who is:
+9 (a) Trained in the indications for, and performance of, cosmetic procedures,
+10 including all medical devices or instruments that can damage or cause biologic change
+11 to the skin or subcutaneous tissue;
+12 (b) Responsible for implementing policies and procedures to ensure quality
+13 patient care and supervision of cosmetic procedures;
+14 (c) Responsible for all cosmetic procedures performed by physicians or
+15 nonphysician professionals at the medical spa;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 334 2
+16 (d) Responsible for ensuring that all supervising physicians and nonphysician
+17 professionals to whom a cosmetic procedure has been delegated are properly trained in
+18 the safe and effective performance of all cosmetic procedures performed at the medical
+19 spa; and
+20 (e) Present at the medical spa or immediately available for consultation and able
+21 to respond in person as needed;
+22 (5) "Medical spa":
+23 (a) A facility or practice that:
+24 a. Offers or provides health care services;
+25 b. Engages in the preparation, administration, or dispensation of prescription
+26 drugs or otherwise uses prescription drugs for intravenous, intramuscular, or
+27 subcutaneous delivery; and
+28 c. Holds itself out as a facility or practice focused on cosmetic or lifestyle
+29 treatments, including any of the following:
+30 (i) Weight loss;
+31 (ii) Wellness;
+32 (iii) Longevity;
+33 (iv) Cosmetic or aesthetic health services and treatments, including the
+34 preparation, administration, or dispensation of prescription drugs or medical devices
+35 for:
+36 i. Weight loss;
+37 ii. Dermal and subcutaneous fillers;
+38 iii. Hair loss;
+39 iv. Hormone therapies;
+40 v. Parenteral nutrient therapies; or
+41 vi. Neuromodulators; or
+42 (v) The nonsurgical use of a laser, intense pulsed light, or other energy-based
+43 device for cosmetic purposes including, but not limited to, use for rejuvenation, anti-
+44 aging, or hair removal; and
+45 (b) Shall not include:
+46 a. A physician's or dentist's office that does not separately hold itself out to the
+47 public as a medical spa; or
+48 b. A facility or practice that is otherwise licensed by the state;
+49 (6) "Serious adverse event", any negative medical occurrence associated with
+50 the use of a prescription medication or a treatment provided by a medical spa that
+51 jeopardizes an individual's health and that either requires medical or surgical
+52 intervention or results in any of the following:
+
+HB 334 3
+53 (a) Death;
+54 (b) A life-threatening medical occurrence; or
+55 (c) Inpatient hospitalization or prolongation of an existing hospitalization.
+197.1103. 1. Beginning January 1, 2028, a medical spa shall not operate or offer
+2 medical spa services in this state unless the medical spa has received a license under this
+3 section.
+4 2. The department shall establish an initial licensure process and make available
+5 a medical spa license application before October 1, 2027.
+6 3. An application for licensure as a medical spa shall include, at a minimum:
+7 (1) The name of the medical spa, including:
+8 (a) Any assumed name or fictitious name under which the medical spa does or
+9 will do business in this state; and
+10 (b) The legal name of the individual or business entity that owns or operates the
+11 medical spa;
+12 (2) The physical address of each location at which the medical spa provides
+13 services and the mailing address of each location;
+14 (3) The website address, telephone number, and email address for the medical
+15 spa;
+16 (4) The health care services and treatments intended to be provided at the
+17 medical spa;
+18 (5) A statement indicating whether the medical spa compounds, or intends to
+19 compound, any drug at any of its locations; and
+20 (6) The name and license number of the medical director responsible for the
+21 services provided at the medical spa.
+22 4. The department may request other information on the application as it
+23 determines necessary to protect the public health and welfare.
+24 5. A medical spa shall notify the department, in the manner and within the time
+25 prescribed by department rule, of a change in ownership, location, medical director, or
+26 other material information contained in its application.
+27 6. A medical spa shall post its license in a conspicuous place available to the
+28 public.
+29 7. A license issued under this section is specific to the registered owner and
+30 location and shall not be transferred or assigned. A change in ownership or a change of
+31 location requiring a new license shall be handled as prescribed by department rule.
+32 8. The department may assess an administrative penalty not to exceed ten
+33 thousand dollars for operating a medical spa without the license required by this
+34 section. The department may also order the operator of such a medical spa to cease
+
+HB 334 4
+35 providing medical spa services until the operator obtains a license. Any penalty or
+36 order shall be imposed in accordance with the notice and hearing requirements of
+37 chapter 536.
+197.1106. 1. The department shall establish and maintain a publicly accessible
+2 electronic registry of medical spas licensed by the department under sections 197.1100 to
+3 197.1118.
+4 2. The entry in the registry for each medical spa shall include, at a minimum, the
+5 information required by the department in the license application under subsections 3
+6 and 4 of section 197.1103, the current license status and expiration date, the name of the
+7 medical director, and an indication of whether the department has disciplined the
+8 license of the medical spa.
+9 3. The department shall not include personally identifiable patient health
+10 information in the public registry. Information made confidential by state or federal
+11 law shall be redacted or withheld from public disclosure in accordance with such law.
+197.1109. 1. The department shall establish a medical spa licensure and
+2 oversight program for the administration of licenses, compliance monitoring, complaint
+3 intake, investigations, and enforcement of sections 197.1100 to 197.1118.
+4 2. The department may:
+5 (1) Prescribe forms and procedures for initial licensure, renewal, amendment,
+6 and change of ownership or location;
+7 (2) Establish licensure periods and renewal requirements by rule, including
+8 procedures for late renewal, expiration, and reinstatement;
+9 (3) Establish and collect licensure and renewal fees by rule in amounts
+10 reasonably related to the costs of administering sections 197.1100 to 197.1118;
+11 (4) Require a medical spa to maintain and provide current information
+12 concerning its ownership, management, locations, services offered, medical director, and
+13 practitioners providing services at each location;
+14 (5) Establish minimum operational, infection prevention and control, medication
+15 storage and handling, emergency preparedness, patient recordkeeping, and patient
+16 disclosure standards applicable to medical spas, consistent with applicable state and
+17 federal law;
+18 (6) Conduct or cause to be conducted inspections and investigations as necessary
+19 to determine compliance with sections 197.1100 to 197.1118 and rules adopted under
+20 sections 197.1100 to 197.1118. Inspections shall be conducted at reasonable times and in
+21 accordance with applicable law;
+22 (7) Receive and investigate complaints concerning the operation of a medical
+23 spa, including complaints alleging unlicensed practice, provision of services outside a
+
+HB 334 5
+24 practitioner's scope of practice, unsafe conditions, misleading representations, or
+25 violations of sections 197.1100 to 197.1118;
+26 (8) Require a medical spa to submit a plan of correction for a violation or
+27 deficiency and establish a reasonable time for completion of corrective action;
+28 (9) Deny, suspend, revoke, or refuse to renew a license, on grounds established
+29 by sections 197.1100 to 197.1118 or department rule, or impose an administrative
+30 penalty, on grounds established by sections 197.1100 to 197.1118, subject to the notice,
+31 hearing, and review procedures applicable under chapter 536; and
+32 (10) Issue an order requiring a medical spa to cease operations or cease
+33 providing a specified service when authorized by law and when the department
+34 determines that continued operation or provision of the service presents an immediate
+35 and substantial threat to the health or safety of a patient or the public, subject to any
+36 applicable prompt post-order review procedures.
+37 3. The department may establish procedures for inspection reports, notices of
+38 deficiencies, plans of correction, and public reporting of final licensure actions. The
+39 department shall protect patient records and other information made confidential by
+40 state or federal law.
+41 4. The department may refer evidence of professional misconduct to the
+42 licensing board having jurisdiction over any individual practitioner at a medical spa.
+43 5. A license issued to a medical spa under sections 197.1100 to 197.1118 is a
+44 facility or business license only. The license shall not constitute a professional license,
+45 authorize the practice of any profession, expand any scope of practice, or authorize the
+46 performance of a service that is otherwise prohibited by state or federal law.
+47 6. Nothing in this section shall be construed to transfer to the department the
+48 authority to license, regulate, or discipline an individual practitioner under any
+49 applicable professional licensing law.
+197.1112. The medical director of a medical spa shall ensure that each delegate
+2 working at the medical spa:
+3 (1) Holds the license, certificate, or other authorization required by Missouri law
+4 to perform the health care services and treatments assigned to the delegate and
+5 performs only services within the delegate's lawful scope of practice;
+6 (2) Has received appropriate education and training and has demonstrated
+7 competency in the performance of the health care services and treatments provided by
+8 the delegate;
+9 (3) Wears identification that clearly communicates the delegate's health care
+10 professional licensure status and type;
+
+HB 334 6
+11 (4) Reviews and follows written protocols for each procedure performed at the
+12 medical spa;
+13 (5) Reviews any cosmetic medical procedure to be performed at the medical spa
+14 with each patient;
+15 (6) Immediately notifies the medical director of any serious adverse event or
+16 complication; and
+17 (7) Documents all relevant details of a cosmetic medical procedure performed at
+18 the medical spa in the patient's medical record.
+197.1115. 1. A medical spa shall notify the department, in the manner
+2 prescribed by rule, not later than ten days after the occurrence of a serious adverse
+3 event. The notice shall include:
+4 (1) The name of the patient, the prescription medication or treatment involved,
+5 and the date of the serious adverse event; and
+6 (2) The nature and location of the serious adverse event.
+7 2. The department may request patient records only to the extent authorized by
+8 law and shall maintain the confidentiality of records as required by law.
+9 3. The department may investigate a medical spa for an alleged violation of this
+10 section. If an investigation concerns the conduct, competence, or scope of practice of a
+11 responsible practitioner or another individual practitioner, the department may refer
+12 the matter and any lawfully obtained supporting information to the professional
+13 licensing board having jurisdiction over that practitioner.
+14 4. An individual licensed or certified under any applicable professional licensing
+15 statutes who violates a provision of the individual's governing practice statutes or
+16 applicable rules while providing services at a medical spa remains subject to discipline
+17 by the professional licensing board or agency having jurisdiction. Nothing in this
+18 section creates an independent ground for discipline except to the extent a violation is
+19 made a ground for discipline under the applicable professional licensing law.
+20 5. A medical spa shall not provide health care services or cosmetic and lifestyle
+21 treatments to a consumer at a location other than the location on the medical spa's
+22 license unless the service or treatment is provided at another location for educational or
+23 training purposes for individuals who intend to provide those services or treatments or
+24 the department authorizes the activity by rule. This section shall not authorize a
+25 practitioner to provide services at a location or in a manner otherwise prohibited by law.
+26 6. A medical spa shall ensure that any advertising concerning its medical
+27 services and treatments is not false, deceptive, or misleading and complies with
+28 applicable state and federal law. The department shall refer potential violations of
+29 professional advertising requirements to the appropriate professional licensing board.
+
+HB 334 7
+30 7. A medical spa shall not use surgical lasers that ablate, incise, or vaporize
+31 tissue or that generate an open wound and shall not provide services under general
+32 anesthesia or intravenous sedation.
+33 8. The department may deny, suspend, revoke, or refuse to renew a medical spa
+34 license for a material or repeated violation of this section or the rules adopted under this
+35 section, subject to the notice, hearing, and review procedures applicable under chapter
+36 536.
+197.1118. 1. The department shall consult and coordinate with the state board of
+2 registration for the healing arts, the state board of nursing, the board of pharmacy, and
+3 any other professional licensing board or state agency having jurisdiction over a
+4 profession or activity involved in services provided at a medical spa.
+5 2. Nothing in sections 197.1100 to 197.1118 shall preclude a professional licensing
+6 board or agency from taking any action authorized by law against a practitioner for a
+7 violation of the governing practice statutes or applicable rules for the practitioner's
+8 license or certification.
+9 3. Nothing in sections 197.1100 to 197.1118 shall be construed to alter the
+10 authority of the state board of registration for the healing arts under chapter 334, the
+11 state board of nursing under chapter 335, or any other professional licensing board
+12 under its governing law.
+13 4. The department shall promulgate rules necessary to implement sections
+14 197.1100 to 197.1118. Any rule or portion of a rule, as that term is defined in section
+15 536.010, that is created under the authority delegated in this section shall become
+16 effective only if it complies with and is subject to all of the provisions of chapter 536 and,
+17 if applicable, section 536.028. This section and chapter 536 are nonseverable and if any
+18 of the powers vested with the general assembly pursuant to chapter 536 to review, to
+19 delay the effective date, or to disapprove and annul a rule are subsequently held
+20 unconstitutional, then the grant of rulemaking authority and any rule proposed or
+21 adopted after August 28, 2027, shall be invalid and void.
+�

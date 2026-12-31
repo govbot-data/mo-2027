@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - 1288S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 547
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ROOK.
+1288S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 160, RSMo, by adding thereto one new section relating to prohibited practices
+at schools that receive public funds, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 160, RSMo, is amended by adding thereto
+2 one new section, to be known as section 160.017, to read as
+3 follows:
+1 160.017. 1. As used in this section, the term
+2 "diversity, equity, and inclusion" or "DEI" means any
+3 concept that promotes preferential or adverse treatment of
+4 individuals based on race, sex, religion, ethnicity, or
+5 sexual preference. The term does not include compliance
+6 with applicable state and federal antidiscrimination and
+7 equal employment opportunity laws, including instruction
+8 designed to inform individuals of their rights and
+9 responsibilities under such laws.
+10 2. Notwithstanding any provision of law to the
+11 contrary, a public school, charter school, school district,
+12 or any school that directly or indirectly receives any
+13 public funds, including, but not limited to, any qualified
+14 school participating in the program established in sections
+15 135.712 to 135.719 and sections 166.700 to 166.720, shall
+16 not:
+
+SB 547 2
+17 (1) Include DEI in any school policies, programs,
+18 practices, instruction, events, recruitment, professional
+19 development, staff training, or any other activity or
+20 initiative of any kind;
+21 (2) Expend any staff resources or public funds
+22 whatsoever on DEI;
+23 (3) Mandate or promote any materials, including
+24 physical or online materials, that include DEI; or
+25 (4) Provide instruction on sexual orientation or
+26 gender identity.
+27 3. The attorney general shall have authority to
+28 investigate any alleged violation of this section and may
+29 bring a civil action for damages or injunctive relief, or
+30 both, in a court of competent jurisdiction against any
+31 teacher, administrator, or other representative of a school
+32 or school district that violates this section.
+33 4. Any person who resides in the county in which a
+34 violation of this section occurs may bring a civil action
+35 for damages, injunctive relief, or both, against any
+36 representative of a school or school district in connection
+37 with which the violation occurs. Such action shall be
+38 brought in the county in which the violation occurred. In
+39 addition to any other civil remedy the court deems
+40 appropriate, the court shall award to a prevailing plaintiff
+41 reasonable attorney's fees and court costs. If the court
+42 finds that a violation of this section has occurred, the
+43 court shall impose civil damages in the amount of ten
+44 thousand dollars for each day that the violation occurs or
+45 continues. Such civil damages shall begin to accrue on the
+46 first day of the violation, commencing with the first
+47 instance in which the violation occurs, and shall continue
+48 to accrue for each subsequent day that the violation remains
+
+SB 547 3
+49 in effect. The civil damages shall be imposed against any
+50 representative of a school or school district that violates
+51 this section.
+✓

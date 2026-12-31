@@ -1,0 +1,71 @@
+Title: 
+Official Title: 
+Source: versions - 1132S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 461
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1132S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 191.737, RSMo, and to enact in lieu thereof one new section relating to children
+exposed to substance abuse.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 191.737, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 191.737,
+3 to read as follows:
+1 191.737. 1. Notwithstanding the physician-patient
+2 privilege, any physician or health care provider may refer
+3 to the children's division families in which children may
+4 have been exposed to a controlled substance listed in
+5 section 195.017, schedules I, II and III, or alcohol as
+6 evidenced by a written assessment, made or approved by a
+7 physician, health care provider, or by the children's
+8 division, that documents the child as being at risk of abuse
+9 or neglect and either:
+10 (1) Medical documentation of signs and symptoms
+11 consistent with controlled substances or alcohol exposure in
+12 the child at birth; or
+13 (2) Results of a confirmed toxicology test for
+14 controlled substances performed at birth on the mother or
+15 the child.
+16 2. Notwithstanding the physician-patient privilege,
+17 any physician or health care provider shall refer to the
+
+SB 461 2
+18 children's division families in which infants are born and
+19 identified as affected by substance abuse, withdrawal
+20 symptoms resulting from prenatal drug exposure, or a Fetal
+21 Alcohol Spectrum Disorder as evidenced by:
+22 (1) Medical documentation of signs and symptoms
+23 consistent with controlled substances or alcohol exposure in
+24 the child at birth; or
+25 (2) Results of a confirmed toxicology test for
+26 controlled substances performed at birth on the mother or
+27 the child.
+28 3. Nothing in this section shall preclude a physician
+29 or other mandated reporter from reporting abuse or neglect
+30 of a child as required pursuant to the provisions of section
+31 210.115.
+32 4. Any physician or health care provider complying
+33 with the provisions of this section, in good faith, shall
+34 have immunity from any civil liability that might otherwise
+35 result by reason of such actions.
+36 5. Referral and associated documentation provided for
+37 in this section shall be confidential and shall not be used
+38 in any criminal prosecution.
+39 6. For purposes of this section, a presumptive
+40 positive result from a toxicology screening, absent
+41 confirmation-level toxicology testing, shall not be
+42 considered sufficient evidence to identify an infant as
+43 affected by substance abuse or prenatal drug exposure under
+44 subsections 1 and 2 of this section. Substance use that
+45 results in gestational exposure shall not, in and of itself,
+46 be considered child abuse or neglect.
+✓

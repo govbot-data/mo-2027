@@ -1,0 +1,328 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 470
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE SASSMANN.
+0655H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 313.805, 313.820, 313.822, 313.835, and 313.837, RSMo, and to enact in
+lieu thereof eight new sections relating to the Missouri gaming commission.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 313.805, 313.820, 313.822, 313.835, and 313.837, RSMo, are
+2 repealed and eight new sections enacted in lieu thereof, to be known as sections 313.805,
+3 313.820, 313.822, 313.823, 313.835, 313.837, 313.875, and 313.880, to read as follows:
+313.805. The commission shall have full jurisdiction over and shall supervise all
+2 gambling operations governed by sections 313.800 to 313.850. The commission shall have
+3 the following powers and shall promulgate rules and regulations to implement sections
+4 313.800 to 313.850:
+5 (1) To investigate applicants and determine the priority and eligibility of applicants
+6 for a license and to select among competing applicants for a license the applicant which best
+7 serves the interests of the citizens of Missouri;
+8 (2) To license the operators of excursion gambling boats and operators of gambling
+9 games within such boats, to identify occupations within the excursion gambling boat
+10 operations which require licensing, and adopt standards for licensing the occupations
+11 including establishing fees for the occupational licenses and to license suppliers;
+12 (3) To adopt standards under which all excursion gambling boat operations shall be
+13 held and standards for the facilities within which the gambling operations are to be held.
+14 Notwithstanding the provisions of chapter 311 to the contrary, the commission may authorize
+15 the operation of gambling games on an excursion gambling boat which is also licensed to sell
+16 or serve alcoholic beverages, wine, or beer. The commission shall regulate the wagering
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 470 2
+17 structure for gambling excursions, provided that the commission shall not establish any
+18 regulations or policies that limit the amount of wagers, losses, or buy-in amounts;
+19 (4) To enter the premises of excursion gambling boats, facilities, or other places of
+20 business of a licensee within this state to determine compliance with sections 313.800 to
+21 313.850;
+22 (5) To investigate alleged violations of sections 313.800 to 313.850 or the
+23 commission rules, orders, or final decisions;
+24 (6) To assess any appropriate administrative penalty against a licensee, including, but
+25 not limited to, suspension, revocation, and penalties of an amount as determined by the
+26 commission up to three times the highest daily amount of gross receipts derived from
+27 wagering on the gambling games, whether unauthorized or authorized, conducted during the
+28 previous twelve months as well as confiscation and forfeiture of all gambling game
+29 equipment used in the conduct of unauthorized gambling games. Forfeitures pursuant to this
+30 section shall be enforced as provided in sections 513.600 to 513.645;
+31 (7) To require a licensee, an employee of a licensee or holder of an occupational
+32 license to remove a person violating a provision of sections 313.800 to 313.850 or the
+33 commission rules, orders, or final orders, or other person deemed to be undesirable from the
+34 excursion gambling boat or adjacent facilities;
+35 (8) To require the removal from the premises of a licensee, an employee of a licensee,
+36 or a holder of an occupational license for a violation of sections 313.800 to 313.850 or a
+37 commission rule or engaging in a fraudulent practice;
+38 (9) To require all licensees to file all financial reports required by rules and
+39 regulations of the commission;
+40 (10) To issue subpoenas for the attendance of witnesses and subpoenas duces tecum
+41 for the production of books, records, and other pertinent documents, and to administer oaths
+42 and affirmations to the witnesses, when, in the judgment of the commission, it is necessary to
+43 enforce sections 313.800 to 313.850 or the commission rules;
+44 (11) To keep accurate and complete records of its proceedings and to certify the
+45 records as may be appropriate;
+46 (12) To ensure that the gambling games are conducted fairly. No gambling device
+47 shall be set to pay out less than eighty percent of all wagers;
+48 (13) To require all licensees of gambling game operations to use a cashless wagering
+49 system whereby all players' money is converted to physical or electronic tokens, electronic
+50 cards, or chips which only can be used on the excursion gambling boat;
+51 (14) To require excursion gambling boat licensees to develop a system, approved by
+52 the commission, that allows patrons the option to prohibit the excursion gambling boat
+53 licensee from using identifying information for marketing purposes. The provisions of this
+
+HB 470 3
+54 subdivision shall apply only to patrons giving identifying information for the first time. Such
+55 system shall be submitted to the commission by October 1, 2000, and approved by the
+56 commission by January 1, 2001. The excursion gambling boat licensee shall use identifying
+57 information obtained from patrons who have elected to have marketing blocked under the
+58 provisions of this section only for the purposes of enforcing the requirements contained in
+59 sections 313.800 to 313.850. This section shall not prohibit the commission from accessing
+60 identifying information for the purposes of enforcing section 313.004 and sections 313.800 to
+61 313.850;
+62 (15) To determine which of the authorized gambling games will be permitted on any
+63 licensed excursion gambling boat;
+64 (16) The commission shall base its decision to license excursion gambling boats on
+65 any of the following criteria: the docking location or the excursion cruise could cause danger
+66 to the boat's passengers, violate federal law or the law of another state, or cause disruption of
+67 interstate commerce or possible interference with railway or barge transportation. The
+68 commission shall consider economic feasibility or impact that would benefit land-based
+69 development and permanent job creation. The commission shall not discriminate among
+70 applicants for excursion gambling boats that are similarly situated with respect to the criteria
+71 set forth in this section;
+72 (17) The commission shall render a finding or findings concerning the transition from
+73 a boat, barge, or floating facility to a nonfloating facility within thirty days after a hearing on
+74 any request from an applicant or existing licensee. Such hearing may be held prior to any
+75 final action on licensing to assist an applicant and any city or county in the finalizing of their
+76 economic development plan;
+77 (18) To require any applicant for a license or renewal of a license to operate an
+78 excursion gambling boat to provide an affirmative action plan which has as its goal the use of
+79 best efforts to achieve maximum employment of African-Americans and other minorities and
+80 maximum participation in the procurement of contractual purchases of goods and services.
+81 This provision shall be administered in accordance with all federal and state employment
+82 laws, including Title VII of the Civil Rights Act of 1964, as amended by the Civil Rights Act
+83 of 1991. At license renewal, the licensee will report on the effectiveness of the plan. The
+84 commission shall include the licensee's reported information in its annual report to the joint
+85 committee on gaming and wagering;
+86 (19) To annually adjust for inflation admission fees imposed under sections
+87 313.820 and 313.875 and fees levied in lieu of admission fees; and
+88 (20) To take any other action as may be reasonable or appropriate to enforce sections
+89 313.800 to 313.850 and the commission rules.
+
+HB 470 4
+313.820. 1. (1) An excursion boat licensee shall pay to the commission an admission
+2 fee of two dollars, as modified under paragraph (a) of subdivision (2) of this subsection
+3 and as adjusted for inflation under subdivision (2) of this subsection, for each person
+4 [embarking on an excursion gambling boat with a ticket of admission.] within the gambling
+5 area of each gambling facility every two hours of operation. The admission fee shall be
+6 distributed in the amounts as follows:
+7 (a) a. Beginning on the effective date of this section and for each fiscal year
+8 beginning on or after July 1, 2028, but ending on or before June 30, 2038, fifty cents of
+9 such admission fee shall be deposited to the credit of the department of natural
+10 resources historic preservation revolving fund established under sections 253.400 to
+11 253.407 for such purposes as described under paragraph (a) of subdivision (2) of section
+12 313.835; and
+13 b. Upon the expiration of subparagraph a. of this paragraph, for all fiscal years
+14 beginning on or after July 1, 2038, fifty cents of such admission fee shall be deposited to
+15 the credit of the gaming commission fund established under section 313.835 and
+16 distributed according to the provisions of this section;
+17 (b) Two dollars of such admission fee shall be deposited to the credit of the
+18 veterans' commission capital improvement trust fund established under section 42.300;
+19 (c) One dollar of such fee shall be deposited to the credit of the gaming commission
+20 fund as authorized pursuant to section 313.835[, and];
+21 (d) One dollar of such fee shall not be considered state funds and shall be paid to the
+22 home dock city or county[. Subject to appropriation, one cent of such fee deposited to the
+23 credit of the gaming commission fund may be deposited to the credit of the compulsive
+24 gamblers fund created pursuant to the provisions of section 313.842.]; and
+25 (e) Any revenues generated in excess of the amounts distributed under
+26 paragraphs (a) to (d) of this subdivision as a result of inflationary adjustments to the
+27 admission fee under paragraph (b) of subdivision (2) of this subsection shall be credited
+28 to the home dock city or county until the total amount of the admission fee charged and
+29 not specifically apportioned under the provisions of this subdivision exceeds one dollar,
+30 after which any additional revenues generated from the portion of the unallocated
+31 admission fee exceeding one dollar shall be considered general revenue, shall not be
+32 considered proceeds of gambling operations, and shall be deposited to the credit of the
+33 general revenue fund.
+34 (2) (a) Beginning on the effective date of this section, the admission fee shall be
+35 an amount equal to four dollars and fifty cents for the remainder of fiscal year 2028.
+36 (b) For all fiscal years beginning on or after July 1, 2028, within the first two
+37 months of each calendar year, the commission shall use the United States Bureau of
+
+HB 470 5
+38 Labor Statistics Inflation Calculator to determine a revised admission fee as of January
+39 that year which shall go into effect at the beginning of the next fiscal year. The revised
+40 admission fee shall be calculated based on the amount established by the inflation
+41 calculator for January 1993 using the two-dollar admission fee amount under
+42 subdivision (1) of this subsection as the basis and such calculation shall be used to
+43 determine the revised admission fee for fiscal year 2029 and for each fiscal year
+44 thereafter.
+45 (3) Nothing in this section shall preclude [any licensee from charging any amount
+46 deemed necessary for a ticket of admission to any person embarking on an excursion
+47 gambling boat. If tickets are issued which are good for more than one excursion, the
+48 admission fee shall be paid to the commission for each person using the ticket on each
+49 excursion that the ticket is used] the commission from adjusting the fee annually as
+50 deemed necessary to account for inflation. If free passes or complimentary admission
+51 tickets are issued, the excursion boat licensee shall pay to the commission the same fee upon
+52 these passes or complimentary tickets as if they were sold at the regular and usual admission
+53 rate; however, the excursion boat licensee may issue fee-free passes to actual and necessary
+54 officials and employees of the licensee or other persons actually working on the excursion
+55 gambling boat. The issuance of fee-free passes is subject to the rules of the commission, and
+56 a list of all persons to whom the fee-free passes are issued shall be filed with the commission.
+57 2. All licensees are subject to all income taxes, sales taxes, earnings taxes, use taxes,
+58 property taxes or any other tax or fee now or hereafter lawfully levied by any political
+59 subdivision; however, no other license tax, permit tax, occupation tax, excursion fee, or taxes
+60 or fees shall be imposed, levied or assessed exclusively upon licensees by a political
+61 subdivision. All state taxes not connected directly to gambling games shall be collected by
+62 the department of revenue. Notwithstanding the provisions of section 32.057 to the contrary,
+63 the department of revenue may furnish and the commission may receive tax information to
+64 determine if applicants or licensees are complying with the tax laws of this state; however,
+65 any tax information acquired by the commission shall not become public record and shall be
+66 used exclusively for commission business.
+313.822. A tax is imposed on the adjusted gross receipts received from gambling
+2 games authorized pursuant to sections 313.800 to 313.850 at the rate of twenty-one percent,
+3 except for electronic gambling devices which shall be taxed at a rate of forty-four
+4 percent as provided under section 313.823. The taxes imposed by this section shall be
+5 returned to the commission in accordance with the commission's rules and regulations who
+6 shall transfer such taxes to the director of revenue. All checks and drafts remitted for
+7 payment of these taxes and fees shall be made payable to the director of revenue. If the
+8 commission is not satisfied with the return or payment made by any licensee, it is hereby
+
+HB 470 6
+9 authorized and empowered to make an assessment of the amount due based upon any
+10 information within its possession or that shall come into its possession. Any licensee against
+11 whom an assessment is made by the commission may petition for a reassessment. The
+12 request for reassessment shall be made within twenty days from the date the assessment was
+13 mailed or delivered to the licensee, whichever is earlier. Whereupon the commission shall
+14 give notice of a hearing for reassessment and fix the date upon which the hearing shall be
+15 held. The assessment shall become final if a request for reassessment is not received by the
+16 commission within the twenty days. Except as provided in this section, on and after April 29,
+17 1993, all functions incident to the administration, collection, enforcement, and operation of
+18 the tax imposed by sections 144.010 to 144.525 shall be applicable to the taxes and fees
+19 imposed by this section.
+20 (1) Each excursion gambling boat shall designate a city or county as its home dock.
+21 The home dock city or county may enter into agreements with other cities or counties
+22 authorized pursuant to subsection 10 of section 313.812 to share revenue obtained pursuant to
+23 this section. The home dock city or county shall receive ten percent of the adjusted gross
+24 receipts tax collections, as levied pursuant to this section, for use in providing services
+25 necessary for the safety of the public visiting an excursion gambling boat. Such home dock
+26 city or county shall annually submit to the commission a shared revenue agreement with any
+27 other city or county. All moneys owed the home dock city or county shall be deposited and
+28 distributed to such city or county in accordance with rules and regulations of the commission.
+29 All revenues provided for in this section to be transferred to the governing body of any city
+30 not within a county and any city with a population of over three hundred fifty thousand
+31 inhabitants shall not be considered state funds and shall be deposited in such city's general
+32 revenue fund to be expended as provided for in this section.
+33 (2) The remaining amount of the adjusted gross receipts tax shall be deposited in the
+34 state treasury to the credit of the "Gaming Proceeds for Education Fund" which is hereby
+35 created in the state treasury. Moneys deposited in this fund shall be kept separate from the
+36 general revenue fund as well as any other funds or accounts in the state treasury, shall be used
+37 solely for education pursuant to the Missouri Constitution and shall be considered the
+38 proceeds of excursion boat gambling and state funds pursuant to Article IV, Section 15 of the
+39 Missouri Constitution. All interest received on the gaming proceeds for education fund shall
+40 be credited to the gaming proceeds for education fund. Appropriation of the moneys
+41 deposited into the gaming proceeds for education fund shall be pursuant to state law.
+42 (3) The state auditor shall perform an annual audit of the gaming proceeds for
+43 education fund, which shall include the evaluation of whether appropriations for elementary
+44 and secondary education have increased and are being used as intended. The state auditor
+45 shall make copies of each audit available to the public and to the general assembly.
+
+HB 470 7
+313.823. 1. As used in this section, the following terms mean:
+2 (1) "Slot machine", the same meaning as such term is defined under section
+3 572.010;
+4 (2) "Video lottery terminal", an electronic or computerized gambling device that
+5 plays a video lottery game upon insertion of legal tender, without outcomes determined
+6 by chance and displayed on a video screen.
+7 2. There shall be a tax imposed on the adjusted gross receipts received from slot
+8 machines, video lottery terminals, and other similar electronic gambling devices
+9 authorized under sections 313.800 to 313.850 at the rate of forty-four percent.
+313.835. All revenue received by the commission from license fees, penalties,
+2 administrative fees, reimbursement by any excursion gambling boat operators for services
+3 provided by the commission and admission fees authorized pursuant to the provisions of
+4 sections 313.800 to 313.850, except that portion of the admission fee, not to exceed one cent,
+5 that may be appropriated to the compulsive gamblers fund as provided in section 313.820,
+6 shall be deposited in the state treasury to the credit of the "Gaming Commission Fund" which
+7 is hereby created for the sole purpose of funding the administrative costs of the commission,
+8 subject to appropriation. Moneys deposited into this fund shall not be considered proceeds of
+9 gambling operations. Moneys deposited into the gaming commission fund shall be
+10 considered state funds pursuant to Article IV, Section 15 of the Missouri Constitution. All
+11 interest received on the gaming commission fund shall be credited to the gaming commission
+12 fund. In each fiscal year, total revenues to the gaming commission fund for the preceding
+13 fiscal year shall be compared to total expenditures and transfers from the gaming commission
+14 fund for the preceding fiscal year. The remaining net proceeds in the gaming commission
+15 fund shall be distributed in the following manner:
+16 (1) The first five hundred thousand dollars shall be appropriated on a per capita basis
+17 to cities and counties that match the state portion and have demonstrated a need for funding
+18 community neighborhood organization programs for the homeless and to deter gang-related
+19 violence and crimes;
+20 (2) The remaining net proceeds in the gaming commission fund for fiscal year 2013
+21 and each fiscal year thereafter shall be distributed as follows:
+22 (a) The revenue generated by the fee authorized under subparagraph a. of
+23 paragraph (a) of subdivision (1) of subsection 1 of section 313.820 shall be remitted to
+24 the department of natural resources historic preservation revolving fund established
+25 under sections 253.400 to 253.407 for the purposes of contracting with a charitable
+26 organization which is exempt from taxation under Section 501(c)(3) of the Internal
+27 Revenue Code of 1986, as amended, for the construction and maintenance of a facility
+
+HB 470 8
+28 for the acquisition and preservation of artifacts preserving Missouri's riverboat heritage
+29 and on which Missouri's casino industry are based;
+30 (b) The [first] next five million dollar portion shall be transferred to the access
+31 Missouri financial assistance fund, established pursuant to the provisions of sections
+32 173.1101 to 173.1107, and additional moneys as annually appropriated by the general
+33 assembly shall be appropriated to such fund;
+34 [(b)] (c) The [second] next three million dollar portion shall be transferred to the
+35 veterans' commission capital improvement trust fund created in section 42.300;
+36 [(c)] (d) The [third] next four million dollar portion shall be transferred to the
+37 Missouri National Guard trust fund created in section 41.214, and additional moneys as
+38 appropriated by the general assembly may be appropriated to such fund, up to one million
+39 five hundred thousand dollars annually; and
+40 [(d)] (e) Subject to appropriations, one hundred percent of remaining net proceeds in
+41 the gaming commission fund, after the appropriations are made pursuant to the provisions of
+42 paragraphs (a), (b), [and] (c), and (d) of this subdivision, shall be transferred to the veterans'
+43 commission capital improvement trust fund created in section 42.300.
+313.837. The commission shall report to the general assembly every October first a
+2 state of the industry in relation to the best interests of the people of the state including,
+3 but not limited to, the number [of excursion gambling boat licenses which the commission
+4 has issued, the status of the competitiveness of Missouri excursion gambling boats when
+5 compared to the gaming tax rate of adjoining states and the effects of loss of limits imposed
+6 by subdivision (3) of section 313.805 on the competitiveness of the gaming industry in
+7 Missouri] and nature of violations by each gambling boat and subsequent penalties
+8 assessed by the commission, the annual adjusted rate for admission fees, financial trends
+9 of the industry, minimum bets, wins per admission, wins per patron, and number of
+10 patrons. The report shall contain any recommendations for changes in the adjusted gross
+11 receipts tax rate as provided in section 313.822, an account of the commission's actions, its
+12 financial position and results of operation and any recommendations for legislation which the
+13 commission deems advisable.
+313.875. 1. In all present and future forms of remote wagering as authorized
+2 under the provisions of Article III, Section 39(g) of the Constitution of Missouri, a
+3 mobile licensee shall pay to the commission a remote wagering admission fee of one and
+4 one-half percent of the total amount wagered each month.
+5 2. The proceeds of such remote wagering admission fee shall be deposited as
+6 follows:
+7 (1) The first thirty-five million dollars in proceeds in fiscal year 2028 shall be
+8 deposited to the credit of the department of natural resources historic preservation
+
+HB 470 9
+9 revolving fund established under sections 253.400 to 253.407 for purposes described
+10 under paragraph (a) of subdivision (2) of section 313.835; and
+11 (2) The remaining proceeds for fiscal year 2028 and all fiscal years thereafter
+12 shall be deposited to the credit of the gaming commission fund as authorized and
+13 distributed under section 313.835 to meet the costs of regulation, with authority to
+14 disburse up to fifty percent of the remaining proceeds received under this section to
+15 credit of the veterans' commission capital improvement trust fund established under
+16 section 42.300 and for other worthy causes as designated by the commission.
+17 3. The remote wagering admission fee shall be adjusted annually by the gaming
+18 commission as provided under section 313.805.
+313.880. Noncash credits are authorized as free play, a complementary reward
+2 and incentive program that may be used to promote certain forms of gambling. The
+3 cash value of free play credits shall be determined upon the patron's completion of their
+4 use at which time any moneys won by the wagerer will be categorized as cash and cash
+5 equivalents paid out as winnings.
+�

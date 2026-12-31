@@ -1,0 +1,89 @@
+Title: 
+Official Title: 
+Source: versions - 0890S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 3
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+0890S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 571.020, RSMo, and to enact in lieu thereof one new section relating to certain
+weapons, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 571.020, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 571.020,
+3 to read as follows:
+1 571.020. 1. A person commits an offense if such
+2 person knowingly possesses, manufactures, transports,
+3 repairs, or sells:
+4 (1) An explosive weapon;
+5 (2) An explosive, incendiary or poison substance or
+6 material with the purpose to possess, manufacture or sell an
+7 explosive weapon;
+8 (3) A gas gun;
+9 (4) A bullet or projectile which explodes or detonates
+10 upon impact because of an independent explosive charge after
+11 having been shot from a firearm; or
+12 (5) Knuckles; or
+13 (6) Any of the following in violation of federal law:
+14 (a) A machine gun; or
+15 (b) [A short-barreled rifle or shotgun;
+16 (c) A firearm silencer; or
+17 (d)] A switchblade knife.
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 3 2
+18 2. A person does not commit an offense pursuant to
+19 this section if his or her conduct involved any of the items
+20 in subdivisions (1) to (5) of subsection 1, the item was
+21 possessed in conformity with any applicable federal law, and
+22 the conduct:
+23 (1) Was incident to the performance of official duty
+24 by the Armed Forces, National Guard, a governmental law
+25 enforcement agency, or a penal institution; or
+26 (2) Was incident to engaging in a lawful commercial or
+27 business transaction with an organization enumerated in
+28 subdivision (1) of this section; or
+29 (3) Was incident to using an explosive weapon in a
+30 manner reasonably related to a lawful industrial or
+31 commercial enterprise; or
+32 (4) Was incident to displaying the weapon in a public
+33 museum or exhibition; or
+34 (5) Was incident to using the weapon in a manner
+35 reasonably related to a lawful dramatic performance.
+36 3. An offense pursuant to subdivision (1), (2), (3) or
+37 (6) of subsection 1 of this section is a class D felony; a
+38 crime pursuant to subdivision (4) or (5) of subsection 1 of
+39 this section is a class A misdemeanor.
+40 4. This section shall expire, in whole or in part,
+41 upon notification to the revisor of statutes by an opinion
+42 by the attorney general of Missouri, a proclamation by the
+43 governor of Missouri, or the adoption of a concurrent
+44 resolution by the Missouri general assembly that:
+45 (1) The United States Supreme Court has overruled, in
+46 whole or in part, any law that restricts possession,
+47 manufacture, transportation, repair, or sale of any of the
+48 above weapons, restoring or granting to the state of
+49 Missouri the authority to regulate such weapons to the
+
+SB 3 3
+50 extent set forth in this section, and that as a result, it
+51 is reasonably probable that this section would be overruled
+52 by the court as unconstitutional;
+53 (2) The United States Congress has enacted a law that
+54 has the effect of restoring or granting to the state of
+55 Missouri the authority to regulate such weapons; or
+56 (3) An amendment to the Constitution of the United
+57 States has been adopted that has the effect of restoring or
+58 granting to the state of Missouri the authority to regulate
+59 possession, manufacture, transportation, repair, or sale of
+60 any of the above weapons.
+✓

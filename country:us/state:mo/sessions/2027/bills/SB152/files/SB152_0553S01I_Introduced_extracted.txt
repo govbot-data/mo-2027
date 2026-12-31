@@ -1,0 +1,1136 @@
+Title: 
+Official Title: 
+Source: versions - 0553S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 152
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR LEWIS.
+0553S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 334, RSMo, by adding thereto one new section relating to respiratory therapists.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 334, RSMo, is amended by adding thereto
+2 one new section, to be known as section 334.935, to read as
+3 follows:
+1 334.935. This section shall be known and may be cited
+2 as the "Respiratory Care Interstate Compact".
+3 SECTION 1. TITLE AND PURPOSE
+4 A. The purpose of this Compact is to facilitate the
+5 interstate Practice of Respiratory Therapy with the goal of
+6 improving public access to Respiratory Therapy services by
+7 providing Respiratory Therapists licensed in a Member State
+8 the ability to practice in other Member States. The Compact
+9 preserves the regulatory authority of states to protect
+10 public health and safety through the current system of State
+11 licensure.
+12 B. This Compact is designed to achieve the following
+13 objectives:
+14 1. Increase public access to Respiratory Therapy
+15 services by creating a responsible, streamlined pathway for
+16 Licensees to practice in Member States with the goal of
+17 improving outcomes for patients;
+
+SB 152 2
+18 2. Enhance States' ability to protect the public's
+19 health and safety;
+20 3. Promote the cooperation of Member States in
+21 regulating the Practice of Respiratory Therapy within those
+22 Member States;
+23 4. Ease administrative burdens on States by
+24 encouraging the cooperation of Member States in regulating
+25 multi-state Respiratory Therapy practice;
+26 5. Support relocating Active Military Members and
+27 their spouses; and
+28 6. Promote mobility and address workforce shortages.
+29 SECTION 2. DEFINITIONS
+30 As used in this Compact, unless the context requires
+31 otherwise, the following definitions shall apply:
+32 A. "Active Military Member" means any person with a
+33 full-time duty status in the Armed Forces of the United
+34 States, including members of the National Guard and Reserve.
+35 B. "Adverse Action" means any administrative, civil,
+36 equitable, or criminal action permitted by a State's laws
+37 which is imposed by any State authority with regulatory
+38 authority over Respiratory Therapists, such as license
+39 denial, censure, revocation, suspension, probation,
+40 monitoring of the Licensee, or restriction on the Licensee's
+41 practice, not including participation in an Alternative
+42 Program.
+43 C. "Alternative Program" means a non-disciplinary
+44 monitoring or practice remediation process applicable to a
+45 Respiratory Therapist approved by any State authority with
+46 regulatory authority over Respiratory Therapists. This
+47 includes, but is not limited to, programs to which Licensees
+48 with substance abuse or addiction issues are referred in
+49 lieu of an Adverse Action.
+
+SB 152 3
+50 D. "Charter Member States" means those Member States
+51 who were the first seven (7) states to enact the Compact
+52 into the laws of their State.
+53 E. "Commission" or "Respiratory Care Interstate
+54 Compact Commission" means the government instrumentality and
+55 body politic whose membership consists of all Member States
+56 that have enacted the Compact.
+57 F. "Commissioner" means the individual appointed by a
+58 Member State to serve as the member of the Commission for
+59 that Member State.
+60 G. "Compact" means the Respiratory Care Interstate
+61 Compact.
+62 H. "Compact Privilege" means the authorization granted
+63 by a Remote State to allow a Licensee from another Member
+64 State to practice as a Respiratory Therapist in the Remote
+65 State under the Remote State's laws and Rules. The Practice
+66 of Respiratory Therapy occurs in the Member State where the
+67 patient is located at the time of the patient encounter.
+68 I. "Criminal Background Check" means the submission by
+69 the Member State of fingerprints or other biometric-based
+70 information on license applicants at the time of initial
+71 licensing for the purpose of obtaining that applicant's
+72 criminal history record information, as defined in 28 C.F.R.
+73 § 20.3(d) or successor provision, from the Federal Bureau of
+74 Investigation and the State's criminal history record
+75 repository, as defined in 28 C.F.R. § 20.3(f) or successor
+76 provision.
+77 J. "Data System" means the Commission's repository of
+78 information about Licensees as further set forth in Section
+79 8.
+80 K. "Domicile" means the jurisdiction which is the
+81 Licensee's principal home for legal purposes.
+
+SB 152 4
+82 L. "Encumbered License" means a license that a State's
+83 Respiratory Therapy Licensing Authority has limited in any
+84 way.
+85 M. "Executive Committee" means a group of directors
+86 elected or appointed to act on behalf of, and within the
+87 powers granted to them by, the Commission.
+88 N. "Home State" except as set forth in Section 5,
+89 means the Member State that is the Licensee's primary
+90 Domicile.
+91 O. "Home State License" means an active license to
+92 practice Respiratory Therapy in a Home State that is not an
+93 Encumbered License.
+94 P. "Jurisprudence Requirement" means an assessment of
+95 an individual's knowledge of the State laws and regulations
+96 governing the Practice of Respiratory Therapy in such State.
+97 Q. "Licensee" means an individual who currently holds
+98 an authorization from the State to practice as a Respiratory
+99 Therapist.
+100 R. "Member State" means a State that has enacted the
+101 Compact and been admitted to the Commission in accordance
+102 with the provisions herein and Commission Rules.
+103 S. "Model Compact" means the model for the Respiratory
+104 Care Interstate Compact on file with The Council of State
+105 Governments or other entity as designated by the Commission.
+106 T. "Remote State" means a Member State where a
+107 Licensee is exercising or seeking to exercise the Compact
+108 Privilege.
+109 U. "Respiratory Therapist" or "Respiratory Care
+110 Practitioner" means an individual who holds a credential
+111 issued by the National Board for Respiratory Care (or its
+112 successor) and holds a license in a State to practice
+113 Respiratory Therapy. For purposes of this Compact, any
+
+SB 152 5
+114 other title or status adopted by a State to replace the term
+115 "Respiratory Therapist" or "Respiratory Care Practitioner"
+116 shall be deemed synonymous with "Respiratory Therapist" and
+117 shall confer the same rights and responsibilities to the
+118 Licensee under the provisions of this Compact at the time of
+119 its enactment.
+120 V. "Respiratory Therapy," "Respiratory Therapy
+121 Practice," "Respiratory Care," "the Practice of Respiratory
+122 Care," and "the Practice of Respiratory Therapy" means the
+123 care and services provided by or under the direction and
+124 supervision of a Respiratory Therapist or Respiratory Care
+125 Practitioner.
+126 W. "Respiratory Therapy Licensing Authority" means the
+127 agency, board, or other body of a State that is responsible
+128 for licensing and regulation of Respiratory Therapists.
+129 X. "Rule" means a regulation promulgated by an entity
+130 that has the force and effect of law.
+131 Y. "Scope of Practice" means the procedures, actions,
+132 and processes a Respiratory Therapist licensed in a State or
+133 practicing under a Compact Privilege in a State is permitted
+134 to undertake in that State and the circumstances under which
+135 the Respiratory Therapist is permitted to undertake those
+136 procedures, actions, and processes. Such procedures,
+137 actions, and processes, and the circumstances under which
+138 they may be undertaken, may be established through means,
+139 including, but not limited to, statute, regulations, case
+140 law, and other processes available to the State Respiratory
+141 Therapy Licensing Authority or other government agency.
+142 Z. "Significant Investigative Information" means
+143 information, records, and documents received or generated by
+144 a State Respiratory Therapy Licensing Authority pursuant to
+145 an investigation for which a determination has been made
+
+SB 152 6
+146 that there is probable cause to believe that the Licensee
+147 has violated a statute or regulation that is considered more
+148 than a minor infraction for which the State Respiratory
+149 Therapy Licensing Authority could pursue Adverse Action
+150 against the Licensee.
+151 AA. "State" means any state, commonwealth, district,
+152 or territory of the United States.
+153 SECTION 3. STATE PARTICIPATION IN THIS COMPACT
+154 A. In order to participate in this Compact and
+155 thereafter continue as a Member State, a Member State shall:
+156 1. Enact a Compact that is not materially different
+157 from the Model Compact;
+158 2. License Respiratory Therapists;
+159 3. Participate in the Commission's Data System;
+160 4. Have a mechanism in place for receiving and
+161 investigating complaints against Licensees and Compact
+162 Privilege holders;
+163 5. Notify the Commission, in compliance with the terms
+164 of this Compact and Commission Rules, of any Adverse Action
+165 against a Licensee, a Compact Privilege holder, or a license
+166 applicant;
+167 6. Notify the Commission, in compliance with the terms
+168 of this Compact and Commission Rules, of the existence of
+169 Significant Investigative Information;
+170 7. Comply with the Rules of the Commission;
+171 8. Grant the Compact Privilege to a holder of an
+172 active Home State License and otherwise meet the applicable
+173 requirements of Section 4 in a Member State; and
+174 9. Complete a Criminal Background Check for each new
+175 Licensee at the time of initial licensure.
+176 a. Where expressly authorized or permitted by federal
+177 law, whether such federal law is in effect prior to, at, or
+
+SB 152 7
+178 after the time of a Member State's enactment of this
+179 Compact, a Member State's enactment of this Compact shall
+180 hereby authorize the Member State's Respiratory Therapy
+181 Licensing Authority to perform Criminal Background Checks as
+182 defined herein. The absence of such a federal law as
+183 described in this subsection shall not prevent or preclude
+184 such authorization where it may be derived or granted
+185 through means other than the enactment of this Compact.
+186 B. Nothing in this Compact prohibits a Member State
+187 from charging a fee for granting and renewing the Compact
+188 Privilege.
+189 SECTION 4. COMPACT PRIVILEGE
+190 A. To exercise the Compact Privilege under the terms
+191 and provisions of the Compact, the Licensee shall:
+192 1. Hold and maintain an active Home State License as a
+193 Respiratory Therapist;
+194 2. Hold and maintain an active credential from the
+195 National Board for Respiratory Care (or its successor) that
+196 would qualify them for licensure in the Remote State in
+197 which they are seeking the privilege;
+198 3. Have not had any Adverse Action against a license
+199 within the previous two (2) years;
+200 4. Notify the Commission that the Licensee is seeking
+201 the Compact Privilege within a Remote State(s);
+202 5. Pay any applicable fees, including any State and
+203 Commission fees and renewal fees, for the Compact Privilege;
+204 6. Meet any Jurisprudence Requirements established by
+205 the Remote State in which the Licensee is seeking a Compact
+206 Privilege;
+207 7. Report to the Commission Adverse Action taken by
+208 any non-Member State within thirty (30) days from the date
+209 the Adverse Action is taken;
+
+SB 152 8
+210 8. Report to the Commission, when applying for a
+211 Compact Privilege, the address of the Licensee's Domicile
+212 and thereafter promptly report to the Commission any change
+213 in the address of the Licensee's Domicile within thirty (30)
+214 days of the effective date of the change in address; and
+215 9. Consent to accept service of process by mail at the
+216 Licensee's Domicile on record with the Commission with
+217 respect to any action brought against the Licensee by the
+218 Commission or a Member State, and consent to accept service
+219 of a subpoena by mail at the Licensee's Domicile on record
+220 with the Commission with respect to any action brought or
+221 investigation conducted by the Commission or a Member State.
+222 B. The Compact Privilege is valid until the expiration
+223 date or revocation of the Home State License unless
+224 terminated pursuant to Adverse Action. The Licensee must
+225 comply with all of the requirements of subsection 4.A,
+226 above, to maintain the Compact Privilege in a Remote State.
+227 If those requirements are met, no Adverse Actions are taken,
+228 and the Licensee has paid any applicable Compact Privilege
+229 renewal fees, then the Licensee will maintain the Licensee's
+230 Compact Privilege.
+231 C. A Licensee providing Respiratory Therapy in a
+232 Remote State under the Compact Privilege shall function
+233 within the Scope of Practice authorized by the Remote State
+234 for the type of Respiratory Therapist license the Licensee
+235 holds. Such procedures, actions, processes, and the
+236 circumstances under which they may be undertaken may be
+237 established through means, including, but not limited to,
+238 statute, regulations, case law, and other processes
+239 available to the State Respiratory Therapy Licensing
+240 Authority or other government agency.
+
+SB 152 9
+241 D. If a Licensee's Compact Privilege in a Remote State
+242 is removed by the Remote State, the individual shall lose or
+243 be ineligible for the Compact privilege in that Remote State
+244 until the Compact Privilege is no longer limited or
+245 restricted by that State.
+246 E. If a Home State License is encumbered, the Licensee
+247 shall lose the Compact Privilege in all Remote States until
+248 the following occur:
+249 1. The Home State License is no longer encumbered; and
+250 2. Two (2) years have elapsed from the date on which
+251 the license is no longer encumbered due to the Adverse
+252 Action.
+253 F. Once a Licensee with a restricted or limited
+254 license meets the requirements of subsection 4.E.1 and 2,
+255 the Licensee must also meet the requirements of subsection
+256 4.A to obtain a Compact Privilege in a Remote State.
+257 SECTION 5. ACTIVE MILITARY MEMBER OR THEIR SPOUSE
+258 A. An Active Military Member, or their spouse, shall
+259 designate a Home State where the individual has a current
+260 license in good standing. The individual may retain the
+261 Home State designation during the period the service member
+262 is on active duty.
+263 B. An Active Military Member and their spouse shall
+264 not be required to pay to the Commission for a Compact
+265 Privilege any fee that may otherwise be charged by the
+266 Commission. If a Remote State chooses to charge a fee for a
+267 Compact Privilege, it may choose to charge a reduced fee or
+268 no fee to an Active Military Member and their spouse for a
+269 Compact Privilege.
+270 SECTION 6. ADVERSE ACTIONS
+
+SB 152 10
+271 A. A Member State in which a Licensee is licensed
+272 shall have authority to impose Adverse Action against the
+273 license issued by that Member State.
+274 B. A Member State may take Adverse Action based on
+275 Significant Investigative Information of a Remote State or
+276 the Home State, so long as the Member State follows its own
+277 procedures for imposing Adverse Action.
+278 C. Nothing in this Compact shall override a Member
+279 State's decision that participation in an Alternative
+280 Program may be used in lieu of Adverse Action and that such
+281 participation shall remain non-public if required by the
+282 Member State's laws.
+283 D. A Remote State shall have the authority to:
+284 1. Take Adverse Actions as set forth herein against a
+285 Licensee's Compact Privilege in that State;
+286 2. Issue subpoenas for both hearings and
+287 investigations that require the attendance and testimony of
+288 witnesses, and the production of evidence.
+289 a. Subpoenas may be issued by a Respiratory Therapy
+290 Licensing Authority in a Member State for the attendance and
+291 testimony of witnesses and the production of evidence.
+292 b. Subpoenas issued by a Respiratory Therapy Licensing
+293 Authority in a Member State for the attendance and testimony
+294 of witnesses shall be enforced in the latter State by any
+295 court of competent jurisdiction in the latter State,
+296 according to the practice and procedure of that court
+297 applicable to subpoenas issued in proceedings pending before
+298 it.
+299 c. Subpoenas issued by a Respiratory Therapy Licensing
+300 Authority in a Member State for production of evidence from
+301 another Member State shall be enforced in the latter State,
+302 according to the practice and procedure of that court
+
+SB 152 11
+303 applicable to subpoenas issued in the proceedings pending
+304 before it.
+305 d. The issuing authority shall pay any witness fees,
+306 travel expenses, mileage, and other fees required by the
+307 service statutes of the State where the witnesses or
+308 evidence are located;
+309 3. Unless otherwise prohibited by State law, recover
+310 from the Licensee the costs of investigations and
+311 disposition of cases resulting from any Adverse Action taken
+312 against that Licensee;
+313 4. Notwithstanding subsection 6.D.2., a Member State
+314 may not issue a subpoena to gather evidence of conduct in
+315 another Member State that is lawful in such other Member
+316 State for the purpose of taking Adverse Action against a
+317 Licensee's Compact Privilege or application for a Compact
+318 Privilege in that Member State; and
+319 5. Nothing in this Compact authorizes a Member State
+320 to impose discipline against a Respiratory Therapist's
+321 Compact Privilege in that Member State for the individual's
+322 otherwise lawful practice in another State.
+323 E. Joint Investigations
+324 1. In addition to the authority granted to a Member
+325 State by its respective Respiratory Therapy Practice act or
+326 other applicable state law, a Member State may participate
+327 with other Member States in joint investigations of
+328 Licensees, provided, however, that a Member State receiving
+329 such a request has no obligation to respond to any subpoena
+330 issued regarding an investigation of conduct or practice
+331 that was lawful in a Member State at the time it was
+332 undertaken.
+333 2. Member States shall share any Significant
+334 Investigative Information, litigation, or compliance
+
+SB 152 12
+335 materials in furtherance of any joint or individual
+336 investigation initiated under the Compact. In sharing such
+337 information between Member State Respiratory Therapy
+338 Licensing Authorities, all information obtained shall be
+339 kept confidential, except as otherwise mutually agreed upon
+340 by the sharing and receiving Member State(s).
+341 F. Nothing in this Compact may permit a Member State
+342 to take any Adverse Action against a Licensee or holder of a
+343 Compact Privilege for conduct or practice that was legal in
+344 the Member State at the time it was undertaken.
+345 G. Nothing in this Compact may permit a Member State
+346 to take disciplinary action against a Licensee or holder of
+347 a Compact Privilege for conduct or practice that was legal
+348 in the Member State at the time it was undertaken.
+349 SECTION 7. ESTABLISHMENT OF THE RESPIRATORY CARE INTERSTATE
+350 COMPACT COMMISSION
+351 A. The Compact Member States hereby create and
+352 establish a joint government agency, whose membership
+353 consists of all Member States that have enacted the Compact,
+354 known as the Respiratory Care Interstate Compact
+355 Commission. The Commission is an instrumentality of the
+356 Compact Member States acting jointly and not an
+357 instrumentality of any one State. The Commission shall come
+358 into existence on or after the effective date of the
+359 Compact, as set forth in Section 11.
+360 B. Membership, Voting, and Meetings
+361 1. Each Member State shall have and be limited to one
+362 (1) Commissioner selected by that Member State's Respiratory
+363 Therapy Licensing Authority.
+364 2. The Commissioner shall be an administrator or their
+365 designated staff member of the Member State's Respiratory
+366 Therapy Licensing Authority.
+
+SB 152 13
+367 3. The Commission shall by Rule or bylaw establish a
+368 term of office for Commissioners and may by Rule or bylaw
+369 establish term limits.
+370 4. The Commission may recommend to a Member State the
+371 removal or suspension of any Commissioner from office.
+372 5. A Member State's Respiratory Therapy Licensing
+373 Authority shall fill any vacancy of its Commissioner
+374 occurring on the Commission within sixty (60) days of the
+375 vacancy.
+376 6. Each Commissioner shall be entitled to one vote on
+377 all matters before the Commission requiring a vote by
+378 Commissioners.
+379 7. A Commissioner shall vote in person or by such
+380 other means as provided in the bylaws. The bylaws may
+381 provide for Commissioners to meet by telecommunication,
+382 videoconference, or other means of communication.
+383 8. The Commission shall meet at least once during each
+384 calendar year. Additional meetings may be held as set forth
+385 in the bylaws.
+386 C. The Commission shall have the following powers:
+387 1. Establish and amend the fiscal year of the
+388 Commission;
+389 2. Establish and amend bylaws and policies, including
+390 but not limited to, a code of conduct and conflict of
+391 interest;
+392 3. Establish and amend Rules, which shall be binding
+393 in all Member States;
+394 4. Maintain its financial records in accordance with
+395 the bylaws;
+396 5. Meet and take such actions as are consistent with
+397 the provisions of this Compact, the Commission's Rules, and
+398 the bylaws;
+
+SB 152 14
+399 6. Initiate and conduct legal proceedings or actions
+400 in the name of the Commission, provided that the standing of
+401 any Respiratory Therapy Licensing Authority to sue or be
+402 sued under applicable law shall not be affected;
+403 7. Maintain and certify records and information
+404 provided to a Member State as the authenticated business
+405 records of the Commission, and designate an agent to do so
+406 on the Commission's behalf;
+407 8. Purchase and maintain insurance and bonds;
+408 9. Accept or contract for services of personnel,
+409 including, but not limited to, employees of a Member State;
+410 10. Conduct an annual financial review;
+411 11. Hire employees, elect or appoint officers, fix
+412 compensation, define duties, grant such individuals
+413 appropriate authority to carry out the purposes of the
+414 Compact, and establish the Commission's personnel policies
+415 and programs relating to conflicts of interest,
+416 qualifications of personnel, and other related personnel
+417 matters;
+418 12. Assess and collect fees;
+419 13. Accept any and all appropriate gifts, donations,
+420 grants of money, other sources of revenue, equipment,
+421 supplies, materials, and services, and receive, utilize, and
+422 dispose of the same, provided that at all times:
+423 a. The Commission shall avoid any appearance of
+424 impropriety; and
+425 b. The Commission shall avoid any appearance of
+426 conflict of interest;
+427 14. Lease, purchase, retain, own, hold, improve, or
+428 use any property, real, personal, or mixed, or any undivided
+429 interest therein;
+
+SB 152 15
+430 15. Sell, convey, mortgage, pledge, lease, exchange,
+431 abandon, or otherwise dispose of any property real,
+432 personal, or mixed;
+433 16. Establish a budget and make expenditures;
+434 17. Borrow money in a fiscally responsible manner;
+435 18. Appoint committees, including standing committees,
+436 composed of Commissioners, State regulators, State
+437 legislators or their representatives, consumer
+438 representatives, and such other interested persons as may be
+439 designated in this Compact and the bylaws;
+440 19. Provide and receive information from, and
+441 cooperate with, law enforcement agencies;
+442 20. Establish and elect an Executive Committee,
+443 including a chair, vice-chair, secretary, treasurer, and
+444 such other offices as the Commission shall establish by Rule
+445 or bylaw;
+446 21. Enter into contracts or arrangements for the
+447 management of the affairs of the Commission;
+448 22. Determine whether a State's adopted language is
+449 materially different from the Model Compact language such
+450 that the State would not qualify for participation in the
+451 Compact; and
+452 23. Perform such other functions as may be necessary
+453 or appropriate to achieve the purposes of this Compact.
+454 D. The Executive Committee
+455 1. The Executive Committee shall have the power to act
+456 on behalf of the Commission according to the terms of this
+457 Compact. The powers, duties, and responsibilities of the
+458 Executive Committee shall include:
+459 a. Overseeing the day-to-day activities of the
+460 administration of the Compact, including enforcement and
+
+SB 152 16
+461 compliance with the provisions of the Compact, its Rules and
+462 bylaws, and other such duties as deemed necessary;
+463 b. Recommending to the Commission changes to the Rules
+464 or bylaws, changes to this Compact legislation, fees charged
+465 to Compact Member States, fees charged to Licensees, and
+466 other fees;
+467 c. Ensuring Compact administration services are
+468 appropriately provided, including by contract;
+469 d. Preparing and recommending the budget;
+470 e. Maintaining financial records on behalf of the
+471 Commission;
+472 f. Monitoring Compact compliance of Member States and
+473 providing compliance reports to the Commission;
+474 g. Establishing additional committees as necessary;
+475 h. Exercising the powers and duties of the Commission
+476 during the interim between Commission meetings, except for
+477 adopting or amending Rules, adopting or amending bylaws, and
+478 exercising any other powers and duties expressly reserved to
+479 the Commission by Rule or bylaw; and
+480 i. Performing other duties as provided in the Rules or
+481 bylaws of the Commission.
+482 2. The Executive Committee shall be composed of up to
+483 nine (9) members, as further set forth in the bylaws of the
+484 Commission:
+485 a. Seven (7) voting members who are elected by the
+486 Commission from the current membership of the Commission; and
+487 b. Two (2) ex-officio, non-voting members.
+488 3. The Commission may remove any member of the
+489 Executive Committee as provided in the Commission's bylaws.
+490 4. The Executive Committee shall meet at least
+491 annually.
+
+SB 152 17
+492 a. Executive Committee meetings shall be open to the
+493 public, except that the Executive Committee may meet in a
+494 closed, non-public meeting as provided in subsection 7.F.4
+495 below;
+496 b. The Executive Committee shall give advance notice
+497 of its meetings, posted on its website and as determined to
+498 provide notice to persons with an interest in the business
+499 of the Commission; and
+500 c. The Executive Committee may hold a special meeting
+501 in accordance with subsection 7.F.2 below.
+502 E. The Commission shall adopt and provide to the
+503 Member States an annual report.
+504 F. Meetings of the Commission
+505 1. All meetings of the Commission that are not closed
+506 pursuant to subsection 7.F.4 shall be open to the public.
+507 Notice of public meetings shall be posted on the
+508 Commission's website at least thirty (30) days prior to the
+509 public meeting.
+510 2. Notwithstanding subsection 7.F.1, the Commission
+511 may convene an emergency public meeting by providing at
+512 least twenty-four (24) hours prior notice on the
+513 Commission's website, and any other means as provided in the
+514 Commission's Rules, for any of the reasons it may dispense
+515 with notice of proposed rulemaking under subsection 9.G.
+516 The Commission's legal counsel shall certify that one of the
+517 reasons justifying an emergency public meeting has been met.
+518 3. Notice of all Commission meetings shall provide the
+519 time, date, and location of the meeting, and if the meeting
+520 is to be held or accessible via telecommunication, video
+521 conference, or other electronic means, the notice shall
+522 include the mechanism for access to the meeting.
+
+SB 152 18
+523 4. The Commission or the Executive Committee may
+524 convene in a closed, non-public meeting for the Commission
+525 or Executive Committee to receive or solicit legal advice or
+526 to discuss:
+527 a. Non-compliance of a Member State with its
+528 obligations under the Compact;
+529 b. The employment, compensation, discipline or other
+530 matters, or practices or procedures related to specific
+531 employees;
+532 c. Current or threatened discipline of a Licensee or
+533 Compact Privilege holder by the Commission or by a Member
+534 State's Respiratory Therapy Licensing Authority;
+535 d. Current, threatened, or reasonably anticipated
+536 litigation;
+537 e. Negotiation of contracts for the purchase, lease,
+538 or sale of goods, services, or real estate;
+539 f. Accusing any person of a crime or formally
+540 censuring any person;
+541 g. Trade secrets or commercial or financial
+542 information that is privileged or confidential;
+543 h. Information of a personal nature where disclosure
+544 would constitute a clearly unwarranted invasion of personal
+545 privacy;
+546 i. Investigative records compiled for law enforcement
+547 purposes;
+548 j. Information related to any investigative reports
+549 prepared by or on behalf of or for use of the Commission or
+550 other committee charged with responsibility of investigation
+551 or determination of compliance issues pursuant to the
+552 Compact;
+553 k. Legal advice;
+
+SB 152 19
+554 l. Matters specifically exempted from disclosure by
+555 federal or Member State law; or
+556 m. Other matters as promulgated by the Commission by
+557 Rule.
+558 5. If a meeting, or portion of a meeting, is closed,
+559 the presiding officer shall state that the meeting will be
+560 closed and reference each relevant exempting provision, and
+561 such reference shall be recorded in the minutes.
+562 6. The Commission shall keep minutes in accordance
+563 with Commission Rules and bylaws. All documents considered
+564 in connection with an action shall be identified in such
+565 minutes. All minutes and documents of a closed meeting
+566 shall remain under seal, subject to release only by a
+567 majority vote of the Commission or order of a court of
+568 competent jurisdiction.
+569 G. Financing of the Commission
+570 1. The Commission shall pay, or provide for the
+571 payment of, the reasonable expenses of its establishment,
+572 organization, and ongoing activities.
+573 2. The Commission may accept any and all appropriate
+574 revenue sources as provided herein.
+575 3. The Commission may levy on and collect an annual
+576 assessment from each Member State and impose fees on
+577 Licensees of Member States to whom it grants a Compact
+578 Privilege to cover the cost of the operations and activities
+579 of the Commission and its staff. The aggregate annual
+580 assessment amount for Member States, if any, shall be
+581 allocated based upon a formula that the Commission shall
+582 promulgate by Rule.
+583 4. The Commission shall not incur obligations of any
+584 kind prior to securing the funds or a loan adequate to meet
+585 the same, nor shall the Commission pledge the credit of any
+
+SB 152 20
+586 of the Member States, except by and with the authority of
+587 the Member State.
+588 5. The Commission shall keep accurate accounts of all
+589 receipts and disbursements. The receipts and disbursements
+590 of the Commission shall be subject to the financial review
+591 and accounting procedures established under its bylaws.
+592 However, all receipts and disbursements of funds handled by
+593 the Commission shall be subject to an annual financial
+594 review by a certified or licensed public accountant, and the
+595 report of the financial review shall be included in and
+596 become part of the annual report of the Commission.
+597 H. Qualified Immunity, Defense, and Indemnification
+598 1. Nothing herein shall be construed as a limitation
+599 on the liability of any Licensee for professional
+600 malpractice or misconduct, which shall be governed solely by
+601 any other applicable state laws.
+602 2. The Member States, Commissioners, officers,
+603 executive directors, employees, and agents of the Commission
+604 shall be immune from suit and liability, both personally and
+605 in their official capacity, for any claim for damage to or
+606 loss of property, personal injury, or other civil liability
+607 caused by or arising out of any actual or alleged act,
+608 error, or omission that occurred, or that the person against
+609 whom the claim is made had a reasonable basis for believing
+610 occurred within the scope of Commission employment, duties,
+611 or responsibilities; provided that nothing in this
+612 subsection shall be construed to protect any such person
+613 from suit or liability for any damage, loss, injury, or
+614 liability caused by the intentional or willful or wanton
+615 misconduct of that person. The procurement of insurance of
+616 any type by the Commission shall not in any way compromise
+617 or limit the immunity granted hereunder.
+
+SB 152 21
+618 3. The Commission shall defend any Commissioner,
+619 officer, executive director, employee, and agent of the
+620 Commission in any civil action seeking to impose liability
+621 arising out of any actual or alleged act, error, or omission
+622 that occurred within the scope of Commission employment,
+623 duties, or responsibilities, or as determined by the
+624 Commission that the person against whom the claim is made
+625 had a reasonable basis for believing occurred within the
+626 scope of Commission employment, duties, or responsibilities;
+627 provided that nothing herein shall be construed to prohibit
+628 that person from retaining their own counsel at their own
+629 expense; and provided further, that the actual or alleged
+630 act, error, or omission did not result from that person's
+631 intentional or willful or wanton misconduct.
+632 4. The Commission shall indemnify and hold harmless
+633 any Commissioner, member, officer, executive director,
+634 employee, and agent of the Commission for the amount of any
+635 settlement or judgment obtained against that person arising
+636 out of any actual or alleged act, error, or omission that
+637 occurred within the scope of Commission employment, duties,
+638 or responsibilities, or that such person had a reasonable
+639 basis for believing occurred within the scope of Commission
+640 employment, duties, or responsibilities, provided that the
+641 actual or alleged act, error, or omission did not result
+642 from the intentional or willful or wanton misconduct of that
+643 person.
+644 5. Nothing in this Compact shall be interpreted to
+645 waive or otherwise abrogate a Member State's state action
+646 immunity or state action affirmative defense with respect to
+647 antitrust claims under the Sherman Act, Clayton Act, or any
+648 other State or federal antitrust or anticompetitive law or
+649 regulation.
+
+SB 152 22
+650 6. Nothing in this Compact shall be construed to be a
+651 waiver of sovereign immunity by the Member States or by the
+652 Commission.
+653 SECTION 8. DATA SYSTEM
+654 A. The Commission shall provide for the development,
+655 maintenance, operation, and utilization of a coordinated
+656 database and reporting system containing licensure, Adverse
+657 Action, and the presence of Significant Investigative
+658 Information.
+659 B. Notwithstanding any other provision of State law to
+660 the contrary, a Member State shall submit a uniform data set
+661 to the Data System as required by the Rules of the
+662 Commission, including but not limited to:
+663 1. Identifying information;
+664 2. Licensure data;
+665 3. Adverse Actions against a Licensee, license
+666 applicant, or Compact Privilege holder and information
+667 related thereto;
+668 4. Non-confidential information related to Alternative
+669 Program participation, the beginning and ending dates of
+670 such participation, and other information related to such
+671 participation not made confidential under Member State law;
+672 5. Any denial of application for licensure, and the
+673 reason(s) for such denial;
+674 6. The presence of current Significant Investigative
+675 Information; and
+676 7. Other information that may facilitate the
+677 administration of this Compact or the protection of the
+678 public, as determined by the Rules of the Commission.
+679 C. No Member State shall submit any information which
+680 constitutes criminal history record information, as defined
+
+SB 152 23
+681 by applicable federal law, to the Data System established
+682 hereunder.
+683 D. The records and information provided to a Member
+684 State pursuant to this Compact or through the Data System,
+685 when certified by the Commission or an agent thereof, shall
+686 constitute the authenticated business records of the
+687 Commission, and shall be entitled to any associated hearsay
+688 exception in any relevant judicial, quasi-judicial, or
+689 administrative proceedings in a Member State.
+690 E. Significant Investigative Information pertaining to
+691 a Licensee in any Member State will only be available to
+692 other Member States.
+693 F. It is the responsibility of the Member States to
+694 report any Adverse Action against a Licensee and to monitor
+695 the database to determine whether Adverse Action has been
+696 taken against a Licensee. Adverse Action information
+697 pertaining to a Licensee in any Member State will be
+698 available to any other Member State.
+699 G. Member States contributing information to the Data
+700 System may designate information that may not be shared with
+701 the public without the express permission of the
+702 contributing State.
+703 H. Any information submitted to the Data System that
+704 is subsequently expunged pursuant to federal law or the laws
+705 of the Member State contributing the information shall be
+706 removed from the Data System.
+707 SECTION 9. RULEMAKING
+708 A. The Commission shall promulgate reasonable Rules in
+709 order to effectively and efficiently implement and
+710 administer the purposes and provisions of the Compact. A
+711 Rule shall be invalid and have no force or effect only if a
+712 court of competent jurisdiction holds that the Rule is
+
+SB 152 24
+713 invalid because the Commission exercised its rulemaking
+714 authority in a manner that is beyond the scope and purposes
+715 of the Compact, or the powers granted hereunder, or based
+716 upon another applicable standard of review.
+717 B. For purposes of the Compact, the Rules of the
+718 Commission shall have the force of law in each Member State.
+719 C. The Commission shall exercise its rulemaking powers
+720 pursuant to the criteria set forth in this section and the
+721 Rules adopted thereunder. Rules shall become binding as of
+722 the date specified in each Rule.
+723 D. If a majority of the legislatures of the Member
+724 States rejects a Rule or portion of a Rule, by enactment of
+725 a statute or resolution in the same manner used to adopt the
+726 Compact within four (4) years of the date of adoption of the
+727 Rule, then such Rule shall have no further force and effect
+728 in any Member State.
+729 E. Rules shall be adopted at a regular or special
+730 meeting of the Commission.
+731 F. Prior to adoption of a proposed Rule, the
+732 Commission shall hold a public hearing and allow persons to
+733 provide oral and written comments, data, facts, opinions,
+734 and arguments.
+735 G. Prior to adoption of a proposed Rule by the
+736 Commission, and at least thirty (30) days in advance of the
+737 meeting at which the Commission will hold a public hearing
+738 on the proposed Rule, the Commission shall provide a notice
+739 of proposed rulemaking:
+740 1. On the website of the Commission or other publicly
+741 accessible platform;
+742 2. To persons who have requested notice of the
+743 Commission's notices of proposed rulemaking; and
+
+SB 152 25
+744 3. In such other way(s) as the Commission may by Rule
+745 specify.
+746 H. The notice of proposed rulemaking shall include:
+747 1. The time, date, and location of the public hearing
+748 at which the Commission will hear public comments on the
+749 proposed Rule and, if different, the time, date, and
+750 location of the meeting where the Commission will consider
+751 and vote on the proposed Rule;
+752 2. If the hearing is held via telecommunication, video
+753 conference, or other electronic means, the Commission shall
+754 include the mechanism for access to the hearing in the
+755 notice of proposed rulemaking;
+756 3. The text of the proposed Rule and the reason
+757 therefor;
+758 4. A request for comments on the proposed Rule from
+759 any interested person; and
+760 5. The manner in which interested persons may submit
+761 written comments.
+762 I. All hearings will be recorded. A copy of the
+763 recording and all written comments and documents received by
+764 the Commission in response to the proposed Rule shall be
+765 available to the public.
+766 J. Nothing in this section shall be construed as
+767 requiring a separate hearing on each Rule. Rules may be
+768 grouped for the convenience of the Commission at hearings
+769 required by this section.
+770 K. The Commission shall, by majority vote of all
+771 Commissioners, take final action on the proposed Rule based
+772 on the rulemaking record and the full text of the Rule.
+773 1. The Commission may adopt changes to the proposed
+774 Rule provided the changes are consistent with the original
+775 purpose of the proposed Rule.
+
+SB 152 26
+776 2. The Commission shall provide an explanation of the
+777 reasons for substantive changes made to the proposed Rule as
+778 well as reasons for substantive changes not made that were
+779 recommended by commenters.
+780 3. The Commission shall determine a reasonable
+781 effective date for the Rule. Except for an emergency as
+782 provided in subsection 9.L, the effective date of the Rule
+783 shall be no sooner than thirty (30) days after issuing the
+784 notice that it adopted or amended the Rule.
+785 L. Upon determination that an emergency exists, the
+786 Commission may consider and adopt an emergency Rule with
+787 twenty-four (24) hours' notice, and with opportunity to
+788 comment, provided that the usual rulemaking procedures
+789 provided in the Compact and in this section shall be
+790 retroactively applied to the Rule as soon as reasonably
+791 possible, in no event later than ninety (90) days after the
+792 effective date of the Rule. For the purposes of this
+793 provision, an emergency Rule is one that must be adopted
+794 immediately in order to:
+795 1. Meet an imminent threat to public health, safety,
+796 or welfare;
+797 2. Prevent a loss of Commission or Member State funds;
+798 3. Meet a deadline for the promulgation of a Rule that
+799 is established by federal law or Rule; or
+800 4. Protect public health and safety.
+801 M. The Commission or an authorized committee of the
+802 Commission may direct revisions to a previously adopted Rule
+803 for purposes of correcting typographical errors, errors in
+804 format, errors in consistency, or grammatical errors.
+805 Public notice of any revisions shall be posted on the
+806 website of the Commission. The revision shall be subject to
+807 challenge by any person for a period of thirty (30) days
+
+SB 152 27
+808 after posting. The revision may be challenged only on
+809 grounds that the revision results in a material change to a
+810 Rule. A challenge shall be made in writing and delivered to
+811 the Commission prior to the end of the notice period. If no
+812 challenge is made, the revision will take effect without
+813 further action. If the revision is challenged, the revision
+814 may not take effect without the approval of the Commission.
+815 N. No Member State's rulemaking process or procedural
+816 requirements shall apply to the Commission.
+817 1. The Commission shall have no authority over any
+818 Member State's rulemaking process or procedural requirements
+819 that do not pertain to the Compact.
+820 O. Nothing in this Compact, nor any Rule or regulation
+821 of the Commission, shall be construed to limit, restrict, or
+822 in any way reduce the ability of a Member State to enact and
+823 enforce laws, regulations, or other Rules related to the
+824 Practice of Respiratory Therapy in that State, where those
+825 laws, regulations, or other Rules are not inconsistent with
+826 the provisions of this Compact.
+827 SECTION 10. OVERSIGHT, DISPUTE RESOLUTION, AND ENFORCEMENT
+828 A. Oversight
+829 1. The executive and judicial branches of State
+830 government in each Member State shall enforce this Compact
+831 and take all actions necessary and appropriate to implement
+832 the Compact.
+833 2. Venue is proper and judicial proceedings by or
+834 against the Commission shall be brought solely and
+835 exclusively in a court of competent jurisdiction where the
+836 principal office of the Commission is located. The
+837 Commission may waive venue and jurisdictional defenses to
+838 the extent it adopts or consents to participate in
+839 alternative dispute resolution proceedings. Nothing herein
+
+SB 152 28
+840 shall affect or limit the selection or propriety of venue in
+841 any action against a Licensee for professional malpractice,
+842 misconduct, or any such similar matter.
+843 3. The Commission shall be entitled to receive service
+844 of process in any proceeding regarding the enforcement or
+845 interpretation of the Compact and shall have standing to
+846 intervene in such a proceeding for all purposes. Failure to
+847 provide the Commission service of process shall render a
+848 judgment or order void as to the Commission, this Compact,
+849 or promulgated Rules.
+850 B. Default, Technical Assistance, and Termination
+851 1. If the Commission determines that a Member State
+852 has defaulted in the performance of its obligations or
+853 responsibilities under this Compact or the promulgated
+854 Rules, the Commission shall provide written notice to the
+855 defaulting State. The notice of default shall describe the
+856 default, the proposed means of curing the default, and any
+857 other action that the Commission may take, and shall offer
+858 training and specific technical assistance regarding the
+859 default.
+860 2. The Commission shall provide a copy of the notice
+861 of default to the other Member States.
+862 C. If a State in default fails to cure the default,
+863 the defaulting State may be terminated from the Compact upon
+864 an affirmative vote of a majority of the Commissioners of
+865 the Member States, and all rights, privileges, and benefits
+866 conferred on that State by this Compact may be terminated on
+867 the effective date of termination. A cure of the default
+868 does not relieve the offending State of obligations or
+869 liabilities incurred during the period of default.
+870 D. Termination of membership in the Compact shall be
+871 imposed only after all other means of securing compliance
+
+SB 152 29
+872 have been exhausted. Notice of intent to suspend or
+873 terminate shall be given by the Commission to the governor,
+874 the majority and minority leaders of the defaulting State's
+875 legislature, the defaulting State's Respiratory Therapy
+876 Licensing Authority and each of the Member States'
+877 Respiratory Therapy Licensing Authorities.
+878 E. A State that has been terminated is responsible for
+879 all assessments, obligations, and liabilities incurred
+880 through the effective date of termination, including
+881 obligations that extend beyond the effective date of
+882 termination, if necessary.
+883 F. Upon the termination of a State's membership from
+884 this Compact, that State shall immediately provide notice to
+885 all Licensees and Compact Privilege holders (of which the
+886 Commission has a record) within that State of such
+887 termination. The terminated State shall continue to
+888 recognize all licenses granted pursuant to this Compact for
+889 a minimum of one hundred eighty (180) days after the date of
+890 said notice of termination.
+891 G. The Commission shall not bear any costs related to
+892 a State that is found to be in default or that has been
+893 terminated from the Compact, unless agreed upon in writing
+894 between the Commission and the defaulting State.
+895 H. The defaulting State may appeal the action of the
+896 Commission by petitioning the United States District Court
+897 for the District of Columbia or the federal district where
+898 the Commission has its principal offices. The prevailing
+899 party shall be awarded all costs of such litigation,
+900 including reasonable attorney's fees.
+901 I. Dispute Resolution
+902 1. Upon request by a Member State, the Commission
+903 shall attempt to resolve disputes related to the Compact
+
+SB 152 30
+904 that arise among Member States and between Member and non-
+905 Member States.
+906 2. The Commission shall promulgate a Rule providing
+907 for both mediation and binding dispute resolution for
+908 disputes, as appropriate.
+909 J. Enforcement
+910 1. By majority vote, as may be further provided by
+911 Rule, the Commission may initiate legal action against a
+912 Member State in default in the United States District Court
+913 for the District of Columbia or the federal district where
+914 the Commission has its principal offices to enforce
+915 compliance with the provisions of the Compact and its
+916 promulgated Rules. A Member State by enactment of this
+917 Compact consents to venue and jurisdiction in such court for
+918 the purposes set forth herein. The relief sought may
+919 include both injunctive relief and damages. In the event
+920 judicial enforcement is necessary, the prevailing party
+921 shall be awarded all costs of such litigation, including
+922 reasonable attorney's fees. The remedies herein shall not
+923 be the exclusive remedies of the Commission. The Commission
+924 may pursue any other remedies available under federal or the
+925 defaulting Member State's law.
+926 2. A Member State may initiate legal action against
+927 the Commission in the United States District Court for the
+928 District of Columbia or the federal district where the
+929 Commission has its principal offices to enforce compliance
+930 with the provisions of the Compact and its promulgated
+931 Rules. The relief sought may include both injunctive relief
+932 and damages. In the event judicial enforcement is
+933 necessary, the prevailing party shall be awarded all costs
+934 of such litigation, including reasonable attorney's fees.
+
+SB 152 31
+935 3. No person other than a Member State shall enforce
+936 this Compact against the Commission.
+937 SECTION 11. EFFECTIVE DATE, WITHDRAWAL, AND AMENDMENT
+938 A. The Compact shall come into effect on the date on
+939 which the Compact statute is enacted into law in the seventh
+940 Member State ("Effective Date").
+941 1. On or after the Effective Date of the Compact, the
+942 Commission shall convene and review the enactment of each of
+943 the first seven (7) Member States ("Charter Member States")
+944 to determine if the statute enacted by each such Charter
+945 Member State is materially different than the Model Compact.
+946 a. A Charter Member State whose enactment is found to
+947 be materially different from the Model Compact shall be
+948 entitled to the default process set forth in Section 10.
+949 b. If any Member State is later found to be in
+950 default, is terminated, or withdraws from the Compact, the
+951 Commission shall remain in existence and the Compact shall
+952 remain in effect even if the number of Member States should
+953 be less than seven (7).
+954 2. Member States enacting the Compact subsequent to
+955 the seven (7) initial Charter Member States shall be subject
+956 to the process set forth herein and Commission Rule to
+957 determine if their enactments are materially different from
+958 the Model Compact and whether they qualify for participation
+959 in the Compact.
+960 3. All actions taken for the benefit of the Commission
+961 or in furtherance of the purposes of the administration of
+962 the Compact prior to the effective date of the Compact or
+963 the Commission coming into existence shall be considered to
+964 be actions of the Commission unless specifically repudiated
+965 by the Commission. The Commission shall own and have all
+966 rights to any intellectual property developed on behalf or
+
+SB 152 32
+967 in furtherance of the Commission by individuals or entities
+968 involved in organizing or establishing the Commission, as
+969 may be further set forth in Rules of the Commission.
+970 4. Any State that joins the Compact subsequent to the
+971 Commission's initial adoption of the Rules and bylaws shall
+972 be subject to the Rules and bylaws as they exist on the date
+973 on which the Compact becomes law in that State. Any Rule
+974 that has been previously adopted by the Commission shall
+975 have the full force and effect of law on the date the
+976 Compact becomes law in that State.
+977 B. Any Member State may withdraw from this Compact by
+978 enacting a statute repealing the same.
+979 1. A Member State's withdrawal shall not take effect
+980 until one hundred eighty (180) days after enactment of the
+981 repealing statute.
+982 2. Withdrawal shall not affect the continuing
+983 requirement of the withdrawing State's Respiratory Therapy
+984 Licensing Authority to comply with the investigative and
+985 Adverse Action reporting requirements of this Compact prior
+986 to the effective date of withdrawal.
+987 3. Upon the enactment of a statute withdrawing from
+988 this Compact, a State shall immediately provide notice of
+989 such withdrawal to all Licensees and Compact Privilege
+990 holders (of which the Commission has a record) within that
+991 State. Notwithstanding any subsequent statutory enactment
+992 to the contrary, such withdrawing State shall continue to
+993 recognize all licenses granted pursuant to this Compact for
+994 a minimum of one hundred eighty (180) days after the date of
+995 such notice of withdrawal.
+996 C. Nothing contained in this Compact shall be
+997 construed to invalidate or prevent any licensure agreement
+998 or other cooperative arrangement between a Member State and
+
+SB 152 33
+999 a non-Member State that does not conflict with the
+1000 provisions of this Compact.
+1001 D. This Compact may be amended by the Member States.
+1002 No amendment to this Compact shall become effective and
+1003 binding upon any Member State until it is enacted into the
+1004 laws of all Member States.
+1005 SECTION 12. CONSTRUCTION AND SEVERABILITY
+1006 A. This Compact and the Commission's rulemaking
+1007 authority shall be liberally construed so as to effectuate
+1008 the purposes and the implementation and administration of
+1009 the Compact. Provisions of the Compact expressly
+1010 authorizing or requiring the promulgation of Rules shall not
+1011 be construed to limit the Commission's rulemaking authority
+1012 solely for those purposes.
+1013 B. The provisions of this Compact shall be severable,
+1014 and if any phrase, clause, sentence, or provision of this
+1015 Compact is held by a court of competent jurisdiction to be
+1016 contrary to the constitution of any Member State, a State
+1017 seeking participation in the Compact, or of the United
+1018 States, or the applicability thereof to any government,
+1019 agency, person, or circumstance is held to be
+1020 unconstitutional by a court of competent jurisdiction, the
+1021 validity of the remainder of this Compact and the
+1022 applicability thereof to any other government, agency,
+1023 person, or circumstance shall not be affected thereby.
+1024 C. Notwithstanding subsection 12.B, the Commission may
+1025 deny a State's participation in the Compact or, in
+1026 accordance with the requirements of Section 10, terminate a
+1027 Member State's participation in the Compact, if it
+1028 determines that a constitutional requirement of a Member
+1029 State is a material departure from the Compact. Otherwise,
+1030 if this Compact shall be held to be contrary to the
+
+SB 152 34
+1031 constitution of any Member State, the Compact shall remain
+1032 in full force and effect as to the remaining Member States
+1033 and in full force and effect as to the Member State affected
+1034 as to all severable matters.
+1035 SECTION 13. CONSISTENT EFFECT AND CONFLICT WITH OTHER STATE
+1036 LAWS
+1037 A. Nothing herein shall prevent or inhibit the
+1038 enforcement of any other law of a Member State that is not
+1039 inconsistent with the Compact.
+1040 B. Any laws, statutes, regulations, or other legal
+1041 requirements in a Member State in conflict with the Compact
+1042 are superseded to the extent of the conflict, including any
+1043 subsequently enacted State laws.
+1044 C. All permissible agreements between the Commission
+1045 and the Member States are binding in accordance with their
+1046 terms.
+1047 D. Other than as expressly set forth herein, nothing
+1048 in this Compact will impact initial licensure.
+✓

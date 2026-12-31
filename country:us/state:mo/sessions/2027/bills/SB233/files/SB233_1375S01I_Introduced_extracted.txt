@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - 1375S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 233
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SHARPE.
+1375S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 361, RSMo, by adding thereto one new section relating to financial institutions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 361, RSMo, is amended by adding thereto
+2 one new section, to be known as section 361.1300, to read as
+3 follows:
+1 361.1300. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Financial institution", a bank, savings and loan
+4 association, trust company, credit union, or any other
+5 entity that directly or indirectly holds an account
+6 belonging to a consumer that is organized and operating
+7 according to the laws of any state, the District of
+8 Columbia, or the United States that is lawfully operating
+9 within this state;
+10 (2) "Regulatory agency", any regulatory or
+11 administrative officer or body existing under the laws or
+12 constitution of any state or the United States with
+13 jurisdiction with regard to the activities and operations of
+14 financial institutions. This term includes, but is not
+15 limited to, the following:
+16 (a) The Missouri division of finance, and any
+17 successor agency;
+
+SB 233 2
+18 (b) The Missouri division of credit unions, and any
+19 successor division;
+20 (c) The federal Consumer Financial Protection Bureau,
+21 and any successor agency;
+22 (d) The National Credit Union Administration, and its
+23 successors;
+24 (e) The federal Office of the Comptroller of the
+25 Currency, and its successors;
+26 (f) The Federal Deposit Insurance Corporation and its
+27 successors; and
+28 (g) The United States Department of Justice, and its
+29 successors;
+30 (3) "Written guidance", a record developed by a
+31 regulatory agency that states the regulatory agency's
+32 current interpretation or implementation of law, or that
+33 describes how the regulatory agency will exercise
+34 discretionary functions, including promulgated rules and
+35 regulations, appendices to any rules and regulations, sample
+36 forms provided in such appendices or by a regulatory agency,
+37 advisory opinions, regulatory notices, guidance documents,
+38 manuals, interpretative memoranda, staff instructions,
+39 policy statements, circulars, bulletins and industry letters
+40 issued pursuant to section 361.106.
+41 2. (1) Notwithstanding any other provision of law to
+42 the contrary, a financial institution shall not be civilly
+43 liable under the laws of this state for any act or omission
+44 made in compliance with or in good faith reliance on any
+45 written guidance regardless of whether after such act or
+46 omission, such written guidance is modified, rescinded, or
+47 is held to be invalid by a court.
+48 (2) Notwithstanding subdivision (1) of this
+49 subsection, no action or proceeding shall be barred when the
+
+SB 233 3
+50 act or omission of the financial institution constituted
+51 fraudulent activity, intentional misconduct, wanton or
+52 willful conduct, or gross negligence.
+53 3. This section does not apply to the extent that any
+54 statute, regulation, or treaty of the United States preempts
+55 it.
+56 4. Nothing in this section shall be construed to
+57 impair, limit, or affect the authority of the federal or any
+58 state government, and any regulatory agencies thereof, to
+59 bring any civil, criminal, or administrative enforcement
+60 action.
+✓

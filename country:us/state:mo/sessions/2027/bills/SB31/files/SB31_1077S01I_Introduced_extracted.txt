@@ -1,0 +1,789 @@
+Title: 
+Official Title: 
+Source: versions - 1077S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 31
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+1077S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 144.810 and 393.130, RSMo, and to enact in lieu thereof two new sections
+relating to the regulation of large load electric customers.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 144.810 and 393.130, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 393.130 and 393.325, to read as follows:
+1 393.130. 1. Every gas corporation, every electrical
+2 corporation, every water corporation, and every sewer
+3 corporation shall furnish and provide such service
+4 instrumentalities and facilities as shall be safe and
+5 adequate and in all respects just and reasonable. All
+6 charges made or demanded by any such gas corporation,
+7 electrical corporation, water corporation or sewer
+8 corporation for gas, electricity, water, sewer or any
+9 service rendered or to be rendered shall be just and
+10 reasonable and not more than allowed by law or by order or
+11 decision of the commission. Every unjust or unreasonable
+12 charge made or demanded for gas, electricity, water, sewer
+13 or any such service, or in connection therewith, or in
+14 excess of that allowed by law or by order or decision of the
+15 commission is prohibited.
+16 2. No gas corporation, electrical corporation, water
+17 corporation or sewer corporation shall directly or
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 31 2
+18 indirectly by any special rate, rebate, drawback or other
+19 device or method, charge, demand, collect or receive from
+20 any person or corporation a greater or less compensation for
+21 gas, electricity, water, sewer or for any service rendered
+22 or to be rendered or in connection therewith, except as
+23 authorized in this chapter, than it charges, demands,
+24 collects or receives from any other person or corporation
+25 for doing a like and contemporaneous service with respect
+26 thereto under the same or substantially similar
+27 circumstances or conditions.
+28 3. No gas corporation, electrical corporation, water
+29 corporation or sewer corporation shall make or grant any
+30 undue or unreasonable preference or advantage to any person,
+31 corporation or locality, or to any particular description of
+32 service in any respect whatsoever, or subject any particular
+33 person, corporation or locality or any particular
+34 description of service to any undue or unreasonable
+35 prejudice or disadvantage in any respect whatsoever.
+36 4. Nothing in this section shall be taken to prohibit
+37 a gas corporation, electrical corporation, water corporation
+38 or sewer corporation from establishing a sliding scale for a
+39 fixed period for the automatic adjustment of charges for
+40 gas, electricity, water, sewer or any service rendered or to
+41 be rendered and the dividends to be paid stockholders of
+42 such gas corporation, electrical corporation, water
+43 corporation or sewer corporation; provided, that the sliding
+44 scale shall first have been filed with and approved by the
+45 commission; but nothing in this subsection shall operate to
+46 prevent the commission after the expiration of such fixed
+47 period from fixing proper, just and reasonable rates and
+48 charges to be made for service as authorized in sections
+49 393.110 to 393.285.
+
+SB 31 3
+50 5. No water corporation shall be permitted to charge
+51 any municipality or fire protection district a rate for the
+52 placing and providing of fire hydrants for distribution of
+53 water for use in protecting life and property from the
+54 hazards of fire within such municipality or fire protection
+55 district. Nothing herein shall prevent such water
+56 corporation from including the cost of placement and
+57 maintenance of such fire hydrants in its cost basis in
+58 determining a fair and reasonable rate to be charged for
+59 water. Any such fee or rental charge being made for such
+60 fire hydrants whether by contract or otherwise at the time
+61 this act shall take effect may remain in effect for a period
+62 of one hundred twenty days after this section shall take
+63 effect.
+64 6. In any home rule city with more than four hundred
+65 thousand inhabitants and located in more than one county,
+66 any deposits held by the city for any water or sewerage
+67 services provided to a customer at any premises shall accrue
+68 interest if the customer is current in payments for water
+69 and sewerage services and if the city has held the deposit
+70 for two or more years. Interest for each year, or part
+71 thereof, shall accrue at the rate set for six month United
+72 States treasury bills effective December thirty-first of the
+73 preceding year. For any deposit held by the city on or
+74 before the December thirty-first prior to August 28, 2002,
+75 if that deposit is still held by the city on the December
+76 thirty-first one year next following August 28, 2002,
+77 interest accruing pursuant to this section from the
+78 effective date shall be credited to the customer's
+79 individual account, or paid to the customer, at the city's
+80 discretion.
+
+SB 31 4
+81 7. Each electrical corporation providing electric
+82 service to more than two hundred fifty thousand customers
+83 shall develop and submit to the commission schedules to
+84 include in the electrical corporation's service tariff
+85 applicable to customers who are reasonably projected to have
+86 above an annual peak demand of [one hundred] fifty megawatts
+87 or more. The schedules should reasonably ensure such
+88 customers' rates will reflect the customers' representative
+89 share of the costs incurred to serve the customers and
+90 prevent other customer classes' rates from reflecting any
+91 unjust or unreasonable costs arising from service to such
+92 customers. Each electrical corporation providing electric
+93 service to two hundred fifty thousand or fewer customers as
+94 of January 1, 2025, shall develop and submit to the
+95 commission such schedules applicable to customers who are
+96 reasonably projected to have above an annual peak demand of
+97 fifty megawatts or more. The commission may order
+98 electrical corporations to submit similar tariffs to
+99 reasonably ensure that the rates of customers who are
+100 reasonably projected to have annual peak demands below the
+101 above-referenced levels will reflect the customers'
+102 representative share of the costs incurred to serve the
+103 customers and prevent other customer classes' rates from
+104 reflecting any unjust or unreasonable costs arising from
+105 service to such customers.
+1 393.325. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Commission", the Missouri public service
+4 commission;
+5 (2) "Electrical corporation", the same as defined in
+6 section 386.020;
+
+SB 31 5
+7 (3) "Large load facility", a facility that centralizes
+8 an organization's information technology operations and
+9 equipment for storing, managing, processing, and
+10 transmitting data. A large load facility contains critical
+11 information technology infrastructure, including servers,
+12 storage systems, and networking equipment supported by
+13 electrical generation, cooling, and security systems;
+14 (4) "Public utility", the same as defined in section
+15 386.020;
+16 (5) "Study costs", a financial analysis, feasibility,
+17 and estimation of expenses projected to be incurred from
+18 planning, constructing, operating, or upgrading a large load
+19 facility.
+20 2. An owner or operator of a large load facility with
+21 an intent to operate the facility in the state after August
+22 28, 2027, shall file a disclosure of intent to operate with
+23 the commission before signing any binding contract with any
+24 public utility. Such disclosure shall include at a minimum:
+25 (1) Intent to operate;
+26 (2) Geographical location of operation; and
+27 (3) Facility specifics as applicable:
+28 (a) Predicted energy needs of operation and strategies
+29 for effectiveness of use;
+30 (b) Projected water usage estimates and strategies for
+31 effectiveness of use;
+32 (c) Projected total harmonic distortion measurements;
+33 (d) Airflow management plan;
+34 (e) Cooling system type and plan;
+35 (f) Plans for expansion of site; and
+36 (g) Plans for onsite power generation.
+37 3. During the review process of the disclosure under
+38 subsection 2 of this section, the commission shall take into
+
+SB 31 6
+39 account the availability of local, state, and regional
+40 resources, including the current availability of electric
+41 generation, distribution, and transmission infrastructure to
+42 operate a large load facility without putting an electric
+43 burden on other customers connected to the same electric
+44 grid as the proposed large load facility. The commission
+45 shall make the disclosure publicly accessible on the
+46 commission's website. The commission shall require an owner
+47 or operator to include the following in the disclosure:
+48 (1) Provide baseline measurements of the proposed site
+49 to identify any existing issues with building a large load
+50 facility before the site is developed;
+51 (2) Provide power generation specifics that the large
+52 load facility plans to have on site;
+53 (3) Sign an affidavit that the large load facility
+54 shall enter into a contract with a public utility; and
+55 (4) Show that a large load facility shall have a
+56 minimum contract term of twenty years with an electrical
+57 corporation and a five-year period of termination with a
+58 five-year disconnection notice.
+59 4. The commission shall have the authority to approve,
+60 provisionally approve with the description of metrics needed
+61 for full approval, or deny the disclosure if the large load
+62 facility fails to meet the state and regional generation,
+63 distribution, or transmission infrastructure requirements.
+64 5. Upon approval of the disclosure under subsection 2
+65 of this section, an owner or operator of a large load
+66 facility shall conduct a preconstruction study of the large
+67 load facility and submit the results of the study to the
+68 commission. The study shall include, but not be limited to,
+69 the following:
+70 (1) The use of cooling systems;
+
+SB 31 7
+71 (2) Power distribution;
+72 (3) Hardware efficiency;
+73 (4) Airflow management;
+74 (5) Modular design for expansion, if necessary;
+75 (6) Onsite power generation plan, if applicable;
+76 (7) Water usage effectiveness, including, but not
+77 limited to:
+78 (a) Preconstruction water usage;
+79 (b) Preconstruction water availability;
+80 (c) Historical and projected weather patterns;
+81 (d) Water demand for a data center and demand for the
+82 customers in the area who may be impacted;
+83 (e) Potential water shortfall plan;
+84 (f) Onsite water treatment plan, if applicable; and
+85 (g) The use of water on cooling systems, if applicable;
+86 (8) Any feedback from the department of natural
+87 resources and relevant soil and water conservation district,
+88 if any, on the large load facility's water use and the
+89 impact on local communities; and
+90 (9) Harmonic distortion measurements not to exceed
+91 fifty decibels between the hours of 9 a.m. to 9 p.m. and
+92 forty-five decibels between the hours of 9 p.m. to 9 a.m.
+93 The study under this subsection shall be conducted for the
+94 second time after the construction of the large load
+95 facility is completed to ensure no deficiencies are present
+96 and whether mitigation is necessary. If the
+97 postconstruction study shows any deficiencies or
+98 disparities, the owner or operator shall pay for any
+99 mitigation expenses. Results of the preconstruction and
+100 postconstruction studies shall be reported to the commission
+101 and shall be made available to the public before and after
+
+SB 31 8
+102 construction is completed and annually thereafter in a
+103 format determined by the commission.
+104 6. After the disclosure under subsection 2 of this
+105 section is approved by the commission, an owner or operator
+106 of the large load facility shall be required to:
+107 (1) Deposit and maintain in a financial institution
+108 authorized to do business in the state a sum equal to the
+109 total cost of twenty-four months of minimum monthly payments
+110 for electric consumption by the large load facility;
+111 (2) Provide collateral equal to five years of minimum
+112 monthly bills;
+113 (3) Pay for the large load facility's electric
+114 capacity, including that in the event the large load
+115 facility's electric consumption falls below ninety percent,
+116 the large load facility shall continue as if the facility is
+117 operating at capacity;
+118 (4) Cover the costs of transmission network upgrades
+119 as necessary;
+120 (5) Cover the costs of capital expenditure for any
+121 needed infrastructure for generation, distribution, or
+122 transmission network upgrades to make such facility
+123 operational; and
+124 (6) Cover the cost of capital expenditure and
+125 maintenance costs of the facility to prevent the degradation
+126 of power quality, water quality, and the reduction of
+127 harmonic distortion.
+128 Costs under subdivisions (4), (5), and (6) of this
+129 subsection shall not be shifted to any other class of
+130 ratepayers in a general rate proceeding.
+131 7. After a large load facility becomes operational, an
+132 owner or operator of the facility shall contribute to a
+
+SB 31 9
+133 statewide organization aimed at supporting nonprofit
+134 organizations operating the federal Low Income Home Energy
+135 Assistance Program or the Missouri low-income weatherization
+136 assistance program or to the Utilicare plan pursuant to
+137 sections 660.100 to 660.136 annually, as follows:
+138 (1) A large load facility that consumes between zero
+139 to twenty-five megawatts of electricity shall pay two
+140 hundred fifty thousand dollars;
+141 (2) A large load facility that consumes between twenty-
+142 five to fifty megawatts of electricity shall pay five
+143 hundred thousand dollars; or
+144 (3) A large load facility that consumes more than
+145 fifty megawatts of electricity shall pay one million dollars.
+146 8. (1) Any large load facility with a peak electrical
+147 demand of greater than twenty-five megawatts shall implement
+148 an emergency curtailment system for temporary reduction or
+149 suspension of electric usage. Such system shall allow an
+150 electrical corporation that provides electricity to the
+151 facility to temporarily reduce or suspend electric service
+152 during firm load emergencies including, but not limited to,
+153 low operating energy reserves or rotating electrical outages.
+154 (2) A Large load facility under this subsection may
+155 switch to backup generation that is self-supported during
+156 firm load emergency curtailment procedures.
+157 (3) A large load facility under this subsection shall
+158 submit annual energy consumption data and emergency
+159 curtailment plans to the commission and such plans shall be
+160 made available by the commission on the commission's website
+161 to the public.
+162 (4) A large load facility under this subsection that
+163 provides services to entities that provide critical services
+164 including, but not limited to, hospitals, long-term care
+
+SB 31 10
+165 facilities, or first-responder facilities shall be exempted
+166 from the provisions of this subsection.
+167 9. A large load facility shall not get a refund
+168 relating to any capacity adjustment. Such refund shall be
+169 processed through a fuel adjustment clause.
+170 10. An owner or operator of a large load facility
+171 shall be required to pay for the facility's interconnection
+172 and study costs. Such costs shall not be shifted to
+173 ratepayers in a general rate proceeding.
+174 11. The commission shall promulgate rules to implement
+175 the provisions of this section. Any rule or portion of a
+176 rule, as that term is defined in section 536.010, that is
+177 created under the authority delegated in this section shall
+178 become effective only if it complies with and is subject to
+179 all of the provisions of chapter 536 and, if applicable,
+180 section 536.028. This section and chapter 536 are
+181 nonseverable and if any of the powers vested with the
+182 general assembly pursuant to chapter 536 to review, to delay
+183 the effective date, or to disapprove and annul a rule are
+184 subsequently held unconstitutional, then the grant of
+185 rulemaking authority and any rule proposed or adopted after
+186 August 28, 2027, shall be invalid and void.
+1 [144.810. 1. As used in this section,
+2 unless the context clearly indicates otherwise,
+3 the following terms mean:
+4 (1) "Commencement of commercial
+5 operations", shall be deemed to occur during the
+6 first calendar year for which the data storage
+7 center is first available for use by the
+8 operating taxpayer, or first capable of being
+9 used by the operating taxpayer, as a data
+10 storage center;
+11 (2) "Constructing taxpayer", if more than
+12 one taxpayer is responsible for a project, the
+13 taxpayer responsible for the construction of the
+
+SB 31 11
+14 facility, as opposed to the taxpayer responsible
+15 for the ongoing operations of the facility;
+16 (3) "County average wage", the average
+17 wages in each county as determined by the
+18 department of economic development for the most
+19 recently completed full calendar year. However,
+20 if the computed county average wage is above the
+21 statewide average wage, the statewide average
+22 wage shall be deemed the county average wage for
+23 such county for the purpose of determining
+24 eligibility;
+25 (4) "Data storage center" or "facility", a
+26 facility constructed, extended, improved, or
+27 operating under this section, provided that such
+28 business facility is engaged primarily in:
+29 (a) Data processing, hosting, and related
+30 services (NAICS 518210); or
+31 (b) Internet publishing and broadcasting
+32 and web search portals (NAICS 519130) at the
+33 business facility;
+34 (5) "Existing facility", an operational
+35 data storage center in this state as it existed
+36 prior to August 28, 2015, as determined by the
+37 department;
+38 (6) "Expanding facility" or "expanding
+39 data storage center", an existing facility or
+40 replacement facility that expands its operations
+41 in this state on or after August 28, 2015, and
+42 has net new investment related to the expansion
+43 of operations in this state of at least five
+44 million dollars during a period of up to twelve
+45 consecutive months and results in the creation
+46 of at least five new jobs during a period of up
+47 to twenty-four consecutive months from the date
+48 of conditional approval for an exemption under
+49 this section, if the average wage of the new
+50 jobs equals or exceeds one hundred fifty percent
+51 of the county average wage. An expanding
+52 facility shall continue to be an expanding
+53 facility regardless of a subsequent change in or
+54 addition of operating taxpayers or constructing
+55 taxpayers;
+56 (7) "Expanding facility project" or
+57 "expanding data storage center project", the
+
+SB 31 12
+58 construction, extension, improvement, equipping,
+59 and operation of an expanding facility;
+60 (8) "Investment", shall include the value
+61 of real and depreciable personal property,
+62 acquired as part of the new or expanding
+63 facility project which is used in the operation
+64 of the facility following conditional approval
+65 of an exemption under this section;
+66 (9) "NAICS", the 2007 edition of the North
+67 American Industry Classification System as
+68 prepared by the Executive Office of the
+69 President, Office of Management and Budget. Any
+70 NAICS sector, subsector, industry group, or
+71 industry identified in this section shall
+72 include its corresponding classification in
+73 previous and subsequent federal industry
+74 classification systems;
+75 (10) "New data storage center project" or
+76 "new facility project", the construction,
+77 extension, improvement, equipping, and operation
+78 of a new facility;
+79 (11) "New facility" or "new data storage
+80 center", a facility in this state meeting the
+81 following requirements:
+82 (a) The facility is acquired by or leased
+83 to an operating taxpayer on or after August 28,
+84 2015. A facility shall be deemed to have been
+85 acquired by or leased to an operating taxpayer
+86 on or after August 28, 2015, if the transfer of
+87 title to an operating taxpayer, the transfer of
+88 possession under a binding contract to transfer
+89 title to an operating taxpayer, or an operating
+90 taxpayer takes possession of the facility under
+91 the terms of the lease on or after August 28,
+92 2015, or if the facility is constructed,
+93 erected, or installed by or on behalf of an
+94 operating taxpayer, such construction, erection,
+95 or installation is completed on or after August
+96 28, 2015;
+97 (b) Such facility is not an expanding or
+98 replacement facility, as defined in this section;
+99 (c) The new facility project investment is
+100 at least twenty-five million dollars during a
+101 period of up to thirty-six consecutive months
+
+SB 31 13
+102 from the date of the conditional approval for an
+103 exemption under this section. If more than one
+104 taxpayer is responsible for a project, the
+105 investment requirement may be met by an
+106 operating taxpayer, a constructing taxpayer, or
+107 a combination of constructing taxpayers and
+108 operating taxpayers; and
+109 (d) At least ten new jobs are created at
+110 the new facility during a period of up to thirty-
+111 six consecutive months from the date of
+112 conditional approval for an exemption under this
+113 section if the average wage of the new jobs
+114 equals or exceeds one hundred fifty percent of
+115 the county average wage;
+116 Any facility which was acquired by an operating
+117 or constructing taxpayer from another person or
+118 persons on or after August 28, 2015, and such
+119 facility was employed prior to August 28, 2015,
+120 by any other person or persons in the operation
+121 of a data storage center shall not be considered
+122 a new facility. A new facility shall continue
+123 to be a new facility regardless of a subsequent
+124 change in or addition of operating taxpayers or
+125 constructing taxpayers;
+126 (12) "New job", in the case of a new data
+127 storage center project, the total number of full-
+128 time employees located at a new data storage
+129 center for a period of up to thirty-six
+130 consecutive months from the date of conditional
+131 approval for an exemption under this section.
+132 In the case of an expanding data storage center
+133 project, the total number of full-time employees
+134 located at the expanding data storage center
+135 that exceeds the greater of the number of full-
+136 time employees located at the project facility
+137 on the date of the submission of a project plan
+138 under this section or for the twelve-month
+139 period prior to the date of the submission of a
+140 project plan, the average number of full-time
+141 employees located at the expanding data storage
+142 center facility. In the event the expanding
+143 data storage center facility has not been in
+144 operation for a full twelve-month period at the
+145 time of the submission of a project plan, the
+
+SB 31 14
+146 total number of full-time employees located at
+147 the expanded data storage center that exceeds
+148 the greater of the number of full-time employees
+149 located at the project facility on the date of
+150 the submission of a project plan under this
+151 section or the average number of full-time
+152 employees for the number of months the expanding
+153 data storage center facility has been in
+154 operation prior to the date of the submission of
+155 the project plan;
+156 (13) "Notice of intent", a form developed
+157 by the department of economic development,
+158 completed by the project taxpayer, and submitted
+159 to the department, which states the project
+160 taxpayer's intent to construct or expand a data
+161 center and request the exemptions under this
+162 program;
+163 (14) "Operating taxpayer", if more than
+164 one taxpayer is responsible for a project, the
+165 taxpayer responsible for the ongoing operations
+166 of the facility, as opposed to the taxpayer
+167 responsible for the purchasing or construction
+168 of the facility;
+169 (15) "Project taxpayers", each
+170 constructing taxpayer and each operating
+171 taxpayer for a data storage center project;
+172 (16) "Replacement facility", a facility in
+173 this state otherwise described in subdivision
+174 (6) of this subsection, but which replaces
+175 another facility located within the state, which
+176 the taxpayer or a related taxpayer previously
+177 operated but discontinued operating within one
+178 year prior to the commencement of commercial
+179 operations at the new facility;
+180 (17) "Taxpayer", the purchaser of tangible
+181 personal property or a service that is subject
+182 to state or local sales or use tax and from whom
+183 state or local sales or use tax is owed.
+184 Taxpayer shall not mean the seller charged by
+185 law with collecting the sales tax from the
+186 purchaser.
+187 2. In addition to the exemptions granted
+188 under this chapter, project taxpayers for a new
+189 data storage center project shall be entitled,
+
+SB 31 15
+190 for a project period not to exceed fifteen years
+191 from the date of conditional approval under this
+192 section and subject to the requirements of
+193 subsection 3 of this section, to an exemption of
+194 one hundred percent of the state and local sales
+195 and use taxes defined, levied, or calculated
+196 under section 32.085, sections 144.010 to
+197 144.525, sections 144.600 to 144.761, or section
+198 238.235, limited to the net fiscal benefit of
+199 the state calculated over a ten-year period, on:
+200 (1) All electrical energy, gas, water, and
+201 other utilities including telecommunication and
+202 internet services used in a new data storage
+203 center;
+204 (2) All machinery, equipment, and
+205 computers used in any new data storage center;
+206 and
+207 (3) All sales at retail of tangible
+208 personal property and materials for the purpose
+209 of constructing any new data storage center.
+210 The amount of any exemption provided under this
+211 subsection shall not exceed the projected net
+212 fiscal benefit to the state over a period of ten
+213 years, as determined by the department of
+214 economic development using the Regional Economic
+215 Modeling, Inc., data set.
+216 3. (1) Any data storage center project
+217 seeking a tax exemption under subsection 2 of
+218 this section shall submit a notice of intent and
+219 a project plan to the department of economic
+220 development, which shall identify each known
+221 constructing taxpayer and known operating
+222 taxpayer for the project and include any
+223 additional information the department of
+224 economic development may require to determine
+225 eligibility for the exemption. The department
+226 of economic development shall review the project
+227 plan and determine whether the project is
+228 eligible for the exemption under subsection 2 of
+229 this section, conditional upon subsequent
+230 verification by the department that the project
+231 meets the requirements in subsection 1 of this
+232 section for a new facility project. The
+233 department shall make such conditional
+
+SB 31 16
+234 determination within thirty days of submission
+235 by the operating taxpayer. Failure of the
+236 department to respond within thirty days shall
+237 result in a project plan being deemed
+238 conditionally approved.
+239 (2) The department of economic development
+240 shall convey conditional approvals to the
+241 department of revenue and the identified project
+242 taxpayers. After a conditionally approved new
+243 facility has met the requirements in subsection
+244 1 of this section for a new facility and the
+245 execution of the agreement specified in
+246 subsection 6 of this section, the project
+247 taxpayers shall provide proof of the same to the
+248 department of economic development. Upon
+249 verification of such proof, the department of
+250 economic development shall certify the new
+251 facility to the department of revenue as being
+252 eligible for the exemption dating retroactively
+253 to the first day of construction on the new
+254 facility. The department of revenue, upon
+255 receipt of adequate proof of the amount of sales
+256 taxes paid since the first day of construction,
+257 shall issue a refund of taxes paid but eligible
+258 for exemption under subsection 2 of this section
+259 to each operating taxpayer and each constructing
+260 taxpayer and issue a certificate of exemption to
+261 each new project taxpayer for ongoing exemptions
+262 under subsection 2 of this section. The
+263 department of revenue shall issue such a refund
+264 within thirty days of receipt of certification
+265 from the department of economic development.
+266 (3) The commencement of the exemption
+267 period may be delayed at the option of the
+268 operating taxpayer, but not more than twenty-
+269 four months after the execution of the agreement
+270 required under subsection 6 of this section.
+271 4. In addition to the exemptions granted
+272 under this chapter, upon approval by the
+273 department of economic development, project
+274 taxpayers for expanding data storage center
+275 projects may, for a period not to exceed ten
+276 years, be specifically exempted from state and
+277 local sales and use taxes defined, levied, or
+
+SB 31 17
+278 calculated under section 32.085, sections
+279 144.010 to 144.525, sections 144.600 to 144.761,
+280 or section 238.235 on:
+281 (1) All electrical energy, gas, water, and
+282 other utilities including telecommunication and
+283 internet services used in an expanding data
+284 storage center which, on an annual basis,
+285 exceeds the amount of electrical energy, gas,
+286 water, and other utilities including
+287 telecommunication and internet services used in
+288 the existing facility or the replaced facility
+289 prior to the expansion. For purposes of this
+290 subdivision only, "amount" shall be measured in
+291 kilowatt hours, gallons, cubic feet, or other
+292 measures applicable to a utility service as
+293 opposed to in dollars, to account for increases
+294 in utility rates;
+295 (2) All machinery, equipment, and
+296 computers used in any expanding data storage
+297 center; and
+298 (3) All sales at retail of tangible
+299 personal property and materials for the purpose
+300 of constructing, repairing, or remodeling any
+301 expanding data storage center.
+302 The amount of any exemption provided under this
+303 subsection shall not exceed the projected net
+304 fiscal benefit to the state over a period of ten
+305 years, as determined by the department of
+306 economic development using the Regional Economic
+307 Modeling, Inc., data set or comparable data.
+308 5. (1) Any data storage center project
+309 seeking a tax exemption under subsection 4 of
+310 this section shall submit a notice of intent and
+311 a project plan to the department of economic
+312 development, which shall identify each known
+313 constructing taxpayer and each known operating
+314 taxpayer for the project and include any
+315 additional information the department of
+316 economic development may reasonably require to
+317 determine eligibility for the exemption. The
+318 department of economic development shall review
+319 the project plan and determine whether the
+320 project is eligible for the exemption under
+321 subsection 4 of this section, conditional upon
+
+SB 31 18
+322 subsequent verification by the department that
+323 the project meets the requirements in subsection
+324 1 of this section for an expanding facility
+325 project and the execution of the agreement
+326 specified in subsection 6 of this section. The
+327 department shall make such conditional
+328 determination within thirty days of submission
+329 by the operating taxpayer. Failure of the
+330 department to respond within thirty days shall
+331 result in a project plan being deemed
+332 conditionally approved.
+333 (2) The department of economic development
+334 shall convey such conditional approval to the
+335 department of revenue and the identified project
+336 taxpayers. After a conditionally approved
+337 facility has met the requirements in subsection
+338 1 of this section, the project taxpayers shall
+339 provide proof of the same to the department of
+340 economic development. Upon verification of such
+341 proof, the department of economic development
+342 shall certify the project to the department of
+343 revenue as being eligible for the exemption
+344 dating retroactively to the first day of the
+345 expansion of the facility. The department of
+346 revenue, upon receipt of adequate proof of the
+347 amount of sales taxes paid since the first day
+348 of the expansion of the facility, shall issue a
+349 refund of taxes paid but eligible for exemption
+350 under subsection 4 of this section to any
+351 applicable project taxpayer and issue a
+352 certificate of exemption to any applicable
+353 project taxpayer for ongoing exemptions under
+354 subsection 4 of this section. The department of
+355 revenue shall issue such a refund within thirty
+356 days of receipt of certification from the
+357 department of economic development.
+358 (3) The commencement of the exemption
+359 period may be delayed at the option of the
+360 operating taxpayer, but not more than twenty-
+361 four months after the execution of the agreement
+362 required under subsection 6 of this section.
+363 6. (1) The exemptions in subsections 2
+364 and 4 of this section shall be tied to the new
+365 or expanding facility project. A certificate of
+
+SB 31 19
+366 exemption in the hands of a taxpayer that is no
+367 longer an operating or constructing taxpayer of
+368 the new or expanding facility project shall be
+369 invalid as of the date the taxpayer was no
+370 longer an operating or constructing taxpayer of
+371 the new or expanding facility project. New
+372 certificates of exemption shall be issued to
+373 successor constructing taxpayers and operating
+374 taxpayers at such new or expanding facility
+375 projects. The right to the exemption by
+376 successor taxpayers shall exist without regard
+377 to subsequent levels of investment in the new or
+378 expanding facility by successor taxpayers.
+379 (2) As a condition of receiving an
+380 exemption under subsection 2 or 4 of this
+381 section, the project taxpayers shall enter into
+382 an agreement with the department of economic
+383 development providing for repayment penalties in
+384 the event the data storage center project fails
+385 to comply with any of the requirements of this
+386 section.
+387 (3) The department of revenue shall credit
+388 any amounts remitted by the project taxpayers
+389 under this subsection to the fund to which the
+390 sales and use taxes exempted would have
+391 otherwise been credited.
+392 7. Any project taxpayer who submits a
+393 notice of intent to the department of economic
+394 development to expand a new facility by
+395 additional construction, extension, improvement,
+396 or equipping within five years of the date the
+397 new facility became operational shall be
+398 entitled to request the department undertake an
+399 additional analysis to determine the projected
+400 net fiscal benefit of the expansion to the state
+401 over a period of ten years as determined by the
+402 department using the Regional Economic Modeling,
+403 Inc., data set or comparable data and shall be
+404 entitled to an exemption under this section not
+405 to exceed such fiscal benefit to the state for a
+406 period of not to exceed fifteen years.
+407 8. The department of economic development
+408 and the department of revenue shall cooperate in
+
+SB 31 20
+409 conducting random audits to ensure that the
+410 intent of this section is followed.
+411 9. Notwithstanding any other provision of
+412 law to the contrary, no recipient of an
+413 exemption pursuant to this section shall be
+414 eligible for benefits under any business
+415 recruitment tax credit, as defined in section
+416 135.800.
+417 10. The department of economic development
+418 and the department of revenue shall jointly
+419 prescribe such rules and regulations necessary
+420 to carry out the provisions of this section.
+421 Any rule or portion of a rule, as that term is
+422 defined in section 536.010, that is created
+423 under the authority delegated in this section
+424 shall become effective only if it complies with
+425 and is subject to all of the provisions of
+426 chapter 536 and, if applicable, section
+427 536.028. This section and chapter 536 are
+428 nonseverable, and if any of the powers vested
+429 with the general assembly pursuant to chapter
+430 536 to review, to delay the effective date, or
+431 to disapprove and annul a rule are subsequently
+432 held unconstitutional, then the grant of
+433 rulemaking authority and any rule proposed or
+434 adopted after August 28, 2015, shall be invalid
+435 and void.]
+✓

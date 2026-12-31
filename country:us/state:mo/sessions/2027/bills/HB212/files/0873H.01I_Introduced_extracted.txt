@@ -1,0 +1,25 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 212
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PLANK.
+0873H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 37, RSMo, by adding thereto one new section relating to state contracts
+with certain telecommunications companies.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 37, RSMo, is amended by adding thereto one new section, to be
+2 known as section 37.1370, to read as follows:
+37.1370. The state shall not contract with any telecommunications conglomerate
+2 founded in 1885 and headquartered in Dallas, Texas.
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

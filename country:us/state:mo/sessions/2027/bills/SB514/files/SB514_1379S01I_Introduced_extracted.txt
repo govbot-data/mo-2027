@@ -1,0 +1,2963 @@
+Title: 
+Official Title: 
+Source: versions - 1379S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 514
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1379S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 325.010, 325.015, 325.020, 325.025, 325.030, 325.035, 325.050, 325.055,
+374.075, 375.991, 375.992, 375.993, and 375.994, RSMo, and to enact in lieu thereof
+fifty-one new sections relating to insurance, with penalty provisions and an effective
+date for certain sections.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 325.010, 325.015, 325.020, 325.025,
+2 325.030, 325.035, 325.050, 325.055, 374.075, 375.991, 375.992,
+3 375.993, and 375.994, RSMo, are repealed and fifty-one new
+4 sections enacted in lieu thereof, to be known as sections
+5 374.075, 374.900, 374.910, 374.915, 374.920, 374.925, 374.930,
+6 374.932, 374.935, 374.940, 374.945, 374.947, 374.950, 374.952,
+7 374.955, 374.960, 374.965, 374.970, 374.972, 374.975, 374.980,
+8 374.982, 374.985, 374.1000, 374.1005, 374.1015, 374.1020,
+9 374.1025, 374.1028, 374.1030, 374.1040, 374.1045, 374.1050,
+10 374.1052, 374.1055, 374.1065, 374.1070, 374.1075, 374.1080,
+11 374.1085, 374.1090, 374.1095, 374.1100, 374.1110, 374.1112,
+12 374.1115, 374.1130, 375.991, 375.992, 375.993, and 375.994, to
+13 read as follows:
+1 374.075. 1. The director may establish [three] four
+2 or more divisions within the department to administer and
+3 enforce the laws of this state relating to insurance. The
+4 director shall establish at least one division, to be known
+5 as the "Division of Consumer Affairs", which shall perform
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 514 2
+6 the functions of the consumer services section in addition
+7 to such other functions as may be assigned to it by the
+8 director. The director shall establish a division to be
+9 known as the "Division of Insurance Company Regulation",
+10 which shall perform the functions of insurance company
+11 admissions and financial supervision, in addition to such
+12 other functions as may be assigned to it by the director,
+13 and a division to be known as the "Division of Insurance
+14 Market Regulation", which shall perform the functions of
+15 rate and form regulation in addition to such other functions
+16 as may be assigned to it by the director. The director
+17 shall establish a division to be known as the "Division of
+18 Enforcement", which shall perform the functions of insurance
+19 fraud investigation and enforcement in addition to such
+20 other functions as may be assigned to it by the director.
+21 2. Wherever the laws, rules or regulations of this
+22 state make reference to the "division of insurance" or to
+23 the "insurance division", such references shall be deemed to
+24 refer to the department of commerce and insurance.
+1 374.900. As used in sections 374.900 to 374.1005, the
+2 following words and phrase mean:
+3 (1) "Adjuster", an independent adjuster or a staff
+4 adjuster. A person that acts as an adjuster solely for a
+5 crop hail insurance or multiperil crop insurance claim shall
+6 not be subject to sections 374.900 to 374.1005;
+7 (2) "Amount of loss", the monetary amount determined
+8 to be necessary to properly repair or replace damage related
+9 to the scope of loss for a covered peril, and is limited to
+10 all applicable coverages for covered items associated with
+11 the claim;
+
+SB 514 3
+12 (3) "Business entity", a corporation, association,
+13 partnership, limited liability company, limited liability
+14 partnership, or any other legal entity;
+15 (4) "Catastrophic disaster":
+16 (a) An event that results in all of the following:
+17 a. A large number of deaths or injuries;
+18 b. Extensive damage or destruction of property;
+19 c. An overwhelming demand on state and local response
+20 resources and mechanisms;
+21 d. A severe long-term effect on general economic
+22 activity; and
+23 e. A severe effect on state, local, and private sector
+24 capabilities to commence and sustain disaster response
+25 activities; or
+26 (b) Includes a major disaster declaration by the
+27 president of the United States or a state of disaster
+28 emergency proclamation by the governor;
+29 (5) "Director", the director of the department of
+30 commerce and insurance;
+31 (6) "Disciplinary matter", includes but is not limited
+32 to a person who is the subject of an investigation,
+33 complaint, or pending administrative action in this state or
+34 any other state;
+35 (7) "Financial interest", includes but is not limited
+36 to a fee, commission, or other valuable consideration;
+37 (8) "First-party claim", a claim filed by a named
+38 insured under an insurance policy against which the claim is
+39 made;
+40 (9) "Home state", the District of Columbia, or any
+41 state or territory of the United States in which an adjuster
+42 maintains the adjuster's principal place of residence or
+43 principal place of business;
+
+SB 514 4
+44 (10) "Independent adjuster", a person who does all of
+45 the following:
+46 (a) Contracts, either directly or through any entity,
+47 for compensation with insurers or self-insurers, and is
+48 treated by the insurer or self-insurer as an independent
+49 contractor and not as an employee; and
+50 (b) Investigates, negotiates, or settles property,
+51 casualty, or workers compensation claims for insurers or for
+52 self-insurers;
+53 (11) "Insured", a person covered under an insurance
+54 policy against which a claim is made;
+55 (12) "Insurer", any person, reciprocal exchange,
+56 interinsurer, Lloyds insurer, fraternal benefit society, and
+57 any other legal entity engaged in the business of insurance
+58 including producers, adjusters and third-party
+59 administrators, health services corporations, health
+60 maintenance organizations, health carriers, prepaid limited
+61 health care service plans, dental, optometric, and other
+62 similar health service plans. "Insurer" includes companies
+63 organized, incorporated, or doing business under the
+64 provisions of chapters 325, 354, and 374 to 385;
+65 (13) "NAIC", the National Association of Insurance
+66 Commissioners;
+67 (14) "Person", an individual or a business entity;
+68 (15) "Producer database", the national database of
+69 insurance producers maintained by the NAIC;
+70 (16) "Public adjuster", a person who, for compensation
+71 or other thing of value, does any of the following:
+72 (a) Acts for or aids an insured in negotiating or
+73 affecting the settlement of a first-party claim for loss or
+74 damage to real or personal property of an insured;
+
+SB 514 5
+75 (b) Advertises for employment as a public adjuster of
+76 first-party insurance claims or otherwise solicits business
+77 or represents to the public that the person is a public
+78 adjuster of first-party insurance claims for loss or damage
+79 to real or personal property of an insured;
+80 (c) Directly or indirectly solicits business
+81 investigating or adjusting losses, or advising an insured
+82 about first-party claims for loss or damage to real or
+83 personal property of the insured; or
+84 (d) No public adjuster license is required of a person
+85 who solely performs executive, administrative, managerial,
+86 or clerical duties, or any combination thereof, and who does
+87 not investigate, negotiate, or settle claims with
+88 policyholders, claimants, or their legal representatives;
+89 (17) "Staff adjuster", a person who is directly
+90 employed by an insurer or self-insurer to investigate,
+91 negotiate, or settle property, casualty, or workers'
+92 compensation claims;
+93 (18) "Uniform business entity application", the
+94 current version of the NAIC's uniform application for
+95 business entity license and registration;
+96 (19) "Uniform individual application", the current
+97 version of the NAIC's uniform application for individual
+98 adjuster or apprentice license and registration.
+1 374.910. The director may promulgate rules pursuant to
+2 the provisions of this section and chapter 536 to implement
+3 the requirements of sections 374.900 to 374.1005. No rule
+4 or portion of a rule promulgated under the authority of
+5 sections 374.900 to 374.1005 shall become effective unless
+6 it has been promulgated pursuant to the provisions of
+7 section 536.024. Any rule or portion of a rule, as that
+8 term is defined in section 536.010, that is created under
+
+SB 514 6
+9 the authority delegated in this section shall become
+10 effective only if it complies with and is subject to all of
+11 the provisions of chapter 536 and, if applicable, section
+12 536.028. This section and chapter 536 are nonseverable and
+13 if any of the powers vested with the general assembly
+14 pursuant to chapter 536 to review, to delay the effective
+15 date, or to disapprove and annul a rule are subsequently
+16 held unconstitutional, then the grant of rulemaking
+17 authority and any rule proposed or adopted after August 28,
+18 2027, shall be invalid and void.
+1 374.915. 1. A person shall not act as, or represent
+2 that the person is an adjuster or public adjuster in this
+3 state unless the person is licensed under the provisions of
+4 sections 374.900 to 374.1005.
+5 2. A license as an adjuster or public adjuster shall
+6 not be required of any of the following:
+7 (a) An attorney licensed to practice law in the state
+8 when acting within their professional capacity as an
+9 attorney; or
+10 (b) A person employed only for the purpose of
+11 obtaining facts surrounding a loss, or furnishing technical
+12 assistance to a licensed adjuster, including but not limited
+13 to a photographer, estimator, private investigator,
+14 engineer, and handwriting expert.
+1 374.920. 1. A person applying for an adjuster or
+2 public adjuster license shall make application to the
+3 director on the uniform application in the form and manner
+4 prescribed by the director, and declare under penalty of
+5 refusal, suspension, or revocation of the license that
+6 statements made in the application are true, correct, and
+7 complete to the best of the knowledge and belief of the
+8 applicant.
+
+SB 514 7
+9 2. To determine an applicant's eligibility for
+10 licensure, the director may require a criminal history check.
+1 374.925. Prior to approving an individual's
+2 application for a resident adjuster or public adjuster
+3 license, the director shall find that the applicant meets
+4 all of the following requirements:
+5 (1) This state is the applicant's home state;
+6 (2) The applicant has not committed any act that is a
+7 ground for denial, suspension, or revocation of a license
+8 under section 374.980;
+9 (3) The applicant has the requisite character and
+10 competence to be licensed as an adjuster or public adjuster,
+11 as may be determined by the director;
+12 (4) The applicant is financially responsible pursuant
+13 to section 374.950;
+14 (5) The applicant has paid all fees required under
+15 section 374.945;
+16 (6) The applicant maintains an office in the
+17 applicant's home state that is available by reasonable
+18 appointment or regular business hours;
+19 (7) The applicant is at least eighteen years of age;
+20 (8) The applicant successfully passed the adjuster or
+21 public adjuster examination pursuant to section 374.955;
+22 (9) The applicant for a public adjuster license has
+23 submitted contracts and any subsequent contract modification
+24 to the director for review and approval prior to use; and
+25 (10) The applicant has obtained any necessary
+26 authority from the Missouri secretary of state to transact
+27 business in this state.
+1 374.930. 1. Before approving a nonresident
+2 applicant’s application for a nonresident adjuster license,
+
+SB 514 8
+3 the director shall find that the nonresident applicant meets
+4 all of the following requirements:
+5 (1) The nonresident applicant has not committed any
+6 act that is a ground for denial, suspension, or revocation
+7 of a license under section 374.980;
+8 (2) The nonresident applicant is licensed as a
+9 resident adjuster and in good standing in the nonresident
+10 applicant's home state. If the nonresident applicant's
+11 resident license in the nonresident applicant's home state
+12 terminates for any reason, a license issued to a nonresident
+13 applicant under this section shall become inactive, unless
+14 the termination is due to the nonresident applicant being
+15 issued a new resident adjuster license in the nonresident
+16 applicant's home state and the home state has reciprocity
+17 with this state. The nonresident adjuster shall have seven
+18 calendar days to alert the director that the nonresident
+19 adjuster has been placed on probation, suspended, revoked,
+20 refused, nonrenewed, or denied licensure in another state.
+21 Failure to meet the reporting deadline shall be a violation
+22 of this section;
+23 (3) The nonresident applicant has submitted a request
+24 for licensure to the department in a form and manner
+25 prescribed by the director;
+26 (4) The nonresident applicant has the requisite
+27 character and competence to be licensed as an adjuster, as
+28 may be determined by the director;
+29 (5) The nonresident applicant is financially
+30 responsible pursuant to section 374.950;
+31 (6) The nonresident applicant has paid all fees
+32 required under section 374.945;
+
+SB 514 9
+33 (7) The nonresident applicant for a public adjuster
+34 license has filed contracts with the director for review and
+35 approval prior to use;
+36 (8) The nonresident applicant is at least eighteen
+37 years of age; and
+38 (9) The nonresident applicant maintains an office in
+39 the nonresident applicant's home state that is available by
+40 reasonable appointment or regular business hours.
+41 2. The director may verify the licensing status of the
+42 nonresident adjuster through the adjuster database
+43 maintained by the National Association of Insurance
+44 Commissioners, its affiliates or subsidiaries or through any
+45 other method the director deems appropriate.
+46 3. A satisfaction by the nonresident adjuster of the
+47 continuing education requirements of his or her home state
+48 for licensed adjusters shall constitute satisfaction of the
+49 continuing education requirements of this state if the home
+50 state of the nonresident adjuster recognizes the
+51 satisfaction of its continuing education requirements
+52 imposed upon adjusters from this state on the same basis.
+53 4. The director shall waive any license application
+54 requirements for a nonresident license applicant with a
+55 valid license from his or her home state, except the
+56 requirements imposed by subdivision (1) of subsection 1 of
+57 this section, if the applicant's home state awards
+58 nonresident licenses to residents of this state on the same
+59 basis.
+1 374.932. Prior to approving a nonresident public
+2 adjuster's application for a license, the director shall
+3 find that the public adjuster meets all of the requirements
+4 of a public adjuster resident applicant pursuant to sections
+5 374.920 and 374.925.
+
+SB 514 10
+1 374.935. Prior to approving a resident business
+2 entity's application for a license for an adjuster or public
+3 adjuster, the director shall find that the business entity
+4 meets all of the following requirements:
+5 (1) The nonresident applicant has obtained any
+6 necessary authority from the Missouri secretary of state to
+7 transact business in this state;
+8 (2) The business entity has designated an individual
+9 adjuster or public adjuster licensed in this state to be
+10 responsible for the business entity's compliance with the
+11 insurance laws and administrative rules of this state;
+12 (3) The business entity and its officers, directors,
+13 or owners have not committed any act that is a ground for
+14 denial, suspension, or revocation of a license under section
+15 374.980;
+16 (4) The business entity and its officers, directors,
+17 or owners have the requisite character and competence to be
+18 licensed as an adjuster, as may be determined by the
+19 director;
+20 (5) The business entity and its officers, directors,
+21 or owners are financially responsible pursuant to section
+22 374.950;
+23 (6) The business entity has paid all fees required
+24 under section 374.945;
+25 (7) The business entity maintains an office in the
+26 business entity's state of residence that is available by
+27 reasonable appointment or regular business hours;
+28 (8) The business entity applying for a public adjuster
+29 license has submitted contracts and any subsequent contract
+30 modification to the director for review and approval prior
+31 to use; and
+
+SB 514 11
+32 (9) The business entity has obtained any necessary
+33 authority from the Missouri secretary of state to transact
+34 business in this state.
+1 374.940. Before approving a nonresident business
+2 entity's application for a nonresident adjuster or public
+3 adjuster license, the director shall find that the
+4 nonresident business entity meets all of the following
+5 requirements:
+6 (1) The nonresident business applicant has designated
+7 an individual adjuster or public adjuster licensed in this
+8 state to be responsible for the nonresident business
+9 applicant's compliance with the insurance laws and
+10 administrative rules of this state;
+11 (2) The nonresident business applicant and its
+12 officers, directors, or owners have not committed any act
+13 that is a ground for denial, suspension, or revocation of a
+14 license under section 374.980;
+15 (3) The nonresident business applicant and its
+16 officers, directors, or owners have the requisite character
+17 and competence to be licensed as an adjuster, as may be
+18 determined by the director;
+19 (4) The nonresident business applicant and its
+20 officers, directors, or owners are financially responsible
+21 pursuant to section 374.950;
+22 (5) The nonresident business applicant has paid all
+23 fees required under section 374.945;
+24 (6) The nonresident business applicant maintains an
+25 office in the nonresident business applicant's home state
+26 that is available by reasonable appointment or regular
+27 business hours;
+28 (7) The nonresident business applicant applying for a
+29 public adjuster license has submitted contracts and any
+
+SB 514 12
+30 subsequent contract modification to the director for review
+31 and approval prior to use; and
+32 (8) The nonresident business applicant has obtained
+33 any necessary authority from the Missouri secretary of state
+34 to transact business in this state.
+1 374.945. Fees for a license as an adjuster or public
+2 adjuster shall be as follows:
+3 (1) Any applicable fee for a criminal history check;
+4 (2) The fee for issuance or renewal of an adjuster or
+5 public adjuster license is one hundred dollars for a
+6 consecutive twenty-four month period. An individual
+7 adjuster or public adjuster's license shall be renewed
+8 biennially no later than the last day of the birth month of
+9 the adjuster or public adjuster and continue in effect until
+10 refused, revoked, or suspended by the director in accordance
+11 with 374.980;
+12 (3) The fee for an examination under section 374.945
+13 may be set by a third-party testing service under contract
+14 with the department to administer the examination. The fee
+15 must be approved by the director; and
+16 (4) Fees shall be paid electronically through a system
+17 to be approved by the director, or by check mailed to the
+18 department.
+1 374.947. 1. An adjuster licensed under sections
+2 374.900 to 374.1005 shall be required to complete continuing
+3 education requirements, as prescribed by the director, to be
+4 eligible for license renewal.
+5 2. An adjuster or a public adjuster who allows his or
+6 her license to expire may, within twelve months from the due
+7 date of the renewal fee, reinstate the same license without
+8 the necessity of passing a written examination. The
+9 adjuster or public adjuster seeking relicensing pursuant to
+
+SB 514 13
+10 this subsection shall provide proof that the continuing
+11 education requirements have been met and shall pay a penalty
+12 of twenty-five dollars per month that the license was
+13 expired in addition to the requisite renewal fees that would
+14 have been paid had the license been renewed in a timely
+15 manner. Nothing in this subsection shall require the
+16 director to relicense any adjuster to have violated the
+17 provisions of section 374.980.
+18 3. A business entity adjuster or public adjuster that
+19 allows the license to expire may, within twelve months of
+20 the due date of the renewal, reinstate the license by paying
+21 the license fee that would have been paid had the license
+22 been renewed in a timely manner plus a penalty of twenty-
+23 five dollars per month that the license was expired.
+24 4. The license shall contain the name, address,
+25 identification number of the adjuster or public adjuster,
+26 the date of issuance, the expiration date, and any other
+27 information the director deems necessary.
+28 5. Adjusters or public adjusters shall inform the
+29 director by any means acceptable to the director of a change
+30 in legal name or of address within thirty days of the
+31 change. Failure to timely inform the director of a change
+32 in legal name or address may result in forfeiture not to
+33 exceed the sum of ten dollars per month.
+34 6. In order to assist the director in the performance
+35 of his or her duties, the director may contract with
+36 nongovernmental entities, including the National Association
+37 of Insurance Commissioners or any affiliates or subsidiaries
+38 that organization oversees, or through any other method the
+39 director deems appropriate, to perform any ministerial
+40 functions, including collection of fees, related to adjuster
+41 licensing that the director may deem appropriate.
+
+SB 514 14
+1 374.950. 1. Prior to issuance of a license under
+2 sections 374.925 to 374.940, an applicant for licensure as a
+3 public adjuster shall secure evidence of financial
+4 responsibility through a surety bond as prescribed by the
+5 director. The surety bond shall be executed and issued by
+6 an insurer authorized to issue surety bonds in this state
+7 and meet the following requirements:
+8 (1) The surety bond shall be a minimum of fifty
+9 thousand dollars;
+10 (2) The surety bond shall be in favor of the state and
+11 specifically authorize recovery by the director on behalf of
+12 any person in this state who sustains damages as the result
+13 of a public adjuster's erroneous act, failure to act, fraud,
+14 or unfair or deceptive act or practice under section
+15 374.980; and
+16 (3) The surety bond shall not be terminated without
+17 prior written notice filed with the director a minimum of
+18 thirty calendar days prior to termination.
+19 2. The director may request that a public adjuster
+20 provide evidence of financial responsibility at any time the
+21 director deems relevant.
+22 3. A public adjuster shall immediately notify the
+23 director if their evidence of financial responsibility
+24 terminates in violation of subdivision (3) of subsection 1
+25 of this section, or becomes impaired, and the public
+26 adjuster's license shall become inactive until the public
+27 adjuster provides the director with evidence of financial
+28 responsibility.
+1 374.952. 1. The director may issue a temporary
+2 adjuster license for a period not to exceed ninety days
+3 without requiring an examination if the director deems the
+4 temporary license is necessary for the servicing of adjuster
+
+SB 514 15
+5 business in any circumstance in which the director deems
+6 that the public interest will best be served by issuance of
+7 the license.
+8 2. (1) If a bulletin issued by the director provides
+9 notice of a catastrophic disaster as defined in subdivision
+10 (4) of subsection 1 of section 374.900, the director shall,
+11 on application, issue an emergency license to a person if
+12 the application is certified to the director not later than
+13 the fifth day after the date on which the person begins to
+14 work as an adjuster by:
+15 (a) A person who holds a license under sections
+16 374.900 to 374.1005; or
+17 (b) An insurer that maintains an office in this state
+18 and holds a certificate of authority to engage in the
+19 business of insurance in this state.
+20 (2) The person or insurer that certifies an
+21 application under subdivision (1) of this subsection is
+22 responsible for the loss or claims practices of the
+23 emergency license holder whom the person or insurer
+24 certifies.
+25 (3) The director may revoke an emergency license on
+26 the grounds specified in section 374.980.
+27 (4) An emergency license is effective for a period not
+28 to exceed ninety days. The director may extend the term of
+29 the emergency license for an additional period of ninety
+30 days.
+31 (5) The director shall establish a fee for an
+32 emergency license in an amount not to exceed twenty
+33 dollars. A person issued an emergency license shall remit
+34 the fee to the department not later than the thirtieth day
+35 after the date on which the department issues the license.
+
+SB 514 16
+36 (6) The director may issue an emergency license to an
+37 applicant who meets the requirements of subsection (1) of
+38 this section, regardless of whether the applicant is:
+39 (a) A resident of this state; or
+40 (b) Otherwise licensed to adjust claims.
+41 3. The director may by order limit the authority of
+42 any temporary licensee in any way deemed necessary to
+43 protect insureds and the public. The director may require
+44 the temporary licensee to have a suitable sponsor who is a
+45 licensed adjuster and who assumes responsibility for all
+46 acts of the temporary licensee and may impose other similar
+47 requirements designed to protect insureds and the public.
+48 The director may revoke a temporary license if the interests
+49 of insureds or the public are endangered. A temporary
+50 license may not continue after the owner or the personal
+51 representative disposes of the business.
+1 374.955. 1. An individual applying for a license
+2 under sections 374.925 and 374.930 shall pass a written
+3 examination, unless exempt pursuant to section 374.960. The
+4 examination shall test the knowledge of the individual
+5 concerning the duties and responsibilities of an adjuster,
+6 and shall be conducted as prescribed by the director.
+7 2. An individual who concurrently applies for an
+8 adjuster license, and a license as an appraiser under
+9 section 374.1025, may choose to take a joint examination
+10 conducted as prescribed by the director. The joint
+11 examination shall test the knowledge of the individual
+12 concerning the duties and responsibilities of an adjuster
+13 and of an appraiser. An individual who successfully passes
+14 a joint examination, and who meets all other requirements
+15 for licensure as an adjuster, and as an appraiser under
+
+SB 514 17
+16 section 374.1025, shall be licensed as both an adjuster and
+17 as an appraiser.
+18 3. Each individual applying for examination shall
+19 remit the examination fee under section 374.945. An
+20 individual applying for a joint examination under
+21 subdivision (1) of subsection 1 of section 374.945 shall pay
+22 one examination fee for the joint examination.
+23 4. An individual who fails to appear for a scheduled
+24 examination, or who fails to pass the examination, may
+25 reapply for examination and must remit the required fee to
+26 be scheduled for another examination.
+27 5. The results of an examination shall be valid to
+28 submit for licensure for ninety calendar days after the date
+29 of the examination.
+1 374.960. 1. An individual who applies for a
+2 nonresident license under section 374.930 and who is a
+3 licensed adjuster in another state shall not be required to
+4 apply for examination under section 374.955.
+5 2. An individual who relocates to this state and who
+6 was a licensed adjuster in another state that required an
+7 examination shall not be required to apply for an
+8 examination under section 374.955 if the individual submits
+9 an application for a resident adjuster license under section
+10 374.925 within ninety calendar days of establishing legal
+11 residency, and all of the following apply:
+12 (1) The individual is currently a licensed adjuster in
+13 the state from which the applicant relocated or if the
+14 application is received within ninety days of the
+15 cancellation of the previous license.
+16 (2) The state from which the applicant relocated
+17 issues a certification that the applicant is licensed and in
+18 good standing; and
+
+SB 514 18
+19 (3) The producer database records of the state from
+20 which the applicant relocated, or records maintained by the
+21 NAIC or an NAIC affiliate or subsidiary, indicate that the
+22 adjuster is currently licensed or had been licensed, and is
+23 in good standing in the last ninety days.
+1 374.965. 1. A public adjuster shall not provide
+2 services to an insured until a written contract with the
+3 insured has been executed on a form filed with and approved
+4 by the director pursuant to sections 374.925, 374.930,
+5 374.935, or 374.940. The contract shall have a heading that
+6 indicates the contract is a public adjuster contract and
+7 shall contain all of the following:
+8 (1) The full name, address, telephone number, and
+9 license number of the public adjuster presenting and
+10 negotiating the contract and, if applicable, the full name,
+11 address, telephone number, and license number of the
+12 business entity the public adjuster is associated with;
+13 (2) The insured's full name, street address, insurance
+14 company name, and, if known or upon notification, the
+15 insurance policy number and claim number;
+16 (3) A description of the insured's loss claim and the
+17 address at which the loss is located, if applicable;
+18 (4) A description of services to be provided by the
+19 public adjuster on behalf of the insured;
+20 (5) A signature of the public adjuster and of the
+21 insured, and the date the public adjuster and the insured
+22 each signed the contract;
+23 (6) An attestation that the public adjuster has a
+24 surety bond pursuant to section 374.950;
+25 (7) That compensation for any reopened or supplemental
+26 claim may not exceed the limitations set forth in the
+27 contract;
+
+SB 514 19
+28 (8) That the insured has the right to agree to or
+29 reject a loss settlement even if the public adjuster objects
+30 to the insured's decision;
+31 (9) A statement that the public adjuster shall not
+32 render services or perform acts that constitute the practice
+33 of law;
+34 (10) A statement that the public adjuster shall not
+35 act on behalf of or aid any person in negotiation or
+36 settlement of a claim related to bodily injury, death, or
+37 noneconomic damages; and
+38 (11) The owner of damaged property has the right to
+39 cancel any agreement entered into with a licensed public
+40 adjuster until midnight of the third business day after the
+41 day on which the agreement was signed. Cancellation occurs
+42 when the buyer gives written notice of cancellation to the
+43 licensed public adjuster at the address stated in the
+44 agreement between the parties. Notice of cancellation may
+45 be given by mail and is given when deposited in a United
+46 States mail box properly addressed and postage prepaid. No
+47 liability accrues to the owners when the agreement is
+48 cancelled within said period, except for reasonable expenses
+49 incurred in preserving the damaged premises during the said
+50 three-day period.
+51 2. A contract provision shall not be redacted in a
+52 copy of the contract submitted to the director. Such
+53 redaction shall constitute a violation of sections 374.900
+54 to 374.1005, and shall be subject to penalties under
+55 sections 374.985.
+56 3. Except as otherwise specified in this section, a
+57 public adjuster may receive a commission for services
+58 provided under sections 374.900 to 374.1005 consisting of an
+59 hourly fee, a flat fee, or a reasonable percentage of the
+
+SB 514 20
+60 amount paid by an insurer to resolve a claim. The total
+61 commission received by a public adjuster shall not, in any
+62 circumstance, exceed ten percent of the amount of the total
+63 insurance settlement on the claim if performed during a
+64 catastrophic disaster as defined in subdivision (4) of
+65 subsection 1 of section 374.900, or if a state of emergency
+66 has been proclaimed for this state or for an area in this
+67 state by the governor, or by resolution of the general
+68 assembly under section 44.100.
+69 4. A public adjuster shall not receive a fee or
+70 commission based on a percentage of the total amount paid by
+71 an insurer to settle a claim, if within ten days of
+72 reporting the loss, the insurer either pays or commits in
+73 writing to pay the insured the policy limits.
+74 5. A public adjuster is entitled to reasonable
+75 compensation from the insured for services provided by a
+76 public adjuster on behalf of the insured, based on the
+77 actual time spent on a claim that is subject to this section
+78 and expenses incurred by a public adjuster, until the claim
+79 is paid or the insured receives a written commitment to pay
+80 from the insurer.
+81 6. A public adjuster contract shall not contain a
+82 provision that does any of the following:
+83 (1) Allows the public adjuster's percentage of a
+84 settlement to be collected if money is still due from an
+85 insurer, or that allows the public adjuster to collect the
+86 entire percentage of a settlement from any single payment
+87 issued by an insurer rather than as a percentage of each
+88 payment issued by the insurer;
+89 (2) Requires or permits the insured to authorize an
+90 insurer to issue a check only in the name of the public
+91 adjuster;
+
+SB 514 21
+92 (3) Imposes collection costs or late fees prior to an
+93 insurance claim payment by an insurer to an insured;
+94 (4) Allows the public adjuster's compensation to be
+95 increased based on the fact that a claim is litigated;
+96 (5) Precludes either an insured or the public adjuster
+97 from pursuing civil remedies;
+98 (6) Restricts an insured's right to initiate or
+99 maintain direct communication with the insured's attorney or
+100 insurer, with the insurer's adjuster or attorney, or any
+101 other person regarding settlement of the insured's claim;
+102 (7) Grants the public adjuster power of attorney for
+103 the insured. However, a public adjuster may obtain a
+104 limited power of attorney for an insured for the sole
+105 purpose of depositing claim payments in the insured's name
+106 into a fiduciary trust account pursuant to subsection 26 of
+107 section 374.970; or
+108 (8) Requires the insured to use a particular business
+109 entity or individual for the reconstruction, repair, or
+110 restoration of the insured's damaged property.
+111 7. All contracts with a public adjuster shall include
+112 the following disclaimer, placed immediately above the
+113 signature of the insured, in a bold, twelve-point font:
+114 "YOU DON'T HAVE TO HIRE A PUBLIC ADJUSTER TO
+115 FILE A CLAIM WITH YOUR INSURANCE COMPANY. IF
+116 YOU HIRE A PUBLIC ADJUSTER, YOU WILL HAVE TO PAY
+117 ALL THE COSTS. THAT WILL REDUCE THE AMOUNT OF
+118 MONEY YOU GET FROM THE INSURANCE COMPANY TO
+119 REPAIR OR REBUILD YOUR HOME OR REPLACE YOUR
+120 BELONGINGS. IF YOU NEED HELP WITH YOUR CLAIM,
+121 THE MISSOURI DEPARTMENT OF COMMERCE AND
+122 INSURANCE WILL HELP YOU FOR FREE. YOU CAN CALL
+
+SB 514 22
+123 THE DEPARTMENT AT 800-726-7390 OR FILE A
+124 COMPLAINT ONLINE AT INSURANCE.MO.GOV/CONSUMERS".
+125 8. An original copy of a completed contract shall be
+126 provided to the public adjuster and to the insured. The
+127 director may inspect the original contract in possession of
+128 the public adjuster at any time without prior notice. A
+129 contract may be executed electronically if done so in
+130 compliance with sections 432.200 to 432.295.
+131 9. Within seventy-two hours of executing a contract
+132 with an insured under this section, the public adjuster
+133 shall provide the insured's insurer a notification letter,
+134 which has been signed by the insured, authorizing the public
+135 adjuster to represent the insured's interest. The insurer
+136 shall verify that the public adjuster is currently licensed
+137 with the department.
+138 10. A contract between a public adjuster and an
+139 insured executed on a form in violation of this section
+140 shall not be enforceable in this state.
+1 374.970. 1. A public adjuster shall serve with
+2 objectivity and complete loyalty to the interest of the
+3 insured. A public adjuster shall render to the insured in
+4 good faith information, counsel, and service, that in the
+5 opinion of the public adjuster will best serve the insured's
+6 insurance claim needs and interest. These duties extend to
+7 the claims process and include providing timely responses to
+8 both the insurer and the insured.
+9 2. For a minimum of seventy-two hours following a
+10 catastrophic disaster, to allow time for the director to
+11 safely deploy consumer protection resources, a public
+12 adjuster shall not, in person or by telephone, directly
+13 offer to contract, attempt to offer to contract, or enter
+14 into an adjuster contract with an insured unless the offer
+
+SB 514 23
+15 to contract, the attempt to offer to contract, or entering
+16 into a contract is initiated by a consumer. If the director
+17 deems the severity of the catastrophic disaster to have
+18 placed people under duress, the director shall immediately
+19 dispatch the division of consumer affairs and other
+20 personnel to the disaster area to provide consumer
+21 guidance. If, the director determines that, due to the
+22 scope and severity of the catastrophic disaster, additional
+23 time is necessary to safely deploy additional consumer
+24 protection resources, the director may extend the time
+25 period that a public adjuster shall not offer to contract,
+26 attempt to offer to contract, or enter into a contract for
+27 an additional seventy-two hours.
+28 3. A public adjuster shall not solicit between the
+29 hours of 8:00 p.m. and 9:00 a.m. Solicitation shall include
+30 but is not limited to a home solicitation sale as that term
+31 is defined in section 407.700.
+32 4. An adjuster shall not permit an unlicensed employee
+33 or representative of the adjuster, nor any person associated
+34 with a claim, to conduct business for which a license is
+35 required under sections 374.900 to 374.1005.
+36 5. A public adjuster shall not have a direct or
+37 indirect financial interest in any aspect of a claim other
+38 than the amount payable pursuant to the written contract
+39 with an insured under section 374.965.
+40 6. An adjuster shall not acquire any interest in
+41 salvage of property.
+42 7. An adjuster shall not undertake the adjustment of
+43 any claim if the adjuster is not competent and knowledgeable
+44 as to the terms and conditions of the insurance coverage, or
+45 if the loss or coverage otherwise exceeds the adjuster's
+46 current expertise.
+
+SB 514 24
+47 8. An adjuster shall maintain all documentation
+48 relating to all estimates and coverage determinations for a
+49 minimum of five years from the date of completion of a
+50 settlement.
+51 9. An adjuster shall not knowingly make any false oral
+52 or written material statements regarding any person engaged
+53 in the business of insurance, or any other adjuster, to an
+54 insured.
+55 10. An adjuster shall not reasonably act, or fail to
+56 act, in any manner that obstructs or prevents an insurer or
+57 adjuster from timely conducting an inspection of any part of
+58 an insured's property for which there is a claim for loss or
+59 damage.
+60 11. If a public adjuster is unavailable after
+61 reasonable request by an insurer, resulting in delay of the
+62 insurer's timely inspection of the property, the insured
+63 shall allow the insurer to have access to the property
+64 without the participation or presence of the public adjuster
+65 to facilitate the insurer's prompt inspection of the loss or
+66 damage.
+67 12. An adjuster shall respond to an inquiry from an
+68 insurer or an insured regarding a claim within fifteen
+69 business days of the date of the inquiry unless good cause
+70 exists for delay. The adjuster shall reply within fifteen
+71 business days to all pertinent communications from the
+72 insured, the insurer, or a representative of the insured or
+73 the insurer that reasonably suggest that a response is
+74 expected.
+75 13. Upon receiving notification of a claim, an insurer
+76 shall provide necessary claim forms, instructions, and
+77 reasonable assistance within fifteen business days of
+78 notification of the claim so that first-party claimants can
+
+SB 514 25
+79 comply with the policy conditions and the insurer's
+80 reasonable requirements.
+81 14. An adjuster shall not act as an appraiser and as
+82 an adjuster on the same claim.
+83 15. An adjuster shall not act as an umpire and as an
+84 adjuster on the same claim.
+85 16. An independent adjuster shall not act as an
+86 independent adjuster and a public adjuster on the same claim.
+87 17. A public adjuster shall not act as a public
+88 adjuster and an independent adjuster on the same claim.
+89 18. A staff adjuster may be licensed as a public
+90 adjuster or as an independent adjuster, but shall be
+91 prohibited from providing services as an independent
+92 adjuster or a public adjuster while employed as a staff
+93 adjuster.
+94 19. A public adjuster shall not agree to, or reject,
+95 any loss settlement without the insured's express knowledge
+96 and written consent.
+97 20. An adjuster shall not engage in any act or
+98 practice that is a conflict of interest. A conflict of
+99 interest shall include but is not limited to the following:
+100 (1) A direct or indirect financial interest with a
+101 person responsible for the reconstruction, repair, or
+102 restoration of damaged property that is the subject of a
+103 claim, or with a person involved in resolving a claim
+104 valuation dispute;
+105 (2) A direct or indirect financial interest, or other
+106 valuable consideration regardless of form or amount paid to
+107 an adjuster in exchange for referring an insured to an
+108 appraiser, umpire, construction company, contractor, salvage
+109 company, or attorney;
+
+SB 514 26
+110 (3) Being an owner, employee, agent, investor, or
+111 having other financial interest in a business entity
+112 responsible for the reconstruction, repair, or restoration
+113 of damaged property that is the subject of a claim, or
+114 having an immediate family member who is an owner, employee,
+115 agent, or investor in a business entity responsible for the
+116 reconstruction, repair, or restoration of a damaged property
+117 that is the subject of a claim;
+118 (4) Entering into a written or verbal contract, or
+119 formal or informal agreement, with any person that
+120 compromises the adjuster's duty of loyalty to the insured; or
+121 (5) Using claim information obtained in the course of
+122 a claim investigation for commercial purposes including
+123 marketing or advertising for the benefit of the adjuster.
+124 21. A public adjuster shall not file a complaint with
+125 the department on behalf of an insured without the insured's
+126 knowledge and written consent.
+127 22. An adjuster shall not represent, directly or
+128 indirectly, that damage has occurred at a property unless
+129 the adjuster has inspected the damaged areas of the property.
+130 23. An adjuster shall produce a detailed written
+131 estimate to repair or replace covered damages and provide a
+132 copy to both the insured and the insurer in a timely manner.
+133 24. A public adjuster shall not offer to pay an
+134 insured's deductible, or claim that the insured's deductible
+135 will be waived, as an inducement to use the services of the
+136 public adjuster.
+137 25. Notwithstanding any provision of law to the
+138 contrary, an adjuster shall respond to inquiries by the
+139 director.
+140 26. A public adjuster shall provide a detailed invoice
+141 for completed services to an insured prior to requesting
+
+SB 514 27
+142 payment for services pursuant to a contract under section
+143 374.965.
+144 27. Funds received or held by a public adjuster on
+145 behalf of an insured toward the settlement of a claim shall
+146 be:
+147 (1) Held in a fiduciary capacity;
+148 (2) Deposited by the adjuster into one or more
+149 separate noninterest-bearing fiduciary trust accounts in a
+150 financial institution licensed to do business in this state
+151 no later than the close of the fifth business day from the
+152 date the public adjuster received the funds, and either
+153 deposited in the insured's name or in the name of the public
+154 adjuster as trustee for the insured, to be held and
+155 administered as a trust account for the benefit and
+156 protection of the insured;
+157 (3) Held separately from personal or nonbusiness funds;
+158 (4) Held separately from other business funds;
+159 (5) Listed specifically and separately, by the
+160 insured's name and the amount in trust in the book of
+161 accounts and records of the public adjuster. The book of
+162 accounts and records must indicate the fiduciary nature of
+163 the account and any amounts deposited or withdrawn; and
+164 (6) Disbursed within thirty calendar days of receipt
+165 of an invoice by the public adjuster from a contractor that
+166 completed work, if the public adjuster receives approval of
+167 the insured that the work was satisfactorily completed.
+168 28. An adjuster shall comply with all applicable local
+169 ordinances.
+170 29. Notwithstanding any authorization, contract, or
+171 agreement the insured may have given to a public adjuster, a
+172 public adjuster shall not sign or endorse any payment draft
+173 or check on behalf of an insured.
+
+SB 514 28
+174 30. Notwithstanding any authorization, contract, or
+175 agreement the insured may have given to a public adjuster, a
+176 public adjuster shall not represent himself or herself in
+177 any communication as the insured. All communications from a
+178 public adjuster shall clearly label himself or herself as a
+179 public adjuster.
+180 31. An adjuster who fails to comply with this section
+181 shall be subject to penalties under sections 374.985.
+1 374.972. 1. No person, partnership, association, or
+2 corporation, directly or indirectly, acting as a public
+3 adjuster licensed under the provisions of sections 374.900
+4 to 374.1005, may solicit, or enter into, an agreement for
+5 the repair or replacement of damaged property on which said
+6 public adjuster has been engaged as an adjuster.
+7 2. No person or entity may:
+8 (1) Acting as a public adjuster, advertise or solicit
+9 business by representing they will or can adjust, negotiate,
+10 or settle an insurance claim for which the contractor is
+11 providing or may provide contracting services, regardless of
+12 whether the contractor holds a license under sections
+13 374.900 to 374.1005 or is authorized to act on behalf of the
+14 insured under a power of attorney or other agreement; or
+15 (2) Advertise, market, offer, contract, or otherwise
+16 represent to unjustifiably increase or inflate the value of
+17 an insurance claim or to waive, absorb, refund, rebate, pay,
+18 or not collect the deductible amount agreed to under or
+19 imposed by the terms of the insurance policy.
+20 3. For purposes of this section, the following terms
+21 shall mean:
+22 (1) "Contractor", a person or entity in the business
+23 of contracting or offering to contract with the owner of
+24 residential, agricultural, or commercial real estate to
+
+SB 514 29
+25 repair or replace roof systems or to erect, demolish, alter,
+26 or repair improvements or to perform any other repair,
+27 replacement, construction, or reconstruction work on any
+28 residential, agricultural, or commercial structure situated
+29 upon residential, agricultural, or commercial real estate as
+30 a general contractor or subcontractor;
+31 (2) "Negotiate", the process of discussing or
+32 exchanging offers with an insurance company on an insured’s
+33 behalf to reach an agreement with the insurance company on a
+34 settlement amount for a covered loss;
+35 (3) "Roof system", includes roof coverings, roof
+36 sheathing, roof weatherproofing, and insulation.
+37 4. The director is authorized to pursue enforcement
+38 actions and order relief as set forth in sections 374.046 to
+39 374.049.
+1 374.975. 1. An adjuster shall have a continuing duty
+2 to keep, at the adjuster's place of business, usual and
+3 customary records pertaining to transactions undertaken by
+4 the adjuster. All such records shall be kept available and
+5 open for inspection by the director at any time during
+6 regular business hours. The records shall be maintained for
+7 a minimum of five years from the date of the adjuster
+8 transaction.
+9 2. An adjuster who fails to comply with this section
+10 shall be subject to penalties under sections 374.985.
+1 374.980. 1. Whenever the director shall be satisfied
+2 that an applicant for a license does not have the necessary
+3 qualifications to engage in the adjustment business, or when
+4 he shall be satisfied that a holder of such license has
+5 engaged in false, fraudulent, or misleading business
+6 practices, the director may refuse to issue the license or
+7 may revoke or suspend the license. Such refusal,
+
+SB 514 30
+8 revocation, or suspension shall be accomplished pursuant to
+9 the provisions of chapter 621 and shall be based on one or
+10 more of the following grounds:
+11 (1) A violation of any provision of sections 374.900
+12 to 374.1005;
+13 (2) Any ground under subdivisions (1) to (4), (6) to
+14 (8), (11), and (13) to (14) of subsection 1 of section
+15 375.141;
+16 (3) The adjuster intentionally misrepresented the
+17 terms of an actual or proposed contract for services;
+18 (4) The adjuster had any professional license,
+19 license, or its equivalent, denied, suspended, or revoked in
+20 this state or any other state, province, district, or
+21 territory;
+22 (5) The adjuster forged another's name to any document
+23 related to the adjuster's work as an adjuster;
+24 (6) The adjuster knowingly negotiated as an adjuster
+25 with an individual or business entity who is not, but is
+26 required to be, licensed as an adjuster, appraiser, or
+27 umpire; or
+28 (7) The adjuster failed or refused to cooperate in an
+29 investigation conducted by the director or the director's
+30 designee.
+31 2. If the director does not renew an adjuster's
+32 license or denies an application for a license, the director
+33 shall notify the adjuster or applicant and advise, in
+34 writing, of the reason for the nonrenewal of the license or
+35 denial of the application for a license. The adjuster or
+36 applicant may request a hearing on the nonrenewal or denial
+37 by filing a written request for a hearing within thirty
+38 calendar days from the date of notice of the nonrenewal or
+39 denial. Appeal of the nonrenewal or denial of the
+
+SB 514 31
+40 application for a license shall be made pursuant to the
+41 provisions of chapter 621.
+42 3. The license of a business entity may be suspended,
+43 revoked, placed on probation, or refused if the director
+44 finds that an individual adjuster's violation was known or
+45 should have been known by a licensed partner, officer, or
+46 manager of the business entity and the violation was not
+47 reported to the director and corrective action was not taken.
+48 4. The license of a nonresident adjuster shall be
+49 immediately inactive if the nonresident adjuster is placed
+50 on probation, suspended, revoked, refused, or denied
+51 licensure in any other state. The nonresident adjuster
+52 shall have seven calendar days to alert the director that
+53 the nonresident adjuster has been placed on probation,
+54 suspended, revoked, refused, nonrenewed, or denied licensure
+55 in another state. Failure to meet the reporting deadline
+56 shall be a violation of this section.
+57 5. In addition to, or in lieu of, denial, probation,
+58 suspension, or revocation of a license under this section,
+59 an adjuster may be subject to a civil penalty as provided in
+60 section 374.985.
+61 6. The director may enforce sections 374.900 to
+62 374.1005, may conduct an investigation of any suspected
+63 violation of sections 374.900 to 374.1005, and may impose
+64 any penalty or remedy authorized by sections 374.900 to
+65 374.1005 against any person who is under investigation for,
+66 or charged with, a violation of sections 374.900 to 374.1005
+67 even if the person's license has been surrendered or has
+68 lapsed by operation of law.
+69 7. All complaint files, investigation files,
+70 investigation reports, and other investigative information
+71 in the possession of the director or the director's agents
+
+SB 514 32
+72 that relates to adjuster discipline shall be privileged and
+73 confidential, and shall not be subject to discovery,
+74 subpoena, or other means of legal compulsion for release to
+75 a person other than the adjuster, and shall not be
+76 admissible in evidence in a judicial or administrative
+77 proceeding other than a proceeding involving adjuster
+78 discipline. A final written decision of the director in a
+79 disciplinary proceeding shall be a public record.
+80 (1) Investigative information in the possession of the
+81 director or the director's agents that relates to adjuster
+82 discipline may be disclosed, at the director's discretion.
+83 The director may share documents, materials, or other
+84 information, including confidential and privileged documents
+85 and materials subject to this subsection, with other state,
+86 federal, and international regulatory agencies, with NAIC,
+87 its affiliates or subsidiaries, and with state, federal, and
+88 international law enforcement authorities, provided that the
+89 recipient agrees to maintain the confidentiality and
+90 privileged status of the document, material, or other
+91 information.
+92 (2) If the investigative information in the possession
+93 of the director or the director's agents indicates a crime
+94 has been committed, the information shall be reported to the
+95 proper law enforcement agency.
+1 374.982. 1. Any applicant refused a license or the
+2 renewal of a license by order of the director under section
+3 374.980 may file a petition with the administrative hearing
+4 commission alleging that the director has refused the
+5 license. The administrative hearing commission shall
+6 conduct hearings and make findings of fact and conclusions
+7 of law in determining whether the applicant may be
+8 disqualified by statute. Notwithstanding section 621.120,
+
+SB 514 33
+9 the director shall retain discretion in refusing a license
+10 or renewal and such discretion shall not transfer to the
+11 administrative hearing commission.
+12 2. If a proceeding is instituted to revoke or suspend
+13 a license of any person under section 374.980, the director
+14 shall refer the matter to the administrative hearing
+15 commission by directing the filing of a complaint. The
+16 administrative hearing commission shall conduct hearings and
+17 make findings of fact and conclusions of law in such cases.
+18 The director shall have the burden of proving cause for
+19 discipline. If cause is found, the administrative hearing
+20 commission shall submit its findings of fact and conclusions
+21 of law to the director, who may determine appropriate
+22 discipline.
+23 3. Hearing procedures before the director or the
+24 administrative hearing commission and judicial review of the
+25 decisions and orders of the director and of the
+26 administrative hearing commission, and all other procedural
+27 matters under sections 374.900 to 374.1005, shall be
+28 governed by the provisions of chapter 536. Hearings before
+29 the administrative hearing commission shall also be governed
+30 by the provisions of chapter 621.
+1 374.985. 1. If the director determines that a person
+2 has engaged, is engaging in, or has taken a substantial step
+3 toward engaging in an act, practice, or course of business
+4 constituting a violation of sections 374.900 to 374.1005 or
+5 a rule adopted or order issued pursuant thereto, or that a
+6 person has materially aided or is materially aiding an act,
+7 practice, omission, or course of business constituting a
+8 violation of sections 374.900 to 374.1005, or a rule adopted
+9 or order issued pursuant thereto, the director may issue
+10 such administrative orders as authorized under section
+
+SB 514 34
+11 374.046. A violation of sections 374.900 to 374.1005 is a
+12 level two violation under section 374.049.
+13 2. If the director believes that a person has engaged,
+14 is engaging in, or has taken a substantial step toward
+15 engaging in an act, practice, or course of business
+16 constituting a violation of this section or a rule adopted
+17 or order issued pursuant thereto, or that a person has
+18 materially aided or is materially aiding an act, practice,
+19 omission, or course of business constituting a violation of
+20 this section or a rule adopted or order issued pursuant
+21 thereto, the director may maintain a civil action for relief
+22 authorized under section 374.048.
+23 3. Any person willfully violating any of the
+24 provisions of sections 374.900 to 374.1005 is guilty of a
+25 class A misdemeanor and on conviction thereof, if the person
+26 holds a license under these sections, the court imposing
+27 sentence shall order the department of commerce and
+28 insurance to revoke the license.
+29 4. The director may refer such evidence as is
+30 available concerning violations of this chapter to the
+31 proper prosecuting attorney or circuit attorney who may,
+32 with or without reference, initiate the appropriate criminal
+33 proceedings.
+34 5. Nothing in this section shall limit the power of
+35 the state to punish any person for any conduct that
+36 constitutes a crime in any other state statute.
+1 374.1000. If any provision of sections 374.900 to
+2 374.1005 or the application thereof to any person or
+3 circumstance is held invalid, the invalidity does not affect
+4 other provisions or applications of sections 374.900 to
+5 374.1005 which can be given effect without the invalid
+
+SB 514 35
+6 provision or application, and to this end the provisions of
+7 sections 374.900 to 374.1005 are severable.
+1 374.1005. 1. By January 1, 2028, the director shall
+2 promulgate emergency rules to effectuate the transfer and
+3 implementation of how currently licensed public adjusters
+4 can transfer to new licensure. The licensure and
+5 examination requirements of sections 374.900 to 374.995
+6 apply ninety days after the effective date to a person
+7 currently doing business in this state as an adjuster as of
+8 December 31, 2027.
+9 2. An adjuster shall not be required to meet the
+10 examination requirements of sections 374.900 to 374.995 if
+11 they apply within ninety days of the effective date and are
+12 currently doing business as an adjuster in this state.
+1 374.1015. As used in sections 374.1015 to 374.1130,
+2 the following words and phrases shall mean:
+3 (1) "Adjuster", a person licensed pursuant to sections
+4 374.900 to 374.1005;
+5 (2) "Amount of loss", the monetary amount determined
+6 to be necessary to properly repair or replace damage related
+7 to the scope of a loss for a covered peril, and is limited
+8 to all applicable coverages for covered items associated
+9 with the claim;
+10 (3) "Appraiser", a person who performs valuation or
+11 damage assessments in connection with an insurance claim;
+12 (4) "Appraiser list", a list, maintained by the
+13 director, of all appraisers licensed under section 374.1025;
+14 (5) "Claimant", a person who makes a first-party claim
+15 under a policy of property and casualty insurance;
+16 (6) "Director", the director of the department of
+17 commerce and insurance;
+
+SB 514 36
+18 (7) "Disciplinary matter", when an individual is the
+19 subject of an investigation, complaint, pending
+20 administrative action, or other such action in any state;
+21 (8) "First-party claim", a claim filed by a named
+22 insured under an insurance policy against which a claim is
+23 made;
+24 (9) "Good cause", a legally sufficient reason
+25 including, but not limited to, any of the following:
+26 (a) A conflict of interest;
+27 (b) A lack of independence or an inability to
+28 competently or promptly carry out the duties required under
+29 sections 374.1015 to 374.1130; or
+30 (c) Any other reason that would reasonably be expected
+31 to impair an appraisal;
+32 (10) "Immediate family", an individual's parent,
+33 sibling, child, grandchild, spouse, spouses of the
+34 individual’s children, or parents of the individual's spouse;
+35 (11) "Insured", a person covered under an insurance
+36 policy against which a claim is made;
+37 (12) "Insurer", the same as defined in section 374.015;
+38 (13) "Party", an insurer or a claimant, including an
+39 employee, contractor, and other representative of an insurer
+40 or claimant;
+41 (14) "Person", an individual or a business entity;
+42 (15) "Umpire", a person who is an impartial decision-
+43 maker selected to resolve appraisal disputes between parties
+44 to an insurance claim;
+45 (16) "Umpire List", a list, maintained by the
+46 director, of all umpires licensed under sections 374.1055 to
+47 374.1130.
+1 374.1020. The director may promulgate rules pursuant
+2 to the provisions of this section and chapter 536 to
+
+SB 514 37
+3 implement the requirements of sections 374.1015 to
+4 374.1130. Any rule or portion of a rule, as that term is
+5 defined in section 536.010, that is created under the
+6 authority delegated in this section shall become effective
+7 only if it complies with and is subject to all of the
+8 provisions of chapter 536 and, if applicable, section
+9 536.028. This section and chapter 536 are nonseverable and
+10 if any of the powers vested with the general assembly
+11 pursuant to chapter 536 to review, to delay the effective
+12 date, or to disapprove and annul a rule are subsequently
+13 held unconstitutional, then the grant of rulemaking
+14 authority and any rule proposed or adopted after August 28,
+15 2027, shall be invalid and void.
+1 374.1025. 1. A person shall not act as, or represent
+2 that the person is, an appraiser in this state unless the
+3 person is licensed under sections 374.1015 to 374.1045. A
+4 person that acts as an appraiser in this state solely for a
+5 crop hail or multiperil crop insurance claim shall not be
+6 subject to sections 374.1015 to 374.1045.
+7 2. A person applying for an appraiser license shall
+8 submit an application on a uniform individual application or
+9 uniform business entity application in the form and manner
+10 prescribed by the director.
+11 3. To be eligible for licensure under sections
+12 374.1015 to 374.1130, a person shall meet all of the
+13 following criteria:
+14 (1) Have specialized training in building
+15 construction, repair, or estimating damage to real property;
+16 (2) Unless waived by the director based on the
+17 applicant's other professional qualifications, have a
+18 minimum of three years experience as any of the following:
+
+SB 514 38
+19 (a) A professional engineer licensed under chapter 327
+20 or similarly licensed in another state;
+21 (b) An architect licensed under chapter 327 or
+22 similarly licensed in another state;
+23 (c) An adjuster licensed under sections 374.900 to
+24 374.1005 or similarly licensed in another state; or
+25 (d) A contractor as defined in subdivision (1) of
+26 subsection 3 of section 374.972;
+27 (3) Pass a written examination as prescribed by the
+28 director. The examination shall test the knowledge of a
+29 person concerning the appraisal process, the duties and
+30 responsibilities of an appraiser, and the insurance laws and
+31 rules of this state. Examination results shall be valid for
+32 ninety calendar days from the date of examination;
+33 (4) An individual who concurrently applies for an
+34 appraiser license, and a license as an adjuster under
+35 sections 374.900 to 374.1005, may choose to take a joint
+36 examination conducted as prescribed by the director. The
+37 joint examination shall test the knowledge of the individual
+38 concerning the duties and responsibilities of an adjuster
+39 and of an appraiser, and the insurance laws and
+40 administrative rules of this state. An individual who
+41 successfully passes a joint examination, and who meets all
+42 other requirements for licensure as an appraiser, and as an
+43 adjuster under sections 374.900 to 374.1005, shall be
+44 licensed as both an adjuster and as an appraiser; and
+45 (5) Have the requisite character and competence, as
+46 determined by the director.
+47 4. To determine an applicant's eligibility for
+48 licensure, the director may require a criminal history check.
+
+SB 514 39
+1 374.1028. 1. Unless denied licensure pursuant to
+2 section 374.1110, a nonresident person shall receive a
+3 nonresident appraiser license if:
+4 (1) The person is currently licensed as a resident and
+5 in good standing in his or her home state;
+6 (2) The person has submitted the proper request for
+7 licensure and has paid the fees prescribed by the director;
+8 (3) The person has submitted or transmitted to the
+9 director the application for licensure that the person
+10 submitted to his or her home state, or in lieu of the same,
+11 a completed uniform application; and
+12 (4) The home state of the person awards nonresident
+13 appraisers licenses to residents of this state on the same
+14 basis.
+15 2. The director may verify the licensing status of the
+16 nonresident appraiser through the database maintained by the
+17 National Association of Insurance Commissioners, its
+18 affiliates or subsidiaries, or through any other method the
+19 director deems appropriate.
+20 3. A nonresident appraiser who moves from one state to
+21 another state or a resident appraiser who moves from this
+22 state to another state shall file a change of address within
+23 thirty days of the change of legal residence.
+24 4. A satisfaction by the nonresident appraiser of the
+25 continuing education requirements of his or her home state
+26 for licensed appraisers shall constitute satisfaction of the
+27 continuing education requirements of this state if the home
+28 state of the nonresident appraiser recognizes the
+29 satisfaction of its continuing education requirements
+30 imposed upon producers from this state on the same basis.
+31 5. The director shall waive any license application
+32 requirements for a nonresident license applicant with a
+
+SB 514 40
+33 valid license from his or her home state, except the
+34 requirements imposed by subsection 1 of section 374.1110, if
+35 the applicant's home state awards nonresident licenses to
+36 residents of this state on the same basis.
+1 374.1030. 1. A person who meets the requirements
+2 under section 374.1025 or 374.1028, unless otherwise denied
+3 licensure pursuant to section 374.1110, shall be issued an
+4 appraiser license that is valid for two years. An
+5 individual appraiser's license shall be renewed biennially
+6 no later than on the last day of the birth month of the
+7 appraiser and continue in effect until refused, revoked, or
+8 suspended by the director in accordance with section 375.141.
+9 2. Fees for an appraiser shall be as follows:
+10 (1) Any applicable fee for a criminal history check;
+11 and
+12 (2) The fee for an initial appraiser license, or
+13 renewal of an appraiser license, shall be one hundred
+14 dollars for a two-year license.
+15 3. An appraiser's license shall contain the licensee's
+16 name, business address, appraisal license number, the date
+17 of issuance, the expiration date, and any other information
+18 the director deems necessary.
+19 4. An appraiser licensed under sections 374.1015 to
+20 374.1130 shall be required to complete continuing education
+21 requirements, as prescribed by the director, to be eligible
+22 for license renewal.
+23 5. An appraiser licensed under sections 374.1015 to
+24 374.1130 shall inform the director, in the manner and form
+25 specified by the director, of a change of legal name or
+26 business address within thirty calendar days of the change.
+27 Failure to timely inform the director may result in a
+28 penalty as specified in section 374.1110.
+
+SB 514 41
+29 6. An appraiser who allows their license to expire
+30 may, within twelve months from the due date of the renewal
+31 fee, reinstate the same license without the necessity of
+32 passing a written examination. The appraiser seeking
+33 relicensing pursuant to this subsection shall provide proof
+34 that the continuing education requirements have been met and
+35 shall pay a penalty of twenty-five dollars per month that
+36 the license was expired in addition to the requisite renewal
+37 fees that would have been paid had the license been renewed
+38 in a timely manner. Nothing in this subsection shall
+39 require the director to relicense any appraiser to have
+40 violated the provisions of section 374.1110.
+41 7. A business entity appraiser that allows the license
+42 to expire may, within twelve months of the due date of the
+43 renewal, reinstate the license by paying the license fee
+44 that would have been paid had the license renewed in a
+45 timely manner plus a penalty of twenty-five dollars per
+46 month that the license was expired.
+47 8. In order to assist the director in the performance
+48 of his or her duties, the director may contract with
+49 nongovernmental entities, including the National Association
+50 of Insurance Commissioners or any affiliates or subsidiaries
+51 that organization oversees, or through any other method the
+52 director deems appropriate, to perform any ministerial
+53 functions, including collection of fees, related to adjuster
+54 licensing that the director may deem appropriate.
+55 9. The director shall publish an appraiser list on the
+56 department's internet site in a manner readily available to
+57 the public. The appraiser list shall include all of the
+58 following information for each licensed appraiser:
+59 (1) The business telephone number, business mailing
+60 address, business email address, and state of residence of
+
+SB 514 42
+61 the appraiser as provided to the director by the appraiser
+62 for licensure; and
+63 (2) The date of the appraiser's initial licensure and
+64 the date the license expires.
+65 10. Prior to approving a business entity's application
+66 for a license as an appraiser, the director shall find that
+67 the business entity has designated an individual appraiser
+68 licensed in this state to be responsible for the business
+69 entity's compliance with the insurance laws and rules of
+70 this state.
+1 374.1040. 1. Each party to an appraisal shall be
+2 responsible for the following:
+3 (1) The party's own appraiser's fees and expenses;
+4 (2) An equal share of all reasonable and necessary
+5 fees and expenses incurred by an umpire, if necessary; and
+6 (3) An equal share of all reasonable and necessary
+7 costs incurred in the course of conducting the appraisal.
+8 2. An appraiser shall not charge any party a fee on a
+9 contingency basis. No appraiser shall pay, allow, or give,
+10 directly or indirectly, as an inducement for services, any
+11 rebate, discount, abatement, credit or reduction of the fee,
+12 or any special favor, or any valuable consideration or
+13 inducement, whatever, not specified in the policy of
+14 insurance, except to the extent provided for in the
+15 applicable filings. No appraiser shall knowingly receive or
+16 accept, directly or indirectly, any rebate, discount,
+17 abatement, credit or reduction of fees, or any special favor
+18 or advantage, or valuable consideration or inducement.
+19 3. An appraiser shall not charge, and is not entitled
+20 to, a fee, compensation, deposit, or other type of
+21 consideration if the appraiser abandons the appraisal prior
+22 to the umpire issuing a written itemized award.
+
+SB 514 43
+1 374.1045. 1. An appraiser shall act with due
+2 diligence, including but not limited to demonstrating
+3 accuracy, fairness, and timeliness through an appraisal
+4 process.
+5 2. No later than five business days after being hired
+6 by a party to an appraisal and before beginning work as an
+7 appraiser, an appraiser shall disclose to all parties to the
+8 appraisal any potential conflict of interest.
+9 (1) An appraiser shall not engage in any act or
+10 practice that is a conflict of interest during the appraisal.
+11 (2) If a conflict of interest arises after the start
+12 of the appraisal process, an appraiser shall disclose the
+13 conflict of interest to the parties and shall withdraw from
+14 the appraisal process no more than five business days after
+15 the conflict of interest arose.
+16 (3) A conflict of interest shall include but is not
+17 limited to all of the following:
+18 (a) An appraiser is a party to a lawsuit against any
+19 party to an appraisal;
+20 (b) An appraiser is a party to, or a member or
+21 employee of a law firm that represents a party to, a current
+22 lawsuit involving an insurer that is a party to the
+23 appraisal;
+24 (c) An appraiser has personally investigated,
+25 prosecuted, or advocated in connection with the appraisal;
+26 (d) An appraiser has acted as counsel to any party to
+27 an appraisal within the two years immediately preceding the
+28 appraisal; and
+29 (e) An appraiser has a personal financial interest in
+30 the outcome of the appraisal or any other significant
+31 interest that could be substantially affected by the outcome
+32 of the appraisal.
+
+SB 514 44
+33 (4) A member of an appraiser's immediate family is any
+34 of the following:
+35 (a) A party to the appraisal, or an officer, director,
+36 or trustee of a party;
+37 (b) A current employee of an appraiser or an adjuster
+38 to the appraisal;
+39 (c) A business entity licensed as an adjuster that
+40 adjusted the loss at issue in the appraisal;
+41 (d) Known to have an interest that could be
+42 substantially affected by the outcome of the appraisal; or
+43 (e) An immediate family member that has a legally
+44 sufficient reason that requires the appraiser to withdraw
+45 from the appraisal.
+46 3. An appraiser shall postpone an appraisal for a
+47 reasonable amount of time if any party demonstrates
+48 reasonable cause for a postponement. The appraiser shall
+49 notify all parties if the appraisal process is postponed.
+50 An appraiser's failure to timely notify all parties may
+51 result in a penalty under sections 374.1110 and 374.1115.
+52 4. In the course of an appraisal, an appraiser shall
+53 consider all information provided by the parties and any
+54 other reasonably available evidence that is material to the
+55 appraisal.
+56 5. In the course of an appraisal, an appraiser shall
+57 carefully decide all issues submitted for determination of
+58 the amount of loss and actual cash value.
+59 6. In the courses of the appraisal, an appraiser shall
+60 provide all parties a fair and reasonable itemized written
+61 appraisal detailing the amount of loss and actual cash value.
+62 7. In the course of an appraisal, an appraiser shall
+63 ensure the appraiser's party is reasonably informed of all
+64 updates throughout the appraisal process.
+
+SB 514 45
+65 8. An appraiser shall not permit outside influence to
+66 affect an appraisal.
+67 9. An appraiser shall not allow a person other than
+68 the umpire for the appraisal to determine differences
+69 between the actual cash value and the amount of loss of each
+70 item on the appraisal.
+71 10. An appraiser shall not communicate directly or
+72 indirectly with any of the following:
+73 (1) An opposing party or representative of the
+74 opposing party other than the opposing party's appraiser;
+75 (2) The umpire, unless reasonable notice and
+76 opportunity to participate in the communication is provided
+77 to an opposing appraiser; or
+78 (3) Notwithstanding the provisions of this subsection,
+79 an appraiser may communicate with an opposing party or an
+80 umpire in order to do any of the following:
+81 (a) Identify the party's counsel or experts;
+82 (b) Discuss logistical matters, including the time and
+83 place of a meeting or to make arrangements for the conduct
+84 of the appraisal. The appraiser initiating contact with the
+85 umpire shall promptly inform an opposing appraiser; or
+86 (c) If an opposing appraiser fails to participate in a
+87 meeting or a conference call after receiving reasonable
+88 notice and opportunity to participate, or if all parties
+89 agree in writing in advance of a meeting or conference call,
+90 an appraiser may discuss a claim with the umpire.
+91 11. An appraiser shall not act as, or have ever acted
+92 as, an adjuster or umpire on the same claim.
+93 12. An appraiser shall not withdraw or abandon an
+94 appraisal unless compelled by unforeseen circumstances that
+95 would render it impossible or impracticable for the
+96 appraiser to continue.
+
+SB 514 46
+97 13. During the appraisal process, an appraiser may
+98 hire an outside expert to provide subject matter expertise
+99 as necessary.
+1 374.1050. 1. A person shall not act as or represent
+2 that the person is an umpire in this state unless the person
+3 is licensed under sections 374.1050 to 374.1130. A person
+4 that acts as an umpire in this state solely for a crop hail
+5 or multiperil crop insurance claim shall not be subject to
+6 sections 374.1050 to 374.1130.
+7 2. An individual applying for an umpire license shall
+8 submit an application on a uniform individual application in
+9 the form and manner prescribed by the director.
+10 3. To be eligible for licensure under sections
+11 374.1050 to 374.1130, an individual shall meet all of the
+12 following criteria:
+13 (1) Unless waived by the director based on the
+14 individual's other professional qualifications, have a
+15 minimum of three years' experience as any of the following:
+16 (a) A professional engineer licensed under chapter 327
+17 or similarly licensed in another state;
+18 (b) An architect licensed under chapter 327 or
+19 similarly licensed in another state;
+20 (c) An adjuster licensed under sections 374.900 to
+21 374.1005 or similarly licensed in another state;
+22 (d) An appraiser licensed under sections 374.1025 to
+23 374.1045 or similarly licensed in another state;
+24 (e) An attorney licensed in this state, or another
+25 state, with experience in first-party property damage
+26 litigation; or
+27 (f) An insurance regulator;
+28 (2) Pass a written examination as prescribed by the
+29 director. The examination shall test the knowledge of the
+
+SB 514 47
+30 individual concerning the appraisal process, the duties and
+31 responsibilities of an umpire, and the insurance laws and
+32 rules of this state. Examination results shall be valid for
+33 ninety calendar days from the date of examination; and
+34 (3) Have the requisite character and competence, as
+35 determined by the director.
+36 4. To determine an applicant’s eligibility for
+37 licensure, the director may require a criminal history check.
+1 374.1052. 1. Unless denied licensure pursuant to
+2 section 374.1110, a nonresident person shall receive a
+3 nonresident umpire license if:
+4 (1) The person is currently licensed as a resident and
+5 in good standing in his or her home state;
+6 (2) The person has submitted the proper request for
+7 licensure and has paid the fees prescribed by the director;
+8 (3) The person has submitted or transmitted to the
+9 director the application for licensure that the person
+10 submitted to his or her home state, or in lieu of the same,
+11 a completed uniform application; and
+12 (4) The home state of the person awards nonresident
+13 umpire licenses to residents of this state on the same basis.
+14 2. The director may verify the licensing status of the
+15 nonresident umpire through the database maintained by the
+16 National Association of Insurance Commissioners, its
+17 affiliates or subsidiaries, or through any other method the
+18 director deems appropriate.
+19 3. A nonresident umpire who moves from one state to
+20 another state or a resident umpire who moves from this state
+21 to another state shall file a change of address within
+22 thirty days of the change of legal residence.
+23 4. A satisfaction by the nonresident umpire of the
+24 continuing education requirements of his or her home state
+
+SB 514 48
+25 for licensed umpires shall constitute satisfaction of the
+26 continuing education requirements of this state if the home
+27 state of the nonresident umpire recognizes the satisfaction
+28 of its continuing education requirements imposed upon
+29 umpires from this state on the same basis.
+30 5. The director shall waive any license application
+31 requirements for a nonresident license applicant with a
+32 valid license from his or her home state, except the
+33 requirements imposed by subsection 1 of section 374.1110, if
+34 the applicant's home state awards nonresident licenses to
+35 residents of this state on the same basis.
+1 374.1055. 1. A person who meets the requirements of
+2 section 374.1050 or 374.1052, unless otherwise denied
+3 licensure pursuant to section 374.1110, shall be issued an
+4 umpire license that is valid for two years. An individual
+5 umpire's license shall be renewed biennially on the last day
+6 of the birth month of the umpire and continue in effect
+7 until refused, revoked, or suspended by the director in
+8 accordance with section 375.141.
+9 2. Fees for an umpire shall be as follows:
+10 (1) Any applicable fee for a criminal history check;
+11 and
+12 (2) The fee for an initial umpire license, or renewal
+13 of an umpire license, shall be one hundred dollars for a two-
+14 year license.
+15 3. An umpire's license shall contain the licensee's
+16 name, business address, umpire license number, the date of
+17 issuance, the expiration date, and any other information the
+18 director deems necessary.
+19 4. An umpire licensed under sections 374.1015 to
+20 374.1130 shall be required to complete continuing education
+
+SB 514 49
+21 requirements, as prescribed by the director to be eligible
+22 for license renewal.
+23 5. An umpire licensed under sections 374.1015 to
+24 374.1130 shall inform the director, in the manner and form
+25 specified by the director, of a change of legal name or
+26 business address within thirty calendar days of the change.
+27 Failure to timely inform the director may result in a
+28 penalty as specified in section 374.1115.
+29 6. An umpire who allows his or her license to expire
+30 may, within twelve months from the due date of the renewal
+31 fee, reinstate the same license without the necessity of
+32 passing a written examination. The umpire seeking
+33 relicensing pursuant to this subsection shall provide proof
+34 that the continuing education requirements have been met and
+35 shall pay a penalty of twenty-five dollars per month that
+36 the license was expired in addition to the requisite renewal
+37 fees that would have been paid had the license been renewed
+38 in a timely manner. Nothing in this subsection shall
+39 require the director to relicense any umpire to have
+40 violated the provisions of section 374.1110.
+41 7. A business entity that allows the license to expire
+42 may, within twelve months of the due date of the renewal,
+43 reinstate the license by paying the license fee that would
+44 have been paid had the license been renewed in a timely
+45 manner plus a penalty of twenty-five dollars per month that
+46 the license was expired.
+47 8. In order to assist the director in the performance
+48 of his or her duties, the director may contract with
+49 nongovernmental entities, including the National Association
+50 of Insurance Commissioners or any affiliates or subsidiaries
+51 that organization oversees, or through any other method the
+52 director deems appropriate, to perform any ministerial
+
+SB 514 50
+53 functions, including collection of fees, related to adjuster
+54 licensing that the director may deem appropriate.
+55 9. The director shall publish an umpire list on the
+56 department's internet site in a manner that is readily
+57 available to the public. The umpire list shall include all
+58 of the following information for each licensed umpire:
+59 (1) The business telephone number, business mailing
+60 address, business email address and state of residence of
+61 the umpire as provided to the director by the umpire for
+62 licensure; and
+63 (2) The date of the umpire's initial licensure and the
+64 date the license expires.
+1 374.1065. 1. In addition to the costs each party is
+2 responsible for under section 374.1040, each party to an
+3 appraisal that requires an umpire shall be responsible for
+4 an equal share of all reasonable and necessary fees and
+5 expenses incurred by the umpire.
+6 2. If the parties settle before the appraisers direct
+7 the umpire to begin work, the umpire shall not charge a fee.
+8 3. An umpire shall not charge any party a fee on a
+9 contingency basis. No umpire shall pay, allow, or give,
+10 directly or indirectly, as an inducement for services, any
+11 rebate, discount, abatement, credit or reduction of the fee,
+12 or any special favor, or any valuable consideration or
+13 inducement, whatever, not specified in the policy of
+14 insurance, except to the extent provided for in the
+15 applicable filings. No umpire shall knowingly receive or
+16 accept, directly or indirectly, any rebate, discount,
+17 abatement, credit or reduction of fees, or any special favor
+18 or advantage or valuable consideration or inducement.
+19 4. Prior to the conclusion of an appraisal process via
+20 final settlement, or issuance of a written itemized award by
+
+SB 514 51
+21 an umpire, an umpire shall not require, demand, or accept
+22 any fee, retainer, compensation, deposit, or other type of
+23 consideration, unless the loss is being handled by the
+24 umpire on a time-plus-expense basis.
+25 5. An umpire shall not charge, and is not entitled to
+26 a fee, compensation, deposit, or other type of consideration
+27 if the umpire abandons the appraisal prior to the umpire
+28 issuing a written itemized award.
+1 374.1070. A party or appraiser that objects for good
+2 cause to a selected umpire within the time limit specified
+3 in subdivision (1) of subsection 3 of section 374.1080,
+4 shall send the objection to all parties involved in the
+5 appraisal and, if applicable, to the judge who appointed the
+6 umpire from the umpire list under subsection 3 of section
+7 374.1080.
+1 374.1075. 1. An umpire shall act with due diligence,
+2 including but not limited to demonstrating accuracy,
+3 fairness, and timeliness throughout the appraisal process.
+4 (1) No later than three business days after being
+5 hired by the parties to an appraisal and before beginning
+6 work as an umpire to the appraisal, an umpire shall disclose
+7 to all parties to the appraisal any potential conflict of
+8 interest. If a conflict of interest exists, the umpire
+9 shall withdraw from the appraisal.
+10 (2) An umpire shall not engage in any act or practice
+11 that is a conflict of interest during the appraisal.
+12 (3) If a conflict of interest arises after the start
+13 of an appraisal process, the umpire shall disclose the
+14 conflict of interest to the parties and shall withdraw from
+15 the appraisal process.
+16 (4) A conflict of interest shall include but is not
+17 limited to the following:
+
+SB 514 52
+18 (a) An umpire is a party to a lawsuit against any
+19 party to an appraisal;
+20 (b) An umpire is a party to, or a member or employee
+21 of a law firm that represents a party to, a current lawsuit
+22 involving an insurer that is a party to the appraisal;
+23 (c) An umpire has a personal open claim involving an
+24 insurer that is a party to the appraisal;
+25 (d) An umpire has a personal bias or prejudice against
+26 a party;
+27 (e) An umpire has personally investigated, prosecuted,
+28 or advocated in connection with the appraisal;
+29 (f) An umpire has acted as counsel to any party to an
+30 appraisal within the two years immediately preceding the
+31 appraisal;
+32 (g) An umpire has a personal financial interest in the
+33 outcome of the appraisal or any other significant interest
+34 that could be substantially affected by the outcome of the
+35 appraisal; and
+36 (h) A member of an umpire's immediate family is any of
+37 the following:
+38 a. A party to the appraisal, or an officer, director,
+39 or trustee of a party;
+40 b. A current employee of an appraiser or an adjuster
+41 to the appraisal;
+42 c. A business entity licensed as an adjuster that
+43 adjusted the loss at issue in the appraisal;
+44 d. Known to have an interest that could be
+45 substantially affected by the outcome of the appraisal; or
+46 e. An immediate family member that has a legally
+47 sufficient reason that requires the umpire to withdraw from
+48 the appraisal.
+
+SB 514 53
+49 2. Prior to beginning work as an umpire, an umpire
+50 shall enter into a written contract with all parties to the
+51 appraisal that requires the parties and the umpire to comply
+52 with this section and provides that each party shall pay
+53 costs as required under section 374.1065.
+54 3. An umpire shall not begin work on a claim until the
+55 umpire receives each appraiser's differences in actual cash
+56 value and amount of loss of each item of the claim, and
+57 written approval from the parties for the umpire to begin
+58 work.
+59 4. No later than three business days after receiving
+60 notice of selection for an appraisal, an umpire shall send
+61 notice to the parties and the appraisers that includes all
+62 of the following:
+63 (1) A statement informing each party if the umpire is
+64 insured by an insurer that is directly involved in the
+65 appraisal; and
+66 (2) A statement informing each party of the party's
+67 respective right to object to the umpire under section
+68 374.1070.
+69 5. An umpire shall address only issues in an appraisal
+70 that the appraisers disagree on.
+71 6. An umpire shall review all information submitted by
+72 the appraisers and parties related to the dispute,
+73 including, but not limited to, the itemized appraisals or
+74 estimates, supporting documents, photographs, and diagrams.
+75 The umpire shall review the differences between what each
+76 appraiser submitted and seek agreement by the appraisers
+77 regarding the disputed issues.
+78 7. An umpire shall allow each appraiser to claim a
+79 fair opportunity to present evidence and arguments regarding
+80 the appraisal.
+
+SB 514 54
+81 8. An umpire shall ask questions, or request documents
+82 or other evidence, as the umpire deems necessary in the
+83 course of an appraisal.
+84 9. An umpire may accept either appraiser's scope,
+85 quantity, value, or cost regarding an item in dispute, or
+86 develop an independent decision on each item in dispute.
+87 10. An umpire shall decide all matters in an appraisal
+88 fairly, and shall exercise independent judgment and
+89 integrity.
+90 11. An umpire shall prepare and distribute a written
+91 itemized award pursuant to section 374.1090.
+92 12. An umpire shall not visit the claimant's damaged
+93 property without consent from all appraisers.
+94 13. An umpire shall not withdraw or abandon an
+95 appraisal unless compelled by unforeseen circumstances that
+96 would render it impossible or impracticable for the umpire
+97 to continue on a claim.
+98 14. An umpire shall not attend or participate in
+99 settlement discussions unless requested to do so by all
+100 parties.
+101 15. An umpire shall not permit outside influences to
+102 affect an appraisal.
+103 16. An umpire shall not delegate the umpire's duty to
+104 decide a claim to any other person.
+105 17. Unless reasonable notice and opportunity to
+106 participate in a communication is provided to an opposing
+107 party and the opposing party's appraiser, an umpire shall
+108 not communicate, directly or indirectly, with any party or
+109 appraiser regarding a pending appraisal.
+110 18. Unless reasonable notice and opportunity to
+111 participate in a communication is provided to all parties,
+112 an umpire shall not communicate, directly or indirectly,
+
+SB 514 55
+113 with any party, a representative of any party, or any other
+114 person with a direct or indirect interest in the claim,
+115 regarding an issue of fact or law in the appraisal.
+116 19. An umpire shall not act as, or have ever acted as,
+117 an adjuster or appraiser on the same claim.
+1 374.1080. 1. This section provides for the appraisal
+2 process if all of the following apply:
+3 (1) The claimant's insurance policy is delivered,
+4 issued for delivery, or renewed in this state;
+5 (2) The property that is the subject of the claimant's
+6 claim is located in this state, or the dispute is subject to
+7 jurisdiction in this state;
+8 (3) A claimant gave proper notice to the claimant's
+9 insurer of a loss claim, and the claimant and insurer
+10 dispute the actual cash value of the scope of loss, or the
+11 amount of loss the insurer will pay, for the claimant’s
+12 claim under the claimant's policy. The claimant and the
+13 insurer must both provide the other party with a scope of
+14 loss of a covered peril, including a list stating separately
+15 the actual cash and the amount of claimed loss for each
+16 item; and
+17 (4) The claimant or insurer demands in writing an
+18 appraisal.
+19 2. Within twenty calendar days following either the
+20 claimant's or insurer's receipt of the other party's written
+21 demand for an appraisal, the claimant and the insurer shall
+22 each select an appraiser from the appraiser list. Upon
+23 selection, the appraiser shall attest in writing to the
+24 selecting party that the appraiser is competent and
+25 disinterested with regards to the appraisal in question.
+
+SB 514 56
+26 3. Within fifteen calendar days of the selection of
+27 appraisers pursuant to subsection 2 of this section, both
+28 appraisers shall agree on an umpire from the umpire list.
+29 4. A party or an appraiser may object to the agreed-
+30 upon umpire for good cause pursuant to section 374.1070 no
+31 later than five business days after the umpire has been
+32 selected. A replacement umpire from the umpire list shall
+33 then be agreed upon by both appraisers.
+34 5. Within forty-five calendar days from the date the
+35 umpire is selected, both appraisers shall appraise the loss,
+36 stating separately the actual cash value and the amount of
+37 loss for each item. Each appraiser shall submit separately
+38 the appraiser's actual cash value and amount of loss of each
+39 item, along with any supporting information, to the umpire.
+40 Each appraiser shall also submit written authorization for
+41 the umpire to commence the umpire's work.
+42 6. No later than forty-five calendar days after
+43 receipt of the actual cash value and amount of loss under
+44 subsection 4 of this section, the umpire shall prepare and
+45 provide to the parties and each appraiser a written itemized
+46 award showing the actual cash value and amount of loss. The
+47 written itemized award shall include but is not limited to
+48 all of the following:
+49 (1) Contact information for each appraiser and the
+50 umpire;
+51 (2) The insured's policy number and the insured's
+52 claim number;
+53 (3) The date of the insured's loss;
+54 (4) The type of covered peril that caused the loss;
+55 (5) The date the umpire commenced work;
+56 (6) The legal name of the insurer;
+
+SB 514 57
+57 (7) The physical address of the property on which the
+58 insured made a claim;
+59 (8) The date of the umpire's written itemized award;
+60 (9) A description and itemization of the final written
+61 itemized award by coverage type, including but not limited
+62 to:
+63 (a) Coverage A - dwelling;
+64 (b) Coverage B - other structure; and
+65 (c) Coverage C - personal property;
+66 (10) The description and itemization by coverage type
+67 shall include contested items that have been resolved,
+68 sublimit, and other disputed items. Items, including but
+69 not limited to items with sub-limits, shall be separately
+70 noted to avoid ambiguity in the final written itemized
+71 award; and
+72 (11) The signature of the umpire and at least one
+73 appraiser.
+74 7. Prior to the umpire issuing the written itemized
+75 award, the parties may agree to conclude the appraisal
+76 process when the parties reach a final settlement.
+1 374.1085. All property insurance policies delivered,
+2 issued for delivery, continued, or renewed in this state on
+3 or after January 1, 2028, shall contain an appraisal clause
+4 that complies with sections 374.1015 to 374.1130.
+1 374.1090. 1. An appraiser and umpire shall act with
+2 due diligence in achieving an appraisal award.
+3 2. An insurer's payment of an appraisal award to an
+4 insured shall be subject to the limits of coverage, and
+5 other terms and conditions of the insured's policy,
+6 including reductions for deductibles and prior payments.
+7 The insurer shall provide the insured with an itemized and
+8 detailed written explanation of the payment of the
+
+SB 514 58
+9 settlement, including an explanation of any item that is
+10 specifically denied under the terms of the policy. Unless
+11 otherwise agreed upon by the parties in writing, an
+12 appraisal award shall be binding and paid by the insurer.
+13 3. An insurer's motion to vacate an appraisal award
+14 for good cause shall be filed within thirty calendar days
+15 from the date the insurer receives the written itemized
+16 award in the court of record.
+1 374.1095. 1. An appraiser or umpire shall report to
+2 the director any administrative action taken against the
+3 appraiser or umpire in another jurisdiction or by another
+4 administrative agency in this state within thirty calendar
+5 days of final disposition of the matter. This report shall
+6 include a copy of the order, consent to the order, and other
+7 relevant legal documents.
+8 2. Within thirty calendar days of the initial pretrial
+9 hearing date, an appraiser or umpire shall report to the
+10 director any criminal prosecution of the appraiser or umpire
+11 taken in any jurisdiction. The report shall include a copy
+12 of the initial complaint filed, the order resulting from the
+13 hearing, and any other relevant legal documents.
+14 3. An appraiser or umpire who willfully fails to
+15 comply with this section is subject to penalty under section
+16 374.1115.
+1 374.1100. 1. An appraiser or umpire shall have a
+2 continuing duty and obligation to keep, at the appraiser's
+3 or umpire's place of business, usual and customary records
+4 pertaining to appraisals undertaken by the appraiser or
+5 umpire. All such records shall be kept available for
+6 inspection by the director or the director's agent during
+7 regular business hours. Such records shall be maintained for
+
+SB 514 59
+8 a minimum of five years following the date of final claim
+9 resolution.
+10 2. An appraiser or umpire who willfully fails to
+11 comply with this section is subject to penalty under section
+12 374.1110.
+1 374.1110. 1. Whenever the director is satisfied that
+2 an applicant for a license does not have the necessary
+3 qualifications to engage in the appraiser or umpire
+4 business, or when he is satisfied that a holder of such
+5 license has engaged in false, fraudulent, or misleading
+6 business practices, the director may refuse to issue the
+7 license or may revoke or suspend the license. Such refusal,
+8 revocation, or suspension shall be accomplished pursuant to
+9 the provisions of chapter 621 and shall be based on one or
+10 more of the following grounds:
+11 (1) A violation of any provision of sections 374.1015
+12 to 374.1130;
+13 (2) Any ground under subdivisions (1) to (4), (6) to
+14 (8), (11), and (13) to (14) of subsection 1 of section
+15 375.141;
+16 (3) The appraiser or umpire intentionally
+17 misrepresented the terms of an actual or proposed contract
+18 for services;
+19 (4) The appraiser or umpire had any professional
+20 license, license, or its equivalent, denied, suspended, or
+21 revoked in this state or any other state, province,
+22 district, or territory;
+23 (5) The appraiser or umpire forged another's name to
+24 any document related to the appraiser's or umpire's work as
+25 an appraiser or umpire;
+26 (6) The appraiser or umpire knowingly negotiated as an
+27 appraiser or umpire with an individual or business entity
+
+SB 514 60
+28 who is not, but is required to be, licensed as an adjuster,
+29 appraiser, or umpire;
+30 (7) The appraiser or umpire failed or refused to
+31 cooperate in an investigation conducted by the director or
+32 the director's designee;
+33 (8) The appraiser or umpire used an appraiser license
+34 or umpire license for the principal purpose of procuring,
+35 receiving, or forwarding appraisals, or placing or affecting
+36 such appraisals, directly or indirectly, on or in connection
+37 with the property of the licensee or the property of a
+38 relative, employer, or employee of the licensee, or upon or
+39 in connection with property for which the licensee or a
+40 relative, employer, or employee of the licensee is an agent,
+41 custodian, vendor, bailee, trustee, or payee; or
+42 (9) Notwithstanding any provision of law to the
+43 contrary, an appraiser or umpire shall respond to inquiries
+44 from the director within twenty days.
+45 2. If the director does not renew an appraiser's or
+46 umpire's license or denies an application for a license, the
+47 director shall notify the applicant and advise, in writing,
+48 of the reason for the nonrenewal of the license or denial of
+49 the application for a license. The applicant may request a
+50 hearing on the nonrenewal or denial by filing a written
+51 request for a hearing within thirty calendar days from the
+52 date of notice of the nonrenewal or denial. Appeal of the
+53 nonrenewal or denial of the application for a license shall
+54 be made pursuant to the provisions of chapter 621.
+55 3. The license of a business entity may be suspended,
+56 revoked, placed on probation, or refused if the director
+57 finds that an individual appraiser or umpire's violation was
+58 known or should have been known by a licensed partner,
+59 officer, or manager of the business entity and the violation
+
+SB 514 61
+60 was not reported to the director and corrective action was
+61 not taken.
+62 4. The nonresident applicant is licensed as a resident
+63 appraiser or umpire and in good standing in the nonresident
+64 applicant's home state. The license of a nonresident
+65 appraiser or umpire shall be immediately inactive if the
+66 nonresident appraiser or umpire is placed on probation,
+67 suspended, revoked, refused, or denied licensure in any
+68 other state, unless the termination is due to the non-
+69 resident being issued a new resident license in the
+70 nonresident applicant’s home state and the home state has
+71 reciprocity in this state. The appraiser or umpire shall
+72 have seven calendar days to alert the director that the
+73 appraiser or umpire has been placed on probation, suspended,
+74 revoked, refused, nonrenewed, or denied licensure in another
+75 state. Failure to meet the reporting deadline shall be a
+76 violation of this section.
+77 5. In addition to, or in lieu of, denial, probation,
+78 suspension, or revocation of a license under this section,
+79 an appraiser or umpire may be subject to a civil penalty as
+80 provided in section 374.1115.
+81 6. The director may enforce sections 374.1015 to
+82 374.1130, may conduct an investigation of any suspected
+83 violation of sections 374.1015 to 374.1130, and may impose
+84 any penalty or remedy authorized by sections 374.1015 to
+85 374.1130 against any person who is under investigation for,
+86 or charged with, a violation of sections 374.1015 to
+87 374.1130, even if the person's license has been surrendered
+88 or has lapsed by operation of law.
+89 7. All complaint files, investigation files,
+90 investigation reports, and other investigative information
+91 in the possession of the director or the director's agents
+
+SB 514 62
+92 that relates to appraiser or umpire discipline shall be
+93 privileged and confidential, and shall not be subject to
+94 discovery, subpoena, or other means of legal compulsion for
+95 release to a person other than the appraiser and umpire, and
+96 shall not be admissible in evidence in a judicial or
+97 administrative proceeding other than a proceeding involving
+98 appraiser or umpire discipline. A final written decision of
+99 the director in a disciplinary proceeding shall be a public
+100 record.
+101 (1) Investigative information in the possession of the
+102 director or the director’s agents that relates to appraiser
+103 or umpire discipline may be disclosed, at the director's
+104 discretion. The director may share documents, materials, or
+105 other information, including confidential and privileged
+106 documents and materials subject to this subsection, with
+107 other state, federal, and international regulatory agencies,
+108 with NAIC, its affiliates or subsidiaries, and with state,
+109 federal, and international law enforcement authorities,
+110 provided that the recipient agrees to maintain the
+111 confidentiality and privileged status of the document,
+112 material, or other information.
+113 (2) If the investigative information in the possession
+114 of the director or the director's agents indicates a crime
+115 has been committed, the information shall be reported to the
+116 proper law enforcement agency.
+1 374.1112. 1. Any applicant refused a license or the
+2 renewal of a license by order of the director under section
+3 374.1110 may file a petition with the administrative hearing
+4 commission alleging that the director has refused the
+5 license. The administrative hearing commission shall
+6 conduct hearings and make findings of fact and conclusions
+7 of law in determining whether the applicant may be
+
+SB 514 63
+8 disqualified by statute. Notwithstanding section 621.120 to
+9 the contrary, the director shall retain discretion in
+10 refusing a license or renewal and such discretion shall not
+11 transfer to the administrative hearing commission.
+12 2. If a proceeding is instituted to revoke or suspend
+13 a license of any person under section 374.1110, the director
+14 shall refer the matter to the administrative hearing
+15 commission by directing the filing of a complaint. The
+16 administrative hearing commission shall conduct hearings and
+17 make findings of fact and conclusions of law in such cases.
+18 The director shall have the burden of proving cause for
+19 discipline. If cause is found, the administrative hearing
+20 commission shall submit its findings of fact and conclusions
+21 of law to the director, who may determine appropriate
+22 discipline.
+23 3. Hearing procedures before the director or the
+24 administrative hearing commission and judicial review of the
+25 decisions and orders of the director and of the
+26 administrative hearing commission, shall be governed by the
+27 provisions of chapter 536. Hearings before the
+28 administrative hearing commission shall also be governed by
+29 the provisions of chapter 621.
+1 374.1115. 1. If the director determines that a person
+2 has engaged, is engaging in, or has taken a substantial step
+3 toward engaging in an act, practice, or course of business
+4 constituting a violation of sections 374.1015 to 374.1130,
+5 or a rule adopted or order issued pursuant thereto, or that
+6 a person has materially aided or is materially aiding an
+7 act, practice, omission, or course of business constituting
+8 a violation of sections 374.1015 to 374.1130, or a rule
+9 adopted or order issued pursuant thereto, the director may
+10 issue such administrative orders as authorized under section
+
+SB 514 64
+11 374.046. A violation of sections 374.1015 to 374.1130 is a
+12 level two violation under section 374.049.
+13 2. If the director believes that a person has engaged,
+14 is engaging in, or has taken a substantial step toward
+15 engaging in an act, practice, or course of business
+16 constituting a violation of this section or a rule adopted
+17 or order issued pursuant thereto, or that a person has
+18 materially aided or is materially aiding an act, practice,
+19 omission, or course of business constituting a violation of
+20 this section or a rule adopted or order issued pursuant
+21 thereto, the director may maintain a civil action for relief
+22 authorized under section 374.048.
+23 3. Any person willfully violating any of the
+24 provisions of sections 374.1015 to 374.1130 is guilty of a
+25 class A misdemeanor and on conviction thereof, if the person
+26 holds a license under these sections, the court imposing
+27 sentence shall order the department of commerce and
+28 insurance to revoke the license.
+29 4. The director may refer such evidence as is
+30 available concerning violations of this chapter to the
+31 proper prosecuting attorney or circuit attorney who may,
+32 with or without reference, initiate the appropriate criminal
+33 proceedings.
+34 5. Nothing in this section shall limit the power of
+35 the state to punish any person for any conduct that
+36 constitutes a crime in any other state statute.
+1 374.1130. If any provision of sections 374.1015 to
+2 374.1130, or the application thereof to any person or
+3 circumstance is held invalid, the invalidity does not affect
+4 other provisions or applications of section 374.1015 to
+5 374.1130 which can be given effect without the invalid
+
+SB 514 65
+6 provision or application, and to this end the provisions of
+7 sections 374.1015 to 374.1130, are severable.
+1 375.991. 1. As used in sections 375.991 to 375.994,
+2 the term "statement" means any communication, notice
+3 statement, proof of loss, bill of lading, receipt for
+4 payment, invoice, account, estimate of damages, bills for
+5 services, diagnosis, prescription, hospital or doctor
+6 records, x-rays, test results or other evidence of loss,
+7 injury or expense.
+8 2. [For the purposes of] As used in sections 375.991
+9 to 375.994, the following words mean:
+10 (1) "Disabled person", a person with a physical or
+11 mental impairment that substantially limits one or more of
+12 the major life activities of such individual, a record of
+13 such impairment, or being regarded as having such an
+14 impairment;
+15 (2) "Elderly person", a person sixty years of age or
+16 older;
+17 (3) "Insurer", any person, reciprocal exchange,
+18 interinsurer, Lloyds insurer, fraternal benefit society, and
+19 any other legal entity engaged in the business of insurance,
+20 including agents, brokers, producers, adjusters, public
+21 adjusters, and third party administrators. "Insurer" shall
+22 also mean health services corporations, health maintenance
+23 organizations, prepaid limited health care service plans,
+24 dental, optometric, and other similar health service plans
+25 and multiple employer self-insured health plans as defined
+26 in section 376.1000. For the purposes of sections 375.991
+27 to 375.994, the foregoing entities shall be deemed to be
+28 engaged in the business of insurance. "Insurer" shall also
+29 include all entities organized, incorporated, or doing
+30 business under the provisions of chapters 325, 354, and 374
+
+SB 514 66
+31 to 385, and, notwithstanding any provision of law to the
+32 contrary, any entity offering or administering health care
+33 benefit contracts or plans pursuant to section 376.1850.
+34 For purposes of sections 375.991 to 375.998, "insurer" shall
+35 also include the Missouri consolidated health care plan
+36 established in chapter 103, the medical benefit plan for
+37 members of the highways and transportation employees’ and
+38 highway patrol retirement system established in sections
+39 104.270 and 104.1072, and Missouri department of
+40 conservation's conservation employees benefit plan; and
+41 (4) "Person", includes an individual, corporation,
+42 limited liability company, partnership, association, joint
+43 stock company, trust, unincorporated organization, any
+44 similar entity, any business entity, or any combination of
+45 the foregoing acting in concert.
+46 3. As used in sections 375.991 to 375.994, a person
+47 commits a "fraudulent insurance act" if such person, in
+48 connection with an application for insurance, rating,
+49 underwriting, premium determination, claim for payment,
+50 benefit, or other insurance transaction, directly or
+51 indirectly:
+52 (1) Employs a device, scheme, or artifice to defraud;
+53 (2) Makes an untrue statement of a material fact or
+54 omits to state a material fact necessary in order to make
+55 the statement made, in the light of the circumstances under
+56 which it is made, not misleading;
+57 (3) Engages in an act, practice, or course of business
+58 that operates or would operate as a fraud or deceit upon
+59 another person; or
+60 (4) Knowingly presents, causes to be presented, or
+61 prepares with knowledge or belief that it will be presented,
+62 [to or by an insurer, purported insurer, broker, or any
+
+SB 514 67
+63 agent thereof, any oral or written statement including
+64 computer generated documents as part of, or in support of,
+65 an application for the issuance of, or the rating of, an
+66 insurance policy for commercial or personal insurance, or a
+67 claim for payment or other benefit pursuant to an insurance
+68 policy for commercial or personal insurance, which such
+69 person knows to contain materially false information
+70 concerning any fact material thereto or if such person
+71 conceals, for the purpose of misleading another, information
+72 concerning any fact material thereto] any false, incomplete,
+73 or misleading information or statement concerning an
+74 application for insurance, rating, underwriting, premium
+75 determination, claim for payment, benefit, or other
+76 insurance transaction.
+77 [3.] 4. A "fraudulent insurance act" shall also
+78 include but not be limited to knowingly filing false
+79 insurance claims with an insurer, health services
+80 corporation, [or] health maintenance organization, or
+81 prepaid dental plans by engaging in any one or more of the
+82 following false billing practices:
+83 (1) "Unbundling", an insurance claim by claiming a
+84 number of medical procedures were performed instead of a
+85 single comprehensive procedure;
+86 (2) "Upcoding", an insurance claim by claiming that a
+87 more serious or extensive procedure was performed than was
+88 actually performed;
+89 (3) "Exploding", an insurance claim by claiming a
+90 series of tests was performed on a single sample of blood,
+91 urine, or other bodily fluid, when actually the series of
+92 tests was part of one battery of tests; [or]
+93 (4) "Duplicating", a medical, hospital or
+94 rehabilitative insurance claim made by a health care
+
+SB 514 68
+95 provider by resubmitting the claim through another health
+96 care provider in which the original health care provider has
+97 an ownership interest; or
+98 (5) "Inflating", the intentional overstatement of the
+99 reasonable cost, scope, or necessity of goods, repairs, or
+100 services, or the exaggeration of damage, injury, or loss, by
+101 an insured, claimant, public adjuster, health care provider,
+102 or any contractor, repair facility, vendor, or service
+103 provider, to increase insurance claim proceeds or to waive,
+104 absorb, offset, credit, or rebate any applicable policy
+105 deductible.
+106 Nothing in sections 375.991 to 375.994 shall prohibit
+107 providers from making good faith efforts to ensure that
+108 claims for reimbursement are coded to reflect the proper
+109 diagnosis and treatment.
+110 [4.] 5. If, by its own inquiries or as a result of
+111 complaints, the department of commerce and insurance has
+112 reason to believe that a person has engaged in, or is
+113 engaging in, any fraudulent insurance act or has violated
+114 any provision of chapters 375 to 385, it may administer
+115 oaths and affirmations, serve subpoenas ordering the
+116 attendance of witnesses or proffering of matter, and collect
+117 evidence. If a person does not appear or refuses to
+118 testify, file a statement, produce records, or otherwise
+119 does not obey a subpoena as required by the director, the
+120 director may apply to the circuit court of any county of the
+121 state or any city not within a county, or a court of another
+122 state to enforce compliance. The court may:
+123 (1) Hold the person in contempt;
+124 (2) Order the person to appear before the director;
+
+SB 514 69
+125 (3) Order the person to testify about the matter under
+126 investigation or in question;
+127 (4) Order the production of records;
+128 (5) Grant injunctive relief;
+129 (6) Impose a civil penalty of not less than one
+130 thousand dollars and not greater than five thousand dollars
+131 for each violation; and
+132 (7) Grant any other necessary or appropriate relief.
+133 6. The director shall:
+134 (1) Initiate inquiries and conduct investigations when
+135 the director has reason to believe that a violation of
+136 sections 375.991 to 375.994 may be, may have been, or is
+137 about to be committed;
+138 (2) Respond to notifications or complaints of
+139 suspected violations submitted by insurers, their employees,
+140 agents or producers, and select those incidents that, in the
+141 director's judgment, require further investigation and
+142 conduct the investigations;
+143 (3) Conduct investigations and examinations of
+144 insurance transactions and alleged insurance violations,
+145 conduct data calls, surveys, and studies to determine the
+146 extent of insurance fraud, deceit, or intentional
+147 misrepresentation of any kind in the insurance process, and
+148 publish information and reports on the department's
+149 examinations and studies;
+150 (4) Assist any official or agency of this state, of
+151 any other state, of the federal government, or a foreign
+152 jurisdiction that requests assistance in investigating
+153 insurance fraud, without regard to whether the conduct
+154 described in the request would also constitute a violation
+155 of sections 375.991 to 375.994 or other law of this state if
+156 occurring in this state; and
+
+SB 514 70
+157 (5) Maintain records and information in order to
+158 produce an annual report of the director's activities
+159 undertaken in connection with carrying out sections 375.991
+160 to 375.994.
+161 7. The director may:
+162 (1) Appoint and employ investigators, legal counsel,
+163 clerks, and any other persons the director deems necessary
+164 or advisable;
+165 (a) Department investigators shall hold a valid Class
+166 A-HP peace officer license pursuant to chapter 590 and shall
+167 be peace officers of the state of Missouri, and shall be so
+168 deemed and taken in all courts, with full power and
+169 authority as now or hereafter vested by law in peace
+170 officers, including the power and authority to make arrests
+171 and conduct searches and seizures for a fraudulent insurance
+172 act or a violation of sections 375.991 to 375.994, and to
+173 serve any process connected with the enforcement of this
+174 act, seize property, and may arrest, with or without warrant
+175 or process of any kind, any person who they have probable
+176 cause to believe has committed or is in the process of
+177 committing a fraudulent insurance act or a violation of
+178 sections 375.991 to 375.994, or in situations of imminent
+179 danger to the investigator or another person, and may bring
+180 a person before any court with jurisdiction in this state;
+181 (b) An investigator shall be authorized to carry a
+182 firearm;
+183 (c) The director shall furnish such peace officers
+184 with credentials showing their authority and a badge, which
+185 they shall carry on their person at all times while on duty;
+186 and
+187 (d) The director may enter into agreements with any
+188 official or agency of this state, of any other state, of the
+
+SB 514 71
+189 federal government, or a foreign jurisdiction related to the
+190 deterrence, detection, investigation, and prosecution of
+191 insurance fraud and enforcement of sections 375.991 to
+192 375.994.
+193 (2) Refer such evidence as is available concerning
+194 violations of this chapter to the attorney general and the
+195 proper prosecuting attorney or circuit attorney who may,
+196 with or without such reference, initiate the appropriate
+197 criminal proceedings;
+198 (a) Within sixty days after receipt of a referral
+199 under this section, the prosecuting attorney or circuit
+200 attorney shall either commence a prosecution based on the
+201 report by the filing of a complaint, information, or
+202 indictment, or file with the director and the attorney
+203 general a written statement of the reasons why criminal
+204 charges should not or cannot be brought. This time period
+205 may be extended by the prosecuting attorney or circuit
+206 attorney, with the agreement of the director, for an
+207 additional sixty days;
+208 (b) If the prosecuting attorney or circuit attorney
+209 fails, within the time allowed under this section, to
+210 commence a prosecution and fails to file the written
+211 statement described in this section, or declines to
+212 prosecute, or declines on the basis of inadequate office
+213 resources, the attorney general shall have concurrent
+214 original jurisdiction with the prosecuting attorney or
+215 circuit attorney to commence and prosecute the violation.
+216 The attorney general shall, within thirty days after the
+217 prosecutor's declination or the expiration of the time
+218 allowed under this section, notify the director whether the
+219 attorney general will commence a prosecution. No person
+220 charged under sections 375.991 to 375.994 shall have
+
+SB 514 72
+221 standing to challenge the authority of the attorney general
+222 or of a department attorney to prosecute the case on the
+223 grounds of the office or employment of the prosecuting
+224 attorney or circuit attorney;
+225 (c) If the prosecuting attorney or circuit attorney,
+226 or the attorney general, commences a prosecution under this
+227 section, an attorney employed by the department shall, upon
+228 the request or with the consent of the prosecuting attorney,
+229 circuit attorney, or attorney general conducting the
+230 prosecution, be permitted by the court to participate as a
+231 special assistant prosecuting attorney or special assistant
+232 attorney general in all court proceedings and in any
+233 settlement or plea negotiations, subject to the authority of
+234 the prosecutor or the attorney general conducting the case,
+235 for the purpose of providing such assistance as may be
+236 necessary;
+237 (d) The attorney general shall appoint one or more
+238 attorneys employed by the director as special assistant
+239 attorneys general for the purpose of prosecuting criminal
+240 fraudulent insurance acts or other criminal violations of
+241 sections 375.991 to 375.994. An attorney so appointed shall
+242 be under the direction and supervision of the attorney
+243 general concerning the prosecution of such acts and
+244 violations and shall exercise the criminal authority of the
+245 attorney general, including the attorney general's
+246 concurrent original jurisdiction to commence and prosecute
+247 such actions throughout the state. Such appointment does
+248 not terminate the attorney's employment by, or compensation
+249 from, the department;
+250 (3) In consultation with the attorney general,
+251 prosecuting attorney, or circuit attorney, provide a person
+252 suspected of a fraudulent insurance act the opportunity to
+
+SB 514 73
+253 avoid traditional criminal prosecution by participating in a
+254 fraud intervention program that addresses the specific risk
+255 factors and provides an antifraud education. Eligibility
+256 for the program shall be as determined by the director on a
+257 case-by-case basis, but shall be contingent upon the
+258 participant accepting full responsibility for his or her
+259 actions and fully paying restitution to any victims of the
+260 fraud. The director may contract with a vendor to operate
+261 the program;
+262 (4) Consult and coordinate with any official or agency
+263 of this state, of any other state, of the federal
+264 government, or a foreign jurisdiction in the investigation,
+265 enforcement, and prosecution of fraudulent insurance acts
+266 and other violations of sections 375.991 to 375.994, and may
+267 enter into any memoranda of understanding or other
+268 agreements to effectuate these sections;
+269 (5) Conduct, in cooperation with the attorney general
+270 and the department of public safety, public outreach and
+271 awareness programs, which shall be funded by the department
+272 of commerce and insurance, on the costs of insurance fraud
+273 to the public and how members of the public can assist
+274 themselves, the director, and law enforcement officials in
+275 preventing and prosecuting insurance fraud; and
+276 (6) Promulgate rules to effectuate, carry out, and
+277 assist in the administration and implementation of sections
+278 375.991 to 375.994.
+279 [5.] 8. If the matter that the department of commerce
+280 and insurance seeks to obtain by request is located outside
+281 the state, the person so requested may make it available to
+282 the department or its representative to examine the matter
+283 at the place where it is located. The department may
+284 designate representatives, including officials of the state
+
+SB 514 74
+285 in which the matter is located, to inspect the matter on its
+286 behalf, and it may respond to similar requests from
+287 officials of other states.
+288 [6.] 9. A fraudulent insurance act for a first offense
+289 is a class E felony. Any person who is found guilty of a
+290 fraudulent insurance act who has previously been found
+291 guilty of a fraudulent insurance act shall be guilty of a
+292 class D felony. A fraudulent insurance act shall constitute
+293 a level four violation under section 374.049.
+294 [7.] 10. Any person who pleads guilty or is found
+295 guilty of a fraudulent insurance act shall be ordered by the
+296 court to make restitution to any person or insurer for any
+297 financial loss sustained as a result of such violation. The
+298 court shall determine the extent and method of restitution.
+299 If the act was committed against an elderly or disabled
+300 person, then the fine shall be not less than ten thousand
+301 dollars.
+302 [8.] 11. Nothing in this section shall limit the power
+303 of the state to punish any person for any conduct that
+304 constitutes a crime by any other state statute. The
+305 enforcement authority of the director under sections 375.991
+306 to 375.994 is cumulative to any other authority of the
+307 director.
+1 375.992. [Any company which believes that a fraudulent
+2 claim is being made shall, within sixty days of the receipt
+3 of such notice, send to the department of commerce and
+4 insurance, on a form prescribed by the department, the
+5 information requested and such additional information
+6 relative to the claim and the parties claiming loss or
+7 damages because of the accident as the department may
+8 require. The department of commerce and insurance shall
+9 review such reports and select such claims as, in its
+
+SB 514 75
+10 judgment, may require further investigation. It shall then
+11 cause an independent examination of the facts surrounding
+12 such claim to be made to determine the extent, if any, to
+13 which fraud, deceit, or intentional misrepresentation of any
+14 kind exists in the submission of the claim. The department
+15 of commerce and insurance shall report any alleged
+16 violations of law which its investigations disclose to the
+17 appropriate licensing agency and prosecutive authority
+18 having jurisdiction with respect to any such violation.] 1.
+19 Any insurer that has a reasonable belief that a fraudulent
+20 insurance act will be, is being, or has been committed shall
+21 furnish and disclose all records and information relating to
+22 the fraudulent insurance act to the director within thirty
+23 days of the determination and shall cooperate fully with any
+24 examination, investigation, or inquiry, data call, or survey
+25 conducted by the director. There shall be no filing fee or
+26 charge for furnishing such information or disclosing such
+27 belief. "Cooperate" shall include, but not be limited to,
+28 the following:
+29 (1) To reply promptly in writing to any inquiry, data
+30 call, survey, or other information request from the director
+31 requesting such a reply; and
+32 (2) To make available to the director any books,
+33 accounts, documents, or other records or information or
+34 property in the insurer's possession, custody, or control.
+35 Failure to comply with this subsection shall constitute a
+36 level three violation under section 374.049.
+37 2. If an insurer has a reasonable belief that a
+38 fraudulent insurance act has been committed and has properly
+39 notified the director of its suspicion, that notification
+40 shall toll any applicable time period in any unfair claims
+
+SB 514 76
+41 proceeding based on the alleged fraud until thirty days
+42 after determination by the director and notice to the
+43 insurer that the director will not recommend action on the
+44 claim. The determination by the director shall not be
+45 admissible in any subsequent civil proceeding.
+1 375.993. 1. [The department's papers, documents,
+2 reports, or evidence relative to the subject] All working
+3 papers, information, documents, and copies thereof produced
+4 by, obtained by or disclosed to the director or any person
+5 in the course of an examination, investigation, inquiry,
+6 complaint, data call, or survey under [this section]
+7 sections 375.991 to 375.994 shall be confidential and
+8 privileged, shall not be subject to public inspection [for
+9 so long as the department deems reasonably necessary to
+10 complete the investigation and any subsequent legal action],
+11 and shall not be subject to discovery or admissible as
+12 evidence in any private civil action. Such papers,
+13 information, documents, and copies thereof shall include,
+14 but not be limited to, reports of insurance fraud received
+15 by the director and records reflecting the director's and
+16 his or her employee's and agent's actions in response to the
+17 report. Further, such papers, information, documents,
+18 [reports, or evidence relative to the subject of an
+19 investigation under sections 375.991 to 375.994] and copies
+20 thereof shall not be subject to subpoena [until opened for
+21 public inspection by the department], unless the department
+22 consents[, or until, after notice to the department and a
+23 hearing, the court determines the department would not be
+24 unnecessarily hindered by such subpoena]. Department
+25 investigators shall not be subject to subpoena in civil
+26 actions by any court of this state to testify concerning any
+27 matter of which they have knowledge pursuant to [a pending]
+
+SB 514 77
+28 an insurance fraud investigation by the department.
+29 Notwithstanding the foregoing:
+30 (1) Nothing contained in sections 375.991 to 375.994
+31 shall be construed to limit the director's authority to, at
+32 any time, use and, if appropriate, to make public any final
+33 or preliminary report, any workpapers or other documents, or
+34 any other information discovered or developed during the
+35 course of any examination, investigation, inquiry,
+36 complaint, data call, or survey under sections 375.991 to
+37 375.994, in the furtherance of any legal or regulatory
+38 action or notification to the public which the director may,
+39 in his or her sole discretion, deem appropriate, and for the
+40 prosecuting attorney, circuit attorney, or attorney general
+41 to use or make public such information pursuant to a
+42 prosecution under these sections;
+43 (2) The director may share documents, materials, or
+44 other information under sections 375.991 to 375.994,
+45 including confidential or privileged information, with a
+46 federal or state governmental agency or office, including
+47 state or federal law enforcement authorities of other
+48 foreign or domestic jurisdictions, other state, federal, and
+49 international insurance and other financial regulatory
+50 agencies, the commissioner of securities, state securities
+51 regulators, the division of finance, the division of credit
+52 unions, the attorney general, the governor, federal banking
+53 and securities regulators, the United States Department of
+54 Justice, the Commodity Futures Trading Commission, the
+55 Federal Trade Commission, and the United States Department
+56 of Health and Human Services. Access may also be granted to
+57 the National Association of Insurance Commissioners, its
+58 affiliates and subsidiaries, and the Financial Industry
+59 Regulatory Authority. Such parties shall agree in writing
+
+SB 514 78
+60 prior to receiving the information to maintain the
+61 confidentiality and privileged status of such documents,
+62 materials, or other information except as necessary to
+63 conduct their own civil, administrative, or criminal
+64 investigation, action, or proceeding, and have verified in
+65 writing the legal authority to maintain confidentiality. No
+66 waiver of any privilege or claim of confidentiality
+67 regarding any document shall occur as a result of any
+68 disclosure by the director; and
+69 (3) The director may receive documents, materials, or
+70 other information from an entity identified in subdivision
+71 (2) of this subsection, and shall maintain as confidential
+72 or privileged any documents, materials, or other information
+73 received with notice or the understanding that it is
+74 confidential or privileged under the laws of the
+75 jurisdiction that is the source of the document, material,
+76 or other information.
+77 2. No insurer, employees or agents of any insurer, or
+78 any other person acting without malice, shall be subject to
+79 civil liability of any kind, including for libel and slander
+80 by virtue of the filing of reports or furnishing other
+81 information required by sections 375.991 to 375.994 or
+82 required by the department of commerce and insurance as a
+83 result of the authority granted in sections 375.991 to
+84 375.994. In addition, except when a person knowingly and
+85 intentionally communicates false information, no civil cause
+86 of action of any nature may arise against such person for
+87 any of the following:
+88 (1) Any information relating to suspected or
+89 anticipated fraudulent insurance acts furnished to or
+90 received from law enforcement officials, their agents, and
+91 employees;
+
+SB 514 79
+92 (2) Any information relating to suspected or
+93 anticipated fraudulent insurance acts furnished to or
+94 received from other persons subject to the provisions of
+95 sections 375.991 to 375.994 and this section;
+96 (3) Any information relating to suspected or
+97 anticipated fraudulent insurance acts furnished in reports
+98 to a federal or state governmental agency or office, the
+99 National Association of Insurance Commissioners, the
+100 National Insurance Crime Bureau, or any other organization
+101 established to detect and prevent fraudulent insurance acts,
+102 or to their agents, employees, or designees, or a recognized
+103 comprehensive database system recognized by the department.
+104 Nothing herein is intended to abrogate or modify in any way
+105 any common law or statutory privilege or immunity heretofore
+106 enjoyed by any person.
+1 375.994. 1. Department investigators shall have the
+2 power to serve subpoenas issued for the examination,
+3 investigation, and trial of all offenses determined by their
+4 examinations, investigations, inquiries, data calls, or
+5 surveys.
+6 2. It is unlawful for any person to interfere, either
+7 by abetting or assisting such resistance or otherwise
+8 interfering, with department investigators in the powers
+9 conferred and duties imposed upon them by law or department
+10 rule. Such interference shall constitute a level four
+11 violation under section 374.049. The director may also
+12 suspend, revoke, or refuse any license or certificate of
+13 authority issued by the director to any person who so
+14 interferes.
+15 3. Any moneys, or other property which is awarded to
+16 the department as costs of investigation, or as a fine,
+
+SB 514 80
+17 civil penalty, or forfeiture shall be credited to the
+18 insurance dedicated fund created by section 374.150.
+19 4. If the director determines that a person has
+20 engaged, is engaging in, or has taken a substantial step
+21 toward engaging in an act, practice or course of business
+22 constituting a violation of [section] sections 375.991 to
+23 375.994 or a rule adopted or order issued pursuant thereto,
+24 or that a person has materially aided or is materially
+25 aiding an act, practice, omission, or course of business
+26 constituting a violation of [section] sections 375.991 to
+27 375.994 or a rule adopted or order issued pursuant thereto,
+28 the director may issue such administrative orders as
+29 authorized under section 374.046. Except as otherwise
+30 provided, a violation of any of these sections is a level
+31 two violation under section 374.049. The director may also
+32 suspend [or], revoke [the], or refuse any license or
+33 certificate of authority of such person issued by the
+34 director for any willful violation. The director's
+35 authority to issue a summary order shall include if the
+36 director determines that sections 375.991 to 375.994 are
+37 being violated and consumers are being aggrieved by the
+38 violations.
+39 5. If the director believes that a person has engaged,
+40 is engaging in, or has taken a substantial step toward
+41 engaging in an act, practice or course of business
+42 constituting a violation of [section] sections 375.991 to
+43 375.994 or a rule adopted or order issued pursuant thereto,
+44 or that a person has materially aided or is materially
+45 aiding an act, practice, omission, or course of business
+46 constituting a violation of [section] sections 375.991 to
+47 375.994 or a rule adopted or order issued pursuant thereto,
+48 the director may maintain a civil action for relief
+
+SB 514 81
+49 authorized under section 374.048. Except as otherwise
+50 provided, a violation of any of these sections is a level
+51 two violation under section 374.049.
+52 6. In addition to the relief authorized in sections
+53 374.046 and 374.048, the director or the court may order the
+54 person who engaged in a fraudulent insurance act to pay
+55 restitution to the insurer or residual insurance market or
+56 plan subject to jurisdiction of the department of
+57 insurance. If the director or the court orders the person
+58 to pay the reasonable costs of the investigation, the costs
+59 shall be paid into the insurance dedicated fund.
+60 7. In addition to any civil penalty otherwise provided
+61 by law, the court or the director may impose an additional
+62 civil penalty not less than ten thousand dollars for each
+63 such violation if the court or the director finds that a
+64 person has violated any provision of sections 375.991 to
+65 375.994 and that such violation was committed against an
+66 elderly or disabled person.
+67 8. An aggrieved insurer or residual insurance market
+68 or plan subject to jurisdiction of the department of
+69 insurance shall not be joined as a party pursuant to section
+70 507.040 or any other law or rule in any action brought
+71 pursuant to this section.
+72 9. In any administrative or civil action, or any
+73 inquiry, investigation, proceeding, data call, survey, or
+74 other regulatory action under sections 375.991 to 375.994, a
+75 person is not excused from attending, testifying, filing a
+76 statement, producing a record or other evidence, or obeying
+77 a subpoena on the grounds that the required testimony,
+78 statement, record, or other evidence, directly or
+79 indirectly, may tend to incriminate the individual or
+80 subject the individual to a criminal fine, penalty, or
+
+SB 514 82
+81 forfeiture. If the person refuses to attend, testify, file
+82 a statement, produce a record or other evidence, or obey a
+83 subpoena on the basis of the individual's privilege against
+84 self-incrimination, the director may apply to a circuit
+85 court of any county of the state or any city not within a
+86 county, or a court of another state to enforce compliance,
+87 and the court may order the relief in section 375.991. The
+88 testimony, record, or other evidence compelled under such an
+89 order may not be used, directly or indirectly, as evidence
+90 against the person in a criminal case, except in a
+91 prosecution for perjury or contempt or otherwise failing to
+92 comply with the order.
+93 10. Nothing in this section shall be construed as
+94 prohibiting the department of commerce and insurance from
+95 regulating unfair or fraudulent trade practices as provided
+96 for in sections 375.930 to 375.948.
+97 [7.] 11. If the director determines that a person
+98 regulated under this chapter has conducted its business
+99 fraudulently with respect to sections 375.991 to 375.994, or
+100 has as a matter of business practice abused its rights under
+101 said sections, such conduct shall constitute either an
+102 unfair trade practice under the provisions of sections
+103 375.930 to 375.948 or an unfair claims settlement practice
+104 under the provisions of sections 375.1000 to 375.1018.
+1 [325.010. As used in sections 325.010 to
+2 325.055, unless the context clearly requires
+3 another meaning, the following words and phrases
+4 mean:
+5 (1) "Director", the director of the
+6 department of commerce and insurance;
+7 (2) "Public adjuster", any person,
+8 partnership, association or corporation engaging
+9 in the adjustment or settlement of claims for
+10 losses or damages arising out of policies of
+
+SB 514 83
+11 fire or allied lines of insurances; but does not
+12 include persons, partnerships, associations or
+13 corporations engaged in the adjustment or
+14 settlement of claims for losses or damages
+15 arising out of other types of policies for
+16 casualty insurance; and does not include
+17 attorneys at law; and does not include an agent
+18 or employee of an issuer of policies of
+19 insurance against loss or damage by fire or
+20 allied casualty; nor to an insurance broker
+21 acting as an adjuster without compensation for a
+22 client for whom he is acting as broker;
+23 (3) "Public adjuster solicitor", any
+24 person, other than clerical employees, employed
+25 by a public adjuster who solicits or aids in
+26 securing any contract for adjustment for a
+27 public adjuster, or who acts for or with a
+28 public adjuster in making settlements or
+29 adjustments of claims.]
+1 [325.015. No person, partnership,
+2 association or corporation shall, directly or
+3 indirectly, act as a public adjuster or public
+4 adjuster solicitor within this state, or receive
+5 for or because of services rendered in the
+6 adjustment of any claim or claims for loss or
+7 damage by fire or other casualty within the
+8 provisions of fire or allied insurance policies
+9 any money or commission or other thing of value,
+10 without first securing a license to act as a
+11 public adjuster or public adjuster solicitor
+12 from the director as hereinafter prescribed. No
+13 such license shall permit the holder thereof to
+14 engage in the practice of law or to conduct law
+15 business as defined in section 484.010.]
+1 [325.020. 1. Any person, partnership,
+2 association or corporation desiring to be
+3 licensed as a public adjuster or public adjuster
+4 solicitor shall submit an application therefor
+5 to the director upon forms adopted by the
+6 director, and shall file corporate surety bond
+7 in the amount of ten thousand dollars and for
+8 each employee engaged as a public adjuster or
+9 solicitor a separate corporate surety bond in
+
+SB 514 84
+10 the amount of one thousand dollars; said bonds
+11 shall be conditioned upon a satisfactory
+12 accounting of any funds received in settlement
+13 of losses or claims for holders of insurance
+14 policies within the provisions of sections
+15 325.010 to 325.055; provided, however, that the
+16 aggregate liability of the surety for all
+17 breaches of the conditions of the bond shall, in
+18 no event, exceed the sum of such bond. The
+19 surety on the bond shall have the right to
+20 cancel such bond upon giving thirty days' notice
+21 to the director and thereafter shall be relieved
+22 of liability for any breach of condition
+23 occurring after the effective date of said
+24 cancellation.
+25 2. Each application shall be signed and
+26 verified under oath by the applicant, shall
+27 contain the name and address of the applicant
+28 and the address of the place where the applicant
+29 will conduct an adjusting business, whether any
+30 adjuster's license has previously been issued to
+31 the applicant, the applicant's occupation or
+32 business for the five years next preceding the
+33 date of the application, including names and
+34 addresses of employers within this period, and
+35 such other information as the director may
+36 require to enable him to determine the
+37 experience, education and training of the
+38 applicant to engage in this type of business.
+39 3. If the applicant is a partnership,
+40 association or corporation, the application
+41 shall contain the above information for each
+42 partner, member, officer or director as may be
+43 applicable. The license issued shall entitle
+44 only those persons named in the application to
+45 engage in the adjusting business.]
+1 [325.025. 1. Each applicant shall pay an
+2 initial application fee of one hundred dollars
+3 for each individual who will act as a public
+4 adjuster or public adjuster solicitor. Each
+5 license issued shall be renewed annually on the
+6 anniversary date of issuance and continue in
+7 effect until refused, revoked or suspended by
+
+SB 514 85
+8 the director in accordance with section 325.035;
+9 except that if the annual renewal fee for the
+10 license is not paid on or before the anniversary
+11 date the license terminates.
+12 2. The annual renewal fee for a public
+13 adjuster's or public adjuster solicitor's
+14 license if fifty dollars for each license.
+15 3. Supplemental applications may be made
+16 for others becoming associated with or employed
+17 by a licensee upon the payment of the proper
+18 additional fee or fees and the filing of a
+19 completed application.]
+1 [325.030. 1. The director shall issue the
+2 proper license when the requirements of sections
+3 325.010 to 325.055 have been met, and a person
+4 receiving the license shall thereafter be known
+5 and styled a "licensed public adjuster", or
+6 "licensed public adjuster solicitor", as the
+7 case may be.
+8 2. The director shall require an applicant
+9 to submit to a written examination to determine
+10 his qualifications to engage in the adjustment
+11 business.
+12 3. Notwithstanding subsection 1, the
+13 director shall not issue a license to any person
+14 who has been convicted of a felony or other
+15 crime involving fraudulent or dishonest
+16 practices; and shall have the power to revoke,
+17 suspend or refuse a license as hereinafter
+18 provided.]
+1 [325.035. 1. Whenever the director shall
+2 be satisfied that an applicant for a license
+3 does not have the necessary qualifications to
+4 engage in the public adjustment business, or
+5 when he shall be satisfied that a holder of such
+6 license has engaged in false, fraudulent or
+7 misleading business practices, the director may
+8 refuse to issue the license or may revoke or
+9 suspend the license. Such refusal, revocation
+10 or suspension shall be accomplished pursuant to
+11 the provisions of chapter 621 and shall be based
+12 on one or more of the following grounds:
+
+SB 514 86
+13 (1) A violation of any provision of
+14 chapter 325; or
+15 (2) Any ground under subdivisions (2) to
+16 (12) of subsection 1 of section 375.141.
+17 2. The director may suspend the license of
+18 any holder thereof for such period as he may
+19 determine proper or revoke such license if as a
+20 result of his disciplinary hearing he deems such
+21 action to be necessary as being in the public
+22 interest.]
+1 [325.050. 1. The owner of damaged
+2 property has the right to cancel any agreement
+3 entered into with a licensed public adjuster or
+4 licensed public adjuster solicitor until
+5 midnight of the third business day after the day
+6 on which the agreement was signed.
+7 2. Cancellation occurs when the buyer
+8 gives written notice of cancellation to the
+9 licensed public adjuster or licensed public
+10 adjuster solicitor at the address stated in the
+11 agreement between the parties. Notice of
+12 cancellation may be given by mail and is given
+13 when deposited in a United States mail box
+14 properly addressed and postage prepaid. Notice
+15 of cancellation must contain the written
+16 intention of the owner to cancel the agreement.
+17 No liability accrues to the owner when the
+18 agreement is cancelled within said period,
+19 except for reasonable expenses incurred in
+20 preserving the damaged premises during the said
+21 three-day period.]
+1 [325.055. No person, partnership,
+2 association or corporation, directly or
+3 indirectly, acting as a public adjuster or
+4 public adjuster solicitor licensed under the
+5 provisions of sections 325.010 to 325.055, may
+6 solicit, or enter into, an agreement for the
+7 repair or replacement of damaged property on
+8 which said public adjuster or public adjuster
+9 solicitor has been engaged to adjust or settle
+10 claims for losses or damages arising out of
+11 policies of fire or allied lines of insurances.]
+
+SB 514 87
+1 Section B. The repeal of sections 325.010, 325.015,
+2 325.020, 325.025, 325.030, 325.035, 325.050, and 325.055 and
+3 the enactment of sections 374.900, 374.910, 374.915,
+4 374.920, 374.925, 374.930, 374.932, 374.935, 374.940,
+5 374.945, 374.947, 374.950, 374.952, 374.955, 374.960,
+6 374.965, 374.970, 374.972, 374.975, 374.980, 374.982,
+7 374.985, 374.1000, 374.1005, 374.1015, 374.1020, 374.1025,
+8 374.1028, 374.1030, 374.1040, 374.1045, 374.1050, 374.1052,
+9 374.1055, 374.1065, 374.1070, 374.1075, 374.1080, 374.1085,
+10 374.1090, 374.1095, 374.1100, 374.1110, 374.1112, 374.1115,
+11 and 374.1130 of this act shall become effective January 1,
+12 2028.
+✓

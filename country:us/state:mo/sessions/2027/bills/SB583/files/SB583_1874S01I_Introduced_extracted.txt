@@ -1,0 +1,71 @@
+Title: 
+Official Title: 
+Source: versions - 1874S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 583
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR CARTER.
+1874S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 393.170, RSMo, and to enact in lieu thereof one new section relating to the
+construction of certain transmission lines by an electrical corporation.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 393.170, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 393.170,
+3 to read as follows:
+1 393.170. 1. No gas corporation, electrical
+2 corporation, water corporation or sewer corporation shall
+3 begin construction of a gas plant, electric plant, electric
+4 transmission line of thirty-three kilovolts or greater,
+5 water system or sewer system, other than an energy
+6 generation unit that has a capacity of one megawatt or less,
+7 without first having obtained the permission and approval of
+8 the commission.
+9 2. No electrical corporation shall begin construction,
+10 expansion, or extension of any electric transmission line
+11 that will transport energy at thirty-three kilovolts or
+12 greater without first having obtained the permission and
+13 approval of the commission. In granting its permission, the
+14 commission shall consider the reasonableness of the route
+15 proposed for the electric transmission line by the
+16 electrical corporation. Notwithstanding the provisions of
+17 section 523.250 to the contrary, within three days after
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 583 2
+18 requesting permission under this subsection, the electrical
+19 corporation shall provide written notice of its filing to
+20 all real property owners that will be directly impacted by
+21 the transmission line.
+22 3. No such corporation shall exercise any right or
+23 privilege under any franchise hereafter granted, or under
+24 any franchise heretofore granted but not heretofore actually
+25 exercised, or the exercise of which shall have been
+26 suspended for more than one year, without first having
+27 obtained the permission and approval of the commission.
+28 Before such certificate shall be issued a certified copy of
+29 the charter of such corporation shall be filed in the office
+30 of the commission, together with a verified statement of the
+31 president and secretary of the corporation, showing that it
+32 has received the required consent of the proper municipal
+33 authorities.
+34 [3.] 4. The commission shall have the power to grant
+35 the permission and approval herein specified whenever it
+36 shall after due hearing determine that such construction or
+37 such exercise of the right, privilege or franchise is
+38 necessary or convenient for the public service. The
+39 commission may by its order impose such condition or
+40 conditions as it may deem reasonable and necessary. Unless
+41 exercised within a period of two years from the grant
+42 thereof, authority conferred by such certificate of
+43 convenience and necessity issued by the commission shall be
+44 null and void.
+✓

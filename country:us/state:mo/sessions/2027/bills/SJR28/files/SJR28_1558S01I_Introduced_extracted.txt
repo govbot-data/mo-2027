@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - 1558S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE JOINT RESOLUTION NO. 28
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ROOK.
+1558S.01I KRISTINA MARTIN, Secretary
+JOINT RESOLUTION
+Submitting to the qualified voters of Missouri, an amendment repealing section 8 of article VII of
+the Constitution of Missouri, and adopting one new section in lieu thereof relating to
+qualifications for public office.
+Be it resolved by the Senate, the House of Representatives concurring therein:
+1 That at the next general election to be held in the
+2 state of Missouri, on Tuesday next following the first Monday
+3 in November, 2028, or at a special election to be called by
+4 the governor for that purpose, there is hereby submitted to
+5 the qualified voters of this state, for adoption or
+6 rejection, the following amendment to article VII of the
+7 Constitution of the state of Missouri:
+1 Section A. Section 8, article VII, Constitution of
+2 Missouri, is repealed and one new section adopted in lieu
+3 thereof, to be known as section 8, to read as follows:
+1 Section 8. No person shall be elected or appointed to
+2 any civil or military office in this state who is not a
+3 natural-born citizen of the United States, and who shall not
+4 have resided in this state one year next preceding his
+5 election or appointment, except that the residence in this
+6 state shall not be necessary in cases of appointment to
+7 administrative positions requiring technical or specialized
+8 skill or knowledge.
+✓

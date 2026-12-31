@@ -1,0 +1,88 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 643
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PETERS.
+1344H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 376.417, RSMo, and to enact in lieu thereof one new section relating to the
+340B drug pricing program.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 376.417, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 376.417, to read as follows:
+376.417. 1. As used in this section, the following terms mean:
+2 (1) "340B drug", the same meaning given to the term in section 376.414;
+3 (2) "Covered entity", any of the following entities, including any pharmacy with
+4 which such entity has contracted to dispense 340B drugs on behalf of the entity:
+5 (a) Any rural hospital, as determined by the state through the rural health
+6 transformation plan;
+7 (b) Any safety net hospital, as described by the department of social services by
+8 rule; or
+9 (c) Any entity described in subparagraphs (A) to (K) of subsection (a)(4) of Section
+10 340B of the Public Health Service Act, 42 U.S.C. Section 256b[, including any pharmacy
+11 with which such entity has contracted to dispense 340B drugs on behalf of the entity];
+12 (3) "Health carrier", the same meaning given to the term in section 376.1350;
+13 (4) "Pharmacy", an entity licensed under chapter 338;
+14 (5) "Pharmacy benefits manager", the same meaning given to the term in section
+15 376.388.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 643 2
+16 2. A health carrier, a pharmacy benefits manager, or an agent or affiliate of such
+17 health carrier or pharmacy benefits manager shall not discriminate against a covered entity
+18 including, but not limited to, by doing any of the following:
+19 (1) Reimbursing a covered entity for a quantity of a 340B drug in an amount less than
+20 it would pay any other similarly situated pharmacy or entity that is not a covered entity for
+21 such quantity of such drug on the basis that the covered entity is a covered entity or that the
+22 covered entity dispenses 340B drugs. The director of the department of commerce and
+23 insurance shall specify by rule the circumstances under which a pharmacy or entity shall be
+24 deemed a similarly situated pharmacy or entity for purposes of this subdivision;
+25 (2) Imposing any terms or conditions on covered entities that differ from such terms
+26 or conditions applied to other similarly situated entities or pharmacies that are not covered
+27 entities on the basis that the covered entity is a covered entity or that the covered entity
+28 dispenses 340B drugs including, but not limited to, terms or conditions with respect to any of
+29 the following:
+30 (a) Fees, chargebacks, clawbacks, adjustments, or other assessments;
+31 (b) Professional dispensing fees;
+32 (c) Restrictions or requirements regarding participation in standard or preferred
+33 pharmacy networks;
+34 (d) Requirements relating to the frequency or scope of audits or to inventory
+35 management systems using generally accepted accounting principles; and
+36 (e) Any other restrictions, conditions, practices, or policies that, as specified by the
+37 director of the department of commerce and insurance, interfere with the ability of a covered
+38 entity to maximize the value of discounts provided under 42 U.S.C. Section 256b;
+39 (3) Discriminating in reimbursement to a covered entity based on the determination
+40 or indication a drug is a 340B drug;
+41 (4) Requiring a covered entity to identify, either directly or through a third party, a
+42 340B drug;
+43 (5) Refusing to cover drugs purchased under the 340B drug-pricing program; or
+44 (6) Requiring a covered entity to reverse, resubmit, or clarify a 340B drug-pricing
+45 claim after the initial adjudication unless these actions are:
+46 (a) In the normal course of pharmacy business and not related to 340B drug pricing;
+47 or
+48 (b) Required by federal law.
+49 3. The director of the department of commerce and insurance shall impose a civil
+50 penalty on any health carrier, pharmacy benefits manager, or agent or affiliate of such health
+51 carrier or pharmacy benefits manager that violates the requirements of this section. Such
+52 penalty shall not exceed five thousand dollars per violation per day.
+
+HB 643 3
+53 4. The director of the department of commerce and insurance shall promulgate rules
+54 to implement the provisions of this section. Any rule or portion of a rule, as that term is
+55 defined in section 536.010, that is created under the authority delegated in this section shall
+56 become effective only if it complies with and is subject to all of the provisions of chapter 536
+57 and, if applicable, section 536.028. This section and chapter 536 are nonseverable and if any
+58 of the powers vested with the general assembly pursuant to chapter 536 to review, to delay the
+59 effective date, or to disapprove and annul a rule are subsequently held unconstitutional, then
+60 the grant of rulemaking authority and any rule proposed or adopted after August 28, 2026,
+61 shall be invalid and void.
+�
