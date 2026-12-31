@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - 1530S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 223
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BURGER.
+1530S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 67.5122, RSMo, relating to small wireless facilities.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 67.5122, RSMo, is repealed, to read as
+2 follows:
+1 [67.5122. Sections 67.5110 to 67.5122
+2 shall expire on December 31, 2029, except that
+3 for small wireless facilities already permitted
+4 or collocated on authority poles prior to such
+5 date, the rate set forth in section 67.5116 for
+6 collocation of small wireless facilities on
+7 authority poles shall remain effective for the
+8 duration of the permit authorizing the
+9 collocation.]
+✓
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.

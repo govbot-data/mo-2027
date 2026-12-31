@@ -1,0 +1,1080 @@
+Title: 
+Official Title: 
+Source: versions - 1336S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 304
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR LEWIS.
+1336S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 195.070, 334.037, 334.104, and 334.735, RSMo, and to enact in lieu thereof
+four new sections relating to certified registered nurse anesthetists providing anesthesia
+care.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 195.070, 334.037, 334.104, and
+2 334.735, RSMo, are repealed and four new sections enacted in
+3 lieu thereof, to be known as sections 195.070, 334.037, 334.104,
+4 and 334.735, to read as follows:
+1 195.070. 1. A physician, podiatrist, dentist, a
+2 registered optometrist certified to administer
+3 pharmaceutical agents as provided in section 336.220, or an
+4 assistant physician in accordance with section 334.037 or a
+5 physician assistant in accordance with section 334.747 in
+6 good faith and in the course of his or her professional
+7 practice only, may prescribe, administer, and dispense
+8 controlled substances or he or she may cause the same to be
+9 administered or dispensed by an individual as authorized by
+10 statute.
+11 2. An advanced practice registered nurse, as defined
+12 in section 335.016, but not a certified registered nurse
+13 anesthetist as defined in subdivision (8) of section
+14 335.016, who holds a certificate of controlled substance
+15 prescriptive authority from the board of nursing under
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 304 2
+16 section 335.019 and who is delegated the authority to
+17 prescribe controlled substances under a collaborative
+18 practice arrangement under section 334.104 may prescribe any
+19 controlled substances listed in Schedules III, IV, and V of
+20 section 195.017, and may have restricted authority in
+21 Schedule II. Prescriptions for Schedule II medications
+22 prescribed by an advanced practice registered nurse who has
+23 a certificate of controlled substance prescriptive authority
+24 are restricted to only those medications containing
+25 hydrocodone and Schedule II controlled substances for
+26 hospice patients pursuant to the provisions of section
+27 334.104. However, no such certified advanced practice
+28 registered nurse shall prescribe controlled substance for
+29 his or her own self or family. Schedule III narcotic
+30 controlled substance and Schedule II - hydrocodone
+31 prescriptions shall be limited to a one hundred twenty-hour
+32 supply without refill.
+33 3. (1) A certified registered nurse anesthetist, as
+34 defined in subdivision (8) of section 335.016 may select,
+35 issue orders for, and administer medications, including
+36 controlled substances listed in Schedules II, III, IV, and V
+37 of section 195.017, provided that the medications are
+38 administered for and during the course of providing
+39 anesthesia care to a patient for a surgical, obstetrical,
+40 therapeutic, or diagnostic procedure or treatment.
+41 (2) Nothing in this subsection shall be construed as
+42 authorizing a certified registered nurse anesthetist to
+43 prescribe such controlled substances or to exempt a
+44 certified registered nurse anesthetist from compliance with
+45 applicable federal conditions of participation under the
+46 Medicare and Medicaid programs or federal or state law
+47 governing controlled substances registration.
+
+SB 304 3
+48 (3) The authority granted in this subsection shall not
+49 include the selection, issuance of orders, or administration
+50 of controlled substances for the purpose of chronic pain
+51 management, interventional pain procedures, or ketamine
+52 infusions or ketamine-based therapies outside the immediate
+53 perioperative period.
+54 4. A veterinarian, in good faith and in the course of
+55 the veterinarian's professional practice only, and not for
+56 use by a human being, may prescribe, administer, and
+57 dispense controlled substances and the veterinarian may
+58 cause them to be administered by an assistant or orderly
+59 under his or her direction and supervision.
+60 [4.] 5. A practitioner shall not accept any portion of
+61 a controlled substance unused by a patient, for any reason,
+62 if such practitioner did not originally dispense the drug,
+63 except:
+64 (1) When the controlled substance is delivered to the
+65 practitioner to administer to the patient for whom the
+66 medication is prescribed as authorized by federal law.
+67 Practitioners shall maintain records and secure the
+68 medication as required by this chapter and regulations
+69 promulgated pursuant to this chapter; or
+70 (2) As provided in section 195.265.
+71 [5.] 6. An individual practitioner shall not prescribe
+72 or dispense a controlled substance for such practitioner's
+73 personal use except in a medical emergency.
+1 334.037. 1. A physician may enter into collaborative
+2 practice arrangements with assistant physicians.
+3 Collaborative practice arrangements shall be in the form of
+4 written agreements, jointly agreed-upon protocols, or
+5 standing orders for the delivery of health care services.
+6 Collaborative practice arrangements, which shall be in
+
+SB 304 4
+7 writing, may delegate to an assistant physician the
+8 authority to administer or dispense drugs and provide
+9 treatment as long as the delivery of such health care
+10 services is within the scope of practice of the assistant
+11 physician and is consistent with that assistant physician's
+12 skill, training, and competence and the skill and training
+13 of the collaborating physician.
+14 2. The written collaborative practice arrangement
+15 shall contain at least the following provisions:
+16 (1) Complete names, home and business addresses, zip
+17 codes, and telephone numbers of the collaborating physician
+18 and the assistant physician;
+19 (2) A list of all other offices or locations besides
+20 those listed in subdivision (1) of this subsection where the
+21 collaborating physician authorized the assistant physician
+22 to prescribe;
+23 (3) A requirement that there shall be posted at every
+24 office where the assistant physician is authorized to
+25 prescribe, in collaboration with a physician, a prominently
+26 displayed disclosure statement informing patients that they
+27 may be seen by an assistant physician and have the right to
+28 see the collaborating physician;
+29 (4) All specialty or board certifications of the
+30 collaborating physician and all certifications of the
+31 assistant physician;
+32 (5) The manner of collaboration between the
+33 collaborating physician and the assistant physician,
+34 including how the collaborating physician and the assistant
+35 physician shall:
+36 (a) Engage in collaborative practice consistent with
+37 each professional's skill, training, education, and
+38 competence;
+
+SB 304 5
+39 (b) Maintain geographic proximity; except, the
+40 collaborative practice arrangement may allow for geographic
+41 proximity to be waived for a maximum of twenty-eight days
+42 per calendar year for rural health clinics as defined by
+43 Pub. L. 95-210 (42 U.S.C. Section 1395x), as amended, as
+44 long as the collaborative practice arrangement includes
+45 alternative plans as required in paragraph (c) of this
+46 subdivision. Such exception to geographic proximity shall
+47 apply only to independent rural health clinics, provider-
+48 based rural health clinics if the provider is a critical
+49 access hospital as provided in 42 U.S.C. Section 1395i-4,
+50 and provider-based rural health clinics if the main location
+51 of the hospital sponsor is greater than fifty miles from the
+52 clinic. The collaborating physician shall maintain
+53 documentation related to such requirement and present it to
+54 the state board of registration for the healing arts when
+55 requested; and
+56 (c) Provide coverage during absence, incapacity,
+57 infirmity, or emergency by the collaborating physician;
+58 (6) A description of the assistant physician's
+59 controlled substance prescriptive authority in collaboration
+60 with the physician, including a list of the controlled
+61 substances the physician authorizes the assistant physician
+62 to prescribe and documentation that it is consistent with
+63 each professional's education, knowledge, skill, and
+64 competence;
+65 (7) A list of all other written practice agreements of
+66 the collaborating physician and the assistant physician;
+67 (8) The duration of the written practice agreement
+68 between the collaborating physician and the assistant
+69 physician;
+
+SB 304 6
+70 (9) A description of the time and manner of the
+71 collaborating physician's review of the assistant
+72 physician's delivery of health care services. The
+73 description shall include provisions that the assistant
+74 physician shall submit a minimum of ten percent of the
+75 charts documenting the assistant physician's delivery of
+76 health care services to the collaborating physician for
+77 review by the collaborating physician, or any other
+78 physician designated in the collaborative practice
+79 arrangement, every fourteen days; and
+80 (10) The collaborating physician, or any other
+81 physician designated in the collaborative practice
+82 arrangement, shall review every fourteen days a minimum of
+83 twenty percent of the charts in which the assistant
+84 physician prescribes controlled substances. The charts
+85 reviewed under this subdivision may be counted in the number
+86 of charts required to be reviewed under subdivision (9) of
+87 this subsection.
+88 3. The state board of registration for the healing
+89 arts under section 334.125 shall promulgate rules regulating
+90 the use of collaborative practice arrangements for assistant
+91 physicians. Such rules shall specify:
+92 (1) Geographic areas to be covered;
+93 (2) The methods of treatment that may be covered by
+94 collaborative practice arrangements;
+95 (3) In conjunction with deans of medical schools and
+96 primary care residency program directors in the state, the
+97 development and implementation of educational methods and
+98 programs undertaken during the collaborative practice
+99 service which shall facilitate the advancement of the
+100 assistant physician's medical knowledge and capabilities,
+101 and which may lead to credit toward a future residency
+
+SB 304 7
+102 program for programs that deem such documented educational
+103 achievements acceptable; and
+104 (4) The requirements for review of services provided
+105 under collaborative practice arrangements, including
+106 delegating authority to prescribe controlled substances.
+107 Any rules relating to dispensing or distribution of
+108 medications or devices by prescription or prescription drug
+109 orders under this section shall be subject to the approval
+110 of the state board of pharmacy. Any rules relating to
+111 dispensing or distribution of controlled substances by
+112 prescription or prescription drug orders under this section
+113 shall be subject to the approval of the department of health
+114 and senior services and the state board of pharmacy. The
+115 state board of registration for the healing arts shall
+116 promulgate rules applicable to assistant physicians that
+117 shall be consistent with guidelines for federally funded
+118 clinics. The rulemaking authority granted in this
+119 subsection shall not extend to collaborative practice
+120 arrangements of hospital employees providing inpatient care
+121 within hospitals as defined in chapter 197 or population-
+122 based public health services as defined by 20 CSR 2150-5.100
+123 as of April 30, 2008.
+124 4. The state board of registration for the healing
+125 arts shall not deny, revoke, suspend, or otherwise take
+126 disciplinary action against a collaborating physician for
+127 health care services delegated to an assistant physician
+128 provided the provisions of this section and the rules
+129 promulgated thereunder are satisfied.
+130 5. Within thirty days of any change and on each
+131 renewal, the state board of registration for the healing
+132 arts shall require every physician to identify whether the
+
+SB 304 8
+133 physician is engaged in any collaborative practice
+134 arrangement, including collaborative practice arrangements
+135 delegating the authority to prescribe controlled substances,
+136 and also report to the board the name of each assistant
+137 physician with whom the physician has entered into such
+138 arrangement. The board may make such information available
+139 to the public. The board shall track the reported
+140 information and may routinely conduct random reviews of such
+141 arrangements to ensure that arrangements are carried out for
+142 compliance under this chapter.
+143 6. A collaborating physician shall not enter into a
+144 collaborative practice arrangement with more than six full-
+145 time equivalent assistant physicians, full-time equivalent
+146 physician assistants, or full-time equivalent advance
+147 practice registered nurses, or any combination thereof.
+148 Such limitation shall not apply to collaborative
+149 arrangements of hospital employees providing inpatient care
+150 service in hospitals as defined in chapter 197 or population-
+151 based public health services as defined by 20 CSR 2150-5.100
+152 as of April 30, 2008, or to a certified registered nurse
+153 anesthetist providing anesthesia services under the
+154 supervision of an anesthesiologist or other physician,
+155 dentist, or podiatrist who is immediately available if
+156 needed as set out in subdivision (1) of subsection 7 of
+157 section 334.104.
+158 7. The collaborating physician shall determine and
+159 document the completion of at least a one-month period of
+160 time during which the assistant physician shall practice
+161 with the collaborating physician continuously present before
+162 practicing in a setting where the collaborating physician is
+163 not continuously present. No rule or regulation shall
+164 require the collaborating physician to review more than ten
+
+SB 304 9
+165 percent of the assistant physician's patient charts or
+166 records during such one-month period. Such limitation shall
+167 not apply to collaborative arrangements of providers of
+168 population-based public health services as defined by 20 CSR
+169 2150-5.100 as of April 30, 2008.
+170 8. No agreement made under this section shall
+171 supersede current hospital licensing regulations governing
+172 hospital medication orders under protocols or standing
+173 orders for the purpose of delivering inpatient or emergency
+174 care within a hospital as defined in section 197.020 if such
+175 protocols or standing orders have been approved by the
+176 hospital's medical staff and pharmaceutical therapeutics
+177 committee.
+178 9. No contract or other agreement shall require a
+179 physician to act as a collaborating physician for an
+180 assistant physician against the physician's will. A
+181 physician shall have the right to refuse to act as a
+182 collaborating physician, without penalty, for a particular
+183 assistant physician. No contract or other agreement shall
+184 limit the collaborating physician's ultimate authority over
+185 any protocols or standing orders or in the delegation of the
+186 physician's authority to any assistant physician, but such
+187 requirement shall not authorize a physician in implementing
+188 such protocols, standing orders, or delegation to violate
+189 applicable standards for safe medical practice established
+190 by a hospital's medical staff.
+191 10. No contract or other agreement shall require any
+192 assistant physician to serve as a collaborating assistant
+193 physician for any collaborating physician against the
+194 assistant physician's will. An assistant physician shall
+195 have the right to refuse to collaborate, without penalty,
+196 with a particular physician.
+
+SB 304 10
+197 11. All collaborating physicians and assistant
+198 physicians in collaborative practice arrangements shall wear
+199 identification badges while acting within the scope of their
+200 collaborative practice arrangement. The identification
+201 badges shall prominently display the licensure status of
+202 such collaborating physicians and assistant physicians.
+203 12. (1) An assistant physician with a certificate of
+204 controlled substance prescriptive authority as provided in
+205 this section may prescribe any controlled substance listed
+206 in Schedule III, IV, or V of section 195.017, and may have
+207 restricted authority in Schedule II, when delegated the
+208 authority to prescribe controlled substances in a
+209 collaborative practice arrangement. Prescriptions for
+210 Schedule II medications prescribed by an assistant physician
+211 who has a certificate of controlled substance prescriptive
+212 authority are restricted to only those medications
+213 containing hydrocodone. Such authority shall be filed with
+214 the state board of registration for the healing arts. The
+215 collaborating physician shall maintain the right to limit a
+216 specific scheduled drug or scheduled drug category that the
+217 assistant physician is permitted to prescribe. Any
+218 limitations shall be listed in the collaborative practice
+219 arrangement. Assistant physicians shall not prescribe
+220 controlled substances for themselves or members of their
+221 families. Schedule III controlled substances and Schedule
+222 II - hydrocodone prescriptions shall be limited to a five-
+223 day supply without refill, except that buprenorphine may be
+224 prescribed for up to a thirty-day supply without refill for
+225 patients receiving medication-assisted treatment for
+226 substance use disorders under the direction of the
+227 collaborating physician. Assistant physicians who are
+228 authorized to prescribe controlled substances under this
+
+SB 304 11
+229 section shall register with the federal Drug Enforcement
+230 Administration and the state bureau of narcotics and
+231 dangerous drugs, and shall include the Drug Enforcement
+232 Administration registration number on prescriptions for
+233 controlled substances.
+234 (2) The collaborating physician shall be responsible
+235 to determine and document the completion of at least one
+236 hundred twenty hours in a four-month period by the assistant
+237 physician during which the assistant physician shall
+238 practice with the collaborating physician on-site prior to
+239 prescribing controlled substances when the collaborating
+240 physician is not on-site. Such limitation shall not apply
+241 to assistant physicians of population-based public health
+242 services as defined in 20 CSR 2150-5.100 as of April 30,
+243 2009, or assistant physicians providing opioid addiction
+244 treatment.
+245 (3) An assistant physician shall receive a certificate
+246 of controlled substance prescriptive authority from the
+247 state board of registration for the healing arts upon
+248 verification of licensure under section 334.036.
+249 13. Nothing in this section or section 334.036 shall
+250 be construed to limit the authority of hospitals or hospital
+251 medical staff to make employment or medical staff
+252 credentialing or privileging decisions.
+1 334.104. 1. A physician may enter into collaborative
+2 practice arrangements with registered professional nurses.
+3 Collaborative practice arrangements shall be in the form of
+4 written agreements, jointly agreed-upon protocols, or
+5 standing orders for the delivery of health care services.
+6 Collaborative practice arrangements, which shall be in
+7 writing, may delegate to a registered professional nurse the
+8 authority to administer or dispense drugs and provide
+
+SB 304 12
+9 treatment as long as the delivery of such health care
+10 services is within the scope of practice of the registered
+11 professional nurse and is consistent with that nurse's
+12 skill, training and competence.
+13 2. (1) Collaborative practice arrangements, which
+14 shall be in writing, may delegate to a registered
+15 professional nurse the authority to administer, dispense or
+16 prescribe drugs and provide treatment if the registered
+17 professional nurse is an advanced practice registered nurse
+18 as defined in subdivision (2) of section 335.016.
+19 Collaborative practice arrangements may delegate to an
+20 advanced practice registered nurse, as defined in section
+21 335.016, the authority to administer, dispense, or prescribe
+22 controlled substances listed in Schedules III, IV, and V of
+23 section 195.017, and Schedule II - hydrocodone; except that,
+24 the collaborative practice arrangement shall not delegate
+25 the authority to administer any controlled substances listed
+26 in Schedules III, IV, and V of section 195.017, or Schedule
+27 II - hydrocodone for the purpose of inducing sedation or
+28 general anesthesia for therapeutic, diagnostic, or surgical
+29 procedures. Schedule III narcotic controlled substance and
+30 Schedule II - hydrocodone prescriptions shall be limited to
+31 a one hundred twenty-hour supply without refill.
+32 (2) Notwithstanding any other provision of this
+33 section to the contrary, a collaborative practice
+34 arrangement may delegate to an advanced practice registered
+35 nurse the authority to administer, dispense, or prescribe
+36 Schedule II controlled substances for hospice patients;
+37 provided, that the advanced practice registered nurse is
+38 employed by a hospice provider certified pursuant to chapter
+39 197 and the advanced practice registered nurse is providing
+40 care to hospice patients pursuant to a collaborative
+
+SB 304 13
+41 practice arrangement that designates the certified hospice
+42 as a location where the advanced practice registered nurse
+43 is authorized to practice and prescribe.
+44 (3) Such collaborative practice arrangements shall be
+45 in the form of written agreements, jointly agreed-upon
+46 protocols or standing orders for the delivery of health care
+47 services.
+48 (4) An advanced practice registered nurse may
+49 prescribe buprenorphine for up to a thirty-day supply
+50 without refill for patients receiving medication-assisted
+51 treatment for substance use disorders under the direction of
+52 the collaborating physician.
+53 3. The written collaborative practice arrangement
+54 shall contain at least the following provisions:
+55 (1) Complete names, home and business addresses, zip
+56 codes, and telephone numbers of the collaborating physician
+57 and the advanced practice registered nurse;
+58 (2) A list of all other offices or locations besides
+59 those listed in subdivision (1) of this subsection where the
+60 collaborating physician authorized the advanced practice
+61 registered nurse to prescribe;
+62 (3) A requirement that there shall be posted at every
+63 office where the advanced practice registered nurse is
+64 authorized to prescribe, in collaboration with a physician,
+65 a prominently displayed disclosure statement informing
+66 patients that they may be seen by an advanced practice
+67 registered nurse and have the right to see the collaborating
+68 physician;
+69 (4) All specialty or board certifications of the
+70 collaborating physician and all certifications of the
+71 advanced practice registered nurse;
+
+SB 304 14
+72 (5) The manner of collaboration between the
+73 collaborating physician and the advanced practice registered
+74 nurse, including how the collaborating physician and the
+75 advanced practice registered nurse will:
+76 (a) Engage in collaborative practice consistent with
+77 each professional's skill, training, education, and
+78 competence;
+79 (b) Maintain geographic proximity, except as specified
+80 in this paragraph. The following provisions shall apply
+81 with respect to this requirement:
+82 a. Until August 28, 2025, an advanced practice
+83 registered nurse providing services in a correctional
+84 center, as defined in section 217.010, and his or her
+85 collaborating physician shall satisfy the geographic
+86 proximity requirement if they practice within two hundred
+87 miles by road of one another. An incarcerated patient who
+88 requests or requires a physician consultation shall be
+89 treated by a physician as soon as appropriate;
+90 b. The collaborative practice arrangement may allow
+91 for geographic proximity to be waived for a maximum of
+92 twenty-eight days per calendar year for rural health clinics
+93 as defined by Pub. L. 95-210 (42 U.S.C. Section 1395x, as
+94 amended), as long as the collaborative practice arrangement
+95 includes alternative plans as required in paragraph (c) of
+96 this subdivision. This exception to geographic proximity
+97 shall apply only to independent rural health clinics,
+98 provider-based rural health clinics where the provider is a
+99 critical access hospital as provided in 42 U.S.C. Section
+100 1395i-4, and provider-based rural health clinics where the
+101 main location of the hospital sponsor is greater than fifty
+102 miles from the clinic;
+
+SB 304 15
+103 c. The collaborative practice arrangement may allow
+104 for geographic proximity to be waived when the arrangement
+105 outlines the use of telehealth, as defined in section
+106 191.1145;
+107 d. In addition to the waivers and exemptions provided
+108 in this subsection, an application for a waiver for any
+109 other reason of any applicable geographic proximity shall be
+110 available if a physician is collaborating with an advanced
+111 practice registered nurse in excess of any geographic
+112 proximity limit. The board of nursing and the state board
+113 of registration for the healing arts shall review each
+114 application for a waiver of geographic proximity and approve
+115 the application if the boards determine that adequate
+116 supervision exists between the collaborating physician and
+117 the advanced practice registered nurse. The boards shall
+118 have forty-five calendar days to review the completed
+119 application for the waiver of geographic proximity. If no
+120 action is taken by the boards within forty-five days after
+121 the submission of the application for a waiver, then the
+122 application shall be deemed approved. If the application is
+123 denied by the boards, the provisions of section 536.063 for
+124 contested cases shall apply and govern proceedings for
+125 appellate purposes; and
+126 e. The collaborating physician is required to maintain
+127 documentation related to this requirement and to present it
+128 to the state board of registration for the healing arts when
+129 requested; and
+130 (c) Provide coverage during absence, incapacity,
+131 infirmity, or emergency by the collaborating physician;
+132 (6) A description of the advanced practice registered
+133 nurse's controlled substance prescriptive authority in
+134 collaboration with the physician, including a list of the
+
+SB 304 16
+135 controlled substances the physician authorizes the nurse to
+136 prescribe and documentation that it is consistent with each
+137 professional's education, knowledge, skill, and competence;
+138 (7) A list of all other written practice agreements of
+139 the collaborating physician and the advanced practice
+140 registered nurse;
+141 (8) The duration of the written practice agreement
+142 between the collaborating physician and the advanced
+143 practice registered nurse;
+144 (9) A description of the time and manner of the
+145 collaborating physician's review of the advanced practice
+146 registered nurse's delivery of health care services. The
+147 description shall include provisions that the advanced
+148 practice registered nurse shall submit a minimum of ten
+149 percent of the charts documenting the advanced practice
+150 registered nurse's delivery of health care services to the
+151 collaborating physician for review by the collaborating
+152 physician, or any other physician designated in the
+153 collaborative practice arrangement, every fourteen days;
+154 (10) The collaborating physician, or any other
+155 physician designated in the collaborative practice
+156 arrangement, shall review every fourteen days a minimum of
+157 twenty percent of the charts in which the advanced practice
+158 registered nurse prescribes controlled substances. The
+159 charts reviewed under this subdivision may be counted in the
+160 number of charts required to be reviewed under subdivision
+161 (9) of this subsection; and
+162 (11) If a collaborative practice arrangement is used
+163 in clinical situations where a collaborating advanced
+164 practice registered nurse provides health care services that
+165 include the diagnosis and initiation of treatment for
+166 acutely or chronically ill or injured persons, then the
+
+SB 304 17
+167 collaborating physician or any other physician designated in
+168 the collaborative practice arrangement shall be present for
+169 sufficient periods of time, at least once every two weeks,
+170 except in extraordinary circumstances that shall be
+171 documented, to participate in a chart review and to provide
+172 necessary medical direction, medical services,
+173 consultations, and supervision of the health care staff.
+174 4. The state board of registration for the healing
+175 arts pursuant to section 334.125 and the board of nursing
+176 pursuant to section 335.036 may jointly promulgate rules
+177 regulating the use of collaborative practice arrangements.
+178 Such rules shall be limited to the methods of treatment that
+179 may be covered by collaborative practice arrangements and
+180 the requirements for review of services provided pursuant to
+181 collaborative practice arrangements including delegating
+182 authority to prescribe controlled substances. Any rules
+183 relating to geographic proximity shall allow a collaborating
+184 physician and a collaborating advanced practice registered
+185 nurse to practice within two hundred miles by road of one
+186 another until August 28, 2025, if the nurse is providing
+187 services in a correctional center, as defined in section
+188 217.010. Any rules relating to dispensing or distribution
+189 of medications or devices by prescription or prescription
+190 drug orders under this section shall be subject to the
+191 approval of the state board of pharmacy. Any rules relating
+192 to dispensing or distribution of controlled substances by
+193 prescription or prescription drug orders under this section
+194 shall be subject to the approval of the department of health
+195 and senior services and the state board of pharmacy. In
+196 order to take effect, such rules shall be approved by a
+197 majority vote of a quorum of each board. Neither the state
+198 board of registration for the healing arts nor the board of
+
+SB 304 18
+199 nursing may separately promulgate rules relating to
+200 collaborative practice arrangements. Such jointly
+201 promulgated rules shall be consistent with guidelines for
+202 federally funded clinics. The rulemaking authority granted
+203 in this subsection shall not extend to collaborative
+204 practice arrangements of hospital employees providing
+205 inpatient care within hospitals as defined pursuant to
+206 chapter 197 or population-based public health services as
+207 defined by 20 CSR 2150-5.100 as of April 30, 2008.
+208 5. The state board of registration for the healing
+209 arts shall not deny, revoke, suspend or otherwise take
+210 disciplinary action against a physician for health care
+211 services delegated to a registered professional nurse
+212 provided the provisions of this section and the rules
+213 promulgated thereunder are satisfied. Upon the written
+214 request of a physician subject to a disciplinary action
+215 imposed as a result of an agreement between a physician and
+216 a registered professional nurse or registered physician
+217 assistant, whether written or not, prior to August 28, 1993,
+218 all records of such disciplinary licensure action and all
+219 records pertaining to the filing, investigation or review of
+220 an alleged violation of this chapter incurred as a result of
+221 such an agreement shall be removed from the records of the
+222 state board of registration for the healing arts and the
+223 division of professional registration and shall not be
+224 disclosed to any public or private entity seeking such
+225 information from the board or the division. The state board
+226 of registration for the healing arts shall take action to
+227 correct reports of alleged violations and disciplinary
+228 actions as described in this section which have been
+229 submitted to the National Practitioner Data Bank. In
+230 subsequent applications or representations relating to his
+
+SB 304 19
+231 or her medical practice, a physician completing forms or
+232 documents shall not be required to report any actions of the
+233 state board of registration for the healing arts for which
+234 the records are subject to removal under this section.
+235 6. Within thirty days of any change and on each
+236 renewal, the state board of registration for the healing
+237 arts shall require every physician to identify whether the
+238 physician is engaged in any collaborative practice
+239 arrangement, including collaborative practice arrangements
+240 delegating the authority to prescribe controlled substances,
+241 or physician assistant collaborative practice arrangement
+242 and also report to the board the name of each licensed
+243 professional with whom the physician has entered into such
+244 arrangement. The board shall make this information
+245 available to the public. The board shall track the reported
+246 information and may routinely conduct random reviews of such
+247 arrangements to ensure that arrangements are carried out for
+248 compliance under this chapter.
+249 7. (1) Notwithstanding any other provision of law to
+250 the contrary, a certified registered nurse anesthetist as
+251 defined in subdivision (8) of section 335.016 shall be
+252 permitted to provide anesthesia services without a
+253 collaborative practice arrangement provided that he or she
+254 is under the supervision of an anesthesiologist or other
+255 physician, dentist, or podiatrist who is immediately
+256 available if needed, except as provided in subdivision (2)
+257 of this subsection. Nothing in this subsection shall be
+258 construed to prohibit or prevent a certified registered
+259 nurse anesthetist as defined in subdivision (8) of section
+260 335.016 from entering into a collaborative practice
+261 arrangement under this section, except that the
+262 collaborative practice arrangement may not delegate the
+
+SB 304 20
+263 authority to prescribe any controlled substances listed in
+264 Schedules III, IV, and V of section 195.017, or Schedule
+265 II - hydrocodone.
+266 (2) The supervision requirement set forth in
+267 subdivision (1) of this subsection shall not apply to a
+268 certified registered nurse anesthetist, as defined in
+269 subdivision (8) of section 335.016, providing anesthesia
+270 care at a qualifying rural health care facility, provided
+271 that:
+272 (a) The anesthesia care is provided in connection with
+273 a surgical, obstetrical, therapeutic, or diagnostic
+274 procedure or treatment that is being performed by a
+275 physician, dentist, or podiatrist; and
+276 (b) The certified registered nurse anesthetist has
+277 consulted with the patient's prescribing or attending
+278 physician, dentist, or podiatrist regarding the anesthesia
+279 plan of care to the extent such consultation is practicable
+280 under the circumstances, including by telephone or
+281 telehealth.
+282 (3) For purposes of this subsection, the term
+283 "qualifying rural health care facility" means a hospital or
+284 ambulatory surgical center located in a county with a
+285 population of fifty thousand or fewer inhabitants, or a
+286 critical access hospital, as defined in 42 U.S.C. Section
+287 1395i-4, in which no anesthesiologist is present and
+288 immediately available at the time the anesthesia care is to
+289 be provided.
+290 (4) Nothing in subdivision (2) of this subsection
+291 shall be construed to:
+292 (a) Require any health care facility to credential or
+293 utilize a certified registered nurse anesthetist if the
+
+SB 304 21
+294 facility's bylaws, medical staff policies, or applicable
+295 accreditation standards require physician supervision; or
+296 (b) Modify, limit, or expand the scope of practice of
+297 a certified registered nurse anesthetist beyond the
+298 provision of anesthesia care as defined and authorized under
+299 state law.
+300 8. A collaborating physician shall not enter into a
+301 collaborative practice arrangement with more than six full-
+302 time equivalent advanced practice registered nurses, full-
+303 time equivalent licensed physician assistants, or full-time
+304 equivalent assistant physicians, or any combination
+305 thereof. This limitation shall not apply to collaborative
+306 arrangements of hospital employees providing inpatient care
+307 service in hospitals as defined in chapter 197 or population-
+308 based public health services as defined by 20 CSR 2150-5.100
+309 as of April 30, 2008, or to a certified registered nurse
+310 anesthetist providing anesthesia services under the
+311 supervision of an anesthesiologist or other physician,
+312 dentist, or podiatrist who is immediately available if
+313 needed as set out in subdivision (1) of subsection 7 of this
+314 section.
+315 9. It is the responsibility of the collaborating
+316 physician to determine and document the completion of at
+317 least a one-month period of time during which the advanced
+318 practice registered nurse shall practice with the
+319 collaborating physician continuously present before
+320 practicing in a setting where the collaborating physician is
+321 not continuously present. This limitation shall not apply
+322 to collaborative arrangements of providers of population-
+323 based public health services, as defined by 20 CSR 2150-
+324 5.100 as of April 30, 2008, or to collaborative practice
+325 arrangements between a primary care physician and a primary
+
+SB 304 22
+326 care advanced practice registered nurse or a behavioral
+327 health physician and a behavioral health advanced practice
+328 registered nurse, where the collaborating physician is new
+329 to a patient population to which the advanced practice
+330 registered nurse is familiar.
+331 10. No agreement made under this section shall
+332 supersede current hospital licensing regulations governing
+333 hospital medication orders under protocols or standing
+334 orders for the purpose of delivering inpatient or emergency
+335 care within a hospital as defined in section 197.020 if such
+336 protocols or standing orders have been approved by the
+337 hospital's medical staff and pharmaceutical therapeutics
+338 committee.
+339 11. No contract or other term of employment shall
+340 require a physician to act as a collaborating physician for
+341 an advanced practice registered nurse against the
+342 physician's will. A physician shall have the right to
+343 refuse to act as a collaborating physician, without penalty,
+344 for a particular advanced practice registered nurse. No
+345 contract or other agreement shall limit the collaborating
+346 physician's ultimate authority over any protocols or
+347 standing orders or in the delegation of the physician's
+348 authority to any advanced practice registered nurse, but
+349 this requirement shall not authorize a physician in
+350 implementing such protocols, standing orders, or delegation
+351 to violate applicable standards for safe medical practice
+352 established by hospital's medical staff.
+353 12. No contract or other term of employment shall
+354 require any advanced practice registered nurse to serve as a
+355 collaborating advanced practice registered nurse for any
+356 collaborating physician against the advanced practice
+357 registered nurse's will. An advanced practice registered
+
+SB 304 23
+358 nurse shall have the right to refuse to collaborate, without
+359 penalty, with a particular physician.
+1 334.735. 1. As used in sections 334.735 to 334.749,
+2 the following terms mean:
+3 (1) "Applicant", any individual who seeks to become
+4 licensed as a physician assistant;
+5 (2) "Certification" or "registration", a process by a
+6 certifying entity that grants recognition to applicants
+7 meeting predetermined qualifications specified by such
+8 certifying entity;
+9 (3) "Certifying entity", the nongovernmental agency or
+10 association which certifies or registers individuals who
+11 have completed academic and training requirements;
+12 (4) "Collaborative practice arrangement", written
+13 agreements, jointly agreed upon protocols, or standing
+14 orders, all of which shall be in writing, for the delivery
+15 of health care services;
+16 (5) "Department", the department of commerce and
+17 insurance or a designated agency thereof;
+18 (6) "License", a document issued to an applicant by
+19 the board acknowledging that the applicant is entitled to
+20 practice as a physician assistant;
+21 (7) "Physician assistant", a person who has graduated
+22 from a physician assistant program accredited by the
+23 Accreditation Review Commission on Education for the
+24 Physician Assistant or its successor agency, prior to 2001,
+25 or the Committee on Allied Health Education and
+26 Accreditation or the Commission on Accreditation of Allied
+27 Health Education Programs, who has passed the certifying
+28 examination administered by the National Commission on
+29 Certification of Physician Assistants and has active
+30 certification by the National Commission on Certification of
+
+SB 304 24
+31 Physician Assistants who provides health care services
+32 delegated by a licensed physician. A person who has been
+33 employed as a physician assistant for three years prior to
+34 August 28, 1989, who has passed the National Commission on
+35 Certification of Physician Assistants examination, and has
+36 active certification of the National Commission on
+37 Certification of Physician Assistants;
+38 (8) "Recognition", the formal process of becoming a
+39 certifying entity as required by the provisions of sections
+40 334.735 to 334.749.
+41 2. The scope of practice of a physician assistant
+42 shall consist only of the following services and procedures:
+43 (1) Taking patient histories;
+44 (2) Performing physical examinations of a patient;
+45 (3) Performing or assisting in the performance of
+46 routine office laboratory and patient screening procedures;
+47 (4) Performing routine therapeutic procedures;
+48 (5) Recording diagnostic impressions and evaluating
+49 situations calling for attention of a physician to institute
+50 treatment procedures;
+51 (6) Instructing and counseling patients regarding
+52 mental and physical health using procedures reviewed and
+53 approved by a collaborating physician;
+54 (7) Assisting the supervising physician in
+55 institutional settings, including reviewing of treatment
+56 plans, ordering of tests and diagnostic laboratory and
+57 radiological services, and ordering of therapies, using
+58 procedures reviewed and approved by a licensed physician;
+59 (8) Assisting in surgery; and
+60 (9) Performing such other tasks not prohibited by law
+61 under the collaborative practice arrangement with a licensed
+
+SB 304 25
+62 physician as the physician assistant has been trained and is
+63 proficient to perform.
+64 3. Physician assistants shall not perform or prescribe
+65 abortions.
+66 4. Physician assistants shall not prescribe any drug,
+67 medicine, device or therapy unless pursuant to a
+68 collaborative practice arrangement in accordance with the
+69 law, nor prescribe lenses, prisms or contact lenses for the
+70 aid, relief or correction of vision or the measurement of
+71 visual power or visual efficiency of the human eye, nor
+72 administer or monitor general or regional block anesthesia
+73 during diagnostic tests, surgery or obstetric procedures.
+74 Prescribing of drugs, medications, devices or therapies by a
+75 physician assistant shall be pursuant to a collaborative
+76 practice arrangement which is specific to the clinical
+77 conditions treated by the supervising physician and the
+78 physician assistant shall be subject to the following:
+79 (1) A physician assistant shall only prescribe
+80 controlled substances in accordance with section 334.747;
+81 (2) The types of drugs, medications, devices or
+82 therapies prescribed by a physician assistant shall be
+83 consistent with the scopes of practice of the physician
+84 assistant and the collaborating physician;
+85 (3) All prescriptions shall conform with state and
+86 federal laws and regulations and shall include the name,
+87 address and telephone number of the physician assistant;
+88 (4) A physician assistant, or advanced practice
+89 registered nurse as defined in section 335.016 may request,
+90 receive and sign for noncontrolled professional samples and
+91 may distribute professional samples to patients; and
+
+SB 304 26
+92 (5) A physician assistant shall not prescribe any
+93 drugs, medicines, devices or therapies the collaborating
+94 physician is not qualified or authorized to prescribe.
+95 5. A physician assistant shall clearly identify
+96 himself or herself as a physician assistant and shall not
+97 use or permit to be used in the physician assistant's behalf
+98 the terms "doctor", "Dr." or "doc" nor hold himself or
+99 herself out in any way to be a physician or surgeon. No
+100 physician assistant shall practice or attempt to practice
+101 without physician collaboration or in any location where the
+102 collaborating physician is not immediately available for
+103 consultation, assistance and intervention, except as
+104 otherwise provided in this section, and in an emergency
+105 situation, nor shall any physician assistant bill a patient
+106 independently or directly for any services or procedure by
+107 the physician assistant; except that, nothing in this
+108 subsection shall be construed to prohibit a physician
+109 assistant from enrolling with a third-party plan or the
+110 department of social services as a MO HealthNet or Medicaid
+111 provider while acting under a collaborative practice
+112 arrangement between the physician and physician assistant.
+113 6. The licensing of physician assistants shall take
+114 place within processes established by the state board of
+115 registration for the healing arts through rule and
+116 regulation. The board of healing arts is authorized to
+117 establish rules pursuant to chapter 536 establishing
+118 licensing and renewal procedures, collaboration,
+119 collaborative practice arrangements, fees, and addressing
+120 such other matters as are necessary to protect the public
+121 and discipline the profession. An application for licensing
+122 may be denied or the license of a physician assistant may be
+123 suspended or revoked by the board in the same manner and for
+
+SB 304 27
+124 violation of the standards as set forth by section 334.100,
+125 or such other standards of conduct set by the board by rule
+126 or regulation. Persons licensed pursuant to the provisions
+127 of chapter 335 shall not be required to be licensed as
+128 physician assistants. All applicants for physician
+129 assistant licensure who complete a physician assistant
+130 training program after January 1, 2008, shall have a
+131 master's degree from a physician assistant program.
+132 7. At all times the physician is responsible for the
+133 oversight of the activities of, and accepts responsibility
+134 for, health care services rendered by the physician
+135 assistant.
+136 8. (1) A physician may enter into collaborative
+137 practice arrangements with physician assistants.
+138 Collaborative practice arrangements, which shall be in
+139 writing, may delegate to a physician assistant the authority
+140 to prescribe, administer, or dispense drugs and provide
+141 treatment which is within the skill, training, and
+142 competence of the physician assistant. Collaborative
+143 practice arrangements may delegate to a physician assistant,
+144 as defined in section 334.735, the authority to administer,
+145 dispense, or prescribe controlled substances listed in
+146 Schedules III, IV, and V of section 195.017, and Schedule
+147 II - hydrocodone. Schedule III narcotic controlled
+148 substances and Schedule II - hydrocodone prescriptions shall
+149 be limited to a one hundred twenty-hour supply without
+150 refill. Such collaborative practice arrangements shall be
+151 in the form of a written arrangement, jointly agreed-upon
+152 protocols, or standing orders for the delivery of health
+153 care services.
+154 (2) Notwithstanding any other provision of this
+155 section to the contrary, a collaborative practice
+
+SB 304 28
+156 arrangement may delegate to a physician assistant the
+157 authority to administer, dispense, or prescribe Schedule II
+158 controlled substances for hospice patients; provided, that
+159 the physician assistant is employed by a hospice provider
+160 certified pursuant to chapter 197 and the physician
+161 assistant is providing care to hospice patients pursuant to
+162 a collaborative practice arrangement that designates the
+163 certified hospice as a location where the physician
+164 assistant is authorized to practice and prescribe.
+165 9. The written collaborative practice arrangement
+166 shall contain at least the following provisions:
+167 (1) Complete names, home and business addresses, zip
+168 codes, and telephone numbers of the collaborating physician
+169 and the physician assistant;
+170 (2) A list of all other offices or locations, other
+171 than those listed in subdivision (1) of this subsection,
+172 where the collaborating physician has authorized the
+173 physician assistant to prescribe;
+174 (3) A requirement that there shall be posted at every
+175 office where the physician assistant is authorized to
+176 prescribe, in collaboration with a physician, a prominently
+177 displayed disclosure statement informing patients that they
+178 may be seen by a physician assistant and have the right to
+179 see the collaborating physician;
+180 (4) All specialty or board certifications of the
+181 collaborating physician and all certifications of the
+182 physician assistant;
+183 (5) The manner of collaboration between the
+184 collaborating physician and the physician assistant,
+185 including how the collaborating physician and the physician
+186 assistant will:
+
+SB 304 29
+187 (a) Engage in collaborative practice consistent with
+188 each professional's skill, training, education, and
+189 competence;
+190 (b) Maintain geographic proximity, as determined by
+191 the board of registration for the healing arts; and
+192 (c) Provide coverage during absence, incapacity,
+193 infirmity, or emergency of the collaborating physician;
+194 (6) A list of all other written collaborative practice
+195 arrangements of the collaborating physician and the
+196 physician assistant;
+197 (7) The duration of the written practice arrangement
+198 between the collaborating physician and the physician
+199 assistant;
+200 (8) A description of the time and manner of the
+201 collaborating physician's review of the physician
+202 assistant's delivery of health care services. The
+203 description shall include provisions that the physician
+204 assistant shall submit a minimum of ten percent of the
+205 charts documenting the physician assistant's delivery of
+206 health care services to the collaborating physician for
+207 review by the collaborating physician, or any other
+208 physician designated in the collaborative practice
+209 arrangement, every fourteen days. Reviews may be conducted
+210 electronically;
+211 (9) The collaborating physician, or any other
+212 physician designated in the collaborative practice
+213 arrangement, shall review every fourteen days a minimum of
+214 twenty percent of the charts in which the physician
+215 assistant prescribes controlled substances. The charts
+216 reviewed under this subdivision may be counted in the number
+217 of charts required to be reviewed under subdivision (8) of
+218 this subsection;
+
+SB 304 30
+219 (10) A statement that no collaboration requirements in
+220 addition to the federal law shall be required for a
+221 physician-physician assistant team working in a certified
+222 community behavioral health clinic as defined by Pub. L. 113-
+223 93, or a rural health clinic under the federal Rural Health
+224 Services Act, Pub. L. 95-210, as amended, or a federally
+225 qualified health center as defined in 42 U.S.C. Section
+226 1395x, as amended; and
+227 (11) If a collaborative practice arrangement is used
+228 in clinical situations where a collaborating physician
+229 assistant provides health care services that include the
+230 diagnosis and initiation of treatment for acutely or
+231 chronically ill or injured persons, then the collaborating
+232 physician or any other physician designated in the
+233 collaborative practice arrangement shall be present for
+234 sufficient periods of time, at least once every two weeks,
+235 except in extraordinary circumstances that shall be
+236 documented, to participate in a chart review and to provide
+237 necessary medical direction, medical services,
+238 consultations, and supervision of the health care staff.
+239 10. The state board of registration for the healing
+240 arts under section 334.125 may promulgate rules regulating
+241 the use of collaborative practice arrangements.
+242 11. The state board of registration for the healing
+243 arts shall not deny, revoke, suspend, or otherwise take
+244 disciplinary action against a collaborating physician for
+245 health care services delegated to a physician assistant,
+246 provided that the provisions of this section and the rules
+247 promulgated thereunder are satisfied.
+248 12. Within thirty days of any change and on each
+249 renewal, the state board of registration for the healing
+250 arts shall require every physician to identify whether the
+
+SB 304 31
+251 physician is engaged in any collaborative practice
+252 arrangement, including collaborative practice arrangements
+253 delegating the authority to prescribe controlled substances,
+254 and also report to the board the name of each physician
+255 assistant with whom the physician has entered into such
+256 arrangement. The board may make such information available
+257 to the public. The board shall track the reported
+258 information and may routinely conduct random reviews of such
+259 arrangements to ensure that the arrangements are carried out
+260 in compliance with this chapter.
+261 13. The collaborating physician shall determine and
+262 document the completion of a period of time during which the
+263 physician assistant shall practice with the collaborating
+264 physician continuously present before practicing in a
+265 setting where the collaborating physician is not
+266 continuously present. This limitation shall not apply to
+267 collaborative arrangements of providers of population-based
+268 public health services as defined by 20 CSR 2150-5.100 as of
+269 April 30, 2009.
+270 14. No contract or other arrangement shall require a
+271 physician to act as a collaborating physician for a
+272 physician assistant against the physician's will. A
+273 physician shall have the right to refuse to act as a
+274 supervising physician, without penalty, for a particular
+275 physician assistant. No contract or other agreement shall
+276 limit the collaborating physician's ultimate authority over
+277 any protocols or standing orders or in the delegation of the
+278 physician's authority to any physician assistant. No
+279 contract or other arrangement shall require any physician
+280 assistant to collaborate with any physician against the
+281 physician assistant's will. A physician assistant shall
+
+SB 304 32
+282 have the right to refuse to collaborate, without penalty,
+283 with a particular physician.
+284 15. Physician assistants shall file with the board a
+285 copy of their collaborating physician form.
+286 16. No physician shall be designated to serve as a
+287 collaborating physician for more than six full-time
+288 equivalent licensed physician assistants, full-time
+289 equivalent advanced practice registered nurses, or full-time
+290 equivalent assistant physicians, or any combination
+291 thereof. This limitation shall not apply to physician
+292 assistant collaborative practice arrangements of hospital
+293 employees providing inpatient care service in hospitals as
+294 defined in chapter 197, or to a certified registered nurse
+295 anesthetist providing anesthesia services under the
+296 supervision of an anesthesiologist or other physician,
+297 dentist, or podiatrist who is immediately available if
+298 needed as set out in subdivision (1) of subsection 7 of
+299 section 334.104.
+300 17. No arrangement made under this section shall
+301 supercede current hospital licensing regulations governing
+302 hospital medication orders under protocols or standing
+303 orders for the purpose of delivering inpatient or emergency
+304 care within a hospital, as defined in section 197.020, if
+305 such protocols or standing orders have been approved by the
+306 hospital's medical staff and pharmaceutical therapeutics
+307 committee.
+✓

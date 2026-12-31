@@ -1,0 +1,497 @@
+Title: 
+Official Title: 
+Source: versions - 1520S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 30
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BROWN.
+1520S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 376.1363 and 376.1364, RSMo, and to enact in lieu thereof eight new sections
+relating to prior authorization of health care services.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 376.1363 and 376.1364, RSMo, are
+2 repealed and eight new sections enacted in lieu thereof, to be
+3 known as sections 376.1363, 376.1364, 376.1366, 376.2100,
+4 376.2102, 376.2104, 376.2106, and 376.2108, to read as follows:
+1 376.1363. 1. A health carrier shall maintain written
+2 procedures for making utilization review decisions and for
+3 notifying enrollees and providers acting on behalf of
+4 enrollees of its decisions. For purposes of this section,
+5 "enrollee" includes the representative of an enrollee.
+6 2. For determinations, a health carrier shall make the
+7 determination within thirty-six hours, which shall include
+8 one working day, of obtaining all necessary information
+9 regarding a proposed admission, procedure or service
+10 requiring a review determination. For purposes of this
+11 section, "necessary information" includes the results of any
+12 face-to-face clinical evaluation or second opinion that may
+13 be required:
+14 (1) In the case of a determination to certify an
+15 admission, procedure or service, the carrier shall notify
+16 the provider rendering the service by telephone or
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 30 2
+17 electronically within twenty-four hours of making the
+18 certification, and provide written or electronic
+19 confirmation of a telephone or electronic notification to
+20 the enrollee and the provider within two working days of
+21 making the certification;
+22 (2) In the case of an adverse determination, the
+23 carrier shall notify the provider rendering the service by
+24 telephone or electronically within twenty-four hours of
+25 making the adverse determination; and shall provide written
+26 or electronic confirmation of a telephone or electronic
+27 notification to the enrollee and the provider within one
+28 working day of making the adverse determination.
+29 3. For concurrent review determinations, a health
+30 carrier shall make the determination within one working day
+31 of obtaining all necessary information:
+32 (1) In the case of a determination to certify an
+33 extended stay or additional services, the carrier shall
+34 notify by telephone or electronically the provider rendering
+35 the service within one working day of making the
+36 certification, and provide written or electronic
+37 confirmation to the enrollee and the provider within one
+38 working day after telephone or electronic notification. The
+39 written notification shall include the number of extended
+40 days or next review date, the new total number of days or
+41 services approved, and the date of admission or initiation
+42 of services;
+43 (2) In the case of an adverse determination, the
+44 carrier shall notify by telephone or electronically the
+45 provider rendering the service within twenty-four hours of
+46 making the adverse determination, and provide written or
+47 electronic notification to the enrollee and the provider
+48 within one working day of a telephone or electronic
+
+SB 30 3
+49 notification. The service shall be continued without
+50 liability to the enrollee until the enrollee has been
+51 notified of the determination.
+52 4. For retrospective review determinations, a health
+53 carrier shall make the determination within thirty working
+54 days of receiving all necessary information. A carrier
+55 shall provide notice in writing of the carrier's
+56 determination to an enrollee within ten working days of
+57 making the determination.
+58 5. A written notification of an adverse determination
+59 shall include the principal reason or reasons for the
+60 determination, including the clinical rationale, and the
+61 instructions for initiating an appeal or reconsideration of
+62 the determination. A health carrier shall provide the
+63 clinical rationale in writing for an adverse determination,
+64 including the clinical review criteria used to make that
+65 determination, to the health care provider and to any party
+66 who received notice of the adverse determination.
+67 6. A health carrier shall have written procedures to
+68 address the failure or inability of a provider or an
+69 enrollee to provide all necessary information for review.
+70 These procedures shall be made available to health care
+71 providers on the health carrier's website or provider
+72 portal. In cases where the provider or an enrollee will not
+73 release necessary information, the health carrier may deny
+74 certification of an admission, procedure or service.
+75 7. (1) Provided the patient is an enrollee of the
+76 health benefit plan, no utilization review entity shall
+77 revoke, limit, condition, or otherwise restrict a prior
+78 authorization within [forty-five working days of the date
+79 the health care provider receives the prior authorization]
+80 the lesser of six months after the date the health care
+
+SB 30 4
+81 provider receives the prior authorization approval or the
+82 length of treatment as determined by the patient's health
+83 care provider.
+84 (2) If a health carrier requires a prior authorization
+85 for a recurring health care service or maintenance
+86 medication for the treatment of a chronic or long-term
+87 condition as defined by the United States Centers for
+88 Disease Control and Prevention, including, but not limited
+89 to, chemotherapy for the treatment of cancer, the approval
+90 shall remain valid for the lesser of twelve months from the
+91 date the health care professional or health care provider
+92 receives the prior authorization approval or the length of
+93 the treatment as determined by the patient's health care
+94 provider. A health carrier and an enrollee or his or her
+95 health care provider may extend a prior authorization
+96 approval for a longer period by mutual agreement.
+97 8. Provided the patient is an enrollee of the health
+98 benefit plan at the time the service is provided, no health
+99 carrier, utilization review entity, or health care provider
+100 shall bill an enrollee for any health care service for which
+101 a prior authorization was in effect at the time the health
+102 care service was provided, except as consistent with cost-
+103 sharing requirements applicable to a covered benefit under
+104 the enrollee's health benefit plan. Such cost-sharing shall
+105 be subject to and applied toward any in-network deductible
+106 or out-of-pocket maximum applicable to the enrollee's health
+107 benefit plan.
+108 9. The failure of a health carrier to comply with the
+109 deadlines and requirements of this section shall result in
+110 any health care services subject to prior authorization to
+111 be automatically deemed authorized by the health carrier for
+
+SB 30 5
+112 a duration of time of at least the time frames set forth in
+113 subsection 7 of this section.
+1 376.1364. 1. Any utilization review entity performing
+2 prior authorization review shall provide a unique
+3 confirmation number and timestamp to a provider upon receipt
+4 from that provider of a request for prior authorization.
+5 Except as otherwise requested by the provider in writing,
+6 unique confirmation numbers shall be transmitted or
+7 otherwise communicated through the same medium through which
+8 the requests for prior authorization were made.
+9 2. (1) No later than January 1, 2021, utilization
+10 review entities shall accept and respond to requests for
+11 prior authorization of drug benefits through a secure
+12 electronic transmission using the National Council for
+13 Prescription Drugs SCRIPT Standard Version 2017071 or a
+14 backwards-compatible successor adopted by the United States
+15 Department of Health and Human Services. For purposes of
+16 this subdivision, facsimile, proprietary payer portals, and
+17 electronic forms shall not be considered electronic
+18 transmission.
+19 (2) Beginning July 1, 2028, health carriers shall
+20 establish and maintain an online process that:
+21 (a) Links directly to all e-prescribing systems and
+22 electronic health record systems that utilize the National
+23 Council for Prescription Drug Programs SCRIPT standard and
+24 the National Council for Prescription Drug Programs Real
+25 Time Benefit Standard;
+26 (b) Can accept electronic prior authorization requests
+27 from a health care provider;
+28 (c) Can approve electronic prior authorization
+29 requests:
+
+SB 30 6
+30 a. For which no additional information is needed by
+31 the carrier to process the prior authorization requests;
+32 b. For which no clinical review is required; and
+33 c. That meet the carrier's criteria for approval;
+34 (d) Links directly to real time patient out-of-pocket
+35 costs for the prescription drug, considering copayment and
+36 deductible; and
+37 (e) Otherwise meets the requirements of this
+38 subsection.
+39 (3) No carrier shall:
+40 (a) Impose a fee or charge on any person for accessing
+41 the online process as required by subdivision (2) of this
+42 subsection; or
+43 (b) Access, absent provider consent, provider data
+44 through the online process other than for the enrollee.
+45 (4) No later than July 1, 2028, a carrier shall
+46 provide contact information of any third-party vendor or
+47 other entity the carrier will use to meet the requirements
+48 of subdivision (2) of this subsection to any provider that
+49 requests such information. A carrier that posts such
+50 contact information on its website shall be considered to
+51 have met the requirements of this subdivision.
+52 (5) After July 1, 2028, a carrier that fails to
+53 implement and maintain an online process for prior
+54 authorization of prescription drugs in accordance with
+55 subdivisions (2) to (4) of this subsection shall not require
+56 providers to obtain prior authorization for prescription
+57 drugs, except as may be specified by the department of
+58 commerce and insurance by rule.
+59 3. No later than January 1, 2021, utilization review
+60 entities shall accept and respond to requests for prior
+61 authorization of health care services and mental health
+
+SB 30 7
+62 services electronically. For purposes of this subsection,
+63 facsimile, proprietary payer portals, and electronic forms
+64 shall not be considered electronic transmission.
+65 4. By January 1, 2028, health carriers and utilization
+66 review entities shall implement and maintain a prior
+67 authorization application programming interface (API) that
+68 conforms with 45 CFR 156.221(c)(2) through (4), (d), and (e)
+69 and the standards in 45 CFR 170.215(a)(1), (b)(1)(i), and
+70 (c)(1) to respond to requests for prior authorization for
+71 health care services, excluding prescription drugs. If a
+72 health carrier cannot implement the prior authorization API
+73 by January 1, 2028, the health carrier shall provide written
+74 notice to the department requesting an extension,
+75 accompanied by a documented plan to come into compliance.
+76 5. By January 1, 2028, an enrollee's health care
+77 provider [may] shall use the prior authorization API, as
+78 described in subsection 4 of this section, to submit
+79 requests for prior authorization for health care services,
+80 excluding prescription drugs. [A health carrier shall
+81 accept prior authorization requests submitted through the
+82 prior authorization API.]
+83 6. For contracts between health carriers and
+84 participating health care providers entered into or renewed
+85 on or after January 1, 2028, a health carrier [may] shall
+86 include a provision that requires health care providers to
+87 submit prior authorization requests using the application
+88 programming interface described in subsection 4 of this
+89 section. If a participating health care provider fails to
+90 utilize the prior authorization API to submit requests,
+91 [cost-sharing for which the enrollee would have otherwise
+92 been responsible shall not be affected] the enrollee shall
+
+SB 30 8
+93 not be subject to cost sharing in excess of the in-network
+94 cost sharing amount.
+95 7. For plan years beginning on or after January 1,
+96 2027, a health carrier using prior authorization shall make
+97 statistics available regarding prior authorization approvals
+98 and denials for health care services, excluding drugs, on
+99 its website in a readily accessible format. Health carriers
+100 shall submit the uniform resource locator (URL) for the
+101 website location where such statistics are posted to the
+102 department, and the department shall publish the website
+103 locations in a central location on the department's
+104 website. The statistics shall be updated each year
+105 thereafter, no later than [June thirtieth] March thirty-
+106 first, and shall include all the following information:
+107 (1) The percentage of standard prior authorization
+108 requests that were approved, aggregated for all health care
+109 services;
+110 (2) The percentage of standard prior authorization
+111 requests that were denied, aggregated for all health care
+112 services;
+113 (3) The percentage of prior authorization requests
+114 that were approved after appeal, aggregated for all health
+115 care services;
+116 (4) The percentage of prior authorization requests for
+117 which the time frame for review was extended, and the
+118 request was approved, aggregated for all health care
+119 services;
+120 (5) The percentage of expedited prior authorization
+121 requests that were approved, aggregated for all health care
+122 services;
+
+SB 30 9
+123 (6) The percentage of expedited prior authorization
+124 requests that were denied, aggregated for all health care
+125 services;
+126 (7) The average and median time that elapsed between
+127 the submission of a request and a determination by the
+128 health carrier for standard prior authorization, aggregated
+129 for all health care services;
+130 (8) The average and median time that elapsed between
+131 the submission of a request and a decision by the health
+132 carrier for expedited prior authorizations, aggregated for
+133 all health care services; and
+134 (9) Any other information as the department determines
+135 appropriate.
+136 8. Every health carrier in this state offering a
+137 health benefit plan with a managed care component shall
+138 report annually to the department, in a manner specified by
+139 the department, a complete list of the health care services,
+140 excluding drugs, for which prior authorization is required,
+141 including for services where prior authorization is
+142 performed by the health carrier's utilization review entity.
+143 9. Health carriers shall reduce the scope of claims
+144 subject to prior authorizations. To promote consistency
+145 among carriers, the department shall review the reports
+146 submitted under subsections 8 and 10 of this section and
+147 compile an annual report to be published on the department's
+148 website no later than October first of each year.
+149 10. No later than May 31, 2028, and annually
+150 thereafter, every health carrier in this state offering a
+151 health benefit plan with a managed care component shall
+152 report to the department, in a manner specified by the
+153 department, aggregated data related to the following
+154 practices and experience of the health carrier for the prior
+
+SB 30 10
+155 plan year for health care services submitted for payment,
+156 excluding drugs:
+157 (1) The number of prior authorization requests;
+158 (2) The number of prior authorization requests
+159 approved;
+160 (3) The number of prior authorization requests denied;
+161 (4) The number of prior authorization requests for
+162 mental health services, behavioral health benefits, and
+163 substance use disorders;
+164 (5) The number of prior authorization requests for
+165 mental health services, behavioral health benefits, and
+166 substance use disorders denied;
+167 (6) The number of prior authorization requests for
+168 mental health services, behavioral health benefits, and
+169 substance use disorders approved;
+170 (7) The number of prior authorization appeals received;
+171 (8) The number of adverse determinations reversed on
+172 appeal;
+173 (9) The ten health care services or mental health
+174 services that were most frequently denied through prior
+175 authorization;
+176 (10) The most frequent, but no fewer than five,
+177 reasons prior authorization requests were denied; [and]
+178 (11) The number of claims for health care services or
+179 mental health services that were examined through a
+180 postservice utilization review process;
+181 (12) The number and percentage of claims for health
+182 care services or mental health services denied through post-
+183 service utilization review; and
+184 (13) The ten health care services or mental health
+185 services that were most frequently denied as a result of
+186 post-service utilization reviews.
+
+SB 30 11
+1 376.1366. 1. Contracts between health carriers and
+2 health care providers shall include a provision for the
+3 continuation of prior authorization approvals for enrollees
+4 from a previous health carrier for at least one hundred
+5 eighty days from the effective date of the enrollee's
+6 coverage under the new health benefit plan, subject to the
+7 terms of the certificate of coverage.
+8 2. At any time during the one hundred eighty day
+9 period described in subsection 1 of this section, the new
+10 health carrier may perform its own review to grant a prior
+11 authorization approval subject to the terms of the
+12 certificate of coverage.
+13 3. If there is a change in coverage of, or approval
+14 criteria for, a previously authorized health care service,
+15 the change in coverage or approval criteria shall not affect
+16 an enrollee who received prior authorization approval before
+17 the effective date of the change through the remainder of
+18 the enrollee's plan year.
+19 4. Except to the extent required by medical exception
+20 processes for prescription drugs, nothing in this section
+21 shall require a health benefit plan to cover any care,
+22 treatment, or services for any health condition that the
+23 certificate of coverage otherwise completely excludes from
+24 the health benefit plan's covered benefits without regard
+25 for whether the care, treatment, or services are medically
+26 necessary.
+1 376.2100. 1. Except as otherwise provided in
+2 subsection 1 of section 376.2108, as used in sections
+3 376.2100 to 376.2108, the terms shall have the same meanings
+4 as are ascribed to them under sections 376.1350.
+5 2. As used in sections 376.2100 to 376.2108, the term
+6 "evaluation period" means any consecutive twelve months.
+
+SB 30 12
+1 376.2102. 1. Except as otherwise provided in this
+2 section, beginning January 1, 2028, a health carrier or
+3 utilization review entity shall not require a health care
+4 provider to obtain prior authorization for a health care
+5 service unless the health carrier or utilization review
+6 entity makes a determination that in the most recent
+7 evaluation period the health carrier or utilization review
+8 entity has approved or would have approved less than ninety
+9 percent of the prior authorization requests submitted by
+10 that provider for that health care service.
+11 2. Beginning January 1, 2028, a health carrier or
+12 utilization review entity shall not require a health care
+13 provider to obtain prior authorization for any health care
+14 service unless the health carrier or utilization review
+15 entity makes a determination that in the most recent
+16 evaluation period the health carrier or utilization review
+17 entity has approved or would have approved less than ninety
+18 percent of all prior authorization requests submitted by
+19 that provider for health care services.
+20 3. In making a determination under this section, the
+21 health carrier or utilization review entity shall not count:
+22 (1) Any prior authorization requests denied by a
+23 health carrier or utilization review entity and being
+24 appealed by the health care provider; or
+25 (2) Any request made by a health care provider for a
+26 service that is not included in the health carrier's benefit
+27 plan;
+28 but shall count as approved any prior authorization request
+29 that was denied by a health carrier or utilization review
+30 entity but that was subsequently authorized.
+
+SB 30 13
+31 4. In making a determination under this section, the
+32 health carrier or utilization review entity shall use either
+33 the provider's National Provider Identifier or a taxpayer
+34 identification number. Such designation shall remain unless
+35 requested to be changed by the provider.
+36 5. The exemption from prior authorization requirements
+37 described in subsections 1 and 2 of this section may be
+38 subject to internal auditing of the most recent consecutive
+39 six months, up to a maximum of two times per year, by the
+40 health carrier or utilization review entity and may be
+41 rescinded if:
+42 (1) Such carrier or utilization review entity
+43 determines that the carrier or utilization review entity
+44 would have approved less than ninety percent of prior
+45 authorization requests for a health care service for which
+46 the provider was exempt from the prior authorization
+47 requirement under subsection 1 of this section; or
+48 (2) Such carrier or utilization review entity
+49 determines that the carrier or utilization review entity
+50 would have approved less than ninety percent of all prior
+51 authorization requests if the provider was exempt from the
+52 prior authorization requirement under subsection 2 of this
+53 section.
+54 6. The exemption described in subsections 1 and 2 of
+55 this section shall be null and void upon a determination
+56 that the health care provider has been found by a court of
+57 law to have civilly or criminally engaged in any fraud or
+58 abuse after the exemption is granted by a health carrier or
+59 utilization review entity.
+60 7. A health carrier or utilization review entity may
+61 require health care providers in the health carrier's or
+
+SB 30 14
+62 utilization review entity's network to use an online portal
+63 to submit requests for prior authorization.
+64 8. No adverse determination shall be finalized under
+65 subsection 1, 2, or 5 of this section unless reviewed by a
+66 clinical peer.
+1 376.2104. 1. The health carrier or utilization review
+2 entity shall notify the health care provider no later than
+3 twenty-five days after any determination made under section
+4 376.2102. The notification shall include the statistics,
+5 data, an any supporting documentation for making the
+6 determination for the relevant evaluation period.
+7 2. The health carrier or utilization review entity
+8 shall establish a process for health care providers to
+9 appeal any determinations made under section 376.2102.
+10 3. The health carrier or utilization review entity
+11 shall maintain an online portal to allow health care
+12 providers to access all prior authorization decisions,
+13 including determinations made under section 376.2102. For
+14 health care providers subject to prior authorizations, the
+15 portal shall include the status of each prior authorization
+16 request, all notifications to the health care provider, the
+17 dates the health care provider received such notifications,
+18 and any other information relevant to the determination.
+1 376.2106. No health carrier or utilization review
+2 entity shall deny or reduce payment to a health care
+3 provider for a health care service for which the provider
+4 has a prior authorization unless the provider:
+5 (1) Knowingly and materially misrepresented the health
+6 care service in a request for payment submitted to the
+7 health carrier or utilization review entity with the
+8 specific intent to deceive and obtain an unlawful payment
+9 from the carrier or entity; or
+
+SB 30 15
+10 (2) Failed to substantially perform the health care
+11 service.
+1 376.2108. 1. The provisions of sections 376.2100 to
+2 376.2108 shall not apply to MO HealthNet, except that a
+3 Medicaid managed care organization as defined in section
+4 208.431 shall be considered a health carrier for purposes of
+5 sections 376.2100 to 376.2108.
+6 2. The provisions of sections 376.2100 to 376.2108
+7 shall not apply to health care providers who have not
+8 participated in a health benefit plan offered by the health
+9 carrier for at least one full evaluation period.
+10 3. Nothing in sections 376.2100 to 376.2108 shall be
+11 construed to:
+12 (1) Authorize a health care provider to provide a
+13 health care service outside the scope of his or her
+14 applicable license; or
+15 (2) Require a health carrier or utilization review
+16 entity to pay for a health care service described in
+17 subdivision (1) of this subsection.
+✓

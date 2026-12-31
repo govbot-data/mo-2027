@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 100
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE SEITZ.
+0223H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to ticketing
+practices, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 407, RSMo, is amended by adding thereto one new section, to be
+2 known as section 407.3012, to read as follows:
+407.3012. 1. As used in this section, the following terms mean:
+2 (1) "Admission ticket" or "ticket", any physical or electronic evidence of a right
+3 to attend or be admitted to an entertainment event, including events that are not
+4 covered by the existing federal requirements;
+5 (2) "Entertainment event", a concert, theatrical performance, exhibition, show,
+6 attraction, or other scheduled event that:
+7 (a) Is open to the public;
+8 (b) Requires payment of an admission fee to attend; and
+9 (c) Is held at a venue in this state;
+10 (3) "Initial total price", the total amount paid or required to be paid to the ticket
+11 issuer for a ticket at the initial sale, including mandatory fees and charges. The term
+12 "initial total price" excludes taxes imposed by law and optional goods or services not
+13 required to obtain admission;
+14 (4) "Mandatory fee", a fee or charge required as part of the advertised price of a
+15 ticket including, but not limited to, a service fee or convenience fee;
+16 (5) "Resale marketplace", a person or entity that, for compensation, provides an
+17 online or in-person service through which a ticket is offered or sold for resale;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 100 2
+18 (6) "Service fee", an additional fee added to the total price of a ticket to pay for
+19 administrative costs including, but not limited to, ticket software, credit card processing,
+20 and venue fees;
+21 (7) "Ticket issuer", a person or entity that first offers a ticket for sale, including
+22 an event organizer, venue operator, or an agent authorized to sell tickets on the issuer's
+23 behalf;
+24 (8) "Ticket reseller", a person or entity that offers or sells a ticket for resale and
+25 is not the ticket issuer acting in its capacity as the original seller.
+26 2. The provisions of this section apply to the initial sale and resale of a ticket for
+27 an entertainment event held in this state regardless of the location of the ticket issuer,
+28 ticket reseller, resale marketplace, or purchaser.
+29 3. A ticket issuer, ticket reseller, or resale marketplace advertising, listing,
+30 offering, or selling a ticket shall:
+31 (1) Clearly and conspicuously disclose the total price, including all mandatory
+32 fees and charges, whenever a price is displayed to a purchaser;
+33 (2) Display the total price more prominently than other pricing information,
+34 such as component price or fees;
+35 (3) Disclose whether the ticket is being offered by the ticket issuer for initial sale
+36 or by a ticket reseller for resale;
+37 (4) Disclose the initial total price and the total resale price, and itemize each
+38 mandatory fee or charge; and
+39 (5) Clearly and conspicuously disclose the seat location, including section and
+40 row, if assigned, or disclose that the ticket is for general admission.
+41 4. The initial total price or total resale price shall include all mandatory fees and
+42 charges paid by the purchaser in connection with the purchase of the ticket. Taxes
+43 imposed by law and the actual cost of delivery requested by the purchaser may be added
+44 to the total resale price.
+45 5. The provisions of this section shall not be construed to limit the authority of
+46 an event organizer to adopt reasonable standards governing admission, ticket transfer,
+47 fees charged, or event safety, except that the standards adopted shall be in accordance
+48 with this section.
+49 6. A violation of this section is an unlawful practice under section 407.020. The
+50 attorney general shall have all powers, rights, and duties as are provided in sections
+51 407.010 to 407.145 to investigate and enforce the provisions of this section, and to seek
+52 penalties, remedies, and procedures that are provided in sections 407.010 to 407.145.
+
+HB 100 3
+53 7. The provisions of this section shall become effective January 1, 2028, and shall
+54 apply to tickets offered for sale or resale on or after the effective date.
+�

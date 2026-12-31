@@ -1,0 +1,1353 @@
+Title: 
+Official Title: 
+Source: versions - 0833S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 316
+104TH GENERAL ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+0833S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 115.637, 116.040, 116.153, 116.180, 116.290, 130.011, 130.031, and 610.010,
+RSMo, and to enact in lieu thereof eleven new sections relating to statewide ballot
+measures.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+Section A. Sections 115.637, 116.040, 116.153, 116.180,
+2 116.290, 130.011, 130.031, and 610.010, RSMo, are repealed and
+3 eleven new sections enacted in lieu thereof, to be known as
+4 sections 115.637, 116.040, 116.055, 116.153, 116.165, 116.180,
+5 116.290, 130.011, 130.031, 130.039, and 610.010, to read as
+6 follows:
+115.637. The following offenses, and any others
+2 specifically so described by law, shall be class four
+3 election offenses and are deemed misdemeanors not connected
+4 with the exercise of the right of suffrage. Conviction for
+5 any of these offenses shall be punished by imprisonment of
+6 not more than one year or by a fine of not more than two
+7 thousand five hundred dollars or by both such imprisonment
+8 and fine:
+9 (1) Stealing or willfully concealing, defacing,
+10 mutilating, or destroying any sample ballots that may be
+11 furnished by an organization or individual at or near any
+12 voting place on election day, except that this subdivision
+13 shall not be construed so as to interfere with the right of
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 316 2
+14 an individual voter to erase or cause to be erased on a
+15 sample ballot the name of any candidate and substituting the
+16 name of the person for whom he or she intends to vote; or to
+17 dispose of the received sample ballot;
+18 (2) Printing, circulating, or causing to be printed or
+19 circulated, any false and fraudulent sample ballots which
+20 appear on their face to be designed as a fraud upon voters;
+21 (3) Purposefully giving a printed or written sample
+22 ballot to any qualified voter which is intended to mislead
+23 the voter;
+24 (4) On the part of any candidate for election to any
+25 office of honor, trust, or profit, offering or promising to
+26 discharge the duties of such office for a less sum than the
+27 salary, fees, or emoluments as fixed by law or promising to
+28 pay back or donate to any public or private interest any
+29 portion of such salary, fees, or emolument as an inducement
+30 to voters;
+31 (5) On the part of any canvasser appointed to canvass
+32 any registration list, willfully failing to appear, refusing
+33 to continue, or abandoning such canvass or willfully
+34 neglecting to perform his duties in making such canvass or
+35 willfully neglecting any duties lawfully assigned to him or
+36 her;
+37 (6) On the part of any employer, making, enforcing, or
+38 attempting to enforce any order, rule, or regulation or
+39 adopting any other device or method to prevent an employee
+40 from engaging in political activities, accepting candidacy
+41 for nomination to, election to, or the holding of, political
+42 office, holding a position as a member of a political
+43 committee, soliciting or receiving funds for political
+44 purpose, acting as chairman or participating in a political
+45 convention, assuming the conduct of any political campaign,
+
+SB 316 3
+46 signing, or subscribing his or her name to any initiative,
+47 referendum, or recall petition, or any other petition
+48 circulated pursuant to law;
+49 (7) On the part of any person authorized or employed
+50 to print official ballots, or any person employed in
+51 printing ballots, giving, delivering, or knowingly
+52 permitting to be taken any ballot to or by any person other
+53 than the official under whose direction the ballots are
+54 being printed, any ballot in any form other than that
+55 prescribed by law, or with unauthorized names, with names
+56 misspelled, or with the names of candidates arranged in any
+57 way other than that authorized by law;
+58 (8) On the part of any election authority or official
+59 charged by law with the duty of distributing the printed
+60 ballots, or any person acting on his or her behalf,
+61 knowingly distributing or causing to be distributed any
+62 ballot in any manner other than that prescribed by law;
+63 (9) Any person having in his or her possession any
+64 official ballot, except in the performance of his or her
+65 duty as an election authority or official, or in the act of
+66 exercising his or her individual voting privilege;
+67 (10) Willfully mutilating, defacing, or altering any
+68 ballot before it is delivered to a voter;
+69 (11) On the part of any election judge, being
+70 willfully absent from the polls on election day without good
+71 cause or willfully detaining any election material or
+72 equipment and not causing it to be produced at the voting
+73 place at the opening of the polls or within fifteen minutes
+74 thereafter;
+75 (12) On the part of any election authority or
+76 official, willfully neglecting, refusing, or omitting to
+77 perform any duty required of him or her by law with respect
+
+SB 316 4
+78 to holding and conducting an election, receiving and
+79 counting out the ballots, or making proper returns;
+80 (13) On the part of any election judge, or party
+81 watcher or challenger, furnishing any information tending in
+82 any way to show the state of the count to any other person
+83 prior to the closing of the polls;
+84 (14) On the part of any voter, except as otherwise
+85 provided by law, allowing his or her ballot to be seen by
+86 any person with the intent of letting it be known how he or
+87 she is about to vote or has voted, or knowingly making a
+88 false statement as to his or her inability to mark a ballot;
+89 (15) On the part of any election judge, disclosing to
+90 any person the name of any candidate for whom a voter has
+91 voted;
+92 (16) Interfering, or attempting to interfere, with any
+93 voter inside a polling place;
+94 (17) On the part of any person at any registration
+95 site, polling place, counting location or verification
+96 location, causing any breach of the peace or engaging in
+97 disorderly conduct, violence, or threats of violence whereby
+98 such registration, election, count or verification is
+99 impeded or interfered with;
+100 (18) Exit polling, surveying, sampling,
+101 electioneering, distributing election literature, posting
+102 signs, petitioning, or placing vehicles bearing signs with
+103 respect to any candidate or question to be voted on at a
+104 current or future election on election day or during the
+105 absentee voting period inside the building in which a
+106 polling place is located or within twenty-five feet of the
+107 building's outer door closest to the polling place, or, on
+108 the part of any person, refusing to remove or permit removal
+109 from property owned or controlled by such person, any such
+
+SB 316 5
+110 election sign or literature located within such distance on
+111 such day after request for removal by any person .
+112 Notwithstanding the preceding sentence, an election
+113 authority may, upon notice publicly posted at the office of
+114 the election authority not later than six weeks prior to the
+115 election, provide that exit polling, surveying, sampling,
+116 electioneering, distributing election literature,
+117 petitioning, or placing vehicles bearing signs with respect
+118 to any candidate or question to be voted on at a current or
+119 future election on election day or during the absentee
+120 voting period inside the building in which a polling place
+121 is located may not take place within fifty feet of the
+122 building's outer door closest to the polling place, or, on
+123 the part of any person, refusing to remove or permit removal
+124 from property owned or controlled by such person, any such
+125 election sign or literature located within such distance on
+126 such day after request for removal by any person; provided
+127 that a candidate who is not seeking to vote shall be allowed
+128 to be up to twenty-five feet from the building's outer door
+129 closest to the polling place and may distribute election
+130 literature; and provided further that campaign signs shall
+131 be permitted to be placed up to twenty-five feet from the
+132 building's outer door closest to the polling place;
+133 (19) Stealing or willfully defacing, mutilating, or
+134 destroying any campaign yard sign on private property,
+135 except that this subdivision shall not be construed to
+136 interfere with the right of any private property owner to
+137 take any action with regard to campaign yard signs on the
+138 owner's property and this subdivision shall not be construed
+139 to interfere with the right of any candidate, or the
+140 candidate's designee, to remove the candidate's campaign
+
+SB 316 6
+141 yard sign from the owner's private property after the
+142 election day;
+143 (20) On the part of any proponent of an initiative
+144 petition that has received a certificate of sufficiency
+145 pursuant to section 116.150, failing to respond to a lawful
+146 request for open records pursuant to chapter 610, or
+147 refusing to state a reason why a record may be closed
+148 pursuant to chapter 610.
+116.040. The following shall be substantially the form
+2 of each page of each petition for any law or amendment to
+3 the Constitution of the state of Missouri proposed by the
+4 initiative:
+5 County ______
+6 Page No. ______
+7 It is a class A misdemeanor punishable,
+8 notwithstanding the provisions of section [560.021]
+9 558.002, RSMo, to the contrary, for a term of
+10 imprisonment not to exceed one year in the county
+11 jail or a fine not to exceed ten thousand dollars or
+12 both, for anyone to sign any initiative petition with
+13 any name other than his or her own, or knowingly to
+14 sign his or her name more than once for the same
+15 measure for the same election, or to sign a petition
+16 when such person knows he or she is not a registered
+17 voter.
+18 INITIATIVE PETITION
+19 To the Honorable ______, Secretary of State for the
+20 state of Missouri:
+21 We, the undersigned, registered voters of the state
+22 of Missouri and ______ County (or City of St. Louis),
+23 respectfully order that the following proposed law
+24 (or amendment to the constitution) shall be submitted
+25 to the voters of the state of Missouri, for their
+26 approval or rejection, at the general election to be
+27 held on the ______ day of ______, ______, and each
+28 for himself or herself says: I have personally signed
+29 this petition; I am a registered voter of the state
+30 of Missouri and ______ County (or City of St. Louis);
+
+SB 316 7
+31 my registered voting address and the name of the
+32 city, town or village in which I live are correctly
+33 written after my name.
+34 (Official Ballot title) ______
+35 CIRCULATOR'S AFFIDAVIT
+36 State Of Missouri,
+37 County Of ______
+38 I, ______, being first duly sworn, say (print or type
+39 names of signers)
+40 NAME DATE REGISTERED ZIP CONGR. NAME ACK.
+41 SIGNED VOTING CODE DIST. RECEIPT
+42 ADDRESS OF
+43 BALLOT
+44 TITLE
+45 (Signat (Street) (Printed
+46 ure) (City, Town or
+47 or Village) Typed)
+48 (Here follow numbered lines for signers)
+49 signed this page of the foregoing petition, and each
+50 of them signed his or her name thereto in my
+51 presence; I provided each with the official ballot
+52 title and full and correct text of the proposed law
+53 or amendment to the constitution; I believe that each
+54 has stated his or her name, registered voting address
+55 and city, town or village correctly, and that each
+56 signer is a registered voter of the state of Missouri
+57 and ______ County.
+58 FURTHERMORE, I HEREBY SWEAR OR AFFIRM UNDER PENALTY
+59 OF PERJURY THAT ALL STATEMENTS MADE BY ME ARE TRUE
+60 AND CORRECT AND THAT I HAVE NEVER BEEN CONVICTED OF,
+61 FOUND GUILTY OF, OR PLED GUILTY TO ANY OFFENSE
+62 INVOLVING FORGERY.
+63 I am at least 18 years of age. I do ______ do not
+64 ______ (check one) expect to be paid for circulating
+65 this petition. If paid, list the payer ______
+66 __________________
+67 Signature of Affiant
+
+SB 316 8
+68 (Person obtaining
+69 signatures)
+70 __________________
+71 (Printed Name of Affiant)
+72 __________________
+73 Address of Affiant
+74 Subscribed and sworn to before me this ______ day of
+75 ______, A.D. ______
+76 __________________
+77 Signature of Notary
+78 Address of Notary
+79 Notary Public (Seal)
+80 My commission expires ______
+81 If this form is followed substantially and the requirements
+82 of section 116.050 and section 116.080 are met, it shall be
+83 sufficient, disregarding clerical and merely technical
+84 errors.
+116.055. The secretary of state shall create a unique
+2 page on its website for each initiative petition that has
+3 been certified as sufficient pursuant to section 116.150,
+4 each referendum petition that has been filed with its
+5 office, and each measure referred to the qualified voters by
+6 the general assembly. Each unique ballot measure page shall
+7 contain the following information:
+8 (1) The full and correct text of the proposed measure,
+9 in a searchable format;
+10 (2) The attorney general's approval or disapproval of
+11 the petition, as to form, if applicable;
+
+SB 316 9
+12 (3) The fair ballot language required by section
+13 116.025;
+14 (4) The opinion issued by the attorney general
+15 pursuant to section 116.165;
+16 (5) The fiscal note for the measure;
+17 (6) The fiscal note summary for the measure;
+18 (7) All public comments received during the comment
+19 period required by section 116.334, if applicable;
+20 (8) Any information pertaining to a pending or
+21 resolved court action relating to the measure, including the
+22 parties, the case number, the court in which the action
+23 originated, and any judgment rendered by any trial or
+24 appellate court;
+25 (9) All information required pursuant to section
+26 116.153, relating to hearings conducted on the measure;
+27 (10) A list of all committees formed in support or
+28 opposition to the measure, with a corresponding hyperlink to
+29 the relevant pages on the website of the Missouri ethics
+30 commission;
+31 (11) In the case of a petition, once it has been
+32 certified as sufficient or not sufficient pursuant to
+33 section 116.120, a list of the total number of valid and
+34 invalid signature counts, segregated by county and
+35 congressional district; and
+36 (12) The certificate of sufficiency or insufficiency,
+37 in the case of a petition.
+116.153. [Within] 1. Not later than thirty days [of
+2 issuing certification that the petition contains a
+3 sufficient number of valid signatures pursuant to section
+4 116.150] prior to the election at which a statewide ballot
+5 measure is to appear on the ballot, the [joint committee on
+6 legislative research] office of the secretary of state shall
+
+SB 316 10
+7 hold [a] at least three public [hearing in Jefferson City]
+8 hearings across the state to take public comments concerning
+9 the proposed measure. One hearing shall take place in St.
+10 Louis County, one hearing shall take place in Jackson
+11 County, and one hearing shall take place in Greene County.
+12 In choosing a site for a hearing under this section, all
+13 public buildings, whether state, county, or municipal,
+14 which, in the opinion of the secretary of state, may be
+15 suitable for the hearing, shall be made available. Notice
+16 of any hearing conducted pursuant to this section shall
+17 conform to the requirements of subsection 1 of section
+18 610.020 and shall be given at least fourteen days in
+19 advance, exclusive of weekends and holidays when the
+20 facility at which the hearing will be held is closed. If
+21 more than one statewide ballot measure is to be voted on at
+22 the election, the secretary of state may conduct more than
+23 one hearing on the same day and at the same location. Such
+24 hearing shall be a public meeting under chapter 610 and
+25 shall be livestreamed and recorded by the office of the
+26 secretary of state. Such recording shall be posted on the
+27 page corresponding to the petition on the secretary's
+28 website not later than three business days after the end of
+29 the hearing. Within five business days after the end of the
+30 public hearing, the [joint committee on legislative
+31 research] secretary shall [provide a summary of the hearing
+32 to the secretary of state or his or her designee and the
+33 secretary of state shall] post a [copy of the] summary of
+34 the hearing on the page corresponding to the petition or its
+35 website [of the office of the secretary of state].
+36 2. (1) The secretary of state, or a person designated
+37 by the secretary, shall preside at each hearing. The
+38 secretary shall establish rules in advance of the hearing,
+
+SB 316 11
+39 respecting established committee procedures, and allowing
+40 for equal time for proponents and opponents who are present
+41 to be heard.
+42 (2) In the case of a petition, the proponent of the
+43 petition, or his or her designee, shall attend each hearing.
+44 In the case of a measure submitted to the qualified voters
+45 by the general assembly, the sponsor of the legislation
+46 shall attend each hearing.
+47 (3) The state auditor, or his or her designee, shall
+48 attend each hearing to discuss the fiscal impact of the
+49 ballot measure.
+50 (4) The attorney general, or his or her designee,
+51 shall attend each hearing to discuss the legal impact of the
+52 ballot measure.
+53 (5) The proponent, state auditor, and attorney general
+54 shall each be allotted no more than ten minutes to present
+55 at each hearing. Any witness who appears to speak at a
+56 hearing may be granted no more than five minutes, during
+57 which time the witness may express an opinion on the ballot
+58 measure and inquire of the proponent, state auditor, or the
+59 attorney general.
+60 (6) If the proponent of a petition, the state auditor,
+61 or the attorney general designate a person to appear at a
+62 hearing, the person so designating shall file a statement
+63 with the secretary of state identifying the designation not
+64 later than twenty-four hours prior to the hearing.
+65 (7) Failure of any party required to attend a hearing
+66 required by this section shall be punished as a class four
+67 election offense for the first and second hearings missed.
+68 For all subsequent hearings missed, the party shall be
+69 punished as a class two election offense.
+
+SB 316 12
+70 3. All costs associated with hearings conducted
+71 pursuant to this section shall be borne by the office of the
+72 secretary of state.
+73 4. Failure on the part of the secretary of state to
+74 conduct one or more hearings required by this section shall
+75 not affect the status of the ballot measure on the ballot.
+116.165. Within fifteen days of being certified as
+2 sufficient pursuant to section 116.150, the attorney general
+3 shall prepare and submit to the secretary of state a legal
+4 opinion of the petition, which shall, at minimum, include an
+5 analysis of the pertinent sections of law that will be
+6 impacted by the petition and what the expected change in law
+7 will be.
+116.180. 1. Within three days after receiving the
+2 official summary statement the approved fiscal note summary
+3 and the fiscal note relating to any statewide ballot
+4 measure, the secretary of state shall certify the official
+5 ballot title in separate paragraphs with the fiscal note
+6 summary immediately following the summary statement of the
+7 measure and shall deliver a copy of the official ballot
+8 title and the fiscal note to the speaker of the house or the
+9 president pro tem of the legislative chamber that originated
+10 the measure or, in the case of initiative or referendum
+11 petitions, to the person whose name and address are
+12 designated under section 116.332. Persons circulating the
+13 petition shall affix the official ballot title to each page
+14 of the petition prior to circulation and signatures shall
+15 not be counted if the official ballot title is not affixed
+16 to the page containing such signatures.
+17 2. Each registered voter who signs an initiative
+18 petition shall be provided with a copy of the official
+19 ballot title and the full and correct text of the measure
+
+SB 316 13
+20 for that petition. In signing the petition, the voter shall
+21 acknowledge receipt of the official ballot title by checking
+22 the appropriate box.
+116.290. 1. The secretary of state shall distribute
+2 copies of each statewide ballot measure, except proposed
+3 constitutions as published in newspapers for legal notice of
+4 the election.
+5 2. The secretary of state shall print copies of each
+6 proposed constitution in pamphlet form.
+7 3. From copies delivered by the secretary of state,
+8 each election authority shall post at least two copies of
+9 each notice and pamphlet at each polling place during the
+10 time the polls are open.
+11 4. The secretary of state shall print any new language
+12 being proposed for adoption or rejection in boldface type.
+13 5. The secretary of state shall, upon request from the
+14 proponent of an initiative petition, provide to the
+15 proponent as many copies of the official ballot title and
+16 full and correct text of a proposed measure as is deemed
+17 necessary by the proponent for purposes of distributing to
+18 prospective petition signers pursuant to section 116.040.
+130.011. As used in this chapter, unless the context
+2 clearly indicates otherwise, the following terms mean:
+3 (1) "Appropriate officer" or "appropriate officers",
+4 the person or persons designated in section 130.026 to
+5 receive certain required statements and reports;
+6 (2) "Ballot measure" or "measure", any proposal
+7 submitted or intended to be submitted to qualified voters
+8 for their approval or rejection, including any proposal
+9 submitted by initiative petition, referendum petition, or by
+10 the general assembly or any local governmental body having
+11 authority to refer proposals to the voter;
+
+SB 316 14
+12 (3) "Candidate", an individual who seeks nomination or
+13 election to public office. The term candidate includes an
+14 elected officeholder who is the subject of a recall
+15 election, an individual who seeks nomination by the
+16 individual's political party for election to public office,
+17 an individual standing for retention in an election to an
+18 office to which the individual was previously appointed, an
+19 individual who seeks nomination or election whether or not
+20 the specific elective public office to be sought has been
+21 finally determined by such individual at the time the
+22 individual meets the conditions described in paragraph (a)
+23 or (b) of this subdivision, and an individual who is a write-
+24 in candidate as defined in subdivision (29) of this section.
+25 A candidate shall be deemed to seek nomination or election
+26 when the person first:
+27 (a) Receives contributions or makes expenditures or
+28 reserves space or facilities with intent to promote the
+29 person's candidacy for office; or
+30 (b) Knows or has reason to know that contributions are
+31 being received or expenditures are being made or space or
+32 facilities are being reserved with the intent to promote the
+33 person's candidacy for office; except that, such individual
+34 shall not be deemed a candidate if the person files a
+35 statement with the appropriate officer within five days
+36 after learning of the receipt of contributions, the making
+37 of expenditures, or the reservation of space or facilities
+38 disavowing the candidacy and stating that the person will
+39 not accept nomination or take office if elected; provided
+40 that, if the election at which such individual is supported
+41 as a candidate is to take place within five days after the
+42 person's learning of the above-specified activities, the
+
+SB 316 15
+43 individual shall file the statement disavowing the candidacy
+44 within one day; or
+45 (c) Announces or files a declaration of candidacy for
+46 office;
+47 (4) "Cash", currency, coin, United States postage
+48 stamps, or any negotiable instrument which can be
+49 transferred from one person to another person without the
+50 signature or endorsement of the transferor;
+51 (5) "Check", a check drawn on a state or federal bank,
+52 or a draft on a negotiable order of withdrawal account in a
+53 savings and loan association or a share draft account in a
+54 credit union;
+55 (6) "Closing date", the date through which a statement
+56 or report is required to be complete;
+57 (7) "Committee", a person or any combination of
+58 persons, who accepts contributions or makes expenditures for
+59 the primary or incidental purpose of influencing or
+60 attempting to influence the action of voters for or against
+61 the nomination or election to public office of one or more
+62 candidates or the qualification, passage or defeat of any
+63 ballot measure or for the purpose of paying a previously
+64 incurred campaign debt or obligation of a candidate or the
+65 debts or obligations of a committee or for the purpose of
+66 contributing funds to another committee:
+67 (a) Committee, does not include:
+68 a. A person or combination of persons, if neither the
+69 aggregate of expenditures made nor the aggregate of
+70 contributions received during a calendar year exceeds five
+71 hundred dollars and if no single contributor has contributed
+72 more than two hundred fifty dollars of such aggregate
+73 contributions;
+
+SB 316 16
+74 b. An individual, other than a candidate, who accepts
+75 no contributions and who deals only with the individual's
+76 own funds or property;
+77 c. A corporation, cooperative association,
+78 partnership, proprietorship, or joint venture organized or
+79 operated for a primary or principal purpose other than that
+80 of influencing or attempting to influence the action of
+81 voters for or against the nomination or election to public
+82 office of one or more candidates or the qualification,
+83 passage or defeat of any ballot measure, and it accepts no
+84 contributions, and all expenditures it makes are from its
+85 own funds or property obtained in the usual course of
+86 business or in any commercial or other transaction and which
+87 are not contributions as defined by subdivision (12) of this
+88 section;
+89 d. A labor organization organized or operated for a
+90 primary or principal purpose other than that of influencing
+91 or attempting to influence the action of voters for or
+92 against the nomination or election to public office of one
+93 or more candidates, or the qualification, passage, or defeat
+94 of any ballot measure, and it accepts no contributions, and
+95 expenditures made by the organization are from its own funds
+96 or property received from membership dues or membership fees
+97 which were given or solicited for the purpose of supporting
+98 the normal and usual activities and functions of the
+99 organization and which are not contributions as defined by
+100 subdivision (12) of this section;
+101 e. A person who acts as an authorized agent for a
+102 committee in soliciting or receiving contributions or in
+103 making expenditures or incurring indebtedness on behalf of
+104 the committee if such person renders to the committee
+105 treasurer or deputy treasurer or candidate, if applicable,
+
+SB 316 17
+106 an accurate account of each receipt or other transaction in
+107 the detail required by the treasurer to comply with all
+108 record-keeping and reporting requirements of this chapter;
+109 f. Any department, agency, board, institution or other
+110 entity of the state or any of its subdivisions or any
+111 officer or employee thereof, acting in the person's official
+112 capacity;
+113 (b) The term committee includes, but is not limited
+114 to, each of the following committees: campaign committee,
+115 candidate committee, continuing committee and political
+116 party committee;
+117 (8) "Campaign committee", a committee, other than a
+118 candidate committee, which shall be formed by an individual
+119 or group of individuals to receive contributions or make
+120 expenditures and whose sole purpose is to support or oppose
+121 the qualification and passage of one or more particular
+122 ballot measures in an election or the retention of judges
+123 under the nonpartisan court plan, such committee shall be
+124 formed no later than thirty days prior to the election for
+125 which the committee receives contributions or makes
+126 expenditures, and which shall terminate the later of either
+127 thirty days after the general election or upon the
+128 satisfaction of all committee debt after the general
+129 election, except that no committee retiring debt shall
+130 engage in any other activities in support of a measure for
+131 which the committee was formed;
+132 (9) "Candidate committee", a committee which shall be
+133 formed by a candidate to receive contributions or make
+134 expenditures in behalf of the person's candidacy and which
+135 shall continue in existence for use by an elected candidate
+136 or which shall terminate the later of either thirty days
+137 after the general election for a candidate who was not
+
+SB 316 18
+138 elected or upon the satisfaction of all committee debt after
+139 the election, except that no committee retiring debt shall
+140 engage in any other activities in support of the candidate
+141 for which the committee was formed. Any candidate for
+142 elective office shall have only one candidate committee for
+143 the elective office sought, which is controlled directly by
+144 the candidate for the purpose of making expenditures. A
+145 candidate committee is presumed to be under the control and
+146 direction of the candidate unless the candidate files an
+147 affidavit with the appropriate officer stating that the
+148 committee is acting without control or direction on the
+149 candidate's part;
+150 (10) "Continuing committee", a committee of continuing
+151 existence which is not formed, controlled or directed by a
+152 candidate, and is a committee other than a candidate
+153 committee or campaign committee, whose primary or incidental
+154 purpose is to receive contributions or make expenditures to
+155 influence or attempt to influence the action of voters
+156 whether or not a particular candidate or candidates or a
+157 particular ballot measure or measures to be supported or
+158 opposed has been determined at the time the committee is
+159 required to file any statement or report pursuant to the
+160 provisions of this chapter. Continuing committee includes,
+161 but is not limited to, any committee organized or sponsored
+162 by a business entity, a labor organization, a professional
+163 association, a trade or business association, a club or
+164 other organization and whose primary purpose is to solicit,
+165 accept and use contributions from the members, employees or
+166 stockholders of such entity and any individual or group of
+167 individuals who accept and use contributions to influence or
+168 attempt to influence the action of voters. Such committee
+169 shall be formed no later than sixty days prior to the
+
+SB 316 19
+170 election for which the committee receives contributions or
+171 makes expenditures;
+172 (11) "Connected organization", any organization such
+173 as a corporation, a labor organization, a membership
+174 organization, a cooperative, or trade or professional
+175 association which expends funds or provides services or
+176 facilities to establish, administer or maintain a committee
+177 or to solicit contributions to a committee from its members,
+178 officers, directors, employees or security holders. An
+179 organization shall be deemed to be the connected
+180 organization if more than fifty percent of the persons
+181 making contributions to the committee during the current
+182 calendar year are members, officers, directors, employees or
+183 security holders of such organization or their spouses;
+184 (12) "Contribution", a payment, gift, loan, advance,
+185 deposit, or donation of money or anything of value for the
+186 purpose of supporting or opposing the nomination or election
+187 of any candidate for public office or the qualification,
+188 passage or defeat of any ballot measure, or for the support
+189 of any committee supporting or opposing candidates or ballot
+190 measures or for paying debts or obligations of any candidate
+191 or committee previously incurred for the above purposes. A
+192 contribution of anything of value shall be deemed to have a
+193 money value equivalent to the fair market value.
+194 Contribution includes, but is not limited to:
+195 (a) A candidate's own money or property used in
+196 support of the person's candidacy other than expense of the
+197 candidate's food, lodging, travel, and payment of any fee
+198 necessary to the filing for public office;
+199 (b) Payment by any person, other than a candidate or
+200 committee, to compensate another person for services
+201 rendered to that candidate or committee;
+
+SB 316 20
+202 (c) Receipts from the sale of goods and services,
+203 including the sale of advertising space in a brochure,
+204 booklet, program or pamphlet of a candidate or committee and
+205 the sale of tickets or political merchandise;
+206 (d) Receipts from fund-raising events including
+207 testimonial affairs;
+208 (e) Any loan, guarantee of a loan, cancellation or
+209 forgiveness of a loan or debt or other obligation by a third
+210 party, or payment of a loan or debt or other obligation by a
+211 third party if the loan or debt or other obligation was
+212 contracted, used, or intended, in whole or in part, for use
+213 in an election campaign or used or intended for the payment
+214 of such debts or obligations of a candidate or committee
+215 previously incurred, or which was made or received by a
+216 committee;
+217 (f) Funds received by a committee which are
+218 transferred to such committee from another committee or
+219 other source, except funds received by a candidate committee
+220 as a transfer of funds from another candidate committee
+221 controlled by the same candidate but such transfer shall be
+222 included in the disclosure reports;
+223 (g) Facilities, office space or equipment supplied by
+224 any person to a candidate or committee without charge or at
+225 reduced charges, except gratuitous space for meeting
+226 purposes which is made available regularly to the public,
+227 including other candidates or committees, on an equal basis
+228 for similar purposes on the same conditions;
+229 (h) The direct or indirect payment by any person,
+230 other than a connected organization, of the costs of
+231 establishing, administering, or maintaining a committee,
+232 including legal, accounting and computer services, fund
+233 raising and solicitation of contributions for a committee;
+
+SB 316 21
+234 (i) Contribution does not include:
+235 a. Ordinary home hospitality or services provided
+236 without compensation by individuals volunteering their time
+237 in support of or in opposition to a candidate, committee or
+238 ballot measure, nor the necessary and ordinary personal
+239 expenses of such volunteers incidental to the performance of
+240 voluntary activities, so long as no compensation is directly
+241 or indirectly asked or given;
+242 b. An offer or tender of a contribution which is
+243 expressly and unconditionally rejected and returned to the
+244 donor within ten business days after receipt or transmitted
+245 to the state treasurer;
+246 c. Interest earned on deposit of committee funds;
+247 d. The costs incurred by any connected organization
+248 listed pursuant to subdivision (4) of subsection 5 of
+249 section 130.021 for establishing, administering or
+250 maintaining a committee, or for the solicitation of
+251 contributions to a committee which solicitation is solely
+252 directed or related to the members, officers, directors,
+253 employees or security holders of the connected organization;
+254 (13) "County", any one of the several counties of this
+255 state or the City of St. Louis;
+256 (14) "Disclosure report", an itemized report of
+257 receipts, expenditures and incurred indebtedness which is
+258 prepared on forms approved by the Missouri ethics commission
+259 and filed at the times and places prescribed;
+260 (15) "Election", any primary, general or special
+261 election held to nominate or elect an individual to public
+262 office, to retain or recall an elected officeholder or to
+263 submit a ballot measure to the voters, and any caucus or
+264 other meeting of a political party or a political party
+265 committee at which that party's candidate or candidates for
+
+SB 316 22
+266 public office are officially selected. A primary election
+267 and the succeeding general election shall be considered
+268 separate elections;
+269 (16) "Electronic means", any instrument, device, or
+270 service that facilitates an electronic withdrawal of funds
+271 from a bank account including, but not limited to, credit
+272 cards, debit cards, and the presentation of a credit or
+273 debit card account number;
+274 (17) "Expenditure", a payment, advance, conveyance,
+275 deposit, donation or contribution of money or anything of
+276 value for the purpose of supporting or opposing the
+277 nomination or election of any candidate for public office or
+278 the qualification or passage of any ballot measure or for
+279 the support of any committee which in turn supports or
+280 opposes any candidate or ballot measure or for the purpose
+281 of paying a previously incurred campaign debt or obligation
+282 of a candidate or the debts or obligations of a committee; a
+283 payment, or an agreement or promise to pay, money or
+284 anything of value, including a candidate's own money or
+285 property, for the purchase of goods, services, property,
+286 facilities or anything of value for the purpose of
+287 supporting or opposing the nomination or election of any
+288 candidate for public office or the qualification or passage
+289 of any ballot measure or for the support of any committee
+290 which in turn supports or opposes any candidate or ballot
+291 measure or for the purpose of paying a previously incurred
+292 campaign debt or obligation of a candidate or the debts or
+293 obligations of a committee. An expenditure of anything of
+294 value shall be deemed to have a money value equivalent to
+295 the fair market value. Expenditure includes, but is not
+296 limited to:
+
+SB 316 23
+297 (a) Payment by anyone other than a committee for
+298 services of another person rendered to such committee;
+299 (b) The purchase of tickets, goods, services or
+300 political merchandise in connection with any testimonial
+301 affair or fund-raising event of or for candidates or
+302 committees, or the purchase of advertising in a brochure,
+303 booklet, program or pamphlet of a candidate or committee;
+304 (c) The transfer of funds by one committee to another
+305 committee;
+306 (d) The direct or indirect payment by any person,
+307 other than a connected organization for a committee, of the
+308 costs of establishing, administering or maintaining a
+309 committee, including legal, accounting and computer
+310 services, fund raising and solicitation of contributions for
+311 a committee; but
+312 (e) Expenditure does not include:
+313 a. Any news story, commentary or editorial which is
+314 broadcast or published by any broadcasting station,
+315 newspaper, magazine or other periodical without charge to
+316 the candidate or to any person supporting or opposing a
+317 candidate or ballot measure;
+318 b. The internal dissemination by any membership
+319 organization, proprietorship, labor organization,
+320 corporation, association or other entity of information
+321 advocating the election or defeat of a candidate or
+322 candidates or the passage or defeat of a ballot measure or
+323 measures to its directors, officers, members, employees or
+324 security holders, provided that the cost incurred is
+325 reported pursuant to subsection 2 of section 130.051;
+326 c. Repayment of a loan, but such repayment shall be
+327 indicated in required reports;
+
+SB 316 24
+328 d. The rendering of voluntary personal services by an
+329 individual of the sort commonly performed by volunteer
+330 campaign workers and the payment by such individual of the
+331 individual's necessary and ordinary personal expenses
+332 incidental to such volunteer activity, provided no
+333 compensation is, directly or indirectly, asked or given;
+334 e. The costs incurred by any connected organization
+335 listed pursuant to subdivision (4) of subsection 5 of
+336 section 130.021 for establishing, administering or
+337 maintaining a committee, or for the solicitation of
+338 contributions to a committee which solicitation is solely
+339 directed or related to the members, officers, directors,
+340 employees or security holders of the connected organization;
+341 f. The use of a candidate's own money or property for
+342 expense of the candidate's personal food, lodging, travel,
+343 and payment of any fee necessary to the filing for public
+344 office, if such expense is not reimbursed to the candidate
+345 from any source;
+346 (18) "Exploratory committees", a committee which shall
+347 be formed by an individual to receive contributions and make
+348 expenditures on behalf of this individual in determining
+349 whether or not the individual seeks elective office. Such
+350 committee shall terminate no later than December thirty-
+351 first of the year prior to the general election for the
+352 possible office;
+353 (19) "Fund-raising event", an event such as a dinner,
+354 luncheon, reception, coffee, testimonial, rally, auction or
+355 similar affair through which contributions are solicited or
+356 received by such means as the purchase of tickets, payment
+357 of attendance fees, donations for prizes or through the
+358 purchase of goods, services or political merchandise;
+
+SB 316 25
+359 (20) "In-kind contribution" or "in-kind expenditure",
+360 a contribution or expenditure in a form other than money;
+361 (21) "Labor organization", any organization of any
+362 kind, or any agency or employee representation committee or
+363 plan, in which employees participate and which exists for
+364 the purpose, in whole or in part, of dealing with employers
+365 concerning grievances, labor disputes, wages, rates of pay,
+366 hours of employment, or conditions of work;
+367 (22) "Loan", a transfer of money, property or anything
+368 of ascertainable monetary value in exchange for an
+369 obligation, conditional or not, to repay in whole or in part
+370 and which was contracted, used, or intended for use in an
+371 election campaign, or which was made or received by a
+372 committee or which was contracted, used, or intended to pay
+373 previously incurred campaign debts or obligations of a
+374 candidate or the debts or obligations of a committee;
+375 (23) "Person", an individual, group of individuals,
+376 corporation, partnership, committee, proprietorship, joint
+377 venture, any department, agency, board, institution or other
+378 entity of the state or any of its political subdivisions,
+379 union, labor organization, trade or professional or business
+380 association, association, political party or any executive
+381 committee thereof, or any other club or organization however
+382 constituted or any officer or employee of such entity acting
+383 in the person's official capacity;
+384 (24) "Political merchandise", goods such as bumper
+385 stickers, pins, hats, ties, jewelry, literature, or other
+386 items sold or distributed at a fund-raising event or to the
+387 general public for publicity or for the purpose of raising
+388 funds to be used in supporting or opposing a candidate for
+389 nomination or election or in supporting or opposing the
+390 qualification, passage or defeat of a ballot measure;
+
+SB 316 26
+391 (25) "Political party", a political party which has
+392 the right under law to have the names of its candidates
+393 listed on the ballot in a general election;
+394 (26) "Political party committee", a state, district,
+395 county, city, or area committee of a political party, as
+396 defined in section 115.603, which may be organized as a not-
+397 for-profit corporation under Missouri law, and which
+398 committee is of continuing existence, and has the primary or
+399 incidental purpose of receiving contributions and making
+400 expenditures to influence or attempt to influence the action
+401 of voters on behalf of the political party;
+402 (27) "Public office" or "office", any state, judicial,
+403 county, municipal, school or other district, ward, township,
+404 or other political subdivision office or any political party
+405 office which is filled by a vote of registered voters;
+406 (28) "Regular session", includes that period beginning
+407 on the first Wednesday after the first Monday in January and
+408 ending following the first Friday after the second Monday in
+409 May;
+410 (29) "Statewide ballot measure", a constitutional
+411 amendment submitted by initiative petition, the general
+412 assembly, or a constitutional convention; a statutory
+413 measure submitted by initiative or referendum; the question
+414 of holding a constitutional convention; and a constitution
+415 proposed by a constitutional convention;
+416 (30) "Write-in candidate", an individual whose name is
+417 not printed on the ballot but who otherwise meets the
+418 definition of candidate in subdivision (3) of this section.
+130.031. 1. No contribution of cash in an amount of
+2 more than one hundred dollars shall be made by or accepted
+3 from any single contributor for any election by a continuing
+
+SB 316 27
+4 committee, a campaign committee, a political party
+5 committee, an exploratory committee or a candidate committee.
+6 2. Each expenditure of more than fifty dollars, except
+7 an in-kind expenditure, shall be made by check signed by the
+8 committee treasurer, deputy treasurer, or candidate or by
+9 other electronic means authorized by the treasurer, deputy
+10 treasurer, or candidate and drawn on the committee's
+11 depository or credit card in the name of the committee and
+12 authorized by the treasurer, deputy treasurer, or candidate.
+13 A single expenditure of cash shall not exceed fifty
+14 dollars, and the aggregate of all expenditures of cash
+15 during a calendar year shall not exceed the lesser of five
+16 thousand dollars or ten percent of all expenditures made by
+17 the committee during that calendar year.
+18 3. No contribution shall be made or accepted and no
+19 expenditure shall be made or incurred, directly or
+20 indirectly, in a fictitious name, in the name of another
+21 person, or by or through another person in such a manner as
+22 to conceal the identity of the actual source of the
+23 contribution or the actual recipient and purpose of the
+24 expenditure. Any person who receives contributions for a
+25 committee shall disclose to that committee's treasurer,
+26 deputy treasurer or candidate the recipient's own name and
+27 address and the name and address of the actual source of
+28 each contribution such person has received for that
+29 committee. Any person who makes expenditures for a
+30 committee shall disclose to that committee's treasurer,
+31 deputy treasurer or candidate such person's own name and
+32 address, the name and address of each person to whom an
+33 expenditure has been made and the amount and purpose of the
+34 expenditures the person has made for that committee.
+
+SB 316 28
+35 4. No anonymous contribution of more than twenty-five
+36 dollars shall be made by any person, and no anonymous
+37 contribution of more than twenty-five dollars shall be
+38 accepted by any candidate or committee. If any anonymous
+39 contribution of more than twenty-five dollars is received,
+40 it shall be returned immediately to the contributor, if the
+41 contributor's identity can be ascertained, and if the
+42 contributor's identity cannot be ascertained, the candidate,
+43 committee treasurer or deputy treasurer shall immediately
+44 transmit that portion of the contribution which exceeds
+45 twenty-five dollars to the state treasurer and it shall
+46 escheat to the state.
+47 5. The maximum aggregate amount of anonymous
+48 contributions which shall be accepted in any calendar year
+49 by any committee shall be the greater of five hundred
+50 dollars or one percent of the aggregate amount of all
+51 contributions received by that committee in the same
+52 calendar year. If any anonymous contribution is received
+53 which causes the aggregate total of anonymous contributions
+54 to exceed the foregoing limitation, it shall be returned
+55 immediately to the contributor, if the contributor's
+56 identity can be ascertained, and, if the contributor's
+57 identity cannot be ascertained, the committee treasurer,
+58 deputy treasurer or candidate shall immediately transmit the
+59 anonymous contribution to the state treasurer to escheat to
+60 the state.
+61 6. Notwithstanding the provisions of subsection 5 of
+62 this section, contributions from individuals whose names and
+63 addresses cannot be ascertained which are received from a
+64 fund-raising activity or event, such as defined in section
+65 130.011, shall not be deemed anonymous contributions,
+66 provided the following conditions are met:
+
+SB 316 29
+67 (1) There are twenty-five or more contributing
+68 participants in the activity or event;
+69 (2) The candidate, committee treasurer, deputy
+70 treasurer or the person responsible for conducting the
+71 activity or event makes an announcement that it is illegal
+72 for anyone to make or receive a contribution in excess of
+73 one hundred dollars unless the contribution is accompanied
+74 by the name and address of the contributor;
+75 (3) The person responsible for conducting the activity
+76 or event does not knowingly accept payment from any single
+77 person of more than one hundred dollars unless the name and
+78 address of the person making such payment is obtained and
+79 recorded pursuant to the record-keeping requirements of
+80 section 130.036;
+81 (4) A statement describing the event shall be prepared
+82 by the candidate or the treasurer of the committee for whom
+83 the funds were raised or by the person responsible for
+84 conducting the activity or event and attached to the
+85 disclosure report of contributions and expenditures required
+86 by section 130.041. The following information to be listed
+87 in the statement is in addition to, not in lieu of, the
+88 requirements elsewhere in this chapter relating to the
+89 recording and reporting of contributions and expenditures:
+90 (a) The name and mailing address of the person or
+91 persons responsible for conducting the event or activity and
+92 the name and address of the candidate or committee for whom
+93 the funds were raised;
+94 (b) The date on which the event occurred;
+95 (c) The name and address of the location where the
+96 event occurred and the approximate number of participants in
+97 the event;
+
+SB 316 30
+98 (d) A brief description of the type of event and the
+99 fund-raising methods used;
+100 (e) The gross receipts from the event and a listing of
+101 the expenditures incident to the event;
+102 (f) The total dollar amount of contributions received
+103 from the event from participants whose names and addresses
+104 were not obtained with such contributions and an explanation
+105 of why it was not possible to obtain the names and addresses
+106 of such participants;
+107 (g) The total dollar amount of contributions received
+108 from contributing participants in the event who are
+109 identified by name and address in the records required to be
+110 maintained pursuant to section 130.036.
+111 7. No candidate or committee in this state shall
+112 accept contributions from any out-of-state committee unless
+113 the out-of-state committee from whom the contributions are
+114 received has filed a statement of organization pursuant to
+115 section 130.021 or has filed the reports required by
+116 sections 130.049 and 130.050, whichever is applicable to
+117 that committee.
+118 8. Any person publishing, circulating, or distributing
+119 any printed matter relative to any candidate for public
+120 office or any ballot measure shall on the face of the
+121 printed matter identify in a clear and conspicuous manner
+122 the person who paid for the printed matter with the words
+123 "Paid for by" followed by the proper identification of the
+124 sponsor pursuant to this section. For the purposes of this
+125 section, "printed matter" shall be defined to include any
+126 pamphlet, circular, handbill, sample ballot, advertisement,
+127 including advertisements in any newspaper or other
+128 periodical, sign, including signs for display on motor
+129 vehicles, or other imprinted or lettered material; but
+
+SB 316 31
+130 printed matter is defined to exclude materials printed and
+131 purchased prior to May 20, 1982, if the candidate or
+132 committee can document that delivery took place prior to May
+133 20, 1982; any sign personally printed and constructed by an
+134 individual without compensation from any other person and
+135 displayed at that individual's place of residence or on that
+136 individual's personal motor vehicle; any items of personal
+137 use given away or sold, such as campaign buttons, pins,
+138 pens, pencils, book matches, campaign jewelry, or clothing,
+139 which is paid for by a candidate or committee which supports
+140 a candidate or supports or opposes a ballot measure and
+141 which is obvious in its identification with a specific
+142 candidate or committee and is reported as required by this
+143 chapter; and any news story, commentary, or editorial
+144 printed by a regularly published newspaper or other
+145 periodical without charge to a candidate, committee or any
+146 other person.
+147 (1) In regard to any printed matter paid for by a
+148 candidate from the candidate's personal funds, it shall be
+149 sufficient identification to print the first and last name
+150 by which the candidate is known.
+151 (2) In regard to any printed matter paid for by a
+152 committee, it shall be sufficient identification to print
+153 the name of the committee as required to be registered by
+154 subsection 5 of section 130.021 and the name and title of
+155 the committee treasurer who was serving when the printed
+156 matter was paid for.
+157 (3) In regard to any printed matter paid for by a
+158 corporation or other business entity, labor organization, or
+159 any other organization not defined to be a committee by
+160 subdivision (7) of section 130.011 and not organized
+161 especially for influencing one or more elections, it shall
+
+SB 316 32
+162 be sufficient identification to print the name of the
+163 entity, the name of the principal officer of the entity, by
+164 whatever title known, and the mailing address of the entity,
+165 or if the entity has no mailing address, the mailing address
+166 of the principal officer.
+167 (4) In regard to any printed matter paid for by an
+168 individual or individuals, it shall be sufficient
+169 identification to print the name of the individual or
+170 individuals and the respective mailing address or addresses,
+171 except that if more than five individuals join in paying for
+172 printed matter it shall be sufficient identification to
+173 print the words "For a list of other sponsors contact:"
+174 followed by the name and address of one such individual
+175 responsible for causing the matter to be printed, and the
+176 individual identified shall maintain a record of the names
+177 and amounts paid by other individuals and shall make such
+178 record available for review upon the request of any person.
+179 No person shall accept for publication or printing nor shall
+180 such work be completed until the printed matter is properly
+181 identified as required by this subsection.
+182 (5) (a) In the case of any statewide ballot measure,
+183 any communication in support or opposition to a statewide
+184 ballot measure that is broadcast, published, circulated, or
+185 otherwise distributed that was paid for by a committee that,
+186 over the preceding three months from the date the
+187 communication is broadcast, published, circulated, or
+188 otherwise distributed, has received a majority of its
+189 contributions from out-of-state sources, shall, in addition
+190 to the requirements otherwise found in this subsection, if
+191 applicable, contain the following notice: "A MAJORITY OF
+192 THIS GROUP'S FUNDING CAME FROM OUTSIDE MISSOURI.". If the
+193 communication was paid for by a committee that, over the
+
+SB 316 33
+194 preceding three months from the date the communication is
+195 broadcast, published, circulated, or otherwise distributed,
+196 has received a majority of its contributions from unknown
+197 sources, in addition to the requirements otherwise found in
+198 this subsection, if applicable, contain the following
+199 notice: "A MAJORITY OF THIS GROUP'S FUNDING CAME FROM
+200 SOURCES NOT PUBLICLY DISCLOSED.".
+201 (b) For purposes of this subsection, the following
+202 terms mean:
+203 a. "Out-of-state source", an individual whose
+204 residence, or an entity whose principal place of business,
+205 is outside the state of Missouri at the time that the
+206 contribution was made, provided that contributions made from
+207 another committee shall be traced to the original
+208 contributor;
+209 b. "Unknown source", a committee that is not required
+210 by law to disclose the source of its contributions.
+211 (c) The provisions of this subsection do not apply to
+212 communications otherwise subject to paragraph (a) of this
+213 subsection but which are paid for by a committee that has
+214 accepted less than ten thousand dollars in contributions
+215 during the pending election cycle.
+216 9. Any broadcast station transmitting any matter
+217 relative to any candidate for public office or ballot
+218 measure as defined by this chapter shall identify the
+219 sponsor of such matter as required by federal law.
+220 10. The provisions of subsection 8 or 9 of this
+221 section shall not apply to candidates for elective federal
+222 office, provided that persons causing matter to be printed
+223 or broadcast concerning such candidacies shall comply with
+224 the requirements of federal law for identification of the
+225 sponsor or sponsors.
+
+SB 316 34
+226 11. It shall be a violation of this chapter for any
+227 person required to be identified as paying for printed
+228 matter pursuant to subsection 8 of this section or paying
+229 for broadcast matter pursuant to subsection 9 of this
+230 section to refuse to provide the information required or to
+231 purposely provide false, misleading, or incomplete
+232 information.
+233 12. It shall be a violation of this chapter for any
+234 committee to offer chances to win prizes or money to persons
+235 to encourage such persons to endorse, send election material
+236 by mail, deliver election material in person or contact
+237 persons at their homes; except that, the provisions of this
+238 subsection shall not be construed to prohibit hiring and
+239 paying a campaign staff.
+240 13. All solicitations, except those from a connected
+241 organization of a continuing committee, shall state, in a
+242 clear and conspicuous manner, the continuing committee,
+243 campaign committee, political party committee, exploratory
+244 committee, or candidate committee that will benefit from any
+245 funds received as a result of the solicitation. The
+246 solicitation shall also indicate what percentage of the
+247 donation will be received by the committee and any business,
+248 corporation, or other entity that will receive any part of
+249 the contribution.
+250 14. (1) A committee soliciting a recurring
+251 contribution for an expenditure or printed or broadcast
+252 matter may accept the recurring contribution only if the
+253 contributor gives affirmative consent for the recurring
+254 contribution. The passive action of a contributor,
+255 including but not limited to failing to uncheck a prechecked
+256 box authorizing a recurring contribution, shall not
+257 constitute affirmative consent.
+
+SB 316 35
+258 (2) If a contributor affirmatively consents to making
+259 a recurring contribution, the committee soliciting the
+260 recurring contribution shall:
+261 (a) Provide a receipt to the contributor for each
+262 contribution that clearly and conspicuously discloses:
+263 a. The frequency of the recurring contributions;
+264 b. The duration of the recurring contributions; and
+265 c. All information needed to cancel recurring
+266 contributions; and
+267 (b) At the request of the contributor, terminate any
+268 future scheduled deductions prior to the next scheduled
+269 deduction date.
+270 (3) A committee that solicits and receives a
+271 contribution in violation of this section shall return the
+272 contribution to the contributor immediately after receiving
+273 the contribution. The amount of any contribution received
+274 in violation of this section is an outstanding obligation of
+275 the committee that solicited and received the contribution
+276 until the contribution is repaid to the contributor.
+277 (4) The Missouri ethics commission may impose a civil
+278 penalty on committees violating this subsection of up to one
+279 hundred times the amount of the contribution received in
+280 violation of this subsection.
+281 (5) Recurring contributions made under this subsection
+282 to support or oppose a candidate or ballot measure shall
+283 automatically end after the election at which the candidate
+284 or measure appeared on the ballot, except that recurring
+285 contributions made to any candidate who wins a primary
+286 election may continue until the general election.
+130.039. The ethics commission shall, with respect to
+2 each campaign committee formed in support or opposition to a
+3 statewide ballot measure, not later than fifteen days
+
+SB 316 36
+4 following the filing of each disclosure report pursuant to
+5 section 130.041, and one week prior to each election,
+6 publish a report containing the following information:
+7 (1) The total contributions received from sources that
+8 can be traced to an individual whose residence, or an entity
+9 whose principal place of business, is inside the state of
+10 Missouri at the time that the contribution was made;
+11 (2) The total contributions received from out-of-state
+12 sources, as that term is defined in section 130.031;
+13 (3) The total contributions received from unknown
+14 sources, as that term is defined in section 130.031; and
+15 (4) The total amount of expenditures made by the
+16 committee for the purpose of paying petition signature
+17 gathering firms.
+610.010. As used in this chapter, unless the context
+2 otherwise indicates, the following terms mean:
+3 (1) "Closed meeting", "closed record", or "closed
+4 vote", any meeting, record or vote closed to the public;
+5 (2) "Copying", if requested by a member of the public,
+6 copies provided as detailed in section 610.026, if
+7 duplication equipment is available;
+8 (3) "Public business", all matters which relate in any
+9 way to the performance of the public governmental body's
+10 functions or the conduct of its business;
+11 (4) "Public governmental body", any legislative,
+12 administrative or governmental entity created by the
+13 Constitution or statutes of this state, by order or
+14 ordinance of any political subdivision or district, judicial
+15 entities when operating in an administrative capacity, or by
+16 executive order, including:
+17 (a) Any body, agency, board, bureau, council,
+18 commission, committee, board of regents or board of curators
+
+SB 316 37
+19 or any other governing body of any institution of higher
+20 education, including a community college, which is supported
+21 in whole or in part from state funds, including but not
+22 limited to the administrative entity known as "The Curators
+23 of the University of Missouri" as established by section
+24 172.020;
+25 (b) Any advisory committee or commission appointed by
+26 the governor by executive order;
+27 (c) Any department or division of the state, of any
+28 political subdivision of the state, of any county or of any
+29 municipal government, school district or special purpose
+30 district including but not limited to sewer districts, water
+31 districts, and other subdistricts of any political
+32 subdivision;
+33 (d) Any other legislative or administrative
+34 governmental deliberative body under the direction of three
+35 or more elected or appointed members having rulemaking or
+36 quasi-judicial power;
+37 (e) Any committee appointed by or at the direction of
+38 any of the entities and which is authorized to report to any
+39 of the above-named entities, any advisory committee
+40 appointed by or at the direction of any of the named
+41 entities for the specific purpose of recommending, directly
+42 to the public governmental body's governing board or its
+43 chief administrative officer, policy or policy revisions or
+44 expenditures of public funds including, but not limited to,
+45 entities created to advise bi-state taxing districts
+46 regarding the expenditure of public funds, or any policy
+47 advisory body, policy advisory committee or policy advisory
+48 group appointed by a president, chancellor or chief
+49 executive officer of any college or university system or
+50 individual institution at the direction of the governing
+
+SB 316 38
+51 body of such institution which is supported in whole or in
+52 part with state funds for the specific purpose of
+53 recommending directly to the public governmental body's
+54 governing board or the president, chancellor or chief
+55 executive officer policy, policy revisions or expenditures
+56 of public funds provided, however, the staff of the college
+57 or university president, chancellor or chief executive
+58 officer shall not constitute such a policy advisory
+59 committee. The custodian of the records of any public
+60 governmental body shall maintain a list of the policy
+61 advisory committees described in this subdivision;
+62 (f) Any quasi-public governmental body. The term
+63 "quasi-public governmental body" means any person,
+64 corporation or partnership organized or authorized to do
+65 business in this state pursuant to the provisions of chapter
+66 352, 353, or 355, or unincorporated association which either:
+67 a. Has as its primary purpose to enter into contracts
+68 with public governmental bodies, or to engage primarily in
+69 activities carried out pursuant to an agreement or
+70 agreements with public governmental bodies; or
+71 b. Performs a public function as evidenced by a
+72 statutorily based capacity to confer or otherwise advance,
+73 through approval, recommendation or other means, the
+74 allocation or issuance of tax credits, tax abatement, public
+75 debt, tax-exempt debt, rights of eminent domain, or the
+76 contracting of leaseback agreements on structures whose
+77 annualized payments commit public tax revenues; or any
+78 association that directly accepts the appropriation of money
+79 from a public governmental body, but only to the extent that
+80 a meeting, record, or vote relates to such appropriation;
+81 [and]
+
+SB 316 39
+82 (g) Any bi-state development agency established
+83 pursuant to section 70.370; and
+84 (h) Any proponent of an initiative petition proposing
+85 laws or constitutional amendments that has received a
+86 certificate of sufficiency pursuant to section 116.150. For
+87 purposes of this subdivision, the term "proponent" means the
+88 person who filed the initiative petition with the secretary
+89 of state;
+90 (5) "Public meeting", any meeting of a public
+91 governmental body subject to sections 610.010 to 610.030 at
+92 which any public business is discussed, decided, or public
+93 policy formulated, whether such meeting is conducted in
+94 person or by means of communication equipment, including,
+95 but not limited to, conference call, video conference,
+96 internet chat, or internet message board. The term "public
+97 meeting" shall not include an informal gathering of members
+98 of a public governmental body for ministerial or social
+99 purposes when there is no intent to avoid the purposes of
+100 this chapter, but the term shall include a public vote of
+101 all or a majority of the members of a public governmental
+102 body, by electronic communication or any other means,
+103 conducted in lieu of holding a public meeting with the
+104 members of the public governmental body gathered at one
+105 location in order to conduct public business;
+106 (6) "Public record", any record, whether written or
+107 electronically stored, retained by or of any public
+108 governmental body including any report, survey, memorandum,
+109 or other document or study prepared for the public
+110 governmental body by a consultant or other professional
+111 service paid for in whole or in part by public funds,
+112 including records created or maintained by private
+113 contractors under an agreement with a public governmental
+
+SB 316 40
+114 body or on behalf of a public governmental body; provided,
+115 however, that personally identifiable student records
+116 maintained by public educational institutions shall be open
+117 for inspection by the parents, guardian or other custodian
+118 of students under the age of eighteen years and by the
+119 parents, guardian or other custodian and the student if the
+120 student is over the age of eighteen years. The term "public
+121 record" shall not include any internal memorandum or letter
+122 received or prepared by or on behalf of a member of a public
+123 governmental body consisting of advice, opinions and
+124 recommendations in connection with the deliberative decision-
+125 making process of said body, unless such records are
+126 retained by the public governmental body or presented at a
+127 public meeting. Any document or study prepared for a public
+128 governmental body by a consultant or other professional
+129 service as described in this subdivision shall be retained
+130 by the public governmental body in the same manner as any
+131 other public record;
+132 (7) "Public vote", any vote, whether conducted in
+133 person, by telephone, or by any other electronic means, cast
+134 at any public meeting of any public governmental body.
+✓

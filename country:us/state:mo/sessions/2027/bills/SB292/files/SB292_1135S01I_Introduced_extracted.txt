@@ -1,0 +1,1177 @@
+Title: 
+Official Title: 
+Source: versions - 1135S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 292
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+1135S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 208.152 and 376.1232, RSMo, and to enact in lieu thereof five new sections
+relating to insurance coverage of orthotic, prosthetic, and assistive devices.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 208.152 and 376.1232, RSMo, are
+2 repealed and five new sections enacted in lieu thereof, to be
+3 known as sections 208.152, 208.830, 376.1232, 376.1233, and
+4 376.1234, to read as follows:
+1 208.152. 1. MO HealthNet payments shall be made on
+2 behalf of those eligible needy persons as described in
+3 section 208.151 who are unable to provide for it in whole or
+4 in part, with any payments to be made on the basis of the
+5 reasonable cost of the care or reasonable charge for the
+6 services as defined and determined by the MO HealthNet
+7 division, unless otherwise hereinafter provided, for the
+8 following:
+9 (1) Inpatient hospital services, except to persons in
+10 an institution for mental diseases who are under the age of
+11 sixty-five years and over the age of twenty-one years;
+12 provided that the MO HealthNet division shall provide
+13 through rule and regulation an exception process for
+14 coverage of inpatient costs in those cases requiring
+15 treatment beyond the seventy-fifth percentile professional
+16 activities study (PAS) or the MO HealthNet children's
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 292 2
+17 diagnosis length-of-stay schedule; and provided further that
+18 the MO HealthNet division shall take into account through
+19 its payment system for hospital services the situation of
+20 hospitals which serve a disproportionate number of low-
+21 income patients;
+22 (2) All outpatient hospital services, payments
+23 therefor to be in amounts which represent no more than
+24 eighty percent of the lesser of reasonable costs or
+25 customary charges for such services, determined in
+26 accordance with the principles set forth in Title XVIII A
+27 and B, Public Law 89-97, 1965 amendments to the federal
+28 Social Security Act (42 U.S.C. Section 301, et seq.), but
+29 the MO HealthNet division may evaluate outpatient hospital
+30 services rendered under this section and deny payment for
+31 services which are determined by the MO HealthNet division
+32 not to be medically necessary, in accordance with federal
+33 law and regulations;
+34 (3) Laboratory and X-ray services;
+35 (4) Nursing home services for participants, except to
+36 persons with more than five hundred thousand dollars equity
+37 in their home or except for persons in an institution for
+38 mental diseases who are under the age of sixty-five years,
+39 when residing in a hospital licensed by the department of
+40 health and senior services or a nursing home licensed by the
+41 department of health and senior services or appropriate
+42 licensing authority of other states or government-owned and -
+43 operated institutions which are determined to conform to
+44 standards equivalent to licensing requirements in Title XIX
+45 of the federal Social Security Act (42 U.S.C. Section 1396,
+46 et seq.), as amended, for nursing facilities. The MO
+47 HealthNet division may recognize through its payment
+48 methodology for nursing facilities those nursing facilities
+
+SB 292 3
+49 which serve a high volume of MO HealthNet patients. The MO
+50 HealthNet division when determining the amount of the
+51 benefit payments to be made on behalf of persons under the
+52 age of twenty-one in a nursing facility may consider nursing
+53 facilities furnishing care to persons under the age of
+54 twenty-one as a classification separate from other nursing
+55 facilities;
+56 (5) Nursing home costs for participants receiving
+57 benefit payments under subdivision (4) of this subsection
+58 for those days, which shall not exceed twelve per any period
+59 of six consecutive months, during which the participant is
+60 on a temporary leave of absence from the hospital or nursing
+61 home, provided that no such participant shall be allowed a
+62 temporary leave of absence unless it is specifically
+63 provided for in his or her plan of care. As used in this
+64 subdivision, the term "temporary leave of absence" shall
+65 include all periods of time during which a participant is
+66 away from the hospital or nursing home overnight because he
+67 or she is visiting a friend or relative;
+68 (6) Physicians' services, whether furnished in the
+69 office, home, hospital, nursing home, or elsewhere,
+70 provided, that no funds shall be expended to any abortion
+71 facility, as defined in section 188.015, or to any
+72 affiliate, as defined in section 188.015, of such abortion
+73 facility;
+74 (7) Subject to appropriation, up to twenty visits per
+75 year for services limited to examinations, diagnoses,
+76 adjustments, and manipulations and treatments of
+77 malpositioned articulations and structures of the body
+78 provided by licensed chiropractic physicians practicing
+79 within their scope of practice. Nothing in this subdivision
+
+SB 292 4
+80 shall be interpreted to otherwise expand MO HealthNet
+81 services;
+82 (8) Drugs and medicines when prescribed by a licensed
+83 physician, dentist, podiatrist, or an advanced practice
+84 registered nurse; except that no payment for drugs and
+85 medicines prescribed on and after January 1, 2006, by a
+86 licensed physician, dentist, podiatrist, or an advanced
+87 practice registered nurse may be made on behalf of any
+88 person who qualifies for prescription drug coverage under
+89 the provisions of P.L. 108-173;
+90 (9) Emergency ambulance services and, effective
+91 January 1, 1990, medically necessary transportation to
+92 scheduled, physician-prescribed nonelective treatments;
+93 (10) Early and periodic screening and diagnosis of
+94 individuals who are under the age of twenty-one to ascertain
+95 their physical or mental defects, and health care,
+96 treatment, and other measures to correct or ameliorate
+97 defects and chronic conditions discovered thereby. Such
+98 services shall be provided in accordance with the provisions
+99 of Section 6403 of P.L. 101-239 and federal regulations
+100 promulgated thereunder;
+101 (11) Home health care services;
+102 (12) Family planning as defined by federal rules and
+103 regulations; provided, that no funds shall be expended to
+104 any abortion facility, as defined in section 188.015, or to
+105 any affiliate, as defined in section 188.015, of such
+106 abortion facility; and further provided, however, that such
+107 family planning services shall not include abortions or any
+108 abortifacient drug or device that is used for the purpose of
+109 inducing an abortion unless such abortions are certified in
+110 writing by a physician to the MO HealthNet agency that, in
+
+SB 292 5
+111 the physician's professional judgment, the life of the
+112 mother would be endangered if the fetus were carried to term;
+113 (13) Inpatient psychiatric hospital services for
+114 individuals under age twenty-one as defined in Title XIX of
+115 the federal Social Security Act (42 U.S.C. Section 1396d, et
+116 seq.);
+117 (14) Outpatient surgical procedures, including
+118 presurgical diagnostic services performed in ambulatory
+119 surgical facilities which are licensed by the department of
+120 health and senior services of the state of Missouri; except,
+121 that such outpatient surgical services shall not include
+122 persons who are eligible for coverage under Part B of Title
+123 XVIII, Public Law 89-97, 1965 amendments to the federal
+124 Social Security Act, as amended, if exclusion of such
+125 persons is permitted under Title XIX, Public Law 89-97, 1965
+126 amendments to the federal Social Security Act, as amended;
+127 (15) Personal care services which are medically
+128 oriented tasks having to do with a person's physical
+129 requirements, as opposed to housekeeping requirements, which
+130 enable a person to be treated by his or her physician on an
+131 outpatient rather than on an inpatient or residential basis
+132 in a hospital, intermediate care facility, or skilled
+133 nursing facility. Personal care services shall be rendered
+134 by an individual not a member of the participant's family
+135 who is qualified to provide such services where the services
+136 are prescribed by a physician in accordance with a plan of
+137 treatment and are supervised by a licensed nurse. Persons
+138 eligible to receive personal care services shall be those
+139 persons who would otherwise require placement in a hospital,
+140 intermediate care facility, or skilled nursing facility.
+141 Benefits payable for personal care services shall not exceed
+142 for any one participant one hundred percent of the average
+
+SB 292 6
+143 statewide charge for care and treatment in an intermediate
+144 care facility for a comparable period of time. Such
+145 services, when delivered in a residential care facility or
+146 assisted living facility licensed under chapter 198, shall
+147 be authorized on a tier level based on the services the
+148 resident requires and the frequency of the services. A
+149 resident of such facility who qualifies for assistance under
+150 section 208.030 shall, at a minimum, if prescribed by a
+151 physician, qualify for the tier level with the fewest
+152 services. The rate paid to providers for each tier of
+153 service shall be set subject to appropriations. Subject to
+154 appropriations, each resident of such facility who qualifies
+155 for assistance under section 208.030 and meets the level of
+156 care required in this section shall, at a minimum, if
+157 prescribed by a physician, be authorized up to one hour of
+158 personal care services per day. Authorized units of
+159 personal care services shall not be reduced or tier level
+160 lowered unless an order approving such reduction or lowering
+161 is obtained from the resident's personal physician. Such
+162 authorized units of personal care services or tier level
+163 shall be transferred with such resident if he or she
+164 transfers to another such facility. Such provision shall
+165 terminate upon receipt of relevant waivers from the federal
+166 Department of Health and Human Services. If the Centers for
+167 Medicare and Medicaid Services determines that such
+168 provision does not comply with the state plan, this
+169 provision shall be null and void. The MO HealthNet division
+170 shall notify the revisor of statutes as to whether the
+171 relevant waivers are approved or a determination of
+172 noncompliance is made;
+173 (16) Mental health services. The state plan for
+174 providing medical assistance under Title XIX of the Social
+
+SB 292 7
+175 Security Act, 42 U.S.C. Section 1396, et seq., as amended,
+176 shall include the following mental health services when such
+177 services are provided by community mental health facilities
+178 operated by the department of mental health or designated by
+179 the department of mental health as a community mental health
+180 facility or as an alcohol and drug abuse facility or as a
+181 child-serving agency within the comprehensive children's
+182 mental health service system established in section
+183 630.097. The department of mental health shall establish by
+184 administrative rule the definition and criteria for
+185 designation as a community mental health facility and for
+186 designation as an alcohol and drug abuse facility. Such
+187 mental health services shall include:
+188 (a) Outpatient mental health services including
+189 preventive, diagnostic, therapeutic, rehabilitative, and
+190 palliative interventions rendered to individuals in an
+191 individual or group setting by a mental health professional
+192 in accordance with a plan of treatment appropriately
+193 established, implemented, monitored, and revised under the
+194 auspices of a therapeutic team as a part of client services
+195 management;
+196 (b) Clinic mental health services including
+197 preventive, diagnostic, therapeutic, rehabilitative, and
+198 palliative interventions rendered to individuals in an
+199 individual or group setting by a mental health professional
+200 in accordance with a plan of treatment appropriately
+201 established, implemented, monitored, and revised under the
+202 auspices of a therapeutic team as a part of client services
+203 management;
+204 (c) Rehabilitative mental health and alcohol and drug
+205 abuse services including home and community-based
+206 preventive, diagnostic, therapeutic, rehabilitative, and
+
+SB 292 8
+207 palliative interventions rendered to individuals in an
+208 individual or group setting by a mental health or alcohol
+209 and drug abuse professional in accordance with a plan of
+210 treatment appropriately established, implemented, monitored,
+211 and revised under the auspices of a therapeutic team as a
+212 part of client services management. As used in this
+213 section, mental health professional and alcohol and drug
+214 abuse professional shall be defined by the department of
+215 mental health pursuant to duly promulgated rules. With
+216 respect to services established by this subdivision, the
+217 department of social services, MO HealthNet division, shall
+218 enter into an agreement with the department of mental
+219 health. Matching funds for outpatient mental health
+220 services, clinic mental health services, and rehabilitation
+221 services for mental health and alcohol and drug abuse shall
+222 be certified by the department of mental health to the MO
+223 HealthNet division. The agreement shall establish a
+224 mechanism for the joint implementation of the provisions of
+225 this subdivision. In addition, the agreement shall
+226 establish a mechanism by which rates for services may be
+227 jointly developed;
+228 (17) Such additional services as defined by the MO
+229 HealthNet division to be furnished under waivers of federal
+230 statutory requirements as provided for and authorized by the
+231 federal Social Security Act (42 U.S.C. Section 301, et seq.)
+232 subject to appropriation by the general assembly;
+233 (18) The services of an advanced practice registered
+234 nurse with a collaborative practice agreement to the extent
+235 that such services are provided in accordance with chapters
+236 334 and 335, and regulations promulgated thereunder;
+237 (19) Nursing home costs for participants receiving
+238 benefit payments under subdivision (4) of this subsection to
+
+SB 292 9
+239 reserve a bed for the participant in the nursing home during
+240 the time that the participant is absent due to admission to
+241 a hospital for services which cannot be performed on an
+242 outpatient basis, subject to the provisions of this
+243 subdivision:
+244 (a) The provisions of this subdivision shall apply
+245 only if:
+246 a. The occupancy rate of the nursing home is at or
+247 above ninety-seven percent of MO HealthNet certified
+248 licensed beds, according to the most recent quarterly census
+249 provided to the department of health and senior services
+250 which was taken prior to when the participant is admitted to
+251 the hospital; and
+252 b. The patient is admitted to a hospital for a medical
+253 condition with an anticipated stay of three days or less;
+254 (b) The payment to be made under this subdivision
+255 shall be provided for a maximum of three days per hospital
+256 stay;
+257 (c) For each day that nursing home costs are paid on
+258 behalf of a participant under this subdivision during any
+259 period of six consecutive months such participant shall,
+260 during the same period of six consecutive months, be
+261 ineligible for payment of nursing home costs of two
+262 otherwise available temporary leave of absence days provided
+263 under subdivision (5) of this subsection; and
+264 (d) The provisions of this subdivision shall not apply
+265 unless the nursing home receives notice from the participant
+266 or the participant's responsible party that the participant
+267 intends to return to the nursing home following the hospital
+268 stay. If the nursing home receives such notification and
+269 all other provisions of this subsection have been satisfied,
+270 the nursing home shall provide notice to the participant or
+
+SB 292 10
+271 the participant's responsible party prior to release of the
+272 reserved bed;
+273 (20) Prescribed medically necessary durable medical
+274 equipment. An electronic web-based prior authorization
+275 system using best medical evidence and care and treatment
+276 guidelines consistent with national standards shall be used
+277 to verify medical need;
+278 (21) Hospice care. As used in this subdivision, the
+279 term "hospice care" means a coordinated program of active
+280 professional medical attention within a home, outpatient and
+281 inpatient care which treats the terminally ill patient and
+282 family as a unit, employing a medically directed
+283 interdisciplinary team. The program provides relief of
+284 severe pain or other physical symptoms and supportive care
+285 to meet the special needs arising out of physical,
+286 psychological, spiritual, social, and economic stresses
+287 which are experienced during the final stages of illness,
+288 and during dying and bereavement and meets the Medicare
+289 requirements for participation as a hospice as are provided
+290 in 42 CFR Part 418. The rate of reimbursement paid by the
+291 MO HealthNet division to the hospice provider for room and
+292 board furnished by a nursing home to an eligible hospice
+293 patient shall not be less than ninety-five percent of the
+294 rate of reimbursement which would have been paid for
+295 facility services in that nursing home facility for that
+296 patient, in accordance with subsection (c) of Section 6408
+297 of P.L. 101-239 (Omnibus Budget Reconciliation Act of 1989);
+298 (22) Prescribed medically necessary dental services.
+299 Such services shall be subject to appropriations. An
+300 electronic web-based prior authorization system using best
+301 medical evidence and care and treatment guidelines
+
+SB 292 11
+302 consistent with national standards shall be used to verify
+303 medical need;
+304 (23) Prescribed medically necessary optometric
+305 services. Such services shall be subject to
+306 appropriations. An electronic web-based prior authorization
+307 system using best medical evidence and care and treatment
+308 guidelines consistent with national standards shall be used
+309 to verify medical need;
+310 (24) Blood clotting products-related services. For
+311 persons diagnosed with a bleeding disorder, as defined in
+312 section 338.400, reliant on blood clotting products, as
+313 defined in section 338.400, such services include:
+314 (a) Home delivery of blood clotting products and
+315 ancillary infusion equipment and supplies, including the
+316 emergency deliveries of the product when medically necessary;
+317 (b) Medically necessary ancillary infusion equipment
+318 and supplies required to administer the blood clotting
+319 products; and
+320 (c) Assessments conducted in the participant's home by
+321 a pharmacist, nurse, or local home health care agency
+322 trained in bleeding disorders when deemed necessary by the
+323 participant's treating physician;
+324 (25) Medically necessary cochlear implants and hearing
+325 instruments, as defined in section 345.015, that are:
+326 (a) Prescribed by an audiologist, as defined in
+327 section 345.015; or
+328 (b) Dispensed by a hearing instrument specialist, as
+329 defined in section 346.010;
+330 (26) Orthotic, prosthetic, and complex rehabilitation
+331 technology devices, supplies, and services in accordance
+332 with section 208.830;
+
+SB 292 12
+333 (27) The MO HealthNet division shall, by January 1,
+334 2008, and annually thereafter, report the status of MO
+335 HealthNet provider reimbursement rates as compared to one
+336 hundred percent of the Medicare reimbursement rates and
+337 compared to the average dental reimbursement rates paid by
+338 third-party payors licensed by the state. The MO HealthNet
+339 division shall, by July 1, 2008, provide to the general
+340 assembly a four-year plan to achieve parity with Medicare
+341 reimbursement rates and for third-party payor average dental
+342 reimbursement rates. Such plan shall be subject to
+343 appropriation and the division shall include in its annual
+344 budget request to the governor the necessary funding needed
+345 to complete the four-year plan developed under this
+346 subdivision.
+347 2. Additional benefit payments for medical assistance
+348 shall be made on behalf of those eligible needy children,
+349 pregnant women and blind persons with any payments to be
+350 made on the basis of the reasonable cost of the care or
+351 reasonable charge for the services as defined and determined
+352 by the MO HealthNet division, unless otherwise hereinafter
+353 provided, for the following:
+354 (1) Dental services;
+355 (2) Services of podiatrists as defined in section
+356 330.010;
+357 (3) Optometric services as described in section
+358 336.010;
+359 (4) Orthopedic devices [or other prosthetics,
+360 including], eye glasses, and dentures[, and wheelchairs];
+361 (5) Hospice care. As used in this subdivision, the
+362 term "hospice care" means a coordinated program of active
+363 professional medical attention within a home, outpatient and
+364 inpatient care which treats the terminally ill patient and
+
+SB 292 13
+365 family as a unit, employing a medically directed
+366 interdisciplinary team. The program provides relief of
+367 severe pain or other physical symptoms and supportive care
+368 to meet the special needs arising out of physical,
+369 psychological, spiritual, social, and economic stresses
+370 which are experienced during the final stages of illness,
+371 and during dying and bereavement and meets the Medicare
+372 requirements for participation as a hospice as are provided
+373 in 42 CFR Part 418. The rate of reimbursement paid by the
+374 MO HealthNet division to the hospice provider for room and
+375 board furnished by a nursing home to an eligible hospice
+376 patient shall not be less than ninety-five percent of the
+377 rate of reimbursement which would have been paid for
+378 facility services in that nursing home facility for that
+379 patient, in accordance with subsection (c) of Section 6408
+380 of P.L. 101-239 (Omnibus Budget Reconciliation Act of 1989);
+381 (6) Comprehensive day rehabilitation services
+382 beginning early posttrauma as part of a coordinated system
+383 of care for individuals with disabling impairments.
+384 Rehabilitation services must be based on an individualized,
+385 goal-oriented, comprehensive and coordinated treatment plan
+386 developed, implemented, and monitored through an
+387 interdisciplinary assessment designed to restore an
+388 individual to an optimal level of physical, cognitive, and
+389 behavioral function. The MO HealthNet division shall
+390 establish by administrative rule the definition and criteria
+391 for designation of a comprehensive day rehabilitation
+392 service facility, benefit limitations and payment
+393 mechanism. Any rule or portion of a rule, as that term is
+394 defined in section 536.010, that is created under the
+395 authority delegated in this subdivision shall become
+396 effective only if it complies with and is subject to all of
+
+SB 292 14
+397 the provisions of chapter 536 and, if applicable, section
+398 536.028. This section and chapter 536 are nonseverable and
+399 if any of the powers vested with the general assembly
+400 pursuant to chapter 536 to review, to delay the effective
+401 date, or to disapprove and annul a rule are subsequently
+402 held unconstitutional, then the grant of rulemaking
+403 authority and any rule proposed or adopted after August 28,
+404 2005, shall be invalid and void.
+405 3. The MO HealthNet division may require any
+406 participant receiving MO HealthNet benefits to pay part of
+407 the charge or cost until July 1, 2008, and an additional
+408 payment after July 1, 2008, as defined by rule duly
+409 promulgated by the MO HealthNet division, for all covered
+410 services except for those services covered under
+411 subdivisions (15) and (16) of subsection 1 of this section
+412 and sections 208.631 to 208.657 to the extent and in the
+413 manner authorized by Title XIX of the federal Social
+414 Security Act (42 U.S.C. Section 1396, et seq.) and
+415 regulations thereunder. When substitution of a generic drug
+416 is permitted by the prescriber according to section 338.056,
+417 and a generic drug is substituted for a name-brand drug, the
+418 MO HealthNet division may not lower or delete the
+419 requirement to make a co-payment pursuant to regulations of
+420 Title XIX of the federal Social Security Act. A provider of
+421 goods or services described under this section must collect
+422 from all participants the additional payment that may be
+423 required by the MO HealthNet division under authority
+424 granted herein, if the division exercises that authority, to
+425 remain eligible as a provider. Any payments made by
+426 participants under this section shall be in addition to and
+427 not in lieu of payments made by the state for goods or
+428 services described herein except the participant portion of
+
+SB 292 15
+429 the pharmacy professional dispensing fee shall be in
+430 addition to and not in lieu of payments to pharmacists. A
+431 provider may collect the co-payment at the time a service is
+432 provided or at a later date. A provider shall not refuse to
+433 provide a service if a participant is unable to pay a
+434 required payment. If it is the routine business practice of
+435 a provider to terminate future services to an individual
+436 with an unclaimed debt, the provider may include uncollected
+437 co-payments under this practice. Providers who elect not to
+438 undertake the provision of services based on a history of
+439 bad debt shall give participants advance notice and a
+440 reasonable opportunity for payment. A provider,
+441 representative, employee, independent contractor, or agent
+442 of a pharmaceutical manufacturer shall not make co-payment
+443 for a participant. This subsection shall not apply to other
+444 qualified children, pregnant women, or blind persons. If
+445 the Centers for Medicare and Medicaid Services does not
+446 approve the MO HealthNet state plan amendment submitted by
+447 the department of social services that would allow a
+448 provider to deny future services to an individual with
+449 uncollected co-payments, the denial of services shall not be
+450 allowed. The department of social services shall inform
+451 providers regarding the acceptability of denying services as
+452 the result of unpaid co-payments.
+453 4. The MO HealthNet division shall have the right to
+454 collect medication samples from participants in order to
+455 maintain program integrity.
+456 5. Reimbursement for obstetrical and pediatric
+457 services under subdivision (6) of subsection 1 of this
+458 section shall be timely and sufficient to enlist enough
+459 health care providers so that care and services are
+460 available under the state plan for MO HealthNet benefits at
+
+SB 292 16
+461 least to the extent that such care and services are
+462 available to the general population in the geographic area,
+463 as required under subparagraph (a)(30)(A) of 42 U.S.C.
+464 Section 1396a and federal regulations promulgated thereunder.
+465 6. Beginning July 1, 1990, reimbursement for services
+466 rendered in federally funded health centers shall be in
+467 accordance with the provisions of subsection 6402(c) and
+468 Section 6404 of P.L. 101-239 (Omnibus Budget Reconciliation
+469 Act of 1989) and federal regulations promulgated thereunder.
+470 7. Beginning July 1, 1990, the department of social
+471 services shall provide notification and referral of children
+472 below age five, and pregnant, breast-feeding, or postpartum
+473 women who are determined to be eligible for MO HealthNet
+474 benefits under section 208.151 to the special supplemental
+475 food programs for women, infants and children administered
+476 by the department of health and senior services. Such
+477 notification and referral shall conform to the requirements
+478 of Section 6406 of P.L. 101-239 and regulations promulgated
+479 thereunder.
+480 8. Providers of long-term care services shall be
+481 reimbursed for their costs in accordance with the provisions
+482 of Section 1902 (a)(13)(A) of the Social Security Act, 42
+483 U.S.C. Section 1396a, as amended, and regulations
+484 promulgated thereunder.
+485 9. Reimbursement rates to long-term care providers
+486 with respect to a total change in ownership, at arm's
+487 length, for any facility previously licensed and certified
+488 for participation in the MO HealthNet program shall not
+489 increase payments in excess of the increase that would
+490 result from the application of Section 1902 (a)(13)(C) of
+491 the Social Security Act, 42 U.S.C. Section 1396a (a)(13)(C).
+
+SB 292 17
+492 10. The MO HealthNet division may enroll qualified
+493 residential care facilities and assisted living facilities,
+494 as defined in chapter 198, as MO HealthNet personal care
+495 providers.
+496 11. Any income earned by individuals eligible for
+497 certified extended employment at a sheltered workshop under
+498 chapter 178 shall not be considered as income for purposes
+499 of determining eligibility under this section.
+500 12. If the Missouri Medicaid audit and compliance unit
+501 changes any interpretation or application of the
+502 requirements for reimbursement for MO HealthNet services
+503 from the interpretation or application that has been applied
+504 previously by the state in any audit of a MO HealthNet
+505 provider, the Missouri Medicaid audit and compliance unit
+506 shall notify all affected MO HealthNet providers five
+507 business days before such change shall take effect. Failure
+508 of the Missouri Medicaid audit and compliance unit to notify
+509 a provider of such change shall entitle the provider to
+510 continue to receive and retain reimbursement until such
+511 notification is provided and shall waive any liability of
+512 such provider for recoupment or other loss of any payments
+513 previously made prior to the five business days after such
+514 notice has been sent. Each provider shall provide the
+515 Missouri Medicaid audit and compliance unit a valid email
+516 address and shall agree to receive communications
+517 electronically. The notification required under this
+518 section shall be delivered in writing by the United States
+519 Postal Service or electronic mail to each provider.
+520 13. Nothing in this section shall be construed to
+521 abrogate or limit the department's statutory requirement to
+522 promulgate rules under chapter 536.
+
+SB 292 18
+523 14. Beginning July 1, 2016, and subject to
+524 appropriations, providers of behavioral, social, and
+525 psychophysiological services for the prevention, treatment,
+526 or management of physical health problems shall be
+527 reimbursed utilizing the behavior assessment and
+528 intervention reimbursement codes 96150 to 96154 or their
+529 successor codes under the Current Procedural Terminology
+530 (CPT) coding system. Providers eligible for such
+531 reimbursement shall include psychologists.
+532 15. There shall be no payments made under this section
+533 for gender transition surgeries, cross-sex hormones, or
+534 puberty-blocking drugs, as such terms are defined in section
+535 191.1720, for the purpose of a gender transition.
+1 208.830. 1. As used in this section, terms shall have
+2 the same meanings given to them in section 376.1232.
+3 2. The MO HealthNet program shall cover orthotic,
+4 prosthetic, and complex rehabilitation technology devices,
+5 supplies, and services furnished under an order by a
+6 prescribing physician or licensed health care prescriber who
+7 has authority in this state to prescribe orthotic,
+8 prosthetic, and complex rehabilitation technology devices.
+9 Covered benefits shall be provided for more than one
+10 prosthesis, custom orthosis, or CRT device when medically
+11 necessary and shall be at least equal to the coverage
+12 provided under federal law for health insurance for the aged
+13 and disabled under 42 U.S.C. Sections 1395k, 1395l, and
+14 1395m, but only to the extent consistent with this section.
+15 3. Coverage for orthotic, prosthetic, and complex
+16 rehabilitation technology devices, supplies, accessories,
+17 and services under this section includes those devices or
+18 device systems, supplies, accessories, and services that are
+19 customized or individually configured to the enrollee's
+
+SB 292 19
+20 needs for purposes of participating in normal life
+21 activities in any setting where these activities take
+22 place. This requirement applies to the type of device as
+23 follows:
+24 (1) For orthotic and prosthetic devices, this
+25 subsection requires coverage of devices intended for primary
+26 or daily use; and
+27 (2) For complex rehabilitation technology devices,
+28 this subsection requires coverage of:
+29 (a) One wheelchair for daily use that meets the
+30 enrollee's needs for mobility and positioning; and
+31 (b) One wheelchair for backup use.
+32 4. The MO HealthNet program shall cover orthotic,
+33 prosthetic, and complex rehabilitation technology devices
+34 determined by the enrollee's provider to be the most
+35 appropriate model that meets the medical, physical,
+36 functional, and environmental needs of the enrollee for
+37 purposes of participating in normal life activities in any
+38 setting where these activities take place; performing
+39 physical activities, as applicable, including, but not
+40 limited to, running, biking, and swimming; and maximizing
+41 the enrollee's whole-body health and function, including
+42 coverage of a mobility device for physical activity to
+43 achieve the enrollee's health goals.
+44 5. The MO HealthNet program shall cover orthotic,
+45 prosthetic, and complex rehabilitation technology devices
+46 for showering or bathing.
+47 6. Any provision of a complex rehabilitation
+48 technology device shall not be covered by the MO HealthNet
+49 program for an enrollee under this section unless:
+50 (1) The complex rehabilitation technology device is
+51 furnished by an accredited complex rehabilitation technology
+
+SB 292 20
+52 device provider that employs at least one assistive
+53 technology professional who is certified and in good
+54 standing, without exception, by the Rehabilitation
+55 Engineering and Assistive Technology Society of North
+56 America (RESNA); who specializes in seating, positioning,
+57 and mobility; and who regularly receives a Form W-2 from the
+58 provider;
+59 (2) The enrollee receives an in-person assessment
+60 provided by the assistive technology professional employed
+61 by the accredited complex rehabilitation technology device
+62 provider as described in subdivision (1) of this subsection;
+63 and
+64 (3) The enrollee participates in an evaluation by a
+65 licensed or certified medical professional such as a
+66 physical therapist (PT), occupational therapist (OT), or
+67 other practitioner who has specific training and experience
+68 in rehabilitation wheelchair evaluations and that documents
+69 the medical necessity for the complex rehabilitation
+70 technology device and its specific features. The PT, OT, or
+71 practitioner shall have no financial relationship with the
+72 supplier or manufacturer of the device.
+73 7. The coverage set forth in this section includes the
+74 repair and replacement of those orthotic, prosthetic, and
+75 complex rehabilitation technology devices, supplies, and
+76 services described in this section.
+77 8. Coverage of an orthotic, prosthetic, or complex
+78 rehabilitation technology benefit shall not be denied for an
+79 individual with a disability or complex medical condition,
+80 including, but not limited to, limb loss or absence, that
+81 would otherwise be covered for a nondisabled person seeking
+82 medical or surgical intervention to restore or maintain the
+83 ability to perform the same activities.
+
+SB 292 21
+84 9. If coverage for prosthetic, custom orthotic, or
+85 complex rehabilitation technology devices is provided,
+86 payment shall be made for the replacement of a prosthetic,
+87 custom orthotic, or complex rehabilitation technology device
+88 or for the replacement of any part of such devices, without
+89 regard to continuous use or useful lifetime restrictions, if
+90 an ordering health care provider determines that the
+91 provision of a replacement device, or a replacement part of
+92 a device, is necessary because:
+93 (1) Of a change in the physiological condition of the
+94 enrollee;
+95 (2) Of an irreparable change in the condition of the
+96 device or in a part of the device; or
+97 (3) The condition of the device, or the part of the
+98 device, requires repairs, and the cost of such repairs would
+99 be more than sixty percent of the cost of a replacement
+100 device or of the part being replaced.
+101 10. An entity shall not receive reimbursement from the
+102 MO HealthNet program for orthotic, prosthetic, or complex
+103 rehabilitation technology devices unless the entity is
+104 accredited by an entity under subdivision (1) of subsection
+105 6 of this section.
+106 11. Prior authorization may be required for orthotic,
+107 prosthetic, and complex rehabilitation technology devices,
+108 supplies, and services.
+109 12. Utilization review determinations shall be
+110 rendered in a nondiscriminatory manner and shall not deny
+111 coverage for habilitative or rehabilitative benefits,
+112 including prosthetics, orthotics, or complex rehabilitation
+113 technology services, solely on the basis of an enrollee's
+114 actual or perceived disability.
+
+SB 292 22
+115 13. Evidence of coverage and any benefit denial
+116 letters shall include language describing an enrollee's
+117 rights under subsection 12 of this section. Any denial of
+118 coverage shall be issued in writing with an explanation that
+119 contains clear reasoning and a description of how and why
+120 the request or claim does not meet medical necessity
+121 standards.
+122 14. Confirmation from a prescribing health care
+123 provider may be required if the prosthetic, custom orthotic,
+124 or complex rehabilitation technology device or part being
+125 replaced is less than three years old.
+126 15. (1) Managed care plans subject to this section
+127 shall ensure access to medically necessary clinical care and
+128 to prosthetic, custom orthotic, and complex rehabilitation
+129 technology devices from at least three accredited
+130 prosthetic, custom orthotic, and complex rehabilitation
+131 technology device facilities or providers in the plan's
+132 provider network located in this state, including at least
+133 one small business, if any is located in this state.
+134 (2) If medically necessary covered orthotic,
+135 prosthetic, and complex rehabilitation technology devices
+136 are not available from an in-network provider, the plan
+137 shall provide processes to refer an enrollee to an out-of-
+138 network provider and shall fully reimburse the out-of-
+139 network provider at a mutually agreed-upon rate less
+140 enrollee cost sharing determined on an in-network basis.
+1 376.1232. 1. As used in sections 376.1232 to
+2 376.1234, the following terms mean:
+3 (1) "Accredited", accreditation of an entity to
+4 provide comprehensive orthotic, prosthetic, or complex
+5 rehabilitation technology devices or services by a Centers
+
+SB 292 23
+6 for Medicare and Medicaid Services-approved accrediting
+7 agency;
+8 (2) "Complex rehabilitation technology device (CRT)",
+9 a subset of durable medical equipment that:
+10 (a) Consists of complex rehabilitation manual and
+11 power wheelchairs and mobility devices, including
+12 specialized seating and positioning items, options, and
+13 accessories;
+14 (b) Is designed, manufactured, configured, adjusted,
+15 or modified for a specific person to meet that person's
+16 unique medical, physical, functional, and environmental
+17 needs and capacities;
+18 (c) Is generally not useful to a person in the absence
+19 of a disability, illness, injury, or other medical
+20 condition; and
+21 (d) Requires specialized services to ensure
+22 appropriate use of the item, including an evaluation by a
+23 licensed or certified medical professional such as a
+24 physical therapist (PT), occupational therapist (OT), or
+25 other practitioner who has specific training and experience
+26 in rehabilitation wheelchair evaluations and that documents
+27 the medical necessity for the complex rehabilitation
+28 technology device and its specific features. The PT, OT, or
+29 practitioner shall have no financial relationship with the
+30 supplier or manufacturer of the device;
+31 (3) "Complex rehabilitation technology services":
+32 (a) The science and practice of evaluating, fitting,
+33 adjusting, or servicing, as well as providing the initial
+34 training necessary to accomplish the fitting of, a complex
+35 rehabilitation technology device for mobility;
+36 (b) Evaluation, treatment, and consultation related to
+37 a complex rehabilitation technology device;
+
+SB 292 24
+38 (c) Assessment of complex rehabilitation technology
+39 devices to maximize function and provide support and
+40 alignment necessary to improve the safety and efficiency of
+41 mobility and locomotion;
+42 (d) Continuation of patient care to assess the effect
+43 of the complex rehabilitation technology device on the
+44 enrollee's mobility; and
+45 (e) Assurance of proper fit and function of the
+46 complex rehabilitation technology device by periodic
+47 evaluation;
+48 (4) "Enrollee", the same meaning given to the term in
+49 section 376.1350;
+50 (5) "Health benefit plan", the same meaning given to
+51 the term in section 376.1350. The term "health benefit
+52 plan" shall also include the Missouri consolidated health
+53 care plan established under chapter 103 and any other state-
+54 sponsored health insurance program;
+55 (6) "Health carrier", the same meaning given to the
+56 term in section 376.1350;
+57 (7) "Mobility assistive device", a device which has an
+58 established listing with the FDA and is included on the
+59 United States Food and Drug Administration list and which is
+60 used for physical activity to achieve the enrollee's health
+61 goals;
+62 (8) "Orthosis" or "orthotic device", an external
+63 medical device that is:
+64 (a) Custom-fabricated or custom-fitted to a specific
+65 patient based on the patient's unique physical condition;
+66 (b) Applied to a part of the body to correct a
+67 deformity, provide support and protection, restrict motion,
+68 improve function, or relieve symptoms of a disease,
+69 syndrome, injury, or postoperative condition; and
+
+SB 292 25
+70 (c) Deemed medically necessary by a prescribing
+71 physician or licensed health care provider who has authority
+72 in this state to prescribe orthotic devices, supplies, and
+73 services;
+74 (9) "Orthotics":
+75 (a) The science and practice of evaluating, measuring,
+76 designing, fabricating, assembling, fitting, adjusting, or
+77 servicing, as well as providing the initial training
+78 necessary to accomplish the fitting of, an orthosis for the
+79 support, correction, or alleviation of a neuromuscular or
+80 musculoskeletal dysfunction, disease, injury, or deformity;
+81 (b) Evaluation, treatment, and consultation related to
+82 an orthotic device;
+83 (c) Basic observation of gait and postural analysis;
+84 (d) Assessment and design of orthoses to maximize
+85 function and provide support and alignment necessary to
+86 prevent or correct a deformity or to improve the safety and
+87 efficiency of mobility and locomotion;
+88 (e) Continuation of patient care to assess the effect
+89 of an orthotic device on the patient's tissues;
+90 (f) Assurance of proper fit and function of the
+91 orthotic device by periodic evaluation; and
+92 (g) Any provision, repair, or replacement of an
+93 orthotic device that is furnished or performed by:
+94 a. An accredited facility in comprehensive orthotic
+95 services; or
+96 b. A health care provider licensed in this state and
+97 operating within the provider's scope of practice that
+98 allows the provider to provide orthotic devices, supplies,
+99 or services;
+100 (10) "Prosthesis" or "prosthetic device", an external
+101 medical device that is:
+
+SB 292 26
+102 (a) Used to replace or restore a missing limb,
+103 appendage, or other external human body part; and
+104 (b) Deemed medically necessary by a prescribing
+105 physician or licensed health care provider who has authority
+106 in this state to prescribe prosthetic devices, supplies, and
+107 services;
+108 (11) "Prosthetics":
+109 (a) The science and practice of evaluating, measuring,
+110 designing, fabricating, assembling, fitting, aligning,
+111 adjusting, or servicing, as well as providing the initial
+112 training necessary to accomplish the fitting of, a
+113 prosthesis through the replacement of external parts of a
+114 human body lost due to amputation or congenital deformities
+115 or absences;
+116 (b) The generation of an image, form, or mold that
+117 replicates the patient's body segment and that requires
+118 rectification of dimensions, contours, and volumes for use
+119 in the design and fabrication of a socket to accept a
+120 residual anatomic limb to, in turn, create an artificial
+121 appendage that is designed either to support body weight or
+122 to improve or restore function or anatomical appearance, or
+123 both;
+124 (c) Observational gait analysis and clinical
+125 assessment of the requirements necessary to refine and
+126 mechanically fix the relative position of various parts of
+127 the prosthesis to maximize function, stability, and safety
+128 of the patient;
+129 (d) The provision and continuation of patient care in
+130 order to assess the prosthetic device's effect on the
+131 patient's tissues;
+132 (e) Assurance of proper fit and function of the
+133 prosthetic device by periodic evaluation; and
+
+SB 292 27
+134 (f) Any provision, repair, or replacement of a
+135 prosthetic device that is furnished or performed by:
+136 a. An accredited facility in comprehensive prosthetic
+137 services; or
+138 b. A health care provider licensed in this state and
+139 operating within the provider's scope of practice that
+140 allows the provider to provide prosthetic devices, supplies,
+141 or services;
+142 (12) "Utilization review", the same meaning given to
+143 the term in section 376.1350.
+144 2. Each health carrier or health benefit plan that
+145 offers or issues health benefit plans which are delivered,
+146 issued for delivery, continued, or renewed in this state on
+147 or after January 1, 2010, shall [offer] provide coverage for
+148 orthotic, prosthetic, and complex rehabilitation technology
+149 devices, supplies, and services, including [original] repair
+150 and replacement [devices, as prescribed by a physician
+151 acting within the scope of his or her practice]. Covered
+152 benefits shall be provided for more than one prosthesis,
+153 custom orthosis, or CRT device when medically necessary and
+154 shall be at least equal to the coverage provided under
+155 federal law for health insurance for the aged and disabled
+156 under 42 U.S.C. Sections 1395k, 1395l, and 1395m, but only
+157 to the extent consistent with this section, irrespective of
+158 cost sharing.
+159 [2. For the purposes of this section, "health carrier"
+160 and "health benefit plan" shall have the same meaning as
+161 defined in section 376.1350.]
+162 3. The amount of the benefit for orthotic, prosthetic,
+163 and complex rehabilitation technology devices and services
+164 under this section shall be no less than the annual and
+165 lifetime benefit maximums applicable to the basic health
+
+SB 292 28
+166 care services required to be provided under the health
+167 benefit plan. If the health benefit plan does not include
+168 any annual or lifetime maximums applicable to basic health
+169 care services, the amount of the benefit for orthotic,
+170 prosthetic, and complex rehabilitation technology devices
+171 and services shall not be subject to an annual or lifetime
+172 maximum benefit level. Any co-payment, coinsurance,
+173 deductible, and maximum out-of-pocket amount applied to the
+174 benefit for orthotic, prosthetic, and complex rehabilitation
+175 technology devices and services shall be no more than the
+176 most common amounts applied to the basic health care
+177 services required to be provided under the health benefit
+178 plan.
+179 4. A health carrier or health benefit plan may limit
+180 the benefits for, or alter the financial requirements for,
+181 out-of-network coverage of orthotic, prosthetic, and complex
+182 rehabilitation technology devices, except that the
+183 restrictions and requirements that apply to those benefits
+184 shall not be more restrictive than the financial
+185 requirements that apply to the out-of-network coverage for
+186 the basic health care services to be provided under the
+187 health benefit plan.
+188 5. A health carrier or health benefit plan shall not
+189 subject coverage for orthotic, prosthetic, and complex
+190 rehabilitation technology devices, supplies, and services to
+191 any limitations for preexisting conditions.
+192 6. A health carrier or health benefit plan shall cover
+193 orthotic, prosthetic, and complex rehabilitation technology
+194 devices when furnished under an order by a prescribing
+195 physician or licensed health care prescriber who has
+196 authority in this state to prescribe orthotic, prosthetic,
+197 and complex rehabilitation technology devices. The coverage
+
+SB 292 29
+198 for orthotic, prosthetic, and complex rehabilitation
+199 technology devices, supplies, accessories, and services
+200 shall include those devices or device systems, supplies,
+201 accessories, and services that are customized to the covered
+202 individual's needs for purposes of participating in normal
+203 life activities in any setting where these activities take
+204 place.
+205 7. A health carrier or health benefit plan shall cover
+206 orthotic, prosthetic, and complex rehabilitation technology
+207 devices determined by the enrollee's provider to be the most
+208 appropriate model that meets the medical, physical,
+209 functional, and environmental needs of the enrollee for
+210 purposes of participating in normal life activities in any
+211 setting where these activities take place; performing
+212 physical activities, as applicable, including, but not
+213 limited to, running, biking, and swimming; and maximizing
+214 the enrollee's whole-body health and function, including
+215 coverage of a high-performance wheelchair to achieve the
+216 enrollee's health goals.
+217 8. A health carrier or health benefit plan shall cover
+218 orthotic, prosthetic, and complex rehabilitation technology
+219 devices for showering or bathing.
+220 9. A health carrier or health benefit plan shall cover
+221 at least the following for an enrollee entitled to coverage
+222 of prostheses or orthoses:
+223 (1) One prosthesis or orthosis for daily use;
+224 (2) One prosthesis or orthosis designed for physical
+225 activity;
+226 (3) One prosthesis or orthosis for showering or
+227 bathing;
+228 (4) All materials and components necessary to use such
+229 prostheses, or custom orthoses; and
+
+SB 292 30
+230 (5) Instruction to the enrollee on using the
+231 prosthesis or custom orthosis.
+232 10. A health carrier or health benefit plan shall
+233 cover at least the following for an enrollee entitled to
+234 coverage of complex rehabilitation technology devices:
+235 (1) One wheelchair for daily use that meets the
+236 enrollee's needs for mobility and positioning;
+237 (2) One wheelchair for backup use;
+238 (3) One mobility assistive device for physical
+239 activity if medically necessary to enable the enrollee to
+240 engage in physical activities, as applicable, including, but
+241 not limited to, running, biking, swimming, and strength
+242 training, and to maximize the enrollee's whole-body health
+243 and lower or upper limb function;
+244 (4) All services and supplies necessary for the
+245 effective use of a complex rehabilitation technology device,
+246 including configuring, fitting, programming, adjusting, or
+247 adapting the particular device for use by a person,
+248 including the formulation of the device's design,
+249 fabrication, material, and component selection and
+250 measurements; and
+251 (5) Instruction to the enrollee on using the CRT
+252 device.
+253 11. Any provision of a complex rehabilitation
+254 technology device shall not be covered by a health carrier
+255 or health benefit plan for an enrollee under this section
+256 unless:
+257 (1) The complex rehabilitation technology device is
+258 furnished by an accredited complex rehabilitation technology
+259 device provider that employs at least one assistive
+260 technology professional who is certified and in good
+261 standing, without exception, by the Rehabilitation
+
+SB 292 31
+262 Engineering and Assistive Technology Society of North
+263 America (RESNA); who specializes in seating, positioning,
+264 and mobility; and who regularly receives a Form W-2 from the
+265 provider;
+266 (2) The enrollee receives an in-person assessment
+267 provided by the assistive technology professional employed
+268 by the accredited complex rehabilitation technology device
+269 provider as described in subdivision (1) of this subsection;
+270 and
+271 (3) The enrollee participates in an evaluation by a
+272 licensed or certified medical professional such as a
+273 physical therapist (PT), occupational therapist (OT), or
+274 other practitioner who has specific training and experience
+275 in rehabilitation wheelchair evaluations and that documents
+276 the medical necessity for the complex rehabilitation
+277 technology device and its specific features. The PT, OT, or
+278 practitioner shall have no financial relationship with the
+279 supplier or manufacturer of the device.
+280 12. A health carrier or health benefit plan may
+281 require prior authorization for orthotic, prosthetic, and
+282 complex rehabilitation technology devices, supplies, and
+283 services in the same manner and to the same extent as prior
+284 authorization is required for any other covered benefit.
+285 13. An entity shall not receive reimbursement from a
+286 state-sponsored health insurance program for orthotic,
+287 prosthetic, or complex rehabilitation technology devices
+288 unless the entity is accredited.
+289 14. Except as provided in subsection 15 of this
+290 section, the provisions of this section shall not apply to a
+291 supplemental insurance policy, including a life care
+292 contract, accident-only policy, specified disease policy,
+293 hospital policy providing a fixed daily benefit only,
+
+SB 292 32
+294 [Medicare supplement policy,] long-term care policy, short-
+295 term major medical policies of six months or less duration,
+296 or any other supplemental policy as determined by the
+297 director of the department of commerce and insurance.
+298 15. Notwithstanding section 376.998 or any other
+299 provision of law to the contrary, the provisions of this
+300 section shall apply to a Medicare supplement policy.
+1 376.1233. 1. An individual health plan that is
+2 delivered, issued for delivery, or renewed in this state
+3 that covers prostheses, custom orthoses, or CRT devices
+4 shall consider these benefits rehabilitative and
+5 habilitative services and devices for purposes of any state
+6 or federal requirement for coverage of essential health
+7 benefits.
+8 2. A health carrier or health benefit plan shall
+9 render utilization review determinations in a
+10 nondiscriminatory manner and shall not deny coverage for
+11 habilitative or rehabilitative benefits, including
+12 prosthetics, orthotics, or complex rehabilitation technology
+13 devices and services, solely on the basis of an enrollee's
+14 actual or perceived disability.
+15 3. A health carrier or health benefit plan shall not
+16 deny a prosthetic, orthotic, or complex rehabilitation
+17 technology benefit for an individual with a disability or
+18 complex medical condition, including, but not limited to,
+19 limb loss or absence, that would otherwise be covered for a
+20 nondisabled person seeking medical or surgical intervention
+21 to restore or maintain the ability to perform the same
+22 activities.
+23 4. A health benefit plan offered, issued, or renewed
+24 in this state that offers coverage for prosthetics, custom
+25 orthotic devices, and complex rehabilitation technology
+
+SB 292 33
+26 devices shall include language describing an enrollee's
+27 rights under subsections 1 and 2 of this section in its
+28 evidence of coverage and any benefit denial letters. Any
+29 denial of coverage shall be issued in writing with an
+30 explanation that contains clear reasoning and a description
+31 of how and why the request or claim does not meet medical
+32 necessity standards.
+33 5. A health carrier or health benefit plan that
+34 provides coverage for prosthetic, orthotic, or complex
+35 rehabilitation technology services shall ensure access to
+36 medically necessary clinical care and to prosthetic, custom
+37 orthotic, and complex rehabilitation technology devices from
+38 not less than three accredited prosthetic, custom orthotic,
+39 and complex rehabilitation technology device facilities or
+40 providers in the plan's provider network located in this
+41 state, including at least one small business, if any is
+42 located in this state. If medically necessary covered
+43 orthotics, prosthetics, and complex rehabilitation
+44 technology services are not available from an in-network
+45 provider, the health carrier or health benefit plan shall
+46 provide processes to refer a member to an out-of-network
+47 provider and shall fully reimburse the out-of-network
+48 provider at a mutually agreed-upon rate less member cost
+49 sharing determined on an in-network basis.
+50 6. If coverage for prosthetic, custom orthotic, or
+51 complex rehabilitation technology devices is provided,
+52 payment shall be made for the replacement of a prosthetic,
+53 custom orthotic, or complex rehabilitation technology device
+54 or for the replacement of any part of such devices, without
+55 regard to continuous use or useful lifetime restrictions, if
+56 an ordering health care provider determines that the
+
+SB 292 34
+57 provision of a replacement device, or a replacement part of
+58 a device, is necessary because:
+59 (1) Of a change in the physiological condition of the
+60 patient;
+61 (2) Of an irreparable change in the condition of the
+62 device or in a part of the device; or
+63 (3) The condition of the device, or the part of the
+64 device, requires repairs, and the cost of such repairs would
+65 be more than sixty percent of the cost of a replacement
+66 device or of the part being replaced.
+67 7. Confirmation from a prescribing health care
+68 provider may be required if the prosthetic, custom orthotic,
+69 or complex rehabilitation technology device or part being
+70 replaced is less than three years old.
+1 376.1234. 1. No later than August 1, 2028, the
+2 department of commerce and insurance shall publish a list of
+3 all insurance plans subject to the requirements outlined in
+4 sections 376.1232 to 376.1234 on its website and via a
+5 bulletin to insurance plans doing business in the state,
+6 unless otherwise required. Such information will be updated
+7 on an annual basis. No later than August 1, 2028, each
+8 health plan subject to this section shall issue a notice to
+9 its members and update members' evidence of coverage that
+10 sections 376.1232 to 376.1234 are in effect and applies to
+11 their plan. Before August 28, 2028, each health carrier
+12 that issues a health benefit plan providing coverage of
+13 orthotic, prosthetic, and complex rehabilitation technology
+14 devices, supplies, and services as required under sections
+15 376.1232 to 376.1234 shall report to the director of the
+16 department of commerce and insurance on its experience with
+17 the requirements of sections 376.1232 to 376.1234 for the
+18 first year following the effective date of this section.
+
+SB 292 35
+19 The report shall be in a form prescribed by the director and
+20 shall include the number of claims and the total amount of
+21 claims paid in this state for the services required by
+22 sections 376.1232 to 376.1234. The director shall aggregate
+23 this data in a report and submit the report to the house and
+24 senate standing committees having jurisdiction over health
+25 insurance matters before December 1, 2028.
+26 2. The director may promulgate any necessary rules and
+27 regulations to implement sections 376.1232 to 376.1234. Any
+28 rule or portion of a rule, as that term is defined in
+29 section 536.010, that is created under the authority
+30 delegated in this section shall become effective only if it
+31 complies with and is subject to all of the provisions of
+32 chapter 536 and, if applicable, section 536.028. This
+33 section and chapter 536 are nonseverable and if any of the
+34 powers vested with the general assembly pursuant to chapter
+35 536 to review, to delay the effective date, or to disapprove
+36 and annul a rule are subsequently held unconstitutional,
+37 then the grant of rulemaking authority and any rule proposed
+38 or adopted after August 28, 2027, shall be invalid and void.
+✓

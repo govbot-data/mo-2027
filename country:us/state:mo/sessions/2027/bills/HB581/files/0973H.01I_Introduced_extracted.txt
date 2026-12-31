@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 581
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE AMATO.
+0973H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 476, RSMo, by adding thereto one new section relating to confidentiality
+designations for certain eviction actions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 476, RSMo, is amended by adding thereto one new section, to be
+2 known as section 476.1038, to read as follows:
+476.1038. 1. If an eviction action under chapter 441, 534, or 535 is filed and the
+2 action is later voluntarily dismissed by the parties, involuntarily dismissed by the court,
+3 settled by the parties, or the court finds in favor of the defendant, the court shall
+4 designate the action as confidential and such action shall not be subject to public
+5 inspection or available on any statewide automated court management system. If a
+6 default judgment in favor of the plaintiff for an eviction action brought under chapter
+7 441, 534, or 535 is set aside or if the eviction action is reversed following a trial de novo
+8 in favor of the defendant, the action shall be designated as confidential and shall not be
+9 subject to public inspection or available on any statewide automated court management
+10 system.
+11 2. The court shall keep an index of cases that have been made confidential under
+12 this section. The index shall list only the name of the plaintiff and the case number of
+13 the eviction action. The index and documents related to the eviction action shall be
+14 confidential and shall be physically and electronically segregated in a manner that
+15 ensures confidentiality and that limits access only to authorized persons. The court may
+16 permit access to the index and the documents related to the eviction action for research
+17 purposes under the Missouri supreme court rules relating to public access to court
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 581 2
+18 records. The index and any documents made available by the court shall not include
+19 any personal identifying information about a tenant, including any personal identifying
+20 information listed in subsection 1 of section 509.520.
+�

@@ -1,0 +1,166 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 601
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GREEN (146).
+1903H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 565.030 and 565.035, RSMo, and to enact in lieu thereof two new sections
+relating to trial procedures for murder in the first degree.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 565.030 and 565.035, RSMo, are repealed and two new sections
+2 enacted in lieu thereof, to be known as sections 565.030 and 565.035, to read as follows:
+565.030. 1. Where murder in the first degree is charged but not submitted or where
+2 the state waives the death penalty, the submission to the trier and all subsequent proceedings
+3 in the case shall proceed as in all other criminal cases.
+4 2. Where murder in the first degree is submitted to the trier without a waiver of the
+5 death penalty, the trial shall proceed in two stages before the same trier. At the first stage the
+6 trier shall decide only whether the defendant is guilty or not guilty of any submitted offense.
+7 The issue of punishment shall not be submitted to the trier at the first stage. If an offense is
+8 charged other than murder in the first degree in a count together with a count of murder in the
+9 first degree, the trial judge shall assess punishment on any such offense according to law, after
+10 the defendant is found guilty of such offense and after he finds the defendant to be a prior
+11 offender pursuant to chapter 558.
+12 3. If murder in the first degree is submitted and the death penalty was not waived but
+13 the trier finds the defendant guilty of a lesser homicide, a second stage of the trial shall
+14 proceed as in all other criminal cases. The attorneys may then argue as in other criminal cases
+15 the issue of punishment, after which the trier shall assess and declare the punishment as in all
+16 other criminal cases.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 601 2
+17 4. (1) If the trier at the first stage of a trial where the death penalty was not waived
+18 finds the defendant guilty of murder in the first degree, a second stage of the trial shall
+19 proceed at which the only issue shall be the punishment to be assessed and declared. At this
+20 second stage, only a jury shall assess and declare punishment at death unless the
+21 defendant waives a jury trial. If a defendant waives a jury trial, the provisions of
+22 subdivision (4) of this subsection shall apply.
+23 (2) A jury shall not assess and declare punishment at death unless the jury
+24 unanimously makes each finding required by this subsection and unanimously agrees on
+25 the punishment at death.
+26 (3) If a jury is unable to unanimously agree on the punishment at death, the
+27 court shall assess and declare punishment at life imprisonment without eligibility for
+28 probation, parole, or release except by act of the governor and shall not impose a
+29 sentence of death.
+30 (4) A defendant may waive a jury trial as provided under subdivision (1) of this
+31 subsection only if the defendant, personally and in writing in open court after
+32 consultation with counsel, states that the defendant knowingly and voluntarily waives a
+33 trial by jury as to both guilt and punishment and the court finds on the record that the
+34 waiver is made knowingly and voluntarily and the defendant was advised that the court
+35 alone would decide guilt and punishment, including a sentence of death. A plea of guilty
+36 at the first stage of a trial shall not waive the assessment or declaration of punishment
+37 by a jury at the second stage of the trial. A prosecuting attorney shall not require a
+38 waiver of a jury under this subdivision as a condition of a plea agreement, and a waiver
+39 so required shall be invalid.
+40 (5) The provisions of subdivisions (1) to (4) of this subsection shall apply only to
+41 a trial or penalty-phase retrial that begins on or after August 28, 2027.
+42 (6) Evidence in aggravation and mitigation of punishment, including but not limited
+43 to evidence supporting any of the aggravating or mitigating circumstances listed in subsection
+44 2 or 3 of section 565.032, may be presented subject to the rules of evidence at criminal trials.
+45 Such evidence may include, within the discretion of the court, evidence concerning the
+46 murder victim and the impact of the offense upon the family of the victim and others.
+47 Rebuttal and surrebuttal evidence may be presented. The state shall be the first to proceed. If
+48 the trier is a jury it shall be instructed on the law. The attorneys may then argue the issue of
+49 punishment to the jury, and the state shall have the right to open and close the argument. The
+50 trier shall assess and declare the punishment at life imprisonment without eligibility for
+51 probation, parole, or release except by act of the governor:
+52 [(1)] (a) If the trier finds by a preponderance of the evidence that the defendant is
+53 intellectually disabled; or
+
+HB 601 3
+54 [(2)] (b) If the trier does not find beyond a reasonable doubt at least one of the
+55 statutory aggravating circumstances set out in subsection 2 of section 565.032; or
+56 [(3)] (c) If the trier concludes that there is evidence in mitigation of punishment,
+57 including but not limited to evidence supporting the statutory mitigating circumstances listed
+58 in subsection 3 of section 565.032, which is sufficient to outweigh the evidence in
+59 aggravation of punishment found by the trier; or
+60 [(4)] (d) If the trier decides under all of the circumstances not to assess and declare
+61 the punishment at death. If the trier is a jury it shall be so instructed.
+62
+63 If the trier assesses and declares the punishment at death it shall, in its findings or verdict, set
+64 out in writing the aggravating circumstance or circumstances listed in subsection 2 of section
+65 565.032 which it found beyond a reasonable doubt. If the trier is a jury, it shall be instructed
+66 before the case is submitted that if it is unable to [decide or] unanimously agree upon the
+67 punishment the court shall assess and declare the punishment at life imprisonment without
+68 eligibility for probation, parole, or release except by act of the governor or death. The court
+69 shall follow the same procedure as set out in this section whenever it is required to determine
+70 punishment for murder in the first degree.
+71 5. Upon written agreement of the parties and with leave of the court, the issue of the
+72 defendant's intellectual disability may be taken up by the court and decided prior to trial
+73 without prejudicing the defendant's right to have the issue submitted to the trier of fact as
+74 provided in subsection 4 of this section.
+75 6. As used in this section, the terms "intellectual disability" or "intellectually
+76 disabled" refer to a condition involving substantial limitations in general functioning
+77 characterized by significantly subaverage intellectual functioning with continual extensive
+78 related deficits and limitations in two or more adaptive behaviors such as communication,
+79 self-care, home living, social skills, community use, self-direction, health and safety,
+80 functional academics, leisure and work, which conditions are manifested and documented
+81 before eighteen years of age.
+82 7. The provisions of this section shall only govern offenses committed on or after
+83 August 28, 2001.
+565.035. 1. Whenever the death penalty is imposed in any case, and upon the
+2 judgment becoming final in the trial court, the sentence shall be reviewed on the record by the
+3 supreme court of Missouri. The circuit clerk of the court trying the case, within ten days after
+4 receiving the transcript, shall transmit the entire record and transcript to the supreme court
+5 together with a notice prepared by the circuit clerk and a report prepared by the trial judge.
+6 The notice shall set forth the title and docket number of the case, the name of the defendant
+7 and the name and address of his attorney, a narrative statement of the judgment, the offense,
+
+HB 601 4
+8 and the punishment prescribed. The report by the judge shall be in the form of a standard
+9 questionnaire prepared and supplied by the supreme court of Missouri.
+10 2. The supreme court of Missouri shall consider the punishment as well as any errors
+11 enumerated by way of appeal.
+12 3. With regard to the sentence, the supreme court shall determine:
+13 (1) Whether the sentence of death was imposed under the influence of passion,
+14 prejudice, or any other arbitrary factor; and
+15 (2) Whether the evidence supports the jury's or judge's finding of a statutory
+16 aggravating circumstance as enumerated in subsection 2 of section 565.032 and any other
+17 circumstance found;
+18 (3) Whether the sentence of death is excessive or disproportionate to the penalty
+19 imposed in similar cases, considering both the offense, the strength of the evidence and the
+20 defendant.
+21 4. Both the defendant and the state shall have the right to submit briefs within the
+22 time provided by the supreme court, and to present oral argument to the supreme court.
+23 5. The supreme court shall include in its decision a reference to those similar cases
+24 which it took into consideration. In addition to its authority regarding correction of errors, the
+25 supreme court, with regard to review of death sentences, shall be authorized to:
+26 (1) Affirm the sentence of death; or
+27 (2) Set the sentence aside and resentence the defendant to life imprisonment without
+28 eligibility for probation, parole, or release except by act of the governor; or
+29 (3) Set the sentence aside and remand the case for retrial of the punishment hearing.
+30 A new jury shall be selected or a jury may be waived [by agreement of both parties] as
+31 provided under subsection 4 of section 565.030 and [then] the punishment trial shall
+32 proceed in accordance with this chapter, with the exception that the evidence of the guilty
+33 verdict shall be admissible in the new trial together with the official transcript of any
+34 testimony and evidence properly admitted in each stage of the original trial where relevant to
+35 determine punishment.
+36 6. There shall be an assistant to the supreme court, who shall be an attorney appointed
+37 by the supreme court and who shall serve at the pleasure of the court. The court shall
+38 accumulate the records of all cases in which the sentence of death or life imprisonment
+39 without probation or parole was imposed after May 26, 1977, or such earlier date as the court
+40 may deem appropriate. The assistant shall provide the court with whatever extracted
+41 information the court desires with respect thereto, including but not limited to a synopsis or
+42 brief of the facts in the record concerning the offense and the defendant. The court shall be
+43 authorized to employ an appropriate staff, within the limits of appropriations made for that
+44 purpose, and such methods to compile such data as are deemed by the supreme court to be
+
+HB 601 5
+45 appropriate and relevant to the statutory questions concerning the validity of the sentence.
+46 The office of the assistant to the supreme court shall be attached to the office of the clerk of
+47 the supreme court for administrative purposes.
+48 7. In addition to the mandatory sentence review, there shall be a right of direct appeal
+49 of the conviction to the supreme court of Missouri. This right of appeal may be waived by the
+50 defendant. If an appeal is taken, the appeal and the sentence review shall be consolidated for
+51 consideration. The court shall render its decision on legal errors enumerated, the factual
+52 substantiation of the verdict, and the validity of the sentence.
+�

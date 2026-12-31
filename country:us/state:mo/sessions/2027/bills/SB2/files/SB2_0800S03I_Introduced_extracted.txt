@@ -1,0 +1,314 @@
+Title: 
+Official Title: 
+Source: versions - 0800S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 2
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+0800S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 67.307, 285.530, 513.605, and 577.675, RSMo, and to enact in lieu thereof
+seven new sections relating to illegal aliens, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 67.307, 285.530, 513.605, and
+2 577.675, RSMo, are repealed and seven new sections enacted in
+3 lieu thereof, to be known as sections 67.307, 285.530, 362.013,
+4 513.605, 577.675, 577.690, and 590.250, to read as follows:
+1 67.307. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Law enforcement officer", a sheriff or peace
+4 officer of a municipality with the duty and power of arrest
+5 for violation of the general criminal laws of the state or
+6 for violation of ordinances of municipalities;
+7 (2) "Municipality", any county, city, town, or village;
+8 (3) "Municipality official", any elected or appointed
+9 official or any law enforcement officer serving the
+10 municipality;
+11 (4) "Sanctuary policy", any municipality's order or
+12 ordinance, enacted or followed that:
+13 (a) Limits or prohibits any municipality official or
+14 person employed by the municipality from communicating or
+15 cooperating with federal agencies or officials to verify or
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 2 2
+16 report the immigration status of any alien within such
+17 municipality; or
+18 (b) Grants to illegal aliens the right to lawful
+19 presence or status within the municipality in violation of
+20 federal law.
+21 2. (1) No municipality shall enact or adopt any
+22 sanctuary policy. Any municipality that enacts or adopts a
+23 sanctuary policy:
+24 (a) Shall be ineligible for any moneys provided
+25 through grants administered by any state agency or
+26 department until the sanctuary policy is repealed or is no
+27 longer in effect; and
+28 (b) Shall be subject to a fine of twenty-five thousand
+29 five hundred dollars for each day on which the municipality
+30 has such sanctuary policy in effect.
+31 (2) Upon the complaint of any state resident regarding
+32 a specific government entity, agency, or political
+33 subdivision of this state or prior to the provision of funds
+34 or awarding of any grants to a government entity, agency, or
+35 political subdivision of this state, any member of the
+36 general assembly may request that the attorney general of
+37 the state of Missouri issue an opinion stating whether the
+38 government entity, agency, or political subdivision has
+39 current policies in contravention of this section.
+40 3. The governing body, sheriff, or chief of police of
+41 each municipality shall provide each law enforcement officer
+42 with written notice of their duty to cooperate with state
+43 and federal agencies and officials on matters pertaining to
+44 enforcement of state and federal laws governing immigration.
+45 4. This section shall become effective on January 1,
+46 2009.
+
+SB 2 3
+1 285.530. 1. No business entity or employer shall
+2 knowingly employ, hire for employment, or continue to employ
+3 an unauthorized alien to perform work within the state of
+4 Missouri.
+5 2. As a condition for the award of any contract or
+6 grant in excess of five thousand dollars by the state or by
+7 any political subdivision of the state to a business entity,
+8 or for any business entity receiving a state-administered or
+9 subsidized tax credit, tax abatement, or loan from the
+10 state, the business entity shall, by sworn affidavit and
+11 provision of documentation, affirm its enrollment and
+12 participation in a federal work authorization program with
+13 respect to the employees working in connection with the
+14 contracted services. Every such business entity shall also
+15 sign an affidavit affirming that it does not knowingly
+16 employ any person who is an unauthorized alien in connection
+17 with the contracted services. Any entity contracting with
+18 the state or any political subdivision of the state shall
+19 only be required to provide the affidavits required in this
+20 subsection to the state and any political subdivision of the
+21 state with which it contracts, on an annual basis. During
+22 or immediately after an emergency, the requirements of this
+23 subsection that a business entity enroll and participate in
+24 a federal work authorization program shall be suspended for
+25 fifteen working days. As used in this subsection,
+26 "emergency" includes the following natural and manmade
+27 disasters: major snow and ice storms, floods, tornadoes,
+28 severe weather, earthquakes, hazardous material incidents,
+29 nuclear power plant accidents, other radiological hazards,
+30 and major mechanical failures of a public utility facility.
+31 3. All [public] employers shall enroll and actively
+32 participate in a federal work authorization program.
+
+SB 2 4
+33 4. An employer [may enroll and participate in a
+34 federal work authorization program and] shall verify the
+35 employment eligibility of every employee in the employer's
+36 hire whose employment commences after the employer enrolls
+37 in a federal work authorization program. The employer shall
+38 retain a copy of the dated verification report received from
+39 the federal government. Any business entity that
+40 participates in such program shall have an affirmative
+41 defense that such business entity has not violated
+42 subsection 1 of this section.
+43 5. A general contractor or subcontractor of any tier
+44 shall be liable under sections 285.525 to 285.555 when such
+45 general contractor or subcontractor contracts with its
+46 direct subcontractor who violates subsection 1 of this
+47 section, if the general contractor or subcontractor has
+48 knowledge, as defined under 8 CFR 274a.1, of such
+49 violation. Upon notification by the attorney general of the
+50 alleged or suspected violation of sections 285.525 to
+51 285.555, the general contractor or subcontractor shall fully
+52 cooperate with any such investigation including, but not
+53 limited to, providing timely access to work sites or
+54 properties, copies of employment files and contracts, and
+55 any other contractor's records requested by the attorney
+56 general related to the alleged violation.
+1 362.013. 1. This section shall be known and may be
+2 cited as the "Citizens First Banking Act".
+3 2. Prior to opening an account for any customer, a
+4 bank shall take steps to ensure that the customer is a
+5 citizen of the United States.
+6 3. Nothing in this section shall be construed to
+7 require a bank to violate any provision of federal law,
+8 including the federal Bank Secrecy Act, 31 U.S.C. Section
+
+SB 2 5
+9 5311 et seq., and its implementing regulations, as amended
+10 and recodified from time to time.
+1 513.605. As used in sections 513.600 to 513.645,
+2 unless the context clearly indicates otherwise, the
+3 following terms mean:
+4 (1) (a) "Beneficial interest":
+5 a. The interest of a person as a beneficiary under any
+6 other trust arrangement pursuant to which a trustee holds
+7 legal or record title to real property for the benefit of
+8 such person; or
+9 b. The interest of a person under any other form of
+10 express fiduciary arrangement pursuant to which any other
+11 person holds legal or record title to real property for the
+12 benefit of such person;
+13 (b) "Beneficial interest" does not include the
+14 interest of a stockholder in a corporation or the interest
+15 of a partner in either a general partnership or limited
+16 partnership. A beneficial interest shall be deemed to be
+17 located where the real property owned by the trustee is
+18 located;
+19 (2) "Civil proceeding", any civil suit commenced by an
+20 investigative agency under any provision of sections 513.600
+21 to 513.645;
+22 (3) "Criminal activity" is the commission, attempted
+23 commission, conspiracy to commit, or the solicitation,
+24 coercion or intimidation of another person to commit any
+25 crime which is chargeable by indictment or information under
+26 the following Missouri laws:
+27 (a) Chapter 195, relating to drug regulations;
+28 (b) Chapter 301, relating to registration and
+29 licensing of motor vehicles;
+
+SB 2 6
+30 (c) Chapter 304, but relating only to felony
+31 violations of this chapter involving the use of a motor
+32 vehicle;
+33 (d) Chapter 311, but relating only to felony
+34 violations of this chapter committed by persons not duly
+35 licensed by the supervisor of liquor control;
+36 (e) Chapter 409, relating to regulation of securities;
+37 (f) Chapter 491, relating to witnesses;
+38 (g) Chapter 565, relating to offenses against the
+39 person;
+40 (h) Chapter 566, relating to sexual offenses;
+41 (i) Chapter 567, relating to prostitution;
+42 (j) Chapter 568, relating to offenses against the
+43 family;
+44 (k) Chapter 569, relating to robbery, arson, burglary
+45 and related offenses;
+46 (l) Chapter 570, relating to stealing and related
+47 offenses;
+48 (m) Chapter 571, relating to weapons offenses;
+49 (n) Chapter 572, relating to gambling;
+50 (o) Chapter 573, relating to pornography and related
+51 offenses;
+52 (p) Chapter 574, relating to offenses against public
+53 order;
+54 (q) Chapter 575, relating to offenses against the
+55 administration of justice;
+56 (r) Chapter 578, but only relating to offenses by a
+57 criminal street gang;
+58 (s) Section 577.690, relating to the offense of
+59 improper entry by an alien;
+
+SB 2 7
+60 (4) "Criminal proceeding", any criminal prosecution
+61 commenced by an investigative agency under any criminal law
+62 of this state;
+63 (5) "Investigative agency", the attorney general's
+64 office, or the office of any prosecuting attorney or circuit
+65 attorney;
+66 (6) "Pecuniary value":
+67 (a) Anything of value in the form of money, a
+68 negotiable instrument, a commercial interest, or anything
+69 else the primary significance of which is economic
+70 advantage; or
+71 (b) Any other property or service that has a value in
+72 excess of one hundred dollars;
+73 (7) "Real property", any estate or legal or equitable
+74 interest in land situated in this state or any interest in
+75 such real property, including, but not limited to, any lease
+76 or deed of trust upon such real property;
+77 (8) "Seizing agency", the agency which is the primary
+78 employer of the officer or agent seizing the property,
+79 including any agency in which one or more of the employees
+80 acting on behalf of the seizing agency is employed by the
+81 state of Missouri or any political subdivision of this state;
+82 (9) "Seizure", the point at which any law enforcement
+83 officer or agent discovers and exercises any control over
+84 property that an officer or agent has reason to believe was
+85 used or intended for use in the course of, derived from, or
+86 realized through criminal activity. Seizure includes but is
+87 not limited to preventing anyone found in possession of the
+88 property from leaving the scene of the investigation while
+89 in possession of the property;
+90 (10) (a) "Trustee":
+
+SB 2 8
+91 a. Any person who holds legal or record title to real
+92 property for which any other person has a beneficial
+93 interest; or
+94 b. Any successor trustee or trustees to any of the
+95 foregoing persons;
+96 (b) "Trustee" does not include the following:
+97 a. Any person appointed or acting as a personal
+98 representative under chapter 475 or under chapter 473;
+99 b. Any person appointed or acting as a trustee of any
+100 testamentary trust or as trustee of any indenture of trust
+101 under which any bonds are or are to be issued.
+1 577.675. 1. A person commits the offense of
+2 transportation, concealment, or inducement of an illegal
+3 alien if he or she knowingly:
+4 (1) Transports, moves, or attempts to transport or
+5 move any illegal alien;
+6 (2) Conceals, harbors, or shields or attempts to
+7 conceal, harbor, or shield an illegal alien from detection
+8 in any place in this state, including any building or any
+9 means of transportation, if the person knows or recklessly
+10 disregards the fact that the alien has come to, has entered,
+11 or remains in the United States in violation of law; or
+12 (3) Encourages or induces an illegal alien to come to
+13 or reside in this state.
+14 2. For purposes of this section, the term "illegal
+15 alien" means any illegal alien who is not lawfully present
+16 in the United States, according to the terms of 8 U.S.C.
+17 Section 1101, et seq., for the purposes of trafficking in
+18 violation of sections 566.200 to 566.215, drug trafficking
+19 in violation of sections 579.065 and 579.068, prostitution
+20 in violation of chapter 567, or employment.
+
+SB 2 9
+21 [2.] 3. The offense of transportation, concealment, or
+22 inducement of an illegal alien is a class D felony.
+23 [3.] 4. Nothing in this section shall be construed to
+24 deny any victim of an offense under sections 566.200 to
+25 566.215 of rights afforded by the federal Trafficking
+26 Victims Protection Act of 2000, Public Law 106-386, as
+27 amended.
+1 577.690. 1. A person commits the offense of improper
+2 entry by an alien if the person enters this state at any
+3 time when the person is in violation of 8 U.S.C. Section
+4 1325.
+5 2. The offense of improper entry by an alien is
+6 punishable by a fine of one hundred thousand dollars and
+7 shall be subject to an order of removal, as provided
+8 pursuant to subsection 3 of this section.
+9 3. An order of removal shall include all of the
+10 following:
+11 (1) The manner of transportation of the person to a
+12 port of entry, as defined by 19 CFR Part 101; and
+13 (2) The law enforcement officer or state agency
+14 responsible for monitoring compliance with the order.
+15 4. In lieu of continuing the prosecution of or
+16 entering an adjudication regarding the offense of improper
+17 entry, the court at any time after the person's appearance
+18 may, upon request, dismiss the charge pending against the
+19 person and issue an order of removal, as provided in
+20 subsection 3 of this section.
+21 5. The offense of improper entry by an alien shall be
+22 subject to the provisions of sections 513.600 to 513.645.
+23 6. Any law enforcement officer whose duty it is to
+24 enforce criminal laws of this state may, upon probable cause
+25 that a person has violated subsection 1 of this section,
+
+SB 2 10
+26 arrest or detain such person in a manner consistent with
+27 chapter 544.
+1 590.250. Any law enforcement officer or agency may
+2 enforce the provisions of immigration law found in Title 8
+3 of the United States Code that establish criminal penalties.
+✓

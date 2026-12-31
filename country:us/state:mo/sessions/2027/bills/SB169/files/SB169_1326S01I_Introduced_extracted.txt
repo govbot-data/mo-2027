@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - 1326S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 169
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR DEERING.
+1326S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 160, RSMo, by adding thereto one new section relating to the use of technology
+in schools.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 160, RSMo, is amended by adding thereto
+2 one new section, to be known as section 160.520, to read as
+3 follows:
+1 160.520. 1. No academic performance standard adopted
+2 by the state board of education under section 160.514 or
+3 other standard or requirement adopted by the state board of
+4 education or the department of elementary and secondary
+5 education shall require or have the effect of requiring any
+6 school to provide one-to-one instructional technology for
+7 students in kindergarten through grade eight.
+8 2. The state board of education and the department of
+9 elementary and secondary education shall not require any
+10 assessment authorized under section 160.518, section
+11 167.645, or any other provision of law to be administered
+12 using electronic instructional technology and shall ensure
+13 that any assessment required under section 160.518 or
+14 section 167.645 is readily available in paper form in
+15 sufficient quantities for all testing required by schools
+16 under such sections.
+✓

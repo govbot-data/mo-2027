@@ -1,0 +1,451 @@
+Title: 
+Official Title: 
+Source: versions - 0525S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 204
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+0525S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 455.050, 455.523, and 571.070, RSMo, and section 565.076 as enacted by house
+bill nos. 2637 & 3155 merged with senate bill no. 999, one hundred third general
+assembly, second regular session, and section 565.227 as enacted by house bill nos.
+2637 & 3155 merged with senate bill no. 999, one hundred third general assembly,
+second regular session, and to enact in lieu thereof five new sections relating to
+unlawful possession of firearms, with penalty provisions and an emergency clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 455.050, 455.523, and 571.070, RSMo,
+2 and section 565.076 as enacted by house bill nos. 2637 & 3155
+3 merged with senate bill no. 999, one hundred third general
+4 assembly, second regular session, and section 565.227 as
+5 enacted by house bill nos. 2637 & 3155 merged with senate bill
+6 no. 999, one hundred third general assembly, second regular
+7 session, are repealed and five new sections enacted in lieu
+8 thereof, to be known as sections 455.050, 455.523, 565.076,
+9 565.227, and 571.070, to read as follows:
+1 455.050. 1. Any full or ex parte order of protection
+2 granted pursuant to sections 455.010 to 455.085 shall be to
+3 protect the petitioner from cyberstalking, domestic
+4 violence, stalking, or sexual assault and may include such
+5 terms as the court reasonably deems necessary to ensure the
+6 petitioner's safety, including but not limited to:
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 204 2
+7 (1) Temporarily enjoining the respondent from
+8 committing or threatening to commit cyberstalking, domestic
+9 violence, molesting, stalking, sexual assault, or disturbing
+10 the peace of the petitioner, including violence against a
+11 pet;
+12 (2) Temporarily enjoining the respondent from entering
+13 the premises of the dwelling unit of the petitioner when the
+14 dwelling unit is:
+15 (a) Jointly owned, leased or rented or jointly
+16 occupied by both parties; or
+17 (b) Owned, leased, rented or occupied by petitioner
+18 individually; or
+19 (c) Jointly owned, leased, rented or occupied by
+20 petitioner and a person other than respondent; provided,
+21 however, no spouse shall be denied relief pursuant to this
+22 section by reason of the absence of a property interest in
+23 the dwelling unit; or
+24 (d) Jointly occupied by the petitioner and a person
+25 other than respondent; provided that the respondent has no
+26 property interest in the dwelling unit; or
+27 (3) Temporarily enjoining the respondent from
+28 communicating with the petitioner in any manner or through
+29 any medium.
+30 2. Mutual orders of protection are prohibited unless
+31 both parties have properly filed written petitions and
+32 proper service has been made in accordance with sections
+33 455.010 to 455.085.
+34 3. When the court has, after a hearing for any full
+35 order of protection, issued an order of protection, it may,
+36 in addition:
+37 (1) Award custody of any minor child born to or
+38 adopted by the parties when the court has jurisdiction over
+
+SB 204 3
+39 such child and no prior order regarding custody is pending
+40 or has been made, and the best interests of the child
+41 require such order be issued;
+42 (2) Establish a visitation schedule that is in the
+43 best interests of the child;
+44 (3) Award child support in accordance with supreme
+45 court rule 88.01 and chapter 452;
+46 (4) Award maintenance to petitioner when petitioner
+47 and respondent are lawfully married in accordance with
+48 chapter 452;
+49 (5) Order respondent to make or to continue to make
+50 rent or mortgage payments on a residence occupied by the
+51 petitioner if the respondent is found to have a duty to
+52 support the petitioner or other dependent household members;
+53 (6) Order the respondent to pay the petitioner's rent
+54 at a residence other than the one previously shared by the
+55 parties if the respondent is found to have a duty to support
+56 the petitioner and the petitioner requests alternative
+57 housing;
+58 (7) Order that the petitioner be given temporary
+59 possession of specified personal property, such as
+60 automobiles, checkbooks, keys, and other personal effects;
+61 (8) Prohibit the respondent from transferring,
+62 encumbering, or otherwise disposing of specified property
+63 mutually owned or leased by the parties;
+64 (9) Order the respondent to participate in a court-
+65 approved counseling program designed to help batterers stop
+66 violent behavior or to participate in a substance abuse
+67 treatment program;
+68 (10) Order the respondent to pay a reasonable fee for
+69 housing and other services that have been provided or that
+
+SB 204 4
+70 are being provided to the petitioner by a shelter for
+71 victims of domestic violence;
+72 (11) Order the respondent to pay court costs;
+73 (12) Order the respondent to pay the cost of medical
+74 treatment and services that have been provided or that are
+75 being provided to the petitioner as a result of injuries
+76 sustained to the petitioner by an act of domestic violence
+77 committed by the respondent;
+78 (13) Award possession and care of any pet, along with
+79 any moneys necessary to cover medical costs that may have
+80 resulted from abuse of the pet.
+81 4. If the court issues, after a hearing for any full
+82 order of protection, an order of protection, the court shall
+83 also:
+84 (1) Prohibit the respondent from knowingly possessing
+85 or purchasing any firearm while the order is in effect;
+86 (2) Inform the respondent of such prohibition in
+87 writing and, if the respondent is present, orally; and
+88 (3) Forward the order to the Missouri state highway
+89 patrol so that the Missouri state highway patrol can update
+90 the respondent's record in the National Instant Criminal
+91 Background Check System (NICS). Upon receiving an order
+92 under this subsection, the Missouri state highway patrol
+93 shall notify the Federal Bureau of Investigation within
+94 twenty-four hours.
+95 5. A verified petition seeking orders for maintenance,
+96 support, custody, visitation, payment of rent, payment of
+97 monetary compensation, possession of personal property,
+98 prohibiting the transfer, encumbrance, or disposal of
+99 property, or payment for services of a shelter for victims
+100 of domestic violence, shall contain allegations relating to
+101 those orders and shall pray for the orders desired.
+
+SB 204 5
+102 [5.] 6. In making an award of custody, the court shall
+103 consider all relevant factors including the presumption that
+104 the best interests of the child will be served by placing
+105 the child in the custody and care of the nonabusive parent,
+106 unless there is evidence that both parents have engaged in
+107 abusive behavior, in which case the court shall not consider
+108 this presumption but may appoint a guardian ad litem or a
+109 court-appointed special advocate to represent the children
+110 in accordance with chapter 452 and shall consider all other
+111 factors in accordance with chapter 452.
+112 [6.] 7. The court shall grant to the noncustodial
+113 parent rights to visitation with any minor child born to or
+114 adopted by the parties, unless the court finds, after
+115 hearing, that visitation would endanger the child's physical
+116 health, impair the child's emotional development or would
+117 otherwise conflict with the best interests of the child, or
+118 that no visitation can be arranged which would sufficiently
+119 protect the custodial parent from further domestic
+120 violence. The court may appoint a guardian ad litem or
+121 court-appointed special advocate to represent the minor
+122 child in accordance with chapter 452 whenever the custodial
+123 parent alleges that visitation with the noncustodial parent
+124 will damage the minor child.
+125 [7.] 8. The court shall make an order requiring the
+126 noncustodial party to pay an amount reasonable and necessary
+127 for the support of any child to whom the party owes a duty
+128 of support when no prior order of support is outstanding and
+129 after all relevant factors have been considered, in
+130 accordance with Missouri supreme court rule 88.01 and
+131 chapter 452.
+132 [8.] 9. The court may grant a maintenance order to a
+133 party for a period of time, not to exceed one hundred eighty
+
+SB 204 6
+134 days. Any maintenance ordered by the court shall be in
+135 accordance with chapter 452.
+136 [9.] 10. (1) The court may, in order to ensure that a
+137 petitioner can maintain an existing wireless telephone
+138 number or numbers, issue an order, after notice and an
+139 opportunity to be heard, directing a wireless service
+140 provider to transfer the billing responsibility for and
+141 rights to the wireless telephone number or numbers to the
+142 petitioner, if the petitioner is not the wireless service
+143 accountholder.
+144 (2) (a) The order transferring billing responsibility
+145 for and rights to the wireless telephone number or numbers
+146 to the petitioner shall list the name and billing telephone
+147 number of the accountholder, the name and contact
+148 information of the person to whom the telephone number or
+149 numbers will be transferred, and each telephone number to be
+150 transferred to that person. The court shall ensure that the
+151 contact information of the petitioner is not provided to the
+152 accountholder in proceedings held under this chapter.
+153 (b) Upon issuance, a copy of the full order of
+154 protection shall be transmitted, either electronically or by
+155 certified mail, to the wireless service provider's
+156 registered agent listed with the secretary of state, or
+157 electronically to the email address provided by the wireless
+158 service provider. Such transmittal shall constitute
+159 adequate notice for the wireless service provider acting
+160 under this section and section 455.523.
+161 (c) If the wireless service provider cannot
+162 operationally or technically effectuate the order due to
+163 certain circumstances, the wireless service provider shall
+164 notify the petitioner within three business days. Such
+
+SB 204 7
+165 circumstances shall include, but not be limited to, the
+166 following:
+167 a. The accountholder has already terminated the
+168 account;
+169 b. The differences in network technology prevent the
+170 functionality of a device on the network; or
+171 c. There are geographic or other limitations on
+172 network or service availability.
+173 (3) (a) Upon transfer of billing responsibility for
+174 and rights to a wireless telephone number or numbers to the
+175 petitioner under this subsection by a wireless service
+176 provider, the petitioner shall assume all financial
+177 responsibility for the transferred wireless telephone number
+178 or numbers, monthly service costs, and costs for any mobile
+179 device associated with the wireless telephone number or
+180 numbers.
+181 (b) This section shall not preclude a wireless service
+182 provider from applying any routine and customary
+183 requirements for account establishment to the petitioner as
+184 part of this transfer of billing responsibility for a
+185 wireless telephone number or numbers and any devices
+186 attached to that number or numbers including, but not
+187 limited to, identification, financial information, and
+188 customer preferences.
+189 (4) This section shall not affect the ability of the
+190 court to apportion the assets and debts of the parties as
+191 provided for in law, or the ability to determine the
+192 temporary use, possession, and control of personal property.
+193 (5) No cause of action shall lie against any wireless
+194 service provider, its officers, employees, or agents, for
+195 actions taken in accordance with the terms of a court order
+196 issued under this section.
+
+SB 204 8
+197 (6) As used in this section and section 455.523, a
+198 "wireless service provider" means a provider of commercial
+199 mobile service under Section 332(d) of the Federal
+200 Communications Act of 1934 (47 U.S.C. Section 332).
+1 455.523. 1. Any full order of protection granted
+2 under sections 455.500 to 455.538 shall be to protect the
+3 victim from domestic violence, including danger to the
+4 child's pet, stalking, and sexual assault may include such
+5 terms as the court reasonably deems necessary to ensure the
+6 petitioner's safety, including but not limited to:
+7 (1) Temporarily enjoining the respondent from
+8 committing domestic violence or sexual assault, threatening
+9 to commit domestic violence or sexual assault, stalking,
+10 molesting, or disturbing the peace of the victim;
+11 (2) Temporarily enjoining the respondent from entering
+12 the family home of the victim, except as specifically
+13 authorized by the court;
+14 (3) Temporarily enjoining the respondent from
+15 communicating with the victim in any manner or through any
+16 medium, except as specifically authorized by the court.
+17 2. If the court issues, after a hearing for any full
+18 order of protection, an order of protection, the court shall
+19 also:
+20 (1) Prohibit the respondent from knowingly possessing
+21 or purchasing any firearm while the order is in effect;
+22 (2) Inform the respondent of such prohibition in
+23 writing and, if the respondent is present, orally; and
+24 (3) Forward the order to the Missouri state highway
+25 patrol so that the Missouri state highway patrol can update
+26 the respondent's record in the National Instant Criminal
+27 Background Check System (NICS). Upon receiving an order
+28 under this subsection, the Missouri state highway patrol
+
+SB 204 9
+29 shall notify the Federal Bureau of Investigation within
+30 twenty-four hours.
+31 3. When the court has, after hearing for any full
+32 order of protection, issued an order of protection, it may,
+33 in addition:
+34 (1) Award custody of any minor child born to or
+35 adopted by the parties when the court has jurisdiction over
+36 such child and no prior order regarding custody is pending
+37 or has been made, and the best interests of the child
+38 require such order be issued;
+39 (2) Award visitation;
+40 (3) Award child support in accordance with supreme
+41 court rule 88.01 and chapter 452;
+42 (4) Award maintenance to petitioner when petitioner
+43 and respondent are lawfully married in accordance with
+44 chapter 452;
+45 (5) Order respondent to make or to continue to make
+46 rent or mortgage payments on a residence occupied by the
+47 victim if the respondent is found to have a duty to support
+48 the victim or other dependent household members;
+49 (6) Order the respondent to participate in a court-
+50 approved counseling program designed to help stop violent
+51 behavior or to treat substance abuse;
+52 (7) Order the respondent to pay, to the extent that he
+53 or she is able, the costs of his or her treatment, together
+54 with the treatment costs incurred by the victim;
+55 (8) Order the respondent to pay a reasonable fee for
+56 housing and other services that have been provided or that
+57 are being provided to the victim by a shelter for victims of
+58 domestic violence;
+59 (9) Order a wireless service provider, in accordance
+60 with the process, provisions, and requirements set out in
+
+SB 204 10
+61 subdivisions (1) to (6) of subsection [9] 10 of section
+62 455.050, to transfer the billing responsibility for and
+63 rights to the wireless telephone number or numbers of any
+64 minor children in the petitioner's care to the petitioner,
+65 if the petitioner is not the wireless service accountholder;
+66 (10) Award possession and care of any pet, along with
+67 any moneys necessary to cover medical costs that may have
+68 resulted from abuse of the pet.
+1 565.076. 1. A person commits the offense of domestic
+2 assault in the fourth degree if the act involves a domestic
+3 victim, as the term "domestic victim" is defined under
+4 section 565.002, and:
+5 (1) The person attempts to cause or recklessly causes
+6 bodily harm to such domestic victim;
+7 (2) With criminal negligence the person causes bodily
+8 harm to such domestic victim by means of a deadly weapon or
+9 dangerous instrument;
+10 (3) The person purposely places such domestic victim
+11 in apprehension of immediate bodily harm by any means;
+12 (4) The person recklessly engages in conduct which
+13 creates a substantial risk of death or great bodily harm to
+14 such domestic victim;
+15 (5) The person knowingly causes physical contact with
+16 such domestic victim knowing he or she will regard the
+17 contact as offensive; or
+18 (6) The person knowingly attempts to cause or causes
+19 the isolation of such domestic victim by unreasonably and
+20 substantially restricting or limiting his or her access to
+21 other persons, telecommunication devices or transportation
+22 for the purpose of isolation.
+23 2. The offense of domestic assault in the fourth
+24 degree is a class A misdemeanor, unless the person has
+
+SB 204 11
+25 previously been found guilty of the offense of domestic
+26 assault, of any assault offense under this chapter, or of
+27 any offense against a domestic victim committed in violation
+28 of any county or municipal ordinance in any state, any state
+29 law, any federal law, or any military law which if committed
+30 in this state two or more times would be a violation of this
+31 section, in which case it is a class E felony. The offenses
+32 described in this subsection may be against the same
+33 domestic victim or against different domestic victims.
+34 3. Upon a conviction for the offense of domestic
+35 assault in the fourth degree, the court shall forward the
+36 record of conviction to the Missouri state highway patrol so
+37 that the Missouri state highway patrol can update the
+38 respondent's record in the National Instant Criminal
+39 Background Check System (NICS). Upon receiving a record
+40 under this subsection, the Missouri state highway patrol
+41 shall notify the Federal Bureau of Investigation within
+42 twenty-four hours.
+1 565.227. 1. A person commits the offense of stalking
+2 in the second degree if he or she knowingly engages in a
+3 course of conduct directed at a specific person or
+4 technological abuse conduct which would cause a reasonable
+5 person under the circumstances to feel harassed, terrified,
+6 or intimidated.
+7 2. This section shall not apply to activities of
+8 federal, state, county, or municipal law enforcement
+9 officers conducting investigations of any violation of
+10 federal, state, county, or municipal law.
+11 3. Any law enforcement officer may arrest, without a
+12 warrant, any person he or she has probable cause to believe
+13 has violated the provisions of this section.
+
+SB 204 12
+14 4. The offense of stalking in the second degree is a
+15 class A misdemeanor, unless the defendant has previously
+16 been found guilty of a violation of this section or section
+17 565.225, or of any offense committed in another jurisdiction
+18 which, if committed in this state, would be chargeable or
+19 indictable as a violation of any offense listed in this
+20 section or section 565.225, or unless the victim is
+21 intentionally targeted as a law enforcement officer, as
+22 defined in section 556.061, or the victim is targeted
+23 because he or she is a relative within the second degree of
+24 consanguinity or affinity to a law enforcement officer, in
+25 which case stalking in the second degree is a class E felony.
+26 5. Upon a conviction for the offense of stalking in
+27 the second degree, the court shall forward the record of
+28 conviction to the Missouri state highway patrol so that the
+29 Missouri state highway patrol can update the respondent's
+30 record in the National Instant Criminal Background Check
+31 System (NICS). Upon receiving a record under this
+32 subsection, the Missouri state highway patrol shall notify
+33 the Federal Bureau of Investigation within twenty-four hours.
+1 571.070. 1. A person commits the offense of unlawful
+2 possession of a firearm if such person knowingly has any
+3 firearm in his or her possession and:
+4 (1) Such person has been convicted of a felony under
+5 the laws of this state, or of a crime under the laws of any
+6 state or of the United States which, if committed within
+7 this state, would be a felony; [or]
+8 (2) Such person is a fugitive from justice, is
+9 habitually in an intoxicated or drugged condition, or is
+10 currently adjudged mentally incompetent;
+11 (3) Such person has been convicted of a misdemeanor
+12 offense of domestic violence under the laws of this state,
+
+SB 204 13
+13 or of a crime under the laws of any state or of the United
+14 States that, if committed in this state, would be a
+15 misdemeanor offense of domestic violence; or
+16 (4) Such person is subject to an order of protection
+17 granted under sections 455.010 to 455.095 or sections
+18 455.500 to 455.538 that was issued after a hearing of which
+19 the person had actual notice and at which the person had an
+20 opportunity to participate or subject to an equivalent order
+21 issued under the laws of another state or the United States.
+22 2. Unlawful possession of a firearm is a class C
+23 felony, unless a person has been convicted of a dangerous
+24 felony as defined in section 556.061, or the person has a
+25 prior conviction for unlawful possession of a firearm in
+26 which case it is a class B felony.
+27 3. The provisions of subdivision (1) of subsection 1
+28 of this section shall not apply to the possession of an
+29 antique firearm.
+30 4. As used in this section, "misdemeanor offense of
+31 domestic violence" means:
+32 (1) Domestic assault in the fourth degree under
+33 section 565.076;
+34 (2) Stalking in the second degree under section
+35 565.227; or
+36 (3) Any misdemeanor offense committed by a family or
+37 household member of the victim as defined in section 455.010
+38 that involves the use or attempted use of physical force or
+39 the threatened use of a deadly weapon.
+1 Section B. Because immediate action is necessary to
+2 protect victims of domestic violence from future acts of
+3 domestic violence, section A of this act is deemed necessary
+4 for the immediate preservation of the public health,
+5 welfare, peace, and safety, and is hereby declared to be an
+
+SB 204 14
+6 emergency act within the meaning of the constitution, and
+7 section A of this act shall be in full force and effect upon
+8 its passage and approval.
+✓

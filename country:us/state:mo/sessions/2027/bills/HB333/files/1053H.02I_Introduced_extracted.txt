@@ -1,0 +1,97 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 333
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HRUZA.
+1053H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 376, RSMo, by adding thereto two new sections relating to health
+insurance.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 376, RSMo, is amended by adding thereto two new sections, to be
+2 known as sections 376.464 and 376.2120, to read as follows:
+376.464. 1. As used in this section, terms shall have the same meanings given to
+2 them in section 376.1350, except that the term "health carrier" shall also include any
+3 MO HealthNet managed care organization and any health services corporation or
+4 health maintenance organization as defined in chapter 354.
+5 2. No health carrier shall directly or indirectly impose any penalty, fee, reduction
+6 in reimbursement, change in network status, or other adverse action on an in-network
+7 health care provider based in whole or in part on the provision of a health care service
+8 by an out-of-network health care provider.
+9 3. (1) No health carrier shall, by contract, written policy, or procedure, reduce
+10 the payment of a negotiated rate for evaluation and management or procedural services
+11 furnished by a participating provider that are otherwise covered services solely because
+12 the provider also billed other health care services, including but not limited to minor
+13 procedures, on the same day as the evaluation and management or procedural services.
+14 (2) Any provision of a participating provider agreement that allows for a
+15 reduction in reimbursement as prohibited by this subsection shall be void and
+16 unenforceable.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 333 2
+17 (3) With respect to an enrollee in a health benefit plan under which the health
+18 carrier or utilization review entity provides only administrative services, the obligations
+19 created by this subsection shall be limited to recommending to the third-party payer
+20 that coverage and payment are required to be authorized in accordance with the
+21 prohibitions set forth in this subsection.
+376.2120. 1. As used in this section, terms shall have the same meanings given to
+2 them in section 376.1350, except that the term "health carrier" shall also include any
+3 MO HealthNet managed care organization and any health services corporation or
+4 health maintenance organization as defined in chapter 354.
+5 2. No contract issued, amended, continued, or renewed on or after August 28,
+6 2027, between a health carrier and an enrollee, or between a health carrier and a health
+7 care provider for the provision of health care services to enrollees, shall authorize the
+8 health carrier to modify or add to the contract, including any manual, policy, protocol,
+9 procedure, program, or other document referred to in the contract, except that the
+10 contract, manual, policy, protocol, procedure, program, or other document may be
+11 modified or added to the contract if:
+12 (1) The modification or addition is:
+13 (a) Subsequently negotiated and agreed to in writing by the parties to the
+14 contract;
+15 (b) Required by or necessary to comply with applicable state or federal law,
+16 regulation, or order;
+17 (c) Made to reflect changes to the uniform format and standard medical code
+18 sets promulgated by the department of commerce and insurance in accordance with
+19 subsection 7 of section 376.384;
+20 (d) Made to reflect changes to the Medicare or MO HealthNet fee schedule; or
+21 (e) Made solely to correct typographical or clerical errors or to update contact
+22 information, mailing addresses, or web addresses, and does not affect reimbursement,
+23 coverage, benefits, or any obligation of the provider or enrollee; and
+24 (2) The modification or addition is made readily available to each party in an
+25 electronic format at or before the time the amendment takes effect and for the duration
+26 for which claims may be submitted for reimbursement under the contract.
+27 3. Except as otherwise provided in subsection 2 of this section, for contracts
+28 issued, amended, continued, or renewed on or after August 28, 2027, between a health
+29 carrier and an enrollee, or between a health carrier and a health care provider for the
+30 provision of health care services to enrollees, no manual, policy, protocol, procedure,
+31 program, or other document shall be binding upon the provider or enrollee unless it is
+32 referred to in the contract, is in effect at the time the contract is executed or issued, and
+
+HB 333 3
+33 is made readily available to each party in an electronic format at or before the time the
+34 contract is executed or issued and for the duration for which claims may be submitted
+35 for reimbursement under the contract.
+36 4. No health carrier shall directly or indirectly deny coverage for a health care
+37 service; deny, reduce, or otherwise adjust payment for a claim; or impose any penalty,
+38 fee, change in network status, or other adverse action on a health care provider or
+39 enrollee based in whole or in part on any manual, policy, protocol, procedure, program,
+40 or other document that is not binding under this section.
+41 5. Requirements under this section that a contract or document be made readily
+42 available to each party in an electronic format shall be satisfied by the health carrier
+43 providing each party with electronic access to a copy of the contract or document
+44 without amendments and, for purposes of modifications and additions, with electronic
+45 access to a copy of the contract or document with any amendments indicated by
+46 underlining and bolding any added language and by visually striking through any
+47 deleted language.
+48 6. Any contractual provision waiving or violating the provisions of this section
+49 shall be null and void as against the public policy of this state.
+�

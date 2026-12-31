@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - 1109S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 357
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1109S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 476, RSMo, by adding thereto one new section relating to confidentiality of
+eviction actions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 476, RSMo, is amended by adding thereto
+2 one new section, to be known as section 476.1023, to read as
+3 follows:
+1 476.1023. 1. When an eviction action is brought
+2 pursuant to chapter 441, 534, or 535 and the eviction action
+3 is subsequently voluntarily dismissed by the parties,
+4 involuntarily dismissed by the court, settled by the
+5 parties, or if the court finds in favor of the defendant,
+6 the court shall designate the eviction action as
+7 confidential and shall not be subject to public inspection
+8 or availability on any statewide court automation system.
+9 If a default judgment in favor of the plaintiff of an
+10 eviction action brought pursuant to chapter 441, 534, or 535
+11 is set aside or if an eviction action brought under chapter
+12 441, 534, or 535 is reversed following a trial de novo in
+13 favor of the defendant, the eviction action shall be
+14 designated as confidential and shall not be subject to
+15 public inspection or availability on any statewide court
+16 automation system.
+
+SB 357 2
+17 2. The court shall keep an index of cases that have
+18 been made confidential under this section. The index shall
+19 list only the name of the plaintiff and the case number of
+20 each eviction action made confidential. The index and
+21 documents related to the eviction actions shall be
+22 confidential and shall be physically and electronically
+23 segregated in a manner that ensures confidentiality and that
+24 limits access only to authorized persons. The court may
+25 permit access to the index and documents related to the
+26 action for research purposes pursuant to the Missouri
+27 supreme court rules relating to public access to court
+28 records. The index and any documents made available by the
+29 court may not include any personal identifying information
+30 about the defendant, including any personal identifying
+31 information listed in subsection 1 of section 509.520.
+✓

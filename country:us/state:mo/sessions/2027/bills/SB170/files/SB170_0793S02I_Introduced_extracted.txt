@@ -1,0 +1,178 @@
+Title: 
+Official Title: 
+Source: versions - 0793S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 170
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR DEERING.
+0793S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 161, RSMo, by adding thereto six new sections relating to regulation of public
+school districts.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 161, RSMo, is amended by adding thereto
+2 six new sections, to be known as sections 161.2300, 161.2302,
+3 161.2303, 161.2304, 161.2305, and 161.2306, to read as follows:
+1 161.2300. 1. Sections 161.2300 to 161.2306 shall be
+2 known and may be cited as the "Missouri Rural Schools
+3 Freedom and Accountability Act of 2027".
+4 2. As used in sections 161.2300 to 161.2306, the
+5 following terms mean:
+6 (1) "Department", the department of elementary and
+7 secondary education;
+8 (2) "Duplicative information", current information
+9 that is already retained by or available to the department,
+10 or that the department requests on overlapping collection
+11 dates for different purposes, or that is retained by other
+12 state entities that are legally authorized to make such
+13 information available to the department.
+14 3. Beginning July 1, 2028, before the department or
+15 state board of education adopts a new rule applicable to
+16 public school districts, the department shall publish a
+
+SB 170 2
+17 district-level fiscal and administrative and workload impact
+18 statement. The statement shall:
+19 (1) Estimate one-time and recurring costs, staff
+20 hours, technology needs, and any available funding;
+21 (2) Separately identify likely effects on school
+22 districts with fewer than one thousand resident pupils;
+23 (3) Identify less burdensome alternatives considered;
+24 (4) Explain the necessity of the rule; and
+25 (5) Provide information on how any burdens on school
+26 districts are minimized.
+27 4. The department shall maintain a publicly accessible
+28 online index of all statements and findings published under
+29 this section.
+1 161.2302. 1. Beginning with the 2028-29 school year,
+2 the department shall:
+3 (1) Inventory recurring data submissions from school
+4 districts for the purpose of identifying and reducing the
+5 department's requests for duplicative information to the
+6 extent permitted by state and federal law; and
+7 (2) Simplify all data submissions by using a single
+8 submission of common data elements, prepopulating reports
+9 from existing state records available to the department, and
+10 establishing uniform definitions and a coordinated annual
+11 reporting calendar.
+12 2. Beginning with the 2029-30 school year, no school
+13 district shall be required to submit information to the
+14 department that is identical or substantially similar to
+15 duplicative information identified pursuant to subsection 1
+16 of this section unless a legal requirement or documented
+17 data quality need makes such submission necessary.
+18 3. Nothing in this section limits public access to
+19 records otherwise required to be publicly accessible by law
+
+SB 170 3
+20 or restricts the collection of data necessary for student
+21 safety, financial reporting, civil rights, or federal
+22 compliance.
+1 161.2303. 1. A public school district with fewer than
+2 one thousand resident pupils, as measured by the most
+3 recently certified enrollment data, may request a waiver
+4 from or modification of a rule that imposes a
+5 disproportionate burden. Two or more eligible school
+6 districts may submit a joint application.
+7 2. An application submitted under this section shall
+8 identify the requirement requested to be waived or modified,
+9 describe the proposed alternative, estimate administrative
+10 savings, and explain how the alternative will preserve
+11 student outcomes, fiscal accountability, and transparency.
+12 The applicant or applicants shall provide public notice and
+13 an opportunity for comment before submission.
+14 3. The state board of education shall approve or deny
+15 a complete application within sixty days of receipt. A
+16 denial shall state specific reasons in writing. The state
+17 board of education's failure to approve or deny an
+18 application within sixty days shall not constitute approval
+19 of such application. The applicant may request expedited
+20 reconsideration of an application that was not approved.
+21 4. A waiver granted under this section may remain in
+22 effect for up to five school years and may be renewed after
+23 review of results.
+24 5. This section supplements, and does not repeal or
+25 modify, the state board of education's authority to issue
+26 waivers pursuant to the provisions of sections 161.210 and
+27 161.214. Waivers issued pursuant to sections 161.210 and
+28 161.214 shall remain subject to their applicable terms. A
+29 school district that requests a waiver under this section
+
+SB 170 4
+30 may separately request a waiver pursuant to section 161.210
+31 or 161.214, as applicable, subject to the provisions of this
+32 section and of sections 161.210 and 161.214.
+33 6. No waiver granted under this section shall limit or
+34 restrict compliance with federal law or requirements
+35 relating to statewide assessments, student health and
+36 safety, civil rights, special education, mandatory financial
+37 audits, open meetings or records laws, or statutory teacher
+38 certification and tenure protections. No waiver granted
+39 under this section shall diminish rights guaranteed to
+40 students, parents, or employees by state or federal law.
+1 161.2304. 1. Except where state or federal law
+2 expressly provides otherwise, a local board of education
+3 shall retain authority over school district administrative
+4 organization, locally selected instructional materials,
+5 staffing assignments, scheduling, and operational practices.
+6 2. The department shall not condition discretionary
+7 approvals or technical assistance on a school district's
+8 adoption of a preferred local administrative model unless
+9 necessary to satisfy an identified legal requirement or an
+10 adopted statewide accountability standard.
+11 3. Nothing in this section modifies the state board of
+12 education's constitutional authority to supervise
+13 instruction in public schools, modifies accreditation
+14 standards established by law, or authorizes noncompliance
+15 with applicable law.
+1 161.2305. 1. No later than January 1, 2028, the
+2 department shall establish a recurring review of department-
+3 imposed administrative mandates affecting public school
+4 districts. Each mandate shall be reviewed at least once
+5 every three years for necessity, duplication, measurable
+
+SB 170 5
+6 benefit, cost, and potential flexibility for school
+7 districts with fewer than one thousand resident pupils.
+8 2. The review required by this section shall be
+9 coordinated with the existing periodic review of
+10 administrative rules required by section 536.175, and shall
+11 not replace or modify such review.
+12 3. No later than December 1, 2028, and annually
+13 thereafter, the department shall deliver to the governor and
+14 general assembly and post publicly on the department's
+15 website a report identifying:
+16 (1) Department mandates eliminated, consolidated,
+17 simplified, or retained;
+18 (2) Waiver requests and dispositions;
+19 (3) Estimated district savings; and
+20 (4) Recommendations requiring legislative action.
+21 4. In conducting the review, the department shall
+22 solicit input from rural and small school district
+23 administrators, as well as from teachers, locally elected
+24 school boards, parents, and relevant statewide education
+25 associations.
+1 161.2306. 1. The department shall implement the
+2 provisions of sections 161.2300 to 161.2306 using existing
+3 personnel, information systems, and appropriations to the
+4 extent practicable and shall prioritize reductions in
+5 administrative expenditures.
+6 2. Nothing in sections 161.2300 to 161.2306:
+7 (1) Requires or authorizes school district
+8 consolidation;
+9 (2) Reduces state school funding entitlements;
+10 (3) Waives state or federal student assessment
+11 requirements; or
+
+SB 170 6
+12 (4) Limits compliance with laws concerning student
+13 safety, civil rights, special education, financial audits,
+14 or public transparency.
+✓

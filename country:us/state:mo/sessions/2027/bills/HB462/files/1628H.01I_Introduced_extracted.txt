@@ -1,0 +1,137 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 462
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PHELPS.
+1628H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 191.592, RSMo, and to enact in lieu thereof one new section relating to a
+graduate medical education grant program.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 191.592, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 191.592, to read as follows:
+191.592. 1. For purposes of this section, the following terms mean:
+2 (1) "Department", the department of health and senior services;
+3 (2) "Eligible entity", an entity that operates a physician graduatemedical [residency]
+4 education program in this state and that is accredited by the Accreditation Council for
+5 Graduate Medical Education or that intends to develop a graduate medical education
+6 program that is accredited by the Accreditation Council for Graduate Medical
+7 Education;
+8 (3) "General primary care and psychiatry", family medicine, general internal
+9 medicine, general pediatrics, internal medicine-pediatrics, general obstetrics and gynecology,
+10 or general psychiatry;
+11 (4) "Grant-funded residency position", a position that is accredited by the
+12 Accreditation Council for Graduate Medical Education, that is established as a result of
+13 funding awarded to an eligible entity for the purpose of establishing an additional medical
+14 resident position beyond the currently existing medical resident positions, and that is within
+15 the fields of general primary care and psychiatry. Such position shall end when the medical
+16 residency funding under this section is completed or when the resident in the medical grant-
+17 funded residency position is no longer employed by the eligible entity, whichever is earlier;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 462 2
+18 (5) "Participating medical resident", an individual who is a medical school graduate
+19 with a doctor of medicine degree or doctor of osteopathic medicine degree, who is
+20 participating in a postgraduate training program at an eligible entity, and who is filling a
+21 grant-funded residency position.
+22 2. (1) Subject to appropriation, the department shall establish a [medical residency]
+23 graduate medical education grant program to award grants to eligible entities for the
+24 purpose of establishing [and funding] new or expanding existing general primary care and
+25 psychiatry medical residency [positions] programs in this state and [continuing] funding
+26 new graduate medical education positions. Subject to appropriation, if the grant
+27 increases the number of residency positions for existing residency programs, the
+28 department shall continue the funding of such new [residency] positions for the duration of
+29 the funded residency.
+30 (2) (a) Funding shall be available for up to three years for programs to expand
+31 or establish new programs.
+32 (b) Funding shall be available for three years for residency positions in family
+33 medicine, general internal medicine, and general pediatrics.
+34 [(b)] (c) Funding shall be available for four years for residency positions in general
+35 obstetrics and gynecology, internal medicine-pediatrics, and general psychiatry.
+36 3. (1) There is hereby created in the state treasury the "Graduate Medical
+37 [Residency] Education Grant Program Fund". Moneys in the fund shall be used to
+38 implement and fund grants to eligible entities.
+39 (2) The graduate medical [residency] education grant program fund shall include
+40 funds appropriated by the general assembly, reimbursements from awarded eligible entities
+41 that were not able to fill the residency position or positions with an individual medical
+42 resident or residents or used less than anticipated in developing or expanding their
+43 program, and any gifts, contributions, grants, or bequests received from federal, private, or
+44 other sources.
+45 (3) The state treasurer shall be custodian of the fund. In accordance with sections
+46 30.170 and 30.180, the state treasurer may approve disbursements. The fund shall be a
+47 dedicated fund and, upon appropriation, moneys in the fund shall be used solely as provided
+48 in this section.
+49 (4) Notwithstanding the provisions of section 33.080 to the contrary, any moneys
+50 remaining in the fund at the end of the biennium shall not revert to the credit of the general
+51 revenue fund.
+52 (5) The state treasurer shall invest moneys in the fund in the same manner as other
+53 funds are invested. Any interest and moneys earned on such investments shall be credited to
+54 the fund.
+
+HB 462 3
+55 4. Subject to appropriation, the department shall expend moneys in the graduate
+56 medical [residency] education grant program fund in the following order:
+57 (1) Necessary costs of the department to implement this section;
+58 (2) Funding of [grant-funded residency positions of individuals in the fourth year of
+59 their residency, as applicable to residents in general obstetrics and gynecology, internal
+60 medicine-pediatrics, and general psychiatry] program expansion and new program
+61 development grants that will create programs eligible for federal reimbursement
+62 through Medicare or Medicaid;
+63 (3) Funding of [grant-funded residency positions of individuals in the third year of
+64 their residency;
+65 (4) Funding of grant-funded residency positions of individuals in the second year of
+66 their residency;
+67 (5) Funding of grant-funded residency positions of individuals in the first year of their
+68 residency] a technical assistance center to support all graduate medical education
+69 programs in this state to sustain and improve their programs; and
+70 [(6)] (4) The establishment of new grant-funded residency positions at awarded
+71 eligible entities.
+72 5. The department shall establish criteria to evaluate which eligible entities shall be
+73 awarded grants for new grant-funded residency positions and for program expansion and
+74 new program development, criteria for determining the amount and duration of grants, the
+75 contents of the grant application, procedures and timelines by which eligible entities may
+76 apply for grants, and all other rules needed to implement the purposes of this section. Such
+77 criteria shall include a preference for eligible entities located in areas of highest need for
+78 general primary care and psychiatric care physicians, as determined by the health professional
+79 shortage area score.
+80 6. Eligible entities that receive grants under this section shall:
+81 (1) Agree to supplement awarded funds under this section, if necessary, to establish or
+82 maintain a grant-funded residency position for the duration of the funded resident's medical
+83 residency or to develop or expand a graduate medical education program; and
+84 (2) Agree to abide by other requirements imposed by rule.
+85 7. For grants to establish new residency positions, annual funding per participating
+86 medical resident shall be limited to:
+87 (1) Direct graduate medical education costs including, but not limited to:
+88 (a) Salaries and benefits for residents, faculty, and program staff;
+89 (b) Malpractice insurance, licenses, and other required fees; and
+90 (c) Program administration and educational materials; and
+
+HB 462 4
+91 (2) Indirect costs of graduate medical education necessary to meet the standards of
+92 the Accreditation Council for Graduate Medical Education.
+93 8. No new grant-funded residency positions under this section shall be established
+94 after the tenth fiscal year in which grants are awarded. However, any residency positions
+95 funded under this section may continue to be funded until the completion of the resident's
+96 medical residency.
+97 9. The department shall submit an annual report to the general assembly regarding the
+98 implementation of the program developed under this section.
+99 10. The department may promulgate all necessary rules and regulations for the
+100 administration of this section. Any rule or portion of a rule, as that term is defined in section
+101 536.010, that is created under the authority delegated in this section shall become effective
+102 only if it complies with and is subject to all of the provisions of chapter 536 and, if applicable,
+103 section 536.028. This section and chapter 536 are nonseverable and if any of the powers
+104 vested with the general assembly pursuant to chapter 536 to review, to delay the effective
+105 date, or to disapprove and annul a rule are subsequently held unconstitutional, then the grant
+106 of rulemaking authority and any rule proposed or adopted after July 6, 2023, shall be invalid
+107 and void.
+108 11. The provisions of this section shall expire on January 1, 2038.
+�

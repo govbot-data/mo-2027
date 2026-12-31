@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 627
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE JONES.
+1670H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 407.100 and 407.110, RSMo, and to enact in lieu thereof two new sections
+relating to punitive damages, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 407.100 and 407.110, RSMo, are repealed and two new sections
+2 enacted in lieu thereof, to be known as sections 407.100 and 407.110, to read as follows:
+407.100. 1. Whenever it appears to the attorney general that a person has engaged in,
+2 is engaging in, or is about to engage in any method, act, use, practice or solicitation, or any
+3 combination thereof, declared to be unlawful by this chapter, the attorney general may seek
+4 and obtain, in an action in a circuit court, an injunction prohibiting such person from
+5 continuing such methods, acts, uses, practices, or solicitations, or any combination thereof, or
+6 engaging therein, or doing anything in furtherance thereof.
+7 2. In any action under subsection 1 of this section, and pursuant to the provisions of
+8 the Missouri Rules of Civil Procedure, the attorney general may seek and obtain temporary
+9 restraining orders, preliminary injunctions, temporary receivers, and the sequestering of any
+10 funds or accounts if the court finds that funds or property may be hidden or removed from the
+11 state or that such orders or injunctions are otherwise necessary.
+12 3. If the court finds that the person has engaged in, is engaging in, or is about to
+13 engage in any method, act, use, practice or solicitation, or any combination thereof, declared
+14 to be unlawful by this chapter, it may make such orders or judgments as may be necessary to
+15 prevent such person from employing or continuing to employ, or to prevent the recurrence of,
+16 any prohibited methods, acts, uses, practices or solicitations, or any combination thereof,
+17 declared to be unlawful by this chapter.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 627 2
+18 4. The court, in its discretion, may enter an order of restitution, payable to the state, as
+19 may be necessary to restore to any person who has suffered any ascertainable loss, including,
+20 but not limited to, any moneys or property, real or personal, which may have been acquired by
+21 means of any method, act, use, practice or solicitation, or any combination thereof, declared
+22 to be unlawful by this chapter. It shall be the duty of the attorney general to distribute such
+23 funds to those persons injured. Such funds may or may not be interest-bearing accounts, but
+24 any interest which accrues to any such account shall be sent at least annually by the attorney
+25 general to the director of revenue to be deposited in the state treasury to the credit of the state
+26 general revenue fund.
+27 5. The court, in its discretion, may appoint a receiver to ensure the conformance to
+28 any orders issued under subsection 3 of this section or to ensure the payment of any damages
+29 ordered under subsection 4 of this section.
+30 6. The court may award to the state a civil penalty of not more than [one] five
+31 thousand dollars per violation; except that, if the person who would be liable for such penalty
+32 shows, by a preponderance of the evidence, that a violation resulted from a bona fide error
+33 notwithstanding the maintenance of procedures reasonably adopted to avoid the error, no civil
+34 penalties shall be imposed.
+35 7. Any action under this section may be brought in the county in which the defendant
+36 resides, in which the violation alleged to have been committed occurred, or in which the
+37 defendant has his principal place of business.
+38 8. The attorney general is authorized to enter into consent judgments or consent
+39 injunctions with or without admissions of violations of this chapter. Violation of any such
+40 consent judgment or consent injunction shall be treated as a violation under section 407.110.
+41 9. The attorney general is entitled to a jury trial for any actions brought under
+42 this section.
+43 10. The court, in its discretion, may award punitive damages.
+407.110. Any person who violates the terms of an injunction, an order to make
+2 restitution, or any other judgment or order issued under section 407.100 shall forfeit and pay
+3 to the state a civil penalty of not more than [five] ten thousand dollars per violation. For the
+4 purposes of this section, the circuit court of a county issuing an injunction or restitutionary
+5 order shall retain jurisdiction, and the cause shall be continued, and in such cases the attorney
+6 general acting in the name of the state may petition for recovery of civil penalties.
+�

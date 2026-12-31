@@ -1,0 +1,125 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 542
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE SHAWAN.
+0738H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 578.009 and 578.024, RSMo, and to enact in lieu thereof two new sections
+relating to offenses involving animals, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 578.009 and 578.024, RSMo, are repealed and two new sections
+2 enacted in lieu thereof, to be known as sections 578.009 and 578.024, to read as follows:
+578.009. 1. A person commits the offense of animal neglect if he or she:
+2 (1) Has custody or ownership of an animal and fails to provide adequate care; [or]
+3 (2) Has custody or ownership of an animal, excluding livestock as defined in
+4 section 265.300, and fails to provide adequate control; or
+5 (3) Knowingly abandons an animal in any place without making provisions for its
+6 adequate care or adequate control.
+7 2. The offense of animal neglect is a class C misdemeanor unless the person:
+8 (1) Has previously been found guilty of an offense under this section[,] or an offense
+9 in another jurisdiction [which] that would constitute an offense under this section, in which
+10 case it is a class B misdemeanor;
+11 (2) Fails to provide adequate care or adequate control and that failure results in
+12 property damage of another, in which case it is a class B misdemeanor; however, if such
+13 damage exceeds seven hundred fifty dollars, it is a class E felony;
+14 (3) Fails to provide adequate care or adequate control and that failure results in
+15 physical injury to a person, in which case it is a class A misdemeanor;
+16 (4) Fails to provide adequate care or adequate control and that failure results in
+17 serious physical injury to a person, in which case it is a class E felony; or
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 542 2
+18 (5) Fails to provide adequate care or adequate control and that failure results in
+19 death to a person, in which case it is a class D felony.
+20 3. [All fines and penalties for a first finding of guilt under this section may be waived
+21 by the court if the person found guilty of animal neglect shows that adequate, permanent
+22 remedies for the neglect have been made. Reasonable costs incurred for the care and
+23 maintenance of neglected animals may not be waived. This section shall not apply to the
+24 provisions of section 578.007 or chapter 272.
+25 4.] In addition to any other penalty imposed by this section, the court may order a
+26 person found guilty of animal neglect to pay all reasonable costs and expenses necessary for:
+27 (1) The care and maintenance of neglected animals within the person's custody or
+28 ownership;
+29 (2) The disposal of any dead or diseased animals within the person's custody or
+30 ownership;
+31 (3) The reduction of resulting organic debris affecting the immediate area of the
+32 neglect; and
+33 (4) The avoidance or minimization of any public health risks created by the neglect of
+34 the animals.
+35 4. Nothing in this section shall be construed to apply to the acts or facilities
+36 exempted under section 578.007.
+578.024. 1. A person commits the offense of keeping a dangerous dog if he or she
+2 owns or possesses a dog that has [previously bitten a person or a domestic animal without
+3 provocation and that dog bites any person on a subsequent occasion]:
+4 (1) Bitten any person, domestic animal, or livestock without provocation on one
+5 occasion; or
+6 (2) Previously bitten a person, a domestic animal, or livestock without
+7 provocation, or causes physical injury to a person or domestic animal without
+8 provocation, and that dog bites any person, domestic animal, or livestock, or causes
+9 physical injury to any person, on a subsequent occasion.
+10 2. The offense of keeping a dangerous dog is an infraction under subdivision (1) of
+11 subsection 1 of this section, or a class B misdemeanor under subdivision (2) of subsection
+12 1 of this section, unless [such] the subsequent attack:
+13 (1) Results in serious physical injury to any person or death of a domestic animal
+14 or livestock, in which case[,] it is a class A misdemeanor; or
+15 (2) Results in serious physical injury to any person or death of a domestic animal
+16 or livestock and any previous attack also resulted in serious physical injury to any person or
+17 death of a domestic animal or livestock, in which case[,] it is a class E felony; or
+18 (3) Results in the death of any person, in which case[,] it is a class D felony.
+
+HB 542 3
+19 3. In addition to the penalty included in subsection 2 of this section, if any dog that
+20 has [previously bitten a person or a domestic animal without provocation bites any person on
+21 a subsequent occasion] a qualifying previous bite or physical injury described in
+22 subdivision (2) of subsection 1 of this section bites or causes physical injury to a person
+23 or bites a domestic animal or livestock, on a subsequent occasion, or if a dog that [has not
+24 previously bitten a person] does not have a qualifying previous incident attacks and causes
+25 serious physical injury to or the death of any human, domestic animal, or livestock, the dog
+26 shall be seized immediately by an animal control authority or by the county sheriff. The dog
+27 shall be impounded and held for ten business days after the owner or possessor is given
+28 written notification and thereafter destroyed.
+29 4. The owner or possessor of the dog that has been impounded may file a written
+30 appeal to the circuit court to contest the impoundment and destruction of such dog. The
+31 owner or possessor shall provide notice of the filing of the appeal to the animal control
+32 authority or county sheriff who seized the dog. If the owner or possessor files such an appeal
+33 and provides proper notice, the dog shall remain impounded and shall not be destroyed while
+34 such appeal is pending and until the court issues an order for the destruction of the dog. The
+35 court shall hold a disposition hearing within thirty days of the filing of the appeal to
+36 determine whether such dog shall be humanely destroyed. The court may order the owner or
+37 possessor of the dog to pay the costs associated with the animal's keeping and care during the
+38 pending appeal.
+39 5. Notwithstanding any provision of sections 273.033 and 273.036, section 578.022
+40 and this section to the contrary, if a dog attacks or bites a person who is engaged in or
+41 attempting to engage in a criminal activity at the time of the attack, the owner or possessor is
+42 not guilty of any crime specified under this section or section 273.036, and is not civilly liable
+43 under this section or section 273.036, nor shall such dog be destroyed as provided in
+44 subsection 3 of this section, nor shall such person engaged in or attempting to engage in a
+45 criminal activity at the time of the attack be entitled to the defenses set forth in section
+46 273.033. For purposes of this section "criminal activity" shall not include the act of trespass
+47 upon private property under section 569.150 as long as the trespasser does not otherwise
+48 engage in, attempt to engage in, or have intent to engage in other criminal activity nor shall it
+49 include any trespass upon private property by a person under the age of twelve under section
+50 569.140.
+51 6. The court may order the owner or possessor of the dog to pay:
+52 (1) Any medical bill of a person, a domestic animal, or livestock resulting from
+53 being bitten or from physical injury by the dog; or
+54 (2) The replacement cost of the domestic animal or livestock if such bite or
+55 attack results in the death of a domestic animal or livestock.
+
+HB 542 4
+56 7. A person may use force, including deadly force, reasonably necessary to stop a
+57 dog that is attacking or presents an imminent threat of death or serious physical injury
+58 to a person, domestic animal, or livestock.
+59 8. For purposes of this section, "physical injury" and "serious physical injury"
+60 have the same meaning as defined in section 556.061.
+�
