@@ -1,0 +1,103 @@
+Title: 
+Official Title: 
+Source: versions - 0105S.04I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 343
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+0105S.04I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 510.120, RSMo, and to enact in lieu thereof one new section relating to automatic
+stays of proceedings for members of the general assembly.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 510.120, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 510.120,
+3 to read as follows:
+1 510.120. 1. This section shall be known and may be
+2 cited as the "Duty First Act".
+3 2. During the period beginning January first and
+4 ending June first of each year, or whenever the general
+5 assembly is in session, there shall be an automatic stay of
+6 all administrative and court proceedings in which any member
+7 of the general assembly has filed a written notice with the
+8 court or administrative hearing officer and with all parties
+9 to the proceeding that the member is:
+10 (1) A necessary witness;
+11 (2) A party to the action; [or]
+12 (3) The initial attorney for any party; or [has filed]
+13 (4) The lead attorney as designated by an entry of
+14 appearance [as an attorney for any party more than forty-
+15 five days prior to the filing of the written notice under
+16 this subsection].
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 343 2
+17 3. Upon a notice for an automatic stay under
+18 subsection 1 of this section, the stay shall take effect
+19 immediately upon the filing of the notice without requiring
+20 a separate court order and without a hearing on the notice.
+21 The granting of the stay shall not be subject to judicial
+22 discretion.
+23 [2.] 4. The stay created by this section shall apply
+24 to all trials, motions, hearings, discovery responses,
+25 depositions, responses to motions, docket calls, and any
+26 other proceedings before any trial court or administrative
+27 tribunal, including municipal courts. The stay shall also
+28 apply to any order requiring the member to serve as a juror
+29 whenever the general assembly is in session.
+30 [3.] 5. The stay created by this section shall not
+31 apply:
+32 (1) If the member waives the protections of this stay
+33 in the form of a written memorandum filed with the trial
+34 court or administrative tribunal;
+35 (2) To any proceedings under chapter 288;
+36 (3) To any proceedings involving a request for
+37 injunctive relief; or
+38 (4) To any proceeding in which the member is charged
+39 with a felony or a class A misdemeanor.
+40 [4.] 6. The court of appeals shall have original
+41 jurisdiction over any application for termination or
+42 modification of the stay.
+43 [5.] 7. In all civil cases or administrative
+44 proceedings or in criminal cases pending in this state at
+45 any time when the general assembly is in veto session,
+46 special session, or holding out-of-session committee
+47 hearings, it shall be a sufficient cause for such
+48 continuance if it shall appear to the court, by written
+
+SB 343 3
+49 notice, that any party applying for such continuance, or any
+50 attorney, solicitor or counsel of such party is a member of
+51 either house of the general assembly, and in actual
+52 attendance on the out-of-session committee hearings, special
+53 session, or veto session of the same, and that the
+54 attendance of such party, attorney, solicitor or counsel is
+55 necessary to a fair and proper trial or other proceeding in
+56 such suit; and on the filing of such notice the court shall
+57 continue such suit and any and all motions or other
+58 proceedings therein, of every kind and nature, including the
+59 taking of depositions and discovery responses, and thereupon
+60 no trial or other proceedings of any kind or nature shall be
+61 had therein until the adjournment or recess for three days
+62 or more of the special session or veto session of the
+63 general assembly, nor for one day before or after or the day
+64 of any out-of-session committee hearings. Such notice shall
+65 be sufficient, if made within two days of the out-of-session
+66 committee hearings, special session, or veto session of the
+67 general assembly, showing that at the time of making the
+68 same such party, attorney, solicitor or counsel is scheduled
+69 to be in actual attendance upon such out-of-session
+70 committee hearings, special session, or veto session of the
+71 general assembly.
+72 8. A stay created by this section shall not be
+73 construed as conferring a personal privilege upon any member
+74 of the general assembly.
+✓

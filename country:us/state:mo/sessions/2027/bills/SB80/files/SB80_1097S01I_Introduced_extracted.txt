@@ -1,0 +1,348 @@
+Title: 
+Official Title: 
+Source: versions - 1097S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 80
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR DEERING.
+1097S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 453.030 and 453.070, RSMo, and to enact in lieu thereof three new sections
+relating to adoption.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 453.030 and 453.070, RSMo, are
+2 repealed and three new sections enacted in lieu thereof, to be
+3 known as sections 210.488, 453.030, and 453.070, to read as
+4 follows:
+1 210.488. 1. (1) A licensed child-placing agency
+2 shall give prospective adoptive parents a written disclosure
+3 of reasonably anticipated adoption expenses prior to
+4 accepting any consideration for adoption placement
+5 services. Such disclosure shall separately identify the
+6 following:
+7 (a) Agency and placement fees;
+8 (b) Home study fees;
+9 (c) Legal fees;
+10 (d) Biological parent legal expenses;
+11 (e) Permissible biological parent living expenses;
+12 (f) Medical expenses;
+13 (g) Counseling expenses;
+14 (h) Court costs;
+15 (i) Postplacement supervision expenses;
+16 (j) Administrative fees; and
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 80 2
+17 (k) Other reasonably anticipated expenses.
+18 (2) The disclosure shall include an estimated total
+19 cost, refundable and nonrefundable charges, circumstances
+20 giving rise to additional charges, and financial obligations
+21 if a placement does not occur.
+22 (3) Any material increase in anticipated fees shall be
+23 disclosed in writing before additional charges are incurred,
+24 except where immediate action is reasonably necessary to
+25 protect health or safety.
+26 (4) Each agency shall make its standard fee schedule
+27 available on its website and available to prospective
+28 adoptive parents.
+29 2. No child-placing agency shall:
+30 (1) Knowingly impose undisclosed fees or materially
+31 misrepresent adoption-related expenses;
+32 (2) Require prospective adoptive parents to pay
+33 duplicative administrative, application, or placement fees
+34 solely because an anticipated placement did not occur; and
+35 (3) Charge a second full administrative or placement
+36 fee without an itemized written explanation showing that the
+37 additional fee reflects new services, actual expenses, or
+38 other reasonable costs not previously compensated.
+39 3. If a placement does not occur and prospective
+40 adoptive parents continue with the same child-placing
+41 agency, the agency shall:
+42 (1) Credit previously paid fees for services not yet
+43 performed toward subsequent placement services;
+44 (2) Recognize completed services, assessments, and
+45 requirements that remain current and applicable;
+46 (3) Not charge for substantially identical completed
+47 services unless additional work is reasonably necessary; and
+
+SB 80 3
+48 (4) Provide a written accounting of payments, services
+49 performed, available credits, and anticipated new charges.
+50 4. An agency may assess reasonable additional fees for:
+51 (1) New services actually performed;
+52 (2) Updates required by state or federal law;
+53 (3) Material household changes;
+54 (4) Additional placement-specific services;
+55 (5) Documented third-party expenses not recoverable or
+56 transferable; and
+57 (6) Other necessary, reasonable, disclosed, and
+58 nonduplicative expenses.
+59 5. The provisions of this section shall not be
+60 construed to require the disclosure of any confidential
+61 information concerning a child, biological parent, or
+62 adoptive parent.
+63 6. A child-placing agency that fails to comply with
+64 the provisions of this section shall be subject to license
+65 revocation by the children's division.
+1 453.030. 1. In all cases the approval of the court of
+2 the adoption shall be required and such approval shall be
+3 given or withheld as the welfare of the person sought to be
+4 adopted may, in the opinion of the court, demand.
+5 2. The written consent of the person to be adopted
+6 shall be required in all cases where the person sought to be
+7 adopted is fourteen years of age or older, except where the
+8 court finds that such child has not sufficient mental
+9 capacity to give the same. In a case involving a child
+10 under fourteen years of age, the guardian ad litem shall
+11 ascertain the child's wishes and feelings about his or her
+12 adoption by conducting an interview or interviews with the
+13 child, if appropriate based on the child's age and maturity
+
+SB 80 4
+14 level, which shall be considered by the court as a factor in
+15 determining if the adoption is in the child's best interests.
+16 3. With the exceptions specifically enumerated in
+17 section 453.040, when the person sought to be adopted is
+18 under the age of eighteen years, the written consent of the
+19 following persons shall be required and filed in and made a
+20 part of the files and record of the proceeding:
+21 (1) The mother of the child;
+22 (2) Any man who:
+23 (a) Is presumed to be the father pursuant to
+24 subdivision (1), (2), or (3) of subsection 1 of section
+25 210.822; or
+26 (b) Has filed an action to establish his paternity in
+27 a court of competent jurisdiction no later than fifteen days
+28 after the birth of the child and has served a copy of the
+29 petition on the mother in accordance with section 506.100; or
+30 (c) Filed with the putative father registry pursuant
+31 to section 192.016 a notice of intent to claim paternity or
+32 an acknowledgment of paternity either prior to or within
+33 fifteen days after the child's birth, and has filed an
+34 action to establish his paternity in a court of competent
+35 jurisdiction no later than fifteen days after the birth of
+36 the child; and
+37 (3) The child's current adoptive parents or other
+38 legally recognized mother and father.
+39 Upon request by the petitioner and within one business day
+40 of such request, the clerk of the local court shall verify
+41 whether such written consents have been filed with the court.
+42 4. The written consent required in subdivisions (2)
+43 and (3) of subsection 3 of this section may be executed
+44 before or after the birth of the child or before or after
+
+SB 80 5
+45 the commencement of the adoption proceedings, and shall be
+46 executed in front of a judge or acknowledged before a notary
+47 public. If consent is executed in front of a judge, it
+48 shall be the duty of the judge to advise the consenting
+49 birth parent of the consequences of the consent. In lieu of
+50 such acknowledgment, the signature of the person giving such
+51 written consent shall be witnessed by the signatures of at
+52 least two adult persons whose signatures and addresses shall
+53 be plainly written thereon. The two adult witnesses shall
+54 not be the prospective adoptive parents or any attorney
+55 representing a party to the adoption proceeding other than
+56 the attorney representing the party signing the consent.
+57 The notary public or witnesses shall verify the identity of
+58 the party signing the consent. Notwithstanding any other
+59 provision of law to the contrary, a properly executed
+60 written consent under this subsection shall be considered
+61 irrevocable.
+62 5. The written consent required in subdivision (1) of
+63 subsection 3 of this section by the birth mother shall not
+64 be executed anytime before the child is forty-eight hours
+65 old. Such written consent shall be executed in front of a
+66 judge or acknowledged before a notary public. If consent is
+67 executed in front of a judge, it shall be the duty of the
+68 judge to advise the consenting party of the consequences of
+69 the consent. In lieu of acknowledgment before a notary
+70 public, the signature of the person giving such written
+71 consent shall be witnessed by the signatures of at least two
+72 adult persons who are present at the execution whose
+73 signatures and addresses shall be plainly written thereon
+74 and who determine and certify that the consent is knowingly
+75 and freely given. The two adult witnesses shall not be the
+76 prospective adoptive parents or any attorney representing a
+
+SB 80 6
+77 party to the adoption proceeding other than the attorney
+78 representing the party signing the consent. The notary
+79 public or witnesses shall verify the identity of the party
+80 signing the consent.
+81 6. A consent is final when executed, unless the
+82 consenting party, prior to a final decree of adoption,
+83 alleges and proves by clear and convincing evidence that the
+84 consent was not freely and voluntarily given. The burden of
+85 proving the consent was not freely and voluntarily given
+86 shall rest with the consenting party. Consents in all cases
+87 shall have been executed not more than six months prior to
+88 the date the petition for adoption is filed.
+89 7. A consent form shall be developed through rules and
+90 regulations promulgated by the children's division of the
+91 department of social services. No rule or portion of a rule
+92 promulgated under the authority of this section shall become
+93 effective unless it has been promulgated pursuant to the
+94 provisions of chapter 536. If a written consent is obtained
+95 after August 28, 1997, but prior to the development of a
+96 consent form by the department and the written consent
+97 complies with the provisions of subsection 8 of this
+98 section, such written consent shall be deemed valid.
+99 8. However, the consent form must specify that:
+100 (1) The birth parent understands the importance of
+101 identifying all possible fathers of the child and may
+102 provide the names of all such persons; and
+103 (2) The birth parent understands that if he denies
+104 paternity, but consents to the adoption, he waives any
+105 future interest in the child.
+106 9. The written consent to adoption required by
+107 subsection 3 and executed through procedures set forth in
+108 subsection 5 of this section shall be valid and effective
+
+SB 80 7
+109 even though the parent consenting was under eighteen years
+110 of age, if such parent was represented by a guardian ad
+111 litem, at the time of the execution thereof.
+112 10. Where the person sought to be adopted is eighteen
+113 years of age or older, his or her written consent alone to
+114 his or her adoption shall be sufficient.
+115 11. A birth parent, including a birth parent less than
+116 eighteen years of age, shall have the right to legal
+117 representation. Such legal representation shall be
+118 independent and shall not represent the prospective adoptive
+119 parent or parents in the adoption proceeding. The court
+120 shall determine, prior to a final decree of adoption, that
+121 the birth parent has been informed of the right to
+122 independent counsel, has had a meaningful opportunity to
+123 consult counsel, and understands the consequences of
+124 consent. In addition, the court may appoint an attorney to
+125 represent a birth parent less than eighteen years of age if:
+126 (1) A birth parent requests representation;
+127 (2) The court finds that hiring an attorney to
+128 represent such birth parent would cause a financial hardship
+129 for the birth parent; and
+130 (3) The birth parent is not already represented by
+131 counsel.
+132 12. The court shall receive and acknowledge a written
+133 consent to adoption properly executed by a birth parent
+134 under this section when such consent is in the best
+135 interests of the child.
+1 453.070. 1. Except as provided in subsection 5 of
+2 this section, no decree for the adoption of a child under
+3 eighteen years of age shall be entered for the petitioner or
+4 petitioners in such adoption as ordered by the juvenile
+5 court having jurisdiction, until a full investigation, which
+
+SB 80 8
+6 includes an assessment of the adoptive parents, an
+7 appropriate postplacement assessment and a summary of
+8 written reports as provided for in section 453.026, and any
+9 other pertinent information relevant to whether the child is
+10 suitable for adoption by the petitioner and whether the
+11 petitioner is suitable as a parent for the child, has been
+12 made. The report shall also include a statement to the
+13 effect that the child has been considered as a potential
+14 subsidy recipient.
+15 2. Such investigation shall be made, as directed by
+16 the court having jurisdiction, either by the children's
+17 division of the department of social services, a juvenile
+18 court officer, a licensed child-placement agency, a social
+19 worker, a professional counselor, or a psychologist licensed
+20 under chapter 337 and associated with a licensed child-
+21 placement agency, or other suitable person appointed by the
+22 court. The results of such investigation shall be embodied
+23 in a written report that shall be submitted to the court
+24 within ninety days of the request for the investigation.
+25 3. The children's division shall develop rules and
+26 regulations regarding the content of the assessment of the
+27 petitioner or petitioners. The content of the assessment
+28 shall include but not be limited to a report on the
+29 condition of the petitioner's home and information on the
+30 petitioner's education, financial, marital, medical and
+31 psychological status and criminal background check. If an
+32 assessment is conducted after August 28, 1997, but prior to
+33 the promulgation of rules and regulations by the children's
+34 division concerning the contents of such assessment, any
+35 discrepancy between the contents of the actual assessment
+36 and the contents of the assessment required by children's
+37 division rule shall not be used as the sole basis for
+
+SB 80 9
+38 invalidating an adoption. No rule or portion of a rule
+39 promulgated pursuant to the authority of this section shall
+40 become effective unless it has been promulgated pursuant to
+41 the provisions of chapter 536.
+42 4. The assessment of petitioner or petitioners shall
+43 be submitted to the petitioner and to the court prior to the
+44 scheduled hearing of the adoptive petition.
+45 5. In cases where the adoption or custody involves a
+46 child under eighteen years of age that is the natural child
+47 of one of the petitioners and where all of the parents
+48 required by this chapter to give consent to the adoption or
+49 transfer of custody have given such consent, the juvenile
+50 court may waive the investigation and report, except the
+51 criminal background check, and enter the decree for the
+52 adoption or order the transfer of custody without such
+53 investigation and report.
+54 6. In the case of an investigation and report made by
+55 the children's division by order of the court, the court may
+56 order the payment of a reasonable fee by the petitioner to
+57 cover the costs of the investigation and report.
+58 7. (1) An investigation of prospective adoptive
+59 parents performed by a licensed child-placing agency shall
+60 be accepted by any licensed child-placing agency in this
+61 state if such investigation was conducted within the
+62 previous twelve months, unless material household
+63 circumstances have changed, new information raises a
+64 legitimate child safety concern, federal or state
+65 requirements necessitate an updated investigation, or child-
+66 specific information is reasonably necessary.
+67 (2) If an agency receiving an investigation report
+68 performed by another agency determines that a supplemental
+69 assessment that is not substantially duplicative is
+
+SB 80 10
+70 necessary, it shall provide the prospective adoptive parents
+71 and the court with written notification identifying the
+72 grounds upon which a supplemental investigation is necessary
+73 or the reasons why the original investigation is deficient.
+74 (3) The original agency shall submit the investigation
+75 report to the receiving agency within ten days of the
+76 request and may charge a reasonable transmission fee. The
+77 receiving agency shall not charge an investigation fee to
+78 the prospective adoptive parents unless a supplemental
+79 investigation is determined to be necessary.
+80 8. Any adult person or persons over the age of
+81 eighteen who, as foster parent or parents, have cared for a
+82 foster child continuously for a period of nine months or
+83 more and bonding has occurred as evidenced by the positive
+84 emotional and physical interaction between the foster parent
+85 and child, may apply to such authorized agency for the
+86 placement of such child with them for the purpose of
+87 adoption if the child is eligible for adoption. The agency
+88 and court shall give preference and first consideration for
+89 adoptive placements to foster parents. However, the final
+90 determination of the propriety of the adoption of such
+91 foster child shall be within the sole discretion of the
+92 court.
+93 [8.] 9. (1) Nothing in this section shall be
+94 construed to permit discrimination on the basis of
+95 disability or disease of a prospective adoptive parent.
+96 (2) The disability or disease of a prospective
+97 adoptive parent shall not constitute a basis for a
+98 determination that the petitioner is unfit or not suitable
+99 to be an adoptive parent without a specific showing that
+100 there is a causal relationship between the disability or
+
+SB 80 11
+101 disease and a substantial and significant risk of harm to a
+102 child.
+✓

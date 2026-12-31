@@ -1,0 +1,36 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 414
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GATTS.
+1184H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 572, RSMo, by adding thereto one new section relating to the offense of
+operation of a video lottery game terminal, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 572, RSMo, is amended by adding thereto one new section, to be
+2 known as section 572.075, to read as follows:
+572.075. 1. A person commits the offense of operation of a video lottery game
+2 terminal if he or she owns, rents, or leases video lottery games and video lottery game
+3 terminals. For the purposes of this section, a "video lottery game terminal" is any
+4 device that accepts legal tender, credits or tickets, or forms of digital currency to play
+5 video lottery games through an electronic, mechanical, or electromechanical process,
+6 including through the use of any application, software, or other system, and which
+7 generates a prize or form of credit that may be redeemed for cash, legal tender, or
+8 another form of payment that is presented to the player by a set or combination of
+9 alphanumeric symbols or lines of symbols that determine the amount of the prize,
+10 regardless of the operating system that determined the prize.
+11 2. The offense of operation of a video lottery game terminal is a class E felony.
+12 3. The provisions of this section shall not apply to excursion gambling boats
+13 licensed by the Missouri gaming commission under sections 313.800 to 313.850.
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

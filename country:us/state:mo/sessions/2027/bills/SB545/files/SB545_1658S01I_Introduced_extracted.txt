@@ -1,0 +1,139 @@
+Title: 
+Official Title: 
+Source: versions - 1658S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 545
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HARDWICK.
+1658S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 27, 43, and 313, RSMo, by adding thereto three new sections relating to
+gaming.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 27, 43, and 313, RSMo, are amended by
+2 adding thereto three new sections, to be known as sections
+3 27.180, 43.375, and 313.425, to read as follows:
+1 27.180. There is hereby created in the state treasury
+2 the "Illegal Gaming Enforcement Fund", which shall consist
+3 of moneys received by the state treasury pursuant to any
+4 funds received relating to the regulation of video lottery
+5 terminals under section 313.425 or other funds so
+6 appropriated. The state treasurer shall be custodian of the
+7 fund. In accordance with sections 30.170 and 30.180, the
+8 state treasurer may approve disbursements. Moneys in the
+9 fund shall be used by the attorney general, prosecutors, and
+10 law enforcement to investigate, enforce, charge, and
+11 prosecute violations of chapter 572. Notwithstanding the
+12 provisions of section 33.080 to the contrary, any moneys
+13 remaining in the fund at the end of the biennium shall not
+14 revert to the credit of the general revenue fund. The state
+15 treasurer shall invest moneys in the fund in the same manner
+16 as other funds are invested. Any interest and moneys earned
+17 on such investments shall be credited to the fund.
+
+SB 545 2
+1 43.375. 1. Notwithstanding the requirements of
+2 section 43.380, the Missouri state highway patrol may
+3 investigate violations of chapter 572 and any other criminal
+4 offenses stemming from or related to video lottery games or
+5 other illegal gambling activity.
+6 2. To facilitate investigations under this section,
+7 the highway patrol shall have at least one investigator per
+8 troop region who shall focus on investigations under this
+9 section. Investigators assigned under this subsection may
+10 be assigned other duties as the superintendent sees fit, so
+11 long as a majority of their time remains focused on
+12 enforcement under this section.
+13 3. Subject to appropriations, investigators under this
+14 section shall be funded primarily by moneys received from
+15 the illegal gaming enforcement fund. The Missouri lottery
+16 commission shall provide funding for expenses that are
+17 reasonably related to the enforcement of this section.
+18 Investigators under this section shall not be subject to the
+19 cap in subsection 1 of section 43.050.
+20 4. Notwithstanding any other provision of law, the
+21 Missouri lottery commission is authorized to share files in
+22 the possession of the commission with the highway patrol in
+23 furtherance of activities under this section.
+24 5. The superintendent of the highway patrol may enter
+25 into a cooperative agreement with the Missouri lottery
+26 commission for the purpose of conducting background
+27 investigations for licenses issued by the commission under
+28 chapter 313, as well as any other activities ancillary to
+29 criminal investigations under this section, in a manner
+30 agreeable to both parties. The Missouri lottery commission
+31 may make transfers from the state lottery fund or other
+32 appropriations to the Missouri state highway patrol gambling
+
+SB 545 3
+33 crimes investigation fund for services under such
+34 cooperative agreement, in accordance with applicable
+35 spending authorities.
+36 6. There is hereby created in the state treasury the
+37 "Missouri State Highway Patrol Gambling Crimes Investigation
+38 Fund", which shall consist of the following:
+39 (1) Moneys transferred to the fund pursuant to section
+40 313.425;
+41 (2) Funds appropriated by the legislature for such
+42 purpose; and
+43 (3) Funds transferred from the state lottery fund or
+44 other appropriations pursuant to a cooperative agreement
+45 under this section.
+46 7. The Missouri state highway patrol gambling crimes
+47 investigation fund shall be utilized for:
+48 (1) Expenses incurred relating to employing and
+49 equipping investigators assigned under this section, except
+50 that any funds utilized for these purposes shall be in
+51 addition to funds under subsection 2 of section 43.370; and
+52 (2) Expenses for equipment, training, travel, or other
+53 personnel costs with a discernible nexus to criminal
+54 gambling enforcement or the cooperative agreement under this
+55 section.
+56 8. The state treasurer shall be custodian of the
+57 Missouri state highway patrol gambling crimes investigation
+58 fund. Notwithstanding the provisions of section 33.080 to
+59 the contrary, any moneys remaining in the fund at the end of
+60 the biennium shall not revert to the credit of the general
+61 revenue fund. The state treasurer shall invest moneys in
+62 the fund in the same manner as other funds are invested.
+63 Any interest and moneys earned on such investments shall be
+64 credited to the fund.
+
+SB 545 4
+65 9. Nothing in this section shall be read to give the
+66 highway patrol any authority to conduct regulatory
+67 compliance activities on behalf of the commission except
+68 where expressly provided for.
+1 313.425. 1. This section shall be known and may be
+2 cited as the "Missouri Video Lottery Regulatory Act" and
+3 shall provide additional funding for Missouri education
+4 programs and additional resources for Missouri
+5 municipalities and counties by establishing a licensing and
+6 regulatory framework for a system of video lottery game
+7 terminals to conduct video lottery games.
+8 2. The lottery commission is authorized to issue
+9 licenses and promulgate rules for the regulation of video
+10 lottery game terminals.
+11 3. No device that was previously determined to be an
+12 unlawful gambling device shall be licensed as a video
+13 lottery gaming terminal.
+14 4. As used in this section, the term "video lottery
+15 game terminal" shall mean any device that, through an
+16 electronic, mechanical, or electromechanical process,
+17 including through the use of any application, software, or
+18 other system that accepts legal tender, credits or tickets,
+19 or forms of digital currency to play, and through which is
+20 used to generate a prize of money or form of credit that can
+21 be redeemed for money or another form of monetary payment
+22 that is presented to the player by a set or combination of
+23 alphanumeric symbols or lines of symbols that determine the
+24 amount of the prize, regardless of the operating system that
+25 determined the prize.
+✓

@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - 0519S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 494
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+0519S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 227, RSMo, by adding thereto one new section relating to utility colocation
+along highway corridors.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 227, RSMo, is amended by adding thereto
+2 one new section, to be known as section 227.241, to read as
+3 follows:
+1 227.241. 1. For the purposes of this section,
+2 "electric transmission facilities" shall include public
+3 utilities, investor owned utilities, utility cooperatives,
+4 municipal utilities, transmission only entities, and
+5 merchant transmission line developers.
+6 2. For the purposes of this section, the term
+7 "highway" shall mean the public thoroughfare for vehicles,
+8 including public interstate highways, freeways, controlled
+9 access highways, and state and county highways.
+10 3. Within highway rights-of-way, subject to reasonable
+11 engineering, safety, and access requirements, the commission
+12 and the department of transportation shall allow the
+13 installation, operation, and maintenance of electric
+14 transmission facilities, including high voltage and
+15 interstate electric transmission facilities.
+16 4. The commission and the Missouri department of
+17 transportation shall develop uniform criteria for
+
+SB 494 2
+18 longitudinal and parallel colocation of transmission
+19 facilities within highway rights-of-way.
+20 5. The duties of the commission and the department
+21 shall include:
+22 (1) Providing reasonable timelines and procedure for
+23 review and approval of colocation requests;
+24 (2) Ensuring the safety of the public and
+25 infrastructure;
+26 (3) Avoiding duplication of corridors where colocation
+27 is feasible; and
+28 (4) Imposing reasonable conditions for construction,
+29 right-of-way access, maintenance coordination, and
+30 restoration but these conditions shall not interfere with
+31 colocation.
+32 6. The commission and department shall jointly
+33 promulgate and enforce reasonable rules and regulations to
+34 implement the provisions of this section. Any rule or
+35 portion of a rule, as that term is defined in section
+36 536.010, that is created under the authority delegated in
+37 this section shall become effective only if it complies with
+38 and is subject to all of the provisions of chapter 536 and,
+39 if applicable, section 536.028. This section and chapter
+40 536 are nonseverable and if any of the powers vested with
+41 the general assembly pursuant to chapter 536 to review, to
+42 delay the effective date, or to disapprove and annul a rule
+43 are subsequently held unconstitutional, then the grant of
+44 rulemaking authority and any rule proposed or adopted after
+45 August 28, 2027, shall be invalid and void.
+✓

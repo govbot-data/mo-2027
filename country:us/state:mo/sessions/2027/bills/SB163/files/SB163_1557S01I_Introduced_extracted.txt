@@ -1,0 +1,309 @@
+Title: 
+Official Title: 
+Source: versions - 1557S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 163
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ROOK.
+1557S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 475.075, RSMo, and to enact in lieu thereof one new section relating to service
+for hearings for appointments of guardians.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 475.075, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 475.075,
+3 to read as follows:
+1 475.075. 1. Except as otherwise provided in section
+2 475.062, when a petition for the appointment of a guardian
+3 ad litem, guardian, or conservator for any potential ward or
+4 protectee, who is then referred to as the respondent, is
+5 filed under this chapter on grounds other than minority, the
+6 court, if satisfied that there is good cause for the
+7 exercise of its authority, shall promptly set the petition
+8 for hearing.
+9 2. (1) The respondent shall be served in person,
+10 except as provided in subdivision (2) of this subsection,
+11 with the following: A copy of the petition; a written
+12 notice stating the time and place the proceeding will be
+13 heard by the court, the name and address of appointed
+14 counsel, and the names and addresses of the witnesses who
+15 may be called to testify in support of the petition; and
+16 with a copy of the respondent's rights as set forth in
+17 subsections 9 and 10 of this section. The notice shall be
+
+SB 163 2
+18 signed by the judge or clerk of the court and served in
+19 person, except as provided in subdivision (2) of this
+20 subsection, on the respondent a reasonable time before the
+21 date set for the hearing. A written notice stating the time
+22 and place for the petition to be heard by the court, and the
+23 name and address of counsel appointed to represent the
+24 respondent shall be served upon the spouse, parents,
+25 children who have reached the age of eighteen, any person
+26 serving as the respondent's guardian, conservator, limited
+27 guardian, or limited conservator, any person proposed to
+28 serve as guardian or conservator, any person having power to
+29 act in a fiduciary capacity with respect to any of the
+30 respondent's financial resources, any person having the
+31 respondent's care and custody known to the petitioner, and
+32 any co-tenants or co-depositors with the respondent. Each
+33 person so listed shall be served in any manner permitted by
+34 section 472.100. If no such spouse, parent, or child is
+35 known, notice shall be given to at least one of the
+36 respondent's closest relatives who have reached eighteen
+37 years of age.
+38 (2) In cases where the respondent is out of the state,
+39 the respondent may be served by one of the manners
+40 prescribed in subsection 2 of section 472.100.
+41 3. If the public administrator is nominated as
+42 guardian or conservator or at any stage of the proceeding is
+43 being considered by the court to be nominated as guardian or
+44 conservator, the public administrator shall receive a copy
+45 of the petition from the petitioner or the court and any
+46 accompanying documents, including exhibits and medical
+47 opinions, receive written notice indicating the date and
+48 time of the proceeding, and have an opportunity to attend
+49 and be heard.
+
+SB 163 3
+50 4. Upon the filing of a petition under the provisions
+51 of subsection 1 of this section or for the approval on
+52 behalf of the respondent of a transaction pursuant to
+53 section 475.092 or for the rendition of emergency medical
+54 treatment under the provisions of section 475.123, the court
+55 shall immediately appoint an attorney to represent the
+56 respondent in the proceeding. The attorney shall visit the
+57 respondent at least twenty-four hours prior to the hearing
+58 unless the court finds good cause for waiving this
+59 requirement. If the attorney finds that the respondent is
+60 capable of understanding the matter in question or of
+61 contributing to the advancement of the respondent's
+62 interest, the attorney shall obtain from the respondent all
+63 possible aid. If the attorney finds that the respondent is
+64 so impaired that the respondent cannot communicate or
+65 participate in the proceedings, the attorney shall consider
+66 all circumstances then prevailing and act with care to
+67 safeguard and advance the interests of the respondent.
+68 5. If the court enters an order appointing an attorney
+69 for the respondent, it shall specify that the attorney shall
+70 have the right to obtain all medical and financial
+71 information of the respondent from medical care providers
+72 and financial institutions, and no medical care provider or
+73 financial institution shall be liable for damages or
+74 otherwise for the release of this information to the
+75 attorney appointed for the respondent. The court shall
+76 allow a reasonable attorney's fee for the services rendered,
+77 to be taxed as costs of the proceeding. Upon entry of
+78 appearance by private counsel on behalf of the respondent,
+79 the court may permit the court-appointed attorney to
+80 withdraw only if after a hearing the court finds cause to
+81 permit the withdrawal. The private counsel shall meet the
+
+SB 163 4
+82 requirements of the court-appointed attorney in representing
+83 the respondent as provided in subsection 4 of this section.
+84 The respondent's attorney shall not also serve as guardian
+85 ad litem or conservator ad litem for the respondent unless
+86 and until a judgment granting guardianship, conservatorship,
+87 limited guardianship, or limited conservatorship has been
+88 entered by the court. If the attorney for the respondent
+89 has filed or intends to file an appeal of such judgment, the
+90 attorney for the respondent shall not serve as guardian ad
+91 litem or conservator ad litem for the respondent until all
+92 proceedings in connection with such appeal have been finally
+93 resolved. The petitioner shall not nominate an attorney for
+94 the respondent.
+95 6. The court may direct that the respondent be
+96 examined by a physician, licensed psychologist, or other
+97 appropriate professional if the other professional has
+98 experience or training in the alleged mental, physical, or
+99 cognitive impairment. The court-appointed physician,
+100 licensed psychologist, or other professional shall, prior to
+101 examination, explain to the respondent in simple language,
+102 the following:
+103 (1) That the purpose of the examination is to produce
+104 evidence which may be used to determine whether the
+105 respondent is incapacitated, disabled, partially
+106 incapacitated, or partially disabled;
+107 (2) That respondent has the right to remain silent;
+108 (3) That anything respondent says may be used at the
+109 court hearing, and in making the determination of incapacity
+110 or disability.
+111 7. The court-appointed physician, licensed
+112 psychologist, or other professional shall submit a report in
+113 writing to the court and to counsel for all parties. It
+
+SB 163 5
+114 shall not be a valid objection to the review of the report
+115 by the court or the attorneys for the parties that the court
+116 will be responsible for the ultimate determination of
+117 incapacity or partial incapacity. If other objections to
+118 the report are made by any party, the court may order a
+119 hearing for the limited purpose of determining whether the
+120 court shall admit the report. The court may allow a
+121 reasonable fee for the services rendered by the physician,
+122 licensed psychologist, or other professional to be taxed as
+123 costs in the proceeding.
+124 8. If prima facie proof of partial or complete
+125 incapacity or disability, with or without the court-ordered
+126 evaluation as provided in subsections 6 and 7 of this
+127 section, is made upon motion by any party or the court on
+128 its own motion, a physician, licensed psychologist, or other
+129 appropriate professional is competent and may be compelled
+130 by the court to testify as to information acquired from the
+131 respondent, despite otherwise applicable testimonial
+132 privileges. Evidence received under this subsection that
+133 would otherwise be privileged and confidential may not be
+134 used in any other civil action or criminal proceeding
+135 without the consent of the holder of the privilege. Any
+136 resulting report shall be shared with the respondent and
+137 counsel for all parties but shall not be used in any other
+138 civil action or criminal proceeding without the consent of
+139 the holder of the privilege.
+140 9. The petitioner has the burden of proving
+141 incapacity, partial incapacity, disability, or partial
+142 disability by clear and convincing evidence.
+143 10. The respondent shall have the following rights in
+144 addition to those elsewhere specified and shall be advised
+145 of these rights by the attorney for the respondent:
+
+SB 163 6
+146 (1) The right to be represented by an attorney;
+147 (2) The right to have a jury trial;
+148 (3) The right to present evidence in the respondent's
+149 behalf;
+150 (4) The right to cross-examine witnesses who testify
+151 against the respondent;
+152 (5) The right to remain silent;
+153 (6) The right to have the hearing opened or closed to
+154 the public as the respondent elects;
+155 (7) The right to a hearing conducted in accordance
+156 with the rules of evidence in civil proceedings, except as
+157 modified by this chapter;
+158 (8) The right to be present at the hearing;
+159 (9) The right to appeal the court's decision.
+160 11. If the court finds that the respondent possesses
+161 capacity to manage the respondent's essential requirements
+162 for food, clothing, shelter, safety, and other care or that
+163 the respondent possesses the ability to manage the
+164 respondent's financial resources, the court shall deny the
+165 petition. On the other hand, if the court finds that the
+166 capacity of the respondent to receive and evaluate
+167 information or to communicate decisions is impaired to such
+168 an extent as to render the respondent incapable of managing
+169 some or all of the respondent's essential requirements for
+170 food, clothing, shelter, safety or other care so that
+171 serious physical injury, illness, or disease is likely to
+172 occur, or that the capacity of the respondent to receive and
+173 evaluate information or to communicate decisions is impaired
+174 to such an extent so as to render the respondent unable to
+175 manage some or all of the respondent's financial resources,
+176 the court shall appoint a guardian or limited guardian, a
+177 conservator or limited conservator, or both in combination.
+
+SB 163 7
+178 12. If the court finds the respondent to be in some
+179 degree incapacitated or disabled, or both, the court, in
+180 determining the degree of supervision necessary, shall apply
+181 the least restrictive alternative principle as defined in
+182 this chapter and shall not restrict the respondent's
+183 personal liberty or the respondent's freedom to manage the
+184 respondent's financial resources to any greater extent than
+185 is necessary to protect the respondent's person and the
+186 respondent's financial resources. The limitations imposed
+187 upon the authority of the guardian or conservator as set
+188 forth in the findings of the court shall be stated in the
+189 letters of the guardian or conservator and shall be set
+190 forth in the notice of first publication of letters of
+191 conservatorship granted.
+192 13. Before appointing a guardian or conservator, the
+193 court shall consider whether the respondent's needs may be
+194 met without the necessity of the appointment of a guardian
+195 or conservator, or both, by a less restrictive alternative
+196 including, but not limited to, the following:
+197 (1) Evidence that the respondent has appointed an
+198 attorney-in-fact in a durable power of attorney executed by
+199 the respondent before the petition was filed;
+200 (2) The management of the beneficial interests of the
+201 respondent in a trust by a trustee;
+202 (3) Evidence that a representative payee has been
+203 appointed to manage the respondent's public benefits;
+204 (4) Supported decision-making agreements or the
+205 provision of protective or supportive services or
+206 arrangements provided by individuals or public or private
+207 services or agencies;
+208 (5) The use of appropriate services or assistive
+209 technology;
+
+SB 163 8
+210 (6) The appointment of a temporary emergency guardian
+211 ad litem or conservator ad litem under subsection 15 of this
+212 section; or
+213 (7) The appointment of a limited guardian or
+214 conservator.
+215 14. The court shall make and recite in its order
+216 detailed findings of fact stating:
+217 (1) The extent of the respondent's physical, mental,
+218 and cognitive incapacity to manage essential requirements
+219 for food, clothing, shelter, safety, or other care;
+220 (2) The extent of the respondent's physical, mental,
+221 and cognitive incapacity to manage the respondent's
+222 financial resources;
+223 (3) Whether the respondent requires placement in a
+224 supervised living situation and, if so, the degree of
+225 supervision needed;
+226 (4) Whether the respondent's financial resources
+227 require supervision and, if so, the nature and extent of
+228 supervision needed;
+229 (5) Whether the respondent retains the right to vote;
+230 (6) Whether the respondent is permitted to drive a
+231 motor vehicle if the respondent can pass the required
+232 driving test; and
+233 (7) Whether the respondent retains the right to marry.
+234 15. If it is alleged in a petition that an alleged
+235 incapacitated or disabled respondent has no guardian or
+236 conservator and an emergency exists that presents a
+237 substantial risk that serious physical harm will occur to
+238 the respondent's person or irreparable damage will occur to
+239 the respondent's property because of the respondent's
+240 failure or inability to provide for the respondent's
+241 essential human needs or to protect the respondent's
+
+SB 163 9
+242 property, the court may, with notice to such person's
+243 attorney, as provided in subsection 4 of this section, and
+244 service of notice upon such person as provided in subsection
+245 2 of this section, and, with or without notice to other
+246 persons interested in the proceeding, after hearing, appoint
+247 an emergency guardian ad litem or conservator ad litem for a
+248 specified period not to exceed ninety days and for specified
+249 purposes. Except for good cause shown, the court shall hold
+250 a hearing on petitions filed under this section within five
+251 business days of the filing of the petition. Orders
+252 appointing the guardian or conservator ad litem may be
+253 modified upon motion and hearing. Only after a hearing and
+254 a showing of continuing emergency need, the court may order
+255 the extension of the appointment of an emergency guardian ad
+256 litem or conservator ad litem from time to time, not to
+257 exceed ninety days each. A guardian ad litem or conservator
+258 ad litem may be removed at any time and shall make any
+259 report the court requires. Proceedings under this
+260 subsection shall not be employed as alternative to
+261 proceedings for the involuntary detention and treatment of a
+262 mentally ill person under the provisions of chapter 632. If
+263 no petition for guardianship, conservatorship, limited
+264 guardianship, or limited conservatorship has been filed
+265 within the first ninety days following the granting of
+266 emergency authority under this section, the court may
+267 terminate the authority granted under the emergency letters
+268 upon motion of the attorney for the respondent and a finding
+269 that doing so would not be manifestly contrary to the
+270 respondent's interest.
+✓

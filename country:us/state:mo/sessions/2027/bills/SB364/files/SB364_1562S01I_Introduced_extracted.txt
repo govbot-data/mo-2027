@@ -1,0 +1,466 @@
+Title: 
+Official Title: 
+Source: versions - 1562S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 364
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR AVERY.
+1562S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 452.375, 452.410, and 452.423, RSMo, and to enact in lieu thereof four new
+sections relating to child custody.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 452.375, 452.410, and 452.423, RSMo,
+2 are repealed and four new sections enacted in lieu thereof, to
+3 be known as sections 452.375, 452.381, 452.410, and 452.423, to
+4 read as follows:
+1 452.375. 1. As used in this chapter, unless the
+2 context clearly indicates otherwise:
+3 (1) "Custody" means joint legal custody, sole legal
+4 custody, joint physical custody or sole physical custody or
+5 any combination thereof;
+6 (2) "Joint legal custody" means that the parents share
+7 the decision-making rights, responsibilities, and authority
+8 relating to the health, education and welfare of the child,
+9 and, unless allocated, apportioned, or decreed, the parents
+10 shall confer with one another in the exercise of decision-
+11 making rights, responsibilities, and authority;
+12 (3) "Joint physical custody" means an order awarding
+13 each of the parents significant, but not necessarily equal,
+14 periods of time during which a child resides with or is
+15 under the care and supervision of each of the parents.
+16 Joint physical custody shall be shared by the parents in
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 364 2
+17 such a way as to assure the child of frequent, continuing
+18 and meaningful contact with both parents;
+19 (4) "Third-party custody" means a third party
+20 designated as a legal and physical custodian pursuant to
+21 subdivision (5) of subsection 5 of this section.
+22 2. The court shall determine custody in accordance
+23 with the best interests of the child. There shall be a
+24 rebuttable presumption that an award of equal or
+25 approximately equal parenting time to each parent is in the
+26 best interests of the child. Such presumption is rebuttable
+27 only by a preponderance of the evidence in accordance with
+28 all relevant factors, including, but not limited to, the
+29 factors contained in subdivisions (1) to [(8)] (9) of this
+30 subsection. The presumption may be rebutted if the court
+31 finds that the parents have reached an agreement on all
+32 issues related to custody, or if the court finds that a
+33 pattern of domestic violence has occurred as set out in
+34 subdivision (6) of this subsection. When the parties have
+35 not reached an agreement on all issues related to custody,
+36 the court shall consider all relevant factors and enter
+37 written findings of fact and conclusions of law, including,
+38 but not limited to, the following:
+39 (1) The wishes of the child's parents as to custody
+40 and the proposed parenting plan submitted by both parties;
+41 (2) The needs of the child for a frequent, continuing
+42 and meaningful relationship with both parents and the
+43 ability and willingness of parents to actively perform their
+44 functions as mother and father for the needs of the child;
+45 (3) The interaction and interrelationship of the child
+46 with parents, siblings, and any other person who may
+47 significantly affect the child's best interests;
+
+SB 364 3
+48 (4) Which parent is more likely to allow the child
+49 frequent, continuing and meaningful contact with the other
+50 parent;
+51 (5) The child's adjustment to the child's home,
+52 school, and community. The fact that a parent sends his or
+53 her child or children to a home school or FPE school shall
+54 not be the sole factor that a court considers in determining
+55 custody of such child or children;
+56 (6) The mental and physical health of all individuals
+57 involved, including any history of abuse of any individuals
+58 involved. If the court finds that a pattern of domestic
+59 violence as defined in section 455.010 has occurred, and, if
+60 the court also finds that awarding custody to the abusive
+61 parent is in the best interest of the child, then the court
+62 shall enter written findings of fact and conclusions of
+63 law. Custody and visitation rights shall be ordered in a
+64 manner that best protects the child and any other child or
+65 children for whom the parent has custodial or visitation
+66 rights, and the parent or other family or household member
+67 who is the victim of domestic violence from any further harm;
+68 (7) The child's need for stability, continuity of
+69 care, and consistent routine, as well as the capacity of
+70 each parent to provide a safe, stable, and developmentally
+71 appropriate environment;
+72 (8) The intention of either parent to relocate the
+73 principal residence of the child; and
+74 [(8)] (9) The unobstructed input of a child, free of
+75 coercion and manipulation, as to the child's custodial
+76 arrangement.
+77 3. (1) In any court proceedings relating to custody
+78 of a child, the court shall not award custody or
+79 unsupervised visitation of a child to a parent if such
+
+SB 364 4
+80 parent or any person residing with such parent has been
+81 found guilty of, or pled guilty to, any of the following
+82 offenses when a child was the victim:
+83 (a) A felony violation of section 566.030, 566.031,
+84 566.032, 566.060, 566.061, 566.062, 566.064, 566.067,
+85 566.068, 566.083, 566.100, 566.101, 566.111, 566.151,
+86 566.203, 566.206, 566.209, 566.211, or 566.215;
+87 (b) A violation of section 568.020;
+88 (c) A violation of subdivision (2) of subsection 1 of
+89 section 568.060;
+90 (d) A violation of section 568.065;
+91 (e) A violation of section 573.200;
+92 (f) A violation of section 573.205; or
+93 (g) A violation of section 568.175.
+94 (2) For all other violations of offenses in chapters
+95 566 and 568 not specifically listed in subdivision (1) of
+96 this subsection or for a violation of an offense committed
+97 in another state when a child is the victim that would be a
+98 violation of chapter 566 or 568 if committed in Missouri,
+99 the court may exercise its discretion in awarding custody or
+100 visitation of a child to a parent if such parent or any
+101 person residing with such parent has been found guilty of,
+102 or pled guilty to, any such offense.
+103 4. The general assembly finds and declares that it is
+104 the public policy of this state that frequent, continuing
+105 and meaningful contact with both parents after the parents
+106 have separated or dissolved their marriage is in the best
+107 interest of the child, except for cases where the court
+108 specifically finds that such contact is not in the best
+109 interest of the child, and that it is the public policy of
+110 this state to encourage parents to participate in decisions
+111 affecting the health, education and welfare of their
+
+SB 364 5
+112 children, and to resolve disputes involving their children
+113 amicably through alternative dispute resolution. In order
+114 to effectuate these policies, the general assembly
+115 encourages the court to enter a temporary parenting plan as
+116 early as practicable in a proceeding under this chapter,
+117 consistent with the provisions of subsection 2 of this
+118 section, and, in so doing, the court shall determine the
+119 custody arrangement which will best assure both parents
+120 participate in such decisions and have frequent, continuing
+121 and meaningful contact with their children so long as it is
+122 in the best interests of the child.
+123 5. Prior to awarding the appropriate custody
+124 arrangement in the best interest of the child, the court
+125 shall consider each of the following as follows:
+126 (1) Joint physical and joint legal custody to both
+127 parents, which shall not be denied solely for the reason
+128 that one parent opposes a joint physical and joint legal
+129 custody award. The residence of one of the parents shall be
+130 designated as the address of the child for mailing and
+131 educational purposes;
+132 (2) Joint physical custody with one party granted sole
+133 legal custody. The residence of one of the parents shall be
+134 designated as the address of the child for mailing and
+135 educational purposes;
+136 (3) Joint legal custody with one party granted sole
+137 physical custody;
+138 (4) Sole custody to either parent; or
+139 (5) Third-party custody or visitation:
+140 (a) When the court finds that each parent is unfit,
+141 unsuitable, or unable to be a custodian, or the welfare of
+142 the child requires, and it is in the best interests of the
+143 child, then custody, temporary custody or visitation may be
+
+SB 364 6
+144 awarded to a person related by consanguinity or affinity to
+145 the child. If no person related to the child by
+146 consanguinity or affinity is willing to accept custody, then
+147 the court may award custody to any other person or persons
+148 deemed by the court to be suitable and able to provide an
+149 adequate and stable environment for the child. Before the
+150 court awards custody, temporary custody or visitation to a
+151 third person under this subdivision, the court shall make
+152 that person a party to the action;
+153 (b) Under the provisions of this subsection, any
+154 person may petition the court to intervene as a party in
+155 interest at any time as provided by supreme court rule.
+156 6. If the parties have not agreed to a custodial
+157 arrangement, or the court determines such arrangement is not
+158 in the best interest of the child, the court shall include a
+159 written finding in the judgment or order based on the public
+160 policy in subsection 4 of this section and each of the
+161 factors listed in subdivisions (1) to [(8)] (9) of
+162 subsection 2 of this section detailing the specific relevant
+163 factors that made a particular arrangement in the best
+164 interest of the child. If a proposed custodial arrangement
+165 is rejected by the court, the court shall include a written
+166 finding in the judgment or order detailing the specific
+167 relevant factors resulting in the rejection of such
+168 arrangement.
+169 7. Upon a finding by the court that either parent has
+170 refused to exchange information with the other parent, which
+171 shall include but not be limited to information concerning
+172 the health, education and welfare of the child, the court
+173 shall order the parent to comply immediately and to pay the
+174 prevailing party a sum equal to the prevailing party's cost
+175 associated with obtaining the requested information, which
+
+SB 364 7
+176 shall include but not be limited to reasonable attorney's
+177 fees and court costs.
+178 8. As between the parents of a child, no preference
+179 may be given to either parent in the awarding of custody
+180 because of that parent's age, sex, or financial status, nor
+181 because of the age or sex of the child. The court shall not
+182 presume that a parent, solely because of his or her sex, is
+183 more qualified than the other parent to act as a joint or
+184 sole legal or physical custodian for the child.
+185 9. Any judgment providing for custody shall include a
+186 specific written parenting plan setting forth the terms of
+187 such parenting plan arrangements specified in subsection 8
+188 of section 452.310. Such plan may be a parenting plan
+189 submitted by the parties pursuant to section 452.310 or, in
+190 the absence thereof, a plan determined by the court, but in
+191 all cases, the custody plan approved and ordered by the
+192 court shall be in the court's discretion and shall be in the
+193 best interest of the child.
+194 10. After August 28, 2016, every court order
+195 establishing or modifying custody or visitation shall
+196 include the following language: "In the event of
+197 noncompliance with this order, the aggrieved party may file
+198 a verified motion for contempt. If custody, visitation, or
+199 third-party custody is denied or interfered with by a parent
+200 or third party without good cause, the aggrieved person may
+201 file a family access motion with the court stating the
+202 specific facts that constitute a violation of the custody
+203 provisions of the judgment of dissolution, legal separation,
+204 or judgment of paternity. The circuit clerk will provide
+205 the aggrieved party with an explanation of the procedures
+206 for filing a family access motion and a simple form for use
+207 in filing the family access motion. A family access motion
+
+SB 364 8
+208 does not require the assistance of legal counsel to prepare
+209 and file.".
+210 11. No court shall adopt any local rule, form, or
+211 practice requiring a standardized or default parenting plan
+212 for interim, temporary, or permanent orders or judgments.
+213 Notwithstanding any other provision of law to the contrary,
+214 a court may enter an interim order in a proceeding under
+215 this chapter, provided that the interim order shall not
+216 contain any provisions about child custody or a parenting
+217 schedule or plan without first providing the parties with
+218 notice and a hearing, unless the parties otherwise agree.
+219 12. Unless a parent has been denied custody rights
+220 pursuant to this section or visitation rights under section
+221 452.400, both parents shall have access to records and
+222 information pertaining to a minor child including, but not
+223 limited to, medical, dental, and school records. If the
+224 parent without custody has been granted restricted or
+225 supervised visitation because the court has found that the
+226 parent with custody or any child has been the victim of
+227 domestic violence, as defined in section 455.010, by the
+228 parent without custody, the court may order that the reports
+229 and records made available pursuant to this subsection not
+230 include the address of the parent with custody or the
+231 child. A court shall order that the reports and records
+232 made available under this subsection not include the address
+233 of the parent with custody if the parent with custody is a
+234 participant in the address confidentiality program under
+235 section 589.663. Unless a parent has been denied custody
+236 rights pursuant to this section or visitation rights under
+237 section 452.400, any judgment of dissolution or other
+238 applicable court order shall specifically allow both parents
+239 access to such records and reports.
+
+SB 364 9
+240 13. Except as otherwise precluded by state or federal
+241 law, if any individual, professional, public or private
+242 institution or organization denies access or fails to
+243 provide or disclose any and all records and information,
+244 including, but not limited to, past and present dental,
+245 medical and school records pertaining to a minor child, to
+246 either parent upon the written request of such parent, the
+247 court shall, upon its finding that the individual,
+248 professional, public or private institution or organization
+249 denied such request without good cause, order that party to
+250 comply immediately with such request and to pay to the
+251 prevailing party all costs incurred, including, but not
+252 limited to, attorney's fees and court costs associated with
+253 obtaining the requested information.
+254 14. An award of joint custody does not preclude an
+255 award of child support pursuant to section 452.340 and
+256 applicable supreme court rules. The court shall consider
+257 the factors contained in section 452.340 and applicable
+258 supreme court rules in determining an amount reasonable or
+259 necessary for the support of the child.
+260 15. If the court finds that domestic violence or abuse
+261 as defined in section 455.010 has occurred, the court shall
+262 make specific findings of fact to show that the custody or
+263 visitation arrangement ordered by the court best protects
+264 the child and the parent or other family or household member
+265 who is the victim of domestic violence, as defined in
+266 section 455.010, and any other children for whom such parent
+267 has custodial or visitation rights from any further harm.
+1 452.381. 1. During the pendency of an action seeking
+2 a modification of any judgment pertaining to child custody
+3 or visitation, upon the motion of any party and with notice
+4 to all other parties and after a hearing, the court may make
+
+SB 364 10
+5 temporary orders relative to the custody and visitation of
+6 the child subject to the judgment being modified. Any such
+7 order shall remain in effect until the disposition of the
+8 motion to modify or until further order of the court.
+9 2. Notwithstanding the provisions of subsection 1 of
+10 this section to the contrary, an order entered relative to
+11 custody or visitation under this section may be entered
+12 without notice to opposing parties if the court finds that
+13 an emergency exists, the nature of which requires the court
+14 to act before opposing parties can be heard in opposition,
+15 including, but not limited to, an emergency in which the
+16 child faces immediate or imminent risk of physical harm,
+17 emotional harm, psychological injury, or medical neglect
+18 because of a parent's deteriorating mental health, a
+19 parent's failure to comply with prescribed or therapeutic
+20 treatment, reports from licensed medical or mental health
+21 professionals indicating a parent's instability, or a
+22 pattern of emotional volatility or coercive behavior by a
+23 parent. In all such cases, the order shall be for a period
+24 not to exceed fifteen days or until further order of the
+25 court, and written notice of the issuance of any such order
+26 and the reasons for it shall be given to opposing parties,
+27 along with notice of the date, time, and place that a
+28 hearing on the continuation of the order will be held.
+29 3. No temporary order shall deny parenting time to a
+30 parent or any other party granted custody or visitation
+31 under the judgment for which modification is sought, unless
+32 the court finds that parenting time is likely to cause
+33 physical or emotional harm to the child.
+34 4. If temporary parenting time is ordered, the court
+35 may also order temporary child support or temporarily modify
+36 any existing child support orders if requested by any party.
+
+SB 364 11
+37 5. A temporary parenting plan issued under this
+38 section shall not prejudice the rights of the parties or the
+39 child that are to be adjudicated at subsequent hearings in
+40 the proceeding.
+41 6. Dismissal of the motion to modify shall
+42 automatically vacate any temporary order issued under this
+43 section.
+1 452.410. 1. Except as provided in subsection 2 of
+2 this section, the court shall not modify a prior custody
+3 decree unless it has jurisdiction under the provisions of
+4 section 452.745 and it finds, upon the basis of facts that
+5 have arisen since the prior decree or that were unknown to
+6 the court at the time of the prior decree, that a change has
+7 occurred in the circumstances of the child or his custodian
+8 and that the modification is necessary to serve the best
+9 interests of the child. Notwithstanding any other provision
+10 of this section or sections 452.375 and 452.400 to the
+11 contrary, any custody order entered by any court in this
+12 state or any other state may, subject to jurisdictional
+13 requirements, be modified to allow for joint custody or
+14 visitation only in accordance with section 452.375, 452.400,
+15 452.402, or 452.403.
+16 2. If either parent files a motion to modify an award
+17 of joint legal custody or joint physical custody, each party
+18 shall be entitled to a change of judge as provided by
+19 supreme court rule.
+20 3. If the parties have agreed to terms for
+21 modification of custody or visitation of the child, the
+22 parties may submit to the court a proposed parenting plan
+23 signed, under oath, by all parties having rights of custody
+24 or visitation under the existing custody or visitation
+25 judgment. The proposed plan shall be accompanied by a
+
+SB 364 12
+26 motion, signed under oath by all parties, requesting a
+27 modification of the existing parenting plan and no statement
+28 of any changes in circumstances shall be required. If the
+29 court determines that the proposed plan is in the child's
+30 best interests, then the court shall enter an order granting
+31 custody or visitation according to the proposed parenting
+32 plan as soon as possible following the filing.
+33 4. As used in this section and in cases where one or
+34 more children subject to a custody order have special needs
+35 or disabilities, a change of circumstances may include one
+36 parent's neglect or harm of the best interests of the child
+37 or children with special needs or disabilities.
+1 452.423. 1. In all proceedings for child custody or
+2 for dissolution of marriage or legal separation where
+3 custody, visitation, or support of a child is a contested
+4 issue, the court may appoint a guardian ad litem.
+5 Disqualification of a guardian ad litem shall be ordered in
+6 any legal proceeding only pursuant to this chapter, upon the
+7 filing of a written application by any party within ten days
+8 of appointment, or within ten days of August 28, 1998, if
+9 the appointment occurs prior to August 28, 1998. Each party
+10 shall be entitled to one disqualification of a guardian ad
+11 litem appointed under this subsection in each proceeding,
+12 except a party may be entitled to additional
+13 disqualifications of a guardian ad litem for good cause
+14 shown.
+15 2. The court shall appoint a guardian ad litem in any
+16 proceeding in which child abuse or neglect is alleged.
+17 3. The guardian ad litem shall:
+18 (1) Be the legal representative of the child at the
+19 hearing, and may examine, cross-examine, subpoena witnesses
+20 and offer testimony;
+
+SB 364 13
+21 (2) Prior to the hearing, conduct all necessary
+22 interviews with persons having contact with or knowledge of
+23 the child in order to ascertain the child's wishes,
+24 feelings, attachments and attitudes. If appropriate, the
+25 child should be interviewed;
+26 (3) Review relevant medical, educational, and
+27 therapeutic records and consult treating professionals when
+28 appropriate, assess special medical or developmental needs,
+29 and evaluate household stability and continuity of care; and
+30 (4) Request the juvenile officer to cause a petition
+31 to be filed in the juvenile division of the circuit court if
+32 the guardian ad litem believes the child alleged to be
+33 abused or neglected is in danger.
+34 4. The guardian ad litem shall submit a written report
+35 summarizing the investigative steps taken and the factual
+36 basis for any recommendations. The court shall review the
+37 report to ensure compliance with the provisions of this
+38 section and any other duties required under law prior to
+39 adopting any of the recommendations contained within.
+40 5. The appointing judge shall require the guardian ad
+41 litem to faithfully discharge such guardian ad litem's
+42 duties, and upon failure to do so shall discharge such
+43 guardian ad litem and appoint another. The judge in making
+44 appointments pursuant to this section shall give preference
+45 to persons who served as guardian ad litem for the child in
+46 the earlier proceeding, unless there is a reason on the
+47 record for not giving such preference.
+48 [5.] 6. The guardian ad litem shall be awarded a
+49 reasonable fee for such services to be set by the court.
+50 The court, in its discretion, may:
+
+SB 364 14
+51 (1) Issue a direct payment order to the parties. If a
+52 party fails to comply with the court's direct payment order,
+53 the court may find such party to be in contempt of court; or
+54 (2) Award such fees as a judgment to be paid by any
+55 party to the proceedings or from public funds. Such an
+56 award of guardian fees shall constitute a final judgment in
+57 favor of the guardian ad litem. Such final judgment shall
+58 be enforceable against the parties in accordance with
+59 chapter 513.
+60 7. A guardian ad litem appointed under this section
+61 shall have received training in child development, trauma-
+62 informed practices, domestic violence dynamics, coercive
+63 control, mental health disorders affecting parenting
+64 capacity, and considerations for children with special
+65 needs. Such training may be part of any training or
+66 education otherwise required of a guardian ad litem under
+67 law.
+✓

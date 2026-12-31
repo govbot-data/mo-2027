@@ -1,0 +1,199 @@
+Title: 
+Official Title: 
+Source: versions - 0999S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 161
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+0999S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 160, RSMo, by adding thereto one new section relating to public school
+compliance with national life safety standards.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 160, RSMo, is amended by adding thereto
+2 one new section, to be known as section 160.673, to read as
+3 follows:
+1 160.673. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Authority having jurisdiction", a municipal fire
+4 department, fire protection district, or, in areas without a
+5 municipal fire department or fire protection district, the
+6 state fire marshal. If a school building is located within
+7 both a municipality with a municipal fire department and a
+8 fire protection district, the fire protection district shall
+9 have primary jurisdiction;
+10 (2) "NFPA 101", the Standards for Life Safety Code
+11 published by the National Fire Protection Association, which
+12 includes the NFPA 80 Standards for Fire Doors and Other
+13 Opening Protectives;
+14 (3) "Protective door assembly", includes any of the
+15 following types of life safety and egress doors, including
+16 the door leaf, frame and hinges, egress hardware, and
+17 closing and locking mechanisms:
+
+SB 161 2
+18 (a) Doors with panic hardware or fire exit hardware;
+19 (b) Door assemblies in exit enclosures such as
+20 stairwells;
+21 (c) Electricity controlled egress doors;
+22 (d) Door assemblies with special locking arrangements,
+23 such as delayed egress, sensor release egress doors, and
+24 elevator lobby doors;
+25 (4) "Public school", includes any public school, as
+26 such term is defined in section 160.011, and any charter
+27 school established pursuant to the provisions of sections
+28 160.400 to 160.425;
+29 (5) "Qualified inspector", a person who by possession
+30 of a recognized degree, certificate, professional standing,
+31 or skill, and by knowledge, training, and experience, is
+32 qualified to inspect protective door assemblies as required
+33 under this section;
+34 (6) "School board", the governing board of a school
+35 district or charter school;
+36 (7) "School building", a structure used for the
+37 instruction of students by a school board.
+38 2. Each school board in this state shall do both of
+39 the following:
+40 (1) Cause all protective door assemblies in school
+41 buildings to be inspected and tested every twelve months in
+42 accordance with subsection 3 of this section; and
+43 (2) Verify that such protective door assemblies are in
+44 compliance with the following standards:
+45 (a) If the protective door assembly was installed in
+46 2015 or after, the 2015 NFPA 101;
+47 (b) If the protective door assembly was installed
+48 prior to 2015, the NFPA 101 that was in effect on the date
+49 the protective door assembly was installed; or
+
+SB 161 3
+50 (c) If the protective door assembly was installed
+51 before the NFPA 101 was published and in effect, all
+52 applicable building code standards in effect at the time of
+53 installation.
+54 3. (1) A school board shall cause all protective door
+55 assemblies to be inspected and tested every twelve months by
+56 a qualified inspector to confirm proper operation and full
+57 closure and opening of all such doors.
+58 (2) If a protective door assembly is not in compliance
+59 with the applicable standards described in subdivision (2)
+60 of subsection 2 of this section, then the school board shall
+61 take all steps necessary to make the protective door
+62 assembly compliant.
+63 4. After the inspection of a protective door assembly
+64 in a school building, the qualified inspector shall provide
+65 a report to the school board indicating any of the following
+66 with respect to each protective door assembly inspected:
+67 (1) That the protective door assembly is in compliance
+68 with the applicable standards described in subdivision (2)
+69 of subsection 2 of this section and no further inspection is
+70 required respecting that protective door assembly for the
+71 next twelve months;
+72 (2) That the protective door assembly is not in
+73 compliance with the applicable standards; or
+74 (3) That the protective door assembly is not in
+75 compliance with the applicable standards and there is a
+76 serious fire safety hazard or life safety hazard.
+77 5. Each school board shall maintain records verifying
+78 all annual inspections conducted pursuant to subsection 4 of
+79 this section.
+80 6. If one or more protective door assemblies in a
+81 school building are not in compliance with the applicable
+
+SB 161 4
+82 standards described in subdivision (2) of subsection 3 of
+83 this section, as indicated in a report under subdivision (2)
+84 or (3) of subsection 4 of this section or subdivision (2) or
+85 (3) of subsection 7 of this section, then the school board
+86 shall do both of the following:
+87 (1) Take all steps necessary to make each such
+88 protective door assembly compliant with the applicable
+89 standards; and
+90 (2) Cause another inspection of each such protective
+91 door assembly immediately after completion of subdivision
+92 (1) of this subsection.
+93 7. After each inspection of a protective door assembly
+94 in the school building under subdivision (2) of subsection 6
+95 of this section has been completed, the qualified inspector
+96 shall provide a report to the school board indicating:
+97 (1) That the protective door assembly is in compliance
+98 with the applicable standards described in subdivision (2)
+99 of subsection 2 of this section and no further inspection is
+100 required respecting that protective door assembly for the
+101 next twelve months;
+102 (2) That the protective door assembly is not in
+103 compliance with the applicable standards; or
+104 (3) That the protective door assembly is not in
+105 compliance with the applicable standards and there is a
+106 serious fire safety hazard or life safety hazard.
+107 8. (1) Beginning March 1, 2029, the authority having
+108 jurisdiction shall annually cause an inspection of the
+109 records retained by each school board under subsection 5 of
+110 this section. If a protective door assembly in a school
+111 building is not fully compliant with the applicable
+112 standards within eighteen months after a report issued under
+113 subdivision (2) of subsection 4 of this section, or within
+
+SB 161 5
+114 one hundred eighty days after a report issued under
+115 subdivision (3) of subsection 4 of this section, and the
+116 school board is not actively taking steps to achieve
+117 compliance, then the authority having jurisdiction shall
+118 issue a notice of violation to the school board and provide
+119 a copy of such notice to the department of elementary and
+120 secondary education and, for charter schools, to the sponsor
+121 of the charter school. Each notice shall be in writing and
+122 shall identify the school building and protective door
+123 assembly that is not in compliance, the applicable safety
+124 standard and the nature of the violation, the date of the
+125 original inspection and applicable compliance deadline, and
+126 the corrective action required. Each protective door
+127 assembly that is not in compliance with the applicable
+128 standards, and which the respecting school board is not
+129 actively taking steps to achieve compliance with those
+130 standards, is a separate violation and is subject to an
+131 additional notice of violation.
+132 (2) If a notice of violation is issued pursuant to
+133 subdivision (1) of this subsection, the school board shall
+134 post the notice of violation on a public website managed by
+135 the school board. The school board may remove the notice
+136 posted under this subdivision once the protective door
+137 assembly is made compliant with the applicable standards and
+138 an inspection by a qualified inspector confirms such
+139 compliance.
+140 9. No authority having jurisdiction shall issue a
+141 notice of violation pursuant to subsection 8 of this section
+142 to a school board that is actively taking steps to reach
+143 compliance with the applicable standards, regardless of
+144 whether full compliance is reached for all protective door
+145 assemblies in the school building.
+
+SB 161 6
+146 10. A qualified inspector that inspects more than one
+147 protective door assembly under subsection 4 or 7 of this
+148 section in the same school building may combine the results
+149 of such inspections into one report, provided the report
+150 clearly indicates which protective door assemblies are in
+151 compliance with the applicable standards and which are not.
+152 11. The department of elementary and secondary
+153 education, in consultation with the state fire marshal,
+154 shall promulgate rules to implement the provisions of this
+155 section. Any rule or portion of a rule, as that term is
+156 defined in section 536.010, that is created under the
+157 authority delegated in this section shall become effective
+158 only if it complies with and is subject to all of the
+159 provisions of chapter 536 and, if applicable, section
+160 536.028. This section and chapter 536 are nonseverable and
+161 if any of the powers vested with the general assembly
+162 pursuant to chapter 536 to review, to delay the effective
+163 date, or to disapprove and annul a rule are subsequently
+164 held unconstitutional, then the grant of rulemaking
+165 authority and any rule proposed or adopted after August 28,
+166 2027, shall be invalid and void.
+✓

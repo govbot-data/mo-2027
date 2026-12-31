@@ -1,0 +1,257 @@
+Title: 
+Official Title: 
+Source: versions - 1051S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 58
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NURRENBERN.
+1051S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 160 and 186, RSMo, by adding thereto four new sections relating to
+instructional methods in schools.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 160 and 186, RSMo, are amended by
+2 adding thereto four new sections, to be known as sections
+3 160.068, 160.517, 186.085, and 186.095, to read as follows:
+1 160.068. 1. This section shall be known and may be
+2 cited as the "Student Screen-Time Standards Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Instructional technology", a laptop, tablet,
+5 computer, Chromebook, smart device, software platform, or
+6 other similar device or platform used for student learning;
+7 (2) "Manipulatives", hands-on physical learning items
+8 including, but not limited to, blocks, counters, cubes,
+9 rulers, cards, science materials, and similar educational
+10 tools;
+11 (3) "Traditional materials", printed books, paper-
+12 based workbooks, notebooks, handwriting materials, and
+13 physical educational resources.
+14 3. For elementary school students in kindergarten
+15 through grade five, each school district and charter school
+16 shall adopt a written screen time and instructional
+17 technology policy consistent with this section to promote
+
+SB 58 2
+18 the educational interests of students, prevent the harmful
+19 effects of screen time on child development, ensure that
+20 technology supports rather than supplants foundational
+21 learning, and restore evidence-based practices. The screen
+22 time and instructional technology policy shall establish the
+23 following:
+24 (1) Limits and restrictions on student screen time and
+25 student use of instructional technology during the school
+26 day;
+27 (2) Limits and restrictions on school district- or
+28 charter school-issued devices or school district or charter
+29 school educational technology being used outside the school
+30 day;
+31 (3) Limits and restrictions on student access to
+32 internet-connected instructional technology;
+33 (4) The digital platforms used;
+34 (5) Standards and requirements for student use of
+35 manipulatives and traditional materials;
+36 (6) The process for a parent or guardian to obtain
+37 information regarding his or her child's screen time and
+38 instructional technology use and the process for a parent or
+39 guardian to limit or eliminate his or her child's screen
+40 time and instructional technology use; and
+41 (7) The research, evidence, and information upon which
+42 the policy is based.
+43 4. In creating the policy, the district or charter
+44 school shall consider and document research on best
+45 practices in literacy instruction, instructional technology,
+46 and assessment and the optimal role for the use of
+47 handwriting and cursive writing in promoting literacy for
+48 all students.
+
+SB 58 3
+49 5. Each elementary school shall notify parents and
+50 guardians annually of the policy adopted under subsection 3
+51 of this section. Parents and guardians of students in
+52 grades kindergarten through five may, upon request, receive
+53 information about their child's login time and use of
+54 district-provided instructional technology and online
+55 learning platforms. The district or charter school shall
+56 provide such available information within a reasonable time
+57 and at no cost to the parent or guardian.
+58 6. Each elementary school shall publish such policy on
+59 such school's website.
+60 7. Each policy adopted under subsection 3 of this
+61 section shall be periodically updated, including
+62 incorporating the best practices recommendations from the
+63 recommended model school board policy on screen time and use
+64 of technology in instruction from the framework on classroom
+65 use of screens (FOCUS) council created under section
+66 186.095, when such recommendations become available.
+67 8. This section shall be implemented before the end of
+68 the 2028-29 school year and shall apply for all subsequent
+69 school years.
+70 9. This section shall not apply to virtual instruction
+71 programs operating under the provisions of section 161.670.
+1 160.517. 1. The state board of education shall, in
+2 adopting the academic performance standards under section
+3 160.514:
+4 (1) Include artificial intelligence standards that
+5 educate a student on:
+6 (a) Artificial intelligence generally; and
+7 (b) The appropriate use of artificial intelligence as
+8 a tool; and
+
+SB 58 4
+9 (2) Adopt computer science standards and objectives
+10 that address:
+11 (a) Digital skills concepts;
+12 (b) Age appropriate social media literacy and healthy
+13 usage strategies, including recognition of social media's
+14 impact on mental health and civic discourse;
+15 (c) Artificial intelligence awareness and ethical
+16 interaction, including understanding the role of artificial
+17 intelligence in information filtering and decision making;
+18 (d) Screen time management and mental health
+19 considerations in digital environments;
+20 (e) Technology that relates to digital responsibility,
+21 privacy, and security; and
+22 (f) Critical evaluation of digital information sources
+23 and media literacy skills necessary for informed digital
+24 responsibility.
+25 2. The state board of education shall ensure that
+26 standards created under the process required for all
+27 standards as provided under section 160.514, including
+28 standards created under this section, shall not require any
+29 school to provide one-to-one instructional technology for
+30 students in kindergarten through grade eight.
+1 186.085. The literacy advisory council established
+2 under section 186.080 shall provide advice on the inclusion
+3 of instruction and assessment of cursive writing and
+4 reading, including the optimal role for the use of cursive
+5 writing and reading in promoting literacy for all students.
+6 Such advice shall include recommendations for a related
+7 model policy on cursive.
+1 186.095. 1. The commissioner of education shall
+2 establish a "Framework on Classroom Use of Screens Council"
+3 or "FOCUS Council". The council shall consist of the
+
+SB 58 5
+4 commissioner, or the commissioner's designee, who shall
+5 serve as chair of the council. The other members of the
+6 council shall be appointed as specified in this subsection
+7 and shall include the following:
+8 (1) One parent of a child currently enrolled in grades
+9 kindergarten through grade five shall be selected by the
+10 president pro tempore of the senate;
+11 (2) One parent of a child currently enrolled in grades
+12 kindergarten through grade five shall be selected by the
+13 speaker of the house of representatives;
+14 (3) One education professional selected by the state
+15 board of education from names submitted to it by the
+16 professional teachers' organizations of the state;
+17 (4) One education professional selected by a statewide
+18 association of Missouri school boards;
+19 (5) One education professional selected by the state
+20 board of education from names submitted to it by a statewide
+21 coalition of school administrators;
+22 (6) Two education professionals selected by the
+23 president pro tempore of the senate in addition to the
+24 member selected under subdivision (1) of this subsection;
+25 (7) Two education professionals selected by the
+26 speaker of the house of representatives in addition to the
+27 member selected under subdivision (2) of this subsection;
+28 (8) One education professional selected by the
+29 governor;
+30 (9) One education professional selected by the
+31 lieutenant governor;
+32 (10) One education professional selected by the
+33 commissioner of higher education;
+34 (11) One education professional selected by the state
+35 board of education from names submitted to it by nationally
+
+SB 58 6
+36 recognized career and technical education student
+37 organizations operating in Missouri;
+38 (12) One education professional selected by the state
+39 board of education from names submitted to it by the heads
+40 of state-approved baccalaureate-level teacher preparation
+41 programs located in Missouri;
+42 (13) A pediatric mental health professional or board-
+43 certified behavioral analyst licensed in the state,
+44 preferably with experience in technology and behavioral
+45 responses, selected by the speaker of the house of
+46 representatives; and
+47 (14) A medical professional with expertise in child
+48 health and development selected by the governor.
+49 2. The department of elementary and secondary
+50 education shall provide necessary staff and resources for
+51 the work of the advisory council.
+52 3. (1) The council shall meet at least four times per
+53 year in its initial year and at least twice per year
+54 thereafter to conduct a comprehensive survey and analysis of
+55 screen time and instructional technology use in public
+56 schools and to review best practices regarding screen use
+57 and the use of technology in instruction and related policy
+58 provisions. Items and information related to such best
+59 practices and policies shall include, but not be limited to:
+60 (a) Impacts on educational outcomes;
+61 (b) Impacts on behavioral and discipline outcomes;
+62 (c) Impacts on special education;
+63 (d) Impacts on early childhood brain development,
+64 including reading and writing skills;
+65 (e) The deterioration of student competency in
+66 reading, writing, arithmetic, and science;
+
+SB 58 7
+67 (f) The need to strengthen human connection in
+68 classrooms and support healthy, respectful relationships;
+69 (g) The isolation of students in a digital and virtual
+70 world; and
+71 (h) Other such items and information to be determined
+72 by the council.
+73 (2) The council shall meet for the first time for
+74 purposes of this subsection before December 1, 2027, and the
+75 whole council or a subcommittee thereof shall hold at least
+76 three additional meetings for purposes of this subsection
+77 before July 1, 2028.
+78 (3) On or before July 1, 2028, the council shall
+79 submit a report containing the council's actions, findings,
+80 recommendations, and policy proposals to the state board of
+81 education, the governor, and the joint committee on
+82 education.
+83 (4) The recommendations shall include a recommended
+84 model school board policy on screen time and instructional
+85 technology use. The model policy shall recommend best
+86 practices regarding:
+87 (a) Student screen time;
+88 (b) Student use of instructional technology;
+89 (c) Restrictions on student screen time;
+90 (d) Restrictions on student use of instructional
+91 technology;
+92 (e) Restrictions on student access to internet-
+93 connected instructional technology;
+94 (f) Student use of manipulatives and traditional
+95 materials, as such terms are defined in section 160.068;
+96 (g) The process for a parent or guardian to obtain
+97 information regarding his or her child's screen time and
+98 instructional technology use;
+
+SB 58 8
+99 (h) Minimizing or eliminating school district- or
+100 charter school-issued devices or school district or charter
+101 school educational technology being used outside the school
+102 day; and
+103 (i) The process for a parent or guardian to limit or
+104 eliminate his or her child's screen time and instructional
+105 technology use.
+106 (5) The recommendations may include suggested changes
+107 to state law.
+108 (6) The report shall be presented to the state board
+109 of education and to the joint committee on education in
+110 public hearings. The report shall be updated at least every
+111 two years to provide additional information regarding the
+112 council's actions, recommendations, and policy proposals.
+✓

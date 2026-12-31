@@ -1,0 +1,562 @@
+Title: 
+Official Title: 
+Source: versions - 1526S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 275
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BROWN.
+1526S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 394.080, RSMo, and to enact in lieu thereof nine new sections relating to use of
+resources by industrial users.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 394.080, RSMo, is repealed and nine
+2 new sections enacted in lieu thereof, to be known as sections
+3 91.015, 91.016, 247.222, 393.403, 393.1780, 393.1800, 393.1810,
+4 394.080, and 640.640, to read as follows:
+1 91.015. A municipally owned utility shall develop a
+2 service tariff schedule applicable to customers reasonably
+3 projected to have an annual peak demand of fifty megawatts
+4 or more. The tariff schedule shall ensure that customer
+5 rates reasonably reflect the representative share of the
+6 costs incurred to serve the customers and prevent other
+7 customer classes' rates from reflecting unjust or
+8 unreasonable costs arising from service to customers with an
+9 annual peak demand of fifty megawatts or more.
+1 91.016. A municipally owned utility shall develop a
+2 service tariff schedule applicable to customers reasonably
+3 projected to exceed two million gallons per day or eighty
+4 percent of the available capacity for that system per day.
+5 The tariff schedule shall ensure that customer rates
+6 reasonably reflect the representative share of the costs
+7 incurred to serve the customers and prevent other customer
+
+SB 275 2
+8 classes' rates from reflecting unjust or unreasonable costs
+9 arising from service to customers reasonably projected to
+10 exceed either two million gallons per day or eighty percent
+11 of the available capacity for that system per day.
+1 247.222. A public water supply district shall develop
+2 a service tariff schedule applicable to customers reasonably
+3 projected to exceed either two million gallons per day or
+4 eighty percent of the available capacity for that system per
+5 day. The tariff schedule shall ensure that customer rates
+6 reasonably reflect the representative share of the costs
+7 incurred to serve the customers and prevent other customer
+8 classes' rates from reflecting unjust or unreasonable costs
+9 arising from service to customers with either two million
+10 gallons per day or eighty percent of the available capacity
+11 for that system per day.
+1 393.403. A water corporation shall enter into a
+2 commission-approved contract with customers whose water
+3 usage is reasonably projected to exceed either two million
+4 gallons per day or eighty percent of the available capacity
+5 for that system per day. The contract shall reasonably
+6 reflect the customer's representative share of costs
+7 incurred to serve the customer and prevent other customer
+8 classes' rates from reflecting any unjust or unreasonable
+9 costs arising from service to such customer. The water
+10 corporation shall submit such contracts for approval by the
+11 commission.
+1 393.1780. 1. As used in this section, the term "large-
+2 load customer" shall mean:
+3 (1) For an electrical provider with more than two
+4 hundred fifty thousand customers, any electrical customer
+5 with an annual peak demand of one hundred megawatts or more;
+6 and
+
+SB 275 3
+7 (2) For an electrical provider with two hundred fifty
+8 thousand customers or fewer, any electrical customer with an
+9 annual peak demand of more than fifty megawatts but less
+10 than one hundred megawatts.
+11 2. All electric providers shall establish a load-
+12 shedding plan with each large-load customer for the
+13 protection or restoration of system operations. Load-
+14 shedding plans shall prioritize continuation of service for
+15 critical facilities and residential services.
+1 393.1800. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Demand-response arrangements", energy flexibility
+4 agreements where a large-load customer, as defined in
+5 section 393.1780, voluntarily agrees to reduce, shift, or
+6 modulate its electric consumption during periods of high
+7 grid stress or capacity shortages in exchange for financial
+8 incentives, credits, or rate discounts from an electrical
+9 corporation, as approved by the commission;
+10 (2) "Load milestone", the practice to track the
+11 threshold in electric demand, system capacity, or
+12 infrastructure growth or upgrades;
+13 (3) "Phased energization", the practice to require an
+14 electrical corporation to bring electrical systems,
+15 facilities, or infrastructure into operational readiness to
+16 provide service to a large-scale data center in incremental
+17 stages rather than powering up a large-load customer center
+18 all at once.
+19 2. During high grid stress, capacity shortages, or
+20 firm load emergencies, the commission shall require by rule
+21 that a large-load customer as defined in section 393.1780,
+22 adopts phased energization, the use of backup generators or
+23 battery energy storage systems, load milestones, demand-
+
+SB 275 4
+24 response arrangements, or emergency curtailment provisions,
+25 when necessary, to ensure safe and reliable service to other
+26 customer classes, including emergency services. A large-
+27 load customer shall, at a minimum:
+28 (1) Identify its established baseline electrical
+29 demand and the methodology used to measure and verify
+30 reductions in electrical demand;
+31 (2) Identify levels of electrical demand reduction,
+32 including the large-load customer's ability to implement
+33 partial curtailment and full suspension of nonessential
+34 electrical consumption;
+35 (3) Identify critical facility operations necessary to
+36 maintain essential functions during emergency curtailment
+37 and the resources available to support such operations;
+38 (4) Identify the capacity, availability, and
+39 operational procedures of battery energy storage systems and
+40 other authorized backup resources;
+41 (5) Establish procedures and timelines for responding
+42 to curtailment directives issued by an electrical
+43 corporation or applicable regional transmission
+44 organization; and
+45 (6) Establish procedures for periodic testing,
+46 verification, and certification of the large-load customer's
+47 emergency curtailment capabilities.
+48 3. The commission shall promulgate rules necessary to
+49 implement the provisions of this section. Any rule or
+50 portion of a rule, as that term is defined in section
+51 536.010, that is created under the authority delegated in
+52 this section shall become effective only if it complies with
+53 and is subject to all of the provisions of chapter 536 and,
+54 if applicable, section 536.028. This section and chapter
+55 536 are nonseverable and if any of the powers vested with
+
+SB 275 5
+56 the general assembly pursuant to chapter 536 to review, to
+57 delay the effective date, or to disapprove and annul a rule
+58 are subsequently held unconstitutional, then the grant of
+59 rulemaking authority and any rule proposed or adopted after
+60 August 28, 2027, shall be invalid and void.
+1 393.1810. 1. Prior to commencement of operation, an
+2 owner or operator of a large-load customer, as defined in
+3 section 393.1780, shall submit to the commission a
+4 decommissioning plan for approval. "Decommissioning" shall
+5 be considered permanent cessation of operations for a period
+6 exceeding twelve consecutive months or disconnection from
+7 primary electrical service without the intent to resume
+8 operation. The plan shall include the following:
+9 (1) Identification of the party responsible for
+10 decommissioning;
+11 (2) An inventory of on-site infrastructure and
+12 equipment, including generators, fuel tanks, transformers,
+13 batteries, cooling systems, and hazardous materials;
+14 (3) Procedures for removing, lawfully disposing of, or
+15 recycling equipment and materials;
+16 (4) Methods for remediating soil, groundwater, or
+17 surface-water contamination;
+18 (5) Site restoration to a condition suitable for
+19 future permitted use;
+20 (6) Estimated decommissioning and remediation costs;
+21 and
+22 (7) A proposed completion timeline.
+23 2. Decommissioning and remediation shall begin within
+24 ninety days of closure of a large-load customer and shall be
+25 completed within twelve months, unless the commission grants
+26 an extension for good cause upon a request from an owner or
+27 operator of the large-load customer.
+
+SB 275 6
+28 3. (1) Financial assurance shall be required to
+29 ensure a large-load customer is solely responsible for the
+30 costs associated with implementation of an approved
+31 decommissioning plan. Financial assurance shall be provided
+32 to the commission before operation begins. The financial
+33 assurance may be in the form of a surety bond, a letter of
+34 credit, cash escrow, or a dedicated trust.
+35 (2) The estimate of a financial assurance shall be
+36 calculated by an independent auditor and approved by the
+37 commission.
+38 (3) The financial assurance shall be reviewed every
+39 twelve months after a material expansion or modification, or
+40 whenever updated estimates indicate that the existing
+41 assurance is insufficient.
+42 (4) The amount shall account for inflation,
+43 contingencies, and the cost of completing the
+44 decommissioning or remediation through a third-party
+45 contractor, if the operator defaults. The amount shall not
+46 be less than one hundred percent of approved estimated
+47 costs. The commission may require additional assurance
+48 based on documented risks or potential cost of completing
+49 the decommissioning or remediation. Deduction from the
+50 amount from speculative resale or salvage value shall be
+51 prohibited.
+52 (5) If an owner or operator of a large-load customer
+53 fails to complete decommissioning or remediation, the
+54 commission may draw the financial assurance to complete the
+55 decommissioning or remediation.
+56 (6) An owner or operator shall be responsible to keep
+57 the assurance current. Failure to keep the assurance
+58 current shall constitute a violation.
+
+SB 275 7
+59 (7) The financial assurance shall not be released
+60 until the commission determines that all the decommissioning
+61 requirements under this section have been completed.
+62 4. (1) A transfer of ownership or operational control
+63 of a large-load customer shall not relieve the owner or
+64 operator from liability unless the commission approves the
+65 transfer in writing, determines that the successor has
+66 assumed the applicable obligations, and confirms that
+67 replacement financial assurance is in affect. Insolvency,
+68 dissolution, or cessation of operation shall not release an
+69 owner or operator from obligations under this section.
+70 (2) The commission may approve the transfer of
+71 ownership to the state in order to remove infrastructure
+72 that impedes reuse, and provide an escrow in an amount
+73 deemed sufficient to address the necessary removal and
+74 mitigation of any infrastructure.
+75 5. The commission shall maintain public records posted
+76 on the commission's website of each large-load customer's
+77 approved decommissioning plan, estimated decommissioning
+78 costs, and financial assurance.
+1 394.080. 1. A cooperative shall have power:
+2 (1) To sue and be sued, in its corporate name;
+3 (2) To have succession by its corporate name for the
+4 period stated in its articles of incorporation or, if no
+5 period is stated in its articles of incorporation, to have
+6 such succession perpetually;
+7 (3) To adopt a corporate seal and alter the same at
+8 pleasure;
+9 (4) Except as provided in section 386.800, to
+10 generate, manufacture, purchase, acquire, accumulate and
+11 transmit electric energy, and to distribute, sell, supply,
+12 and dispose of electric energy in rural areas to its
+
+SB 275 8
+13 members, to governmental agencies and political
+14 subdivisions, and to other persons not in excess of ten
+15 percent of the number of its members; provided, however,
+16 that where a cooperative has been transmitting,
+17 distributing, selling, supplying or disposing of electric
+18 energy in a rural area which, by reason of increase in its
+19 population, its inclusion in a city, town or village, or by
+20 reason of any other circumstance ceases to be a rural area,
+21 such cooperative shall have the power to continue to
+22 transmit, distribute, sell, supply or dispose of electric
+23 energy therein until such time as the municipality, or the
+24 holder of a franchise to furnish electric energy in such
+25 municipality, may purchase the physical property of such
+26 cooperative located within the boundaries of the
+27 municipality, pursuant to law, or until such time as the
+28 municipality may grant a franchise in the manner provided by
+29 law to a privately owned public utility to distribute
+30 electric power within the municipality and such privately
+31 owned public utility shall purchase the physical property of
+32 such cooperative located within the boundaries of the
+33 municipality. In case any of the parties to such purchase,
+34 as herein provided, cannot agree upon the fair and
+35 reasonable price to be paid for the physical property of
+36 such cooperative within the municipality, or if either party
+37 refuses to negotiate for the sale of such property upon the
+38 request of the other, the fair and reasonable value of such
+39 property for such purchase shall be fixed by the public
+40 service commission upon application of any one or more of
+41 the interested parties;
+42 (5) To make loans to persons to whom electric energy
+43 is or will be supplied by the cooperative for the purpose
+44 of, and otherwise to assist such persons in, wiring their
+
+SB 275 9
+45 premises and installing therein electric and plumbing
+46 fixtures, appliances, apparatus and equipment of any and all
+47 kinds and character, and in connection therewith, to
+48 purchase, acquire, lease, sell, distribute, install and
+49 repair such electric and plumbing fixtures, appliances,
+50 apparatus and equipment, and to accept or otherwise acquire,
+51 and to sell, assign, transfer, endorse, pledge, hypothecate
+52 and otherwise dispose of notes, bonds and other evidences of
+53 indebtedness and any and all types of security therefor;
+54 (6) To make loans to persons to whom electric energy
+55 is or will be supplied by the cooperative for the purpose
+56 of, and otherwise to assist such persons in, constructing,
+57 maintaining and operating electric refrigeration plants;
+58 (7) To construct, purchase, take, receive, lease as
+59 lessee, or otherwise acquire, and to own, hold, use, equip,
+60 maintain, and operate, and to sell, assign, transfer,
+61 convey, exchange, lease as lessor, mortgage, pledge, or
+62 otherwise dispose of or encumber, electric transmission and
+63 distribution lines or systems, electric generating plants,
+64 electric refrigeration plants, lands, buildings, structures,
+65 dams, plants and equipment, and any and all kinds and
+66 classes of real or personal property whatsoever, which shall
+67 be deemed necessary, convenient or appropriate to accomplish
+68 the purpose for which the cooperative is organized. For the
+69 purposes of this section, "electric transmission and
+70 distribution lines or systems" includes, but is not limited
+71 to, cooperative-owned or cooperative subsidiary-owned copper
+72 and fiber optic cable, facilities and technology, or any
+73 combination thereof, that carries, or has the capacity to
+74 carry, light signals and data beyond or in addition to the
+75 light signals and data necessary for the transmission and
+76 distribution of electricity;
+
+SB 275 10
+77 (8) To purchase or otherwise acquire, and to own,
+78 hold, use and exercise and to sell, assign, transfer,
+79 convey, mortgage, pledge, hypothecate, or otherwise dispose
+80 of or encumber, franchises, rights, privileges, licenses,
+81 rights-of-way and easements;
+82 (9) To borrow money and otherwise contract
+83 indebtedness, and to issue notes, bonds, and other evidences
+84 of indebtedness therefor, and to secure the payment thereof
+85 by mortgage, pledge, deed of trust, or any other encumbrance
+86 upon any or all of its then-owned or after-acquired real or
+87 personal property, assets, franchises, revenues or income;
+88 (10) To construct, maintain and operate electric
+89 transmission and distribution lines along, upon, under and
+90 across all public thoroughfares, including without
+91 limitation, all roads, highways, streets, alleys, bridges
+92 and causeways, and upon, under and across all publicly owned
+93 lands, subject, however, to the requirements in respect of
+94 the use of such thoroughfares and lands that are imposed by
+95 the respective authorities having jurisdiction thereof upon
+96 corporations constructing or operating electric transmission
+97 and distribution lines or systems;
+98 (11) To exercise the power of eminent domain in the
+99 manner provided by the laws of this state for the exercise
+100 of that power by corporations constructing or operating
+101 electric transmission and distribution lines or systems. If
+102 a property owner prevails against a rural electric
+103 cooperative or a cooperative subsidiary in a suit in
+104 trespass or in inverse condemnation filed after August 28,
+105 2018, the trespass shall be deemed permanent and the actual
+106 damages awarded shall be the fair market value, which,
+107 notwithstanding any other provision of law, shall always be
+108 greater than zero, as defined and calculated in subdivision
+
+SB 275 11
+109 (1) of section 523.001 and determined in accordance with
+110 section 523.039. In no case filed after August 28, 2018,
+111 may evidence of revenues or profits derived, nor the rental
+112 value of an assembled communications corridor, be admissible
+113 in determining fair market value. Such actual damages shall
+114 be fixed at the time of the initial trespass, shall not be
+115 deemed to continue, accumulate, or accrue, and upon payment
+116 of damages the defendant shall be granted a permanent
+117 easement for the trespass litigated. If a property owner
+118 prevails in such suits, punitive damages may be assessed and
+119 the property owner may be awarded additional compensation
+120 for any physical damages to the property directly resulting
+121 from the trespass, if any, and reasonable attorneys' fees,
+122 costs, and expenses consistent with subsection 4 of section
+123 523.283;
+124 (12) To conduct its business and exercise any or all
+125 of its powers within or without this state;
+126 (13) To adopt, amend and repeal bylaws; and
+127 (14) To do and perform any and all other acts and
+128 things, and to have and exercise any and all other powers
+129 which may be necessary, convenient or appropriate to
+130 accomplish the purpose for which the cooperative is
+131 organized.
+132 2. In addition to all other powers granted in this
+133 section, rural electric cooperatives shall have the power to
+134 supply electric energy at retail after August 28, 1989, in
+135 cities, towns and villages having a population in excess of
+136 fifteen hundred inhabitants under the following conditions:
+137 (1) The cooperative was the predominant supplier of
+138 retail electric energy within the city, town or village at
+139 the time any official United States Census Bureau Decennial
+
+SB 275 12
+140 Census Report declares the population of such city, town or
+141 village to be in excess of fifteen hundred inhabitants;
+142 (2) The city, town or village has granted to the
+143 cooperative a franchise to supply electric energy within the
+144 city, town or village.
+145 3. In addition, the cooperative shall provide,
+146 concurrent with its application to the city, town or village
+147 for its initial franchise, written notice of its franchise
+148 application to all other providers of electric energy at
+149 retail operating within such city, town or village.
+150 4. The provisions of subsections 2 and 3 of this
+151 section shall in no way affect or diminish the rights and
+152 duties of any city, town or village to grant franchises to
+153 electric suppliers in the manner provided by law or of any
+154 electrical corporation authorized by law to provide electric
+155 service at retail within such city, town or village.
+156 5. Notwithstanding the provisions of subsection 2 of
+157 this section, after a public hearing upon a complaint, the
+158 public service commission may order that service be provided
+159 by another supplier if it finds that service from another
+160 supplier of electricity is in the public interest for a
+161 reason other than rate differential. Nothing in this
+162 section shall be construed as conferring upon the public
+163 service commission jurisdiction over the rates, financing,
+164 accounting or management of any electric cooperative.
+165 6. The powers conferred upon rural electric
+166 cooperatives under this section and section 394.085 shall be
+167 subject to the provisions of section 416.031.
+168 7. A cooperative shall develop a service tariff
+169 schedule applicable to customers reasonably projected to
+170 have an annual peak demand of fifty megawatts or more. The
+171 tariff schedule shall ensure that customer rates reasonably
+
+SB 275 13
+172 reflect the representative share of the costs incurred to
+173 serve the customers and prevent other customer classes'
+174 rates from reflecting unjust or unreasonable costs arising
+175 from service to customers with an annual peak demand of
+176 fifty megawatts or more.
+1 640.640. 1. For the purposes of this section, the
+2 following terms mean:
+3 (1) "Applicant", any person applying for a major
+4 industrial water-user permit;
+5 (2) "Beneficial uses", water uses that include, but
+6 are not limited to, domestic, agricultural, industrial,
+7 recreational, and other legitimate beneficial uses;
+8 (3) "Department", the Missouri department of natural
+9 resources;
+10 (4) "Director", the director of the department of
+11 natural resources;
+12 (5) "Major industrial water user permit", a permit
+13 issued by the department granting the withdrawal of water
+14 from a water resource in the amount of two million gallons
+15 or more per day;
+16 (6) "Person", any individual, partnership,
+17 copartnership, firm, company, public or private corporation,
+18 association, joint stock company, trust, estate, political
+19 subdivision, water district, or any agency, board,
+20 department, or bureau of the federal or any state
+21 government, or any other legal entity that is recognized by
+22 law as the subject of rights and duties;
+23 (7) "Water resources", any Missouri water source
+24 occurring on the surface, in natural or artificial channels,
+25 lakes, reservoirs, or impoundments, or in subsurface
+26 aquifers that are available or that may be made available.
+
+SB 275 14
+27 2. In order to protect the access, use, and enjoyment
+28 of Missouri's water resources, it shall be unlawful for any
+29 person to withdraw and use more than two million gallons of
+30 water per day on average in a single month unless such
+31 person holds a major industrial water user permit issued by
+32 the department, is a public water system as defined in
+33 section 640.102, or such water is used for agricultural
+34 purposes.
+35 3. The director shall review each major industrial
+36 water user permit application and all supporting materials
+37 to ensure all the following conditions have been met prior
+38 to approving a major industrial water user permit
+39 application:
+40 (1) There are water resources available in the volumes
+41 and withdrawal rates requested by the applicant;
+42 (2) The volume and withdrawal rates requested by the
+43 applicant shall not exceed eighty percent of the capacity of
+44 the water resource;
+45 (3) The volume and withdrawal rates requested by the
+46 applicant shall not interfere with existing and projected in-
+47 state beneficial uses; and
+48 (4) The applicant has demonstrated that water in the
+49 amounts and rates requested can feasibly be withdrawn.
+50 4. Whenever a person applies for a major industrial
+51 water user permit or major industrial water user permit
+52 renewal, the department shall send a written notice to the
+53 county commission of the county where the water resource is
+54 located within thirty business days after receiving the
+55 permit application.
+56 5. (1) Within one hundred twenty days after the
+57 receipt of a complete application, the director shall
+58 determine whether the applicant complied with the provisions
+
+SB 275 15
+59 of subsection 3 of this section. The director shall, after
+60 making such determination, hold a thirty-day public comment
+61 period regarding the director's determination. Within sixty
+62 days after the comment period, the director shall approve or
+63 deny the permit.
+64 (2) To renew a valid major industrial water user
+65 permit, an applicant shall file a renewal application for a
+66 major industrial water user permit with the department no
+67 later than two hundred seventy-one days prior to the
+68 expiration of the existing permit. The applicant and
+69 director shall follow the same procedures and timelines as
+70 required for the issuance of a new major industrial water
+71 user permit under this section. The director may impose
+72 additional conditions to address any substantial or material
+73 change in factors under subsection 3 of this section or may
+74 deny a renewal application as necessary to comply with this
+75 section based on any such substantial or material changes in
+76 factors under subsection 3 of this section. If the director
+77 is in the process of reviewing the renewal application
+78 before the final decision is made and the existing
+79 applicant's major industrial water user permit expires, such
+80 applicant shall be able to operate under the terms of the
+81 expired permit until a final decision is made by the
+82 director on the renewal of such permit.
+83 (3) In the absence of an appeal as provided under
+84 chapter 536, the decision of the director shall be final.
+85 6. A major industrial water user permit shall be in
+86 effect for five years from the date of issuance. The permit
+87 holder shall annually report the water use volumes and
+88 withdrawal rates to the department in a manner and on
+89 timelines determined by the department. Such report shall
+90 be made available to the public on the department's website.
+
+SB 275 16
+91 7. The major industrial water user permit may be
+92 approved in whole or in part by the director.
+93 8. Any other major water user, as defined in section
+94 256.400, may request the department to reevaluate any
+95 existing major industrial water user permit using the
+96 criteria under subsection 3 of this section. The department
+97 shall create a mechanism for a major water user to submit a
+98 request for reevaluation and shall provide the major water
+99 user with the director's findings within one hundred twenty
+100 days of the request for reevaluation. After reevaluating
+101 the permit, the director shall impose additional conditions
+102 necessary for the continued withdrawal if the director
+103 determines that the existing permit is negatively impacting
+104 the requesting major water user's beneficial use of his or
+105 her water resources. The director's decision to modify or
+106 to decline to modify the conditions in an existing permit
+107 pursuant to this subsection shall be subject to approval by
+108 the commission.
+109 9. If the attorney general receives a complaint that
+110 provisions of this section have been violated, or at the
+111 request of the department, the attorney general shall bring
+112 an injunctive action or other appropriate action in the name
+113 of the people of the state to enforce provisions of this
+114 section. Suit may be brought in Cole County, or in any
+115 county where the defendant's principal place of business is
+116 located or where the withdrawal of water occurred in
+117 violation of this section. Any member of the commission
+118 deemed to have violated any provision of this section shall
+119 forfeit their office upon such finding of a violation.
+120 10. Whenever a state of emergency is declared by the
+121 governor under section 44.100 for all or any part of the
+122 state based on drought conditions, the department shall
+
+SB 275 17
+123 reevaluate any existing major industrial water user permit.
+124 Any reevaluation completed under this section shall use the
+125 criteria under subsection 3 of this section. After
+126 reevaluation of the permit is complete, the department shall
+127 have the authority to impose additional conditions or revoke
+128 the permit if necessary for the continued withdrawal of
+129 water if the director determines that the existing permit
+130 negatively impacts beneficial use of water resources.
+131 11. If any provision of subsection 3 of this section
+132 or the application thereof to anyone or to any circumstance
+133 is held invalid, the remainder of those sections and the
+134 application of such provisions to others or other
+135 circumstances shall not be affected thereby.
+✓

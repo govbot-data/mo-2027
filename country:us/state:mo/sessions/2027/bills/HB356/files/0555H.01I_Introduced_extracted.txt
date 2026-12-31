@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 356
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE FARNAN.
+0555H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 307.350 and 307.380, RSMo, and to enact in lieu thereof two new sections
+relating to motor vehicle safety inspections.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 307.350 and 307.380, RSMo, are repealed and two new sections
+2 enacted in lieu thereof, to be known as sections 307.350 and 307.380, to read as follows:
+307.350. 1. (1) The owner of every motor vehicle as defined in section 301.010
+2 which is required to be registered in this state, except:
+3 [(1)] (a) Motor vehicles having less than [one hundred fifty] two hundred thousand
+4 miles, for the ten-year period following their model year of manufacture, excluding prior
+5 salvage vehicles immediately following a rebuilding process and vehicles subject to the
+6 provisions of section 307.380;
+7 [(2)] (b) Those motor vehicles which are engaged in interstate commerce and are
+8 proportionately registered in this state with the Missouri highway reciprocity commission,
+9 although the owner may request that such vehicle be inspected by an official inspection
+10 station, and a peace officer may stop and inspect such vehicles to determine whether the
+11 mechanical condition is in compliance with the safety regulations established by the United
+12 States Department of Transportation; and
+13 [(3)] (c) Historic motor vehicles registered pursuant to section 301.131;
+14 [(4)] (d) Vehicles registered in excess of twenty-four thousand pounds for a period of
+15 less than twelve months;
+16
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 356 2
+17 shall submit such vehicles to a biennial inspection of their mechanism and equipment in
+18 accordance with the provisions of sections 307.350 to 307.390 and obtain a certificate of
+19 inspection and approval and a sticker, seal, or other device from a duly authorized official
+20 inspection station. The inspection, except the inspection of school buses which shall be made
+21 at the time provided in section 307.375, shall be made at the time prescribed in the rules and
+22 regulations issued by the superintendent of the Missouri state highway patrol; but the
+23 inspection of a vehicle shall not be made more than sixty days prior to the date of application
+24 for registration or within sixty days of when a vehicle's registration is transferred; however, if
+25 a vehicle was purchased from a motor vehicle dealer and a valid inspection had been made
+26 within sixty days of the purchase date, the new owner shall be able to utilize an inspection
+27 performed within ninety days prior to the application for registration or transfer. Any vehicle
+28 manufactured as an even-numbered model year vehicle shall be inspected and approved
+29 pursuant to the safety inspection program established pursuant to sections 307.350 to 307.390
+30 in each even-numbered calendar year and any such vehicle manufactured as an odd-numbered
+31 model year vehicle shall be inspected and approved pursuant to sections 307.350 to 307.390
+32 in each odd-numbered year. The certificate of inspection and approval shall be a sticker, seal,
+33 or other device or combination thereof, as the superintendent of the Missouri state highway
+34 patrol prescribes by regulation and shall be displayed upon the motor vehicle or trailer as
+35 prescribed by the regulations established by him. The replacement of certificates of
+36 inspection and approval which are lost or destroyed shall be made by the superintendent of
+37 the Missouri state highway patrol under regulations prescribed by him.
+38 (2) The exceptions provided under paragraphs (a), (b), (c), and (d) of subdivision
+39 (1) of this subsection shall not apply to any motor vehicle that has been previously titled
+40 or registered in another state when such motor vehicle is first registered in this state.
+41 2. For the purpose of obtaining an inspection only, it shall be lawful to operate a
+42 vehicle over the most direct route between the owner's usual place of residence and an
+43 inspection station of such owner's choice, notwithstanding the fact that the vehicle does not
+44 have a current state registration license. It shall also be lawful to operate such a vehicle from
+45 an inspection station to another place where repairs may be made and to return the vehicle to
+46 the inspection station notwithstanding the absence of a current state registration license.
+47 3. No person whose motor vehicle was duly inspected and approved as provided in
+48 this section shall be required to have the same motor vehicle again inspected and approved for
+49 the sole reason that such person wishes to obtain a set of any special personalized license
+50 plates available pursuant to section 301.144 or a set of any license plates available pursuant to
+51 section 301.142, prior to the expiration date of such motor vehicle's current registration.
+52 4. Notwithstanding the provisions of section 307.390, violation of this section shall
+53 be deemed an infraction.
+
+HB 356 3
+307.380. 1. Every vehicle of the type required to be inspected upon having been
+2 involved in an accident and when so directed by a police officer must be inspected and an
+3 official certificate of inspection and approval, sticker, seal or other device be obtained for
+4 such vehicle before it is again operated on the highways of this state. At the seller's expense
+5 every used motor vehicle of the type required to be inspected by section 307.350 shall
+6 immediately prior to sale be fully inspected regardless of any current certificate of inspection
+7 and approval, and an appropriate new certificate of inspection and approval, sticker, seal or
+8 other device shall be obtained.
+9 2. Nothing contained in the provisions of this section shall be construed to prohibit a
+10 dealer or any other person from selling a vehicle without a certificate of inspection and
+11 approval if the vehicle is sold for junk, salvage, or for rebuilding, or for vehicles sold at public
+12 auction or from dealer to dealer. The purchaser of any vehicle which is purchased for junk,
+13 salvage, or for rebuilding shall give to the seller an affidavit, on a form prescribed by the
+14 superintendent of the Missouri state highway patrol, stating that the vehicle is being
+15 purchased for one of the reasons stated herein. No vehicle of the type required to be inspected
+16 by section 307.350 which is purchased as junk, salvage, or for rebuilding shall again be
+17 registered in this state until the owner has submitted the vehicle for inspection and obtained
+18 an official certificate of inspection and approval, sticker, seal or other device for such vehicle.
+19 3. Notwithstanding the provisions of section 307.390, violation of this section shall
+20 be deemed an infraction.
+21 4. Beginning January 1, 2028, any vehicle required to be registered in Missouri
+22 as provided in section 301.020 when being operated on any highway of this state with
+23 two or more defective safety components under the provisions of sections 307.350 to
+24 307.390 shall be subject to a mandatory safety inspection. The owner of the defective
+25 vehicle, when so directed by a police officer of this state, shall have the defective vehicle
+26 safety inspected and an official certificate of inspection and approval, and a sticker, seal,
+27 or other device shall be obtained for such vehicle within sixty days. If the defects or
+28 unsafe conditions identified by the police officer constitute an immediate danger, the
+29 vehicle shall be inspected and approved before it is again operated on the highways of
+30 this state. The police officer shall report the defective vehicle to the Missouri state
+31 highway patrol. If the defective vehicle is not inspected and approved within sixty days
+32 of being reported to the highway patrol, the defective vehicle shall be reported to the
+33 director of revenue and the director shall suspend the registration of the vehicle. The
+34 vehicle shall not be reregistered until the director has confirmed the defective vehicle
+35 has obtained a certificate of inspection and approval.
+�

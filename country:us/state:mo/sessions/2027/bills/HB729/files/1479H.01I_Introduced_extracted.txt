@@ -1,0 +1,411 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 729
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE COSTLOW.
+1479H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 361.1100, RSMo, and to enact in lieu thereof one new section relating to
+virtual currency kiosks, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 361.1100, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 407.2300, to read as follows:
+407.2300. 1. For purposes of this section, the following terms mean:
+2 (1) "Charges", with respect to a virtual currency transaction:
+3 (a) Fees or expenses paid by a user to the operator of a virtual currency kiosk as
+4 compensation for the operator’s facilitation of the virtual currency transaction; and
+5 (b) The difference between:
+6 a. The market price of a virtual currency purchased, sold, transferred, or
+7 exchanged by the user in the virtual currency transaction; and
+8 b. The price of the virtual currency charged to the user by the operator of the
+9 virtual currency kiosk;
+10 (2) "Electronic terminal", an electronic device through which an individual may
+11 initiate an electronic fund transfer, cash withdrawal, deposit, or account inquiry.
+12 "Electronic terminal" includes an automated teller machine (ATM), cash-dispensing
+13 machine, point-of-sale terminal, or other terminal used to access cash, debit, stored
+14 value, or bank credit;
+15 (3) "Operate", with regard to a virtual currency kiosk, to use the virtual
+16 currency kiosk to remotely conduct or facilitate virtual currency transactions through
+17 the virtual currency kiosk:
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 729 2
+18 (a) On behalf of users of the virtual currency kiosk; and
+19 (b) For compensation by a user of the virtual currency kiosk in the form of
+20 charges assessed to the user;
+21 (4) "Operator", with regard to a virtual currency kiosk, a person that owns,
+22 leases, operates, manages, controls, or engages in the business of operating the virtual
+23 currency kiosk, regardless of whether the person provides custodial or noncustodial
+24 services with regard to virtual currency;
+25 (5) "Person", any individual, partnership, corporation, limited liability
+26 company, association, trust, estate, or other legal or commercial entity;
+27 (6) "User", an individual that initiates a virtual currency transaction through a
+28 virtual currency kiosk for the purpose of the individual’s purchase, sale, transfer, or
+29 exchange of virtual currency;
+30 (7) "Virtual currency":
+31 (a) A natively electronic asset that:
+32 a. Confers economic, proprietary, or access rights or powers; and
+33 b. Is recorded using cryptographically secured distributed ledger technology or
+34 an analogous technology.
+35 (b) "Virtual currency" does not include digital representations of value used
+36 solely within an online gaming platform, or consumer affinity and rewards programs;
+37 (8) "Virtual currency kiosk", an electronic terminal through which the operator
+38 of the electronic terminal is able to conduct or facilitate a virtual currency transaction
+39 on behalf of a third party, including by:
+40 (a) Connecting to a separate virtual currency exchange that performs the
+41 transaction; or
+42 (b) Drawing on virtual currency in the possession or control of the operator;
+43 (9) "Virtual currency transaction", either an exchange of virtual currency for
+44 money, bank credit, or another form of virtual currency or, an exchange of money or
+45 bank credit for virtual currency conducted through a virtual currency kiosk.
+46 2. Except as provided in subsection 5 of this section, a person shall not install,
+47 operate, place, maintain, or facilitate the operation of a virtual currency kiosk in the
+48 state of Missouri.
+49 3. A person that owns, leases, occupies, or controls real property or commercial
+50 premises within this state shall not knowingly or intentionally permit the installation,
+51 placement, operation, or continued presence of a virtual currency kiosk on such
+52 premises on or after August 28, 2027.
+
+HB 729 3
+53 4. (1) Any violation of this section shall be deemed an unlawful practice under
+54 chapter 407 and shall be actionable by the attorney general in accordance with all
+55 powers, remedies, and procedures set forth in chapter 407.
+56 (2) The attorney general shall have the authority to enforce the provisions of this
+57 section. The attorney general may bring an action under section 407.100 against the
+58 following:
+59 (a) The operator of a virtual currency kiosk that gives rise to a violation of this
+60 section; and
+61 (b) The owner or lessee of the premises on which the virtual currency kiosk is
+62 located, if the owner or lessee knowingly or intentionally permitted the violation
+63 described in paragraph (a) of this subdivision.
+64 (3) If a court finds that a person has knowingly or intentionally operated one or
+65 more virtual currency kiosks in Missouri in violation of this section, the court may, in
+66 addition to any other penalty or civil relief imposed under section 407.100, order the
+67 person to do one or more of the following:
+68 (a) Forfeit and pay to the state the amount of any charges that were collected by
+69 the person from users of the virtual currency kiosk or kiosks during the period in which
+70 the person operated the virtual currency kiosk or kiosks in violation of this section;
+71 (b) Forfeit to the state any virtual currency kiosk that is owned by the person
+72 and located in Missouri, which shall be subject to seizure, impoundment, and
+73 destruction by law enforcement authorities under order of the court; and
+74 (c) Pay to the attorney general all costs associated with the investigation and
+75 prosecution of the violation, if the court finds in its discretion that payment of attorney's
+76 fees and investigative costs is appropriate under all the circumstances, and the attorney
+77 general shall prove to the court that such expenses were reasonable and necessary.
+78 (4) A person who knowingly or intentionally violates subsection 2 of this section
+79 is guilty of a class A misdemeanor.
+80 5. Nothing in this section shall be construed to require the physical removal of,
+81 or to prohibit the installation, placement, maintenance, or operation of a multifunction
+82 electronic terminal, automated teller machine, cash-dispensing terminal, or point-of-sale
+83 terminal operated by or located within a commercial establishment or depository
+84 financial institution, provided that:
+85 (1) The terminal is primarily utilized for conventional consumer banking
+86 transactions, electronic fund transfers, cash withdrawals, account inquiries, or point-of-
+87 sale payments;
+88 (2) Any software application, program, system feature, screen interface, or
+89 hardware component that facilitates, converts, initiates, or completes transactions
+
+HB 729 4
+90 involving virtual currency is completely and permanently disabled, locked out, or
+91 deactivated on or before the expiration of the wind-down period; and
+92 (3) The terminal is not marketed, labeled, advertised, or held out to the public as
+93 a virtual currency kiosk, or as an exchange terminal for virtual currency.
+94 6. The remedies and penalties under this section are not exclusive and are
+95 cumulative to any other remedy or penalty to which a person may be liable for conduct
+96 that violates chapter 407.
+[361.1100. 1. This section shall be known and may be cited as the
+2 "Virtual Currency Kiosk Consumer Protection Act".
+3 2. For purposes of this section, the following terms and phrases mean:
+4 (1) "Bank Secrecy Act", the federal Bank Secrecy Act, 31 U.S.C.
+5 Section 5311, et seq., and its implementing rules and regulations, as amended
+6 and recodified from time to time;
+7 (2) "Blockchain", a distributed digital ledger or database that is
+8 chronological, consensus-based, decentralized, and mathematically verified in
+9 nature;
+10 (3) "Blockchain analytics", a software service that uses data from
+11 various virtual currencies and their applicable blockchains to provide a risk
+12 rating specific to digital wallet addresses from users of virtual currency kiosks;
+13 (4) "Digital wallet", hardware or software that enables individuals to
+14 store and use virtual currency;
+15 (5) "Digital wallet address", an alphanumeric identifier representing a
+16 destination on a blockchain for a virtual currency transfer that is associated
+17 with a digital wallet;
+18 (6) "Director", the director of the division;
+19 (7) "Division", the division of finance within the department of
+20 commerce and insurance;
+21 (8) "Federal Deposit Insurance Corporation or Securities Investor
+22 Protection Corporation", a bank, credit union, savings and loan association,
+23 trust company, savings association, savings bank, industrial bank, or industrial
+24 loan company organized under the laws of the United States or any state of the
+25 United States, if the bank, credit union, savings and loan association, trust
+26 company, savings association, savings bank, industrial bank, or industrial loan
+27 company has federally insured deposits;
+28 (9) "Fiat currency", a medium of exchange that is authorized or
+29 adopted by the United States government as part of its currency and is not
+30 backed by a commodity;
+31 (10) "Individual", a natural person;
+32 (11) "NMLS", the Nationwide Multistate Licensing System and
+33 Registry developed by the Conference of State Bank Supervisors and the
+34 American Association of Residential Mortgage Regulators and owned and
+35 operated by the State Regulatory Registry, LLC, or any successor or affiliated
+36 entity, for the licensing and registration of persons in financial services
+37 industries;
+
+HB 729 5
+38 (12) "United States PATRIOT Act", the federal Uniting and
+39 Strengthening America by Providing Appropriate Tools Required to
+40 Intercept and Obstruct Terrorism Act of 2001 and its implementing rules
+41 and regulations, as amended and recodified from time to time;
+42 (13) "Virtual currency",
+43 (a) Any type of digital unit that is used as a medium of exchange or a
+44 form of digitally stored value or that is incorporated into payment system
+45 technology. Virtual currency shall be construed to include digital units of
+46 exchange that:
+47 a. Have a centralized repository or administrator;
+48 b. Are decentralized and have no centralized repository or
+49 administrator; or
+50 c. May be created or obtained by computing or manufacturing effort;
+51 (b) Virtual currency shall not be construed to include digital units that
+52 are used:
+53 a. Solely within online gaming platforms with no market or
+54 application outside such gaming platforms; or
+55 b. Exclusively as part of a consumer affinity or rewards program, and
+56 can be applied solely as payment for purchases with the issuer or other
+57 designated merchants, but cannot be converted into or redeemed for fiat
+58 currency;
+59 (14) "Virtual currency kiosk", an electronic terminal of the virtual
+60 currency kiosk operator that enables the owner or operator to facilitate the
+61 exchange of fiat currency for virtual currency or virtual currency for fiat
+62 currency or other virtual currency, including, but not limited to:
+63 (a) Connecting directly to a separate virtual currency exchange that
+64 performs the actual virtual currency transmission; or
+65 (b) Drawing upon the virtual currency in the possession of the owner
+66 or operator of the electronic terminal;
+67 (15) "Virtual currency kiosk operator", a corporation, limited liability
+68 company, limited liability partnership, or foreign entity qualified to do
+69 business in this state that operates a virtual currency kiosk within this state.
+70 3. (1) Except as otherwise provided in this section, all information or
+71 reports obtained by the division from a virtual currency kiosk operator, and all
+72 information contained in or related to an examination, investigation, operating
+73 report, or condition report prepared by, on behalf of, or for the use of the
+74 division in relation to a virtual currency kiosk operator, are confidential and
+75 are not subject to disclosure under chapter 610.
+76 (2) Information contained in the records of the division that is not
+77 confidential and may be available to the public either on the division's website,
+78 upon receipt by the division of a written request, or in NMLS shall include:
+79 (a) The name, business address, telephone number, and unique
+80 identifier of a virtual currency kiosk operator;
+81 (b) The business address of a virtual currency kiosk operator's
+82 registered agent for service; and
+83 (c) Copies of any final orders of the division relating to any violation
+84 of this section or regulations implementing this section.
+
+HB 729 6
+85 4. If any provision of this section is inconsistent with any federal law,
+86 including, but not limited to, the Bank Secrecy Act or the United States
+87 PATRIOT Act, the applicable federal law shall govern to the extent of any
+88 inconsistency.
+89 5. (1) The director may request evidence of compliance with this
+90 section or a rule adopted or order issued pursuant to this section as reasonably
+91 necessary or appropriate to administer and enforce this section, and other
+92 applicable law, including the Bank Secrecy Act and the United States
+93 PATRIOT Act.
+94 (2) A virtual currency kiosk operator shall provide the director all
+95 records the director may reasonably require to ensure compliance with this
+96 section.
+97 6. As part of establishing a relationship with a customer, and prior to
+98 entering into an initial transaction for, on behalf of, or with such customer,
+99 each virtual currency kiosk operator shall disclose in clear, conspicuous, and
+100 legible writing in the English language, whether in accessible terms of service
+101 or elsewhere, all material risks associated with its products, services, and
+102 activities and virtual currency generally, including disclosures substantially
+103 similar to the following:
+104 (1) Virtual currency is not legal tender, is not backed by the
+105 government, and accounts and value balances are not subject to Federal
+106 Deposit Insurance Corporation or Securities Investor Protection Corporation
+107 protections;
+108 (2) Legislative and regulatory changes or actions at the state, federal,
+109 or international level may adversely affect the use, transfer, exchange, and
+110 value of virtual currency;
+111 (3) Transactions in virtual currency may be irreversible, and,
+112 accordingly, losses due to fraudulent or accidental transactions may not be
+113 recoverable;
+114 (4) Some virtual currency transactions shall be deemed to be made
+115 when recorded on a public ledger, which is not necessarily the date or time that
+116 the customer initiates the transaction;
+117 (5) The value of virtual currency may be derived from the continued
+118 willingness of market participants to exchange fiat currency for virtual
+119 currency, which may result in the potential for permanent and total loss of
+120 value of a particular virtual currency should the market for that virtual
+121 currency disappear;
+122 (6) There is no assurance that a person who accepts a virtual currency
+123 as payment today will continue to do so in the future;
+124 (7) The volatility and unpredictability of the price of virtual currency
+125 relative to fiat currency may result in significant loss over a short period of
+126 time;
+127 (8) The nature of virtual currency may lead to an increased risk of
+128 fraud or cyber attack;
+129 (9) The nature of virtual currency means that any technological
+130 difficulties experienced by the virtual currency kiosk operator may prevent the
+131 access or use of a customer's virtual currency; and
+
+HB 729 7
+132 (10) Any bond or trust account maintained by the virtual currency
+133 kiosk operator for the benefit of its customers may not be sufficient to cover all
+134 losses incurred by customers.
+135 7. When opening an account for a new customer, and prior to entering
+136 into an initial transaction for, on behalf of, or with such customer, each virtual
+137 currency kiosk operator shall disclose in clear, conspicuous, and legible
+138 writing in the English language, whether in accessible terms of service or
+139 elsewhere, all relevant terms and conditions associated with its products,
+140 services, and activities and virtual currency generally, including disclosures
+141 substantially similar to the following:
+142 (1) The customer's liability for unauthorized virtual currency
+143 transactions;
+144 (2) Under what circumstances the virtual currency kiosk operator will,
+145 absent a court or government order, disclose information concerning the
+146 customer's account to third parties;
+147 (3) The customer's right to receive periodic account statements and
+148 valuations from the virtual currency kiosk operator;
+149 (4) The customer's right to receive a receipt, trade ticket, or other
+150 evidence of a transaction;
+151 (5) The customer's right to prior notice of a change in the virtual
+152 currency kiosk operator's rules or policies; and
+153 (6) Such other disclosures as are customarily given in connection with
+154 the opening of customer accounts.
+155 8. Prior to entering into a virtual currency transaction with a customer,
+156 each virtual currency kiosk operator shall ensure a warning is disclosed to a
+157 customer substantially similar to the following:
+158 Customer Notice. Please Read Carefully.
+159 Did you receive a phone call from your bank, software provider,
+160 the police, or were you directed to make a payment for Social
+161 Security, utility bill, investment, warrants, or bail money at this
+162 kiosk? STOP
+163 Is anyone on the phone pressuring you to make a payment of any
+164 kind? STOP
+165 I understand that the purchase and sale of cryptocurrency is a
+166 final irreversible and nonrefundable transaction.
+167 I confirm I am sending funds to a wallet I own or directly have
+168 control over. I confirm that I am using funds gained from my
+169 own initiative to make my transaction.
+170 9. Upon completion of any virtual currency kiosk transaction, each
+171 virtual currency kiosk operator shall provide to a customer a digital or physical
+172 receipt containing the following information:
+173 (1) The name and contact information of the virtual currency kiosk
+174 operator, including a telephone number established by the virtual currency
+175 kiosk operator to answer questions and register complaints;
+176 (2) The type, value, date, and precise time of the transaction in the
+177 local time zone;
+
+HB 729 8
+178 (3) The fee charged;
+179 (4) The exchange rate, if applicable;
+180 (5) A statement of the liability of the virtual currency kiosk operator
+181 for nondelivery or delayed delivery; and
+182 (6) A statement of the refund policy of the virtual currency kiosk
+183 operator.
+184 10. All virtual currency kiosk operators shall use blockchain analytics
+185 software to assist in the prevention of sending purchased virtual currency from
+186 a virtual currency kiosk operator to a digital wallet known to be affiliated with
+187 fraudulent activity at the time of a transaction. The division may request
+188 evidence from any virtual currency kiosk operator of current use of blockchain
+189 analytics.
+190 11. All virtual currency kiosk operators performing business in this
+191 state shall provide live customer service at a minimum on Monday through
+192 Friday between the hours of 8:00 a.m. and 10:00 p.m. The customer service
+193 toll-free number shall be displayed on the virtual currency kiosk or the virtual
+194 currency kiosk screens.
+195 12. All virtual currency kiosk operators shall take reasonable steps to
+196 detect and prevent fraud, including establishing and maintaining a written anti-
+197 fraud policy. The anti-fraud policy shall, at a minimum, include:
+198 (1) The identification and assessment of fraud-related risk areas;
+199 (2) Procedures and controls to protect against identified risks;
+200 (3) Allocation of responsibility for monitoring risks; and
+201 (4) Procedures for the periodic evaluation and revision of the anti-
+202 fraud procedures, controls, and monitoring mechanisms.
+203 13. (1) Each virtual currency kiosk operator shall maintain,
+204 implement, and enforce a written "enhanced due diligence policy". Such a
+205 policy shall be reviewed and approved by the virtual currency kiosk operator's
+206 board of directors or an equivalent governing body of the virtual currency
+207 kiosk operator.
+208 (2) The enhanced due diligence policy shall identify, at minimum,
+209 individuals who are at risk of fraud based on age or mental capacity.
+210 14. (1) Each virtual currency kiosk operator shall comply with the
+211 provisions of this section, any lawful order, rule, or regulation made or issued
+212 under the provisions of this section, and all applicable federal and state laws,
+213 rules, and regulations.
+214 (2) Each virtual currency kiosk shall maintain, implement, and enforce
+215 written compliance policies and procedures. Such policies and procedures
+216 shall be reviewed and approved by the virtual currency kiosk operator's board
+217 of directors or an equivalent governing body of the virtual currency kiosk
+218 operator.
+219 15. (1) Each virtual currency kiosk operator shall designate and
+220 employ a compliance officer with the following requirements:
+221 (a) The individual shall be qualified to coordinate and monitor
+222 compliance with this section and all other applicable federal and state laws,
+223 rules, and regulations;
+224 (b) The individual shall be employed full time by the virtual currency
+225 kiosk operator; and
+
+HB 729 9
+226 (c) The designated compliance officer cannot be any individual who
+227 owns more than twenty percent of the virtual currency kiosk operator by
+228 whom the individual is employed.
+229 (2) Compliance responsibilities required under federal and state laws,
+230 rules, and regulations shall be completed by full-time employees of the virtual
+231 currency kiosk operator.
+232 16. Each virtual currency kiosk operator shall designate and employ a
+233 consumer protection officer with each of the following requirements:
+234 (1) The individual shall be qualified to coordinate and monitor
+235 compliance with this section and all other applicable federal and state laws,
+236 rules, and regulations;
+237 (2) The individual shall be employed full time by the virtual currency
+238 kiosk operators; and
+239 (3) The designated consumer protection officer cannot be an
+240 individual who owns more than twenty percent of the virtual currency kiosk
+241 operator by whom the individual is employed.
+242 17. (1) Each virtual currency kiosk operator shall submit a report to
+243 the division of the location of each virtual currency kiosk located within this
+244 state within forty-five days of the end of the calendar quarter. The director
+245 shall formulate a system for virtual currency kiosk operators to submit such
+246 locations that is consistent with the requirements of this section.
+247 (2) The location report shall include, at a minimum, the following
+248 information regarding the location where a virtual currency kiosk is located:
+249 (a) Company legal name;
+250 (b) Any fictitious or trade name;
+251 (c) Physical address;
+252 (d) Start date of operation of virtual currency kiosk at location; and
+253 (e) End date of operation of virtual currency kiosk at location, if
+254 applicable.
+255 18. (1) Any virtual currency kiosk operator who owns, operates,
+256 solicits, markets, advertises, or facilitates virtual currency kiosks in this state
+257 shall be deemed to be engaged in money transmission and require licensure
+258 pursuant to sections 361.900 to 361.1035.
+259 (2) All unlicensed virtual currency kiosk operators shall apply for a
+260 money transmitter license within sixty days after August 28, 2025. Virtual
+261 currency kiosk operators who apply within this time will be allowed to
+262 continue operations while the division reviews the application. Any virtual
+263 currency kiosk operator whose application is denied by the division shall cease
+264 operations until granted a money transmitter license.
+265 19. The division of finance may promulgate rules for the purpose of
+266 implementing the provisions of this section. Any rule or portion of a rule, as
+267 that term is defined in section 536.010, that is created under the authority
+268 delegated in this section shall become effective only if it complies with and is
+269 subject to all of the provisions of chapter 536 and, if applicable, section
+270 536.028. This section and chapter 536 are nonseverable and if any of the
+271 powers vested with the general assembly pursuant to chapter 536 to review, to
+272 delay the effective date, or to disapprove and annul a rule are subsequently
+
+HB 729 10
+273 held unconstitutional, then the grant of rulemaking authority and any rule
+274 proposed or adopted after August 28, 2025, shall be invalid and void.]
+�

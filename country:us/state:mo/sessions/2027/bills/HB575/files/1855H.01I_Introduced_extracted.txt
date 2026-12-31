@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 575
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE JORDAN.
+1855H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 196, RSMo, by adding thereto one new section relating to nucleic acid
+synthesis, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 196, RSMo, is amended by adding thereto one new section, to be
+2 known as section 196.1072, to read as follows:
+196.1072. 1. As used in this section, the following terms mean:
+2 (1) "Framework", the National Policy for Nucleic Acid Synthesis Screening
+3 issued in accordance with Executive Order 14292 and in effect under the full
+4 implementation stage of the implementation schedule set forth in the policy;
+5 (2) "Relevant entity", a customer, manufacturer, provider, screener, supplier, or
+6 third-party vendor, as such terms are defined in the framework;
+7 (3) "Subsequent framework", any federal law, ordinance, guidance, or other
+8 official document that replaces, preempts, or otherwise supersedes the framework.
+9 2. If the framework requires a relevant entity to take a specified action in order
+10 to receive federal funding, the relevant entity shall be required to take that action in
+11 order to operate in this state or to conduct business relating to nucleic acid synthesis
+12 with individuals or organizations in this state regardless of whether the relevant entity
+13 receives federal funding.
+14 3. A relevant entity subject to the requirements of subsection 2 of this section
+15 shall attest to its compliance with such requirements and post the attestation on a
+16 publicly accessible internet website or submit the attestation in the manner prescribed
+17 by the department of health and senior services under subsection 5 of this section.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 575 2
+18 4. Before August 28, 2028, and every two years thereafter, the department of
+19 health and senior services shall submit a report to the governor and the general
+20 assembly that:
+21 (1) Identifies any subsequent frameworks; and
+22 (2) Recommends whether changes to this section should be made to ensure that
+23 relevant entities adhere to the most current federal nucleic acid synthesis safety
+24 guidelines.
+25 5. The department of health and senior services shall establish a mechanism that
+26 allows a relevant entity that is unable to post an attestation on a publicly accessible
+27 internet website to make the attestation required under subsection 3 of this section.
+28 6. A relevant entity that violates this section shall be liable for a civil penalty of
+29 not more than five thousand dollars for each day of violation.
+�

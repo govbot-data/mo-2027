@@ -1,0 +1,144 @@
+Title: 
+Official Title: 
+Source: versions - 0951S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 37
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+0951S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 135, RSMo, by adding thereto one new section relating to a tax credit for certain
+personal property taxes.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 135, RSMo, is amended by adding thereto
+2 one new section, to be known as section 135.1680, to read as
+3 follows:
+1 135.1680. 1. This section shall be known and may be
+2 cited as the "Retire the Car Tax Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Department", the Missouri department of revenue;
+5 (2) "Director", the director of the department;
+6 (3) "Eligible taxpayer", an individual who, on January
+7 first of the year for which the personal property taxes were
+8 levied:
+9 (a) Was sixty-two years of age or older; and
+10 (b) Was domiciled in this state;
+11 (4) "Personal property taxes paid", the ad valorem
+12 taxes levied under chapter 137 upon qualifying motor
+13 vehicles and actually paid by the eligible taxpayer during
+14 the taxable year, exclusive of any interest, penalties,
+15 fees, costs, or special assessments;
+16 (5) "Qualifying motor vehicle", a motor vehicle in
+17 subclass (4) of class 2 that is assessed pursuant to
+
+SB 37 2
+18 subsection 9 of section 137.115 and with a model year that
+19 is at least three years prior to the calendar year in which
+20 the vehicle is assessed, and that is owned by an eligible
+21 taxpayer and subject to personal property tax. "Qualifying
+22 motor vehicle" shall not include motor vehicles owned by or
+23 assessed to a corporation, limited liability company,
+24 partnership, or other business entity, except to the extent
+25 that such motor vehicle is owned by a corporation, limited
+26 liability company, partnership, or other business entity and
+27 is in the possession of an eligible taxpayer under a written
+28 lease agreement for a term of not less than one year, under
+29 which the eligible taxpayer is obligated to pay, or to
+30 reimburse the lessor for, the personal property tax levied
+31 on such motor vehicle;
+32 (6) "Tax credit", a credit against the tax otherwise
+33 due under chapter 143, excluding withholding tax imposed
+34 under sections 143.191 to 143.265;
+35 (7) "True value", the assessed valuation of qualifying
+36 motor vehicles, as determined by the assessor for the year
+37 in which the taxes were levied, divided by the percentage of
+38 true value in money at which such property is assessed under
+39 section 137.115.
+40 3. For all taxable years beginning on or after January
+41 1, 2028, an eligible taxpayer shall be allowed a tax credit
+42 in an amount equal to the eligible taxpayer's personal
+43 property taxes paid during the taxable year, provided that
+44 no tax credits shall be authorized under this section unless
+45 an appropriation is made for such tax credits.
+46 4. (1) The tax credit authorized under this section
+47 shall apply only to personal property taxes paid on the
+48 first fifty thousand dollars of aggregate true value of a
+49 qualifying motor vehicle. If the aggregate true value of
+
+SB 37 3
+50 all qualifying motor vehicles assessed to an eligible
+51 taxpayer for a year exceeds fifty thousand dollars, the tax
+52 credit shall equal the personal property taxes paid on such
+53 property multiplied by a fraction, the numerator of which is
+54 fifty thousand dollars and the denominator of which is the
+55 aggregate true value of all such qualifying motor vehicles.
+56 (2) A married couple filing a combined return, or the
+57 spouses of a marriage who jointly own qualifying motor
+58 vehicles, shall be treated as a single eligible taxpayer for
+59 purposes of this subsection, and the limitation in
+60 subdivision (1) of this subsection shall apply to the
+61 aggregate true value of all qualifying motor vehicles
+62 assessed to either or both spouses.
+63 5. If the amount of the tax credit exceeds the
+64 eligible taxpayer's state tax liability for the taxable
+65 year, the difference shall be considered an overpayment of
+66 taxes and shall be refunded to the eligible taxpayer. The
+67 tax credit shall not be transferred, sold, or assigned, and
+68 shall not be carried forward or carried back.
+69 6. An eligible taxpayer who is not otherwise required
+70 to file a state income tax return may claim the tax credit
+71 by filing a claim with the department, on a form prescribed
+72 by the director, within the period allowed for a claim for
+73 refund under section 143.801.
+74 7. An eligible taxpayer claiming the tax credit shall
+75 submit, with the return or claim, the paid personal property
+76 tax receipt issued by the county collector, or such other
+77 proof of payment as the director may require, showing the
+78 assessed valuation of the qualifying motor vehicles and the
+79 amount of personal property taxes paid. Each county
+80 collector shall provide to the department, upon request,
+
+SB 37 4
+81 such information as is necessary to verify any claim made
+82 under this section.
+83 8. No tax credit shall be allowed under this section
+84 for any personal property taxes for which a credit, refund,
+85 or other relief is claimed under any other provision of law.
+86 9. The department may promulgate rules to implement
+87 the provisions of this section. Any rule or portion of a
+88 rule, as that term is defined in section 536.010, that is
+89 created under the authority delegated in this section shall
+90 become effective only if it complies with and is subject to
+91 all of the provisions of chapter 536 and, if applicable,
+92 section 536.028. This section and chapter 536 are
+93 nonseverable and if any of the powers vested with the
+94 general assembly pursuant to chapter 536 to review, to delay
+95 the effective date, or to disapprove and annul a rule are
+96 subsequently held unconstitutional, then the grant of
+97 rulemaking authority and any rule proposed or adopted after
+98 August 28, 2027, shall be invalid and void.
+99 10. Pursuant to section 23.253 of the Missouri sunset
+100 act:
+101 (1) The program authorized pursuant to this section
+102 shall automatically sunset six years on December 31, 2033,
+103 unless reauthorized by an act of the general assembly;
+104 (2) This section shall terminate on September first of
+105 the calendar year immediately following the calendar year in
+106 which the program authorized pursuant to this section is
+107 sunset; and
+108 (3) The provisions of this subsection shall not be
+109 construed to impair or impede the state's fulfillment of any
+110 obligations, including the authorization, issuance, or
+111 redemption of tax credits, incurred pursuant to this section
+
+SB 37 5
+112 prior to the date the program authorized pursuant to this
+113 section is sunset.
+✓

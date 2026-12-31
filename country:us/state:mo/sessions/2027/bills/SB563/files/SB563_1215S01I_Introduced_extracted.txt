@@ -1,0 +1,262 @@
+Title: 
+Official Title: 
+Source: versions - 1215S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 563
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR VOGEL.
+1215S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 301, RSMo, by adding thereto one new section relating to autonomous vehicles.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 301, RSMo, is amended by adding thereto
+2 one new section, to be known as section 301.4100, to read as
+3 follows:
+1 301.4100. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Authorization holder", a natural person,
+4 corporation, business trust, estate, trust, partnership,
+5 limited liability company, association, joint venture,
+6 governmental agency, public corporation, or any other legal
+7 or commercial entity that has been authorized to operate an
+8 autonomous vehicle on the public roads of this state by the
+9 department of transportation;
+10 (2) "Automated driving system", the hardware and
+11 software that are collectively capable of performing the
+12 entire dynamic driving task on a sustained basis, regardless
+13 of whether it is limited to a specific operational design
+14 domain;
+15 (3) "Combined single limits", a single dollar limit
+16 that applies to any combination of bodily injury and
+17 property damage liability claims;
+
+SB 563 2
+18 (4) "DDT fallback", the response by the person or
+19 human driver to either perform the dynamic driving task or
+20 achieve a minimal risk condition after occurrence of a
+21 dynamic driving task performance-relevant system failure or
+22 upon operational design domain exit, or the response by an
+23 automated driving system to achieve minimal risk condition,
+24 given the same circumstances;
+25 (5) "Department", the Missouri department of
+26 transportation;
+27 (6) "Dynamic driving task" or "DDT", all of the real-
+28 time operational and tactical functions required to operate
+29 a vehicle in on-road traffic, excluding the strategic
+30 functions such as trip scheduling and selection of
+31 destinations and waypoints, and including without limitation:
+32 (a) Lateral vehicle motion control via steering;
+33 (b) Longitudinal motion control via acceleration and
+34 deceleration;
+35 (c) Monitoring the driving environment via object and
+36 event detection, recognition, classification, and response
+37 preparation;
+38 (d) Object and event response execution;
+39 (e) Maneuver planning; and
+40 (f) Enhancing conspicuity via lighting, signaling, and
+41 gesturing;
+42 (7) "Fully autonomous vehicle", a motor vehicle having
+43 a gross vehicle weight rating of twenty-six thousand pounds
+44 or less equipped with an automated driving system designed
+45 to function without a human driver as a level 4 or 5 system
+46 under SAE J3016B;
+47 (8) "Human driver", a natural person in the vehicle
+48 with a valid license to operate a motor vehicle who controls
+49 all or part of the dynamic driving task;
+
+SB 563 3
+50 (9) "Minimal risk condition", a condition to which a
+51 person, human driver, or an autonomous driving system may
+52 bring a vehicle after performing the DDT fallback in order
+53 to reduce the risk of a crash when a given trip cannot or
+54 should not be completed;
+55 (10) "On-demand autonomous vehicle network", a
+56 transportation service network that uses a software
+57 application or other digital means to dispatch or otherwise
+58 enable the prearrangement of transportation with fully
+59 autonomous vehicles for purposes of transporting passengers
+60 or goods, including for hire transportation and
+61 transportation of passengers or goods for compensation;
+62 (11) "Operate", collectively, the activities performed
+63 by a human driver, with or without support from one or more
+64 driving automation features, or by an automated driving
+65 system to perform the entire dynamic driving task for a
+66 given vehicle;
+67 (12) "Person", a natural person, corporation, business
+68 trust, estate, trust, partnership, limited liability
+69 company, association, joint venture, governmental agency,
+70 public corporation, or any other legal or commercial entity;
+71 (13) "Request to intervene", notification by an
+72 automated driving system to a human driver, that the human
+73 driver should promptly begin or resume performance of part
+74 or all of the dynamic driving task;
+75 (14) "SAE J3016B", The Taxonomy and Definitions for
+76 Terms Related to Driving Automation Systems for On-Road
+77 Motor Vehicles published by SAE International in June 2018.
+78 2. (1) An authorization holder under this subsection
+79 may allow their vehicle to operate as a fully autonomous
+80 vehicle on the public roads of this state without a human
+
+SB 563 4
+81 driver provided that the automated driving system is engaged
+82 and the vehicle meets the following conditions:
+83 (a) If a failure of the automated driving system
+84 occurs that renders that system unable to perform the entire
+85 dynamic driving task relevant to its intended operational
+86 design domain, the fully autonomous vehicle will achieve a
+87 minimal risk condition;
+88 (b) The fully autonomous vehicle is capable of
+89 operating in compliance with the applicable traffic and
+90 motor vehicle safety laws and regulations of this state when
+91 reasonable to do so, unless an exemption has been granted by
+92 the department of transportation; and
+93 (c) When required by federal law, the vehicle bears
+94 the required manufacturer's certification label indicating
+95 that at the time of its manufacture it has been certified to
+96 be in compliance with all applicable Federal Motor Vehicle
+97 Safety Standards, including reference to any exemption
+98 granted by the National Highway Traffic Safety
+99 Administration.
+100 (2) Prior to operating a fully autonomous vehicle on
+101 the public roads of this state without a human driver, a
+102 person shall:
+103 (a) Submit a law enforcement interaction plan to the
+104 department of transportation that describes:
+105 a. How to communicate with a fleet support specialist
+106 who is available during the times the vehicle is in
+107 operation;
+108 b. How to safely remove the fully autonomous vehicle
+109 from the roadway and steps to safely tow the vehicle;
+110 c. How to recognize whether the fully autonomous
+111 vehicle is in autonomous mode; and
+
+SB 563 5
+112 d. Any additional information the manufacturer or
+113 owner deems necessary regarding hazardous conditions or
+114 public safety risks associated with the operation of the
+115 fully autonomous vehicle;
+116 (b) Receive and maintain authorization to operate
+117 autonomous vehicles from the department.
+118 3. (1) To receive authorization pursuant to
+119 subsection 2 of this section, a person shall provide the
+120 following to the department:
+121 (a) The name, address, and principal point-of-contact
+122 for the person applying for authorization;
+123 (b) Vehicle information for each autonomous vehicle
+124 used for operations in the state, such as tag number and
+125 state of issuance, vehicle information number, vehicle make,
+126 model, and year, and proof of current vehicle registration;
+127 (c) A written statement by the person or the
+128 manufacturer of the vehicle or the automated driving system
+129 certifying that each autonomous vehicle complies with
+130 subsection 2 of this section.
+131 (2) On receipt of an application under subdivision (1)
+132 of this subsection and verifying that the application is
+133 complete and accurate, the department shall approve the
+134 application.
+135 (3) An authorization issued by the department under
+136 this section does not expire and remains active unless
+137 suspended, revoked, or canceled by the department.
+138 (4) The authorization holder shall provide to the
+139 department an update to the information described in
+140 subdivision (1) of this subsection no later than thirty days
+141 after the information materially changes.
+142 4. When an automated driving system installed on a
+143 motor vehicle is engaged:
+
+SB 563 6
+144 (1) The automated driving system is considered the
+145 driver or operator, for the purpose of assessing compliance
+146 with applicable traffic or motor vehicle laws and shall be
+147 deemed to satisfy electronically all physical acts required
+148 by a driver or operator of the vehicle; and
+149 (2) The automated driving system is considered to be
+150 licensed to operate the vehicle.
+151 5. Before operating a fully autonomous vehicle on
+152 public roads in this state without a human driver, an
+153 authorization holder under subsection 2 of this section
+154 shall submit proof of financial responsibility satisfactory
+155 to the department of commerce and insurance that the fully
+156 autonomous vehicle is covered by insurance or proof of self-
+157 insurance in following amount:
+158 (1) For vehicles operated as part of an on-demand
+159 autonomous vehicle network, one million dollars combined
+160 single limit per occurrence because of bodily injury, death,
+161 or property damage to third parties;
+162 (2) For fully autonomous vehicles, fifty thousand
+163 dollars because of bodily injury to or death of one person
+164 in any one accident, and, subject to said limit for one
+165 person, in the amount of one hundred thousand dollars
+166 because of bodily injury to or death of two or more persons
+167 in any one accident, and in the amount of twenty-five
+168 thousand dollars because of injury to or destruction of
+169 property of others in any one accident.
+170 6. In the event of a crash:
+171 (1) The fully autonomous vehicle shall remain on the
+172 scene of the crash when required by law, consistent with its
+173 capability under subsection 2 of this section;
+
+SB 563 7
+174 (2) The owner of the fully autonomous vehicle, or a
+175 person on behalf of the vehicle owner, shall report any
+176 crashes or collisions required by law.
+177 7. An on-demand autonomous vehicle network shall be
+178 permitted to operate pursuant to sections 387.400 to 387.440
+179 with the exception that any law that reasonably applies only
+180 to a human driver would not apply to the operation of fully
+181 autonomous vehicles with the automated driving system
+182 engaged on an on-demand autonomous vehicle network.
+183 8. (1) A fully autonomous vehicle shall be properly
+184 registered in accordance with this chapter. If a fully
+185 autonomous vehicle is registered in this state, the vehicle
+186 shall be identified on the registration as a fully
+187 autonomous vehicle.
+188 (2) A fully autonomous vehicle shall be properly
+189 titled in accordance with this chapter. If a fully
+190 autonomous vehicle is titled in this state, the vehicle
+191 shall be identified on the title as a fully autonomous
+192 vehicle.
+193 9. Nothing in this section prohibits or restricts a
+194 human driver from operating a fully autonomous vehicle
+195 equipped with controls that allow for the human driver to
+196 control all or part of the dynamic driving task.
+197 10. A fully autonomous vehicle that is also a
+198 commercial motor vehicle may operate pursuant to state laws
+199 governing the operation of commercial motor vehicles, except
+200 that any provision that by its nature reasonably applies
+201 only to a human driver does not apply to such a vehicle
+202 operating with the automated driving system engaged.
+203 11. A fully autonomous vehicle that is designed to be
+204 operated exclusively by the automated driving system for all
+
+SB 563 8
+205 trips is not subject to motor vehicle equipment laws or
+206 regulations of this state that:
+207 (1) Relate to or support motor vehicle operation by a
+208 human driver seated in the vehicle; and
+209 (2) Are not relevant for an automated driving system.
+210 12. (1) Unless otherwise provided in this chapter and
+211 notwithstanding any other provision of law to the contrary,
+212 fully autonomous vehicles and automated driving systems are
+213 governed exclusively by this section. The department of
+214 transportation is the sole and exclusive state agency that
+215 may implement the provisions of this section, except as
+216 provided in subsection 4 of this section.
+217 (2) No state agency, political subdivision,
+218 municipality, or local entity may prohibit the operation of
+219 fully autonomous vehicles, automated driving systems, or on-
+220 demand autonomous vehicle networks, or otherwise enact or
+221 keep in force rules or ordinances that would impose taxes,
+222 fees, or other requirements, including performance
+223 standards, specific to the operation of fully autonomous
+224 vehicles, automated driving systems, or on demand autonomous
+225 vehicle networks in addition to the requirements of this
+226 section.
+✓

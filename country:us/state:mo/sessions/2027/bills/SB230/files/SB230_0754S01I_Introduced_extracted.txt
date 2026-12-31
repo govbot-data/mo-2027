@@ -1,0 +1,131 @@
+Title: 
+Official Title: 
+Source: versions - 0754S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 230
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR LEWIS.
+0754S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 630, RSMo, by adding thereto one new section relating to telecommunication
+charges for crisis services.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 630, RSMo, is amended by adding thereto
+2 one new section, to be known as section 630.230, to read as
+3 follows:
+1 630.230. 1. As used in this section, the following
+2 terms mean:
+3 (1) "988", the three-digit number that offers
+4 statewide access to crisis services via call, text, or chat
+5 twenty-four hours per day, seven days per week;
+6 (2) "CMRS provider", an entity authorized by the
+7 Federal Communications Commission to provide commercial
+8 mobile radio service within the state;
+9 (3) "Commercial mobile radio service" or "CMRS", a
+10 mobile telecommunications service as defined in the federal
+11 Mobile Telecommunications Sourcing Act, 4 U.S.C. Section
+12 124, as amended, and shall include wireline services and
+13 CMRS wireless and CMRS VOIP services or their functional
+14 equivalents, as described in 47 C.F.R. Section 20.3, but
+15 shall not include services provided pursuant to a television
+16 contract, and in regard to services that provide both
+
+SB 230 2
+17 wireless and video services, shall not include the portion
+18 of the contract that relates to video services;
+19 (4) "Crisis services", core behavioral health crisis
+20 services including, but not limited to, 988 call, text, or
+21 chat; mobile crisis response services; and behavioral health
+22 crisis center operations and services;
+23 (5) "Open access services", services available for
+24 uninsured or underinsured individuals in need of behavioral
+25 health services;
+26 (6) "Place of primary use", the same meaning given to
+27 the term in the federal Mobile Telecommunications Sourcing
+28 Act, 4 U.S.C. Section 124, as amended;
+29 (7) "Postpaid CMRS", commercial mobile radio service
+30 for which a customer receives service prior to payment and
+31 is billed by the CMRS provider on a periodic basis after
+32 such service is provided. "Postpaid CMRS" shall not include
+33 prepaid wireless telecommunications service for which
+34 payment is required in advance of use;
+35 (8) "Wireline services", telecommunications services
+36 that utilize physical lines or cables for communication.
+37 2. (1) Beginning January 1, 2028, each CMRS provider
+38 and each reseller of CMRS shall collect a monthly charge of
+39 sixty-five cents per access line from each of its customers
+40 whose place of primary use is within the state. The charge
+41 shall be billed with respect to customers of postpaid CMRS
+42 by each CMRS provider and reseller of CMRS on each CMRS
+43 device capable of two-way interactive voice communication.
+44 Prepaid customers shall be exempt from the fees imposed by
+45 this section.
+46 (2) No fee imposed pursuant to this section shall be
+47 charged to any person who receives benefits under the
+48 federal Lifeline program as defined in 47 CFR 54.401.
+
+SB 230 3
+49 3. (1) All revenues from fees imposed under this
+50 section shall be utilized by the department of mental health
+51 for the operation of crisis services and open access
+52 services.
+53 (2) All fees collected under this section shall be
+54 remitted to the director of the department of revenue. The
+55 director of the department of revenue shall deposit such
+56 payments into the 988 crisis continuum fund established in
+57 this section.
+58 (3) All charges imposed under this section shall be
+59 reported upon such forms and under such administrative rules
+60 and regulations as may be prescribed by the director of the
+61 department of revenue.
+62 4. (1) There is hereby created in the state treasury
+63 the "988 Crisis Continuum Fund", which shall consist of fees
+64 collected under this section as well as any moneys
+65 appropriated to it by the general assembly and any gifts,
+66 grants, donations, or bequests received from federal,
+67 private, or other sources. The state treasurer shall be
+68 custodian of the fund. In accordance with sections 30.170
+69 and 30.180, the state treasurer may approve disbursements.
+70 The fund shall be a dedicated fund and, upon appropriation,
+71 moneys in this fund shall be used by the department of
+72 mental health for the purposes set forth in subsection 3 of
+73 this section.
+74 (2) Notwithstanding the provisions of section 33.080
+75 to the contrary, any moneys remaining in the fund at the end
+76 of the biennium shall not revert to the credit of the
+77 general revenue fund.
+78 (3) The state treasurer shall invest moneys in the
+79 fund in the same manner as other funds are invested. Any
+
+SB 230 4
+80 interest and moneys earned on such investments shall be
+81 credited to the fund.
+82 (4) Notwithstanding any provision of law to the
+83 contrary, in addition to the fees deposited into the 988
+84 crisis continuum fund pursuant to this section, the general
+85 assembly shall annually appropriate an amount of moneys to
+86 the fund in an amount that is sufficient to cover any costs
+87 of the program implemented by this section for which the
+88 fees imposed pursuant to this section are insufficient.
+89 5. The director of the department of revenue shall
+90 promulgate all necessary rules and regulations for the
+91 administration of this section. Any rule or portion of a
+92 rule, as that term is defined in section 536.010, that is
+93 created under the authority delegated in this section shall
+94 become effective only if it complies with and is subject to
+95 all of the provisions of chapter 536 and, if applicable,
+96 section 536.028. This section and chapter 536 are
+97 nonseverable and if any of the powers vested with the
+98 general assembly pursuant to chapter 536 to review, to delay
+99 the effective date, or to disapprove and annul a rule are
+100 subsequently held unconstitutional, then the grant of
+101 rulemaking authority and any rule proposed or adopted after
+102 August 28, 2027, shall be invalid and void.
+✓

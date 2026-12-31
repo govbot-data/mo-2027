@@ -1,0 +1,3087 @@
+Title: 
+Official Title: 
+Source: versions - 1052S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 51
+104TH GENERAL ASSEMBLY
+INTRODUCED BY SENATOR BURGER.
+1052S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 136.055, 144.070, 301.010, 301.020, 301.030, 301.050, 301.055, 301.070,
+301.110, 301.130, 301.140, 301.147, 301.190, 301.550, 301.560, 301.570, 301.600,
+and 407.1338, RSMo, and to enact in lieu thereof eighteen new sections relating to
+the department of revenue, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+Section A. Sections 136.055, 144.070, 301.010, 301.020,
+2 301.030, 301.050, 301.055, 301.070, 301.110, 301.130, 301.140,
+3 301.147, 301.190, 301.550, 301.560, 301.570, 301.600, and
+4 407.1338, RSMo, are repealed and eighteen new sections enacted
+5 in lieu thereof, to be known as sections 136.055, 144.070,
+6 301.010, 301.020, 301.030, 301.050, 301.055, 301.070, 301.110,
+7 301.130, 301.140, 301.147, 301.190, 301.550, 301.560, 301.570,
+8 301.600, and 407.1338, to read as follows:
+136.055. 1. Any person who is selected or appointed
+2 by the state director of revenue as provided in subsection 2
+3 of this section to act as an agent of the department of
+4 revenue, whose duties shall be the processing of motor
+5 vehicle title and registration transactions and the
+6 collection of sales and use taxes when required under
+7 sections 144.070 and 144.440, and who receives no salary
+8 from the department of revenue, shall be authorized to
+9 collect from the party requiring such services additional
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 51 2
+10 fees as compensation in full and for all services rendered
+11 on the following basis:
+12 (1) For each motor vehicle registration issued,
+13 renewed, or transferred:
+14 (a) Nine dollars for annual registration; or
+15 (b) Eighteen dollars for biennial registration; or
+16 (c) Twenty-seven dollars for three-year registration;
+17 (2) For each trailer registration issued, renewed, or
+18 transferred:
+19 (a) Nine dollars for annual registration;
+20 (b) Twenty-seven dollars for three-year registration;
+21 or
+22 (c) Forty-five dollars for permanent registration;
+23 (3) For each application or transfer of title, nine
+24 dollars;
+25 (4) For each instruction permit, nondriver license,
+26 chauffeur's, operator's or driver's license issued for a
+27 period of three years or less, nine dollars and eighteen
+28 dollars for licenses or instruction permits issued or
+29 renewed for a period exceeding three years;
+30 (5) For each notice of lien processed, nine dollars;
+31 (6) Notary fee or electronic transmission per
+32 processing, two dollars.
+33 2. The director of revenue shall award fee office
+34 contracts under this section through a competitive bidding
+35 process. The competitive bidding process shall give
+36 priority to organizations and entities that are exempt from
+37 taxation under Section 501(c)(3), 501(c)(6), or 501(c)(4),
+38 except those civic organizations that would be considered
+39 action organizations under 26 C.F.R. Section 1.501 (c)
+40 (3)-1(c)(3), of the Internal Revenue Code of 1986, as
+41 amended, with special consideration given to those
+
+SB 51 3
+42 organizations and entities that reinvest a minimum of
+43 seventy-five percent of the net proceeds to charitable
+44 organizations in Missouri, and political subdivisions,
+45 including but not limited to, municipalities, counties, and
+46 fire protection districts. Notwithstanding any provision of
+47 law to the contrary, the director of revenue shall not award
+48 any fee office contract under this section to any entity
+49 affiliated in any manner with a current employee of the
+50 department of revenue or with a former employee of the
+51 department of revenue for the one-year period following the
+52 former employee's termination of employment with the
+53 department. For purposes of this subsection, "affiliated in
+54 any manner" includes owning the entity or serving as an
+55 officer or board member of such entity. Additionally, no
+56 person affiliated in any manner with an entity awarded a fee
+57 office contract under this section shall be affiliated in
+58 any manner with an entity acting as a motor vehicle title
+59 service agent as prescribed in sections 301.112 to 301.119.
+60 The director of the department of revenue may promulgate
+61 rules and regulations necessary to carry out the provisions
+62 of this subsection. Any rule or portion of a rule, as that
+63 term is defined in section 536.010, that is created under
+64 the authority delegated in this subsection shall become
+65 effective only if it complies with and is subject to all of
+66 the provisions of chapter 536 and, if applicable, section
+67 536.028. This section and chapter 536 are nonseverable and
+68 if any of the powers vested with the general assembly
+69 pursuant to chapter 536 to review, to delay the effective
+70 date, or to disapprove and annul a rule are subsequently
+71 held unconstitutional, then the grant of rulemaking
+72 authority and any rule proposed or adopted after August 28,
+73 2009, shall be invalid and void.
+
+SB 51 4
+74 3. Notwithstanding any other provision of law to the
+75 contrary, the director of revenue shall have the authority
+76 to enter into a contract amendment or renewal, for any
+77 contract for a fee office awarded through the competitive
+78 bidding process after September 1, 2009, to extend such
+79 contract for up to a five-year period to begin after the
+80 expiration date of such contract. The director of revenue
+81 shall evaluate performance under the contract when deciding
+82 whether to enter into contract amendments or renewals
+83 authorized in this subsection. Nothing shall obligate the
+84 director to offer such extension or renewal. A
+85 competitively awarded contract may only be extended once
+86 pursuant to this subsection.
+87 4. All fees authorized under this section collected by
+88 a contract fee office may be retained and used by the entity
+89 operating the contract fee office, and all fees authorized
+90 under this section collected by a fee office operated by the
+91 department of revenue shall be considered state revenue.
+92 5. All fees charged shall not exceed those in this
+93 section. The fees authorized under this section shall be
+94 collected by all contract fee offices and shall be collected
+95 by all full-time or temporary offices operated by the
+96 department of revenue.
+97 6. Any person acting as agent of the department of
+98 revenue for the sale and issuance of registrations,
+99 licenses, and other documents related to motor vehicles
+100 shall have an insurable interest in all license plates,
+101 licenses, tabs, forms and other documents held on behalf of
+102 the department.
+103 7. The fees authorized by this section shall not be
+104 collected by motor vehicle dealers acting as agents of the
+105 department of revenue under section 32.095 or those motor
+
+SB 51 5
+106 vehicle dealers authorized to collect and remit sales tax
+107 under subsection 10 of section 144.070.
+108 8. Notwithstanding any other provision of law to the
+109 contrary, the state auditor may audit all records maintained
+110 and established by the fee office in the same manner as the
+111 auditor may audit any agency of the state, and the
+112 department shall ensure that this audit requirement is a
+113 necessary condition for the award of all fee office
+114 contracts. No confidential records shall be divulged in
+115 such a way to reveal personally identifiable information.
+144.070. 1. At the time the owner of any new or used
+2 motor vehicle, trailer, boat, or outboard motor which was
+3 acquired in a transaction subject to sales tax under the
+4 Missouri sales tax law makes application to the director of
+5 revenue for an official certificate of title and the
+6 registration of the motor vehicle, trailer, boat, or
+7 outboard motor as otherwise provided by law, the owner shall
+8 present to the director of revenue evidence satisfactory to
+9 the director of revenue showing the purchase price exclusive
+10 of any charge incident to the extension of credit paid by or
+11 charged to the applicant in the acquisition of the motor
+12 vehicle, trailer, boat, or outboard motor, or that no sales
+13 tax was incurred in its acquisition, and if sales tax was
+14 incurred in its acquisition, the applicant shall pay or
+15 cause to be paid to the director of revenue the sales tax
+16 provided by the Missouri sales tax law in addition to the
+17 registration fees now or hereafter required according to
+18 law, and the director of revenue shall not issue a
+19 certificate of title for any new or used motor vehicle,
+20 trailer, boat, or outboard motor subject to sales tax as
+21 provided in the Missouri sales tax law until the tax levied
+22 for the sale of the same under sections 144.010 to 144.510
+
+SB 51 6
+23 has been paid as provided in this section or is registered
+24 under the provisions of subsection 5 of this section.
+25 2. As used in subsection 1 of this section, the term
+26 "purchase price" shall mean the total amount of the contract
+27 price agreed upon between the seller and the applicant in
+28 the acquisition of the motor vehicle, trailer, boat, or
+29 outboard motor, regardless of the medium of payment therefor.
+30 3. In the event that the purchase price is unknown or
+31 undisclosed, or that the evidence thereof is not
+32 satisfactory to the director of revenue, the same shall be
+33 fixed by appraisement by the director.
+34 4. The director of the department of revenue shall
+35 endorse upon the official certificate of title issued by the
+36 director upon such application an entry showing that such
+37 sales tax has been paid or that the motor vehicle, trailer,
+38 boat, or outboard motor represented by such certificate is
+39 exempt from sales tax and state the ground for such
+40 exemption.
+41 5. Any person, company, or corporation engaged in the
+42 business of renting or leasing motor vehicles, trailers,
+43 boats, or outboard motors, which are to be used exclusively
+44 for rental or lease purposes, and not for resale, may apply
+45 to the director of revenue for authority to operate as a
+46 leasing or rental company and pay an annual fee of two
+47 hundred fifty dollars for such authority. Any company
+48 approved by the director of revenue may pay the tax due on
+49 any motor vehicle, trailer, boat, or outboard motor as
+50 required in section 144.020 at the time of registration
+51 thereof or in lieu thereof may pay a sales tax as provided
+52 in sections 144.010, 144.020, 144.070 and 144.440. A sales
+53 tax shall be charged to and paid by a leasing company which
+54 does not exercise the option of paying in accordance with
+
+SB 51 7
+55 section 144.020, on the amount charged for each rental or
+56 lease agreement while the motor vehicle, trailer, boat, or
+57 outboard motor is domiciled in this state. Any motor
+58 vehicle, trailer, boat, or outboard motor which is leased as
+59 the result of a contract executed in this state shall be
+60 presumed to be domiciled in this state.
+61 6. Every applicant to be a registered fleet owner as
+62 described in subsections 6 to 10 of section 301.032 shall
+63 furnish with the application to operate as a registered
+64 fleet owner a corporate surety bond or irrevocable letter of
+65 credit, as defined in section 400.5-102, issued by any state
+66 or federal financial institution in the penal sum of one
+67 hundred thousand dollars, on a form approved by the
+68 department. The bond or irrevocable letter of credit shall
+69 be conditioned upon the registered fleet owner complying
+70 with the provisions of any statutes applicable to registered
+71 fleet owners, and the bond shall be an indemnity for any
+72 loss sustained by reason of the acts of the person bonded
+73 when such acts constitute grounds for the suspension or
+74 revocation of the registered fleet owner license. The bond
+75 shall be executed in the name of the state of Missouri for
+76 the benefit of all aggrieved parties or the irrevocable
+77 letter of credit shall name the state of Missouri as the
+78 beneficiary; except that, the aggregate liability of the
+79 surety or financial institution to the aggrieved parties
+80 shall, in no event, exceed the amount of the bond or
+81 irrevocable letter of credit. The proceeds of the bond or
+82 irrevocable letter of credit shall be paid upon receipt by
+83 the department of a final judgment from a Missouri court of
+84 competent jurisdiction against the principal and in favor of
+85 an aggrieved party.
+
+SB 51 8
+86 7. Any corporation may have one or more of its
+87 divisions separately apply to the director of revenue for
+88 authorization to operate as a leasing company, provided that
+89 the corporation:
+90 (1) Has filed a written consent with the director
+91 authorizing any of its divisions to apply for such authority;
+92 (2) Is authorized to do business in Missouri;
+93 (3) Has agreed to treat any sale of a motor vehicle,
+94 trailer, boat, or outboard motor from one of its divisions
+95 to another of its divisions as a sale at retail;
+96 (4) Has registered under the fictitious name
+97 provisions of sections 417.200 to 417.230 each of its
+98 divisions doing business in Missouri as a leasing company;
+99 and
+100 (5) Operates each of its divisions on a basis separate
+101 from each of its other divisions. However, when the
+102 transfer of a motor vehicle, trailer, boat or outboard motor
+103 occurs within a corporation which holds a license to operate
+104 as a motor vehicle or boat dealer pursuant to sections
+105 301.550 to 301.573 the provisions in subdivision (3) of this
+106 subsection shall not apply.
+107 8. If the owner of any motor vehicle, trailer, boat,
+108 or outboard motor desires to charge and collect sales tax as
+109 provided in this section, the owner shall make application
+110 to the director of revenue for a permit to operate as a
+111 motor vehicle, trailer, boat, or outboard motor leasing
+112 company. The director of revenue shall promulgate rules and
+113 regulations determining the qualifications of such a
+114 company, and the method of collection and reporting of sales
+115 tax charged and collected. Such regulations shall apply
+116 only to owners of motor vehicles, trailers, boats, or
+117 outboard motors, electing to qualify as motor vehicle,
+
+SB 51 9
+118 trailer, boat, or outboard motor leasing companies under the
+119 provisions of subsection 5 of this section, and no motor
+120 vehicle renting or leasing, trailer renting or leasing, or
+121 boat or outboard motor renting or leasing company can come
+122 under sections 144.010, 144.020, 144.070 and 144.440 unless
+123 all motor vehicles, trailers, boats, and outboard motors
+124 held for renting and leasing are included.
+125 9. Any person, company, or corporation engaged in the
+126 business of renting or leasing three thousand five hundred
+127 or more motor vehicles which are to be used exclusively for
+128 rental or leasing purposes and not for resale, and that has
+129 applied to the director of revenue for authority to operate
+130 as a leasing company may also operate as a registered fleet
+131 owner as prescribed in section 301.032.
+132 10. (1) Beginning July 1, 2010, any motor vehicle
+133 dealer licensed under section 301.560 engaged in the
+134 business of selling motor vehicles or trailers shall apply
+135 to the director of revenue for authority to collect and
+136 remit the sales tax required under this section on all motor
+137 vehicles sold by the motor vehicle dealer. A motor vehicle
+138 dealer receiving authority to collect and remit the tax is
+139 subject to all provisions under sections 144.010 to 144.525.
+140 Any motor vehicle dealer or agent authorized to collect and
+141 remit sales taxes on motor vehicles under this subsection
+142 shall be entitled to deduct and retain an amount equal to
+143 two percent of the motor vehicle sales tax pursuant to
+144 section 144.140. Any amount of the tax collected under this
+145 subsection that is retained by a motor vehicle dealer
+146 pursuant to section 144.140 shall not constitute state
+147 revenue. In no event shall revenues from the general
+148 revenue fund or any other state fund be utilized to
+149 compensate motor vehicle dealers for their role in
+
+SB 51 10
+150 collecting and remitting sales taxes on motor vehicles. In
+151 the event this subsection or any portion thereof is held to
+152 violate Article IV, Section 30(b) of the Missouri
+153 Constitution, no motor vehicle dealer shall be authorized to
+154 collect and remit sales taxes on motor vehicles under this
+155 section. No motor vehicle dealer shall seek compensation
+156 from the state of Missouri or its agencies if a court of
+157 competent jurisdiction declares that the retention of two
+158 percent of the motor vehicle sales tax is unconstitutional
+159 and orders the return of such revenues.
+160 (2) Notwithstanding any provision of law to the
+161 contrary, when a motor vehicle, trailer, boat, or other
+162 titled personal property is sold by a licensed Missouri
+163 dealer to a purchaser who is not a resident of this state,
+164 and the vehicle is delivered to or picked up at the dealer's
+165 Missouri location, the dealer shall collect and remit
+166 Missouri state sales tax according to law. The provisions
+167 of this subdivision shall apply regardless of whether the
+168 purchaser intends to title or register the vehicle in
+169 another state. The dealer shall not be required to
+170 determine the sales tax rate of the purchaser's state of
+171 residence.
+172 11. (1) Every motor vehicle dealer licensed under
+173 section 301.560, as soon as technologically possible
+174 following the development and maintenance of a modernized,
+175 integrated system for the titling of vehicles, issuance and
+176 renewal of vehicle registrations, issuance and renewal of
+177 driver's licenses and identification cards, and perfection
+178 and release of liens and encumbrances on vehicles, to be
+179 funded by the motor vehicle administration technology fund
+180 as created in section 301.558, shall collect and remit the
+181 sales tax required under this section on all motor vehicles,
+
+SB 51 11
+182 boats, and outboard motors that such dealer sells as
+183 directed by the director of revenue. In collecting and
+184 remitting this sales tax, motor vehicle dealers shall be
+185 subject to all applicable provisions under sections 144.010
+186 to 144.527.
+187 (2) The director of revenue may promulgate all
+188 necessary rules and regulations for the administration of
+189 this subsection. Any rule or portion of a rule, as that
+190 term is defined in section 536.010, that is created under
+191 the authority delegated in this subsection shall become
+192 effective only if it complies with and is subject to all of
+193 the provisions of chapter 536 and, if applicable, section
+194 536.028. This subsection and chapter 536 are nonseverable
+195 and if any of the powers vested with the general assembly
+196 pursuant to chapter 536 to review, to delay the effective
+197 date, or to disapprove and annul a rule are subsequently
+198 held unconstitutional, then the grant of rulemaking
+199 authority and any rule proposed or adopted after August 28,
+200 2023, shall be invalid and void.
+301.010. As used in this chapter and sections 304.010
+2 to 304.040, 304.120 to 304.260, and sections 307.010 to
+3 307.175, the following terms mean:
+4 (1) "All-terrain vehicle", any motorized vehicle
+5 manufactured and used exclusively for off-highway use, with
+6 an unladen dry weight of one thousand five hundred pounds or
+7 less, traveling on three, four or more nonhighway tires,
+8 with either:
+9 (a) A seat designed to be straddled by the operator,
+10 and handlebars for steering control, but excluding an
+11 electric bicycle; or
+
+SB 51 12
+12 (b) A width of fifty inches or less, measured from
+13 outside of tire rim to outside of tire rim, regardless of
+14 seating or steering arrangement;
+15 (2) "Autocycle", a three-wheeled motor vehicle which
+16 the drivers and passengers ride in a partially or completely
+17 enclosed nonstraddle seating area, that is designed to be
+18 controlled with a steering wheel and pedals, and that has
+19 met applicable Department of Transportation National Highway
+20 Traffic Safety Administration requirements or federal
+21 motorcycle safety standards;
+22 (3) "Automobile transporter", any vehicle combination
+23 capable of carrying cargo on the power unit and designed and
+24 used for the transport of assembled motor vehicles,
+25 including truck camper units;
+26 (4) "Axle load", the total load transmitted to the
+27 road by all wheels whose centers are included between two
+28 parallel transverse vertical planes forty inches apart,
+29 extending across the full width of the vehicle;
+30 (5) "Backhaul", the return trip of a vehicle
+31 transporting cargo or general freight, especially when
+32 carrying goods back over all or part of the same route;
+33 (6) "Boat transporter", any vehicle combination
+34 capable of carrying cargo on the power unit and designed and
+35 used specifically to transport assembled boats and boat
+36 hulls. Boats may be partially disassembled to facilitate
+37 transporting;
+38 (7) "Body shop", a business that repairs physical
+39 damage on motor vehicles that are not owned by the shop or
+40 its officers or employees by mending, straightening,
+41 replacing body parts, or painting;
+
+SB 51 13
+42 (8) "Bus", a motor vehicle primarily for the
+43 transportation of a driver and eight or more passengers but
+44 not including shuttle buses;
+45 (9) "Commercial motor vehicle", a motor vehicle
+46 designed or regularly used for carrying freight and
+47 merchandise, or more than eight passengers but not including
+48 vanpools or shuttle buses;
+49 (10) "Cotton trailer", a trailer designed for
+50 transporting cotton at speeds less than seventy miles per
+51 hour from field to field or from field to market and return;
+52 (11) "Dealer", any person, firm, corporation,
+53 association, agent or subagent engaged in the sale or
+54 exchange of new, used or reconstructed motor vehicles or
+55 trailers;
+56 (12) "Director" or "director of revenue", the director
+57 of the department of revenue;
+58 (13) "Driveaway operation":
+59 (a) The movement of a motor vehicle or trailer by any
+60 person or motor carrier other than a dealer over any public
+61 highway, under its own power singly, or in a fixed
+62 combination of two or more vehicles, for the purpose of
+63 delivery for sale or for delivery either before or after
+64 sale;
+65 (b) The movement of any vehicle or vehicles, not owned
+66 by the transporter, constituting the commodity being
+67 transported, by a person engaged in the business of
+68 furnishing drivers and operators for the purpose of
+69 transporting vehicles in transit from one place to another
+70 by the driveaway or towaway methods; or
+71 (c) The movement of a motor vehicle by any person who
+72 is lawfully engaged in the business of transporting or
+73 delivering vehicles that are not the person's own and
+
+SB 51 14
+74 vehicles of a type otherwise required to be registered, by
+75 the driveaway or towaway methods, from a point of
+76 manufacture, assembly or distribution or from the owner of
+77 the vehicles to a dealer or sales agent of a manufacturer or
+78 to any consignee designated by the shipper or consignor;
+79 (14) "Dromedary", a box, deck, or plate mounted behind
+80 the cab and forward of the fifth wheel on the frame of the
+81 power unit of a truck tractor-semitrailer combination. A
+82 truck tractor equipped with a dromedary may carry part of a
+83 load when operating independently or in a combination with a
+84 semitrailer;
+85 (15) "Electric bicycle", a bicycle equipped with fully
+86 operable pedals, a saddle or seat for the rider, and an
+87 electric motor of less than 750 watts that meets the
+88 requirements of one of the following three classes:
+89 (a) "Class 1 electric bicycle", an electric bicycle
+90 equipped with a motor that provides assistance only when the
+91 rider is pedaling and that ceases to provide assistance when
+92 the bicycle reaches the speed of twenty miles per hour;
+93 (b) "Class 2 electric bicycle", an electric bicycle
+94 equipped with a motor that may be used exclusively to propel
+95 the bicycle and that is not capable of providing assistance
+96 when the bicycle reaches the speed of twenty miles per hour;
+97 or
+98 (c) "Class 3 electric bicycle", an electric bicycle
+99 equipped with a motor that provides assistance only when the
+100 rider is pedaling and that ceases to provide assistance when
+101 the bicycle reaches the speed of twenty-eight miles per hour;
+102 (16) "Farm tractor", a tractor used exclusively for
+103 agricultural purposes;
+104 (17) "Fleet", any group of ten or more motor vehicles
+105 owned by the same owner;
+
+SB 51 15
+106 (18) "Fleet vehicle", a motor vehicle which is
+107 included as part of a fleet;
+108 (19) "Fullmount", a vehicle mounted completely on the
+109 frame of either the first or last vehicle in a saddlemount
+110 combination;
+111 (20) "Gross weight", the weight of vehicle and/or
+112 vehicle combination without load, plus the weight of any
+113 load thereon;
+114 (21) "Hail-damaged vehicle", any vehicle, the body of
+115 which has become dented as the result of the impact of hail;
+116 (22) "Highway", any public thoroughfare for vehicles,
+117 including state roads, county roads and public streets,
+118 avenues, boulevards, parkways or alleys in any municipality;
+119 (23) "Improved highway", a highway which has been
+120 paved with gravel, macadam, concrete, brick or asphalt, or
+121 surfaced in such a manner that it shall have a hard, smooth
+122 surface;
+123 (24) "Intersecting highway", any highway which joins
+124 another, whether or not it crosses the same;
+125 (25) "Junk vehicle", a vehicle which:
+126 (a) Is incapable of operation or use upon the highways
+127 and has no resale value except as a source of parts or
+128 scrap; or
+129 (b) Has been designated as junk or a substantially
+130 equivalent designation by this state or any other state;
+131 (26) "Kit vehicle", a motor vehicle assembled by a
+132 person other than a generally recognized manufacturer of
+133 motor vehicles by the use of a glider kit or replica
+134 purchased from an authorized manufacturer and accompanied by
+135 a manufacturer's statement of origin;
+
+SB 51 16
+136 (27) "Land improvement contractors' commercial motor
+137 vehicle", any not-for-hire commercial motor vehicle the
+138 operation of which is confined to:
+139 (a) An area that extends not more than a radius of one
+140 hundred fifty miles from its home base of operations when
+141 transporting its owner's machinery, equipment, or auxiliary
+142 supplies to or from projects involving soil and water
+143 conservation, or to and from equipment dealers' maintenance
+144 facilities for maintenance purposes; or
+145 (b) An area that extends not more than a radius of
+146 fifty miles from its home base of operations when
+147 transporting its owner's machinery, equipment, or auxiliary
+148 supplies to or from projects not involving soil and water
+149 conservation.
+150 Nothing in this subdivision shall be construed to prevent
+151 any motor vehicle from being registered as a commercial
+152 motor vehicle or local commercial motor vehicle;
+153 (28) "Local commercial motor vehicle", a commercial
+154 motor vehicle whose operations are confined to a
+155 municipality and that area extending not more than fifty
+156 miles therefrom, or a commercial motor vehicle whose
+157 property-carrying operations are confined solely to the
+158 transportation of property owned by any person who is the
+159 owner or operator of such vehicle to or from a farm owned by
+160 such person or under the person's control by virtue of a
+161 landlord and tenant lease; provided that any such property
+162 transported to any such farm is for use in the operation of
+163 such farm;
+164 (29) "Local log truck", a commercial motor vehicle
+165 which is registered pursuant to this chapter to operate as a
+166 motor vehicle on the public highways of this state; used
+
+SB 51 17
+167 exclusively in this state; used to transport harvested
+168 forest products; operated solely at a forested site and in
+169 an area extending not more than a one hundred fifty mile
+170 radius from such site; and when operated on the national
+171 system of interstate and defense highways described in 23
+172 U.S.C. Section 103, as amended, or outside the one hundred
+173 fifty mile radius from such site with an extended distance
+174 local log truck permit, does not have more than four axles,
+175 and does not pull a trailer which has more than three axles.
+176 Harvesting equipment which is used specifically for
+177 cutting, felling, trimming, delimbing, debarking, chipping,
+178 skidding, loading, unloading, and stacking may be
+179 transported on a local log truck;
+180 (30) "Local log truck tractor", a commercial motor
+181 vehicle which is registered under this chapter to operate as
+182 a motor vehicle on the public highways of this state; used
+183 exclusively in this state; used to transport harvested
+184 forest products, operated at a forested site and in an area
+185 extending not more than a one hundred fifty mile radius from
+186 such site; and when operated on the national system of
+187 interstate and defense highways described in 23 U.S.C.
+188 Section 103, as amended, or outside the one hundred fifty
+189 mile radius from such site with an extended distance local
+190 log truck permit, does not have more than three axles and
+191 does not pull a trailer which has more than three axles;
+192 (31) "Local transit bus", a bus whose operations are
+193 confined wholly within a municipal corporation, or wholly
+194 within a municipal corporation and a commercial zone, as
+195 defined in section 390.020, adjacent thereto, forming a part
+196 of a public transportation system within such municipal
+197 corporation and such municipal corporation and adjacent
+198 commercial zone;
+
+SB 51 18
+199 (32) "Log truck", a vehicle which is not a local log
+200 truck or local log truck tractor and is used exclusively to
+201 transport harvested forest products to and from forested
+202 sites which is registered pursuant to this chapter to
+203 operate as a motor vehicle on the public highways of this
+204 state for the transportation of harvested forest products;
+205 (33) "Major component parts", the rear clip, cowl,
+206 frame, body, cab, front-end assembly, and front clip, as
+207 those terms are defined by the director of revenue pursuant
+208 to rules and regulations or by illustrations;
+209 (34) "Manufacturer", any person, firm, corporation or
+210 association engaged in the business of manufacturing or
+211 assembling motor vehicles, trailers or vessels for sale;
+212 (35) "Motor change vehicle", a vehicle manufactured
+213 prior to August, 1957, which receives a new, rebuilt or used
+214 engine, and which used the number stamped on the original
+215 engine as the vehicle identification number;
+216 (36) "Motor vehicle", any self-propelled vehicle not
+217 operated exclusively upon tracks, except farm tractors and
+218 electric bicycles. A road vehicle powered by an internal
+219 combustion engine, or electric motor. "Automobile";
+220 (37) "Motor vehicle primarily for business use", any
+221 vehicle other than a recreational motor vehicle, motorcycle,
+222 motortricycle, or any commercial motor vehicle licensed for
+223 over twelve thousand pounds:
+224 (a) Offered for hire or lease; or
+225 (b) The owner of which also owns ten or more such
+226 motor vehicles;
+227 (38) "Motorcycle", a motor vehicle operated on two
+228 wheels;
+229 (39) "Motorized bicycle", any two-wheeled or three-
+230 wheeled device having an automatic transmission and a motor
+
+SB 51 19
+231 with a cylinder capacity of not more than fifty cubic
+232 centimeters, which produces less than three gross brake
+233 horsepower, and is capable of propelling the device at a
+234 maximum speed of not more than thirty miles per hour on
+235 level ground, but excluding an electric bicycle;
+236 (40) "Motortricycle", a motor vehicle upon which the
+237 operator straddles or sits astride that is designed to be
+238 controlled by handle bars and is operated on three wheels,
+239 including a motorcycle while operated with any conveyance,
+240 temporary or otherwise, requiring the use of a third wheel,
+241 but excluding an electric bicycle. A motortricycle shall
+242 not be included in the definition of all-terrain vehicle;
+243 (41) "Municipality", any city, town or village,
+244 whether incorporated or not;
+245 (42) "Nonresident", a resident of a state or country
+246 other than the state of Missouri;
+247 (43) "Non-USA-std motor vehicle", a motor vehicle not
+248 originally manufactured in compliance with United States
+249 emissions or safety standards;
+250 (44) "Operator", any person who operates or drives a
+251 motor vehicle;
+252 (45) "Owner", any person, firm, corporation or
+253 association, who holds the legal title to a vehicle or who
+254 has executed a buyer's order or retail installment sales
+255 contract with a motor vehicle dealer licensed under sections
+256 301.550 to 301.580 for the purchase of a vehicle with an
+257 immediate right of possession vested in the transferee, or
+258 in the event a vehicle is the subject of an agreement for
+259 the conditional sale or lease thereof with the right of
+260 purchase upon performance of the conditions stated in the
+261 agreement and with an immediate right of possession vested
+262 in the conditional vendee or lessee, or in the event a
+
+SB 51 20
+263 mortgagor of a vehicle is entitled to possession, then such
+264 conditional vendee or lessee or mortgagor shall be deemed
+265 the owner;
+266 (46) "Public garage", a place of business where motor
+267 vehicles are housed, stored, repaired, reconstructed or
+268 repainted for persons other than the owners or operators of
+269 such place of business;
+270 (47) "Rebuilder", a business that repairs or rebuilds
+271 motor vehicles owned by the rebuilder, but does not include
+272 certificated common or contract carriers of persons or
+273 property;
+274 (48) "Reconstructed motor vehicle", a vehicle that is
+275 altered from its original construction by the addition or
+276 substitution of two or more new or used major component
+277 parts, excluding motor vehicles made from all new parts, and
+278 new multistage manufactured vehicles;
+279 (49) "Recreational motor vehicle", any motor vehicle
+280 designed, constructed or substantially modified so that it
+281 may be used and is used for the purposes of temporary
+282 housing quarters, including therein sleeping and eating
+283 facilities which are either permanently attached to the
+284 motor vehicle or attached to a unit which is securely
+285 attached to the motor vehicle. Nothing herein shall prevent
+286 any motor vehicle from being registered as a commercial
+287 motor vehicle if the motor vehicle could otherwise be so
+288 registered;
+289 (50) "Recreational off-highway vehicle", any motorized
+290 vehicle manufactured and used exclusively for off-highway
+291 use which is more than fifty inches but no more than eighty
+292 inches in width, measured from outside of tire rim to
+293 outside of tire rim, with an unladen dry weight of three
+294 thousand five hundred pounds or less, traveling on four or
+
+SB 51 21
+295 more nonhighway tires and which may have access to ATV
+296 trails;
+297 (51) "Recreational trailer", any trailer designed,
+298 constructed, or substantially modified so that it may be
+299 used and is used for the purpose of temporary housing
+300 quarters, including therein sleeping or eating facilities,
+301 which can be temporarily attached to a motor vehicle or
+302 attached to a unit which is securely attached to a motor
+303 vehicle;
+304 (52) "Rollback or car carrier", any vehicle
+305 specifically designed to transport wrecked, disabled or
+306 otherwise inoperable vehicles, when the transportation is
+307 directly connected to a wrecker or towing service;
+308 (53) "Saddlemount combination", a combination of
+309 vehicles in which a truck or truck tractor tows one or more
+310 trucks or truck tractors, each connected by a saddle to the
+311 frame or fifth wheel of the vehicle in front of it. The
+312 "saddle" is a mechanism that connects the front axle of the
+313 towed vehicle to the frame or fifth wheel of the vehicle in
+314 front and functions like a fifth wheel kingpin connection.
+315 When two vehicles are towed in this manner the combination
+316 is called a "double saddlemount combination". When three
+317 vehicles are towed in this manner, the combination is called
+318 a "triple saddlemount combination";
+319 (54) "Salvage dealer and dismantler", a business that
+320 dismantles used motor vehicles for the sale of the parts
+321 thereof, and buys and sells used motor vehicle parts and
+322 accessories;
+323 (55) "Salvage vehicle", a motor vehicle, semitrailer,
+324 or house trailer which:
+325 (a) Was damaged during a year that is no more than six
+326 years after the manufacturer's model year designation for
+
+SB 51 22
+327 such vehicle to the extent that the total cost of repairs to
+328 rebuild or reconstruct the vehicle to its condition
+329 immediately before it was damaged for legal operation on the
+330 roads or highways exceeds eighty percent of the fair market
+331 value of the vehicle immediately preceding the time it was
+332 damaged;
+333 (b) By reason of condition or circumstance, has been
+334 declared salvage, either by its owner, or by a person, firm,
+335 corporation, or other legal entity exercising the right of
+336 security interest in it;
+337 (c) Has been declared salvage by an insurance company
+338 as a result of settlement of a claim;
+339 (d) Ownership of which is evidenced by a salvage
+340 title; or
+341 (e) Is abandoned property which is titled pursuant to
+342 section 304.155 or section 304.157 and designated with the
+343 words "salvage/abandoned property". The total cost of
+344 repairs to rebuild or reconstruct the vehicle shall not
+345 include the cost of repairing, replacing, or reinstalling
+346 inflatable safety restraints, tires, sound systems, or
+347 damage as a result of hail, or any sales tax on parts or
+348 materials to rebuild or reconstruct the vehicle. For
+349 purposes of this definition, "fair market value" means the
+350 retail value of a motor vehicle as:
+351 a. Set forth in a current edition of any nationally
+352 recognized compilation of retail values, including automated
+353 databases, or from publications commonly used by the
+354 automotive and insurance industries to establish the values
+355 of motor vehicles;
+356 b. Determined pursuant to a market survey of
+357 comparable vehicles with regard to condition and equipment;
+358 and
+
+SB 51 23
+359 c. Determined by an insurance company using any other
+360 procedure recognized by the insurance industry, including
+361 market surveys, that is applied by the company in a uniform
+362 manner;
+363 (56) "School bus", any motor vehicle used solely to
+364 transport students to or from school or to transport
+365 students to or from any place for educational purposes;
+366 (57) "Scrap processor", a business that, through the
+367 use of fixed or mobile equipment, flattens, crushes, or
+368 otherwise accepts motor vehicles and vehicle parts for
+369 processing or transportation to a shredder or scrap metal
+370 operator for recycling;
+371 (58) "Shuttle bus", a motor vehicle used or maintained
+372 by any person, firm, or corporation as an incidental service
+373 to transport patrons or customers of the regular business of
+374 such person, firm, or corporation to and from the place of
+375 business of the person, firm, or corporation providing the
+376 service at no fee or charge. Shuttle buses shall not be
+377 registered as buses or as commercial motor vehicles;
+378 (59) "Special mobile equipment", every self-propelled
+379 vehicle not designed or used primarily for the
+380 transportation of persons or property and incidentally
+381 operated or moved over the highways, including farm
+382 equipment, implements of husbandry, road construction or
+383 maintenance machinery, ditch-digging apparatus, stone
+384 crushers, air compressors, power shovels, cranes, graders,
+385 rollers, well-drillers and wood-sawing equipment used for
+386 hire, asphalt spreaders, bituminous mixers, bucket loaders,
+387 ditchers, leveling graders, finished machines, motor
+388 graders, road rollers, scarifiers, earth-moving carryalls,
+389 scrapers, drag lines, concrete pump trucks, rock-drilling
+390 and earth-moving equipment. This enumeration shall be
+
+SB 51 24
+391 deemed partial and shall not operate to exclude other such
+392 vehicles which are within the general terms of this section;
+393 (60) "Specially constructed motor vehicle", a motor
+394 vehicle which shall not have been originally constructed
+395 under a distinctive name, make, model or type by a
+396 manufacturer of motor vehicles. The term specially
+397 constructed motor vehicle includes kit vehicles;
+398 (61) "Stinger-steered combination", a truck tractor-
+399 semitrailer wherein the fifth wheel is located on a drop
+400 frame located behind and below the rearmost axle of the
+401 power unit;
+402 (62) "Tandem axle", a group of two or more axles,
+403 arranged one behind another, the distance between the
+404 extremes of which is more than forty inches and not more
+405 than ninety-six inches apart;
+406 (63) "Towaway trailer transporter combination", a
+407 combination of vehicles consisting of a trailer transporter
+408 towing unit and two trailers or semitrailers, with a total
+409 weight that does not exceed twenty-six thousand pounds; and
+410 in which the trailers or semitrailers carry no property and
+411 constitute inventory property of a manufacturer,
+412 distributer, or dealer of such trailers or semitrailers;
+413 (64) "Tractor", "truck tractor" or "truck-tractor", a
+414 self-propelled motor vehicle designed for drawing other
+415 vehicles, but not for the carriage of any load when
+416 operating independently. When attached to a semitrailer, it
+417 supports a part of the weight thereof;
+418 (65) "Trailer", any vehicle without motive power
+419 designed for carrying property or passengers on its own
+420 structure and for being drawn by a self-propelled vehicle,
+421 except those running exclusively on tracks, including a
+422 semitrailer or vehicle of the trailer type so designed and
+
+SB 51 25
+423 used in conjunction with a self-propelled vehicle that a
+424 considerable part of its own weight rests upon and is
+425 carried by the towing vehicle. The term trailer shall not
+426 include cotton trailers as defined in this section and shall
+427 not include manufactured homes as defined in section 700.010;
+428 (66) "Trailer transporter towing unit", a power unit
+429 that is not used to carry property when operating in a
+430 towaway trailer transporter combination;
+431 (67) "Truck", a motor vehicle designed, used, or
+432 maintained for the transportation of property;
+433 (68) "Truck-tractor semitrailer-semitrailer", a
+434 combination vehicle in which the two trailing units are
+435 connected with a B-train assembly which is a rigid frame
+436 extension attached to the rear frame of a first semitrailer
+437 which allows for a fifth-wheel connection point for the
+438 second semitrailer and has one less articulation point than
+439 the conventional A-dolly connected truck-tractor semitrailer-
+440 trailer combination;
+441 (69) "Truck-trailer boat transporter combination", a
+442 boat transporter combination consisting of a straight truck
+443 towing a trailer using typically a ball and socket
+444 connection with the trailer axle located substantially at
+445 the trailer center of gravity rather than the rear of the
+446 trailer but so as to maintain a downward force on the
+447 trailer tongue;
+448 (70) "Used parts dealer", a business that buys and
+449 sells used motor vehicle parts or accessories, but not
+450 including a business that sells only new, remanufactured or
+451 rebuilt parts. Business does not include isolated sales at
+452 a swap meet of less than three days;
+453 (71) "Utility vehicle", any motorized vehicle
+454 manufactured and used exclusively for off-highway use which
+
+SB 51 26
+455 is more than fifty inches but no more than eighty inches in
+456 width, measured from outside of tire rim to outside of tire
+457 rim, with an unladen dry weight of three thousand five
+458 hundred pounds or less, traveling on four or six wheels, to
+459 be used primarily for landscaping, lawn care, or maintenance
+460 purposes;
+461 (72) "Vanpool", any van or other motor vehicle used or
+462 maintained by any person, group, firm, corporation,
+463 association, city, county or state agency, or any member
+464 thereof, for the transportation of not less than eight nor
+465 more than forty-eight employees, per motor vehicle, to and
+466 from their place of employment; however, a vanpool shall not
+467 be included in the definition of the term bus or commercial
+468 motor vehicle as defined in this section, nor shall a
+469 vanpool driver be deemed a chauffeur as that term is defined
+470 by section 303.020; nor shall use of a vanpool vehicle for
+471 ride-sharing arrangements, recreational, personal, or
+472 maintenance uses constitute an unlicensed use of the motor
+473 vehicle, unless used for monetary profit other than for use
+474 in a ride-sharing arrangement;
+475 (73) "Vehicle", any mechanical device on wheels,
+476 designed primarily for use, or used, on highways, except
+477 motorized bicycles, electric bicycles, vehicles propelled or
+478 drawn by horses or human power, or vehicles used exclusively
+479 on fixed rails or tracks, or cotton trailers or motorized
+480 wheelchairs operated by handicapped persons;
+481 (74) "Water-damaged vehicle", any vehicle that has
+482 been submerged in water to the point that rising water has
+483 reached over the door sill and has entered the passenger or
+484 trunk compartment. The department of revenue shall issue
+485 the owner of a water-damaged vehicle a certificate of
+
+SB 51 27
+486 ownership designated with the words "water-damaged" in
+487 addition to "salvage" or "prior salvage";
+488 (75) "Wrecker" or "tow truck", any emergency
+489 commercial vehicle equipped, designed and used to assist or
+490 render aid and transport or tow disabled or wrecked vehicles
+491 from a highway, road, street or highway rights-of-way to a
+492 point of storage or repair, including towing a replacement
+493 vehicle to replace a disabled or wrecked vehicle;
+494 [(75)] (76) "Wrecker or towing service", the act of
+495 transporting, towing or recovering with a wrecker, tow
+496 truck, rollback or car carrier any vehicle not owned by the
+497 operator of the wrecker, tow truck, rollback or car carrier
+498 for which the operator directly or indirectly receives
+499 compensation or other personal gain.
+301.020. 1. Every owner of a motor vehicle or
+2 trailer, which shall be operated or driven upon the highways
+3 of this state, except as herein otherwise expressly
+4 provided, shall annually file, by mail or otherwise, in the
+5 office of the director of revenue, an application for
+6 registration on a blank to be furnished by the director of
+7 revenue for that purpose containing:
+8 (1) A brief description of the motor vehicle or
+9 trailer to be registered, including the name of the
+10 manufacturer, the vehicle identification number, [the amount
+11 of motive power of the motor vehicle, stated in figures of
+12 horsepower] and whether the motor vehicle is to be
+13 registered as a motor vehicle primarily for business use as
+14 defined in section 301.010;
+15 (2) The [name, the] applicant's full legal name as it
+16 appears on the applicant's driver's license, nondriver's
+17 license, or permit. If the applicant does not have a
+18 Missouri driver's license, nondriver's license, or permit,
+
+SB 51 28
+19 the full legal name shall be as it appears on a government-
+20 issued identification document, birth certificate, or as
+21 legally changed through marriage or court order. Name
+22 changes by common usage based on common law shall not be
+23 permitted. Applicants that are businesses shall be the name
+24 as registered to do business through the Missouri secretary
+25 of state's office. The application shall also include the
+26 applicant's identification number and address of the owner
+27 of such motor vehicle or trailer, as well as the address of
+28 the owner of such boat or outboard motor as prescribed in
+29 chapter 306;
+30 (3) The gross weight of the vehicle and the desired
+31 load in pounds if the vehicle is a commercial motor vehicle
+32 or trailer.
+33 2. If the vehicle is a motor vehicle primarily for
+34 business use as defined in section 301.010 and if such
+35 vehicle is ten years of age or less and has less than one
+36 hundred fifty thousand miles on the odometer, the director
+37 of revenue shall retain the odometer information provided in
+38 the vehicle inspection report, and provide for prompt access
+39 to such information, together with the vehicle
+40 identification number for the motor vehicle to which such
+41 information pertains, for a period of ten years after the
+42 receipt of such information. This section shall not apply
+43 unless:
+44 (1) The application for the vehicle's certificate of
+45 ownership was submitted after July 1, 1989; and
+46 (2) The certificate was issued pursuant to a
+47 manufacturer's statement of origin.
+48 3. If the vehicle is any motor vehicle other than a
+49 motor vehicle primarily for business use, a recreational
+50 motor vehicle, motorcycle, motortricycle, autocycle, bus, or
+
+SB 51 29
+51 any commercial motor vehicle licensed for over twelve
+52 thousand pounds and if such motor vehicle is ten years of
+53 age or less and has less than one hundred fifty thousand
+54 miles on the odometer, the director of revenue shall retain
+55 the odometer information provided in the vehicle inspection
+56 report, and provide for prompt access to such information,
+57 together with the vehicle identification number for the
+58 motor vehicle to which such information pertains, for a
+59 period of ten years after the receipt of such information.
+60 This subsection shall not apply unless:
+61 (1) The application for the vehicle's certificate of
+62 ownership was submitted after July 1, 1990; and
+63 (2) The certificate was issued pursuant to a
+64 manufacturer's statement of origin.
+65 4. If the vehicle qualifies as a reconstructed motor
+66 vehicle, motor change vehicle, specially constructed motor
+67 vehicle, non-USA-std motor vehicle, as defined in section
+68 301.010, or prior salvage as referenced in section 301.573,
+69 the owner or lienholder shall surrender the certificate of
+70 ownership. The owner shall make an application for a new
+71 certificate of ownership, pay the required title fee, and
+72 obtain the vehicle examination certificate required pursuant
+73 to subsection 9 of section 301.190. If an insurance company
+74 pays a claim on a salvage vehicle as defined in section
+75 301.010 and the owner retains the vehicle, as prior salvage,
+76 the vehicle shall only be required to meet the examination
+77 requirements under subsection 10 of section 301.190.
+78 Notarized bills of sale along with a copy of the front and
+79 back of the certificate of ownership for all major component
+80 parts installed on the vehicle and invoices for all
+81 essential parts which are not defined as major component
+82 parts shall accompany the application for a new certificate
+
+SB 51 30
+83 of ownership. If the vehicle is a specially constructed
+84 motor vehicle, as defined in section 301.010, two pictures
+85 of the vehicle shall be submitted with the application. If
+86 the vehicle is a kit vehicle, the applicant shall submit the
+87 invoice and the manufacturer's statement of origin on the
+88 kit. If the vehicle requires the issuance of a special
+89 number by the director of revenue or a replacement vehicle
+90 identification number, the applicant shall submit the
+91 required application and application fee. All applications
+92 required under this subsection shall be submitted with any
+93 applicable taxes which may be due on the purchase of the
+94 vehicle or parts. The director of revenue shall
+95 appropriately designate "Reconstructed Motor Vehicle",
+96 "Motor Change Vehicle", "Non-USA-Std Motor Vehicle", or
+97 "Specially Constructed Motor Vehicle" on the current and all
+98 subsequent issues of the certificate of ownership of such
+99 vehicle.
+100 5. Every insurance company that pays a claim for
+101 repair of a motor vehicle which as the result of such
+102 repairs becomes a reconstructed motor vehicle as defined in
+103 section 301.010 or that pays a claim on a salvage vehicle as
+104 defined in section 301.010 and the owner is retaining the
+105 vehicle shall in writing notify the owner of the vehicle,
+106 and in a first party claim, the lienholder if a lien is in
+107 effect, that he is required to surrender the certificate of
+108 ownership, and the documents and fees required pursuant to
+109 subsection 4 of this section to obtain a prior salvage motor
+110 vehicle certificate of ownership or documents and fees as
+111 otherwise required by law to obtain a salvage certificate of
+112 ownership, from the director of revenue. The insurance
+113 company shall within thirty days of the payment of such
+114 claims report to the director of revenue the full legal name
+
+SB 51 31
+115 and address of such owner, the year, make, model, vehicle
+116 identification number, and license plate number of the
+117 vehicle, and the date of loss and payment.
+118 6. Anyone who fails to comply with the requirements of
+119 this section shall be guilty of a class B misdemeanor.
+120 7. An applicant for registration may make a donation
+121 of one dollar to promote a blindness education, screening
+122 and treatment program. The director of revenue shall
+123 collect the donations and deposit all such donations in the
+124 state treasury to the credit of the blindness education,
+125 screening and treatment program fund established in section
+126 209.015. Moneys in the blindness education, screening and
+127 treatment program fund shall be used solely for the purposes
+128 established in section 209.015; except that the department
+129 of revenue shall retain no more than one percent for its
+130 administrative costs. The donation prescribed in this
+131 subsection is voluntary and may be refused by the applicant
+132 for registration at the time of issuance or renewal. The
+133 director shall inquire of each applicant at the time the
+134 applicant presents the completed application to the director
+135 whether the applicant is interested in making the one dollar
+136 donation prescribed in this subsection.
+137 8. An applicant for registration may make a donation
+138 of an amount not less than one dollar to promote an organ
+139 donor program. The director of revenue shall collect the
+140 donations and deposit all such donations in the state
+141 treasury to the credit of the organ donor program fund as
+142 established in sections 194.297 to 194.304. Moneys in the
+143 organ donor fund shall be used solely for the purposes
+144 established in sections 194.297 to 194.304, except that the
+145 department of revenue shall retain no more than one percent
+146 for its administrative costs. The donation prescribed in
+
+SB 51 32
+147 this subsection is voluntary and may be refused by the
+148 applicant for registration at the time of issuance or
+149 renewal. The director shall inquire of each applicant at
+150 the time the applicant presents the completed application to
+151 the director whether the applicant is interested in making a
+152 contribution not less than one dollar as prescribed in this
+153 subsection.
+154 9. An applicant for registration may make a donation
+155 of one dollar to the Missouri medal of honor recipients
+156 fund. The director of revenue shall collect the donations
+157 and deposit all such donations in the state treasury to the
+158 credit of the Missouri medal of honor recipients fund as
+159 established in section 226.925. Moneys in the medal of
+160 honor recipients fund shall be used solely for the purposes
+161 established in section 226.925, except that the department
+162 of revenue shall retain no more than one percent for its
+163 administrative costs. The donation prescribed in this
+164 subsection is voluntary and may be refused by the applicant
+165 for registration at the time of issuance or renewal. The
+166 director shall inquire of each applicant at the time the
+167 applicant presents the completed application to the director
+168 whether the applicant is interested in making the one dollar
+169 donation prescribed in this subsection.
+301.030. 1. The director shall provide for the
+2 retention of license plates by the owners of motor vehicles,
+3 other than commercial motor vehicles, and shall establish a
+4 system of registration on a monthly series basis to
+5 distribute the work of registering motor vehicles as
+6 uniformly as practicable throughout the twelve months of the
+7 calendar year. For the purpose of assigning license plate
+8 numbers, each type of motor vehicle shall be considered a
+9 separate class. [Commencing July 1, 1949,] Motor vehicles,
+
+SB 51 33
+10 other than commercial motor vehicles, shall be registered
+11 for a period of twelve consecutive calendar months. [There
+12 are established twelve registration periods, each of which
+13 shall start on the first day of each calendar month of the
+14 year and shall end on the last date of the twelfth month
+15 from the date of beginning.] Fees for the renewal of
+16 noncommercial motor vehicle registrations shall be payable
+17 no later than the last day of the month [that follows the
+18 twelfth month] of the expired registration period. No
+19 [delinquent renewal penalty shall be assessed under section
+20 301.050, and no] violation shall be issued under section
+21 301.020 for an expired registration[, prior to the second
+22 month that follows the twelfth month of the expired
+23 registration period].
+24 2. Motor vehicles, other than commercial motor
+25 vehicles, operated for the first time upon the public
+26 highways of this state, to and including the fifteenth day
+27 of any given month, shall be subject to registration and
+28 payment of a fee for the twelve-month period commencing the
+29 first day of the month of such operation; motor vehicles,
+30 other than commercial motor vehicles, operated for the first
+31 time on the public highways of this state after the
+32 fifteenth day of any given month shall be subject to
+33 registration and payment of a fee for the twelve-month
+34 period commencing the first day of the next following
+35 calendar month.
+36 3. All commercial motor vehicles and trailers, except
+37 those licensed under section 301.035 and those operated
+38 under agreements as provided for in sections 301.271 to
+39 301.279, shall be registered either on a calendar year basis
+40 or on a prorated basis as provided in this section. The
+41 fees for commercial motor vehicles, trailers, semitrailers,
+
+SB 51 34
+42 and driveaway vehicles, other than those to be operated
+43 under agreements as provided for in sections 301.271 to
+44 301.279 shall be payable not later than the last day of
+45 February of each year, except when such vehicle is licensed
+46 between April first and July first the fee shall be three-
+47 fourths the annual fee, when licensed between July first and
+48 October first the fee shall be one-half the annual fee and
+49 when licensed on or after October first the fee shall be one-
+50 fourth the annual fee. Such license plates shall be made
+51 with fully reflective material with a common color scheme
+52 and design, shall be clearly visible at night, and shall be
+53 aesthetically attractive, as prescribed by section 301.130.
+54 Local commercial motor vehicle license plates may also be so
+55 stamped, marked or designed as to indicate they are to be
+56 used only on local commercial motor vehicles and, in
+57 addition to such stamp, mark or design, the letter "F" shall
+58 also be displayed on local commercial motor vehicle license
+59 plates issued to motor vehicles used for farm or farming
+60 transportation operations as defined in section 301.010 in
+61 the manner prescribed by the advisory committee established
+62 in section 301.129. In addition, all commercial motor
+63 vehicle license plates may be so stamped or marked with a
+64 letter, figure or other emblem as to indicate the gross
+65 weight for which issued.
+66 4. The director shall, upon application, issue
+67 registration and license plates for nine thousand pounds
+68 gross weight for property-carrying commercial motor vehicles
+69 referred to herein, upon payment of the fees prescribed for
+70 twelve thousand pounds gross weight as provided in section
+71 301.057.
+72 5. Notwithstanding any other provision of law to the
+73 contrary, any motorcycle or motortricycle registration
+
+SB 51 35
+74 issued by the Missouri department of revenue shall expire on
+75 June thirtieth.
+301.050. 1. All registration fees shall be payable to
+2 the director of revenue and shall accompany the application
+3 for registration. A penalty fee of five dollars shall be
+4 paid on all delinquent registrations. [Any motor vehicle on
+5 which the annual registration fee falls due prior to
+6 September 1, 1984, and which is delinquent shall thereafter
+7 be registered by the department of revenue to renew that
+8 annual registration at the fee in effect when the annual
+9 registration was due plus the penalty provided in this
+10 section] The penalty fee shall be five dollars per month of
+11 delinquency, not to exceed a total of twenty-five dollars.
+12 2. Notwithstanding any provisions of law to the
+13 contrary, all online registration renewal submissions shall
+14 have an option to be electronically forwarded to the local
+15 department of revenue fee office of the applicant's
+16 preference and shall be processed only by the local fee
+17 office so designated. For purposes of this section, "local
+18 department of revenue fee office" means any entity awarded a
+19 fee office contract by the department of revenue under
+20 section 136.055.
+301.055. 1. The annual registration fee for passenger
+2 motor [vehicles] vehicle plates other than commercial motor
+3 vehicles is[:
+4 Less than 12 horsepower $18.00
+5 12 horsepower and less than 24 21.00
+6 horsepower
+7 24 horsepower and less than 36 24.00
+8 horsepower
+
+SB 51 36
+9 36 horsepower and less than 48 33.00
+10 horsepower
+11 48 horsepower and less than 60 39.00
+12 horsepower
+13 60 horsepower and less than 72 45.00
+14 horsepower
+15 72 horsepower and more 51.00
+16 Motorcycles 8.50
+17 Motortricycles 10.00
+18 Autocycles 10.00]
+19 twenty-five dollars, inclusive of the railroad crossing
+20 safety fee prescribed in section 389.612.
+21 2. The annual registration fee for motorcycles,
+22 motortricycles, and autocycles is ten dollars, inclusive of
+23 the railroad crossing safety fee prescribed in section
+24 389.612.
+25 3. Notwithstanding any other provision of law, the
+26 registration of any autocycle registered as a motorcycle or
+27 motortricycle prior to August 28, 2018, shall remain in
+28 effect until the expiration of the registration period for
+29 such vehicle at which time the owner shall be required to
+30 renew the motor vehicle's registration under the autocycle
+31 classification and pay the appropriate registration fee.
+301.070. 1. [In determining fees based on the
+2 horsepower of vehicles propelled by internal combustion
+3 engines, the horsepower shall be computed and recorded upon
+4 the following formula established by the National Automobile
+5 Chamber of Commerce: Square the bore of the cylinder in
+
+SB 51 37
+6 inches multiplied by the number of cylinders, divided by two
+7 and one-half.
+8 2. The horsepower of all motor vehicles propelled by
+9 steam may be accepted as rated by the manufacturers thereof,
+10 or may be determined in accordance with regulations
+11 promulgated by the director.
+12 3. The horsepower of all motor vehicles, except
+13 commercial motor vehicles, propelled by electric power,
+14 shall be rated as being between twelve and twenty-four
+15 horsepower.
+16 4.] Fees of commercial motor vehicles, other than
+17 passenger-carrying commercial motor vehicles, shall be based
+18 on the gross weight of the vehicle or any combination of
+19 vehicles and the maximum load to be carried at any one time
+20 during the license period, except the fee for a wrecker, tow
+21 truck, rollback or car carrier used in a towing service
+22 shall be based on the empty weight of such vehicle fully
+23 equipped for the recovery or towing of vehicles.
+24 [5.] 2. The decision of the director as to the type of
+25 motor vehicles and their classification for the purpose of
+26 registration and the computation of fees therefor shall be
+27 final and conclusive.
+301.110. 1. Whenever the director shall determine
+2 from an increase or decrease in the number of registrations
+3 of all types of motor vehicles in any given month that the
+4 volume of clerical work of registration of all types of
+5 motor vehicles in such month has become so disproportionate
+6 to the volume of work in the remaining registration periods
+7 as to render the system burdensome or inefficient, [he] the
+8 director is authorized and empowered to change the
+9 registration period of any number of motor vehicles, other
+10 than commercial motor vehicles, as may be necessary to
+
+SB 51 38
+11 increase or reduce the volume of registration in one or more
+12 periods by advancing the renewal date and shortening the
+13 registration period of such motor vehicles.
+14 2. The shifting of registration periods shall be
+15 accomplished by notifying the registrants of the change, and
+16 giving them credit for that portion of the registration
+17 period not yet elapsed. In such instances the director
+18 shall order the registrant to surrender the license plates
+19 and registration certificate held by [him] the director and
+20 shall assign and issue, without cost to the owner, new
+21 plates and a registration certificate designating the new
+22 registration expiration date.
+23 3. Notwithstanding subsection 6 of section 142.869 or
+24 any other provision of law to the contrary, the director may
+25 stagger the collection of alternative fuel decal fees and
+26 issuance of alternative fuel decals so that issuance of
+27 alternative fuel decals occurs at the time of motor vehicle
+28 registration and the decals are valid for the duration of
+29 the motor vehicle's registration period. In lieu of an
+30 alternative fuel decal, the director may issue a receipt
+31 showing payment of the alternative fuel decal fee, which
+32 shall be kept with the motor vehicle and valid in place of
+33 an alternative fuel decal displayed in accordance with
+34 section 142.869.
+301.130. 1. The director of revenue, upon receipt of
+2 a proper application for registration, required fees and any
+3 other information which may be required by law, shall issue
+4 to the applicant a certificate of registration in such
+5 manner and form as the director of revenue may prescribe and
+6 a set of license plates, or other evidence of registration,
+7 as provided by this section. Each set of license plates
+8 shall bear the name or abbreviated name of this state, the
+
+SB 51 39
+9 words "SHOW-ME STATE", the month and year in which the
+10 registration shall expire, and an arrangement of numbers or
+11 letters, or both, as shall be assigned from year to year by
+12 the director of revenue. The plates shall also contain
+13 fully reflective material with a common color scheme and
+14 design for each type of license plate issued pursuant to
+15 this chapter. The plates shall be clearly visible at night,
+16 and shall be aesthetically attractive. Special plates for
+17 qualified disabled veterans will have the "DISABLED VETERAN"
+18 wording on the license plates in preference to the words
+19 "SHOW-ME STATE" and special plates for members of the
+20 National Guard will have the "NATIONAL GUARD" wording in
+21 preference to the words "SHOW-ME STATE".
+22 2. The arrangement of letters and numbers of license
+23 plates shall be uniform throughout each classification of
+24 registration. The director may provide for the arrangement
+25 of the numbers in groups or otherwise, and for other
+26 distinguishing marks on the plates.
+27 3. All property-carrying commercial motor vehicles to
+28 be registered at a gross weight in excess of twelve thousand
+29 pounds, all passenger-carrying commercial motor vehicles,
+30 local transit buses, school buses, trailers, semitrailers,
+31 motorcycles, motortricycles, autocycles, motorscooters, and
+32 driveaway vehicles shall be registered with the director of
+33 revenue as provided for in subsection 3 of section 301.030,
+34 or with the state highways and transportation commission as
+35 otherwise provided in this chapter, but only one license
+36 plate shall be issued for each such vehicle, except as
+37 provided in this subsection. The applicant for registration
+38 of any property-carrying commercial vehicle registered at a
+39 gross weight in excess of twelve thousand pounds may request
+40 and be issued two license plates for such vehicle, and if
+
+SB 51 40
+41 such plates are issued, the director of revenue shall
+42 provide for distinguishing marks on the plates indicating
+43 one plate is for the front and the other is for the rear of
+44 such vehicle. The director may assess and collect an
+45 additional charge from the applicant in an amount not to
+46 exceed the fee prescribed for personalized license plates in
+47 subsection 1 of section 301.144.
+48 4. The plates issued to manufacturers and dealers
+49 shall bear the letters and numbers as prescribed by section
+50 301.560, and the director may place upon the plates other
+51 letters or marks to distinguish commercial motor vehicles
+52 and trailers and other types of motor vehicles.
+53 5. No motor vehicle or trailer shall be operated on
+54 any highway of this state unless it shall have displayed
+55 thereon the license plate or set of license plates issued by
+56 the director of revenue or the state highways and
+57 transportation commission and authorized by section 301.140.
+58 Each such plate shall be securely fastened to the motor
+59 vehicle or trailer in a manner so that all parts thereof
+60 shall be plainly visible and reasonably clean so that the
+61 reflective qualities thereof are not impaired. Each such
+62 plate may be encased in a transparent cover so long as the
+63 plate is plainly visible and its reflective qualities are
+64 not impaired. License plates shall be fastened to all motor
+65 vehicles except trucks, tractors, truck tractors or truck-
+66 tractors licensed in excess of twelve thousand pounds on the
+67 front and rear of such vehicles not less than eight nor more
+68 than forty-eight inches above the ground, with the letters
+69 and numbers thereon right side up. The license plates on
+70 trailers, motorcycles, motortricycles, autocycles, and
+71 motorscooters shall be displayed on the rear of such
+72 vehicles either horizontally or vertically, with the letters
+
+SB 51 41
+73 and numbers plainly visible. The license plate on buses,
+74 other than school buses, and on trucks, tractors, truck
+75 tractors or truck-tractors licensed in excess of twelve
+76 thousand pounds shall be displayed on the front of such
+77 vehicles not less than eight nor more than forty-eight
+78 inches above the ground, with the letters and numbers
+79 thereon right side up or if two plates are issued for the
+80 vehicle pursuant to subsection 3 of this section, displayed
+81 in the same manner on the front and rear of such vehicles.
+82 The license plate or plates authorized by section 301.140,
+83 when properly attached, shall be prima facie evidence that
+84 the required fees have been paid.
+85 6. (1) The director of revenue shall issue annually
+86 or biennially a tab or set of tabs as provided by law as
+87 evidence of the annual payment of registration fees and the
+88 current registration of a vehicle in lieu of the set of
+89 plates. Beginning January 1, 2010, the director may
+90 prescribe any additional information recorded on the tab or
+91 tabs to ensure that the tab or tabs positively correlate
+92 with the license plate or plates issued by the department of
+93 revenue for such vehicle. Such tabs shall be produced in
+94 each license bureau office.
+95 (2) The vehicle owner to whom a tab or set of tabs is
+96 issued shall affix and display such tab or tabs in the
+97 designated area of the license plate, no more than one per
+98 plate.
+99 (3) A tab or set of tabs issued by the director of
+100 revenue when attached to a vehicle in the prescribed manner
+101 shall be prima facie evidence that the registration fee for
+102 such vehicle has been paid.
+
+SB 51 42
+103 (4) Except as otherwise provided in this section, the
+104 director of revenue shall issue plates for a period of at
+105 least six years.
+106 (5) For those commercial motor vehicles and trailers
+107 registered pursuant to section 301.041, the plate issued by
+108 the highways and transportation commission shall be a
+109 permanent nonexpiring license plate for which no tabs shall
+110 be issued. Nothing in this section shall relieve the owner
+111 of any vehicle permanently registered pursuant to this
+112 section from the obligation to pay the annual registration
+113 fee due for the vehicle. The permanent nonexpiring license
+114 plate shall be returned to the highways and transportation
+115 commission upon the sale or disposal of the vehicle by the
+116 owner to whom the permanent nonexpiring license plate is
+117 issued, or the plate may be transferred to a replacement
+118 commercial motor vehicle when the owner files a supplemental
+119 application with the Missouri highways and transportation
+120 commission for the registration of such replacement
+121 commercial motor vehicle. Upon payment of the annual
+122 registration fee, the highways and transportation commission
+123 shall issue a certificate of registration or other suitable
+124 evidence of payment of the annual fee, and such evidence of
+125 payment shall be carried at all times in the vehicle for
+126 which it is issued.
+127 (6) Upon the sale or disposal of any vehicle
+128 permanently registered under this section, or upon the
+129 termination of a lease of any such vehicle, the permanent
+130 nonexpiring plate issued for such vehicle shall be returned
+131 to the highways and transportation commission and shall not
+132 be valid for operation of such vehicle, or the plate may be
+133 transferred to a replacement vehicle when the owner files a
+134 supplemental application with the Missouri highways and
+
+SB 51 43
+135 transportation commission for the registration of such
+136 replacement vehicle. If a vehicle which is permanently
+137 registered under this section is sold, wrecked or otherwise
+138 disposed of, or the lease terminated, the registrant shall
+139 be given credit for any unused portion of the annual
+140 registration fee when the vehicle is replaced by the
+141 purchase or lease of another vehicle during the registration
+142 year.
+143 7. Beginning January 1, 2028, the director of revenue
+144 may issue three-year tabs as provided by law as evidence of
+145 the payment of registration fees and the current
+146 registration of a vehicle in lieu of the set of plates to
+147 motor vehicle owners electing three-year registration under
+148 subsection 2 of section 301.147.
+149 8. The director of revenue and the highways and
+150 transportation commission may prescribe rules and
+151 regulations for the effective administration of this
+152 section. No rule or portion of a rule promulgated under the
+153 authority of this section shall become effective unless it
+154 has been promulgated pursuant to the provisions of section
+155 536.024.
+156 [8.] 9. Notwithstanding the provisions of any other
+157 law to the contrary, owners of motor vehicles other than
+158 apportioned motor vehicles or commercial motor vehicles
+159 licensed in excess of twenty-four thousand pounds gross
+160 weight may apply for special personalized license plates.
+161 Vehicles licensed for twenty-four thousand pounds that
+162 display special personalized license plates shall be subject
+163 to the provisions of subsections 1 and 2 of section 301.030.
+164 On and after August 28, 2016, owners of motor vehicles,
+165 other than apportioned motor vehicles or commercial motor
+166 vehicles licensed in excess of twenty-four thousand pounds
+
+SB 51 44
+167 gross weight, may apply for any preexisting or hereafter
+168 statutorily created special personalized license plates.
+169 [9.] 10. No later than January 1, 2019, the director
+170 of revenue shall commence the reissuance of new license
+171 plates of such design as approved by the advisory committee
+172 under section 301.125 consistent with the terms, conditions,
+173 and provisions of section 301.125 and this chapter. Except
+174 as otherwise provided in this section, in addition to all
+175 other fees required by law, applicants for registration of
+176 vehicles with license plates that expire during the period
+177 of reissuance, applicants for registration of trailers or
+178 semitrailers with license plates that expire during the
+179 period of reissuance and applicants for registration of
+180 vehicles that are to be issued new license plates during the
+181 period of reissuance shall pay the cost of the plates
+182 required by this subsection. The additional cost prescribed
+183 in this subsection shall not be charged to persons receiving
+184 special license plates issued under section 301.073 or
+185 301.443. Historic motor vehicle license plates registered
+186 pursuant to section 301.131 and specialized license plates
+187 are exempt from the provisions of this subsection. Except
+188 for new, replacement, and transfer applications, permanent
+189 nonexpiring license plates issued to commercial motor
+190 vehicles and trailers registered under section 301.041 are
+191 exempt from the provisions of this subsection.
+301.140. 1. Upon the transfer of ownership of any
+2 motor vehicle or trailer, the certificate of registration
+3 and the right to use the number plates shall expire and the
+4 number plates shall be removed by the owner at the time of
+5 the transfer of possession, and it shall be unlawful for any
+6 person other than the person to whom such number plates were
+7 originally issued to have the same in his or her possession
+
+SB 51 45
+8 whether in use or not, unless such possession is solely for
+9 charitable purposes; except that the buyer of a motor
+10 vehicle or trailer who trades in a motor vehicle or trailer
+11 may attach the license plates from the traded-in motor
+12 vehicle or trailer to the newly purchased motor vehicle or
+13 trailer. The operation of a motor vehicle with such
+14 transferred plates shall be lawful for no more than thirty
+15 days, or no more than ninety days if the dealer is selling
+16 the motor vehicle under the provisions of section 301.213,
+17 or no more than sixty days if the dealer is selling the
+18 motor vehicle under the provisions of subsection 5 of
+19 section 301.210. As used in this subsection, the term
+20 "trade-in motor vehicle or trailer" shall include any single
+21 motor vehicle or trailer sold by the buyer of the newly
+22 purchased vehicle or trailer, as long as the license plates
+23 for the trade-in motor vehicle or trailer are still valid.
+24 2. In the case of a transfer of ownership the original
+25 owner may register another motor vehicle under the same
+26 license plate number, upon the payment of a fee of [two] ten
+27 dollars, if the motor vehicle is [of horsepower, gross
+28 weight or (in the case of a passenger-carrying commercial
+29 motor vehicle) seating capacity, not in excess of that] the
+30 same classification as originally registered. When such
+31 motor vehicle is of greater [horsepower, gross weight or (in
+32 the case of a passenger-carrying commercial motor vehicle)
+33 seating capacity, for which a greater fee is prescribed]
+34 classification than originally registered, the applicant
+35 shall pay a transfer fee of [two] ten dollars and a pro rata
+36 portion for the difference in fees. When such vehicle is of
+37 less [horsepower, gross weight or (in case of a passenger-
+38 carrying commercial motor vehicle) seating capacity, for
+39 which a lesser fee is prescribed] classification than
+
+SB 51 46
+40 originally registered, the applicant shall not be entitled
+41 to a refund. As soon as technologically possible following
+42 the implementation and maintenance of a modernized,
+43 integrated system for the titling of vehicles, issuance and
+44 renewal of vehicle registrations, and perfection and release
+45 of liens and encumbrances on vehicles, if the transfer
+46 occurs at a dealer location, the current plate may be
+47 transferred at the time of purchase and tracked in the
+48 system. If a motor vehicle, trailer, boat, or outboard
+49 motor is purchased independently, the time frame for
+50 transfer of plates noted in this section shall apply, and
+51 the transfer shall occur by an authorized agent of the
+52 department of revenue or the department of revenue central
+53 office.
+54 3. License plates may be transferred from a motor
+55 vehicle which will no longer be operated to a newly
+56 purchased motor vehicle by the owner of such vehicles. The
+57 owner shall pay a transfer fee of [two] ten dollars if the
+58 motor vehicle is the same classification as the newly
+59 purchased vehicle [is of horsepower, gross weight or (in the
+60 case of a passenger-carrying commercial motor vehicle)
+61 seating capacity, not in excess of that of the vehicle which
+62 will no longer be operated]. When the newly purchased motor
+63 vehicle is of greater [horsepower, gross weight or (in the
+64 case of a passenger-carrying commercial motor vehicle)
+65 seating capacity, for which a greater fee is prescribed]
+66 classification than originally registered, the applicant
+67 shall pay a transfer fee of [two] ten dollars and a pro rata
+68 portion of the difference in fees. When the newly purchased
+69 vehicle is of [less horsepower, gross weight or (in the case
+70 of a passenger-carrying commercial motor vehicle) seating
+71 capacity, for which a lesser fee is prescribed] lesser
+
+SB 51 47
+72 classification than originally registered, the applicant
+73 shall not be entitled to a refund. As soon as
+74 technologically possible following the implementation and
+75 maintenance of a modernized, integrated system for the
+76 titling of vehicles, issuance and renewal of vehicle
+77 registrations, and perfection and release of liens and
+78 encumbrances on vehicles, if the transfer occurs at a dealer
+79 location, the current plate may be transferred at the time
+80 of purchase and tracked in the system. If a motor vehicle,
+81 trailer, boat, or outboard motor is purchased independently,
+82 the time frame for transfer of plates noted in this section
+83 shall apply, and the transfer shall occur by an authorized
+84 agent of the department of revenue or the department of
+85 revenue central office.
+86 4. (1) The director of the department of revenue
+87 shall have authority to produce or allow others to produce a
+88 weather resistant, [nontearing temporary permit] interim
+89 plate authorizing the operation of a motor vehicle or
+90 trailer by a buyer for not more than thirty days, or no more
+91 than sixty days if issued by a dealer selling the motor
+92 vehicle under the provisions of subsection 5 of section
+93 301.210, from the date of purchase. The [temporary permit]
+94 interim plate authorized under this section may be purchased
+95 by the purchaser of a motor vehicle or trailer from the
+96 central office of the department of revenue or from an
+97 authorized agent of the department of revenue upon
+98 satisfaction of all applicable taxes under chapter 144, upon
+99 proof of purchase of a motor vehicle or trailer for which
+100 the buyer has no registration plate available for transfer
+101 and upon proof of financial responsibility, or from a motor
+102 vehicle dealer upon purchase of a motor vehicle or trailer
+103 for which the buyer has no registration plate available for
+
+SB 51 48
+104 transfer, or from a motor vehicle dealer upon purchase of a
+105 motor vehicle or trailer for which the buyer has registered
+106 and is awaiting receipt of registration plates. The
+107 director of the department of revenue or a producer
+108 authorized by the director of the department of revenue may
+109 make [temporary permits] interim plates available to
+110 registered dealers in this state, authorized agents of the
+111 department of revenue or the department of revenue. The
+112 price paid by a motor vehicle dealer, an authorized agent of
+113 the department of revenue or the department of revenue for a
+114 [temporary permit] interim plate shall not exceed five
+115 dollars for each [permit] interim plate. The director of
+116 the department of revenue shall direct motor vehicle dealers
+117 and authorized agents to obtain [temporary permits] interim
+118 plates from an authorized producer. Amounts received by the
+119 director of the department of revenue for [temporary
+120 permits] interim plates shall constitute state revenue;
+121 however, amounts received by an authorized producer other
+122 than the director of the department of revenue shall not
+123 constitute state revenue and any amounts received by motor
+124 vehicle dealers or authorized agents for [temporary permits]
+125 interim plates purchased from a producer other than the
+126 director of the department of revenue shall not constitute
+127 state revenue. In no event shall revenues from the general
+128 revenue fund or any other state fund be utilized to
+129 compensate motor vehicle dealers or other producers for
+130 their role in producing [temporary permits] interim plates
+131 as authorized under this section. Amounts that do not
+132 constitute state revenue under this section shall also not
+133 constitute fees for registration or certificates of title to
+134 be collected by the director of the department of revenue
+135 under section 301.190. No motor vehicle dealer, authorized
+
+SB 51 49
+136 agent or the department of revenue shall charge more than
+137 five dollars for each permit issued. The [permit] interim
+138 plate shall be valid for a period of thirty days, [or no
+139 more than ninety days if issued by a dealer selling the
+140 motor vehicle under the provisions of section 301.213,] or
+141 no more than sixty days if issued by a dealer selling the
+142 motor vehicle under the provisions of subsection 5 of
+143 section 301.210, from the date of purchase of a motor
+144 vehicle or trailer, or from the date of sale of the motor
+145 vehicle or trailer by a motor vehicle dealer for which the
+146 purchaser obtains a [permit] interim plate as set out above.
+147 No [permit] interim plate shall be issued for a vehicle
+148 under this section unless the buyer shows proof of financial
+149 responsibility. Each [temporary permit] interim plate
+150 issued shall be securely fastened to the back or rear of the
+151 motor vehicle in a manner and place on the motor vehicle
+152 consistent with registration plates so that all parts and
+153 qualities of the [temporary permit] interim plate thereof
+154 shall be plainly and clearly visible, reasonably clean and
+155 are not impaired in any way. The department shall issue a
+156 nontransferable in-transit plate for motor vehicles,
+157 trailers, and boats purchased by nonresidents of this state
+158 for a fee of ten dollars. Such in-transit plates shall be
+159 displayed on the newly purchased motor vehicle and shall be
+160 prominently displayed for boats and trailers on the rear of
+161 the newly purchased boat or trailer, be available to law
+162 enforcement to query in the department's system, and be void
+163 thirty days after issuance. If a motor vehicle is purchased
+164 independently, the time frame for obtaining an interim plate
+165 shall be thirty days from the purchase and the interim plate
+166 shall be obtained through the department of revenue or an
+167 authorized agent of the department of revenue, provided that
+
+SB 51 50
+168 the interim plate shall have the same configuration as the
+169 permanent registration plate, which shall be mailed to the
+170 owner by the department.
+171 (2) The provisions of subdivision (1) of this
+172 subsection requiring satisfaction of all applicable taxes
+173 under chapter 144 shall become effective only upon
+174 notification by the director of the department of revenue
+175 that implementation of such requirements are technologically
+176 feasible following the development and maintenance of a
+177 modernized, integrated system for the titling of vehicles,
+178 the issuance and renewal of vehicle registrations, the
+179 issuance and renewal of drivers' licenses and identification
+180 cards, and the perfection and release of liens and
+181 encumbrances on vehicles.
+182 5. The [permit] interim plate shall be issued on a
+183 form prescribed by the director of the department of revenue
+184 and issued only for the applicant's temporary operation of
+185 the motor vehicle or trailer purchased to enable the
+186 applicant to temporarily operate the motor vehicle while
+187 proper title and registration plates are being obtained, or
+188 while awaiting receipt of registration plates, and shall be
+189 displayed on no other motor vehicle. [Temporary permits]
+190 Interim plates issued pursuant to this section shall not be
+191 transferable or renewable[,] and shall not be valid upon
+192 issuance of proper registration plates for the motor vehicle
+193 or trailer[, and shall be returned to the department or to
+194 the department's agent upon the issuance of such proper
+195 registration plates. Any temporary permit returned to the
+196 department or to the department's agent shall be immediately
+197 destroyed]. The provisions of this subsection shall not
+198 apply to [temporary permits] interim plates issued for
+199 commercial motor vehicles licensed in excess of twenty-four
+
+SB 51 51
+200 thousand pounds gross weight. The director of the
+201 department of revenue shall determine the size, material,
+202 design, numbering configuration, construction, and color of
+203 the [permit] interim plate. The director of the department
+204 of revenue, at his or her discretion, shall have the
+205 authority to reissue, and thereby extend the use of, [a
+206 temporary permit] an interim plate previously and legally
+207 issued for a motor vehicle or trailer while proper title and
+208 registration are being obtained.
+209 6. [Every motor vehicle dealer that issues temporary
+210 permits shall keep, for inspection by proper officers, an
+211 accurate record of each permit issued by recording the
+212 permit number, the motor vehicle dealer's number, buyer's
+213 name and address, the motor vehicle's year, make, and
+214 manufacturer's vehicle identification number, and the
+215 permit's date of issuance and expiration date.] Upon the
+216 issuance of [a temporary permit] an interim plate by either
+217 the central office of the department of revenue, a motor
+218 vehicle dealer or an authorized agent of the department of
+219 revenue, the director of the department of revenue shall
+220 make the information associated with the issued [temporary
+221 permit] interim registration plate immediately available to
+222 the law enforcement community of the state of Missouri.
+223 7. Upon the transfer of ownership of any currently
+224 registered motor vehicle wherein the owner cannot transfer
+225 the license plates due to a change of motor vehicle
+226 category, the owner may surrender the license plates issued
+227 to the motor vehicle and receive credit for any unused
+228 portion of the original registration fee against the
+229 registration fee of another motor vehicle. Such credit
+230 shall be granted based upon the date the license plates are
+
+SB 51 52
+231 surrendered. No refunds shall be made on the unused portion
+232 of any license plates surrendered for such credit.
+233 8. [An additional temporary license plate produced in
+234 a manner and of materials determined by the director to be
+235 the most cost-effective means of production with a
+236 configuration that matches an existing or newly issued
+237 plate] A third plate may be purchased by a motor vehicle
+238 owner to be placed in the interior of the vehicle's rear
+239 window such that the driver's view out of the rear window is
+240 not obstructed and the plate configuration is clearly
+241 visible from the outside of the vehicle to serve as the
+242 visible plate when a bicycle rack or other item obstructs
+243 the view of the actual plate. Such temporary plate is only
+244 authorized for use when the matching actual plate is affixed
+245 to the vehicle in the manner prescribed in subsection 5 of
+246 section 301.130. The fee charged for the [temporary] third
+247 plate shall be equal to the fee charged for a [temporary
+248 permit issued under subsection 4 of this section.
+249 Replacement temporary plates authorized in this subsection
+250 may be issued as needed upon the payment of a fee equal to
+251 the fee charged for a temporary permit under subsection 4 of
+252 this section] replacement plate as prescribed in section
+253 301.300. The newly produced third plate may only be used on
+254 the vehicle with the matching plate, and the additional
+255 plate shall be clearly recognizable as a third plate and
+256 only used for the purpose specified in this subsection.
+257 9. Notwithstanding the provisions of section 301.217,
+258 the director may issue [a temporary] an interstate permit to
+259 an individual who possesses a salvage motor vehicle which
+260 requires an inspection under subsection 9 of section
+261 301.190. The operation of a salvage motor vehicle for which
+262 the interstate permit has been issued shall be limited to
+
+SB 51 53
+263 the most direct route from the residence, maintenance, or
+264 storage facility of the individual in possession of such
+265 motor vehicle to the nearest authorized inspection facility
+266 and return to the originating location. Notwithstanding any
+267 other requirements for the issuance of a [temporary]
+268 interstate permit under this section, an individual
+269 obtaining a [temporary] interstate permit for the purpose of
+270 operating a motor vehicle to and from an examination
+271 facility as prescribed in this subsection shall also
+272 purchase the required motor vehicle examination form which
+273 is required to be completed for an examination under
+274 subsection 9 of section 301.190 and provide satisfactory
+275 evidence that such vehicle has passed a motor vehicle safety
+276 inspection for such vehicle as required in section 307.350.
+277 10. The director of the department of revenue may
+278 promulgate all necessary rules and regulations for the
+279 administration of this section. Any rule or portion of a
+280 rule, as that term is defined in section 536.010, that is
+281 created under the authority delegated in this section shall
+282 become effective only if it complies with and is subject to
+283 all of the provisions of chapter 536 and, if applicable,
+284 section 536.028. This section and chapter 536 are
+285 nonseverable and if any of the powers vested with the
+286 general assembly pursuant to chapter 536 to review, to delay
+287 the effective date, or to disapprove and annul a rule are
+288 subsequently held unconstitutional, then the grant of
+289 rulemaking authority and any rule proposed or adopted after
+290 August 28, 2012, shall be invalid and void.
+291 11. The repeal and reenactment of this section shall
+292 become effective on the date the department of revenue or a
+293 producer authorized by the director of the department of
+294 revenue begins producing temporary permits described in
+
+SB 51 54
+295 subsection 4 of such section, or on July 1, 2013, whichever
+296 occurs first. If the director of revenue or a producer
+297 authorized by the director of the department of revenue
+298 begins producing temporary permits prior to July 1, 2013,
+299 the director of the department of revenue shall notify the
+300 revisor of statutes of such fact.
+301.147. 1. Notwithstanding the provisions of section
+2 301.020 to the contrary, [beginning July 1, 2000,] the
+3 director of revenue may provide owners of motor vehicles,
+4 other than commercial motor vehicles licensed in excess of
+5 fifty-four thousand pounds gross weight, the option of
+6 biennially registering motor vehicles[. Any vehicle
+7 manufactured as an even-numbered model year vehicle shall be
+8 renewed each even-numbered calendar year and any such
+9 vehicle manufactured as an odd-numbered model year vehicle
+10 shall be renewed each odd-numbered calendar year], subject
+11 to the following requirements:
+12 (1) The fee collected at the time of biennial
+13 registration shall include the annual registration fee plus
+14 a pro rata amount for the additional twelve months of the
+15 biennial registration;
+16 (2) Presentation of all documentation otherwise
+17 required by law for vehicle registration including, but not
+18 limited to, a personal property tax receipt or certified
+19 statement for the preceding year that no such taxes were due
+20 as set forth in section 301.025, proof of a motor vehicle
+21 safety inspection and any applicable emission inspection
+22 conducted within sixty days prior to the date of application
+23 and proof of insurance as required by section 303.026.
+24 2. Notwithstanding the provisions of section 301.020
+25 to the contrary, beginning January 1, 2028, the director of
+26 revenue may provide owners of motor vehicles with a model
+
+SB 51 55
+27 year of manufacture that is less than six years old, other
+28 than commercial motor vehicles licensed in excess of fifty-
+29 four thousand pounds gross weight, the option of a three-
+30 year registration period, subject to the following
+31 requirements:
+32 (1) The fee collected at the time of three-year
+33 registration shall include the annual registration fee plus
+34 a pro rata amount for the additional two years of the three–
+35 year registration;
+36 (2) Presentation of all documentation otherwise
+37 required by law for vehicle registration including, but not
+38 limited to, a personal property tax receipt or certified
+39 statement for the preceding year that no such taxes were due
+40 as set forth in section 301.025, proof of a motor vehicle
+41 safety inspection if applicable, and proof of insurance as
+42 required by section 303.026.
+43 3. The director of revenue may prescribe rules and
+44 regulations for the effective administration of this
+45 section. The director is authorized to adopt those rules
+46 that are reasonable and necessary to accomplish the limited
+47 duties specifically delegated within this section. Any rule
+48 or portion of a rule, as that term is defined in section
+49 536.010, that is promulgated pursuant to the authority
+50 delegated in this section shall become effective only if it
+51 has been promulgated pursuant to the provisions of chapter
+52 536. This section and chapter 536 are nonseverable and if
+53 any of the powers vested with the general assembly pursuant
+54 to chapter 536 to review, to delay the effective date or to
+55 disapprove and annul a rule are subsequently held
+56 unconstitutional, then the grant of rulemaking authority and
+57 any rule proposed or adopted after July 1, 2000, shall be
+58 invalid and void.
+
+SB 51 56
+59 [3.] 4. The director of revenue shall have the
+60 authority to stagger the registration period of motor
+61 vehicles other than commercial motor vehicles licensed in
+62 excess of twelve thousand pounds gross weight, to equalize
+63 workload or for the convenience of registration applicants.
+64 Once the owner of a motor vehicle chooses the option of
+65 biennial registration, such registration must be maintained
+66 for the full twenty-four month period.
+301.190. 1. No certificate of registration of any
+2 motor vehicle [or], trailer, boat, or other titled personal
+3 property or number plate therefor, shall be issued by the
+4 director of revenue unless the applicant therefor shall make
+5 application for and be granted a certificate of ownership of
+6 such motor vehicle or trailer, or other titled personal
+7 property or shall present satisfactory evidence that such
+8 certificate has been previously issued to the applicant for
+9 such motor vehicle or trailer. Application shall be made
+10 within thirty days after the applicant acquires the motor
+11 vehicle or trailer, unless the motor vehicle was acquired
+12 under section 301.213 or subsection 5 of section 301.210 in
+13 which case the applicant shall make application within
+14 thirty days after receiving title from the dealer, upon a
+15 blank form furnished by the director of revenue and shall
+16 contain the applicant's [identification number,] full legal
+17 name as it appears on the applicant's driver's license,
+18 nondriver's license, or permit. If the applicant does not
+19 have a Missouri driver's license, nondriver's license, or
+20 permit, the full legal name shall be as it appears on a
+21 government-issued identification document, birth
+22 certificate, or as legally changed through marriage or court
+23 order. Name changes by common usage based on common law
+24 shall not be permitted. Applicants that are businesses
+
+SB 51 57
+25 shall be the same name as registered to do business through
+26 the Missouri secretary of state's office. The application
+27 shall also include a full description of the motor vehicle
+28 or trailer, the vehicle identification number, and the
+29 mileage registered on the odometer at the time of transfer
+30 of ownership, as required by section 407.536, together with
+31 a statement of the applicant's source of title and of any
+32 liens or encumbrances on the motor vehicle or trailer,
+33 provided that for good cause shown the director of revenue
+34 may extend the period of time for making such application.
+35 When an owner wants to add or delete a name or names on an
+36 application for certificate of ownership of a motor vehicle
+37 or trailer [that would cause it to be inconsistent with],
+38 the name or names listed on the certificate of ownership
+39 shall be consistent with the names noted on the notice of
+40 lien, the owner shall provide the director with
+41 documentation evidencing the lienholder's authorization to
+42 add or delete a name or names on an application for
+43 certificate of ownership.
+44 2. The director of revenue shall use reasonable
+45 diligence in ascertaining whether the facts stated in such
+46 application are true and shall, to the extent possible
+47 without substantially delaying processing of the
+48 application, review any odometer information pertaining to
+49 such motor vehicle that is accessible to the director of
+50 revenue. If satisfied that the applicant is the lawful
+51 owner of such motor vehicle or trailer, or otherwise
+52 entitled to have the same registered in [his] the
+53 applicant's name, the director shall thereupon issue an
+54 appropriate certificate over [his] the director's signature
+55 and sealed with the seal of [his] the office, procured and
+56 used for such purpose. The certificate shall contain on its
+
+SB 51 58
+57 face a complete description, vehicle identification number,
+58 and other evidence of identification of the motor vehicle or
+59 trailer, as the director of revenue may deem necessary,
+60 together with the odometer information required to be put on
+61 the face of the certificate pursuant to section 407.536, a
+62 statement of any liens or encumbrances which the application
+63 may show to be thereon, and, if ownership of the vehicle has
+64 been transferred, the name of the state issuing the
+65 transferor's title and whether the transferor's odometer
+66 mileage statement executed pursuant to section 407.536
+67 indicated that the true mileage is materially different from
+68 the number of miles shown on the odometer, or is unknown.
+69 3. The director of revenue shall appropriately
+70 designate on the current and all subsequent issues of the
+71 certificate the words "Reconstructed Motor Vehicle", "Motor
+72 Change Vehicle", "Specially Constructed Motor Vehicle", or
+73 "Non-USA-Std Motor Vehicle", as defined in section 301.010.
+74 Effective July 1, 1990, on all original and all subsequent
+75 issues of the certificate for motor vehicles as referenced
+76 in subsections 2 and 3 of section 301.020, the director
+77 shall print on the face thereof the following designation:
+78 "Annual odometer updates may be available from the
+79 department of revenue.". On any duplicate certificate, the
+80 director of revenue shall reprint on the face thereof the
+81 most recent of either:
+82 (1) The mileage information included on the face of
+83 the immediately prior certificate and the date of purchase
+84 or issuance of the immediately prior certificate; or
+85 (2) Any other mileage information provided to the
+86 director of revenue, and the date the director obtained or
+87 recorded that information.
+
+SB 51 59
+88 4. The certificate of ownership issued by the director
+89 of revenue shall be manufactured in a manner to prohibit as
+90 nearly as possible the ability to alter, counterfeit,
+91 duplicate, or forge such certificate without ready
+92 detection. In order to carry out the requirements of this
+93 subsection, the director of revenue may contract with a
+94 nonprofit scientific or educational institution specializing
+95 in the analysis of secure documents to determine the most
+96 effective methods of rendering Missouri certificates of
+97 ownership nonalterable or noncounterfeitable.
+98 5. The fee for each original certificate so issued
+99 shall be eight dollars and fifty cents, in addition to the
+100 fee for registration of such motor vehicle or trailer. If
+101 application for the certificate is not made within thirty
+102 days after the vehicle is acquired by the applicant, or
+103 where the motor vehicle was acquired under section 301.213
+104 or subsection 5 of section 301.210 and the applicant fails
+105 to make application within thirty days after receiving title
+106 from the dealer, a delinquency penalty fee of twenty-five
+107 dollars for the first thirty days of delinquency and twenty-
+108 five dollars for each thirty days of delinquency thereafter,
+109 not to exceed a total of two hundred dollars, but such
+110 penalty may be waived by the director for a good cause
+111 shown. If the director of revenue learns that any person
+112 has failed to obtain a certificate within thirty days after
+113 acquiring a motor vehicle or trailer, or where the motor
+114 vehicle was acquired under section 301.213 or subsection 5
+115 of section 301.210 and the applicant fails to make
+116 application within thirty days after receiving title from
+117 the dealer, or has sold a vehicle without obtaining a
+118 certificate, he shall cancel the registration of all
+119 vehicles registered in the name of the person, either as
+
+SB 51 60
+120 sole owner or as a co-owner, and shall notify the person
+121 that the cancellation will remain in force until the person
+122 pays the delinquency penalty fee provided in this section,
+123 together with all fees, charges and payments which the
+124 person should have paid in connection with the certificate
+125 of ownership and registration of the vehicle. The
+126 certificate shall be good for the life of the motor vehicle
+127 or trailer so long as the same is owned or held by the
+128 original holder of the certificate and shall not have to be
+129 renewed annually.
+130 6. Any applicant for a certificate of ownership
+131 requesting the department of revenue to process an
+132 application for a certificate of ownership in an expeditious
+133 manner requiring special handling shall pay a fee of five
+134 dollars in addition to the regular certificate of ownership
+135 fee.
+136 7. It is unlawful for any person to operate in this
+137 state a motor vehicle or trailer required to be registered
+138 under the provisions of the law unless a certificate of
+139 ownership has been applied for as provided in this section.
+140 8. Before an original Missouri certificate of
+141 ownership is issued, an inspection of the vehicle and a
+142 verification of vehicle identification numbers shall be made
+143 by the Missouri state highway patrol on vehicles for which
+144 there is a current title issued by another state if a
+145 Missouri salvage certificate of title has been issued for
+146 the same vehicle but no prior inspection and verification
+147 has been made in this state, except that if such vehicle has
+148 been inspected in another state by a law enforcement officer
+149 in a manner comparable to the inspection process in this
+150 state and the vehicle identification numbers have been so
+151 verified, the applicant shall not be liable for the twenty-
+
+SB 51 61
+152 five dollar inspection fee if such applicant submits proof
+153 of inspection and vehicle identification number verification
+154 to the director of revenue at the time of the application.
+155 The applicant, who has such a title for a vehicle on which
+156 no prior inspection and verification have been made, shall
+157 pay a fee of twenty-five dollars for such verification and
+158 inspection, payable to the director of revenue at the time
+159 of the request for the application, which shall be deposited
+160 in the state treasury to the credit of the state highways
+161 and transportation department fund.
+162 9. Each application for an original Missouri
+163 certificate of ownership for a vehicle which is classified
+164 as a reconstructed motor vehicle, specially constructed
+165 motor vehicle, kit vehicle, motor change vehicle, non-USA-
+166 std motor vehicle, or other vehicle as required by the
+167 director of revenue shall be accompanied by a vehicle
+168 examination certificate issued by the Missouri state highway
+169 patrol, or other law enforcement agency as authorized by the
+170 director of revenue. The vehicle examination shall include
+171 a verification of vehicle identification numbers and a
+172 determination of the classification of the vehicle. The
+173 owner of a vehicle which requires a vehicle examination
+174 certificate shall present the vehicle for examination and
+175 obtain a completed vehicle examination certificate prior to
+176 submitting an application for a certificate of ownership to
+177 the director of revenue. Notwithstanding any provision of
+178 the law to the contrary, an owner presenting a motor vehicle
+179 which has been issued a salvage title and which is ten years
+180 of age or older to a vehicle examination described in this
+181 subsection in order to obtain a certificate of ownership
+182 with the designation prior salvage motor vehicle shall not
+183 be required to repair or restore the vehicle to its original
+
+SB 51 62
+184 appearance in order to pass or complete the vehicle
+185 examination. The fee for the vehicle examination
+186 application shall be twenty-five dollars and shall be
+187 collected by the director of revenue at the time of the
+188 request for the application and shall be deposited in the
+189 state treasury to the credit of the state highways and
+190 transportation department fund. If the vehicle is also to
+191 be registered in Missouri, the safety inspection required in
+192 chapter 307 and the emissions inspection required under
+193 chapter 643 shall be completed and the fees required by
+194 section 307.365 and section 643.315 shall be charged to the
+195 owner.
+196 10. When an application is made for an original
+197 Missouri certificate of ownership for a motor vehicle
+198 previously registered or titled in a state other than
+199 Missouri or as required by section 301.020, it shall be
+200 accompanied by a current inspection form certified by a duly
+201 authorized official inspection station as described in
+202 chapter 307. The completed form shall certify that the
+203 manufacturer's identification number for the vehicle has
+204 been inspected, that it is correctly displayed on the
+205 vehicle and shall certify the reading shown on the odometer
+206 at the time of inspection. The inspection station shall
+207 collect the same fee as authorized in section 307.365 for
+208 making the inspection, and the fee shall be deposited in the
+209 same manner as provided in section 307.365. If the vehicle
+210 is also to be registered in Missouri, the safety inspection
+211 required in chapter 307 and the emissions inspection
+212 required under chapter 643 shall be completed and only the
+213 fees required by section 307.365 and section 643.315 shall
+214 be charged to the owner. This section shall not apply to
+
+SB 51 63
+215 vehicles being transferred on a manufacturer's statement of
+216 origin.
+217 11. Motor vehicles brought into this state in a
+218 wrecked or damaged condition or after being towed as an
+219 abandoned vehicle pursuant to another state's abandoned
+220 motor vehicle procedures shall, in lieu of the inspection
+221 required by subsection 10 of this section, be inspected by
+222 the Missouri state highway patrol in accordance with
+223 subsection 9 of this section. If the inspection reveals the
+224 vehicle to be in a salvage or junk condition, the director
+225 shall so indicate on any Missouri certificate of ownership
+226 issued for such vehicle. Any salvage designation shall be
+227 carried forward on all subsequently issued certificates of
+228 title for the motor vehicle.
+229 12. When an application is made for an original
+230 Missouri certificate of ownership for a motor vehicle
+231 previously registered or titled in a state other than
+232 Missouri, and the certificate of ownership has been
+233 appropriately designated by the issuing state as a
+234 reconstructed motor vehicle, motor change vehicle, specially
+235 constructed motor vehicle, or prior salvage vehicle, the
+236 director of revenue shall appropriately designate on the
+237 current Missouri and all subsequent issues of the
+238 certificate of ownership the name of the issuing state and
+239 such prior designation. The absence of any prior
+240 designation shall not relieve a transferor of the duty to
+241 exercise due diligence with regard to such certificate of
+242 ownership prior to the transfer of a certificate. If a
+243 transferor exercises any due diligence with regard to a
+244 certificate of ownership, the legal transfer of a
+245 certificate of ownership without any designation that is
+246 subsequently discovered to have or should have had a
+
+SB 51 64
+247 designation shall be a transfer free and clear of any
+248 liabilities of the transferor associated with the missing
+249 designation.
+250 13. When an application is made for an original
+251 Missouri certificate of ownership for a motor vehicle
+252 previously registered or titled in a state other than
+253 Missouri, and the certificate of ownership has been
+254 appropriately designated by the issuing state as non-USA-std
+255 motor vehicle, the director of revenue shall appropriately
+256 designate on the current Missouri and all subsequent issues
+257 of the certificate of ownership the words "Non-USA-Std Motor
+258 Vehicle".
+259 14. The director of revenue and the superintendent of
+260 the Missouri state highway patrol shall make and enforce
+261 rules for the administration of the inspections required by
+262 this section.
+263 15. Each application for an original Missouri
+264 certificate of ownership for a vehicle which is classified
+265 as a reconstructed motor vehicle, manufactured forty or more
+266 years prior to the current model year, and which has a value
+267 of three thousand dollars or less shall be accompanied by:
+268 (1) A proper affidavit submitted by the owner
+269 explaining how the motor vehicle or trailer was acquired
+270 and, if applicable, the reasons a valid certificate of
+271 ownership cannot be furnished;
+272 (2) Photocopies of receipts, bills of sale
+273 establishing ownership, or titles, and the source of all
+274 major component parts used to rebuild the vehicle;
+275 (3) A fee of one hundred fifty dollars in addition to
+276 the fees described in subsection 5 of this section. Such
+277 fee shall be deposited in the state treasury to the credit
+278 of the state highways and transportation department fund; and
+
+SB 51 65
+279 (4) An inspection certificate, other than a motor
+280 vehicle examination certificate required under subsection 9
+281 of this section, completed and issued by the Missouri state
+282 highway patrol, or other law enforcement agency as
+283 authorized by the director of revenue. The inspection
+284 performed by the highway patrol or other authorized local
+285 law enforcement agency shall include a check for stolen
+286 vehicles.
+287 The department of revenue shall issue the owner a
+288 certificate of ownership designated with the words
+289 "Reconstructed Motor Vehicle" and deliver such certificate
+290 of ownership in accordance with the provisions of this
+291 chapter. Notwithstanding subsection 9 of this section, no
+292 owner of a reconstructed motor vehicle described in this
+293 subsection shall be required to obtain a vehicle examination
+294 certificate issued by the Missouri state highway patrol.
+301.550. 1. The definitions contained in section
+2 301.010 shall apply to sections 301.550 to 301.580, and in
+3 addition as used in sections 301.550 to 301.580, the
+4 following terms mean:
+5 (1) "Boat dealer", any natural person, partnership, or
+6 corporation who, for a commission or with an intent to make
+7 a profit or gain of money or other thing of value, sells,
+8 barters, exchanges, leases or rents with the option to
+9 purchase, offers, attempts to sell, or negotiates the sale
+10 of any vessel or vessel trailer, whether or not the vessel
+11 or vessel trailer is owned by such person. The sale of
+12 [six] twenty-four or more vessels or vessel trailers or both
+13 in any calendar year shall be required as evidence that such
+14 person is eligible for licensure as a boat dealer under
+15 sections 301.550 to 301.580; except that, such sales
+
+SB 51 66
+16 requirements shall be waived for entities also licensed as
+17 boat manufacturers under section 301.559 who custom
+18 manufacture boats:
+19 (a) For use with biological research and management
+20 equipment for fisheries; or
+21 (b) For use with scientific sampling and for
+22 geological or chemistry purposes.
+23 The boat dealer shall demonstrate eligibility for renewal of
+24 his license by selling [six] twenty-four or more vessels or
+25 vessel trailers or both in the prior calendar year while
+26 licensed as a boat dealer pursuant to sections 301.550 to
+27 301.580;
+28 (2) "Boat manufacturer", any person engaged in the
+29 manufacturing, assembling or modification of new vessels or
+30 vessel trailers as a regular business, including a person,
+31 partnership or corporation which acts for and is under the
+32 control of a manufacturer or assembly in connection with the
+33 distribution of vessels or vessel trailers;
+34 (3) "Department", the Missouri department of revenue;
+35 (4) "Director", the director of the Missouri
+36 department of revenue;
+37 (5) "Emergency vehicles", motor vehicles used as
+38 ambulances, law enforcement vehicles, and fire fighting and
+39 assistance vehicles;
+40 (6) "Manufacturer", any person engaged in the
+41 manufacturing, assembling or modification of new motor
+42 vehicles or trailers as a regular business, including a
+43 person, partnership or corporation which acts for and is
+44 under the control of a manufacturer or assembly in
+45 connection with the distribution of motor vehicles or
+46 accessories for motor vehicles;
+
+SB 51 67
+47 (7) "Motor vehicle broker", a person who holds himself
+48 out through solicitation, advertisement, or otherwise as one
+49 who offers to arrange a transaction involving the retail
+50 sale of a motor vehicle, and who is not:
+51 (a) A dealer, or any agent, or any employee of a
+52 dealer when acting on behalf of a dealer;
+53 (b) A manufacturer, or any agent, or employee of a
+54 manufacturer when acting on behalf of a manufacturer;
+55 (c) The owner of the vehicle involved in the
+56 transaction; or
+57 (d) A public motor vehicle auction or wholesale motor
+58 vehicle auction where buyers are licensed dealers in this or
+59 any other jurisdiction;
+60 (8) "Motor vehicle dealer" or "dealer", any person
+61 who, for commission or with an intent to make a profit or
+62 gain of money or other thing of value, sells, barters,
+63 exchanges, leases or rents with the option to purchase, or
+64 who offers or attempts to sell or negotiates the sale of
+65 motor vehicles or trailers whether or not the motor vehicles
+66 or trailers are owned by such person; provided, however, an
+67 individual auctioneer or auction conducted by an auctioneer
+68 licensed pursuant to chapter 343 shall not be included
+69 within the definition of a motor vehicle dealer. The sale
+70 of [eight] twenty-four or more motor vehicles or trailers in
+71 any calendar year shall be required as evidence that such
+72 person is engaged in the motor vehicle business and is
+73 eligible for licensure as a motor vehicle dealer under
+74 sections 301.550 to 301.580. Any licensed motor vehicle
+75 dealer failing to meet the minimum vehicle sales
+76 requirements as referenced in this subsection shall not be
+77 qualified to renew his or her license for one year. To be
+
+SB 51 68
+78 eligible for license renewal, applicants shall meet the
+79 minimum requirement of [eight] twenty-four sales per year;
+80 (9) "New motor vehicle", any motor vehicle being
+81 transferred for the first time from a manufacturer,
+82 distributor or new vehicle dealer which has not been
+83 registered or titled in this state or any other state and
+84 which is offered for sale, barter or exchange by a dealer
+85 who is franchised to sell, barter or exchange that
+86 particular make of motor vehicle. The term "new motor
+87 vehicle" shall not include manufactured homes, as defined in
+88 section 700.010;
+89 (10) "New motor vehicle franchise dealer", any motor
+90 vehicle dealer who has been franchised to deal in a certain
+91 make of motor vehicle by the manufacturer or distributor of
+92 that make and motor vehicle and who may, in line with
+93 conducting his business as a franchise dealer, sell, barter
+94 or exchange used motor vehicles;
+95 (11) "Person" includes an individual, a partnership,
+96 corporation, an unincorporated society or association, joint
+97 venture or any other entity;
+98 (12) "Powersport dealer", any motor vehicle dealer who
+99 sells, either pursuant to a franchise agreement or
+100 otherwise, primarily motor vehicles including but not
+101 limited to motorcycles, all-terrain vehicles, and personal
+102 watercraft, as those terms are defined in this chapter and
+103 chapter 306;
+104 (13) "Public motor vehicle auction", any person, firm
+105 or corporation who takes possession of a motor vehicle
+106 whether by consignment, bailment or any other arrangement,
+107 except by title, for the purpose of selling motor vehicles
+108 at a public auction by a licensed auctioneer;
+
+SB 51 69
+109 (14) "Recreational motor vehicle dealer", a dealer of
+110 new or used motor vehicles designed, constructed or
+111 substantially modified for use as temporary housing
+112 quarters, including sleeping and eating facilities which are
+113 either permanently attached to the motor vehicle or attached
+114 to a unit which is securely attached to the motor vehicle;
+115 (15) "Storage lot", an area within the same city or
+116 county where a dealer may store excess vehicle inventory;
+117 (16) "Trailer dealer", any person selling, either
+118 exclusively or otherwise, trailers as defined in section
+119 301.010. A trailer dealer may acquire a motor vehicle for
+120 resale only as a trade-in for a trailer. Notwithstanding
+121 the provisions of section 301.010 and section 301.069,
+122 trailer dealers may purchase one driveaway license plate to
+123 display such motor vehicle for demonstration purposes. The
+124 sale of [six] twenty-four or more trailers in any calendar
+125 year shall be required as evidence that such person is
+126 engaged in the trailer business and is eligible for
+127 licensure as a trailer dealer under sections 301.550 to
+128 301.580. Any licensed trailer dealer failing to meet the
+129 minimum trailer and vehicle sales requirements as referenced
+130 in this subsection shall not be qualified to renew his or
+131 her license for one year. Applicants who reapply after the
+132 one-year period shall meet the requirement of [six] twenty-
+133 four sales per year;
+134 (17) "Used motor vehicle", any motor vehicle which is
+135 not a new motor vehicle, as defined in sections 301.550 to
+136 301.580, and which has been sold, bartered, exchanged or
+137 given away or which may have had a title issued in this
+138 state or any other state, or a motor vehicle so used as to
+139 be what is commonly known as a secondhand motor vehicle. In
+140 the event of an assignment of the statement of origin from
+
+SB 51 70
+141 an original franchise dealer to any individual or other
+142 motor vehicle dealer other than a new motor vehicle
+143 franchise dealer of the same make, the vehicle so assigned
+144 shall be deemed to be a used motor vehicle and a certificate
+145 of ownership shall be obtained in the assignee's name. The
+146 term "used motor vehicle" shall not include manufactured
+147 homes, as defined in section 700.010;
+148 (18) "Used motor vehicle dealer", any motor vehicle
+149 dealer who is not a new motor vehicle franchise dealer;
+150 (19) "Vessel", every boat and watercraft defined as a
+151 vessel in section 306.010;
+152 (20) "Vessel trailer", any trailer, as defined by
+153 section 301.010 which is designed and manufactured for the
+154 purposes of transporting vessels;
+155 (21) "Wholesale motor vehicle auction", any person,
+156 firm or corporation in the business of providing auction
+157 services solely in wholesale transactions at its established
+158 place of business in which the purchasers are motor vehicle
+159 dealers licensed by this or any other jurisdiction, and
+160 which neither buys, sells nor owns the motor vehicles it
+161 auctions in the ordinary course of its business. Except as
+162 required by law with regard to the auction sale of a
+163 government-owned motor vehicle, a wholesale motor vehicle
+164 auction shall not provide auction services in connection
+165 with the retail sale of a motor vehicle;
+166 (22) "Wholesale motor vehicle dealer", a motor vehicle
+167 dealer who sells motor vehicles only to other new motor
+168 vehicle franchise dealers or used motor vehicle dealers or
+169 via auctions limited to other dealers of any class.
+170 2. For purposes of sections 301.550 to 301.580,
+171 neither the term motor vehicle nor the term trailer shall
+172 include manufactured homes, as defined in section 700.010.
+
+SB 51 71
+173 3. Dealers shall be divided into classes as follows:
+174 (1) Boat dealers;
+175 (2) Franchised new motor vehicle dealers;
+176 (3) Used motor vehicle dealers;
+177 (4) Wholesale motor vehicle dealers;
+178 (5) Recreational motor vehicle dealers;
+179 (6) Historic motor vehicle dealers;
+180 (7) Classic motor vehicle dealers;
+181 (8) Powersport dealers; and
+182 (9) Trailer dealers.
+301.560. 1. In addition to the application forms
+2 prescribed by the department, each applicant shall submit
+3 the following to the department:
+4 (1) Every application other than a renewal application
+5 for a new motor vehicle franchise dealer shall include a
+6 certification that the applicant has a bona fide established
+7 place of business. Such application shall include an annual
+8 certification that the applicant has a bona fide established
+9 place of business for the first three years and only for
+10 every other year thereafter. The certification shall be
+11 performed by a uniformed member of the Missouri state
+12 highway patrol or authorized or designated employee
+13 stationed in the troop area in which the applicant's place
+14 of business is located; except that in counties of the first
+15 classification, certification may be performed by an officer
+16 of a metropolitan police department when the applicant's
+17 established place of business of distributing or selling
+18 motor vehicles or trailers is in the metropolitan area where
+19 the certifying metropolitan police officer is employed.
+20 When the application is being made for licensure as a boat
+21 manufacturer or boat dealer, certification shall be
+22 performed by a uniformed member of the Missouri state
+
+SB 51 72
+23 highway patrol or authorized or designated employee
+24 stationed in the troop area in which the applicant's place
+25 of business is located or, if the applicant's place of
+26 business is located within the jurisdiction of a
+27 metropolitan police department in a first class county, by
+28 an officer of such metropolitan police department. A bona
+29 fide established place of business for any new motor vehicle
+30 franchise dealer, used motor vehicle dealer, boat dealer,
+31 powersport dealer, wholesale motor vehicle dealer, trailer
+32 dealer, or wholesale or public auction shall be a permanent
+33 enclosed building or structure, either owned in fee or
+34 leased and actually occupied as a place of business by the
+35 applicant for the selling, bartering, trading, servicing, or
+36 exchanging of motor vehicles, boats, personal watercraft, or
+37 trailers and wherein the public may contact the owner or
+38 operator at any reasonable time, and wherein shall be kept
+39 and maintained the books, records, files and other matters
+40 required and necessary to conduct the business. The
+41 applicant shall maintain a working telephone number during
+42 the entire registration year which will allow the public,
+43 the department, and law enforcement to contact the applicant
+44 during regular business hours. The applicant shall also
+45 maintain an email address during the entire registration
+46 year which may be used for official correspondence with the
+47 department. In order to qualify as a bona fide established
+48 place of business for all applicants licensed pursuant to
+49 this section there shall be an exterior sign displayed
+50 carrying the name of the business set forth in letters at
+51 least six inches in height and clearly visible to the public
+52 and there shall be an area or lot which shall not be a
+53 public street on which multiple vehicles, boats, personal
+54 watercraft, or trailers may be displayed. The sign shall
+
+SB 51 73
+55 contain the name of the dealership by which it is known to
+56 the public through advertising or otherwise, which need not
+57 be identical to the name appearing on the dealership's
+58 license so long as such name is registered as a fictitious
+59 name with the secretary of state, has been approved by its
+60 line-make manufacturer in writing in the case of a new motor
+61 vehicle franchise dealer and a copy of such fictitious name
+62 registration has been provided to the department. Dealers
+63 who sell only emergency vehicles as defined in section
+64 301.550 are exempt from maintaining a bona fide place of
+65 business, including the related law enforcement
+66 certification requirements, and from meeting the minimum
+67 yearly sales;
+68 (2) The initial application for licensure shall
+69 include a photograph, not to exceed eight inches by ten
+70 inches but no less than five inches by seven inches, showing
+71 the business building, lot, and sign. A new motor vehicle
+72 franchise dealer applicant who has purchased a currently
+73 licensed new motor vehicle franchised dealership shall be
+74 allowed to submit a photograph of the existing dealership
+75 building, lot and sign but shall be required to submit a new
+76 photograph upon the installation of the new dealership sign
+77 as required by sections 301.550 to 301.580. Applicants
+78 shall not be required to submit a photograph annually unless
+79 the business has moved from its previously licensed
+80 location, or unless the name of the business or address has
+81 changed, or unless the class of business has changed;
+82 (3) Every applicant as a new motor vehicle franchise
+83 dealer, a used motor vehicle dealer, a powersport dealer, a
+84 wholesale motor vehicle dealer, trailer dealer, or boat
+85 dealer shall furnish with the application a corporate surety
+86 bond or an irrevocable letter of credit as defined in
+
+SB 51 74
+87 section 400.5-102, issued by any state or federal financial
+88 institution in the penal sum of fifty thousand dollars on a
+89 form approved by the department. The bond or irrevocable
+90 letter of credit shall be conditioned upon the dealer
+91 complying with the provisions of the statutes applicable to
+92 new motor vehicle franchise dealers, used motor vehicle
+93 dealers, powersport dealers, wholesale motor vehicle
+94 dealers, trailer dealers, and boat dealers, and the bond
+95 shall be an indemnity for any loss sustained by reason of
+96 the acts of the person bonded when such acts constitute
+97 grounds for the suspension or revocation of the dealer's
+98 license. The bond shall be executed in the name of the
+99 state of Missouri for the benefit of all aggrieved parties
+100 or the irrevocable letter of credit shall name the state of
+101 Missouri as the beneficiary; except, that the aggregate
+102 liability of the surety or financial institution to the
+103 aggrieved parties shall, in no event, exceed the amount of
+104 the bond or irrevocable letter of credit. Additionally,
+105 every applicant as a new motor vehicle franchise dealer, a
+106 used motor vehicle dealer, a powersport dealer, a wholesale
+107 motor vehicle dealer, or boat dealer shall furnish with the
+108 application a copy of a current dealer garage policy bearing
+109 the policy number and name of the insurer and the insured.
+110 The proceeds of the bond or irrevocable letter of credit
+111 furnished by an applicant shall be paid upon receipt by the
+112 department of a final judgment from a Missouri court of
+113 competent jurisdiction against the principal and in favor of
+114 an aggrieved party. The proceeds of the bond or irrevocable
+115 letter of credit furnished by an applicant shall be paid at
+116 the order of the department and in the amount determined by
+117 the department to any buyer or interested lienholder up to
+118 the greater of the amount required for the release of the
+
+SB 51 75
+119 purchase money lien or the sales price paid by the buyer
+120 where a dealer has failed to fulfill the dealer's
+121 obligations under an agreement to assign and deliver title
+122 to the buyer within thirty days under a contract entered
+123 into pursuant to subsection 5 of section 301.210. The
+124 department shall direct release of the bond or irrevocable
+125 letter of credit proceeds upon presentation of a written
+126 agreement entered into pursuant to subsection 5 of section
+127 301.210, copies of the associated sales and finance
+128 documents, and the affidavit or affidavits of the buyer or
+129 lienholder stating that the certificate of title with
+130 assignment thereof has not been passed to the buyer within
+131 thirty days of the date of the contract entered into under
+132 subsection 5 of section 301.210, that the dealer has not
+133 fulfilled the agreement under the contract to repurchase the
+134 vehicle, that the buyer or the lienholder has notified the
+135 dealer of the claim on the bond or letter of credit, and the
+136 amount claimed by the purchaser or lienholder. In addition,
+137 prior to directing release and payment of the proceeds of a
+138 bond or irrevocable letter of credit, the department shall
+139 ensure that there is satisfactory evidence to establish that
+140 the vehicle which is subject to the written agreement has
+141 been returned by the buyer to the dealer or that the buyer
+142 has represented to the department that the buyer will
+143 surrender possession of the vehicle to the dealer upon
+144 payment of the proceeds of the bond or letter of credit
+145 directed by the department. Excepting ordinary wear and
+146 tear or mechanical failures not caused by the buyer, the
+147 amount of proceeds to be paid to the buyer under the bond or
+148 irrevocable letter of credit shall be reduced by an amount
+149 equivalent to any damage, abuse, or destruction incurred by
+150 the vehicle while the vehicle was in the buyer's possession
+
+SB 51 76
+151 as agreed between the buyer and the dealer. The dealer may
+152 apply to a court of competent jurisdiction to contest the
+153 claim on the bond or letter of credit, including the amount
+154 of the claim and the amount of any adjustment for any
+155 damage, abuse, or destruction, by filing a petition with the
+156 court within thirty days of the notification by the buyer or
+157 lienholder. If the dealer does not fulfill the agreement or
+158 file a petition to request judicial relief from the terms of
+159 the agreement or contest the amount of the claim, the bond
+160 or letter of credit shall be released by the department and
+161 directed paid in the amount or amounts presented by the
+162 lienholder or buyer;
+163 (4) Payment of all necessary license fees as
+164 established by the department. In establishing the amount
+165 of the annual license fees, the department shall, as near as
+166 possible, produce sufficient total income to offset
+167 operational expenses of the department relating to the
+168 administration of sections 301.550 to 301.580. All fees
+169 payable pursuant to the provisions of sections 301.550 to
+170 301.580[, other than those fees collected for the issuance
+171 of dealer plates or certificates of number collected
+172 pursuant to subsection 6 of this section,] shall be
+173 collected by the department for deposit in the state
+174 treasury to the credit of the "Motor Vehicle Commission
+175 Fund", which is hereby created. The motor vehicle
+176 commission fund shall be administered by the Missouri
+177 department of revenue. The provisions of section 33.080 to
+178 the contrary notwithstanding, money in such fund shall not
+179 be transferred and placed to the credit of the general
+180 revenue fund until the amount in the motor vehicle
+181 commission fund at the end of the biennium exceeds two times
+182 the amount of the appropriation from such fund for the
+
+SB 51 77
+183 preceding fiscal year or, if the department requires permit
+184 renewal less frequently than yearly, then three times the
+185 appropriation from such fund for the preceding fiscal year.
+186 The amount, if any, in the fund which shall lapse is that
+187 amount in the fund which exceeds the multiple of the
+188 appropriation from such fund for the preceding fiscal year.
+189 2. In the event a new vehicle manufacturer, boat
+190 manufacturer, motor vehicle dealer, wholesale motor vehicle
+191 dealer, boat dealer, powersport dealer, wholesale motor
+192 vehicle auction, trailer dealer, or a public motor vehicle
+193 auction submits an application for a license for a new
+194 business and the applicant has complied with all the
+195 provisions of this section, the department shall make a
+196 decision to grant or deny the license to the applicant
+197 within eight working hours after receipt of the dealer's
+198 application, notwithstanding any rule of the department.
+199 3. [Except as otherwise provided in subsection 6 of
+200 this section, upon the initial issuance of a license by the
+201 department, the department shall assign a distinctive dealer
+202 license number or certificate of number to the applicant and
+203 the department shall issue one number plate or certificate
+204 bearing the distinctive dealer license number or certificate
+205 of number and two additional number plates or certificates
+206 of number within eight working hours after presentment of
+207 the application and payment by the applicant of a fee of
+208 fifty dollars for the first plate or certificate and ten
+209 dollars and fifty cents for each additional plate or
+210 certificate. Upon renewal, the department shall issue the
+211 distinctive dealer license number or certificate of number
+212 as quickly as possible. The issuance of such distinctive
+213 dealer license number or certificate of number shall be in
+214 lieu of registering each motor vehicle, trailer, vessel or
+
+SB 51 78
+215 vessel trailer dealt with by a boat dealer, boat
+216 manufacturer, manufacturer, public motor vehicle auction,
+217 wholesale motor vehicle dealer, wholesale motor vehicle
+218 auction or new or used motor vehicle dealer. The license
+219 plates described in this section shall be made with fully
+220 reflective material with a common color scheme and design,
+221 shall be clearly visible at night, and shall be
+222 aesthetically attractive, as prescribed by section 301.130.
+223 4.] Notwithstanding any other provision of the law to
+224 the contrary, the department shall assign the following
+225 distinctive dealer license numbers to:
+226 New motor vehicle franchise D-0 through D-999
+227 dealers
+228 New powersport dealers D-1000 through D-
+229 1999
+230 Used motor vehicle and used D-2000 through D-
+231 powersport dealers 9999
+232 Wholesale motor vehicle W-0 through W-1999
+233 dealers
+234 Wholesale motor vehicle WA-0 through WA-999
+235 auctions
+236 New and used trailer dealers T-0 through T-9999
+237 Motor vehicle, trailer, and DM-0 through DM-999
+238 boat manufacturers
+239 Public motor vehicle auctions A-0 through A-1999
+240 Boat dealers M-0 through M-9999
+241 New and used recreational RV-0 through RV-999
+242 motor vehicle dealers
+
+SB 51 79
+243 For purposes of this subsection, qualified transactions
+244 shall include the purchase of salvage titled vehicles by a
+245 licensed salvage dealer. A used motor vehicle dealer who
+246 also holds a salvage dealer's license shall be allowed one
+247 additional plate or certificate number per fifty-unit
+248 qualified transactions annually. In order for salvage
+249 dealers to obtain number plates or certificates under this
+250 section, dealers shall submit to the department of revenue
+251 on August first of each year a statement certifying, under
+252 penalty of perjury, the dealer's number of purchases during
+253 the reporting period of July first of the immediately
+254 preceding year to June thirtieth of the present year. [The
+255 provisions of this subsection shall become effective on the
+256 date the director of the department of revenue begins to
+257 reissue new license plates under section 301.130, or on
+258 December 1, 2008, whichever occurs first. If the director
+259 of revenue begins reissuing new license plates under the
+260 authority granted under section 301.130 prior to December 1,
+261 2008, the director of the department of revenue shall notify
+262 the revisor of statutes of such fact.
+263 5.] 4. Upon the sale of a currently licensed motor
+264 vehicle dealership the department shall, upon request,
+265 authorize the new approved dealer applicant to retain the
+266 selling dealer's license number and shall cause the new
+267 dealer's records to indicate such transfer. If the new
+268 approved dealer applicant elects not to retain the selling
+269 dealer's license number, the department shall issue the new
+270 dealer applicant a new dealer's license number and an equal
+271 number of plates or certificates as the department had
+272 issued to the selling dealer.
+273 [6.] 5. In the case of new motor vehicle dealers, new
+274 motor vehicle manufacturers, new powersport dealers, new
+
+SB 51 80
+275 recreational motor vehicle dealers, and new trailer dealers,
+276 the department shall issue one number plate bearing the
+277 distinctive dealer license number and may issue [one] two
+278 additional number [plate] plates to the applicant upon
+279 payment by the dealer of [a] fifty [dollar fee] dollars for
+280 [the number] each plate bearing the distinctive dealer
+281 license number and ten dollars and fifty cents for the
+282 additional number [plate. The department may issue a third
+283 plate to the motor vehicle dealer upon completion of the
+284 dealer's fifteenth qualified transaction and payment of a
+285 fee of ten dollars and fifty cents. In the case of new motor
+286 vehicle manufacturers, powersport dealers, recreational
+287 motor vehicle dealers, and trailer dealers, the department
+288 shall issue one number plate bearing the distinctive dealer
+289 license number and may issue two additional number plates to
+290 the applicant upon payment by the manufacturer or dealer of
+291 a fifty dollar fee for the number plate bearing the
+292 distinctive dealer license number and ten dollars and fifty
+293 cents for each additional number plate] plates based on the
+294 number of sales. New boat dealers and boat manufacturers
+295 shall be [entitled to] issued one certificate of number
+296 bearing such number upon the payment of a fifty dollar fee.
+297 Additional [number plates and as many additional]
+298 certificates of number may be [obtained upon] issued based
+299 on the number of sales and payment of a fee of ten dollars
+300 and fifty cents for each additional [plate or] certificate.
+301 New motor vehicle manufacturers shall not be issued or
+302 possess more than [three hundred forty-seven] two hundred
+303 and fifty additional number plates or certificates of number
+304 annually. New and used motor vehicle dealers, powersport
+305 dealers, wholesale motor vehicle dealers, boat dealers, and
+306 trailer dealers are limited to one additional plate or
+
+SB 51 81
+307 certificate of number per ten-unit qualified transactions
+308 annually. New and used recreational motor vehicle dealers
+309 are limited to two additional plates or certificate of
+310 number per ten-unit qualified transactions annually for
+311 their first fifty transactions and one additional plate or
+312 certificate of number per ten-unit qualified transactions
+313 thereafter. An applicant seeking the issuance of an initial
+314 license shall indicate on his or her initial application the
+315 applicant's proposed annual number of sales in order for the
+316 director to issue the appropriate number of additional
+317 plates or certificates of number. A motor vehicle dealer,
+318 trailer dealer, boat dealer, powersport dealer, recreational
+319 motor vehicle dealer, motor vehicle manufacturer, boat
+320 manufacturer, or wholesale motor vehicle dealer obtaining a
+321 distinctive dealer license plate or certificate of number or
+322 additional license plate or additional certificate of
+323 number, throughout the calendar year, shall be required to
+324 pay a fee for such license plates or certificates of number
+325 computed on the basis of one-twelfth of the full fee
+326 prescribed for the original and duplicate number plates or
+327 certificates of number for such dealers' licenses,
+328 multiplied by the number of months remaining in the
+329 licensing period for which the dealer or manufacturers shall
+330 be required to be licensed. In the event of a renewing
+331 dealer, the fee due at the time of renewal shall not be
+332 prorated. Wholesale and public auctions shall be issued a
+333 certificate of dealer registration in lieu of a dealer
+334 number plate. In order for dealers to obtain number plates
+335 or certificates under this section, dealers shall submit to
+336 the department of revenue on August first of each year a
+337 statement certifying, under penalty of perjury, the dealer's
+338 number of sales during the [reporting period of July first
+
+SB 51 82
+339 of the immediately preceding year to June thirtieth of the
+340 present year] last calendar year of the previous license
+341 period.
+342 6. Upon manufacturer or dealer renewal, the department
+343 shall issue a tab to be placed on the lower right corner of
+344 the plate or certificate. Cost of the tab shall be five
+345 dollars for a one-year renewal and ten dollars for a two-
+346 year renewal. The issuance of such distinctive dealer
+347 license number or certificate of number, and tab shall be in
+348 lieu of registering each motor vehicle, trailer, vessel or
+349 vessel trailer dealt with by a boat dealer, boat
+350 manufacturer, manufacturer, public motor vehicle auction,
+351 wholesale motor vehicle dealer, wholesale motor vehicle
+352 auction, or new or used motor vehicle dealer. The license
+353 plates described in this section shall be made with fully
+354 reflective material with a common color scheme and design,
+355 shall be clearly visible at night, and shall be
+356 aesthetically attractive, as prescribed by section 301.130.
+357 7. The plates issued pursuant to subsection 3 or 6 of
+358 this section may be displayed on any motor vehicle owned by
+359 a new motor vehicle manufacturer. The plates issued
+360 pursuant to subsection 3 or 6 of this section may be
+361 displayed on any motor vehicle or trailer owned and held for
+362 resale by a motor vehicle dealer for use by a customer who
+363 is test driving the motor vehicle, for use by any customer
+364 while the customer's vehicle is being serviced or repaired
+365 by the motor vehicle dealer, for use and display purposes
+366 during, but not limited to, parades, private events,
+367 charitable events, or for use by an employee or officer, but
+368 shall not be displayed on any motor vehicle or trailer hired
+369 or loaned to others or upon any regularly used service or
+370 wrecker vehicle. Motor vehicle dealers may display their
+
+SB 51 83
+371 dealer plates on a tractor, truck or trailer to demonstrate
+372 a vehicle under a loaded condition. Trailer dealers may
+373 display their dealer license plates in like manner, except
+374 such plates may only be displayed on trailers owned and held
+375 for resale by the trailer dealer.
+376 8. The certificates of number issued pursuant to
+377 subsection 3 or 6 of this section may be displayed on any
+378 vessel or vessel trailer owned and held for resale by a boat
+379 manufacturer or a boat dealer, and used by a customer who is
+380 test driving the vessel or vessel trailer, or is used by an
+381 employee or officer on a vessel or vessel trailer only, but
+382 shall not be displayed on any motor vehicle owned by a boat
+383 manufacturer, boat dealer, or trailer dealer, or vessel or
+384 vessel trailer hired or loaned to others or upon any
+385 regularly used service vessel or vessel trailer. Boat
+386 dealers and boat manufacturers may display their certificate
+387 of number on a vessel or vessel trailer when transporting a
+388 vessel or vessels to an exhibit or show.
+389 9. If any law enforcement officer has probable cause
+390 to believe that any license plate or certificate of number
+391 issued under subsection 3 or 6 of this section is being
+392 misused in violation of subsection 7 or 8 of this section,
+393 the license plate or certificate of number may be seized and
+394 surrendered to the department.
+395 10. (1) Every application for the issuance of a used
+396 motor vehicle dealer's license shall be accompanied by proof
+397 that the applicant, within the last twelve months, has
+398 completed an educational seminar course approved by the
+399 department as prescribed by subdivision (2) of this
+400 subsection. Wholesale and public auto auctions and
+401 applicants currently holding a new or used license for a
+402 separate dealership shall be exempt from the requirements of
+
+SB 51 84
+403 this subsection. The provisions of this subsection shall
+404 not apply to current new motor vehicle franchise dealers or
+405 motor vehicle leasing agencies or applicants for a new motor
+406 vehicle franchise or a motor vehicle leasing agency. The
+407 provisions of this subsection shall not apply to used motor
+408 vehicle dealers who were licensed prior to August 28, 2006.
+409 (2) The educational seminar shall include, but is not
+410 limited to, the dealer requirements of sections 301.550 to
+411 301.580, the rules promulgated to implement, enforce, and
+412 administer sections 301.550 to 301.580, and any other rules
+413 and regulations promulgated by the department.
+301.570. 1. It shall be unlawful for any person,
+2 partnership, corporation, company or association, unless the
+3 seller is a financial institution, or is selling repossessed
+4 motor vehicles or is disposing of vehicles used and titled
+5 solely in its ordinary course of business or is a collector
+6 of antique motor vehicles, to sell or display with an intent
+7 to sell [six] twenty-four or more motor vehicles in a
+8 calendar year, except when such motor vehicles are
+9 registered in the name of the seller, unless such person,
+10 partnership, corporation, company or association is:
+11 (1) Licensed as a motor vehicle dealer by the
+12 department under the provisions of sections 301.550 to
+13 301.580;
+14 (2) Exempt from licensure as a motor vehicle dealer
+15 pursuant to subsection 4 of section 301.559;
+16 (3) Selling commercial motor vehicles with a gross
+17 weight of at least nineteen thousand five hundred pounds,
+18 but only with respect to such commercial motor vehicles;
+19 (4) An auctioneer, acting at the request of the owner
+20 at an auction, when such auction is not a public motor
+21 vehicle auction.
+
+SB 51 85
+22 2. Any person, partnership, corporation, company or
+23 association that has reason to believe that the provisions
+24 of this section are being violated shall file a complaint
+25 with the prosecuting attorney in the county in which the
+26 violation occurred. The prosecuting attorney shall
+27 investigate the complaint and take appropriate action.
+28 3. For the purposes of sections 301.550 to 301.580,
+29 the sale, barter, exchange, lease or rental with option to
+30 purchase of [six] twenty-four or more motor vehicles in a
+31 calendar year by any person, partnership, corporation,
+32 company or association, whether or not the motor vehicles
+33 are owned by them, shall be prima facie evidence of intent
+34 to make a profit or gain of money and such person,
+35 partnership, corporation, company or association shall be
+36 deemed to be acting as a motor vehicle dealer without a
+37 license.
+38 4. Any person, partnership, corporation, company or
+39 association who violates subsection 1 of this section is
+40 guilty of a class A misdemeanor. A second or subsequent
+41 conviction shall be deemed a class E felony.
+42 5. The provisions of this section shall not apply to
+43 liquidation of an estate.
+301.600. 1. Unless excepted by section 301.650, a
+2 lien or encumbrance on a motor vehicle or trailer, as
+3 defined by section 301.010, is not valid against subsequent
+4 transferees or lienholders of the motor vehicle or trailer
+5 who took without knowledge of the lien or encumbrance unless
+6 the lien or encumbrance is perfected as provided in sections
+7 301.600 to 301.660.
+8 2. Subject to the provisions of section 301.620, a
+9 lien or encumbrance on a motor vehicle or trailer is
+10 perfected by the delivery to the director of revenue of a
+
+SB 51 86
+11 notice of a lien in a format as prescribed by the director
+12 of revenue. The notice of lien is perfected as of the time
+13 of its creation if the delivery of such notice to the
+14 director of revenue is completed within thirty days
+15 thereafter, otherwise as of the time of the delivery. A
+16 notice of lien shall contain the [name] full legal name as
+17 required under subdivision (2) of subsection 1 of section
+18 301.020 and address of the owner of the motor vehicle or
+19 trailer and the secured party, a description of the motor
+20 vehicle or trailer, including the vehicle identification
+21 number, and such other information as the department of
+22 revenue may prescribe. A notice of lien substantially
+23 complying with the requirements of this section is effective
+24 even though it contains minor errors which are not seriously
+25 misleading. Provided the lienholder submits complete and
+26 legible documents, the director of revenue shall mail
+27 confirmation or electronically confirm receipt of such
+28 notice of lien to the lienholder as soon as possible, but no
+29 later than fifteen business days after the filing of the
+30 notice of lien.
+31 3. Notwithstanding the provisions of section 301.620,
+32 on a refinance by a different lender of a prior loan secured
+33 by a motor vehicle or trailer a lien is perfected by the
+34 delivery to the director of revenue of a notice of lien
+35 completed by the refinancing lender in a format prescribed
+36 by the director of revenue.
+37 4. To perfect a subordinate lien, the notice of lien
+38 must be accompanied by the documents required to be
+39 delivered to the director pursuant to subdivision (3) of
+40 section 301.620.
+41 5. Liens may secure future advances. The future
+42 advances may be evidenced by one or more notes or other
+
+SB 51 87
+43 documents evidencing indebtedness and shall not be required
+44 to be executed or delivered prior to the date of the future
+45 advance lien securing them. The fact that a lien may secure
+46 future advances shall be clearly stated on the security
+47 agreement and noted as "subject to future advances" on the
+48 notice of lien and noted on the certificate of ownership if
+49 the motor vehicle or trailer is subject to only one notice
+50 of lien. To secure future advances when an existing lien on
+51 a motor vehicle or trailer does not secure future advances,
+52 the lienholder shall file a notice of lien reflecting the
+53 lien to secure future advances. A lien to secure future
+54 advances is perfected in the same time and manner as any
+55 other lien, except as follows: proof of the lien for future
+56 advances is maintained by the department of revenue;
+57 however, there shall be additional proof of such lien when
+58 the notice of lien reflects such lien for future advances,
+59 is receipted for by the department of revenue, and returned
+60 to the lienholder.
+61 6. If a motor vehicle or trailer is subject to a lien
+62 or encumbrance when brought into this state, the validity
+63 and effect of the lien or encumbrance is determined by the
+64 law of the jurisdiction where the motor vehicle or trailer
+65 was when the lien or encumbrance attached, subject to the
+66 following:
+67 (1) If the parties understood at the time the lien or
+68 encumbrance attached that the motor vehicle or trailer would
+69 be kept in this state and it was brought into this state
+70 within thirty days thereafter for purposes other than
+71 transportation through this state, the validity and effect
+72 of the lien or encumbrance in this state is determined by
+73 the law of this state;
+
+SB 51 88
+74 (2) If the lien or encumbrance was perfected pursuant
+75 to the law of the jurisdiction where the motor vehicle or
+76 trailer was when the lien or encumbrance attached, the
+77 following rules apply:
+78 (a) If the name of the lienholder is shown on an
+79 existing certificate of title or ownership issued by that
+80 jurisdiction, the lien or encumbrance continues perfected in
+81 this state;
+82 (b) If the name of the lienholder is not shown on an
+83 existing certificate of title or ownership issued by that
+84 jurisdiction, the lien or encumbrance continues perfected in
+85 this state three months after a first certificate of
+86 ownership of the motor vehicle or trailer is issued in this
+87 state, and also thereafter if, within the three-month
+88 period, it is perfected in this state.
+89 The lien or encumbrance may also be perfected in this state
+90 after the expiration of the three-month period; in that case
+91 perfection dates from the time of perfection in this state;
+92 (3) If the lien or encumbrance was not perfected
+93 pursuant to the law of the jurisdiction where the motor
+94 vehicle or trailer was when the lien or encumbrance
+95 attached, it may be perfected in this state; in that case
+96 perfection dates from the time of perfection in this state;
+97 (4) A lien or encumbrance may be perfected pursuant to
+98 paragraph (b) of subdivision (2) or subdivision (3) of this
+99 subsection either as provided in subsection 2 or 4 of this
+100 section or by the lienholder delivering to the director of
+101 revenue a notice of lien or encumbrance in the form the
+102 director of revenue prescribes and the required fee.
+103 7. By rules and regulations, the director of revenue
+104 shall establish a security procedure for the purpose of
+
+SB 51 89
+105 verifying that an electronic notice of lien or notice of
+106 satisfaction of a lien on a motor vehicle or trailer given
+107 as permitted in sections 301.600 to 301.640 is that of the
+108 lienholder, verifying that an electronic notice of
+109 confirmation of ownership and perfection of a lien given as
+110 required in section 301.610 is that of the director of
+111 revenue, and detecting error in the transmission or the
+112 content of any such notice. A security procedure may
+113 require the use of algorithms or other codes, identifying
+114 words or numbers, encryption, callback procedures or similar
+115 security devices. Comparison of a signature on a
+116 communication with an authorized specimen signature shall
+117 not by itself be a security procedure.
+407.1338. 1. Each warrantor shall specify in writing
+2 to each of its RV dealers, obligations, if any, for
+3 preparation, delivery and warranty service on its products;
+4 shall compensate the dealer for warranty service required of
+5 the dealer by the warrantor; and shall provide the dealer
+6 the schedule of compensation to be paid; and the time
+7 allowances for the performance of such work and service. In
+8 no event shall such schedule of compensation fail to include
+9 reasonable compensation for diagnostic work as well as
+10 warranty labor.
+11 2. Time allowances for the diagnosis and performance
+12 of warranty labor shall be reasonable for the work to be
+13 performed. In the determination of what constitutes
+14 reasonable compensation under this section, the principal
+15 factors to be given consideration shall be the actual wage
+16 rates being paid by the dealer, and the actual retail labor
+17 rate being charged by the dealers in the community in which
+18 the dealer is doing business. In no event shall such
+19 compensation of a dealer for warranty labor be less than the
+
+SB 51 90
+20 lowest retail labor rates actually charged by the dealer for
+21 like nonwarranty labor as long as such rates are reasonable.
+22 3. (1) The warrantor shall reimburse the dealer for
+23 warranty parts at actual wholesale cost, plus a minimum
+24 thirty-percent handling charge and the cost, if any, of
+25 freight to return warranty parts to the warrantor.
+26 (2) The warrantor shall supply parts and components or
+27 warranty service in such quantities and within such
+28 reasonable time as will enable the dealer to perform such
+29 service without undue delay.
+30 (3) If a warrantor fails to ship parts or components
+31 necessary for warranty service within ten days of a dealer's
+32 order, the dealer may obtain substantially equivalent parts
+33 or components from other sources and shall, within thirty
+34 days, be reimbursed by the warrantor at one hundred percent
+35 of the cost paid by the dealer for any parts obtained from
+36 another source.
+37 4. Warranty audits of dealer records may be conducted
+38 by the warrantor on a reasonable basis, and dealer claims
+39 for warranty compensation shall not be denied except for
+40 cause, such as performance of nonwarranty repairs, material
+41 noncompliance with warrantors' published policies and
+42 procedures, lack of material documentation, fraud, or
+43 misrepresentation.
+44 5. The dealer must submit warranty claims within
+45 thirty days of completing work.
+46 6. The dealer must notify the warrantor verbally or in
+47 writing if the RV dealer is unable to perform material or
+48 repetitive warranty repairs as soon as reasonably possible.
+49 7. The warrantor must disapprove warranty claims in
+50 writing within thirty days of the date of submission by the
+51 dealer in the manner and form prescribed by the warrantor.
+
+SB 51 91
+52 Claims not specifically disapproved in writing within thirty
+53 days shall be construed to be approved and shall be paid
+54 within forty-five days.
+55 8. It is a violation of this chapter for any warrantor
+56 to:
+57 (1) Fail to perform any of its warranty obligations
+58 with respect to its warranted product;
+59 (2) Fail to include in written notices of factory
+60 campaigns to vehicle owners and dealers the expected date by
+61 which necessary parts and equipment, including tires and
+62 chassis or chassis parts, will be available to dealers to
+63 perform the campaign work. The manufacturer may ship parts
+64 in quantity to the dealer to effect such campaign work, and
+65 if such parts are in excess of the dealer's requirements,
+66 the dealer may return unused parts to the manufacturer for
+67 credit after completion of the campaign;
+68 (3) Fail to compensate any of its RV dealers for
+69 authorized repairs effected by such dealer of merchandise
+70 damaged in manufacture or transit to the dealer, if the
+71 carrier is designated by the manufacturer, factory branch,
+72 distributor or distributor branch;
+73 (4) Fail to compensate its RV dealers for authorized
+74 warranty service in accordance with the schedule of
+75 compensation provided the dealer pursuant to this section,
+76 if performed in a timely and competent manner;
+77 (5) Intentionally misrepresent in any way to
+78 purchasers of RVs that warranties with respect to the
+79 manufacture, performance or design of the vehicle are made
+80 by the dealer either as warrantor or cowarrantor; [or]
+81 (6) Require the dealer to make warranties to customers
+82 in any manner related to the manufacture of the RV; or
+
+SB 51 92
+83 (7) Fail to compensate its dealers for less than
+84 seventy-five percent of a dealership's employee time spent
+85 traveling to and from mobile or other warranty repair work
+86 performed from the dealership location, provided the
+87 dealership documents such travel time and submits a claim to
+88 the warrantor within thirty days of completing the work.
+89 9. It is a violation of this chapter for any RV dealer
+90 to:
+91 (1) Fail to perform "predelivery inspection" (PDI)
+92 functions, if required, in a competent and timely manner;
+93 (2) Fail to perform warranty service work, authorized
+94 by the warrantor, in a reasonably timely and competent
+95 manner on any transient customer's vehicle whether sold by
+96 that dealer or not;
+97 (3) Misrepresent the terms of any warranty.
+✓

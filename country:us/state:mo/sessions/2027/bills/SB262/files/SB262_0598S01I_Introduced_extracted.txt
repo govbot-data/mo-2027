@@ -1,0 +1,62 @@
+Title: 
+Official Title: 
+Source: versions - 0598S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 262
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+0598S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 409.605, RSMo, and to enact in lieu thereof one new section relating to qualified
+individuals under the senior savings protection act.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 409.605, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 409.605,
+3 to read as follows:
+1 409.605. As used in sections 409.600 to 409.630, the
+2 following terms shall mean:
+3 (1) "Agencies", the department of health and senior
+4 services and the commissioner of securities;
+5 (2) "Agent", shall have the same meaning as in section
+6 409.1-102;
+7 (3) "Broker-dealer", shall have the same meaning as in
+8 section 409.1-102;
+9 (4) "Financial exploitation", the wrongful or
+10 unauthorized taking, withholding, appropriation, or use of
+11 money, real property, or personal property of a qualified
+12 adult;
+13 (5) "Immediate family member", a spouse, child,
+14 parent, or sibling of a qualified adult;
+15 (6) "Investment adviser", the same meaning as under
+16 section 409.1-102;
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 262 2
+17 (7) "Investment adviser representative", the same
+18 meaning as under section 409.1-102;
+19 (8) "Qualified adult":
+20 (a) A person sixty years of age or older; or
+21 (b) A person who:
+22 a. Has a disability as defined in section 192.2005; and
+23 b. Is between the ages of eighteen and fifty-nine;
+24 (9) "Qualified individual":
+25 (a) A broker-dealer;
+26 (b) An investment adviser; [or]
+27 (c) A person associated with a broker-dealer or
+28 investment adviser who serves in a supervisory, compliance,
+29 or legal capacity as part of his or her job;
+30 (d) A commercial bank chartered pursuant to chapter
+31 362;
+32 (e) A credit union organized pursuant to chapter 370;
+33 or
+34 (f) A savings and loan association incorporated
+35 pursuant to chapter 369.
+✓

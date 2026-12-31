@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - 0601S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 440
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NURRENBERN.
+0601S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 213.070, RSMo, and to enact in lieu thereof one new section relating to unlawful
+discriminatory practices.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 213.070, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 213.070,
+3 to read as follows:
+1 213.070. 1. It shall be an unlawful discriminatory
+2 practice for an employer, employment agency, labor
+3 organization, or place of public accommodation:
+4 (1) To aid, abet, incite, compel, or coerce the
+5 commission of acts prohibited under this chapter or to
+6 attempt to do so;
+7 (2) To retaliate or discriminate in any manner against
+8 any other person because such person has opposed any
+9 practice prohibited by this chapter or because such person
+10 has filed a complaint, testified, assisted, or participated
+11 in any manner in any investigation, proceeding or hearing
+12 conducted pursuant to this chapter;
+13 (3) For the state or any political subdivision of this
+14 state to discriminate on the basis of race, color, religion,
+15 national origin, sex, ancestry, age, as it relates to
+16 employment, disability, or familial status as it relates to
+17 housing; [or]
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 440 2
+18 (4) To discriminate in any manner against any other
+19 person because of such person's association with any person
+20 protected by this chapter; or
+21 (5) To fail to engage in the process to determine if a
+22 reasonable accommodation exists that would allow people with
+23 disabilities to participate fully in employment, housing,
+24 public accommodations, or education.
+25 2. This chapter, in addition to chapter 285 and
+26 chapter 287, shall provide the exclusive remedy for any and
+27 all claims for injury or damages arising out of an
+28 employment relationship.
+✓

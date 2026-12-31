@@ -1,0 +1,319 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 709
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE DEAN.
+1681H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 393.135 and 393.1900, RSMo, and to enact in lieu thereof two new
+sections relating to the regulation of public utilities.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 393.135 and 393.1900, RSMo, are repealed and two new sections
+2 enacted in lieu thereof, to be known as sections 393.135 and 393.1900, to read as follows:
+393.135. [1. Except as provided in subsection 2 of this section,] Any charge made or
+2 demanded by an electrical corporation for service, or in connection therewith, which is based
+3 on the costs of construction in progress upon any existing or new facility of the electrical
+4 corporation, or any other cost associated with owning, operating, maintaining, or financing
+5 any property before it is fully operational and used for service, is unjust and unreasonable,
+6 and is prohibited.
+7 [2. (1) An electrical corporation may be permitted, subject to the limitations in this
+8 subsection, to include construction work in progress for any new natural gas-generating unit
+9 in rate base. The inclusion of construction work in progress allowed under this subsection
+10 shall be in lieu of any otherwise applicable allowance for funds used during construction that
+11 would have accrued from and after the effective date of new base rates that reflect inclusion
+12 of the construction work in progress in rate base. The commission shall determine, in a
+13 proceeding under section 393.170, the amount of construction work in progress that may be
+14 included in rate base. The amount shall be limited by:
+15 (a) The estimated cost of such project; and
+16 (b) Project expenditures made within the estimated construction period for such
+17 project. Base rate recoveries arising from inclusion of construction work in progress in rate
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 709 2
+18 base are subject to refund, with interest on the refunded amount at the same rate as the rate of
+19 interest for delinquent taxes determined by the director of revenue in accordance with section
+20 32.065, if, and to the extent the commission determines, in a subsequent complaint or general
+21 rate proceeding, that construction costs giving rise to the construction work in progress
+22 included in rate base were imprudently incurred or if the project for which construction costs
+23 have been included in the rate base is not placed in service within a reasonable amount of
+24 time, as determined by the commission . Rate base used to determine return deferred under
+25 subdivision (2) of subsection 3 of section 393.1400 shall include an offset for rate base that
+26 has been used to determine return included in base rates as a result of construction work in
+27 progress inclusion in rate base under this subsection. The offset shall apply from and after the
+28 in-service date of the asset that has been used to determine return included in base rates as a
+29 result of construction work in progress inclusion in rate base under this subsection.
+30 (2) This subsection shall expire on December 31, 2035, unless the commission
+31 determines, after a hearing conducted in 2035, upon a submission from an electrical
+32 corporation of an application requesting and demonstrating that good cause exists to extend
+33 the effectiveness of this subsection through December 31, 2045. The secretary of the
+34 commission shall notify the revisor of statutes when the conditions set forth for the extension
+35 of this subsection have been met.]
+393.1900. 1. The commission shall, by August 28, 2027, and every four years or as
+2 needed thereafter, commence an integrated resource planning proceeding for electrical
+3 corporations. As part of such proceeding, the commission shall:
+4 (1) Identify any required planning reserve margins and applicable local clearing
+5 requirements, and any proposed planning reserve margins and local clearing requirements
+6 which are scheduled to take effect within a relevant future timeframe;
+7 (2) Identify significant existing state or federal environmental regulations, laws, or
+8 rules and identify how each such regulation, law, or rule may apply to electrical corporations
+9 in this state;
+10 (3) Identify separately significant proposed state or federal environmental
+11 regulations, laws, or rules and identify how each such regulation, law, or rule may apply
+12 to electrical corporations in this state;
+13 (4) Establish an alternative resource plan or plans that shall be included in an
+14 electrical corporation's integrated resource plan filing pursuant to subsection 3 of this section,
+15 and the factors that each electrical corporation may take into account in developing such
+16 plans, including, but not limited to, all of the following:
+17 (a) Projected planning reserve margins and local clearing requirements and the
+18 environmental regulations, laws, or rules pursuant to subdivisions (1) and (2) of this
+19 subsection, respectively;
+
+HB 709 3
+20 (b) Projections of future loads including both energy and capacity over the planning
+21 period;
+22 (c) The supply-side and demand-side resources that may reasonably address any need
+23 for additional energy and capacity, including, but not limited to, the type of generation
+24 technology for any proposed generation facility, projected load impact due to electrification
+25 or economic development projects, and projected load management and demand response
+26 savings;
+27 (d) The projected cost of different types of technologies and fuel used for electric
+28 generation; and
+29 (e) Any other factors the commission may order to be considered;
+30 (5) Identify or designate any software, data standards, and formatting to be used in
+31 modeling the alternative resource plan or plans pursuant to subdivision (4) of this subsection;
+32 (6) Complete such proceeding no less than eighteen months prior to the first
+33 integrated resource plan filing pursuant to subsection 2 of this section.
+34 2. Not later than August 28, 2027, the commission shall publish a schedule for
+35 electrical corporations to file an integrated resource plan every four years, with the first
+36 integrated resource plan or plans filing to occur not before the first day of the nineteenth
+37 month after publication of such schedule. Each electrical corporation shall, pursuant to the
+38 published schedule, file with the commission an integrated resource plan that includes an
+39 alternative resource plan or plans meeting the requirements of subdivision (4) of subsection 1
+40 of this section, and such other alternative resource plans as the electrical corporation deems
+41 appropriate. All alternative resource plans shall cover a minimum sixteen-year planning
+42 horizon. All such plans shall reflect projections of an electrical corporation's load obligations
+43 and how under each such plan the electrical corporation would reliably meet its projected load
+44 obligations over such periods consistent with applicable planning reserve margins, local
+45 clearing requirements, and applicable state and federal environmental regulations, laws, or
+46 rules.
+47 3. Without limiting the requirements set forth in subsection 2 of this section, an
+48 electrical corporation's integrated resource plan filing shall include:
+49 (1) Information regarding generating units in the electrical corporation's existing
+50 portfolio, including, but not limited to, unit characteristics, current and expected accredited
+51 capacity by season, licensing status, current depreciation rates for each generating unit,
+52 currently expected retirement dates and, if applicable, any remaining useful life of each
+53 generating unit, and identification of potential capital projects that are reasonably expected to
+54 result in the extension of the retirement date of each generating unit;
+55 (2) Plans for meeting current and future generation attribute needs, with estimates of
+56 the capital and operating and maintenance costs over the planning horizon for all proposed
+
+HB 709 4
+57 construction and major investments in new generating units, including costs associated with
+58 transmission or distribution infrastructure that would be required to integrate such
+59 investments into the electrical corporation's system;
+60 (3) Identification of the generation attribute necessary for the provision of safe and
+61 adequate service at just and reasonable rates;
+62 (4) Analysis of the cost, performance, expected accredited capacity by season, and
+63 viability of all reasonable options available to meet projected generation attribute needs,
+64 including, but not limited to, existing electric generation facilities, and an explanation why an
+65 electrical corporation selected the options outlined in the plan;
+66 (5) Analysis of alternative resource plans to test risk factors identified by the
+67 electrical corporation;
+68 (6) An explanation of how the electrical corporation uses capacity expansion
+69 optimization software for the development of alternative resource plans;
+70 (7) Projections of rate impacts including rate impacts from fuel costs of the top four
+71 alternative resource plans including the preferred plan for the periods covered by the plan;
+72 (8) Forecasts of the electrical corporation's sales by hour under reasonable scenarios;
+73 (9) The types of generation technologies proposed for generation facilities contained
+74 in the plans and the proposed accredited capacity of the generation facilities as estimated by
+75 the corporation and the relevant regional transmission organization or independent system
+76 operator, including projected fuel costs under reasonable scenarios;
+77 (10) An analysis of potential new or upgraded electric transmission and distribution
+78 options for the electrical corporation;
+79 (11) Analysis of the projected firm gas transportation contracts or natural gas storage
+80 the electrical corporation will hold to provide an adequate supply of fuel to new generation
+81 facilities;
+82 (12) Projected load management, demand response impact, and peak demand
+83 reduction for the electrical corporation, including, but not limited to, the magnitude of
+84 expected load impacts during the anticipated hours, seasons, and years and the projected costs
+85 for such plans;
+86 (13) An explanation of how the electrical corporation will comply with all applicable
+87 state and federal environmental regulations, laws, and rules, and the projected costs of
+88 complying with those regulations, laws, and rules;
+89 (14) Expected resource planning and system impacts of contemplated programs and
+90 mechanisms associated with new load, reduced load, or retained load associated with
+91 economic development rates or riders and programs offered in accordance with section
+92 393.1075, as well as other programs offered under current law;
+
+HB 709 5
+93 (15) Results from a request for information or proposals to provide any new supply-
+94 side resources needed to serve the corporation's projected electric load, applicable planning
+95 reserve margin, and local clearing requirement during the initial four-year planning period.
+96 The request for information or proposals may define qualifying performance standards,
+97 contract terms, technical competence, capability, reliability, creditworthiness, past
+98 performance, and other criteria that responses or respondents to the request for information
+99 shall meet in order to be considered by the corporation in its integrated resource plan.
+100 Respondents to a request for information or proposals may request that certain proprietary
+101 information be treated as confidential or highly confidential pursuant to the commission's
+102 governing rules. A corporation that issues a request for information or proposals under this
+103 subsection shall use the resulting information or proposals to inform its integrated resource
+104 plan and include all of the submitted information or proposals as attachments to its integrated
+105 resource plan filing;
+106 (16) Selection of a preferred resource plan;
+107 (17) Delineation of an implementation plan covering a four-year implementation
+108 period ending three hundred sixty-five days after the electrical corporation's next-scheduled
+109 quadrennial integrated resource plan filing, which shall specify the construction or acquisition
+110 by the utility of specific supply-side resources or a specified quantity of supply-side resources
+111 by supply-side resource type, or both, for which construction or acquisition is planned to
+112 commence within said four-year implementation period; and
+113 (18) Any other information that the commission may specify by rule.
+114 4. The commission shall, after a hearing is conducted, issue a report and order no later
+115 than three hundred sixty days after the electrical corporation files an integrated resource plan
+116 under this section, unless the commission grants itself an extension for good cause for the
+117 issuance of the report and order. Up to one hundred fifty days after an electrical corporation
+118 makes its initial integrated resource plan filing, the electrical corporation may file an update
+119 of the cost estimates provided under subdivision (2) of subsection 3 of this section if the cost
+120 estimates have materially changed. An electrical corporation shall not modify any other
+121 aspect of the initial integrated resource plan filing unless the commission grants the electrical
+122 corporation the ability to do so. The commission's report and order shall determine whether
+123 the electrical corporation has submitted sufficient documentation and selected a preferred
+124 resource plan that represents a reasonable and prudent means of meeting the electrical
+125 corporation's load serving obligations at just and reasonable rates. In making the
+126 determination, the commission shall consider whether the plan appropriately balances all
+127 of the following factors:
+
+HB 709 6
+128 (1) Resource adequacy to serve anticipated peak electric load and seasonal peak
+129 demand forecasts, applicable planning reserve margin, local clearing requirements, and the
+130 role of energy and capacity markets;
+131 (2) Reliability;
+132 (3) Rate impacts;
+133 (4) The availability for purchase from third parties of affordable and reliable
+134 generation, together with any required transmission;
+135 (5) Overall cost-effectiveness in providing service;
+136 (6) Commodity price risks;
+137 (7) Diversity of supply-side resources;
+138 (8) Competitive pricing;
+139 (9) Participation in regional transmission organization markets; and
+140 (10) Compliance with applicable state and federal environmental regulations.
+141 5. (1) If the commission determines that the preferred resource plan is a reasonable
+142 and prudent means of meeting the electrical corporation's load serving obligations, such
+143 determination shall constitute the commission's permission for the electrical corporation to
+144 construct or acquire the specified supply-side resources, or a specified quantity of supply-side
+145 resources by supply-side resource type, or both, identified by the commission, that were
+146 reflected in the implementation plan submitted under subdivision (17) of subsection 3 of this
+147 section, provided that construction commences or the acquisition agreement is executed
+148 within the four-year implementation period. With respect to such resources, when the
+149 electrical corporation files an application for a certificate of convenience and necessity to
+150 authorize construction or acquisition of such resource or resources pursuant to subsection 1 of
+151 section 393.170, the commission shall be deemed to have determined that the supply-side
+152 resources for which such a determination was made are necessary or convenient for the public
+153 interest. In such a certificate of convenience and necessity proceeding, the commission's
+154 inquiry shall be limited to considering the electrical corporation's qualifications to construct
+155 and operate the resources, the electrical corporation's ability to finance the construction or
+156 acquisition of the resources, and siting considerations. The commission shall take all
+157 reasonable steps to expedite such a certificate of convenience and necessity proceeding and
+158 shall issue its decision in such a proceeding within one hundred twenty days of the date that
+159 the electrical corporation files its application. Prior to the expiration of the one hundred
+160 twenty-day period, the commission, upon a showing of good cause, can extend the one
+161 hundred twenty-day period for up to an additional sixty days. An electrical corporation shall
+162 annually, or more frequently if required by the commission, report to the commission the
+163 status of supply-side resources being implemented during the implementation period.
+
+HB 709 7
+164 (2) If the commission determines that the preferred resource plan, in whole or in part,
+165 is not a reasonable and prudent means of meeting the electrical corporation's load serving
+166 obligations, the commission shall have the authority to specify in its report and order the
+167 deficiencies in the preferred resource plan and may require the electrical corporation to make
+168 a further filing within sixty days after issuance of the report and order addressing the
+169 deficiencies and the electrical corporation may propose modifications to its original preferred
+170 resource plan. If such an order requiring a further filing by the electrical corporation is
+171 issued, the commission's report and order issued under this subsection shall not be final for
+172 purposes of rehearing pursuant to section 386.500 or an appeal pursuant to section 386.510.
+173 Other parties to the integrated resource plan docket shall have sixty days to respond to the
+174 electrical corporation's further filing, unless the commission grants an extension for good
+175 cause to respond to the electrical corporation's further filing. Within sixty days after the
+176 deadline for such other parties' filings, the commission shall issue a report and order, which
+177 shall be final for purposes of rehearing pursuant to section 386.500, and appeal pursuant to
+178 section 386.510, indicating whether the deficiencies have been cured by the electrical
+179 corporation's further filing and the commission may approve the electrical corporation's
+180 modified preferred resource plan and may approve specific supply-side resources, or a
+181 specified quantity of supply-side resources by supply-side resource type, or both. If the
+182 commission finds continued deficiencies in the electrical corporation's modified preferred
+183 resource plan:
+184 (a) The commission may initiate a complaint proceeding pursuant to the provisions of
+185 section 393.270;
+186 (b) The electrical corporation shall not be eligible for a limited inquiry in any
+187 proceeding under section 393.170 as set forth in subdivision (1) of this subsection for any
+188 resource additions not approved by the commission; and
+189 (c) The electrical corporation shall not be eligible for construction work in progress as
+190 set forth in subdivision (3) of this subsection for any resource additions not approved by the
+191 commission.
+192 (3) [Notwithstanding section 393.135 to the contrary, if approved in a proceeding
+193 granting permission and approval under subsection 1 of section 393.170, an electrical
+194 corporation may be permitted to include in the corporation's rate base any amounts recorded
+195 to construction work in progress for the investments for which permission is given under
+196 subdivision (1) of this subsection. The inclusion of construction work in progress shall be in
+197 lieu of any otherwise applicable allowance for funds used during construction that would
+198 have accrued from and after the effective date of new base rates that reflect inclusion of the
+199 construction work in progress in rate base. The commission shall determine, in a proceeding
+
+HB 709 8
+200 under section 393.170, the amount of construction work in progress that may be included in
+201 rate base. The amount shall be limited by:
+202 (a) The estimated cost of such project, identified in subdivision (1) of this subsection;
+203 and
+204 (b) Project expenditures made within the estimated construction period for such
+205 project.
+206
+207 Base rate recoveries arising from inclusion of construction work in progress in base rates are
+208 subject to refund, together with interest on the refunded amount at the same rate as the rate of
+209 interest for delinquent taxes determined by the director of revenue in accordance with section
+210 32.065, if and to the extent the commission determines, in a subsequent complaint or general
+211 rate proceeding, that construction costs giving rise to the construction work in progress
+212 included in rate base were imprudently incurred or if the project for which construction costs
+213 have been included in the rate base is not placed in service within a reasonable amount of
+214 time, as determined by the commission. Rate base used to determine return deferred under
+215 subdivision (2) of subsection 3 of section 393.1400 shall include an offset for rate base that
+216 has been used to determine return included in base rates as a result of construction work in
+217 progress inclusion in rate base under this subsection. The offset shall apply from and after the
+218 in-service date of the asset that has been used to determine return included in base rates as
+219 result of construction work in progress inclusion in rate base under subdivision (1) of
+220 subsection 2 of section 393.135.
+221 (4)] Commission determination of the reasonableness and prudence of a preferred
+222 resource plan as set forth in subdivision (1) of this subsection does not preclude the
+223 commission from making ratemaking adjustments arising from the electrical corporation's
+224 unreasonableness and imprudence in executing the construction or acquisition of the specific
+225 supply-side resource, or the specified quantity of supply-side resources, or both, identified by
+226 the commission under subdivision (1) of this subsection, during a subsequent general rate or
+227 complaint proceeding.
+228 6. The commission shall promulgate rules necessary to implement the provisions of
+229 this section. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+230 created under the authority delegated in this section shall become effective only if it complies
+231 with and is subject to all of the provisions of chapter 536 and, if applicable, section 536.028.
+232 This section and chapter 536 are nonseverable and if any of the powers vested with the
+233 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+234 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+235 rulemaking authority and any rule proposed or adopted after August 28, 2025, shall be invalid
+236 and void.
+
+HB 709 9
+237 7. As used in this section, the following terms shall mean:
+238 (1) "Electrical corporation", the same as defined in section 386.020, but shall not
+239 include an electrical corporation as described in subsection 2 of section 393.110;
+240 (2) "Firm gas transportation", an anticipated agreement entered into between the
+241 electrical corporation and a natural gas transmission provider for a set period of time to
+242 provide firm delivery of natural gas to an electric generation facility;
+243 (3) "Generation attribute", the capacity, energy, and other generating unit capabilities
+244 used in regional energy and capacity markets to differentiate services that can be provided by
+245 various types of generating units.
+�

@@ -1,0 +1,211 @@
+Title: 
+Official Title: 
+Source: versions - 0885S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 72
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+0885S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 137, RSMo, by adding thereto one new section relating to a local real property
+tax credit for certain disabled veterans.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 137, RSMo, is amended by adding thereto
+2 one new section, to be known as section 137.1052, to read as
+3 follows:
+1 137.1052. 1. This section shall be known and may be
+2 cited as the "Missouri Disabled Veteran Homestead Tax Credit
+3 Act".
+4 2. As used in this section, the following terms mean:
+5 (1) "County", any county or city not within a county
+6 in this state;
+7 (2) "CPI", the Consumer Price Index for All Urban
+8 Consumers, as defined and officially recorded by the United
+9 States Department of Labor or its successor;
+10 (3) "Disability rating", the percentage of disability
+11 assigned to a disabled veteran by the United States
+12 Department of Veterans Affairs, reflecting the degree to
+13 which the veteran's disability impacts the veteran's ability
+14 to work and perform daily activities;
+15 (4) "Disabled veteran", a Missouri resident who has
+16 been separated under honorable conditions from active
+17 service in any branch or reserve component of the Armed
+
+SB 72 2
+18 Forces of the United States or the National Guard of a state
+19 as defined in 32 U.S.C. Section 101, as amended, and has a
+20 service-connected disability and has received a disability
+21 rating of one hundred percent permanent and total as
+22 certified by the United States Department of Veterans
+23 Affairs;
+24 (5) "Eligible owner", an individual who is a disabled
+25 veteran, is the owner of record of the qualified residence
+26 or has a legal or equitable interest in a qualified
+27 residence as evidenced by a written instrument, and is
+28 liable for the payment of real property taxes on the
+29 qualified residence;
+30 (6) "Homestead", the residential real property that is
+31 used as a primary residence and the adjacent real property
+32 as is reasonably necessary for use of the residence as a
+33 home dwelling;
+34 (7) "Primary residence", the real property owned and
+35 occupied by an eligible owner as the principal place of
+36 residence, and not to exceed five acres of land surrounding
+37 it as is reasonably necessary for use of the dwelling as a
+38 home;
+39 (8) "Property taxes owed", for any eligible owner in a
+40 given tax year, the total amount of real property taxes
+41 levied and imposed on the qualified residence and shall
+42 include all ad valorem taxes levied on the qualified
+43 residence by any county or other political subdivision
+44 including, but not limited to, county levies, municipal
+45 levies, school district levies including bonded indebtedness
+46 levies, fire protection district levies, library district
+47 levies, and any other local ad valorem levy authorized by
+48 law, but shall exclude the levy imposed for the state blind
+49 pension fund;
+
+SB 72 3
+50 (9) "Qualified residence", the homestead of an
+51 eligible owner that has an assessed value not to exceed two
+52 hundred thousand dollars, but less any portion of that
+53 property that is used for commercial purposes. If the
+54 property, or a portion of the property, is rented out to
+55 another person for more than six months, the entire property
+56 shall be presumed to be used for commercial purposes and
+57 shall not be considered a qualified residence. The two-
+58 hundred-thousand-dollar limit shall be increased annually
+59 per calendar year for inflation by an amount equal to the
+60 percentage change in the annual average of the CPI, or zero,
+61 whichever is greater, and shall be published annually by the
+62 state tax commission. No more than one property per
+63 qualified owner per tax year shall be claimed as a qualified
+64 residence under this section;
+65 (10) "Real property tax credit", a credit against an
+66 eligible owner's liability for tax on the qualified
+67 residence that is levied and imposed by the governing body
+68 of a county or other political subdivision of this state
+69 with the power to levy and impose taxes on real property in
+70 this state.
+71 3. (1) For all tax years beginning on or after
+72 January 1, 2028, a county may grant an annual real property
+73 tax credit for the qualified residence of an eligible owner
+74 if such county adopts an order, ordinance, or resolution
+75 authorizing such real property tax credit in such county.
+76 (2) A county may grant a tax credit under this section
+77 for a percentage of property taxes owed, not to exceed one
+78 hundred percent of the eligible owner's liability for tax on
+79 the qualified residence under this section. Such percentage
+80 shall be stated in any vote taken by the governing body of
+81 the county under subsection 7 of this section. Before
+
+SB 72 4
+82 January first of any year, the governing body of such county
+83 may, by ordinance, adjust the percentage of the tax credit
+84 for the next year of general reassessment.
+85 (3) If the total assessed value of the dwelling and
+86 surrounding acreage does not exceed two hundred thousand
+87 dollars, ownership of additional acreage shall not
+88 disqualify an owner from eligibility under the provisions of
+89 this section.
+90 4. (1) An eligible owner seeking a credit pursuant to
+91 this section shall apply to the collector. Such application
+92 shall include evidence of the disabled veteran's disability
+93 rating, as well as any other information reasonably
+94 requested by the collector. All records submitted by a
+95 disabled veteran to the county collector shall remain
+96 confidential. An eligible owner shall not be required to
+97 reapply annually, but shall notify the collector if the
+98 qualified residence is sold or the eligible owner otherwise
+99 relocates. Any disabled veteran denied a real property tax
+100 credit may appeal such determination to the local board of
+101 equalization.
+102 (2) The real property tax credit under this section
+103 carries over to the benefit of the eligible owner's
+104 surviving spouse as long as the spouse holds the legal or
+105 beneficial title to the qualified residence, permanently
+106 resides therein, and does not remarry. No real property tax
+107 credit shall be allowed for the tax year in which the
+108 surviving spouse remarries, no longer holds legal or
+109 beneficial title, or relocates to a different primary
+110 residence. Notwithstanding any provision of this section to
+111 the contrary, a surviving spouse shall be required to apply
+112 annually for the credit authorized by this section.
+
+SB 72 5
+113 5. Real property tax credits authorized under the
+114 provisions of this section shall not reduce assessed
+115 valuation and shall not be construed as an exemption from
+116 real property taxes. The security for any bonded
+117 indebtedness based on assessed valuation shall remain intact.
+118 6. An eligible owner who receives a real property tax
+119 credit granted under this section shall not be eligible for
+120 any other real property tax relief, the property tax credits
+121 under sections 135.010 to 135.035, or any other tax credits
+122 relating to the eligible owner's qualified residence under
+123 this chapter or chapter 135.
+124 7. Participation in the program under this section is
+125 optional as follows:
+126 (1) Any county may, by a majority affirmative vote of
+127 the governing body of such county, opt in to the provisions
+128 of this section prior to January first of any year;
+129 (2) If the county opts in to the provisions of this
+130 section, participation in this program for an eligible owner
+131 is also optional; and
+132 (3) The governing body of the county may, by a
+133 majority affirmative vote, opt to rescind and cease the real
+134 property tax credit program authorized under this section
+135 and previously adopted by the governing body, for the next
+136 year of the general reassessment, prior to January first of
+137 any year. Any rescission shall be prospective only and
+138 shall not affect real property tax credits previously
+139 applied.
+140 8. (1) The governing body of the county may adopt
+141 reasonable procedures and promulgate ordinances, rules, and
+142 regulations in order to implement and administer the
+143 provisions of this section.
+
+SB 72 6
+144 (2) The assessor's office, collector's office, or
+145 other entity designated by rule, regulation, or ordinance
+146 shall administer the real property tax credit allowed under
+147 this section in the same manner as the tax credit authorized
+148 under section 137.1050 and shall be subject to similar
+149 application, verification, and renewal procedures as adopted
+150 by such county, if applicable. Eligibility determinations
+151 shall be made in accordance with guidelines established by
+152 this section.
+153 (3) Tax statements mailed by the collector shall
+154 include the full amount of property taxes owed, the amount
+155 of the real property tax credit, and the net tax liability.
+156 (4) The county shall notify each political subdivision
+157 within such county of the total credit amount applicable to
+158 such political subdivision by no later than November
+159 thirtieth of each year.
+160 9. (1) For the purposes of calculating property tax
+161 levies under section 137.073, and for all other laws
+162 prescribing the distribution or allocation of property tax
+163 revenues, the total amount of real property tax credits
+164 authorized under this section shall be considered tax
+165 revenue actually received by the county or other political
+166 subdivision.
+167 (2) A real property tax credit granted under this
+168 section shall not affect the process of setting the tax rate
+169 as required under Article X, Section 22 of the Constitution
+170 of Missouri and section 137.073 in any prior, current, or
+171 subsequent tax year.
+172 (3) Nothing in this section shall impair the
+173 obligation of any contract, reduce or restrict the taxing
+174 authority of any political subdivision, or alter the
+
+SB 72 7
+175 calculation of assessed valuation for the purposes of bonded
+176 indebtedness.
+✓

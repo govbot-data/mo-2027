@@ -1,0 +1,105 @@
+Title: 
+Official Title: 
+Source: versions - 1374S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 130
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1374S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to the solicitation of
+gratuities.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 one new section, to be known as section 407.1600, to read as
+3 follows:
+1 407.1600. 1. This section shall be known and may be
+2 cited as the "Stop Tipflation Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Gratuity", any voluntary monetary payment made by
+5 a consumer in addition to the stated purchase price of any
+6 good or service;
+7 (2) "Gratuity solicitation", any affirmative request,
+8 suggestion, invitation, or prompt for a consumer to provide
+9 a gratuity, whether made orally, electronically, in writing,
+10 through a point-of-sale system, payment terminal, mobile
+11 application, website, receipt, signage, or other means;
+12 (3) "Qualified gratuity service", any of the following
+13 services:
+14 (a) Full-service dining involving the provision of
+15 individualized table service;
+16 (b) Bartending services;
+
+SB 130 2
+17 (c) Passenger transportation services, including
+18 taxicab and transportation network company services;
+19 (d) Delivery of goods to a location designated by the
+20 consumer;
+21 (e) Barbering, cosmetology, nail care, massage, or
+22 other comparable personal care services;
+23 (f) Valet parking, baggage handling, or hotel
+24 housekeeping services; or
+25 (g) Other comparable individualized personal services,
+26 as determined by rule of the attorney general.
+27 3. No business engaged in trade or commerce in this
+28 state shall directly or indirectly solicit, or cause the
+29 solicitation of, a gratuity from a consumer in connection
+30 with any transaction other than a transaction involving a
+31 qualified gratuity service.
+32 4. A business shall not configure, enable, or utilize
+33 any point-of-sale system, payment terminal, mobile
+34 application, or other payment processing mechanism to
+35 solicit a gratuity in connection with a transaction for
+36 which gratuity solicitation is prohibited under this section.
+37 5. Where gratuity solicitation is permitted under this
+38 section:
+39 (1) No gratuity amount shall be selected by default;
+40 (2) Any electronic gratuity solicitation shall provide
+41 a clearly and conspicuously displayed option to decline the
+42 payment of a gratuity, which shall be no less prominent and
+43 no more burdensome to select than any option to provide a
+44 gratuity;
+45 (3) No consumer shall be required to provide an
+46 explanation for declining to provide a gratuity.
+47 6. Nothing in this section shall be construed to:
+
+SB 130 3
+48 (1) Prohibit a consumer from voluntarily offering a
+49 gratuity without solicitation;
+50 (2) Prohibit any person from accepting an unsolicited
+51 gratuity otherwise permitted by law;
+52 (3) Prohibit a business from maintaining a passive
+53 receptacle for voluntary gratuities, provided that such
+54 receptacle is not accompanied by an affirmative
+55 solicitation; or
+56 (4) Modify any obligation of an employer under state
+57 or federal wage and hour laws.
+58 7. A violation of this section shall constitute an
+59 unlawful practice under section 407.020. The attorney
+60 general shall have exclusive authority to enforce this
+61 section. No private right of action shall arise solely from
+62 a violation of this section.
+63 8. No individual employee shall be subject to civil
+64 liability or penalty under this section for conduct
+65 undertaken at the direction of such employee's employer.
+66 9. The attorney general may promulgate rules necessary
+67 to implement the provisions of this section. Any rule or
+68 portion of a rule, as that term is defined in section
+69 536.010, that is created under the authority delegated in
+70 this section shall become effective only if it complies with
+71 and is subject to all of the provisions of chapter 536 and,
+72 if applicable, section 536.028. This section and chapter
+73 536 are nonseverable and if any of the powers vested with
+74 the general assembly pursuant to chapter 536 to review, to
+75 delay the effective date, or to disapprove and annul a rule
+76 are subsequently held unconstitutional, then the grant of
+77 rulemaking authority and any rule proposed or adopted after
+78 August 28, 2027, shall be invalid and void.
+✓
