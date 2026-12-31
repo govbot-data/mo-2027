@@ -12,7 +12,7 @@
   "abstracts": [
     {
       "note": "abstract",
-      "abstract": "No summary available"
+      "abstract": "SB 638 - Current law provides bankruptcy exemptions for a person's right to receive any money or assets, payable to a participant or beneficiary from, or any interest of any participant or beneficiary in, a retirement plan, profit-sharing plan, health savings account, or similar plan, including an inherited account or plan, that is qualified under certain provisions of the Internal Revenue Code.  This act provides that any plan or arrangement shall not be exempt from the claim of an assignee pursuant to a final judgment of dissolution of marriage or legal separation, in addition to the claim of an alternate payee under a qualified domestic relations order. The interest of alternate payees under a qualified domestic relations order or assignees pursuant to a final judgment of dissolution of marriage or legal separation shall be exempt as of the time the interest is awarded or received, and continues to be exempt thereafter.\r\n\r\n\tThis act is identical to a provision in SB 1468 (2026) and HB 2864 (2026).\r\nKATIE O'BRIEN"
     }
   ],
   "other_titles": [
@@ -71,6 +71,7 @@
     "logs_latest_update": "2026-12-31T08:40:57Z",
     "text_extraction_latest_update": "2026-12-31T09:20:05.265973Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:11:31Z"
   }
 }

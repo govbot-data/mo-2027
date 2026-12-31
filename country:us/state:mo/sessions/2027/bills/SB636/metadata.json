@@ -12,7 +12,7 @@
   "abstracts": [
     {
       "note": "abstract",
-      "abstract": "No summary available"
+      "abstract": "SB 636 - This act increases the user fee collected by county recorders from six dollars to seven dollars.  Two dollars of such fee, rather than one dollar, shall be utilized by the Secretary of State for preservation of local records. \r\nJIM ERTLE"
     }
   ],
   "other_titles": [
@@ -71,6 +71,7 @@
     "logs_latest_update": "2026-12-31T08:40:57Z",
     "text_extraction_latest_update": "2026-12-31T09:19:45.252524Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:11:31Z"
   }
 }

@@ -15,7 +15,7 @@
   "abstracts": [
     {
       "note": "abstract",
-      "abstract": "No summary available"
+      "abstract": "SB 639 - This act repeals the exclusion of attorney's fees in excess of $75 per hour unless certain determinations are made by the court from the definition of the term \"reasonable fees and expenses\" for the purposes of awards to the prevailing party in an agency proceeding or a civil action arising from an agency proceeding.\r\n\r\n\tThis act is identical to a provision in SB 1468 (2026), HB 2865 (2026), in HCS/HB 179 (2025), and SB 290 (2025).\r\nKATIE O'BRIEN"
     }
   ],
   "other_titles": [
@@ -74,6 +74,7 @@
     "logs_latest_update": "2026-12-31T08:40:57Z",
     "text_extraction_latest_update": "2026-12-31T09:49:25.203516Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:11:31Z"
   }
 }

@@ -13,7 +13,7 @@
   "abstracts": [
     {
       "note": "abstract",
-      "abstract": "No summary available"
+      "abstract": "SB 631 - This act lowers, from 19 to 18, the age at which a person may obtain a concealed carry permit, and makes a corresponding modification to a provision relating to the unlawful use of weapons.\r\n\r\n\tThis act is identical to provisions in HB 2176 (2026) and similar to SB 700 (2025) and provisions in SS/SB 77 (2025).\r\nBRIAN DRESNER"
     }
   ],
   "other_titles": [
@@ -72,6 +72,7 @@
     "logs_latest_update": "2026-12-31T08:40:57Z",
     "text_extraction_latest_update": "2026-12-31T09:24:01.393961Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:11:31Z"
   }
 }

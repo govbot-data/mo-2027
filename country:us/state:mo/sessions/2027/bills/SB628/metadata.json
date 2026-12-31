@@ -15,7 +15,7 @@
   "abstracts": [
     {
       "note": "abstract",
-      "abstract": "No summary available"
+      "abstract": "SB 628 - This act provides that the applicable cap on the amount of damages that may be awarded for a claim against the state or its public entities shall be the limitation in effect on the date of the accident or occurrence giving rise to the claims.\r\n\r\n\tThis act is identical to SB 1467 (2026), a provision in SS/SCS/SB 916 (2026) and in HCS/HB 1718 (2026).\r\nKATIE O'BRIEN"
     }
   ],
   "other_titles": [
@@ -74,6 +74,7 @@
     "logs_latest_update": "2026-12-31T08:40:57Z",
     "text_extraction_latest_update": "2026-12-31T08:50:28.403651Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:11:31Z"
   }
 }

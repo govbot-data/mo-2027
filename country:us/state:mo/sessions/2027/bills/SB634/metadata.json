@@ -16,7 +16,7 @@
   "abstracts": [
     {
       "note": "abstract",
-      "abstract": "No summary available"
+      "abstract": "SB 634 - The act provides that no person, company, or business shall sell or market products using the term \"wood\" without the product's decorative surface being made of solid wood or wood veneer. No person, company, or business shall advertise or sell any part of a product marketed using wood-related terms or names of wood species, as described in the act.\r\n\r\n\tA person, company, or business may sell any product physically located in the state as of August 28, 2027, that is packaged in violation of the provisions of the act if the product is clearly labeled: \"This product is not made from wood.\" After August 28, 2027, no additional products shall enter the state if the packaging is in violation of the act.\r\n\r\n\tThe act is identical to SB 1780 (2026), and similar to SCS/HCS/HB 3004 (2026).\r\nJULIA SHEVELEVA"
     }
   ],
   "other_titles": [
@@ -75,6 +75,7 @@
     "logs_latest_update": "2026-12-31T08:40:57Z",
     "text_extraction_latest_update": "2026-12-31T09:35:16.740396Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:11:31Z"
   }
 }

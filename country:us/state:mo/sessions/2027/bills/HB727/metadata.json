@@ -42,6 +42,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Mike Costlow\"}",
       "organization_id": null
+    },
+    {
+      "name": "Josh Hurlbert",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Hurlbert\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

@@ -18,7 +18,7 @@
   "abstracts": [
     {
       "note": "abstract",
-      "abstract": "No summary available"
+      "abstract": "SB 642 - This act specifies that drivers shall stop at railroad crossings for \"any on-track equipment\" in addition to trains.\r\n\r\n\tThis act is identical to SB 1104 (2026), HB 2246 (2026), HB 3318 (2026), SB 254 (2025), and provisions in SCS/HCS/HB 572 (2025), HB 671 (2025), SB 1299 (2024), and HB 2636 (2024).\r\nTAYLOR MIDDLETON"
     }
   ],
   "other_titles": [
@@ -77,6 +77,7 @@
     "logs_latest_update": "2026-12-31T08:40:57Z",
     "text_extraction_latest_update": "2026-12-31T09:33:23.040793Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2026-12-31T13:11:31Z"
   }
 }
