@@ -1,0 +1,3839 @@
+Title: 
+Official Title: 
+Source: versions - 1244S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 373
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOON.
+1244S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 135.712, 135.714, 160.261, 160.400, 160.405, 160.415, 160.522, 161.092,
+161.101, 161.855, 162.081, 162.085, 162.621, 162.1100, 163.011, 163.023, 163.025,
+166.300, 167.131, 167.132, 167.241, 167.895, and 167.898, RSMo, and to enact in lieu
+thereof fifteen new sections relating to duties of the state board of education.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 135.712, 135.714, 160.261, 160.400,
+2 160.405, 160.415, 160.522, 161.092, 161.101, 161.855, 162.081,
+3 162.085, 162.621, 162.1100, 163.011, 163.023, 163.025, 166.300,
+4 167.131, 167.132, 167.241, 167.895, and 167.898, RSMo, are
+5 repealed and fifteen new sections enacted in lieu thereof, to
+6 be known as sections 135.712, 135.714, 160.261, 160.400,
+7 160.405, 160.415, 160.522, 161.092, 161.101, 161.855, 162.621,
+8 163.011, 166.300, 167.131, and 167.241, to read as follows:
+1 135.712. 1. Sections 135.712 to 135.719 and sections
+2 166.700 to 166.720 establish the "Missouri Empowerment
+3 Scholarship Accounts Program" to provide options toward
+4 ensuring the education of students in this state.
+5 2. As used in sections 135.712 to 135.719, the
+6 following terms mean:
+7 (1) "Educational assistance organization", a
+8 charitable organization registered in this state that is
+9 exempt from federal taxation under the Internal Revenue Code
+10 of 1986, as amended, that is certified by the state
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 373 2
+11 treasurer, and that allocates all of its annual revenue for
+12 educational assistance, except as provided in paragraph
+13 [(i)] (g) of subdivision (4) of subsection 1 of section
+14 135.714 and as provided in sections 135.712 to 135.719,
+15 derived from contributions for which a credit is claimed
+16 under sections 135.712 to 135.719;
+17 (2) "Parent", a parent, guardian, custodian, or other
+18 person with authority to act on behalf of the qualified
+19 student;
+20 (3) "Program", the Missouri empowerment scholarship
+21 accounts program established under sections 135.712 to
+22 135.719 and sections 166.700 to 166.720;
+23 (4) "Qualified student", the same meaning as used in
+24 section 166.700;
+25 (5) "Qualifying contribution", a donation of cash,
+26 stocks, bonds, or other marketable securities for purposes
+27 of claiming a tax credit under sections 135.712 to 135.719;
+28 (6) "Scholarship account", a savings account created
+29 by the Missouri empowerment scholarship accounts program;
+30 (7) "Taxpayer", any of the following that files a
+31 Missouri income tax return and is not a dependent of any
+32 other taxpayer:
+33 (a) An individual subject to the state income tax
+34 imposed by chapter 143;
+35 (b) An individual, firm, partner in a firm,
+36 corporation, or shareholder in an S corporation doing
+37 business in this state and subject to the state income tax
+38 imposed by chapter 143; or
+39 (c) An express company that pays an annual tax on its
+40 gross receipts in this state under chapter 153.
+1 135.714. 1. Each educational assistance organization
+2 shall:
+
+SB 373 3
+3 (1) Notify the state treasurer of such organization's
+4 intent to provide scholarship accounts to qualified students;
+5 (2) Demonstrate to the state treasurer that such
+6 organization is exempt from federal income tax under Section
+7 501(c)(3) of the Internal Revenue Code of 1986, as amended;
+8 (3) Provide a state treasurer-approved receipt to
+9 taxpayers for contributions made to the organization;
+10 (4) Ensure that grants are distributed to scholarship
+11 accounts of qualified students in the following order:
+12 (a) Qualified students who received a scholarship
+13 grant in the previous school year;
+14 (b) Qualified students who are siblings of qualified
+15 students who will receive a scholarship grant in the current
+16 school year;
+17 (c) Qualified students that have an approved
+18 "individualized education plan" (IEP) developed under the
+19 federal Individuals with Disabilities Education Act (IDEA),
+20 20 U.S.C. Section 1400, et seq., as amended, or who have
+21 been diagnosed with dyslexia, as the term "dyslexia" is
+22 defined in section 633.420;
+23 (d) [Qualified students who are eligible for free
+24 lunch as approved by the department of elementary and
+25 secondary education in accordance with federal regulations
+26 and who reside in an unaccredited or provisionally
+27 accredited school district;
+28 (e) Qualified students who are eligible for reduced
+29 price lunch as approved by the department of elementary and
+30 secondary education in accordance with federal regulations
+31 and who reside in an unaccredited or provisionally
+32 accredited school district;
+
+SB 373 4
+33 (f)] Qualified students who are eligible for free
+34 lunch as approved by the department of elementary and
+35 secondary education in accordance with federal regulations;
+36 [(g)] (e) Qualified students who are eligible for
+37 reduced price lunch as approved by the department of
+38 elementary and secondary education in accordance with
+39 federal regulations;
+40 [(h)] (f) Qualified students who are active duty
+41 military dependents who have relocated to Missouri and are
+42 enrolling in a school in the state for the first time; and
+43 [(i)] (g) All other qualified students;
+44 (5) Ensure that:
+45 (a) One hundred percent of such organization's
+46 revenues from interest or investments is spent on
+47 scholarship accounts;
+48 (b) At least ninety percent of such organization's
+49 revenues from qualifying contributions is spent on
+50 scholarship accounts; and
+51 (c) Marketing and administrative expenses do not
+52 exceed the following limits of such organization's remaining
+53 revenue from contributions:
+54 a. Ten percent for the first two hundred fifty
+55 thousand dollars;
+56 b. Eight percent for the next five hundred thousand
+57 dollars; and
+58 c. Three percent thereafter;
+59 (6) (a) Distribute scholarship account payments
+60 either four times per year or in a single lump sum at the
+61 beginning of the year as requested by the parent of a
+62 qualified student, based on the state adequacy target as
+63 defined in section 163.011 and calculated by the department
+
+SB 373 5
+64 of elementary and secondary education, subject to the
+65 following total grant amount limits:
+66 a. For a qualified student who meets the criteria to
+67 be included in a school district's limited English
+68 proficiency pupil count as set forth in subdivision (8) of
+69 section 163.011, not more than one hundred sixty percent of
+70 the state adequacy target;
+71 b. For a qualified student who is eligible for free or
+72 reduced price lunch as approved by the department of
+73 elementary and secondary education in accordance with
+74 federal regulations, not more than one hundred twenty-five
+75 percent of the state adequacy target;
+76 c. For a qualified student who has an approved
+77 individualized education plan developed under the federal
+78 Individuals with Disabilities Education Act (IDEA), 20
+79 U.S.C. Section 1400, et seq., as amended, not more than one
+80 hundred seventy-five percent of the state adequacy target;
+81 and
+82 d. For all other qualified students, not more than the
+83 state adequacy target;
+84 (b) Scholarship account payments distributed under
+85 this subdivision shall be in the form of a deposit into the
+86 scholarship account of the qualified student;
+87 (7) Provide the state treasurer, upon request, with
+88 criminal background checks on all such organization's
+89 employees and board members and exclude from employment or
+90 governance any individual who might reasonably pose a risk
+91 to the appropriate use of contributed funds;
+92 (8) Demonstrate such organization's financial
+93 accountability by:
+94 (a) Submitting to the state treasurer annual audit
+95 financial statements by a certified public accountant within
+
+SB 373 6
+96 six months of the end of the educational assistance
+97 organization's fiscal year; and
+98 (b) Having an auditor certify that the report is free
+99 of material misstatements; and
+100 (9) Ensure that participating students take the state
+101 achievement tests or nationally norm-referenced tests that
+102 measure learning gains in math and English language arts,
+103 and provide for value-added assessment, in grades that
+104 require testing under the statewide assessment system set
+105 forth in section 160.518;
+106 (10) Allow costs of the testing requirements to be
+107 covered by the scholarships distributed by the educational
+108 assistance organization;
+109 (11) Provide the parents of each student who was
+110 tested with a copy of the results of the tests on an annual
+111 basis, beginning with the first year of testing;
+112 (12) Provide the test results to the state treasurer,
+113 the department of elementary and secondary education, and
+114 the board established in section 135.715 on an annual basis,
+115 beginning with the first year of testing;
+116 (13) Report student information that would allow the
+117 state treasurer, the department of elementary and secondary
+118 education, and the board established in section 135.715 to
+119 aggregate data by grade level, gender, family income level,
+120 and race;
+121 (14) Provide rates of high school graduation, college
+122 attendance, and college graduation for participating
+123 students to the state treasurer, the department of
+124 elementary and secondary education, and the board
+125 established in section 135.715 in a manner consistent with
+126 nationally recognized standards;
+
+SB 373 7
+127 (15) Provide to the state treasurer, the department of
+128 elementary and secondary education, and the board
+129 established in section 135.715 the results from an annual
+130 parental satisfaction survey, including information about
+131 the number of years that the parent's child has participated
+132 in the scholarship program. The annual satisfaction survey
+133 shall ask parents of scholarship students to express:
+134 (a) Their level of satisfaction with the child's
+135 academic achievement, including academic achievement at the
+136 schools the child attends through the scholarship program
+137 versus academic achievement at the school previously
+138 attended;
+139 (b) Their level of satisfaction with school safety at
+140 the schools the child attends through the scholarship
+141 program versus safety at the schools previously attended;
+142 (16) Demonstrate such organization's financial
+143 viability, if such organization is to receive donations of
+144 fifty thousand dollars or more during the school year, by
+145 filing with the state treasurer before the start of the
+146 school year a surety bond payable to the state in an amount
+147 equal to the aggregate amount of contributions expected to
+148 be received during the school year or other financial
+149 information that demonstrates the financial viability of the
+150 educational assistance organization.
+151 2. The annual audit required under this section shall
+152 include:
+153 (1) The name and address of the educational assistance
+154 organization;
+155 (2) The name and address of each qualified student for
+156 whom a parent opened a scholarship account with the
+157 organization;
+
+SB 373 8
+158 (3) The total number and total dollar amount of
+159 contributions received during the previous calendar year; and
+160 (4) The total number and total dollar amount of
+161 scholarship accounts opened during the previous calendar
+162 year.
+163 3. The state treasurer shall:
+164 (1) Ensure compliance with all student privacy laws
+165 for data in the state treasurer's possession;
+166 (2) Collect all test results;
+167 (3) Provide the test results and associated learning
+168 gains to the public via a state website after the third year
+169 of test and test-related data collection. The findings
+170 shall be aggregated by the students' grade level, gender,
+171 family income level, number of years of participation in the
+172 scholarship program, and race; and
+173 (4) Provide graduation rates to the public via a state
+174 website after the third year of test and test-related data
+175 collection.
+176 4. The state treasurer shall cause the following
+177 information to be posted on the state treasurer's website
+178 annually, provided that no personally identifiable
+179 information of any student is released:
+180 (1) The number of students who have been awarded a
+181 scholarship to date and the number of students who have been
+182 awarded a scholarship in the current school year;
+183 (2) The number of scholarship recipients enrolled in
+184 each qualified school, along with the number of recipients
+185 who qualify for free and reduced price lunch and the number
+186 of recipients who receive special education services and the
+187 type of special education services received. Such
+188 information shall be broken down by school year and the
+189 total to date;
+
+SB 373 9
+190 (3) The total number of scholarship recipients who are
+191 eligible for free and reduced price lunch as approved by the
+192 department of elementary and secondary education in
+193 accordance with federal guidelines, broken down by school
+194 year and the total to date;
+195 (4) The total number of scholarship recipients who
+196 have an individualized education plan (IEP) developed under
+197 the federal Individuals with Disabilities Education Act, 20
+198 U.S.C. Section 1400, et seq., as amended, broken down by
+199 school year and the total to date;
+200 (5) The number of scholarship recipients who have
+201 received a grant from each educational assistance
+202 organization, broken down by school year and the total to
+203 date;
+204 (6) The student test scores required to be posted
+205 online pursuant to subdivision (3) of subsection 3 of this
+206 section;
+207 (7) The results of the parent satisfaction survey
+208 required annually pursuant to subdivision (15) of subsection
+209 1 of this section;
+210 (8) The average dollar amount of a scholarship grant
+211 for all students who participate in the program;
+212 (9) The average dollar amount of a scholarship grant
+213 for all students who participate in the program and who have
+214 an IEP;
+215 (10) The average duration of a student's participation
+216 in the program;
+217 (11) The number of students who are in their first
+218 year of participation in the program;
+219 (12) A list of the educational assistance
+220 organizations that make contributions to the empowerment
+
+SB 373 10
+221 scholarship accounts of students enrolled in each qualified
+222 school; and
+223 (13) The total amount of money that has been remitted
+224 from qualified students' empowerment scholarship accounts to
+225 each qualified school, broken down by school year and the
+226 total aggregate amount.
+227 5. An educational assistance organization may contract
+228 with private financial management firms to manage
+229 scholarship accounts with the supervision of the state
+230 treasurer, provided that all laws and regulations that apply
+231 to employees of such educational assistance organization
+232 shall also apply to the actions of any employees of the
+233 management firm while they are conducting work relating to
+234 the direct decision-making of the operation of such
+235 educational assistance organization.
+1 160.261. 1. The local board of education of each
+2 school district shall clearly establish a written policy of
+3 discipline, including the district's determination on the
+4 use of corporal punishment and the procedures in which
+5 punishment will be applied. A written copy of the
+6 district's discipline policy and corporal punishment
+7 procedures, if applicable, shall be provided to the pupil
+8 and parent or legal guardian of every pupil enrolled in the
+9 district at the beginning of each school year and also made
+10 available in the office of the superintendent of such
+11 district, during normal business hours, for public
+12 inspection. No pupil shall be subject to corporal
+13 punishment procedures outlined in the discipline and
+14 corporal punishment policy without a parent or guardian
+15 being notified and providing written permission for the
+16 corporal punishment. All employees of the district shall
+17 annually receive instruction related to the specific
+
+SB 373 11
+18 contents of the policy of discipline and any interpretations
+19 necessary to implement the provisions of the policy in the
+20 course of their duties, including but not limited to
+21 approved methods of dealing with acts of school violence,
+22 disciplining students with disabilities and instruction in
+23 the necessity and requirements for confidentiality.
+24 2. The policy shall require school administrators to
+25 report acts of school violence to all teachers at the
+26 attendance center and, in addition, to other school district
+27 employees with a need to know. For the purposes of this
+28 chapter or chapter 167, "need to know" is defined as school
+29 personnel who are directly responsible for the student's
+30 education or who otherwise interact with the student on a
+31 professional basis while acting within the scope of their
+32 assigned duties. As used in this section, the phrase "act
+33 of school violence" or "violent behavior" means the exertion
+34 of physical force by a student with the intent to do serious
+35 physical injury as defined in section 556.061 to another
+36 person while on school property, including a school bus in
+37 service on behalf of the district, or while involved in
+38 school activities. The policy shall at a minimum require
+39 school administrators to report, as soon as reasonably
+40 practical, to the appropriate law enforcement agency any of
+41 the following crimes, or any act which if committed by an
+42 adult would be one of the following crimes:
+43 (1) First degree murder under section 565.020;
+44 (2) Second degree murder under section 565.021;
+45 (3) Kidnapping under section 565.110 as it existed
+46 prior to January 1, 2017, or kidnapping in the first degree
+47 under section 565.110;
+48 (4) First degree assault under section 565.050;
+49 (5) Rape in the first degree under section 566.030;
+
+SB 373 12
+50 (6) Sodomy in the first degree under section 566.060;
+51 (7) Burglary in the first degree under section 569.160;
+52 (8) Burglary in the second degree under section
+53 569.170;
+54 (9) Robbery in the first degree under section 569.020
+55 as it existed prior to January 1, 2017, or robbery in the
+56 first degree under section 570.023;
+57 (10) Distribution of drugs under section 195.211 as it
+58 existed prior to January 1, 2017, or manufacture of a
+59 controlled substance under section 579.055;
+60 (11) Distribution of drugs to a minor under section
+61 195.212 as it existed prior to January 1, 2017, or delivery
+62 of a controlled substance under section 579.020;
+63 (12) Arson in the first degree under section 569.040;
+64 (13) Voluntary manslaughter under section 565.023;
+65 (14) Involuntary manslaughter under section 565.024 as
+66 it existed prior to January 1, 2017, involuntary
+67 manslaughter in the first degree under section 565.024, or
+68 involuntary manslaughter in the second degree under section
+69 565.027;
+70 (15) Second degree assault under section 565.060 as it
+71 existed prior to January 1, 2017, or second degree assault
+72 under section 565.052;
+73 (16) Rape in the second degree under section 566.031;
+74 (17) Felonious restraint under section 565.120 as it
+75 existed prior to January 1, 2017, or kidnapping in the
+76 second degree under section 565.120;
+77 (18) Property damage in the first degree under section
+78 569.100;
+79 (19) The possession of a weapon under chapter 571;
+80 (20) Child molestation in the first degree pursuant to
+81 section 566.067 as it existed prior to January 1, 2017, or
+
+SB 373 13
+82 child molestation in the first, second, or third degree
+83 pursuant to section 566.067, 566.068, or 566.069;
+84 (21) Sodomy in the second degree pursuant to section
+85 566.061;
+86 (22) Sexual misconduct involving a child pursuant to
+87 section 566.083;
+88 (23) Sexual abuse in the first degree pursuant to
+89 section 566.100;
+90 (24) Harassment under section 565.090 as it existed
+91 prior to January 1, 2017, or harassment in the first degree
+92 under section 565.090; or
+93 (25) Stalking under section 565.225 as it existed
+94 prior to January 1, 2017, or stalking in the first degree
+95 under section 565.225;
+96 committed on school property, including but not limited to
+97 actions on any school bus in service on behalf of the
+98 district or while involved in school activities. The policy
+99 shall require that any portion of a student's individualized
+100 education program that is related to demonstrated or
+101 potentially violent behavior shall be provided to any
+102 teacher and other school district employees who are directly
+103 responsible for the student's education or who otherwise
+104 interact with the student on an educational basis while
+105 acting within the scope of their assigned duties. The
+106 policy shall also contain the consequences of failure to
+107 obey standards of conduct set by the local board of
+108 education, and the importance of the standards to the
+109 maintenance of an atmosphere where orderly learning is
+110 possible and encouraged.
+111 3. The policy shall provide that any student who is on
+112 suspension for any of the offenses listed in subsection 2 of
+
+SB 373 14
+113 this section or any act of violence or drug-related activity
+114 defined by school district policy as a serious violation of
+115 school discipline pursuant to subsection 9 of this section
+116 shall have as a condition of his or her suspension the
+117 requirement that such student is not allowed, while on such
+118 suspension, to be within one thousand feet of any school
+119 property in the school district where such student attended
+120 school or any activity of that district, regardless of
+121 whether or not the activity takes place on district property
+122 unless:
+123 (1) Such student is under the direct supervision of
+124 the student's parent, legal guardian, or custodian and the
+125 superintendent or the superintendent's designee has
+126 authorized the student to be on school property;
+127 (2) Such student is under the direct supervision of
+128 another adult designated by the student's parent, legal
+129 guardian, or custodian, in advance, in writing, to the
+130 principal of the school which suspended the student and the
+131 superintendent or the superintendent's designee has
+132 authorized the student to be on school property;
+133 (3) Such student is enrolled in and attending an
+134 alternative school that is located within one thousand feet
+135 of a public school in the school district where such student
+136 attended school; or
+137 (4) Such student resides within one thousand feet of
+138 any public school in the school district where such student
+139 attended school in which case such student may be on the
+140 property of his or her residence without direct adult
+141 supervision.
+142 4. Any student who violates the condition of
+143 suspension required pursuant to subsection 3 of this section
+144 may be subject to expulsion or further suspension pursuant
+
+SB 373 15
+145 to the provisions of sections 167.161, 167.164, and
+146 167.171. In making this determination consideration shall
+147 be given to whether the student poses a threat to the safety
+148 of any child or school employee and whether such student's
+149 unsupervised presence within one thousand feet of the school
+150 is disruptive to the educational process or undermines the
+151 effectiveness of the school's disciplinary policy. Removal
+152 of any pupil who is a student with a disability is subject
+153 to state and federal procedural rights. This section shall
+154 not limit a school district's ability to:
+155 (1) Prohibit all students who are suspended from being
+156 on school property or attending an activity while on
+157 suspension;
+158 (2) Discipline students for off-campus conduct that
+159 negatively affects the educational environment to the extent
+160 allowed by law.
+161 5. The policy shall provide for a suspension for a
+162 period of not less than one year, or expulsion, for a
+163 student who is determined to have brought a weapon to
+164 school, including but not limited to the school playground
+165 or the school parking lot, brought a weapon on a school bus
+166 or brought a weapon to a school activity whether on or off
+167 of the school property in violation of district policy,
+168 except that:
+169 (1) The superintendent or, in a school district with
+170 no high school, the principal of the school which such child
+171 attends may modify such suspension on a case-by-case basis;
+172 and
+173 (2) This section shall not prevent the school district
+174 from providing educational services in an alternative
+175 setting to a student suspended under the provisions of this
+176 section.
+
+SB 373 16
+177 6. For the purpose of this section, the term "weapon"
+178 shall mean a firearm as defined under 18 U.S.C. Section 921
+179 and the following items, as defined in section 571.010: a
+180 blackjack, a concealable firearm, an explosive weapon, a
+181 firearm, a firearm silencer, a gas gun, a knife, knuckles, a
+182 machine gun, a projectile weapon, a rifle, a shotgun, a
+183 spring gun or a switchblade knife; except that this section
+184 shall not be construed to prohibit a school board from
+185 adopting a policy to allow a Civil War reenactor to carry a
+186 Civil War era weapon on school property for educational
+187 purposes so long as the firearm is unloaded. The local
+188 board of education shall define weapon in the discipline
+189 policy. Such definition shall include the weapons defined
+190 in this subsection but may also include other weapons.
+191 7. All school district personnel responsible for the
+192 care and supervision of students are authorized to hold
+193 every pupil strictly accountable for any disorderly conduct
+194 in school or on any property of the school, on any school
+195 bus going to or returning from school, during school-
+196 sponsored activities, or during intermission or recess
+197 periods.
+198 8. Teachers and other authorized district personnel in
+199 public schools responsible for the care, supervision, and
+200 discipline of schoolchildren, including volunteers selected
+201 with reasonable care by the school district, shall not be
+202 civilly liable when acting in conformity with the
+203 established policies developed by each board, including but
+204 not limited to policies of student discipline or when
+205 reporting to his or her supervisor or other person as
+206 mandated by state law acts of school violence or threatened
+207 acts of school violence, within the course and scope of the
+208 duties of the teacher, authorized district personnel or
+
+SB 373 17
+209 volunteer, when such individual is acting in conformity with
+210 the established policies developed by the board. Nothing in
+211 this section shall be construed to create a new cause of
+212 action against such school district, or to relieve the
+213 school district from liability for the negligent acts of
+214 such persons.
+215 9. Each school board shall define in its discipline
+216 policy acts of violence and any other acts that constitute a
+217 serious violation of that policy. "Acts of violence" as
+218 defined by school boards shall include but not be limited to
+219 exertion of physical force by a student with the intent to
+220 do serious bodily harm to another person while on school
+221 property, including a school bus in service on behalf of the
+222 district, or while involved in school activities. School
+223 districts shall for each student enrolled in the school
+224 district compile and maintain records of any serious
+225 violation of the district's discipline policy. Such records
+226 shall be made available to teachers and other school
+227 district employees with a need to know while acting within
+228 the scope of their assigned duties, and shall be provided as
+229 required in section 167.020 to any school district in which
+230 the student subsequently attempts to enroll.
+231 10. Spanking, when administered by certificated
+232 personnel and in the presence of a witness who is an
+233 employee of the school district, or the use of reasonable
+234 force to protect persons or property, when administered by
+235 personnel of a school district in a reasonable manner in
+236 accordance with the local board of education's written
+237 policy of discipline, is not abuse within the meaning of
+238 chapter 210.
+239 11. Upon receipt of any reports of child abuse by the
+240 children's division pursuant to sections 210.110 to 210.165
+
+SB 373 18
+241 which allegedly involve personnel of a school district, the
+242 children's division shall notify the superintendent of
+243 schools of the district or, if the person named in the
+244 alleged incident is the superintendent of schools, the
+245 president of the school board of the school district where
+246 the alleged incident occurred.
+247 12. In order to ensure the safety of all students,
+248 should a student be expelled for bringing a weapon to
+249 school, violent behavior, or for an act of school violence,
+250 that student shall not, for the purposes of [the
+251 accreditation process of] the Missouri school improvement
+252 plan, be considered a dropout or be included in the
+253 calculation of that district's educational persistence ratio.
+1 160.400. 1. A charter school is an independent public
+2 school.
+3 2. Except as further provided in subsection 4 of this
+4 section, charter schools may be operated only:
+5 (1) In a metropolitan school district;
+6 (2) In an urban school district containing most or all
+7 of a city with a population greater than three hundred fifty
+8 thousand inhabitants;
+9 (3) [In a school district that has been classified as
+10 unaccredited by the state board of education;
+11 (4) In a school district that has been classified as
+12 provisionally accredited by the state board of education and
+13 has received scores on its annual performance report
+14 consistent with a classification of provisionally accredited
+15 or unaccredited for three consecutive school years beginning
+16 with the 2012-13 accreditation year under the following
+17 conditions:
+18 (a) The eligibility for charter schools of any school
+19 district whose provisional accreditation is based in whole
+
+SB 373 19
+20 or in part on financial stress as defined in sections
+21 161.520 to 161.529, or on financial hardship as defined by
+22 rule of the state board of education, shall be decided by a
+23 vote of the state board of education during the third
+24 consecutive school year after the designation of provisional
+25 accreditation; and
+26 (b) The sponsor is limited to the local school board
+27 or a sponsor who has met the standards of accountability and
+28 performance as determined by the department based on
+29 sections 160.400 to 160.425 and section 167.349 and properly
+30 promulgated rules of the department;
+31 (5)] In a school district located within a county with
+32 more than one hundred fifty thousand but fewer than two
+33 hundred thousand inhabitants, provided that the provisions
+34 of subsections 15 to 18 of section 160.415 shall not apply
+35 to any charter school operated in such county; or
+36 [(6)] (4) In a school district [that has been
+37 accredited without provisions], sponsored only by the local
+38 school board; provided that no board with a current year
+39 enrollment of one thousand five hundred fifty students or
+40 greater shall permit more than thirty-five percent of its
+41 student enrollment to enroll in charter schools sponsored by
+42 the local board under the authority of this subdivision[,
+43 except that this restriction shall not apply to any school
+44 district that subsequently becomes eligible under
+45 subdivision (3) or (4) of this subsection or to any district
+46 accredited without provisions that sponsors charter schools
+47 prior to having a current year student enrollment of one
+48 thousand five hundred fifty students or greater].
+49 3. Except as further provided in subsection 4 of this
+50 section, the following entities are eligible to sponsor
+51 charter schools:
+
+SB 373 20
+52 (1) The school board of the district in any district
+53 which is sponsoring a charter school as of August 27, 2012,
+54 as permitted under subdivision (1) or (2) of subsection 2 of
+55 this section[, the special administrative board of a
+56 metropolitan school district during any time in which powers
+57 granted to the district's board of education are vested in a
+58 special administrative board, or if the state board of
+59 education appoints a special administrative board to retain
+60 the authority granted to the board of education of an urban
+61 school district containing most or all of a city with a
+62 population greater than three hundred fifty thousand
+63 inhabitants, the special administrative board of such school
+64 district];
+65 (2) A public four-year college or university with an
+66 approved teacher education program that meets regional or
+67 national standards of accreditation;
+68 (3) A community college, the service area of which
+69 encompasses some portion of the district;
+70 (4) Any private four-year college or university with
+71 an enrollment of at least one thousand students, with its
+72 primary campus in Missouri, and with an approved teacher
+73 preparation program;
+74 (5) Any two-year private vocational or technical
+75 school designated as a 501(c)(3) nonprofit organization
+76 under the Internal Revenue Code of 1986, as amended, and
+77 accredited by the Higher Learning Commission, with its
+78 primary campus in Missouri;
+79 (6) The Missouri charter public school commission
+80 created in section 160.425.
+81 4. [Changes in a school district's accreditation
+82 status that affect charter schools shall be addressed as
+
+SB 373 21
+83 follows, except for the districts described in subdivisions
+84 (1) and (2) of subsection 2 of this section:
+85 (1) As a district transitions from unaccredited to
+86 provisionally accredited, the district shall continue to
+87 fall under the requirements for an unaccredited district
+88 until it achieves three consecutive full school years of
+89 provisional accreditation;
+90 (2) As a district transitions from provisionally
+91 accredited to full accreditation, the district shall
+92 continue to fall under the requirements for a provisionally
+93 accredited district until it achieves three consecutive full
+94 school years of full accreditation;
+95 (3) In any school district classified as unaccredited
+96 or provisionally accredited where a charter school is
+97 operating and is sponsored by an entity other than the local
+98 school board, when the school district becomes classified as
+99 accredited without provisions, a charter school may continue
+100 to be sponsored by the entity sponsoring it prior to the
+101 classification of accredited without provisions and shall
+102 not be limited to the local school board as a sponsor.]
+103 A charter school operating in a school district identified
+104 in subdivision (1), (2), or [(5)] (3) of subsection 2 of
+105 this section may be sponsored by any of the entities
+106 identified in subsection 3 of this section[, irrespective of
+107 the accreditation classification of the district in which it
+108 is located]. A charter school in a district described in
+109 this subsection whose charter provides for the addition of
+110 grade levels in subsequent years may continue to add levels
+111 until the planned expansion is complete to the extent of
+112 grade levels in comparable schools of the district in which
+113 the charter school is operated.
+
+SB 373 22
+114 5. The mayor of a city not within a county may request
+115 a sponsor under subdivision (2), (3), (4), (5), or (6) of
+116 subsection 3 of this section to consider sponsoring a
+117 "workplace charter school", which is defined for purposes of
+118 sections 160.400 to 160.425 as a charter school with the
+119 ability to target prospective students whose parent or
+120 parents are employed in a business district, as defined in
+121 the charter, which is located in the city.
+122 6. No sponsor shall receive from an applicant for a
+123 charter school any fee of any type for the consideration of
+124 a charter, nor may a sponsor condition its consideration of
+125 a charter on the promise of future payment of any kind.
+126 7. The charter school shall be organized as a Missouri
+127 nonprofit corporation incorporated pursuant to chapter 355.
+128 The charter provided for herein shall constitute a contract
+129 between the sponsor and the charter school.
+130 8. As a nonprofit corporation incorporated pursuant to
+131 chapter 355, the charter school shall select the method for
+132 election of officers pursuant to section 355.326 based on
+133 the class of corporation selected. Meetings of the
+134 governing board of the charter school shall be subject to
+135 the provisions of sections 610.010 to 610.030.
+136 9. A sponsor of a charter school, its agents and
+137 employees are not liable for any acts or omissions of a
+138 charter school that it sponsors, including acts or omissions
+139 relating to the charter submitted by the charter school, the
+140 operation of the charter school and the performance of the
+141 charter school.
+142 10. A charter school may affiliate with a four-year
+143 college or university, including a private college or
+144 university, or a community college as otherwise specified in
+145 subsection 3 of this section when its charter is granted by
+
+SB 373 23
+146 a sponsor other than such college, university or community
+147 college. Affiliation status recognizes a relationship
+148 between the charter school and the college or university for
+149 purposes of teacher training and staff development,
+150 curriculum and assessment development, use of physical
+151 facilities owned by or rented on behalf of the college or
+152 university, and other similar purposes. A university,
+153 college or community college may not charge or accept a fee
+154 for affiliation status.
+155 11. The expenses associated with sponsorship of
+156 charter schools shall be defrayed by the department of
+157 elementary and secondary education retaining one and five-
+158 tenths percent of the amount of state and local funding
+159 allocated to the charter school under section 160.415, not
+160 to exceed one hundred twenty-five thousand dollars, adjusted
+161 for inflation. The department of elementary and secondary
+162 education shall remit the retained funds for each charter
+163 school to the school's sponsor, provided the sponsor remains
+164 in good standing by fulfilling its sponsorship obligations
+165 under sections 160.400 to 160.425 and 167.349 with regard to
+166 each charter school it sponsors, including appropriate
+167 demonstration of the following:
+168 (1) Expends no less than ninety percent of its charter
+169 school sponsorship funds in support of its charter school
+170 sponsorship program, or as a direct investment in the
+171 sponsored schools;
+172 (2) Maintains a comprehensive application process that
+173 follows fair procedures and rigorous criteria and grants
+174 charters only to those developers who demonstrate strong
+175 capacity for establishing and operating a quality charter
+176 school;
+
+SB 373 24
+177 (3) Negotiates contracts with charter schools that
+178 clearly articulate the rights and responsibilities of each
+179 party regarding school autonomy, expected outcomes, measures
+180 for evaluating success or failure, performance consequences
+181 based on the annual performance report, and other material
+182 terms;
+183 (4) Conducts contract oversight that evaluates
+184 performance, monitors compliance, informs intervention and
+185 renewal decisions, and ensures autonomy provided under
+186 applicable law; and
+187 (5) Designs and implements a transparent and rigorous
+188 process that uses comprehensive data to make merit-based
+189 renewal decisions.
+190 12. Sponsors receiving funds under subsection 11 of
+191 this section shall be required to submit annual reports to
+192 the joint committee on education demonstrating they are in
+193 compliance with subsection 17 of this section.
+194 13. No university, college or community college shall
+195 grant a charter to a nonprofit corporation if an employee of
+196 the university, college or community college is a member of
+197 the corporation's board of directors.
+198 14. No sponsor shall grant a charter under sections
+199 160.400 to 160.425 and 167.349 without ensuring that a
+200 criminal background check and family care safety registry
+201 check are conducted for all members of the governing board
+202 of the charter schools or the incorporators of the charter
+203 school if initial directors are not named in the articles of
+204 incorporation, nor shall a sponsor renew a charter without
+205 ensuring a criminal background check and family care safety
+206 registry check are conducted for each member of the
+207 governing board of the charter school.
+
+SB 373 25
+208 15. No member of the governing board of a charter
+209 school shall hold any office or employment from the board or
+210 the charter school while serving as a member, nor shall the
+211 member have any substantial interest, as defined in section
+212 105.450, in any entity employed by or contracting with the
+213 board. No board member shall be an employee of a company
+214 that provides substantial services to the charter school.
+215 All members of the governing board of the charter school
+216 shall be considered decision-making public servants as
+217 defined in section 105.450 for the purposes of the financial
+218 disclosure requirements contained in sections 105.483,
+219 105.485, 105.487, and 105.489.
+220 16. A sponsor shall develop the policies and
+221 procedures for:
+222 (1) The review of a charter school proposal including
+223 an application that provides sufficient information for
+224 rigorous evaluation of the proposed charter and provides
+225 clear documentation that the education program and academic
+226 program are aligned with the state standards and grade-level
+227 expectations, and provides clear documentation of effective
+228 governance and management structures, and a sustainable
+229 operational plan;
+230 (2) The granting of a charter;
+231 (3) The performance contract that the sponsor will use
+232 to evaluate the performance of charter schools. Charter
+233 schools shall meet current state academic performance
+234 standards as well as other standards agreed upon by the
+235 sponsor and the charter school in the performance contract;
+236 (4) The sponsor's intervention, renewal, and
+237 revocation policies, including the conditions under which
+238 the charter sponsor may intervene in the operation of the
+239 charter school, along with actions and consequences that may
+
+SB 373 26
+240 ensue, and the conditions for renewal of the charter at the
+241 end of the term, consistent with subsections 8 and 9 of
+242 section 160.405;
+243 (5) Additional criteria that the sponsor will use for
+244 ongoing oversight of the charter; and
+245 (6) Procedures to be implemented if a charter school
+246 should close, consistent with the provisions of subdivision
+247 (15) of subsection 1 of section 160.405.
+248 The department shall provide guidance to sponsors in
+249 developing such policies and procedures.
+250 17. (1) A sponsor shall provide timely submission to
+251 the state board of education of all data necessary to
+252 demonstrate that the sponsor is in material compliance with
+253 all requirements of sections 160.400 to 160.425 and section
+254 167.349. The state board of education shall ensure each
+255 sponsor is in compliance with all requirements under
+256 sections 160.400 to 160.425 and 167.349 for each charter
+257 school sponsored by any sponsor. The state board shall
+258 notify each sponsor of the standards for sponsorship of
+259 charter schools, delineating both what is mandated by
+260 statute and what best practices dictate. The state board
+261 shall evaluate sponsors to determine compliance with these
+262 standards every three years. The evaluation shall include a
+263 sponsor's policies and procedures in the areas of charter
+264 application approval; required charter agreement terms and
+265 content; sponsor performance evaluation and compliance
+266 monitoring; and charter renewal, intervention, and
+267 revocation decisions. Nothing shall preclude the department
+268 from undertaking an evaluation at any time for cause.
+269 (2) If the department determines that a sponsor is in
+270 material noncompliance with its sponsorship duties, the
+
+SB 373 27
+271 sponsor shall be notified and given reasonable time for
+272 remediation. If remediation does not address the compliance
+273 issues identified by the department, the commissioner of
+274 education shall conduct a public hearing and thereafter
+275 provide notice to the charter sponsor of corrective action
+276 that will be recommended to the state board of education.
+277 Corrective action by the department may include withholding
+278 the sponsor's funding and suspending the sponsor's authority
+279 to sponsor a school that it currently sponsors or to sponsor
+280 any additional school until the sponsor is reauthorized by
+281 the state board of education under section 160.403.
+282 (3) The charter sponsor may, within thirty days of
+283 receipt of the notice of the commissioner's recommendation,
+284 provide a written statement and other documentation to show
+285 cause as to why that action should not be taken. Final
+286 determination of corrective action shall be determined by
+287 the state board of education based upon a review of the
+288 documentation submitted to the department and the charter
+289 sponsor.
+290 (4) If the state board removes the authority to
+291 sponsor a currently operating charter school under any
+292 provision of law, the Missouri charter public school
+293 commission shall become the sponsor of the school.
+294 18. If a sponsor notifies a charter school of closure
+295 under subsection 8 of section 160.405, the department of
+296 elementary and secondary education shall exercise its
+297 financial withholding authority under subsection 12 of
+298 section 160.415 to assure all obligations of the charter
+299 school shall be met. The state, charter sponsor, or
+300 resident district shall not be liable for any outstanding
+301 liability or obligations of the charter school.
+
+SB 373 28
+1 160.405. 1. A person, group or organization seeking
+2 to establish a charter school shall submit the proposed
+3 charter, as provided in this section, to a sponsor. If the
+4 sponsor is not a school board, the applicant shall give a
+5 copy of its application to the school board of the district
+6 in which the charter school is to be located and to the
+7 state board of education, within five business days of the
+8 date the application is filed with the proposed sponsor.
+9 The school board may file objections with the proposed
+10 sponsor, and, if a charter is granted, the school board may
+11 file objections with the state board of education. The
+12 charter shall include a legally binding performance contract
+13 that describes the obligations and responsibilities of the
+14 school and the sponsor as outlined in sections 160.400 to
+15 160.425 and section 167.349 and shall address the following:
+16 (1) A mission and vision statement for the charter
+17 school;
+18 (2) A description of the charter school's
+19 organizational structure and bylaws of the governing body,
+20 which will be responsible for the policy, financial
+21 management, and operational decisions of the charter school,
+22 including the nature and extent of parental, professional
+23 educator, and community involvement in the governance and
+24 operation of the charter school;
+25 (3) A financial plan for the first three years of
+26 operation of the charter school including provisions for
+27 annual audits;
+28 (4) A description of the charter school's policy for
+29 securing personnel services, its personnel policies,
+30 personnel qualifications, and professional development plan;
+31 (5) A description of the grades or ages of students
+32 being served;
+
+SB 373 29
+33 (6) The school's calendar of operation, which shall
+34 include at least the equivalent of a full school term as
+35 defined in section 160.011;
+36 (7) A description of the charter school's pupil
+37 performance standards and academic program performance
+38 standards, which shall meet the requirements of subdivision
+39 (6) of subsection 4 of this section. The charter school
+40 program shall be designed to enable each pupil to achieve
+41 such standards and shall contain a complete set of
+42 indicators, measures, metrics, and targets for academic
+43 program performance, including specific goals on graduation
+44 rates and standardized test performance and academic growth;
+45 (8) A description of the charter school's educational
+46 program and curriculum;
+47 (9) The term of the charter, which shall be five years
+48 and may be renewed;
+49 (10) Procedures, consistent with the Missouri
+50 financial accounting manual, for monitoring the financial
+51 accountability of the charter, which shall meet the
+52 requirements of subdivision (4) of subsection 4 of this
+53 section;
+54 (11) Preopening requirements for applications that
+55 require that charter schools meet all health, safety, and
+56 other legal requirements prior to opening;
+57 (12) A description of the charter school's policies on
+58 student discipline and student admission, which shall
+59 include a statement, where applicable, of the validity of
+60 attendance of students who do not reside in the district but
+61 who may be eligible to attend under the terms of judicial
+62 settlements and procedures that ensure admission of students
+63 with disabilities in a nondiscriminatory manner;
+
+SB 373 30
+64 (13) A description of the charter school's grievance
+65 procedure for parents or guardians;
+66 (14) A description of the agreement and time frame for
+67 implementation between the charter school and the sponsor as
+68 to when a sponsor shall intervene in a charter school, when
+69 a sponsor shall revoke a charter for failure to comply with
+70 subsection 8 of this section, and when a sponsor will not
+71 renew a charter under subsection 9 of this section;
+72 (15) Procedures to be implemented if the charter
+73 school should close, as provided in subdivision (6) of
+74 subsection 16 of section 160.400 including:
+75 (a) Orderly transition of student records to new
+76 schools and archival of student records;
+77 (b) Archival of business operation and transfer or
+78 repository of personnel records;
+79 (c) Submission of final financial reports;
+80 (d) Resolution of any remaining financial obligations;
+81 (e) Disposition of the charter school's assets upon
+82 closure; and
+83 (f) A notification plan to inform parents or guardians
+84 of students, the local school district, the retirement
+85 system in which the charter school's employees participate,
+86 and the state board of education within thirty days of the
+87 decision to close;
+88 (16) A description of the special education and
+89 related services that shall be available to meet the needs
+90 of students with disabilities; and
+91 (17) For all new or revised charters, procedures to be
+92 used upon closure of the charter school requiring that
+93 unobligated assets of the charter school be returned to the
+94 department of elementary and secondary education for their
+95 disposition, which upon receipt of such assets shall return
+
+SB 373 31
+96 them to the local school district in which the school was
+97 located, the state, or any other entity to which they would
+98 belong.
+99 Charter schools operating on August 27, 2012, shall have
+100 until August 28, 2015, to meet the requirements of this
+101 subsection.
+102 2. Proposed charters shall be subject to the following
+103 requirements:
+104 (1) A charter shall be submitted to the sponsor, and
+105 follow the sponsor's policies and procedures for review and
+106 granting of a charter approval, and be approved by the state
+107 board of education by January thirty-first prior to the
+108 school year of the proposed opening date of the charter
+109 school;
+110 (2) A charter may be approved when the sponsor
+111 determines that the requirements of this section are met,
+112 determines that the applicant is sufficiently qualified to
+113 operate a charter school, and that the proposed charter is
+114 consistent with the sponsor's charter sponsorship goals and
+115 capacity. The sponsor's decision of approval or denial
+116 shall be made within ninety days of the filing of the
+117 proposed charter;
+118 (3) If the charter is denied, the proposed sponsor
+119 shall notify the applicant in writing as to the reasons for
+120 its denial and forward a copy to the state board of
+121 education within five business days following the denial;
+122 (4) If a proposed charter is denied by a sponsor, the
+123 proposed charter may be submitted to the state board of
+124 education, along with the sponsor's written reasons for its
+125 denial. If the state board determines that the applicant
+126 meets the requirements of this section, that the applicant
+
+SB 373 32
+127 is sufficiently qualified to operate the charter school, and
+128 that granting a charter to the applicant would be likely to
+129 provide educational benefit to the children of the district,
+130 the state board may grant a charter and act as sponsor of
+131 the charter school. The state board shall review the
+132 proposed charter and make a determination of whether to deny
+133 or grant the proposed charter within sixty days of receipt
+134 of the proposed charter, provided that any charter to be
+135 considered by the state board of education under this
+136 subdivision shall be submitted no later than March first
+137 prior to the school year in which the charter school intends
+138 to begin operations. The state board of education shall
+139 notify the applicant in writing as the reasons for its
+140 denial, if applicable; and
+141 (5) The sponsor of a charter school shall give
+142 priority to charter school applicants that propose a school
+143 oriented to high-risk students and to the reentry of
+144 dropouts into the school system. If a sponsor grants three
+145 or more charters, at least one-third of the charters granted
+146 by the sponsor shall be to schools that actively recruit
+147 dropouts or high-risk students as their student body and
+148 address the needs of dropouts or high-risk students through
+149 their proposed mission, curriculum, teaching methods, and
+150 services. For purposes of this subsection, a "high-risk"
+151 student is one who is at least one year behind in
+152 satisfactory completion of course work or obtaining high
+153 school credits for graduation, has dropped out of school, is
+154 at risk of dropping out of school, needs drug and alcohol
+155 treatment, has severe behavioral problems, has been
+156 suspended from school three or more times, has a history of
+157 severe truancy, is a pregnant or parenting teen, has been
+158 referred for enrollment by the judicial system, is exiting
+
+SB 373 33
+159 incarceration, is a refugee, is homeless or has been
+160 homeless sometime within the preceding six months, has been
+161 referred by an area school district for enrollment in an
+162 alternative program, or qualifies as high risk under
+163 department of elementary and secondary education
+164 guidelines. Dropout shall be defined through the guidelines
+165 of the school core data report. The provisions of this
+166 subsection do not apply to charters sponsored by the state
+167 board of education.
+168 3. If a charter is approved by a sponsor, the charter
+169 application shall be submitted to the state board of
+170 education, along with a statement of finding by the sponsor
+171 that the application meets the requirements of sections
+172 160.400 to 160.425 and section 167.349 and a monitoring plan
+173 under which the charter sponsor shall evaluate the academic
+174 performance, including annual performance reports, of
+175 students enrolled in the charter school. The state board of
+176 education shall approve or deny a charter application within
+177 sixty days of receipt of the application. The state board
+178 of education may deny a charter on grounds that the
+179 application fails to meet the requirements of sections
+180 160.400 to 160.425 and section 167.349 or that a charter
+181 sponsor previously failed to meet the statutory
+182 responsibilities of a charter sponsor. Any denial of a
+183 charter application made by the state board of education
+184 shall be in writing and shall identify the specific failures
+185 of the application to meet the requirements of sections
+186 160.400 to 160.425 and section 167.349, and the written
+187 denial shall be provided within ten business days to the
+188 sponsor.
+189 4. A charter school shall, as provided in its charter:
+
+SB 373 34
+190 (1) Be nonsectarian in its programs, admission
+191 policies, employment practices, and all other operations;
+192 (2) Comply with laws and regulations of the state,
+193 county, or city relating to health, safety, and state
+194 minimum educational standards, as specified by the state
+195 board of education, including the requirements relating to
+196 student discipline under sections 160.261, 167.161, 167.164,
+197 and 167.171, notification of criminal conduct to law
+198 enforcement authorities under sections 167.115 to 167.117,
+199 academic assessment under section 160.518, transmittal of
+200 school records under section 167.020, the minimum amount of
+201 school time required under section 171.031, and the employee
+202 criminal history background check and the family care safety
+203 registry check under section 168.133;
+204 (3) Except as provided in sections 160.400 to 160.425
+205 and as specifically provided in other sections, be exempt
+206 from all laws and rules relating to schools, governing
+207 boards and school districts;
+208 (4) Be financially accountable, use practices
+209 consistent with the Missouri financial accounting manual,
+210 provide for an annual audit by a certified public
+211 accountant, publish audit reports and annual financial
+212 reports as provided in chapter 165, provided that the annual
+213 financial report may be published on the department of
+214 elementary and secondary education's internet website in
+215 addition to other publishing requirements, and provide
+216 liability insurance to indemnify the school, its board,
+217 staff and teachers against tort claims. A charter school
+218 that receives local educational agency status under
+219 subsection 6 of this section shall meet the requirements
+220 imposed by the Elementary and Secondary Education Act for
+221 audits of such agencies and comply with all federal audit
+
+SB 373 35
+222 requirements for charters with local educational agency
+223 status. For purposes of an audit by petition under section
+224 29.230, a charter school shall be treated as a political
+225 subdivision on the same terms and conditions as the school
+226 district in which it is located. For the purposes of
+227 securing such insurance, a charter school shall be eligible
+228 for the Missouri public entity risk management fund pursuant
+229 to section 537.700. A charter school that incurs debt shall
+230 include a repayment plan in its financial plan;
+231 (5) Provide a comprehensive program of instruction for
+232 at least one grade or age group from early childhood through
+233 grade twelve, as specified in its charter;
+234 (6) (a) Design a method to measure pupil progress
+235 toward the pupil academic standards adopted by the state
+236 board of education pursuant to section 160.514, establish
+237 baseline student performance in accordance with the
+238 performance contract during the first year of operation,
+239 collect student performance data as defined by the annual
+240 performance report throughout the duration of the charter to
+241 annually monitor student academic performance, and to the
+242 extent applicable based upon grade levels offered by the
+243 charter school, participate in the statewide system of
+244 assessments, comprised of the essential skills tests and the
+245 nationally standardized norm-referenced achievement tests,
+246 as designated by the state board pursuant to section
+247 160.518, complete and distribute an annual report card as
+248 prescribed in section 160.522, which shall also include a
+249 statement that background checks have been completed on the
+250 charter school's board members, and report to its sponsor,
+251 the local school district, and the state board of education
+252 as to its teaching methods and any educational innovations
+253 and the results thereof. No charter school shall be
+
+SB 373 36
+254 considered in the Missouri school improvement program review
+255 of the district in which it is located for the resource or
+256 process standards of the program.
+257 (b) For proposed high-risk or alternative charter
+258 schools, sponsors shall approve performance measures based
+259 on mission, curriculum, teaching methods, and services.
+260 Sponsors shall also approve comprehensive academic and
+261 behavioral measures to determine whether students are
+262 meeting performance standards on a different time frame as
+263 specified in that school's charter. Student performance
+264 shall be assessed comprehensively to determine whether a
+265 high-risk or alternative charter school has documented
+266 adequate student progress. Student performance shall be
+267 based on sponsor-approved comprehensive measures as well as
+268 standardized public school measures. Annual presentation of
+269 charter school report card data to the department of
+270 elementary and secondary education, the state board, and the
+271 public shall include comprehensive measures of student
+272 progress.
+273 (c) Nothing in this subdivision shall be construed as
+274 permitting a charter school to be held to lower performance
+275 standards than other public schools within a district;
+276 however, the charter of a charter school may permit students
+277 to meet performance standards on a different time frame as
+278 specified in its charter. The performance standards for
+279 alternative and special purpose charter schools that target
+280 high-risk students as defined in subdivision (5) of
+281 subsection 2 of this section shall be based on measures
+282 defined in the school's performance contract with its
+283 sponsors;
+284 (7) Comply with all applicable federal and state laws
+285 and regulations regarding students with disabilities,
+
+SB 373 37
+286 including sections 162.670 to 162.710, the Individuals with
+287 Disabilities Education Act (20 U.S.C. Section 1400) and
+288 Section 504 of the Rehabilitation Act of 1973 (29 U.S.C.
+289 Section 794) or successor legislation;
+290 (8) Provide along with any request for review by the
+291 state board of education the following:
+292 (a) Documentation that the applicant has provided a
+293 copy of the application to the school board of the district
+294 in which the charter school is to be located, except in
+295 those circumstances where the school district is the sponsor
+296 of the charter school; and
+297 (b) A statement outlining the reasons for approval or
+298 denial by the sponsor, specifically addressing the
+299 requirements of sections 160.400 to 160.425 and 167.349.
+300 5. (1) Proposed or existing high-risk or alternative
+301 charter schools may include alternative arrangements for
+302 students to obtain credit for satisfying graduation
+303 requirements in the school's charter application and
+304 charter. Alternative arrangements may include, but not be
+305 limited to, credit for off-campus instruction, embedded
+306 credit, work experience through an internship arranged
+307 through the school, and independent studies. When the state
+308 board of education approves the charter, any such
+309 alternative arrangements shall be approved at such time.
+310 (2) The department of elementary and secondary
+311 education shall conduct a study of any charter school
+312 granted alternative arrangements for students to obtain
+313 credit under this subsection after three years of operation
+314 to assess student performance, graduation rates, educational
+315 outcomes, and entry into the workforce or higher education.
+316 6. The charter of a charter school may be amended at
+317 the request of the governing body of the charter school and
+
+SB 373 38
+318 on the approval of the sponsor. The sponsor and the
+319 governing board and staff of the charter school shall
+320 jointly review the school's performance, management and
+321 operations during the first year of operation and then every
+322 other year after the most recent review or at any point
+323 where the operation or management of the charter school is
+324 changed or transferred to another entity, either public or
+325 private. The governing board of a charter school may amend
+326 the charter, if the sponsor approves such amendment, or the
+327 sponsor and the governing board may reach an agreement in
+328 writing to reflect the charter school's decision to become a
+329 local educational agency. In such case the sponsor shall
+330 give the department of elementary and secondary education
+331 written notice no later than March first of any year, with
+332 the agreement to become effective July first. The
+333 department may waive the March first notice date in its
+334 discretion. The department shall identify and furnish a
+335 list of its regulations that pertain to local educational
+336 agencies to such schools within thirty days of receiving
+337 such notice.
+338 7. Sponsors shall annually review the charter school's
+339 compliance with statutory standards including:
+340 (1) Participation in the statewide system of
+341 assessments, as designated by the state board of education
+342 under section 160.518;
+343 (2) Assurances for the completion and distribution of
+344 an annual report card as prescribed in section 160.522;
+345 (3) The collection of baseline data during the first
+346 three years of operation to determine the longitudinal
+347 success of the charter school;
+
+SB 373 39
+348 (4) A method to measure pupil progress toward the
+349 pupil academic standards adopted by the state board of
+350 education under section 160.514; and
+351 (5) Publication of each charter school's annual
+352 performance report.
+353 8. (1) (a) A sponsor's policies shall give schools
+354 clear, adequate, evidence-based, and timely notice of
+355 contract violations or performance deficiencies and mandate
+356 intervention based upon findings of the state board of
+357 education of the following:
+358 a. The charter school provides a high school program
+359 which fails to maintain a graduation rate of at least
+360 seventy percent in three of the last four school years
+361 unless the school has dropout recovery as its mission;
+362 b. The charter school's annual performance report
+363 results are below the district's annual performance report
+364 results based on the performance standards that are
+365 applicable to the grade level configuration of both the
+366 charter school and the district in which the charter school
+367 is located in three of the last four school years; and
+368 c. The charter school is identified as a persistently
+369 lowest achieving school by the department of elementary and
+370 secondary education.
+371 (b) A sponsor shall have a policy to revoke a charter
+372 during the charter term if there is:
+373 a. Clear evidence of underperformance as demonstrated
+374 in the charter school's annual performance report in three
+375 of the last four school years; or
+376 b. A violation of the law or the public trust that
+377 imperils students or public funds.
+378 (c) A sponsor shall revoke a charter or take other
+379 appropriate remedial action, which may include placing the
+
+SB 373 40
+380 charter school on probationary status for no more than
+381 twenty-four months, provided that no more than one
+382 designation of probationary status shall be allowed for the
+383 duration of the charter contract, at any time if the charter
+384 school commits a serious breach of one or more provisions of
+385 its charter or on any of the following grounds: failure to
+386 meet the performance contract as set forth in its charter,
+387 failure to meet generally accepted standards of fiscal
+388 management, failure to provide information necessary to
+389 confirm compliance with all provisions of the charter and
+390 sections 160.400 to 160.425 and 167.349 within forty-five
+391 days following receipt of written notice requesting such
+392 information, or violation of law.
+393 (2) The sponsor may place the charter school on
+394 probationary status to allow the implementation of a
+395 remedial plan, which may require a change of methodology, a
+396 change in leadership, or both, after which, if such plan is
+397 unsuccessful, the charter may be revoked.
+398 (3) At least sixty days before acting to revoke a
+399 charter, the sponsor shall notify the governing board of the
+400 charter school of the proposed action in writing. The
+401 notice shall state the grounds for the proposed action. The
+402 school's governing board may request in writing a hearing
+403 before the sponsor within two weeks of receiving the notice.
+404 (4) The sponsor of a charter school shall establish
+405 procedures to conduct administrative hearings upon
+406 determination by the sponsor that grounds exist to revoke a
+407 charter. Final decisions of a sponsor from hearings
+408 conducted pursuant to this subsection are subject to an
+409 appeal to the state board of education, which shall
+410 determine whether the charter shall be revoked.
+
+SB 373 41
+411 (5) A termination shall be effective only at the
+412 conclusion of the school year, unless the sponsor determines
+413 that continued operation of the school presents a clear and
+414 immediate threat to the health and safety of the children.
+415 (6) A charter sponsor shall make available the school
+416 accountability report card information as provided under
+417 section 160.522 and the results of the academic monitoring
+418 required under subsection 3 of this section.
+419 9. (1) A sponsor shall take all reasonable steps
+420 necessary to confirm that each charter school sponsored by
+421 such sponsor is in material compliance and remains in
+422 material compliance with all material provisions of the
+423 charter and sections 160.400 to 160.425 and 167.349. Every
+424 charter school shall provide all information necessary to
+425 confirm ongoing compliance with all provisions of its
+426 charter and sections 160.400 to 160.425 and 167.349 in a
+427 timely manner to its sponsor.
+428 (2) The sponsor's renewal process of the charter
+429 school shall be based on the thorough analysis of a
+430 comprehensive body of objective evidence and consider if:
+431 (a) The charter school has maintained results on its
+432 annual performance report that meet or exceed the district
+433 in which the charter school is located based on the
+434 performance standards that are applicable to the grade-level
+435 configuration of both the charter school and the district in
+436 which the charter school is located in three of the last
+437 four school years;
+438 (b) The charter school is organizationally and
+439 fiscally viable determining at a minimum that the school
+440 does not have:
+441 a. A negative balance in its operating funds;
+
+SB 373 42
+442 b. A combined balance of less than three percent of
+443 the amount expended for such funds during the previous
+444 fiscal year; or
+445 c. Expenditures that exceed receipts for the most
+446 recently completed fiscal year;
+447 (c) The charter is in compliance with its legally
+448 binding performance contract and sections 160.400 to 160.425
+449 and section 167.349; and
+450 (d) The charter school [has an annual performance
+451 report consistent with a classification of accredited for
+452 three of the last four years and] is fiscally viable as
+453 described in paragraph (b) of this subdivision. If such is
+454 the case, the charter school may have an expedited renewal
+455 process as defined by rule of the department of elementary
+456 and secondary education.
+457 (3) (a) Beginning August first during the year in
+458 which a charter is considered for renewal, a charter school
+459 sponsor shall demonstrate to the state board of education
+460 that the charter school is in compliance with federal and
+461 state law as provided in sections 160.400 to 160.425 and
+462 section 167.349 and the school's performance contract
+463 including but not limited to those requirements specific to
+464 academic performance.
+465 (b) Along with data reflecting the academic
+466 performance standards indicated in paragraph (a) of this
+467 subdivision, the sponsor shall submit a revised charter
+468 application to the state board of education for review.
+469 (c) Using the data requested and the revised charter
+470 application under paragraphs (a) and (b) of this
+471 subdivision, the state board of education shall determine if
+472 compliance with all standards enumerated in this subdivision
+473 has been achieved. The state board of education at its next
+
+SB 373 43
+474 regularly scheduled meeting shall vote on the revised
+475 charter application.
+476 (d) If a charter school sponsor demonstrates the
+477 objectives identified in this subdivision, the state board
+478 of education shall renew the school's charter.
+479 10. A school district may enter into a lease with a
+480 charter school for physical facilities.
+481 11. A governing board or a school district employee
+482 who has control over personnel actions shall not take
+483 unlawful reprisal against another employee at the school
+484 district because the employee is directly or indirectly
+485 involved in an application to establish a charter school. A
+486 governing board or a school district employee shall not take
+487 unlawful reprisal against an educational program of the
+488 school or the school district because an application to
+489 establish a charter school proposes the conversion of all or
+490 a portion of the educational program to a charter school.
+491 As used in this subsection, "unlawful reprisal" means an
+492 action that is taken by a governing board or a school
+493 district employee as a direct result of a lawful application
+494 to establish a charter school and that is adverse to another
+495 employee or an educational program.
+496 12. Charter school board members shall be subject to
+497 the same liability for acts while in office as if they were
+498 regularly and duly elected members of school boards in any
+499 other public school district in this state. The governing
+500 board of a charter school may participate, to the same
+501 extent as a school board, in the Missouri public entity risk
+502 management fund in the manner provided under sections
+503 537.700 to 537.756.
+504 13. Any entity, either public or private, operating,
+505 administering, or otherwise managing a charter school shall
+
+SB 373 44
+506 be considered a quasi-public governmental body and subject
+507 to the provisions of sections 610.010 to 610.035.
+508 14. The chief financial officer of a charter school
+509 shall maintain:
+510 (1) A surety bond in an amount determined by the
+511 sponsor to be adequate based on the cash flow of the school;
+512 or
+513 (2) An insurance policy issued by an insurance company
+514 licensed to do business in Missouri on all employees in the
+515 amount of five hundred thousand dollars or more that
+516 provides coverage in the event of employee theft.
+517 15. The department of elementary and secondary
+518 education shall calculate an annual performance report for
+519 each charter school and shall publish it in the same manner
+520 as annual performance reports are calculated and published
+521 for districts and attendance centers.
+522 16. The joint committee on education shall create a
+523 committee to investigate facility access and affordability
+524 for charter schools. The committee shall be comprised of
+525 equal numbers of the charter school sector and the public
+526 school sector and shall report its findings to the general
+527 assembly by December 31, 2016.
+1 160.415. 1. For the purposes of calculation and
+2 distribution of state school aid under section 163.031,
+3 pupils enrolled in a charter school shall be included in the
+4 pupil enrollment of the school district within which each
+5 pupil resides. Each charter school shall report the
+6 eligibility for free and reduced price lunch, special
+7 education, or limited English proficiency status, as well as
+8 eligibility for categorical aid, of pupils resident in a
+9 school district who are enrolled in the charter school to
+10 the school district in which those pupils reside. The
+
+SB 373 45
+11 charter school shall report the average daily attendance
+12 data, free and reduced price lunch count, special education
+13 pupil count, and limited English proficiency pupil count to
+14 the state department of elementary and secondary education.
+15 Each charter school shall promptly notify the state
+16 department of elementary and secondary education and the
+17 pupil's school district when a pupil discontinues enrollment
+18 at a charter school.
+19 2. Except as provided in subsections 3 and 4 of this
+20 section, the aid payments for charter schools shall be as
+21 described in this subsection.
+22 (1) A school district having one or more resident
+23 pupils attending a charter school shall pay to the charter
+24 school an annual amount equal to the product of the charter
+25 school's weighted average daily attendance and the state
+26 adequacy target, multiplied by the dollar value modifier for
+27 the district, plus local tax revenues per weighted average
+28 daily attendance from the incidental and teachers' funds in
+29 excess of the performance levy as defined in section 163.011
+30 plus all other state aid attributable to such pupils.
+31 (2) The district of residence of a pupil attending a
+32 charter school shall also pay to the charter school any
+33 other federal or state aid that the district receives on
+34 account of such pupil.
+35 (3) If the department overpays or underpays the amount
+36 due to the charter school, such overpayment or underpayment
+37 shall be repaid by the charter school or credited to the
+38 charter school in twelve equal payments in the next fiscal
+39 year.
+40 (4) The amounts provided pursuant to this subsection
+41 shall be prorated for partial year enrollment for a pupil.
+
+SB 373 46
+42 (5) A school district shall pay the amounts due
+43 pursuant to this subsection as the disbursal agent and no
+44 later than twenty days following the receipt of any such
+45 funds. The department of elementary and secondary education
+46 shall pay the amounts due when it acts as the disbursal
+47 agent within five days of the required due date.
+48 3. A workplace charter school shall receive payment
+49 for each eligible pupil as provided under subsection 2 of
+50 this section, except that if the pupil is not a resident of
+51 the district and is participating in a voluntary
+52 interdistrict transfer program, the payment for such pupils
+53 shall be the same as provided under section 162.1060.
+54 4. A charter school that has declared itself as a
+55 local educational agency shall receive from the department
+56 of elementary and secondary education an annual amount equal
+57 to the product of the charter school's weighted average
+58 daily attendance and the state adequacy target, multiplied
+59 by the dollar value modifier for the district, plus local
+60 tax revenues per weighted average daily attendance from the
+61 incidental and teachers funds in excess of the performance
+62 levy as defined in section 163.011 plus all other state aid
+63 attributable to such pupils. If a charter school declares
+64 itself as a local educational agency, the department of
+65 elementary and secondary education shall, upon notice of the
+66 declaration, reduce the payment made to the school district
+67 by the amount specified in this subsection and pay directly
+68 to the charter school the annual amount reduced from the
+69 school district's payment.
+70 5. If a school district fails to make timely payments
+71 of any amount for which it is the disbursal agent, the state
+72 department of elementary and secondary education shall
+73 authorize payment to the charter school of the amount due
+
+SB 373 47
+74 pursuant to subsection 2 of this section and shall deduct
+75 the same amount from the next state school aid apportionment
+76 to the owing school district. If a charter school is paid
+77 more or less than the amounts due pursuant to this section,
+78 the amount of overpayment or underpayment shall be adjusted
+79 equally in the next twelve payments by the school district
+80 or the department of elementary and secondary education, as
+81 appropriate. Any dispute between the school district and a
+82 charter school as to the amount owing to the charter school
+83 shall be resolved by the department of elementary and
+84 secondary education, and the department's decision shall be
+85 the final administrative action for the purposes of review
+86 pursuant to chapter 536. During the period of dispute, the
+87 department of elementary and secondary education shall make
+88 every administrative and statutory effort to allow the
+89 continued education of students in their current charter
+90 school setting.
+91 6. The charter school and a local school board may
+92 agree by contract for services to be provided by the school
+93 district to the charter school. The charter school may
+94 contract with any other entity for services. Such services
+95 may include but are not limited to food service, custodial
+96 service, maintenance, management assistance, curriculum
+97 assistance, media services and libraries and shall be
+98 subject to negotiation between the charter school and the
+99 local school board or other entity. Documented actual costs
+100 of such services shall be paid for by the charter school.
+101 7. In the case of a proposed charter school that
+102 intends to contract with an education service provider for
+103 substantial educational services or management services, the
+104 request for proposals shall additionally require the charter
+105 school applicant to:
+
+SB 373 48
+106 (1) Provide evidence of the education service
+107 provider's success in serving student populations similar to
+108 the targeted population, including demonstrated academic
+109 achievement as well as successful management of nonacademic
+110 school functions, if applicable;
+111 (2) Provide a term sheet setting forth the proposed
+112 duration of the service contract; roles and responsibilities
+113 of the governing board, the school staff, and the service
+114 provider; scope of services and resources to be provided by
+115 the service provider; performance evaluation measures and
+116 time lines; compensation structure, including clear
+117 identification of all fees to be paid to the service
+118 provider; methods of contract oversight and enforcement;
+119 investment disclosure; and conditions for renewal and
+120 termination of the contract;
+121 (3) Disclose any known conflicts of interest between
+122 the school governing board and proposed service provider or
+123 any affiliated business entities;
+124 (4) Disclose and explain any termination or nonrenewal
+125 of contracts for equivalent services for any other charter
+126 school in the United States within the past five years;
+127 (5) Ensure that the legal counsel for the charter
+128 school shall report directly to the charter school's
+129 governing board; and
+130 (6) Provide a process to ensure that the expenditures
+131 that the education service provider intends to bill to the
+132 charter school shall receive prior approval of the governing
+133 board or its designee.
+134 8. A charter school may enter into contracts with
+135 community partnerships and state agencies acting in
+136 collaboration with such partnerships that provide services
+137 to students and their families linked to the school.
+
+SB 373 49
+138 9. A charter school shall be eligible for
+139 transportation state aid pursuant to section 163.161 and
+140 shall be free to contract with the local district, or any
+141 other entity, for the provision of transportation to the
+142 students of the charter school.
+143 10. (1) The proportionate share of state and federal
+144 resources generated by students with disabilities or staff
+145 serving them shall be paid in full to charter schools
+146 enrolling those students by their school district where such
+147 enrollment is through a contract for services described in
+148 this section. The proportionate share of money generated
+149 under other federal or state categorical aid programs shall
+150 be directed to charter schools serving such students
+151 eligible for that aid.
+152 (2) A charter school shall provide the special
+153 services provided pursuant to section 162.705 and may
+154 provide the special services pursuant to a contract with a
+155 school district or any provider of such services.
+156 11. A charter school shall not charge tuition or
+157 impose fees that a school district is prohibited from
+158 charging or imposing[, except that a charter school may
+159 receive tuition payments from districts in the same or an
+160 adjoining county for nonresident students who transfer to an
+161 approved charter school, as defined in section 167.895, from
+162 an unaccredited district].
+163 12. A charter school is authorized to incur debt in
+164 anticipation of receipt of funds. A charter school may also
+165 borrow to finance facilities and other capital items. A
+166 school district may incur bonded indebtedness or take other
+167 measures to provide for physical facilities and other
+168 capital items for charter schools that it sponsors or
+169 contracts with. Except as otherwise specifically provided
+
+SB 373 50
+170 in sections 160.400 to 160.425, upon the dissolution of a
+171 charter school, any liabilities of the corporation will be
+172 satisfied through the procedures of chapter 355. A charter
+173 school shall satisfy all its financial obligations within
+174 twelve months of notice from the sponsor of the charter
+175 school's closure under subsection 8 of section 160.405.
+176 After satisfaction of all its financial obligations, a
+177 charter school shall return any remaining state and federal
+178 funds to the department of elementary and secondary
+179 education for disposition as stated in subdivision (17) of
+180 subsection 1 of section 160.405. The department of
+181 elementary and secondary education may withhold funding at a
+182 level the department determines to be adequate during a
+183 school's last year of operation until the department
+184 determines that school records, liabilities, and reporting
+185 requirements, including a full audit, are satisfied.
+186 13. Charter schools shall not have the power to
+187 acquire property by eminent domain.
+188 14. The governing board of a charter school is
+189 authorized to accept grants, gifts or donations of any kind
+190 and to expend or use such grants, gifts or donations. A
+191 grant, gift or donation shall not be accepted by the
+192 governing board if it is subject to any condition contrary
+193 to law applicable to the charter school or other public
+194 schools, or contrary to the terms of the charter.
+195 15. In addition to any state aid remitted to charter
+196 schools under this section, the department of elementary and
+197 secondary education shall remit to any charter school an
+198 amount equal to the weighted average daily attendance of the
+199 charter school multiplied by the difference of:
+200 (1) The amount of state aid and local aid per weighted
+201 average daily attendance received by the school district in
+
+SB 373 51
+202 which the charter school is located, not including any funds
+203 remitted to charter schools in the district. For the
+204 purposes of this subdivision, the weighted average daily
+205 attendance of the school district shall not include the
+206 weighted average daily attendance of the charter schools
+207 located in the district; and
+208 (2) The amount of state aid and local aid per weighted
+209 average daily attendance of the charter school received by
+210 the charter school.
+211 16. Charter schools may adjust weighted average daily
+212 attendance pursuant to section 163.036.
+213 17. When calculating the amounts in subdivisions (1)
+214 and (2) of subsection 15 of this section, the department
+215 shall utilize the most current data to which the department
+216 has access.
+217 18. For the purposes of subsection 15 of this section:
+218 (1) The definitions contained in section 163.011,
+219 shall apply;
+220 (2) The term "local aid" shall mean all local and
+221 county revenue received, including, but not limited to, the
+222 following:
+223 (a) Property taxes and delinquent taxes;
+224 (b) Merchants' and manufacturers' tax revenues;
+225 (c) Financial institutions' tax revenues;
+226 (d) City sales tax revenue, including city sales tax
+227 collected in any city not within a county;
+228 (e) Payments in lieu of taxes; and
+229 (f) Revenues from state-assessed railroad and
+230 utilities tax;
+231 (3) The term local aid shall not be construed to
+232 include:
+
+SB 373 52
+233 (a) Charitable contributions, gifts, and grants made
+234 to school districts;
+235 (b) Interest earnings of school districts and student
+236 fees paid to school districts;
+237 (c) Debt service authorized by a public vote for the
+238 purpose of making payments on a bond issuance of a school
+239 district;
+240 (d) Proposition C revenues received for school
+241 purposes from the school district trust fund under section
+242 163.087; or
+243 (e) Any other funding solely intended for a particular
+244 school district or their respective employees, schools,
+245 foundations, or organizations;
+246 (4) The term "state aid" shall mean any revenues
+247 received pursuant to this section and sections 163.043 and
+248 163.087.
+249 19. Notwithstanding any other provision of law to the
+250 contrary, subsections 15 to 18 of this section shall be
+251 applicable to charter schools operated only in the following
+252 school districts, provided that no such school district
+253 shall be located in a county with more than one hundred
+254 fifty thousand but fewer than two hundred thousand
+255 inhabitants:
+256 (1) In a metropolitan school district;
+257 (2) In an urban school district containing most or all
+258 of a city with more than four hundred thousand inhabitants
+259 and located in more than one county; or
+260 (3) [In a school district that has been classified as
+261 unaccredited by the state board of education;
+262 (4) In a school district that has been classified as
+263 provisionally accredited by the state board of education and
+264 has received scores on its annual performance report
+
+SB 373 53
+265 consistent with a classification of provisionally accredited
+266 or unaccredited for three consecutive school years beginning
+267 with the 2012-13 accreditation year under the conditions
+268 described in paragraphs (a) and (b) of subdivision (4) of
+269 subsection 2 of section 160.400; or
+270 (5)] In a school district that has been accredited
+271 without provisions, sponsored only by the local school board
+272 under the conditions described in subdivision [(6)] (4) of
+273 subsection 2 of section 160.400.
+274 20. (1) The members of the governing board of a
+275 charter school shall be residents of the state of Missouri.
+276 (2) Any current member of a governing board of a
+277 charter school who does not meet the requirements in
+278 subdivision (1) of this subsection may complete their term.
+279 Such individual shall not be renominated as a member of the
+280 governing board on which he or she sits.
+281 21. (1) Any charter school management company
+282 operating a charter school in the state shall be a nonprofit
+283 corporation incorporated pursuant to chapter 355.
+284 (2) Notwithstanding any provision of law to the
+285 contrary, if a charter school is operated by a charter
+286 school management company, all laws and regulations that
+287 apply to employees of such charter school shall apply to the
+288 actions of any employees of the management company while
+289 they are conducting any work relating to the direct decision-
+290 making of the operation of such charter school.
+291 22. Beginning July 1, 2023, the provisions of section
+292 160.995 shall be applicable to charter schools.
+293 23. Each charter school shall publish its annual
+294 performance report on the school's website in a downloadable
+295 format.
+
+SB 373 54
+1 160.522. 1. The department of elementary and
+2 secondary education shall produce or cause to be produced,
+3 at least annually, a school accountability report card for
+4 each public school district, each public school building in
+5 a school district, and each charter school in the state.
+6 The report card shall be designed to satisfy state and
+7 federal requirements for the disclosure of statistics about
+8 students, staff, finances, academic achievement, and other
+9 indicators. The purpose of the report card shall be to
+10 provide educational statistics and accountability
+11 information for parents, taxpayers, school personnel,
+12 legislators, and the print and broadcast news media in a
+13 standardized, easily accessible form.
+14 2. (1) The department of elementary and secondary
+15 education shall develop a standard form for the school
+16 accountability report card.
+17 (2) The information reported shall include, but not be
+18 limited to, the following information reported by each
+19 school district or charter school:
+20 (a) [The most recent accreditation rating;
+21 (b)] Enrollment;
+22 [(c)] (b) Rates of pupil attendance;
+23 [(d)] (c) High school dropout rate and graduation rate;
+24 [(e)] (d) The number and rate of suspensions of ten
+25 days or longer and expulsions of pupils;
+26 [(f)] (e) The district or charter school ratio of
+27 students to administrators and students to classroom
+28 teachers;
+29 [(g)] (f) The average years of experience of
+30 professional staff and advanced degrees earned;
+
+SB 373 55
+31 [(h)] (g) Student achievement and grade-level
+32 equivalence data as measured through the statewide
+33 assessment system developed pursuant to section 160.518;
+34 [(i)] (h) Student scores on the ACT, along with the
+35 percentage of graduates taking the test;
+36 [(j)] (i) Average teachers' and administrators'
+37 salaries compared to the state averages;
+38 [(k)] (j) Average per-pupil current expenditures for
+39 the district or charter school as a whole and by attendance
+40 center as reported to the department of elementary and
+41 secondary education;
+42 [(l)] (k) The adjusted tax rate of the district or
+43 charter school;
+44 [(m)] (l) The assessed valuation of the district;
+45 [(n)] (m) The percentage of the district or charter
+46 school operating budget received from state, federal, and
+47 local sources;
+48 [(o)] (n) The percentage of students eligible for free
+49 or reduced-price lunch;
+50 [(p)] (o) Data on the percentage of students
+51 continuing their education in postsecondary programs;
+52 [(q)] (p) Information about the job placement rate for
+53 students who complete district or charter school vocational
+54 education programs;
+55 [(r)] (q) Whether the school district or charter
+56 school currently has a state-approved gifted education
+57 program; and
+58 [(s)] (r) The percentage and number of students who
+59 are currently being served in the district's or charter
+60 school's state-approved gifted education program.
+61 3. The report card shall permit the disclosure of data
+62 on a school-by-school basis, but the reporting shall not be
+
+SB 373 56
+63 personally identifiable to any student or education
+64 professional in the state.
+65 4. The report card shall identify each school or
+66 attendance center that has been identified as a priority
+67 school under sections 160.720 and 161.092. The report also
+68 shall identify attendance centers that have been categorized
+69 under federal law as needing improvement or requiring
+70 specific school improvement strategies.
+71 5. The report card shall not limit or discourage other
+72 methods of public reporting and accountability by local
+73 school districts. Districts shall provide information
+74 included in the report card to parents, community members,
+75 the print and broadcast news media, and legislators by
+76 December first annually or as soon thereafter as the
+77 information is available to the district, giving preference
+78 to methods that incorporate the reporting into substantive
+79 official communications such as student report cards. The
+80 school district shall provide a printed copy of the district-
+81 level or school-level report card to any patron upon request
+82 and shall make reasonable efforts to supply businesses such
+83 as, but not limited to, real estate and employment firms
+84 with copies or other information about the reports so that
+85 parents and businesses from outside the district who may be
+86 contemplating relocation have access.
+87 6. For purposes of completing and distributing the
+88 annual report card as prescribed in this section, a school
+89 district may include the data from a charter school located
+90 within such school district, provided the local board of
+91 education or special administrative board for such district
+92 and the charter school reach mutual agreement for the
+93 inclusion of the data from the charter school and the terms
+94 of such agreement are approved by the state board of
+
+SB 373 57
+95 education. The charter school shall not be required to be a
+96 part of the local educational agency of such school district
+97 and may maintain a separate local educational agency status.
+1 161.092. The state board of education shall:
+2 (1) Adopt rules governing its own proceedings and
+3 formulate policies for the guidance of the commissioner of
+4 education and the department of elementary and secondary
+5 education;
+6 (2) Carry out the educational policies of the state
+7 relating to public schools that are provided by law and
+8 supervise instruction in the public schools. For purposes
+9 of this section, "supervise instruction" shall be defined to
+10 include the following activities: approving the plan of
+11 organization for the department of elementary and secondary
+12 education; overseeing and accrediting educator preparation
+13 programs in collaboration with the coordinating board for
+14 higher education; developing and adopting policies, rules,
+15 and regulations pertaining to programs under the state board
+16 of education's direct supervision; developing the annual
+17 budget for the state board of education, the department of
+18 elementary and secondary education, and the school funding
+19 formula; collecting, analyzing, and publicly reporting and
+20 storing aggregate student test data from each school
+21 district of the state; reviewing the educational needs of
+22 the state and developing reports for submission to the joint
+23 committee on education; monitoring the condition,
+24 management, and performance of state schools for students
+25 with special needs; generating reports of findings as
+26 required under subdivisions (9) and (10) of this section;
+27 reviewing appeals of decisions of the commissioner of
+28 education; formally authorizing grant applications developed
+29 by the department of elementary and secondary education as
+
+SB 373 58
+30 well as all private donations, and reporting all financial
+31 transactions to the joint committee on education; and
+32 evaluating the performance of the commissioner of
+33 education's management of the department of elementary and
+34 secondary education;
+35 (3) Direct the investment of all moneys received by
+36 the state to be applied to the capital of any permanent fund
+37 established for the support of public education within the
+38 jurisdiction of the department of elementary and secondary
+39 education and see that the funds are applied to the branches
+40 of educational interest of the state that by grant, gift,
+41 devise or law they were originally intended, and if
+42 necessary institute suit for and collect the funds and
+43 return them to their legitimate channels;
+44 (4) Cause to be assembled information which will
+45 reflect continuously the condition and management of the
+46 public schools of the state;
+47 (5) Require of county clerks or treasurers, boards of
+48 education or other school officers, recorders and treasurers
+49 of cities, towns and villages, copies of all records
+50 required to be made by them and all other information in
+51 relation to the funds and condition of schools and the
+52 management thereof that is deemed necessary;
+53 (6) Provide blanks suitable for use by officials in
+54 reporting the information required by the board;
+55 (7) When conditions demand, cause the laws relating to
+56 schools to be published in a separate volume, with pertinent
+57 notes and comments, for the guidance of those charged with
+58 the execution of the laws;
+59 (8) Grant, without fee except as provided in section
+60 168.021, certificates of qualification and licenses to teach
+61 in any of the public schools of the state, establish
+
+SB 373 59
+62 requirements therefor, formulate regulations governing the
+63 issuance thereof, and cause the certificates to be revoked
+64 for the reasons and in the manner provided in section
+65 168.071;
+66 (9) [Classify the public schools of the state, subject
+67 to limitations provided by law and subdivision (14) of this
+68 section, establish requirements for the schools of each
+69 class, and formulate rules governing the inspection and
+70 accreditation of schools preparatory to classification, with
+71 such requirements taking effect not less than two years from
+72 the date of adoption of the proposed rule by the state board
+73 of education, provided that this condition shall not apply
+74 to any requirement for which a time line for adoption is
+75 mandated in either federal or state law. Such rules shall
+76 include a process to allow any district that is accredited
+77 without provision that does not meet the state board's
+78 promulgated criteria for a classification designation of
+79 accredited with distinction to propose alternative criteria
+80 to the state board to be classified as accredited with
+81 distinction;
+82 (10)] Make an annual report on or before the first
+83 Wednesday after the first day of January to the general
+84 assembly or, when it is not in session, to the governor for
+85 publication and transmission to the general assembly. The
+86 report shall be for the last preceding school year, and
+87 shall include:
+88 (a) A statement of the number of public schools in the
+89 state, the number of pupils attending the schools, their
+90 sex, and the branches taught;
+91 (b) A statement of the number of teachers employed,
+92 their sex, their professional training, and their average
+93 salary;
+
+SB 373 60
+94 (c) A statement of the receipts and disbursements of
+95 public school funds of every description, their sources, and
+96 the purposes for which they were disbursed;
+97 (d) Suggestions for the improvement of public schools;
+98 and
+99 (e) Any other information relative to the educational
+100 interests of the state that the law requires or the board
+101 deems important;
+102 [(11)] (10) Make an annual report to the general
+103 assembly and the governor concerning coordination with other
+104 agencies and departments of government that support family
+105 literacy programs and other services which influence
+106 educational attainment of children of all ages;
+107 [(12)] (11) Require from the chief officer of each
+108 division of the department of elementary and secondary
+109 education, on or before the thirty-first day of August of
+110 each year, reports containing information the board deems
+111 important and desires for publication;
+112 [(13)] (12) Cause fifty copies of its annual report to
+113 be reserved for the use of each division of the state
+114 department of elementary and secondary education, and ten
+115 copies for preservation in the state library;
+116 [(14) Promulgate rules under which the board shall
+117 classify the public schools of the state; provided that the
+118 appropriate scoring guides, instruments, and procedures used
+119 in determining the accreditation status of a district shall
+120 be subject to a public meeting upon notice in a newspaper of
+121 general circulation in each of the three most populous
+122 cities in the state and also a newspaper that is a certified
+123 minority business enterprise or woman-owned business
+124 enterprise in each of the two most populous cities in the
+125 state, and notice to each district board of education, each
+
+SB 373 61
+126 superintendent of a school district, and to the speaker of
+127 the house of representatives, the president pro tem of the
+128 senate, and the members of the joint committee on education,
+129 at least fourteen days in advance of the meeting, which
+130 shall be conducted by the department of elementary and
+131 secondary education not less than ninety days prior to their
+132 application in accreditation, with all comments received to
+133 be reported to the state board of education;
+134 (15)] (13) Have other powers and duties prescribed by
+135 law.
+1 161.101. 1. The Missouri school improvement program
+2 or successor [accreditation] program shall not use a scoring
+3 rubric on performance that requires a score for parents as
+4 teachers; except that, if on review deficiencies are noted,
+5 such deficiencies shall be listed as an area of concern.
+6 2. The scoring rubric for advanced placement courses
+7 in the Missouri school improvement program or successor
+8 [accreditation] program shall recognize the difficulty of
+9 providing such courses in districts that have a sparse
+10 population. The department of elementary and secondary
+11 education shall develop such a rubric, taking into account
+12 population density in districts and localized teacher
+13 shortages in academic specializations, and differentially
+14 rewarding districts for accomplishing delivery of such
+15 courses through electronic media under such circumstances.
+1 161.855. 1. By October 1, 2014, the state board of
+2 education shall convene work groups composed of education
+3 professionals to develop and recommend academic performance
+4 standards. The work groups shall be composed of individuals
+5 as provided in section 160.514. The state board of
+6 education and the work groups shall follow the procedures
+7 and conduct the public hearings required by section
+
+SB 373 62
+8 160.514. The state board of education shall convene
+9 separate work groups for the following subject areas:
+10 English language arts; mathematics; science; and history and
+11 governments. For each of these four subject areas, the
+12 state board of education shall convene two separate work
+13 groups, one work group for grades kindergarten through five
+14 and another work group for grades six through twelve.
+15 2. The work groups shall develop and recommend
+16 academic performance standards to the state board of
+17 education by October 1, 2015. The work groups shall report
+18 on their progress in developing the academic performance
+19 standards to the president pro tempore of the senate and the
+20 speaker of the house of representatives on a monthly basis.
+21 3. The state board of education shall adopt and
+22 implement academic performance standards beginning in the
+23 2016-17 school year. The state board of education shall
+24 align the statewide assessment system to the academic
+25 performance standards as needed.
+26 4. The department of elementary and secondary
+27 education shall pilot assessments from the Smarter Balanced
+28 Assessment Consortium during the 2014-15 school year.
+29 Notwithstanding any rules adopted by the state board of
+30 education or the department of elementary and secondary
+31 education in place on August 28, 2014, for the 2014-15
+32 school year, and at any time the state board of education or
+33 the department of elementary and secondary education
+34 implements a new statewide assessment system, develops new
+35 academic performance standards, or makes changes to the
+36 Missouri school improvement program, the first year of such
+37 statewide assessment system and performance indicators shall
+38 be utilized as a pilot year for the purposes of calculating
+39 a district's annual performance report under the Missouri
+
+SB 373 63
+40 school improvement program. The results of a statewide
+41 pilot shall not be used [to lower a public school district's
+42 accreditation or] for a teacher's evaluation.
+43 5. Any person performing work for a school district or
+44 charter school for which teacher certification or
+45 administrator certification is regularly required under the
+46 laws relating to the certification of teachers or
+47 administrators shall be an employee of the school district
+48 or charter school. All evaluations of any such person shall
+49 be maintained in the teacher's or administrator's personnel
+50 file and shall not be shared with any state or federal
+51 agency.
+1 162.621. [1.] The board of education shall have
+2 general and supervising control, government and management
+3 of the public schools and public school property of the
+4 district in the city and shall exercise generally all powers
+5 in the administration of the public school system therein.
+6 The board of education has all the powers of other school
+7 districts under the laws of this state except as herein
+8 provided and shall perform all duties required by general
+9 laws of school districts so far as they are applicable to
+10 the public school affairs of the city and are consistent
+11 with this law. It shall appoint the officers, agents and
+12 employees it deems necessary and proper and fix their
+13 compensation. The board of education may:
+14 (1) Make, amend and repeal rules and bylaws for its
+15 meetings and proceedings, for the government, regulation and
+16 management of the public schools and school property in the
+17 city, for the transaction of its business, and the
+18 examination, qualification and employment of teachers, which
+19 rules and bylaws are binding on the board of education and
+20 all parties dealing with it until formally repealed;
+
+SB 373 64
+21 (2) Fix the time of its meetings;
+22 (3) Provide for special and standing committees;
+23 (4) Levy taxes authorized by law for school purposes;
+24 (5) Invest the funds of the district;
+25 (6) Purchase and hold all property, real and personal,
+26 deemed by it necessary for the purposes of public education;
+27 (7) Build and construct improvements for such
+28 purposes, and sell the same;
+29 (8) Provide for the gratuitous transportation of
+30 pupils to and from schools in cases where by reason of
+31 special circumstances pupils are required to attend schools
+32 at unusual distances from their residences.
+33 [2. Except as otherwise provided in this subsection,
+34 the powers granted in subsection 1 of this section shall be
+35 vested, in the manner provided in section 162.1100, in the
+36 special administrative board of the transitional school
+37 district containing the city not within a county if the
+38 school district loses its accreditation from the state board
+39 of education. Thereafter, such powers shall immediately
+40 revert to the board of directors of the school district for
+41 any period of time for which no transitional school district
+42 containing the city not within a county is in existence.
+43 The board of directors of the school district shall, at all
+44 times, retain auditing and public reporting powers.]
+1 163.011. As used in this chapter unless the context
+2 requires otherwise:
+3 (1) "Adjusted operating levy", the sum of tax rates
+4 for the current year for teachers' and incidental funds for
+5 a school district as reported to the proper officer of each
+6 county pursuant to section 164.011;
+7 (2) "Average daily attendance", the quotient or the
+8 sum of the quotients obtained by dividing the total number
+
+SB 373 65
+9 of hours attended in a term by resident pupils between the
+10 ages of five and twenty-one by the actual number of hours
+11 school was in session in that term. To the average daily
+12 attendance of the following school term shall be added the
+13 full-time equivalent average daily attendance of summer
+14 school students. "Full-time equivalent average daily
+15 attendance of summer school students" shall be computed by
+16 dividing the total number of hours, except for physical
+17 education hours that do not count as credit toward
+18 graduation for students in grades nine, ten, eleven, and
+19 twelve, attended by all summer school pupils by the number
+20 of hours required in section 160.011 in the school term.
+21 For purposes of determining average daily attendance under
+22 this subdivision, the term "resident pupil" shall include
+23 all children between the ages of five and twenty-one who are
+24 residents of the school district and who are attending
+25 kindergarten through grade twelve in such district. If a
+26 child is attending school in a district other than the
+27 district of residence and the child's parent is teaching in
+28 the school district or is a regular employee of the school
+29 district which the child is attending, then such child shall
+30 be considered a resident pupil of the school district which
+31 the child is attending for such period of time when the
+32 district of residence is not otherwise liable for tuition.
+33 Average daily attendance for students below the age of five
+34 years for which a school district may receive state aid
+35 based on such attendance shall be computed as regular school
+36 term attendance unless otherwise provided by law;
+37 (3) "Current operating expenditures":
+38 (a) For the fiscal year 2007 calculation, current
+39 operating expenditures shall be calculated using data from
+40 fiscal year 2004 and shall be calculated as all expenditures
+
+SB 373 66
+41 for instruction and support services except capital outlay
+42 and debt service expenditures minus the revenue from federal
+43 categorical sources; food service; student activities;
+44 categorical payments for transportation costs pursuant to
+45 section 163.161; state reimbursements for early childhood
+46 special education; the career ladder entitlement for the
+47 district, as provided for in sections 168.500 to 168.515;
+48 the vocational education entitlement for the district, as
+49 provided for in section 167.332; and payments from other
+50 districts;
+51 (b) In every fiscal year subsequent to fiscal year
+52 2007, current operating expenditures shall be the amount in
+53 paragraph (a) of this subdivision plus any increases in
+54 state funding pursuant to sections 163.031 and 163.043
+55 subsequent to fiscal year 2005, not to exceed five percent,
+56 per recalculation, of the state revenue received by a
+57 district in the 2004-05 school year from the foundation
+58 formula, line 14, gifted, remedial reading, exceptional
+59 pupil aid, fair share, and free textbook payments for any
+60 district from the first preceding calculation of the state
+61 adequacy target;
+62 (4) "District's tax rate ceiling", the highest tax
+63 rate ceiling in effect subsequent to the 1980 tax year or
+64 any subsequent year. Such tax rate ceiling shall not
+65 contain any tax levy for debt service;
+66 (5) "Dollar-value modifier", an index of the relative
+67 purchasing power of a dollar, calculated as one plus fifteen
+68 percent of the difference of the regional wage ratio minus
+69 one, provided that the dollar value modifier shall not be
+70 applied at a rate less than 1.0:
+71 (a) "County wage per job", the total county wage and
+72 salary disbursements divided by the total county wage and
+
+SB 373 67
+73 salary employment for each county and the City of St. Louis
+74 as reported by the Bureau of Economic Analysis of the United
+75 States Department of Commerce for the fourth year preceding
+76 the payment year;
+77 (b) "Regional wage per job":
+78 a. The total Missouri wage and salary disbursements of
+79 the metropolitan area as defined by the Office of Management
+80 and Budget divided by the total Missouri metropolitan wage
+81 and salary employment for the metropolitan area for the
+82 county signified in the school district number or the City
+83 of St. Louis, as reported by the Bureau of Economic Analysis
+84 of the United States Department of Commerce for the fourth
+85 year preceding the payment year and recalculated upon every
+86 decennial census to incorporate counties that are newly
+87 added to the description of metropolitan areas; or if no
+88 such metropolitan area is established, then:
+89 b. The total Missouri wage and salary disbursements of
+90 the micropolitan area as defined by the Office of Management
+91 and Budget divided by the total Missouri micropolitan wage
+92 and salary employment for the micropolitan area for the
+93 county signified in the school district number, as reported
+94 by the Bureau of Economic Analysis of the United States
+95 Department of Commerce for the fourth year preceding the
+96 payment year, if a micropolitan area for such county has
+97 been established and recalculated upon every decennial
+98 census to incorporate counties that are newly added to the
+99 description of micropolitan areas; or
+100 c. If a county is not part of a metropolitan or
+101 micropolitan area as established by the Office of Management
+102 and Budget, then the county wage per job, as defined in
+103 paragraph (a) of this subdivision, shall be used for the
+104 school district, as signified by the school district number;
+
+SB 373 68
+105 (c) "Regional wage ratio", the ratio of the regional
+106 wage per job divided by the state median wage per job;
+107 (d) "State median wage per job", the fifty-eighth
+108 highest county wage per job;
+109 (6) "Free and reduced price lunch pupil count", for
+110 school districts not eligible for and those that do not
+111 choose the USDA Community Eligibility Option, the number of
+112 pupils eligible for free and reduced price lunch on the last
+113 Wednesday in January for the preceding school year who were
+114 enrolled as students of the district, as approved by the
+115 department in accordance with applicable federal
+116 regulations. For eligible school districts that choose the
+117 USDA Community Eligibility Option, the free and reduced
+118 price lunch pupil count shall be the percentage of free and
+119 reduced price lunch students calculated as eligible on the
+120 last Wednesday in January of the most recent school year
+121 that included household applications to determine free and
+122 reduced price lunch count multiplied by the district's
+123 average daily attendance figure;
+124 (7) "Free and reduced price lunch threshold" shall be
+125 calculated by dividing the total free and reduced price
+126 lunch pupil count of every performance district that falls
+127 entirely above the bottom five percent and entirely below
+128 the top five percent of average daily attendance, when such
+129 districts are rank-ordered based on their current operating
+130 expenditures per average daily attendance, by the total
+131 average daily attendance of all included performance
+132 districts;
+133 (8) "Limited English proficiency pupil count", the
+134 number in the preceding school year of pupils aged three
+135 through twenty-one enrolled or preparing to enroll in an
+136 elementary school or secondary school who were not born in
+
+SB 373 69
+137 the United States or whose native language is a language
+138 other than English or are Native American or Alaskan native,
+139 or a native resident of the outlying areas, and come from an
+140 environment where a language other than English has had a
+141 significant impact on such individuals' level of English
+142 language proficiency, or are migratory, whose native
+143 language is a language other than English, and who come from
+144 an environment where a language other than English is
+145 dominant; and have difficulties in speaking, reading,
+146 writing, or understanding the English language sufficient to
+147 deny such individuals the ability to meet the state's
+148 proficient level of achievement on state assessments
+149 described in Public Law 107-10, the ability to achieve
+150 successfully in classrooms where the language of instruction
+151 is English, or the opportunity to participate fully in
+152 society;
+153 (9) "Limited English proficiency threshold" shall be
+154 calculated by dividing the total limited English proficiency
+155 pupil count of every performance district that falls
+156 entirely above the bottom five percent and entirely below
+157 the top five percent of average daily attendance, when such
+158 districts are rank-ordered based on their current operating
+159 expenditures per average daily attendance, by the total
+160 average daily attendance of all included performance
+161 districts;
+162 (10) "Local effort":
+163 (a) For the fiscal year 2007 calculation, local effort
+164 shall be computed as the equalized assessed valuation of the
+165 property of a school district in calendar year 2004 divided
+166 by one hundred and multiplied by the performance levy less
+167 the percentage retained by the county assessor and collector
+168 plus one hundred percent of the amount received in fiscal
+
+SB 373 70
+169 year 2005 for school purposes from intangible taxes, fines,
+170 escheats, payments in lieu of taxes and receipts from state-
+171 assessed railroad and utility tax, one hundred percent of
+172 the amount received for school purposes pursuant to the
+173 merchants' and manufacturers' taxes under sections 150.010
+174 to 150.370, one hundred percent of the amounts received for
+175 school purposes from federal properties under sections
+176 12.070 and 12.080 except when such amounts are used in the
+177 calculation of federal impact aid pursuant to P.L. 81-874,
+178 fifty percent of Proposition C revenues received for school
+179 purposes from the school district trust fund under section
+180 163.087, and one hundred percent of any local earnings or
+181 income taxes received by the district for school purposes.
+182 Under this paragraph, for a special district established
+183 under sections 162.815 to 162.940 in a county with a charter
+184 form of government and with more than one million
+185 inhabitants, a tax levy of zero shall be utilized in lieu of
+186 the performance levy for the special school district;
+187 (b) In every year subsequent to fiscal year 2007,
+188 local effort shall be the amount calculated under paragraph
+189 (a) of this subdivision plus any increase in the amount
+190 received for school purposes from fines. If a district's
+191 assessed valuation has decreased subsequent to the
+192 calculation outlined in paragraph (a) of this subdivision,
+193 the district's local effort shall be calculated using the
+194 district's current assessed valuation in lieu of the
+195 assessed valuation utilized in the calculation outlined in
+196 paragraph (a) of this subdivision. When a change in a
+197 school district's boundary lines occurs because of a
+198 boundary line change, annexation, attachment, consolidation,
+199 reorganization, or dissolution under section 162.071,
+200 162.081, sections 162.171 to 162.201, section 162.221,
+
+SB 373 71
+201 162.223, 162.431, 162.441, or 162.451, or in the event that
+202 a school district assumes any territory from a district that
+203 ceases to exist for any reason, the department of elementary
+204 and secondary education shall make a proper adjustment to
+205 each affected district's local effort, so that each
+206 district's local effort figure conforms to the new boundary
+207 lines of the district. The department shall compute the
+208 local effort figure by applying the calendar year 2004
+209 assessed valuation data to the new land areas resulting from
+210 the boundary line change, annexation, attachment,
+211 consolidation, reorganization, or dissolution and otherwise
+212 follow the procedures described in this subdivision;
+213 (11) "Membership" shall be the average of:
+214 (a) The number of resident full-time students and the
+215 full-time equivalent number of part-time students who were
+216 enrolled in the public schools of the district on the last
+217 Wednesday in September of the previous year and who were in
+218 attendance one day or more during the preceding ten school
+219 days; and
+220 (b) The number of resident full-time students and the
+221 full-time equivalent number of part-time students who were
+222 enrolled in the public schools of the district on the last
+223 Wednesday in January of the previous year and who were in
+224 attendance one day or more during the preceding ten school
+225 days, plus the full-time equivalent number of summer school
+226 pupils. "Full-time equivalent number of part-time students"
+227 is determined by dividing the total number of hours for
+228 which all part-time students are enrolled by the number of
+229 hours in the school term. "Full-time equivalent number of
+230 summer school pupils" is determined by dividing the total
+231 number of hours for which all summer school pupils were
+232 enrolled by the number of hours required pursuant to section
+
+SB 373 72
+233 160.011 in the school term. Only students eligible to be
+234 counted for average daily attendance shall be counted for
+235 membership;
+236 (12) "Operating levy for school purposes", the sum of
+237 tax rates levied for teachers' and incidental funds plus the
+238 operating levy or sales tax equivalent pursuant to section
+239 162.1100 of any transitional school district containing the
+240 school district, in the payment year, not including any
+241 equalized operating levy for school purposes levied by a
+242 special school district in which the district is located;
+243 (13) "Performance district", any district that has met
+244 performance standards and indicators as established by the
+245 department of elementary and secondary education [for
+246 purposes of accreditation under section 161.092] and as
+247 reported on the final annual performance report for that
+248 district each year; for calculations to be utilized for
+249 payments in fiscal years subsequent to fiscal year 2018, the
+250 number of performance districts shall not exceed twenty-five
+251 percent of all public school districts;
+252 (14) "Performance levy", three dollars and forty-three
+253 cents;
+254 (15) "School purposes" pertains to teachers' and
+255 incidental funds;
+256 (16) "Special education pupil count", the number of
+257 public school students with a current individualized
+258 education program or services plan and receiving services
+259 from the resident district as of December first of the
+260 preceding school year, except for special education services
+261 provided through a school district established under
+262 sections 162.815 to 162.940 in a county with a charter form
+263 of government and with more than one million inhabitants, in
+264 which case the sum of the students in each district within
+
+SB 373 73
+265 the county exceeding the special education threshold of each
+266 respective district within the county shall be counted
+267 within the special district and not in the district of
+268 residence for purposes of distributing the state aid derived
+269 from the special education pupil count;
+270 (17) "Special education threshold" shall be calculated
+271 by dividing the total special education pupil count of every
+272 performance district that falls entirely above the bottom
+273 five percent and entirely below the top five percent of
+274 average daily attendance, when such districts are rank-
+275 ordered based on their current operating expenditures per
+276 average daily attendance, by the total average daily
+277 attendance of all included performance districts;
+278 (18) "State adequacy target", the sum of the current
+279 operating expenditures of every performance district that
+280 falls entirely above the bottom five percent and entirely
+281 below the top five percent of average daily attendance, when
+282 such districts are rank-ordered based on their current
+283 operating expenditures per average daily attendance, divided
+284 by the total average daily attendance of all included
+285 performance districts. The department of elementary and
+286 secondary education shall first calculate the state adequacy
+287 target for fiscal year 2007 and recalculate the state
+288 adequacy target every two years using the most current
+289 available data. The recalculation shall never result in a
+290 decrease from the state adequacy target as calculated for
+291 fiscal years 2017 and 2018 and any state adequacy target
+292 figure calculated subsequent to fiscal year 2018. Should a
+293 recalculation result in an increase in the state adequacy
+294 target amount, fifty percent of that increase shall be
+295 included in the state adequacy target amount in the year of
+296 recalculation, and fifty percent of that increase shall be
+
+SB 373 74
+297 included in the state adequacy target amount in the
+298 subsequent year. The state adequacy target may be adjusted
+299 to accommodate available appropriations as provided in
+300 subsection 7 of section 163.031;
+301 (19) "Teacher", any teacher, teacher-secretary,
+302 substitute teacher, supervisor, principal, supervising
+303 principal, superintendent or assistant superintendent,
+304 school nurse, social worker, counselor or librarian who
+305 shall, regularly, teach or be employed for no higher than
+306 grade twelve more than one-half time in the public schools
+307 and who is certified under the laws governing the
+308 certification of teachers in Missouri;
+309 (20) "Weighted average daily attendance":
+310 (a) For fiscal years prior to the 2026 fiscal year,
+311 paragraph (g) of this subdivision;
+312 (b) For the 2026 fiscal year, the sum of nine-tenths
+313 multiplied by paragraph (g) of this subdivision plus one-
+314 tenth multiplied by the weighted membership;
+315 (c) For the 2027 fiscal year, the sum of eight-tenths
+316 multiplied by paragraph (g) of this subdivision plus two-
+317 tenths multiplied by the weighted membership;
+318 (d) For the 2028 fiscal year, the sum of seven-tenths
+319 multiplied by paragraph (g) of this subdivision plus three-
+320 tenths multiplied by the weighted membership;
+321 (e) For the 2029 fiscal year, the sum of six-tenths
+322 multiplied by paragraph (g) of this subdivision plus four-
+323 tenths multiplied by the weighted membership;
+324 (f) For the 2030 fiscal year and all subsequent fiscal
+325 years, the sum of five-tenths multiplied by paragraph (g) of
+326 this subdivision plus five-tenths multiplied by the weighted
+327 membership;
+
+SB 373 75
+328 (g) The average daily attendance plus the product of
+329 twenty-five hundredths multiplied by the free and reduced
+330 price lunch pupil count that exceeds the free and reduced
+331 price lunch threshold, plus the product of seventy-five
+332 hundredths multiplied by the number of special education
+333 pupil count that exceeds the special education threshold,
+334 plus the product of six-tenths multiplied by the number of
+335 limited English proficiency pupil count that exceeds the
+336 limited English proficiency threshold. For special
+337 districts established under sections 162.815 to 162.940 in a
+338 county with a charter form of government and with more than
+339 one million inhabitants, weighted average daily attendance
+340 shall be the average daily attendance plus the product of
+341 twenty-five hundredths multiplied by the free and reduced
+342 price lunch pupil count that exceeds the free and reduced
+343 price lunch threshold, plus the product of seventy-five
+344 hundredths multiplied by the sum of the special education
+345 pupil count that exceeds the threshold for each county
+346 district, plus the product of six-tenths multiplied by the
+347 limited English proficiency pupil count that exceeds the
+348 limited English proficiency threshold. None of the
+349 districts comprising a special district established under
+350 sections 162.815 to 162.940 in a county with a charter form
+351 of government and with more than one million inhabitants,
+352 shall use any special education pupil count in calculating
+353 their weighted average daily attendance;
+354 (21) "Weighted membership", the membership plus the
+355 product of twenty-five hundredths multiplied by the free and
+356 reduced price lunch pupil count that exceeds the free and
+357 reduced price lunch threshold, plus the product of seventy-
+358 five hundredths multiplied by the number of special
+359 education pupil count that exceeds the special education
+
+SB 373 76
+360 threshold, plus the product of six-tenths multiplied by the
+361 number of limited English proficiency pupil count that
+362 exceeds the limited English proficiency threshold. For
+363 special districts established under sections 162.815 to
+364 162.940 in a county with more than one million inhabitants,
+365 weighted membership shall be the membership plus the product
+366 of twenty-five hundredths multiplied by the free and reduced
+367 price lunch pupil count that exceeds the free and reduced
+368 price lunch threshold, plus the product of seventy-five
+369 hundredths multiplied by the sum of the special education
+370 pupil count that exceeds the threshold for each county
+371 district, plus the product of six-tenths multiplied by the
+372 limited English proficiency pupil count that exceeds the
+373 limited English proficiency threshold. None of the
+374 districts comprising a special district established under
+375 sections 162.815 to 162.940 in a county with more than one
+376 million inhabitants shall use any special education pupil
+377 count in calculating their weighted membership.
+1 166.300. 1. As used in this section, the following
+2 words and phrases shall mean:
+3 (1) "Capital improvement projects", expenditures for
+4 lands or existing buildings, improvements of grounds,
+5 construction of buildings, additions to buildings,
+6 remodeling of buildings and initial equipment purchases;
+7 (2) "School facility", a structure dedicated primarily
+8 to housing teachers and students in the instructional
+9 process, but shall not include buildings dedicated primarily
+10 to administrative and support functions within the school.
+11 2. There is hereby created a revolving fund to be
+12 known as the "School Building Revolving Fund". All
+13 forfeitures of assets transferred pursuant to section
+14 166.131, all gifts and bequests to such fund, and such
+
+SB 373 77
+15 moneys as may be appropriated to the fund shall be deposited
+16 into the school building revolving fund; except that no more
+17 than four hundred forty million dollars, in the aggregate,
+18 shall be transferred to the fund. After a fund balance has
+19 been established by prior years' deposits and interest,
+20 school districts may submit applications for lease purchases
+21 from the revolving fund for specific projects consistent
+22 with rules and regulations of the state board of education
+23 and subsection 3 of this section, except that no school
+24 district may be permitted to enter into a lease purchase
+25 from the school building revolving fund without first
+26 submitting a long-range capital improvements plan.
+27 3. To be eligible for a lease purchase authorized by
+28 this section:
+29 (1) A school district shall meet the minimum criteria
+30 for state aid and for increases in state aid established
+31 pursuant to section 163.021;
+32 (2) A school district shall provide a program [which
+33 is accredited by the state board of education] for grades
+34 kindergarten through twelve or for grades kindergarten
+35 through eight; and
+36 (3) A school district shall have an equalized,
+37 assessed valuation per eligible pupil for the preceding year
+38 which is less than the statewide average equalized, assessed
+39 valuation per eligible pupil for the preceding year; and
+40 (4) A school district shall have a bonded indebtedness
+41 which is no less than ninety percent of the constitutional
+42 limitation on indebtedness pursuant to Section 26(b) of
+43 Article VI of the Constitution of Missouri.
+44 4. Lease purchase applications shall be funded, as
+45 funds allow, first for all applications pursuant to
+46 subdivision (1) of this subsection and then for applications
+
+SB 373 78
+47 pursuant to subdivision (2) of this subsection and then for
+48 applications pursuant to subdivision (3) of this subsection,
+49 and for funding of applications pursuant to a particular
+50 subdivision, applications shall be funded in the order that
+51 the applications are received by the department. If two or
+52 more applications are received on the same day, the district
+53 with the lowest appraised valuation per pupil shall be given
+54 priority. Ranking of the applications for offering of lease
+55 purchases shall be done in the following order:
+56 (1) Districts with capital replacement costs in excess
+57 of insurance proceeds due to facility destruction caused by
+58 fire or natural disaster shall be ranked on the basis of
+59 percentage of bonding capacity;
+60 (2) Districts with a cumulative percentage growth in
+61 fall membership for the third through the fifth preceding
+62 years in excess of twelve percent and which have a bonded
+63 indebtedness which is no less than ninety percent of the
+64 constitutional limitation on indebtedness pursuant to
+65 Section 26(b) of Article VI of the Constitution of Missouri;
+66 and
+67 (3) Districts with an equalized assessed valuation per
+68 pupil which is less than the statewide average equalized
+69 assessed valuation per pupil and which have a bonded
+70 indebtedness which is no less than ninety percent of the
+71 constitutional limitation on indebtedness pursuant to
+72 Section 26(b) of Article VI of the Constitution of Missouri.
+73 5. When building replacement is caused by fire or
+74 natural disaster, the requirement for a school district to
+75 have a long-range capital improvements plan may be waived by
+76 the state board of education.
+77 6. Each school district participating in a lease
+78 purchase from the school building revolving fund shall repay
+
+SB 373 79
+79 such lease purchase in no more than ten annual payments made
+80 on or before June thirtieth of each year. The first such
+81 payment shall be due and payable on June thirtieth of the
+82 first full fiscal year following receipt of lease purchase
+83 proceeds. Lease purchase repayments shall be immediately
+84 deposited to the school building revolving fund by the
+85 department. Interest charged to the school district shall
+86 not exceed three percent.
+87 7. Any school district which fails to obligate the
+88 full amount of a loan from the school building revolving
+89 fund for the allowable lease purchase must return the
+90 unobligated amount plus interest earned to the department no
+91 later than June thirtieth of the second full fiscal year
+92 after receipt of loan proceeds.
+93 8. If a school district fails to make an annual
+94 payment to the school building revolving fund after notice
+95 of nonpayment by the department, members of the board of
+96 education and the school district's superintendent shall
+97 have violated section 162.091 and the attorney general of
+98 the state of Missouri shall be notified by the state board
+99 of education to begin prosecution procedures.
+100 9. All property purchased pursuant to a lease purchase
+101 from the school building revolving fund shall remain the
+102 property of the state until such time as the lease purchase
+103 has been fully repaid pursuant to this section. If a school
+104 district does not make an annual payment to the school
+105 building revolving fund after notice of nonpayment by the
+106 department, the state board of education may, if the
+107 delinquency exceeds one hundred eighty days, take possession
+108 of the property. As a part of the lease purchase agreement,
+109 the school district shall agree to assume all costs,
+110 obligations and liabilities for or arising out of
+
+SB 373 80
+111 establishment, operation and maintenance of the lease
+112 purchase property. Other provisions of law to the contrary
+113 notwithstanding, neither the state nor any state agency
+114 shall have any obligation for such costs, obligations or
+115 liabilities unless and until the state board of education
+116 takes possession of the property pursuant to this subsection
+117 upon a school district's failure to make annual payments as
+118 required in the lease purchase agreement.
+119 10. Any unobligated cash balance in the school
+120 building revolving fund as of the effective date of this
+121 act, shall be transferred to aid the public schools of this
+122 state pursuant to section 163.031. Any and all deposits
+123 made to the school building revolving fund after August 28,
+124 2003, shall be immediately transferred to the state school
+125 moneys fund, pursuant to section 166.051.
+1 167.131. 1. The board of education of each district
+2 in this state that does not maintain a high school offering
+3 work through the twelfth grade shall pay tuition as
+4 calculated by the receiving district under subsection 2 of
+5 this section and provide transportation consistent with the
+6 provisions of section 167.241 for each pupil resident
+7 therein who has completed the work of the highest grade
+8 offered in the schools of the district and who attends [an
+9 accredited] a public high school in another district of the
+10 same or an adjoining county.
+11 2. The rate of tuition to be charged by the district
+12 attended and paid by the sending district is the per pupil
+13 cost of maintaining the district's grade level grouping
+14 which includes the school attended. The cost of maintaining
+15 a grade level grouping shall be determined by the board of
+16 education of the district but in no case shall it exceed all
+17 amounts spent for teachers' wages, incidental purposes, debt
+
+SB 373 81
+18 service, maintenance and replacements. The term "debt
+19 service", as used in this section, means expenditures for
+20 the retirement of bonded indebtedness and expenditures for
+21 interest on bonded indebtedness. Per pupil cost of the
+22 grade level grouping shall be determined by dividing the
+23 cost of maintaining the grade level grouping by the average
+24 daily pupil attendance. If there is disagreement as to the
+25 amount of tuition to be paid, the facts shall be submitted
+26 to the state board of education, and its decision in the
+27 matter shall be final. Subject to the limitations of this
+28 section, each pupil shall be free to attend the public
+29 school of his or her choice.
+1 167.241. 1. Except as otherwise provided under this
+2 section, transportation for pupils whose tuition the
+3 district of residence is required to pay by section 167.131
+4 or who are assigned as provided in section 167.121 shall be
+5 provided by the district of residence.
+6 2. In the case of pupils covered by section 167.131,
+7 the district of residence shall be required to provide
+8 transportation only to school districts [accredited by the
+9 state board of education pursuant to the authority of the
+10 state board of education to classify schools as established
+11 in section 161.092, and those school districts] designated
+12 by the board of education of the district of residence.
+13 [3. (1) For purposes of this subsection, "approved
+14 charter school" has the same meaning given to the term under
+15 section 167.895.
+16 (2) For pupils covered by section 167.895, the
+17 district of residence shall be required to provide
+18 transportation only to school districts or approved charter
+19 schools designated by the department of elementary and
+20 secondary education or its designee. For pupils covered by
+
+SB 373 82
+21 section 167.895, the department of elementary and secondary
+22 education or its designee shall designate at least one
+23 accredited district or approved charter school to which the
+24 district of residence shall provide transportation. If the
+25 designated district or charter school reaches full student
+26 capacity and is unable to receive additional students, the
+27 department of elementary and secondary education or its
+28 designee shall designate at least one additional accredited
+29 district or approved charter school to which the district of
+30 residence shall provide transportation.]
+1 [162.081. 1. Whenever any school district
+2 in this state fails or refuses in any school
+3 year to provide for the minimum school term
+4 required by section 163.021 or is classified
+5 unaccredited, the state board of education
+6 shall, upon a district's initial classification
+7 or reclassification as unaccredited:
+8 (1) Review the governance of the district
+9 to establish the conditions under which the
+10 existing school board shall continue to govern;
+11 or
+12 (2) Determine the date the district shall
+13 lapse and determine an alternative governing
+14 structure for the district.
+15 2. If at the time any school district in
+16 this state shall be classified as unaccredited,
+17 the department of elementary and secondary
+18 education shall conduct at least two public
+19 hearings at a location in the unaccredited
+20 school district regarding the accreditation
+21 status of the school district. The hearings
+22 shall provide an opportunity to convene
+23 community resources that may be useful or
+24 necessary in supporting the school district as
+25 it attempts to return to accredited status,
+26 continues under revised governance, or plans for
+27 continuity of educational services and resources
+28 upon its attachment to a neighboring district.
+29 The department may request the attendance of
+30 stakeholders and district officials to review
+
+SB 373 83
+31 the district's plan to return to accredited
+32 status, if any; offer technical assistance; and
+33 facilitate and coordinate community resources.
+34 Such hearings shall be conducted at least twice
+35 annually for every year in which the district
+36 remains unaccredited or provisionally accredited.
+37 3. Upon classification of a district as
+38 unaccredited, the state board of education may:
+39 (1) Allow continued governance by the
+40 existing school district board of education
+41 under terms and conditions established by the
+42 state board of education; or
+43 (2) Lapse the corporate organization of
+44 all or part of the unaccredited district and:
+45 (a) Appoint a special administrative board
+46 for the operation of all or part of the
+47 district. If a special administrative board is
+48 appointed for the operation of a part of a
+49 school district, the state board of education
+50 shall determine an equitable apportionment of
+51 state and federal aid for the part of the
+52 district and the school district shall provide
+53 local revenue in proportion to the weighted
+54 average daily attendance of the part. The
+55 number of members of the special administrative
+56 board shall not be less than five, the majority
+57 of whom shall be residents of the district. The
+58 members of the special administrative board
+59 shall reflect the population characteristics of
+60 the district and shall collectively possess
+61 strong experience in school governance,
+62 management and finance, and leadership. The
+63 state board of education may appoint members of
+64 the district's elected school board to the
+65 special administrative board, but members of the
+66 elected school board shall not comprise more
+67 than forty-nine percent of the special
+68 administrative board's membership. Within
+69 fourteen days after the appointment by the state
+70 board of education, the special administrative
+71 board shall organize by the election of a
+72 president, vice president, secretary and a
+73 treasurer, with their duties and organization as
+74 enumerated in section 162.301. The special
+
+SB 373 84
+75 administrative board shall appoint a
+76 superintendent of schools to serve as the chief
+77 executive officer of the school district, or a
+78 subset of schools, and to have all powers and
+79 duties of any other general superintendent of
+80 schools in a seven-director school district.
+81 Any special administrative board appointed under
+82 this section shall be responsible for the
+83 operation of the district or part of the
+84 district until such time that the district is
+85 classified by the state board of education as
+86 provisionally accredited for at least two
+87 successive academic years, after which time the
+88 state board of education may provide for a
+89 transition pursuant to section 162.083; or
+90 (b) Determine an alternative governing
+91 structure for the district including, at a
+92 minimum:
+93 a. A rationale for the decision to use an
+94 alternative form of governance and in the
+95 absence of the district's achievement of full
+96 accreditation, the state board of education
+97 shall review and recertify the alternative form
+98 of governance every three years;
+99 b. A method for the residents of the
+100 district to provide public comment after a
+101 stated period of time or upon achievement of
+102 specified academic objectives;
+103 c. Expectations for progress on academic
+104 achievement, which shall include an anticipated
+105 time line for the district to reach full
+106 accreditation; and
+107 d. Annual reports to the general assembly
+108 and the governor on the progress towards
+109 accreditation of any district that has been
+110 declared unaccredited and is placed under an
+111 alternative form of governance, including a
+112 review of the effectiveness of the alternative
+113 governance; or
+114 (c) Attach the territory of the lapsed
+115 district to another district or districts for
+116 school purposes; or
+117 (d) Establish one or more school districts
+118 within the territory of the lapsed district,
+
+SB 373 85
+119 with a governance structure specified by the
+120 state board of education, with the option of
+121 permitting a district to remain intact for the
+122 purposes of assessing, collecting, and
+123 distributing property taxes, to be distributed
+124 equitably on a weighted average daily attendance
+125 basis, but to be divided for operational
+126 purposes, which shall take effect sixty days
+127 after the adjournment of the regular session of
+128 the general assembly next following the state
+129 board's decision unless a statute or concurrent
+130 resolution is enacted to nullify the state
+131 board's decision prior to such effective date.
+132 4. If a district remains under continued
+133 governance by the school board under subdivision
+134 (1) of subsection 3 of this section and either
+135 has been unaccredited for three consecutive
+136 school years and failed to attain accredited
+137 status after the third school year or has been
+138 unaccredited for two consecutive school years
+139 and the state board of education determines its
+140 academic progress is not consistent with
+141 attaining accredited status after the third
+142 school year, then the state board of education
+143 shall proceed under subdivision (2) of
+144 subsection 3 of this section in the following
+145 school year.
+146 5. A special administrative board or any
+147 other form of governance appointed under this
+148 section shall retain the authority granted to a
+149 board of education for the operation of the
+150 lapsed school district under the laws of the
+151 state in effect at the time of the lapse and may
+152 enter into contracts with accredited school
+153 districts or other education service providers
+154 in order to deliver high-quality educational
+155 programs to the residents of the district. If a
+156 student graduates while attending a school
+157 building in the district that is operated under
+158 a contract with an accredited school district as
+159 specified under this subsection, the student
+160 shall receive his or her diploma from the
+161 accredited school district. The authority of
+162 the special administrative board or any other
+
+SB 373 86
+163 form of governance appointed under this section
+164 shall expire at the end of the third full school
+165 year following its appointment, unless extended
+166 by the state board of education. If the lapsed
+167 district is reassigned, the governing board
+168 prior to lapse shall provide an accounting of
+169 all funds, assets and liabilities of the lapsed
+170 district and transfer such funds, assets, and
+171 liabilities of the lapsed district as determined
+172 by the state board of education. Neither the
+173 special administrative board nor any other form
+174 of governance appointed under this section nor
+175 its members or employees shall be deemed to be
+176 the state or a state agency for any purpose,
+177 including section 105.711, et seq. The state of
+178 Missouri, its agencies and employees shall be
+179 absolutely immune from liability for any and all
+180 acts or omissions relating to or in any way
+181 involving the lapsed district, a special
+182 administrative board, any other form of
+183 governance appointed under this section, or the
+184 members or employees of the lapsed district, a
+185 special administrative board, or any other form
+186 of governance appointed under this section.
+187 Such immunities, and immunity doctrines as exist
+188 or may hereafter exist benefitting boards of
+189 education, their members and their employees
+190 shall be available to the special administrative
+191 board or any other form of governance appointed
+192 under this section and the members and employees
+193 of the special administrative board or any other
+194 form of governance appointed under this section.
+195 6. Neither the special administrative
+196 board nor any other form of governance appointed
+197 under this section nor any district or other
+198 entity assigned territory, assets or funds from
+199 a lapsed district shall be considered a
+200 successor entity for the purpose of employment
+201 contracts, unemployment compensation payment
+202 pursuant to section 288.110, or any other
+203 purpose.
+204 7. If additional teachers are needed by a
+205 district as a result of increased enrollment due
+206 to the annexation of territory of a lapsed or
+
+SB 373 87
+207 dissolved district, such district shall grant an
+208 employment interview to any permanent teacher of
+209 the lapsed or dissolved district upon the
+210 request of such permanent teacher.
+211 8. In the event that a school district
+212 with an enrollment in excess of five thousand
+213 pupils lapses, no school district shall have all
+214 or any part of such lapsed school district
+215 attached without the approval of the board of
+216 the receiving school district.
+217 9. If the state board of education
+218 reasonably believes that a school district is
+219 unlikely to provide for the minimum school term
+220 required by section 163.021 because of financial
+221 difficulty, the state board of education may,
+222 prior to the start of the school term:
+223 (1) Allow continued governance by the
+224 existing district school board under terms and
+225 conditions established by the state board of
+226 education; or
+227 (2) Lapse the corporate organization of
+228 the district and implement one of the options
+229 available under subdivision (2) of subsection 3
+230 of this section.
+231 10. The provisions of subsection 9 of this
+232 section shall not apply to any district solely
+233 on the basis of financial difficulty resulting
+234 from paying tuition and providing transportation
+235 for transfer students under sections 167.895 and
+236 167.898.]
+1 [162.085. If a school district has been
+2 classified as unaccredited within the previous
+3 five school years and the district is
+4 subsequently classified as provisionally
+5 accredited, the district shall be subject to
+6 lapse on June thirtieth of any school year in
+7 which the state board of education withdraws
+8 provisional accreditation or at a later date as
+9 determined by the state board of education. The
+10 provisions of this section shall become
+11 effective January 1, 2010.]
+1 [162.1100. 1. There is hereby established
+2 within each city not within a county a school
+
+SB 373 88
+3 district to be known as the "Transitional School
+4 District of (name of city)", which shall be a
+5 body corporate and politic and a subdivision of
+6 the state. The transitional school district
+7 shall be coterminous with the boundaries of the
+8 city in which the district is located. Except
+9 as otherwise provided in this section and
+10 section 162.621, the transitional school
+11 district shall be subject to all laws pertaining
+12 to "seven-director districts", as defined in
+13 section 160.011. The transitional school
+14 district shall have the responsibility for
+15 educational programs and policies determined by
+16 a final judgment of a federal school
+17 desegregation case to be needed in providing for
+18 a transition of the educational system of the
+19 city from control and jurisdiction of a federal
+20 court school desegregation order, decree or
+21 agreement and such other programs and policies
+22 as designated by the governing body of the
+23 school district.
+24 2. (1) The governing board of the
+25 transitional school district shall consist of
+26 three residents of the district: one shall be
+27 appointed by the governing body of the district,
+28 one shall be appointed by the mayor of the city
+29 not within a county and one shall be appointed
+30 by the president of the board of aldermen of the
+31 city not within a county. The members of the
+32 governing board shall serve without compensation
+33 for a term of three years, or until their
+34 successors have been appointed, or until the
+35 transitional district is dissolved or
+36 terminated. Any tax approved for the
+37 transitional district shall be assigned to the
+38 governing body of the school district in a city
+39 not within a county after dissolution or
+40 termination of the transitional district.
+41 (2) In the event that the state board of
+42 education shall declare the school district of a
+43 city not within a county to be unaccredited, the
+44 member of the governing board of the
+45 transitional district appointed by the governing
+46 body of the district as provided in subdivision
+
+SB 373 89
+47 (1) of this subsection shall, within ninety
+48 days, be replaced by a chief executive officer
+49 nominated by the state board of education and
+50 appointed by the governor with the advice and
+51 consent of the senate. The chief executive
+52 officer need not be a resident of the district
+53 but shall be a person of recognized
+54 administrative ability, shall be paid in whole
+55 or in part with funds from the district, and
+56 shall have all other powers and duties of any
+57 other general superintendent of schools,
+58 including appointment of staff. The chief
+59 executive officer shall serve for a term of
+60 three years or until his successor is appointed
+61 or until the transitional district is dissolved
+62 or terminated. His salary shall be set by the
+63 state board of education.
+64 3. In the event that the school district
+65 loses its accreditation, upon the appointment of
+66 a chief executive officer, any powers granted to
+67 any existing school board in a city not within a
+68 county on or before August 28, 1998, shall be
+69 vested with the special administrative board of
+70 the transitional school district containing such
+71 school district so long as the transitional
+72 school district exists, except as otherwise
+73 provided in section 162.621.
+74 4. The special administrative board's
+75 powers and duties shall include:
+76 (1) Creating an academic accountability
+77 plan, taking corrective action in
+78 underperforming schools, and seeking relief from
+79 state-mandated programs;
+80 (2) Exploration of alternative forms of
+81 governance for the district;
+82 (3) Authority to contract with nonprofit
+83 corporations to provide for the operation of
+84 schools;
+85 (4) Oversight of facility planning,
+86 construction, improvement, repair, maintenance
+87 and rehabilitation;
+88 (5) Authority to establish school site
+89 councils to facilitate site-based school
+90 management and to improve the responsiveness of
+
+SB 373 90
+91 the schools to the needs of the local geographic
+92 attendance region of the school;
+93 (6) Authority to submit a proposal to
+94 district voters pursuant to section 162.666
+95 regarding establishment of neighborhood schools.
+96 5. (1) The provisions of a final judgment
+97 as to the state of Missouri and its officials in
+98 a school desegregation case which subjects a
+99 district in which a transitional district is
+100 located in this state to a federal court's
+101 jurisdiction may authorize or require the
+102 governing body of a transitional school district
+103 established under this section to establish the
+104 transitional district's operating levy for
+105 school purposes, as defined pursuant to section
+106 163.011, at a level not to exceed eighty-five
+107 cents per one hundred dollars assessed valuation
+108 in the district or a sales tax equivalent amount
+109 as determined by the department of elementary
+110 and secondary education which may be substituted
+111 for all or part of such property tax.
+112 (2) Any other statute to the contrary
+113 notwithstanding, no tax authorized pursuant to
+114 this subsection shall:
+115 (a) Be subject to any certificate of tax
+116 abatement issued after August 28, 1998, pursuant
+117 to sections 99.700 to 99.715; and
+118 (b) Effective January 1, 2002, be subject
+119 to any new or existing tax increment financing
+120 adopted by a city not within a county pursuant
+121 to sections 99.800 to 99.865 except that any
+122 redevelopment plan and redevelopment project
+123 concerning a convention headquarters hotel
+124 adopted by ordinance by a city not within a
+125 county prior to August 28, 2003, shall be
+126 subject to such tax increment financing.
+127 (3) The transitional school district shall
+128 not be subject to the provisions of section
+129 162.081, sections 163.021 and 163.023 with
+130 respect to any requirements to maintain a
+131 minimum value of operating levy or any
+132 consequences provided by law for failure to levy
+133 at least such minimum rate. No operating levy
+134 or increase in the operating levy or sales tax
+
+SB 373 91
+135 established pursuant to this section shall be
+136 collected for a transitional school district
+137 unless prior approval is obtained from a simple
+138 majority of the district's voters. The board of
+139 the transitional district shall place the matter
+140 before the voters prior to March 15, 1999.
+141 6. (1) The special administrative board
+142 established in this section shall develop,
+143 implement, monitor and evaluate a comprehensive
+144 school improvement plan, and such plan shall be
+145 subject to review and approval of the state
+146 board of education. The plan shall ensure that
+147 all students meet or exceed grade-level
+148 standards established by the state board of
+149 education pursuant to section 160.514;
+150 (2) The special administrative board shall
+151 establish student performance standards
+152 consistent with the standards established by the
+153 state board of education pursuant to section
+154 160.514 for preschool through grade twelve in
+155 all skill and subject areas, subject to review
+156 and approval of the state board of education for
+157 the purpose of determining whether the standards
+158 are consistent with standards established by the
+159 state board of education pursuant to section
+160 160.514;
+161 (3) All students in the district who do
+162 not achieve grade-level standards shall be
+163 required to attend summer school; except that
+164 the provisions of this subsection shall not
+165 apply to students receiving special education
+166 services pursuant to sections 162.670 to 162.999;
+167 (4) No student shall be promoted to a
+168 higher grade level unless that student has a
+169 reading ability at or above one grade level
+170 below the student's grade level; except that the
+171 provisions of this subsection shall not apply to
+172 students receiving special education services
+173 pursuant to sections 162.670 to 162.999;
+174 (5) The special administrative board
+175 established in this section shall develop,
+176 implement and annually update a professional
+177 development plan for teachers and other support
+
+SB 373 92
+178 staff, subject to review and approval of the
+179 state board of education.
+180 7. The school improvement plan established
+181 pursuant to this section shall ensure open
+182 enrollment and program access to all students in
+183 the district, and, consistent with the Missouri
+184 and United States Constitutions, shall give
+185 first priority to residents of the city for
+186 admission to magnet schools. The school board
+187 shall take all practicable and constitutionally
+188 permissible steps to ensure that all magnet
+189 schools operate at full capacity. Students who
+190 change residence within the district shall be
+191 allowed to continue to attend the school in
+192 which they were initially enrolled for the
+193 remainder of their education at grade levels
+194 served by that school, and transportation shall
+195 be provided by the district to allow such
+196 students to continue to attend such school of
+197 initial enrollment.
+198 8. To the extent practicable, the special
+199 administrative board shall ensure that per pupil
+200 expenditures and pupil-teacher ratios shall be
+201 the same for all schools serving students at a
+202 given grade level.
+203 9. The special administrative board shall
+204 ensure that early childhood education is
+205 available throughout the district.
+206 10. The special administrative board shall
+207 ensure that vocational education instruction is
+208 provided within the district.
+209 11. The special administrative board shall
+210 establish an accountability officer whose duty
+211 shall be to ensure that academically deficient
+212 schools within the district are raised to
+213 acceptable condition within two years.
+214 12. The transitional school district in
+215 any city not within a county shall be dissolved
+216 on July 1, 2008, unless the state board
+217 determines, prior to that date, that it is
+218 necessary for the transitional district to
+219 continue to accomplish the purposes for which it
+220 was created. The state board of education may
+221 cause the termination of the transitional school
+
+SB 373 93
+222 district at any time upon a determination that
+223 the transitional district has accomplished the
+224 purposes for which it was established and is no
+225 longer needed. The state board of education may
+226 cause the reestablishment of the transitional
+227 school district at any time upon a determination
+228 that it is necessary for the transitional
+229 district to be reestablished to accomplish the
+230 purposes established in this section. The state
+231 board of education shall provide notice to the
+232 governor and general assembly of the termination
+233 or reestablishment of the transitional school
+234 district and the termination or reestablishment
+235 shall become effective thirty days following
+236 such determination. Upon dissolution of a
+237 transitional school district pursuant to this
+238 section, nothing in this section shall be
+239 construed to reduce or eliminate any power or
+240 duty of any school district or districts
+241 containing the territory of the dissolved
+242 transitional school district unless such
+243 transitional school district is reestablished by
+244 the state board of education pursuant to this
+245 section.]
+1 [163.023. 1. Commencing September 1,
+2 1997, a school district that has an operating
+3 levy for school purposes as defined in section
+4 163.011, of less than the minimum value required
+5 by section 163.021, shall be classified as
+6 unaccredited by the state board of education and
+7 shall be deemed to be an unclassified school
+8 district for all purposes under force of law,
+9 pursuant to the authority of the state board of
+10 education to classify school districts pursuant
+11 to section 161.092, except that no school
+12 district shall be classified as unaccredited or
+13 deemed to be an unclassified school district
+14 pursuant to this section if such district is
+15 ineligible to receive state aid under section
+16 163.031, exclusive of categorical add-ons,
+17 because the district's local effort is greater
+18 than its weighted average daily attendance
+19 multiplied by the state adequacy target
+
+SB 373 94
+20 multiplied by the dollar value modifier. No
+21 school district, except a district which is
+22 ineligible to receive state aid under section
+23 163.031, exclusive of categorical add-ons,
+24 because the district's local effort is greater
+25 than its weighted average daily attendance
+26 multiplied by the state adequacy target
+27 multiplied by the dollar value modifier, may be
+28 classified or reclassified as accredited until
+29 such district has an operating levy for school
+30 purposes which is equal to or greater than the
+31 minimum value required by section 163.021.
+32 Beginning July 1, 1998, the state board of
+33 education shall consider the results for a
+34 school district from the statewide assessment
+35 system developed pursuant to the provisions of
+36 section 160.518 when classifying a school
+37 district as authorized by subdivision (9) of
+38 section 161.092. Further, the state board of
+39 education shall consider the condition and
+40 adequacy of facilities of a school district when
+41 determining such classification.
+42 2. For any school district classified
+43 unaccredited for any school year, the state
+44 board of education shall conduct procedures to
+45 classify said school district for the first
+46 school year following.]
+1 [163.025. Whenever the adjusted operating
+2 levy, as defined in section 163.011, of any
+3 school district is required, pursuant to Article
+4 X, Section 22 of the Missouri Constitution, to
+5 be reduced below the minimum tax rate required
+6 for the current school year under section
+7 163.021, the district shall not be classified as
+8 unaccredited under section 163.023.]
+1 [167.132. 1. For purposes of this
+2 section, the following terms mean:
+3 (1) "Receiving approved charter school",
+4 an approved charter school, as defined under
+5 section 167.895, receiving transfer students
+6 under section 167.895;
+
+SB 373 95
+7 (2) "Receiving district", a school
+8 district receiving transfer students under
+9 section 167.895;
+10 (3) "Sending district", a school district
+11 from which students are transferring to a
+12 receiving district or approved charter school,
+13 as allowed under section 167.895;
+14 (4) "State adequacy target", the same
+15 meaning given to the term under section 163.011.
+16 2. Notwithstanding any other provision of
+17 law, the tuition rate paid by a sending district
+18 to the receiving district or the receiving
+19 approved charter school for transfer students
+20 shall be the lesser of:
+21 (1) The tuition rate set by the receiving
+22 district or the receiving approved charter
+23 school under the policy adopted in accordance
+24 with section 167.895; or
+25 (2) The state adequacy target plus the
+26 average sum produced per child by the local tax
+27 effort above the state adequacy target of the
+28 sending district.]
+1 [167.895. 1. For purposes of this section
+2 and section 167.898, the following terms mean:
+3 (1) "Approved charter school", a charter
+4 school that has existed for less than three
+5 years or a charter school with a three-year
+6 average score consistent with a classification
+7 of accredited without provisions on its annual
+8 performance report;
+9 (2) "Attendance center", a public school
+10 building, public school buildings, or part of a
+11 public school building that offers education in
+12 a grade or grades not higher than the twelfth
+13 grade and that constitutes one unit for
+14 accountability and reporting purposes for the
+15 department of elementary and secondary education;
+16 (3) "Available receiving district", a
+17 school district able to receive transfer
+18 students under this section;
+19 (4) "Receiving district", a school
+20 district receiving transfer students under this
+21 section;
+
+SB 373 96
+22 (5) "Sending district", a school district
+23 from which students are transferring to a
+24 receiving district or approved charter school,
+25 as allowed under this section.
+26 2. (1) Any student may transfer to
+27 another public school in the student's district
+28 of residence if such student is enrolled in and
+29 has attended, for the full semester immediately
+30 prior to requesting the transfer, an attendance
+31 center:
+32 (a) That is located within an unaccredited
+33 district; and
+34 (b) That has an annual performance report
+35 score consistent with a classification of
+36 unaccredited.
+37 However, no such transfer shall result in a
+38 class size and assigned enrollment in a
+39 receiving school that exceeds the standards for
+40 class size and assigned enrollment as
+41 promulgated in the Missouri school improvement
+42 program's resource standards. If the student
+43 chooses to attend a magnet school, an
+44 academically selective school, or a school with
+45 a competitive entrance process within his or her
+46 district of residence that has admissions
+47 requirements, the student shall meet the
+48 admissions requirements in order to attend.
+49 (2) The school board of each unaccredited
+50 district shall determine the capacity at each of
+51 the district's attendance centers that has an
+52 annual performance report score consistent with
+53 a classification of accredited. The district's
+54 school board shall be responsible for
+55 coordinating transfers within the district as
+56 allowed under this subsection.
+57 (3) The school board of each unaccredited
+58 district shall annually report to the department
+59 of elementary and secondary education or its
+60 designee the number of available slots in
+61 attendance centers within the district that have
+62 annual performance report scores consistent with
+63 a classification of accredited, the number of
+64 students who request to transfer within the
+
+SB 373 97
+65 district, and the number of such transfer
+66 requests that are granted.
+67 3. (1) Any student who is eligible to
+68 transfer within his or her district under
+69 subsection 2 of this section but who is unable
+70 to do so due to a lack of capacity in the
+71 attendance centers in his or her district of
+72 residence may apply to the department of
+73 elementary and secondary education or its
+74 designee to transfer to:
+75 (a) An attendance center:
+76 a. That is located within an accredited
+77 district that is located in the same or an
+78 adjoining county; and
+79 b. That has an annual performance report
+80 score consistent with a classification of
+81 accredited; or
+82 (b) An approved charter school located in
+83 another district in the same or an adjoining
+84 county.
+85 (2) A student who is eligible to begin
+86 kindergarten or first grade at an attendance
+87 center:
+88 (a) That is located within an unaccredited
+89 district;
+90 (b) That has an annual performance report
+91 score consistent with a classification of
+92 unaccredited; and
+93 (c) That offers classes above the second
+94 grade level
+95 may apply to the department of elementary and
+96 secondary education or its designee for a
+97 transfer to a school described under paragraph
+98 (a) or (b) of subdivision (1) of this subsection
+99 if he or she resides in the attendance area of
+100 the attendance center described under this
+101 subdivision on March first preceding the school
+102 year of first attendance. A student who does
+103 not apply by March first for enrollment in any
+104 school year after the 2019-20 school year shall
+105 be required to enroll and attend the attendance
+106 center described under this subdivision for one
+107 semester to become eligible.
+
+SB 373 98
+108 (3) If a student who is eligible to
+109 transfer under this subsection chooses to apply
+110 to attend a magnet school, an academically
+111 selective school, or a school with a competitive
+112 entrance process that has admissions
+113 requirements, the student shall furnish proof
+114 that he or she meets the admissions requirements.
+115 (4) Any student who does not maintain
+116 residency in the attendance area of his or her
+117 attendance center in the district of residence
+118 shall lose eligibility to transfer.
+119 (5) Except as provided under subsection 7
+120 of this section, any student who transfers but
+121 later withdraws shall lose eligibility to
+122 transfer.
+123 (6) The transfer provisions of this
+124 subsection shall not apply to a district created
+125 under sections 162.815 to 162.840 or to any
+126 early childhood programs or early childhood
+127 special education programs.
+128 4. (1) No student enrolled in and
+129 attending an attendance center that does not
+130 offer classes above the second grade level shall
+131 be eligible to transfer under this section.
+132 (2) No student who is eligible to begin
+133 kindergarten or first grade at an attendance
+134 center that does not offer classes above the
+135 second grade level shall be eligible to transfer
+136 under this section.
+137 5. (1) (a) No provisionally accredited
+138 district shall be eligible to receive transfer
+139 students.
+140 (b) Except as provided under paragraph (c)
+141 of this subdivision, no attendance center that
+142 has an annual performance report score
+143 consistent with a classification of
+144 provisionally accredited shall be eligible to
+145 receive transfer students.
+146 (c) A transfer student who chooses to
+147 attend an attendance center that has an annual
+148 performance report score consistent with a
+149 classification of provisionally accredited and
+150 that is located within his or her unaccredited
+151 district of residence shall be allowed to
+
+SB 373 99
+152 transfer to such attendance center if there is
+153 an available slot.
+154 (2) (a) No unaccredited district shall be
+155 eligible to receive transfer students.
+156 (b) No attendance center that has an
+157 annual performance report score consistent with
+158 a classification of unaccredited shall be
+159 eligible to receive transfer students.
+160 (3) No district or attendance center that
+161 has received two consecutive annual performance
+162 reports consistent with a classification of
+163 provisionally accredited for the years
+164 immediately preceding the year in which it seeks
+165 to enroll transfer students shall be eligible to
+166 receive any transfer students, irrespective of
+167 its state board of education classification
+168 designation; except that, any student who was
+169 granted a transfer to such a district or
+170 attendance center prior to August 28, 2019 may
+171 remain enrolled in that district or attendance
+172 center.
+173 6. Notwithstanding the provisions of
+174 subsection 5 of this section, a student may
+175 transfer to an attendance center:
+176 (1) That is located within an unaccredited
+177 or provisionally accredited district; and
+178 (2) That has an annual performance report
+179 score consistent with a classification of
+180 accredited
+181 if the attendance center applies for and is
+182 granted a waiver by the department of elementary
+183 and secondary education or its designee to allow
+184 the attendance center to accept transfer
+185 students.
+186 7. If a receiving district becomes
+187 unaccredited or provisionally accredited, or if
+188 an approved charter school loses its status as
+189 an approved charter school, any students who
+190 previously transferred to the district or
+191 charter school shall receive the opportunity to
+192 remain enrolled in the district or charter
+193 school or to transfer to another district or
+194 approved charter school without losing their
+195 eligibility to transfer.
+
+SB 373 100
+196 8. For a receiving district, no acceptance
+197 of a transfer student shall require any of the
+198 following actions, unless the board of education
+199 of the receiving district has approved the
+200 action:
+201 (1) The hiring of additional classroom
+202 teachers;
+203 (2) The construction of additional
+204 classrooms; or
+205 (3) A class size and assigned enrollment
+206 in a receiving school that exceeds the standards
+207 for class size and assigned enrollment as
+208 promulgated in the Missouri school improvement
+209 program's resource standards.
+210 9. (1) By July 15, 2019, the board of
+211 education of each available receiving district
+212 and the governing board of each approved charter
+213 school eligible to receive transfer students
+214 under this section shall set the number of
+215 transfer students the district or charter school
+216 is able to receive for the 2019-20 school year.
+217 (2) By February first annually, the board
+218 of education of each available receiving
+219 district and the governing board of each
+220 approved charter school eligible to receive
+221 transfer students under this section shall set
+222 the number of transfer students the district or
+223 charter school is able to receive for the
+224 following school year.
+225 (3) An available receiving district or
+226 approved charter school eligible to receive
+227 transfer students under this section shall
+228 publish the number set under this subsection and
+229 shall not be required to accept any transfer
+230 students under this section that would cause it
+231 to exceed the published number.
+232 10. (1) Each available receiving district
+233 shall adopt a policy establishing a tuition rate
+234 for transfer students by February first annually.
+235 (2) Each approved charter school eligible
+236 to receive transfer students under this section
+237 shall adopt a policy establishing a tuition rate
+238 for transfer students by February first annually.
+
+SB 373 101
+239 (3) A sending district shall pay the
+240 receiving district or the approved charter
+241 school the amount specified under section
+242 167.132 for each transfer student.
+243 11. A student whose transfer application
+244 has been denied by a receiving district shall
+245 have the right to appeal the decision of the
+246 receiving district to the department of
+247 elementary and secondary education. The appeal
+248 shall be taken within fifteen days after the
+249 decision of the department and may be taken by
+250 filing notice of appeal with the department.
+251 Such appeal shall be heard as provided in
+252 chapter 536.
+253 12. If an unaccredited district becomes
+254 classified as provisionally accredited or
+255 accredited without provisions by the state board
+256 of education, or if an attendance center within
+257 an unaccredited district improves its annual
+258 performance report score from a score that is
+259 consistent with a classification of unaccredited
+260 to a score that is consistent with a
+261 classification of provisionally accredited or
+262 accredited, any resident student of the
+263 unaccredited district who has transferred to an
+264 approved charter school or to an accredited
+265 district in the same or an adjoining county, as
+266 allowed under subsection 3 of this section,
+267 shall be permitted to continue his or her
+268 educational program in the receiving district or
+269 charter school through the completion of middle
+270 school, junior high school, or high school,
+271 whichever occurs first; except that, a student
+272 who attends any school serving students through
+273 high school graduation but starting at grades
+274 lower than ninth grade shall be permitted to
+275 complete high school in the school to which he
+276 or she has transferred.
+277 13. Notwithstanding the provisions of
+278 subsection 10 of this section, if costs
+279 associated with the provision of special
+280 education and related services to a student with
+281 a disability exceed the tuition amount
+282 established under this section, the unaccredited
+
+SB 373 102
+283 district shall remain responsible for paying the
+284 excess cost to the receiving district. If the
+285 receiving district is a component district of a
+286 special school district, the unaccredited
+287 district, including any metropolitan school
+288 district, shall contract with the special school
+289 district for the entirety of the costs to
+290 provide special education and related services,
+291 excluding transportation in accordance with this
+292 section. The special school district may
+293 contract with an unaccredited district,
+294 including any metropolitan district, for the
+295 provision of transportation of a student with a
+296 disability or the unaccredited district may
+297 provide transportation on its own.
+298 14. A special school district shall
+299 continue to provide special education and
+300 related services, with the exception of
+301 transportation under this section, to a student
+302 with a disability transferring from an
+303 attendance center with an annual performance
+304 report score consistent with a classification of
+305 unaccredited that is within a component district
+306 to an attendance center with an annual
+307 performance report score consistent with a
+308 classification of accredited that is within the
+309 same or a different component district within
+310 the special school district.
+311 15. If any metropolitan school district is
+312 classified as unaccredited, it shall remain
+313 responsible for the provision of special
+314 education and related services, including
+315 transportation, to students with disabilities.
+316 A special school district in an adjoining county
+317 to a metropolitan school district may contract
+318 with the metropolitan school district for the
+319 reimbursement of special education services
+320 under sections 162.705 and 162.710 provided by
+321 the special school district for transfer
+322 students who are residents of the unaccredited
+323 district.
+324 16. Regardless of whether transportation
+325 is identified as a related service within a
+326 student's individualized education program, a
+
+SB 373 103
+327 receiving district that is not part of a special
+328 school district shall not be responsible for
+329 providing transportation to a student
+330 transferring under this section. An
+331 unaccredited district may contract with a
+332 receiving district that is not part of a special
+333 school district under sections 162.705 and
+334 162.710 for transportation of students with
+335 disabilities.
+336 17. If a seven-director school district or
+337 urban school district is classified as
+338 unaccredited, it may contract with a receiving
+339 district that is not part of a special school
+340 district in the same or an adjoining county for
+341 the reimbursement of special education and
+342 related services under sections 162.705 and
+343 162.710 provided by the receiving district for
+344 transfer students who are residents of the
+345 unaccredited district.]
+1 [167.898. 1. (1) By July 15, 2019, and
+2 by January first annually, each accredited
+3 district, any portion of which is located in the
+4 same county as or in an adjoining county to an
+5 unaccredited district, shall report to the
+6 department of elementary and secondary education
+7 or its designee the number of available
+8 enrollment slots by grade level.
+9 (2) By July 15, 2019, and by January first
+10 annually, each unaccredited district shall
+11 report to the department of elementary and
+12 secondary education or its designee the number
+13 of available enrollment slots in the schools of
+14 its district that have received annual
+15 performance report scores consistent with a
+16 classification of accredited.
+17 (3) By July 15, 2019, and by January first
+18 annually, each approved charter school that is
+19 eligible to receive transfer students under
+20 section 167.895 shall report to the department
+21 of elementary and secondary education or its
+22 designee the number of available enrollment
+23 slots.
+
+SB 373 104
+24 2. The department of elementary and
+25 secondary education or its designee shall make
+26 information and assistance available to parents
+27 or guardians who intend to transfer their child
+28 to an accredited district or to an approved
+29 charter school as described under section
+30 167.895.
+31 3. The parent or guardian of a student who
+32 intends to transfer his or her child to an
+33 accredited district or to an approved charter
+34 school as described under section 167.895 for
+35 enrollment in that district or charter school in
+36 any school year after the 2019-20 school year
+37 shall send initial notification to the
+38 department of elementary and secondary education
+39 or its designee by March first for enrollment in
+40 the subsequent school year.
+41 4. The department of elementary and
+42 secondary education or its designee shall assign
+43 those students who seek to transfer to an
+44 accredited district or to an approved charter
+45 school as described under section 167.895. When
+46 assigning transfer students to approved charter
+47 schools, the department of elementary and
+48 secondary education or its designee shall
+49 coordinate with each approved charter school and
+50 its admissions process if capacity is
+51 insufficient to enroll all students who submit a
+52 timely application. An approved charter school
+53 shall not be required to institute a lottery
+54 procedure for determining the admission of
+55 resident students. The department of elementary
+56 and secondary education or its designee shall
+57 give first priority to students who live in the
+58 same household with any family member within the
+59 first or second degree of consanguinity or
+60 affinity who already attends a school with an
+61 annual performance report score consistent with
+62 a classification of accredited and who apply to
+63 attend the same school. If insufficient grade-
+64 appropriate enrollment slots are available for a
+65 student to be able to transfer, the student
+66 shall receive first priority the following
+67 school year. The department of elementary and
+
+SB 373 105
+68 secondary education or its designee shall
+69 consider the following factors in assigning
+70 school districts and charter schools:
+71 (1) The student's or parent's choice of
+72 the receiving school district or charter school;
+73 (2) The best interests of the student;
+74 (3) The availability of transportation
+75 funding, as provided under section 167.241; and
+76 (4) Distance and travel time to a
+77 receiving school.
+78 The department of elementary and secondary
+79 education or its designee shall not consider
+80 student academic performance, free and reduced
+81 price lunch status, or athletic ability in
+82 assigning a student to a school. The parent or
+83 guardian may make an application for a specific
+84 building assignment within the district or
+85 approved charter school. Final building
+86 assignment shall be determined by the receiving
+87 school district or approved charter school.
+88 5. (1) The department of elementary and
+89 secondary education or its designee may deny a
+90 transfer to a student who in the most recent
+91 school year has been suspended from school two
+92 or more times or who has been suspended for an
+93 act of school violence under subsection 2 of
+94 section 160.261. A student whose transfer is
+95 initially precluded under this subsection may be
+96 permitted to transfer on a provisional basis as
+97 a probationary transfer student, subject to no
+98 further disruptive behavior, upon a statement
+99 from the student's current school that the
+100 student is not disruptive. A student who is
+101 denied a transfer under this subsection has the
+102 right to an in-person meeting with an employee
+103 of the department of elementary and secondary
+104 education or its designee.
+105 (2) The department of elementary and
+106 secondary education shall promulgate rules to
+107 provide common standards for determining
+108 disruptive behavior that shall include, but not
+109 be limited to, criteria under section 160.261.
+110 Any rule or portion of a rule, as that term is
+111 defined in section 536.010, that is created
+
+SB 373 106
+112 under the authority delegated in this section
+113 shall become effective only if it complies with
+114 and is subject to all of the provisions of
+115 chapter 536 and, if applicable, section
+116 536.028. This section and chapter 536 are
+117 nonseverable, and if any of the powers vested
+118 with the general assembly pursuant to chapter
+119 536 to review, to delay the effective date, or
+120 to disapprove and annul a rule are subsequently
+121 held unconstitutional, then the grant of
+122 rulemaking authority and any rule proposed or
+123 adopted after August 28, 2019, shall be invalid
+124 and void.]
+✓

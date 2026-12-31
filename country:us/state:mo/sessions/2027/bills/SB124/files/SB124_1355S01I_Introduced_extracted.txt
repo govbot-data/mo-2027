@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - 1355S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 124
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+1355S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 192, RSMo, by adding thereto one new section relating to amniotic fluid
+embolism.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 192, RSMo, is amended by adding thereto
+2 one new section, to be known as section 192.1130, to read as
+3 follows:
+1 192.1130. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Amniotic fluid embolism", a rare obstetric
+4 emergency in which amniotic fluid, fetal cells, hair, or
+5 other debris enters the maternal bloodstream leading to
+6 cardiovascular collapse, respiratory failure, and
+7 disseminated intravascular coagulation;
+8 (2) "Birthing facilities", as such term is defined in
+9 section 192.380;
+10 (3) "Department", the department of health and senior
+11 services.
+12 2. The department shall develop a clear protocol
+13 regarding the signs, symptoms, screening, management, and
+14 prevention of amniotic fluid embolism and shall provide
+15 training and educational initiatives for health care
+16 providers involved with childbirth and birthing facilities
+17 on such protocols. The department shall also make available
+18 educational information about amniotic fluid embolism on the
+19 department's website.
+
+SB 124 2
+20 3. On or before January 1, 2028, the department shall
+21 establish a registry of deidentified data on incidents of
+22 amniotic fluid embolism. Each birthing facility shall make
+23 available to the registry data concerning incidents and the
+24 diagnosis or treatment of amniotic fluid embolism in the
+25 birthing facility.
+26 4. The data contained in such registry may be used by
+27 the department and researchers authorized by the department
+28 for purposes of evaluating potential treatments for amniotic
+29 fluid embolism patients. The department shall make any
+30 finding from the data publicly available as part of data
+31 collected under section 192.990.
+32 5. Any identifiable patient data obtained by the
+33 department regarding amniotic fluid embolism shall not be
+34 subject to disclosure under chapter 610 or any other
+35 relevant provision of law.
+36 6. The department may promulgate such rules and
+37 regulations as may be necessary to implement the provisions
+38 of this section. Any rule or portion of a rule, as that
+39 term is defined in section 536.010, that is created under
+40 the authority delegated in this section shall become
+41 effective only if it complies with and is subject to all of
+42 the provisions of chapter 536 and, if applicable, section
+43 536.028. This section and chapter 536 are nonseverable and
+44 if any of the powers vested with the general assembly
+45 pursuant to chapter 536 to review, to delay the effective
+46 date, or to disapprove and annul a rule are subsequently
+47 held unconstitutional, then the grant of rulemaking
+48 authority and any rule proposed or adopted after August 28,
+49 2027, shall be invalid and void.
+✓

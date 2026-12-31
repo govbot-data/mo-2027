@@ -1,0 +1,110 @@
+Title: 
+Official Title: 
+Source: versions - 1595S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 245
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ALEXANDER.
+1595S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 640.710 and 640.750, RSMo, and to enact in lieu thereof two new sections
+relating to concentrated animal feeding operations.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 640.710 and 640.750, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 640.710 and 640.750, to read as follows:
+1 640.710. 1. The department shall promulgate rules
+2 regulating the establishment, permitting, design,
+3 construction, operation and management of class I
+4 facilities. The department shall have the authority and
+5 jurisdiction to regulate the establishment, permitting,
+6 design, construction, operation and management of any class
+7 I facility and class II facility. Such rules may require
+8 monitoring wells on a site-specific basis when, in the
+9 determination of the division of geology and land survey,
+10 [class IA] concentrated animal feeding operation lagoons are
+11 located in hydrologically sensitive areas where the quality
+12 of groundwater may be compromised. Such rules shall
+13 evaluate the cumulative environmental impact of existing,
+14 proposed, and expanding concentrated animal feeding
+15 operations with the same watershed before approving new or
+16 expanded operations. The department shall consider the
+17 total amount of animal waste generated within the affected
+18 watershed and the availability of adequate land for safe
+19 application. Such rules and regulations shall be designed
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 245 2
+20 to afford a prudent degree of environmental protection while
+21 accommodating modern agricultural practices.
+22 2. Except as provided in subsections 3 and 4 of this
+23 section, the department shall require at least but not more
+24 than the following buffer distances between the nearest
+25 confinement building or lagoon and any public building or
+26 occupied residence, except a residence which is owned by the
+27 concentrated animal feeding operation or a residence from
+28 which a written agreement for operation is obtained:
+29 (1) For concentrated animal feeding operations with at
+30 least one thousand animal units, one thousand feet;
+31 (2) For concentrated animal feeding operations with
+32 between three thousand and six thousand nine hundred ninety-
+33 nine animal units inclusive, two thousand feet; and
+34 (3) For concentrated animal feeding operations of
+35 seven thousand or more animal units, three thousand feet.
+36 3. All concentrated animal feeding operations in
+37 existence as of June 25, 1996, shall be exempt from the
+38 buffer distances prescribed in subsection 2 of this
+39 section. Such distances shall not apply to concentrated
+40 animal feeding operations which have received a written
+41 agreement which has been signed by all affected property
+42 owners within the buffer distance.
+43 4. The department may, upon review of the information
+44 contained in the site plan including, but not limited to,
+45 the prevailing winds, topography and other local
+46 environmental factors, authorize a distance which is less
+47 than the distance prescribed in subsection 2 of this
+48 section. The department's recommendation shall be sent to
+49 the governing body of the county in which such site is
+50 proposed. The department's authorized buffer distance shall
+51 become effective unless the county governing body rejects
+
+SB 245 3
+52 the department's recommendation by a majority vote at the
+53 next meeting of the governing body after the recommendation
+54 is received.
+55 5. The department shall require soil testing and
+56 nutrient analysis, as determined by the department, to
+57 determine appropriate land application rates.
+58 6. The department shall require a department-approved
+59 nutrient management plan addressing waste storage,
+60 transportation, land application, and runoff prevention.
+61 7. The department shall require notice and opportunity
+62 for public comment before approving permits for new or
+63 substantially expanded concentrated animal feeding
+64 operations.
+65 8. The department shall create enforcement standards
+66 for both dry poultry waste and liquid animal waste.
+67 9. The department shall investigate reports of water
+68 contamination associated with animal waste and land
+69 application and shall require water testing for confirmed
+70 violations. An owner or operator of a concentrated animal
+71 feeding operation found to be responsible for any water
+72 contamination shall be financially responsible for any costs
+73 associated with the water testing and remediation.
+74 10. Nothing in this section shall be construed as
+75 restricting local controls.
+1 640.750. 1. The department shall conduct at least one
+2 on-site inspection of each facility quarterly.
+3 2. For any violation under sections 640.700 to
+4 640.760, the department shall increase the frequency of
+5 inspections as determined by the department, until any such
+6 violation has been mitigated.
+✓

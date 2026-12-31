@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - 0769S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 509
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+0769S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 441, RSMo, by adding thereto one new section relating to evictions during
+extreme weather conditions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 441, RSMo, is amended by adding thereto
+2 one new section, to be known as section 441.910, to read as
+3 follows:
+1 441.910. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Extreme weather conditions":
+4 (a) A day for which the National Weather Service has
+5 issued an Extreme Cold Warning or Extreme Heat Warning for
+6 the county in which the court is located; or
+7 (b) A period of natural disaster in the county in
+8 which the court is located;
+9 (2) "Natural disaster", any natural disaster resulting
+10 in the declaration of a state of emergency by proclamation
+11 by the governor, or by resolution of the legislature
+12 pursuant to sections 44.010 to 44.130.
+13 2. The court shall stay the execution of an order for
+14 removal or eviction from a residential property, from day to
+15 day, during extreme weather conditions.
+16 3. When a stay has been issued under subsection 2 of
+17 this section, the execution of an order for removal or
+
+SB 509 2
+18 eviction from a residential property for which the stay has
+19 been issued shall be given priority and completed within
+20 three days after the extreme weather conditions cease.
+✓

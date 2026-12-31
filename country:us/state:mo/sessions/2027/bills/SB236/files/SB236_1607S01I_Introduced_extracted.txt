@@ -1,0 +1,40 @@
+Title: 
+Official Title: 
+Source: versions - 1607S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 236
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR AVERY.
+1607S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 67, RSMo, by adding thereto one new section relating to nondisclosure
+agreements for local elected officials.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 67, RSMo, is amended by adding thereto
+2 one new section, to be known as section 67.025, to read as
+3 follows:
+1 67.025. 1. As used in this section, the following
+2 terms shall mean:
+3 (1) "Elected official", a person elected, or appointed
+4 due to vacancy, to represent any political subdivision of
+5 the state as well as any school board. The term "elected
+6 official" shall not include elected judges;
+7 (2) "Nondisclosure agreement", an agreement or
+8 contract that includes a provision or clause that prohibits
+9 an elected official from disclosing, discussing, describing,
+10 or commenting on matters related to the elected official's
+11 official duties.
+12 2. An elected official of any political subdivision or
+13 school board shall not enter into a nondisclosure agreement
+14 with the political subdivision for which he or she is
+15 elected to serve.
+16 3. An agreement or contract entered into in violation
+17 of this section is void and unenforceable.
+✓

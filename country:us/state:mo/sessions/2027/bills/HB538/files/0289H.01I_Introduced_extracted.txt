@@ -1,0 +1,99 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 538
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE CATON.
+0289H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 590, RSMo, by adding thereto two new sections relating to the collection of
+license plate information, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 590, RSMo, is amended by adding thereto two new sections, to be
+2 known as sections 590.1800 and 590.1803, to read as follows:
+590.1800. 1. There is hereby established the "Automated License Plate
+2 Recognition System Act".
+3 2. For purposes of sections 590.1800 to 590.1803, the following terms mean:
+4 (1) "Automated license plate recognition system" or "ALPR system", a
+5 searchable computerized database resulting from the operation of one or more mobile
+6 or fixed cameras combined with computer algorithms to read and convert images of
+7 registration plates and the characters they contain into computer-readable data;
+8 (2) "Automated license plate recognition system information" or "ALPR system
+9 information", information or data collected through the use of an ALPR system;
+10 (3) "Automated license plate recognition technology" or "ALPR technology",
+11 systems or processes used for automated license plate recognition;
+12 (4) "Law enforcement agency", any state, county, or municipal law enforcement
+13 entity, including the Missouri state highway patrol;
+14 (5) "License plate", the same meaning as is ascribed to such term or the term
+15 "registration plate" in chapter 301;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 538 2
+16 (6) "Public agency", the state, any county, city, town, village, or municipality, or
+17 any agency or political subdivision of the state or a county, city, town, village, or
+18 municipality including, but not limited to, a law enforcement agency.
+19 3. Any public agency that receives state funding and utilizes ALPR technology
+20 shall be subject to the provisions of sections 590.1800 to 590.1803.
+21 4. Any public agency that utilizes ALPR technology shall ensure the permanent
+22 deletion of all captured license plate and vehicle images within thirty days of collection.
+23 Imagery and data shall only be retained beyond thirty days if directly linked to a
+24 specific, active, and ongoing criminal investigation, or to an active missing or
+25 endangered person alert, and its retention is strictly necessary to advance that
+26 specific investigation or otherwise comply with a court order.
+27 5. All data, metadata, and imagery captured by an ALPR system of a public
+28 agency shall remain the sole and exclusive property of that agency. Public agencies shall
+29 ensure third-party vendors and ALPR contractors are strictly prohibited from
+30 accessing, acquiring, selling, sharing, commercializing, or leveraging Missouri-
+31 generated data for any non-law enforcement purpose.
+32 6. When entering into contracts for ALPR technology, public agencies shall
+33 require ALPR vendors to provide written certification to their contracting entity
+34 verifying that all captured imagery will be permanently deleted in accordance with the
+35 thirty-day time frame required under subsection 4 of this section.
+36 7. ALPR technology shall be accessed exclusively for the administration of
+37 criminal justice, as defined in section 43.500, and for bona fide lifesaving efforts.
+38 8. No public agency shall permit the integration of artificial intelligence facial
+39 recognition capabilities or software with ALPR systems to automatically screen faces of
+40 individuals by ALPR technology.
+41 9. Any public agency that utilizes ALPR technology shall ensure that every
+42 query records the user's identity and a valid active case number or specific law
+43 enforcement justification.
+44 10. Any personal use, stalking, or unauthorized sharing of ALPR system
+45 information shall trigger immediate disciplinary proceedings; criminal referral under
+46 section 576.050, where appropriate; and a mandatory report to the director of the
+47 department of public safety for peace officer license revocation or discipline.
+48 11. Any non-criminal justice related addition to hot lists by public agencies that
+49 utilize ALPR technology shall trigger immediate disciplinary proceedings; criminal
+50 referral under section 576.050, where appropriate; and a mandatory report to the
+51 director of the department of public Safety for peace officer license revocation or
+52 discipline. For purposes of this subsection, the term "hot list" means a database of
+
+HB 538 3
+53 specific license plate numbers and vehicle descriptors linked to active investigations,
+54 safety alerts, or administrative violations.
+590.1803. 1. The director of the department of public safety shall establish strict
+2 controls, operational limitations, accountability measures, and penalties governing the
+3 use and misuse of ALPR technology in the state. The department shall collaborate with
+4 state and local law enforcement leadership consisting of the Missouri Police Chiefs
+5 Association, the Missouri Sheriffs' Association, representatives of the Fraternal Order
+6 of Police, the Missouri state highway patrol, and the Missouri Association of Prosecuting
+7 Attorneys, and others as determined in consultation with the office of the attorney
+8 general, to develop guidance on best practices for ALPR system use.
+9 2. The director of the department of public safety shall promulgate all necessary
+10 rules and regulation for the administration of sections 590.1800 to 590.1803. Any rule
+11 or portion of a rule, as that term is defined in section 536.010, that is created under the
+12 authority delegated in this section shall become effective only if it complies with and is
+13 subject to all of the provisions of chapter 536 and, if applicable, section 536.028. This
+14 section and chapter 536 are nonseverable and if any of the powers vested with the
+15 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+16 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+17 rulemaking authority and any rule proposed or adopted after August 28, 2027, shall be
+18 invalid and void.
+�

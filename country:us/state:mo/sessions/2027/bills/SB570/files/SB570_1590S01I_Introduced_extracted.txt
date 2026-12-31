@@ -1,0 +1,247 @@
+Title: 
+Official Title: 
+Source: versions - 1590S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 570
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+1590S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 8.250, 8.255, and 8.260, RSMo, and to enact in lieu thereof three new sections
+relating to bidding procedures for state projects.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 8.250, 8.255, and 8.260, RSMo, are
+2 repealed and three new sections enacted in lieu thereof, to be
+3 known as sections 8.250, 8.255, and 8.260, to read as follows:
+1 8.250. 1. "Project" for the purposes of this chapter
+2 means the labor or material necessary for the construction,
+3 renovation, or repair of improvements to real property so
+4 that the work, when complete, shall be ready for service for
+5 its intended purpose and shall require no other work to be a
+6 completed system or component.
+7 2. All contracts for projects, the cost of which
+8 exceeds twenty-five thousand dollars, entered into by any
+9 city containing five hundred thousand inhabitants or more
+10 shall be let to the lowest, responsive, responsible bidder
+11 or bidders after publication of an advertisement for a
+12 period of ten days or more in a newspaper in the county
+13 where the work is located, in two daily newspapers in the
+14 state which do not have less than fifty thousand daily
+15 circulation, and on the website of the city or through an
+16 electronic procurement system.
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 570 2
+17 3. All contracts for projects, the cost of which
+18 exceeds [one] two hundred fifty thousand dollars, entered
+19 into by an officer or agency of this state shall be let to
+20 the lowest, responsive, responsible bidder or bidders based
+21 on preestablished criteria after publication [of an
+22 advertisement for a period of ten days or more in a
+23 newspaper in the county where the work is located, in one
+24 daily newspaper in the state which does not have less than
+25 fifty thousand daily circulation, and] on the website of the
+26 officer or agency or through an electronic procurement
+27 system. For all contracts for projects between twenty-five
+28 thousand dollars and one hundred thousand dollars, a minimum
+29 of three contractors shall be solicited with the award being
+30 made to the lowest responsive, responsible bidder based on
+31 preestablished criteria. In determining whether a bidder is
+32 responsible pursuant to this section, the director of the
+33 division of facilities management, design and construction
+34 may promulgate rules to define the term "responsible" and
+35 establish the evaluation criteria and methodology for
+36 assessing a bidder's responsibility. Any rule or portion of
+37 a rule, as that term is defined in section 536.010, that is
+38 created under the authority delegated in this section shall
+39 become effective only if it complies with and is subject to
+40 all of the provisions of chapter 536 and, if applicable,
+41 section 536.028. This section and chapter 536 are
+42 nonseverable and if any of the powers vested with the
+43 general assembly pursuant to chapter 536 to review, to delay
+44 the effective date, or to disapprove and annul a rule are
+45 subsequently held unconstitutional, then the grant of
+46 rulemaking authority and any rule proposed or adopted after
+47 August 28, 2027, shall be invalid and void.
+
+SB 570 3
+48 4. The number of such public bids shall not be
+49 restricted or curtailed, but shall be open to all persons
+50 complying with the terms upon which the bids are requested
+51 or solicited unless debarred for cause. No contract shall
+52 be awarded when the amount appropriated for same is not
+53 sufficient to complete the work ready for service. When
+54 bids received pursuant to this section exceed available
+55 funds and it is determined in writing by the director of the
+56 division of facilities management, design and construction
+57 that time or other circumstances will not permit the delay
+58 required to resolicit competitive bids, a contract may be
+59 negotiated pursuant to this section, provided that each
+60 responsible bidder who submitted such bid under the original
+61 solicitation is notified of the determination and is given a
+62 reasonable opportunity to modify their bid and submit a best
+63 and final bid to the state. If, after all bidders are given
+64 the opportunity to submit a best and final bid, the lowest
+65 bid exceeds available funds, the director may negotiate
+66 directly with the lowest responsible bidder to obtain a
+67 price within available funds, however, the conditions and
+68 procedures of any such negotiation shall be described in the
+69 solicitation. Any bids negotiated pursuant to this section
+70 shall remain a closed record until a contract for the work
+71 is executed if doing so is in the best interest of the state
+72 and disclosure of the records might adversely affect the
+73 position of the state.
+74 5. Dividing a project into component labor or material
+75 allocations for the purpose of avoiding bidding or
+76 advertising provisions required by this section is
+77 specifically prohibited.
+78 6. Beginning July 1, 2029, and every two years after,
+79 the monetary thresholds for total expenditure per project,
+
+SB 570 4
+80 as established pursuant to subsection 3 of this section,
+81 shall be adjusted in accordance with the Engineering News-
+82 Record (ENR) Construction Cost Index as follows:
+83 (1) On or before May fifteenth of every odd-numbered
+84 year, the state treasurer shall calculate and determine the
+85 adjusted monetary threshold that shall take effect on July
+86 first, the first day of the subsequent state fiscal year;
+87 (2) The state treasurer shall calculate the annual
+88 percentage change in the Engineering News-Record
+89 Construction Cost Index for each of the two preceding twelve-
+90 month periods ending on March thirty-first of the current
+91 calendar year;
+92 (3) In no event shall the annual percentage increase
+93 applied to the monetary thresholds under this section exceed
+94 three percent in any single fiscal year, regardless of any
+95 higher percentage increase reflected in the index. If the
+96 annual percentage change for any year in the index is
+97 negative or zero, the rate applied for that period shall be
+98 zero percent;
+99 (4) The adjusted monetary threshold shall be
+100 determined by compounding the applicable rates calculated
+101 pursuant to this section across both twelve-month periods
+102 and applying the cumulative rate to the threshold in effect
+103 for the current fiscal year. The adjusted thresholds
+104 calculated pursuant to this section shall be rounded to the
+105 nearest one thousand dollars;
+106 (5) The state treasurer shall publish the adjusted
+107 monetary thresholds on the official website of the state
+108 treasurer on or before June first of each odd-numbered year
+109 and shall submit official notification of the adjusted
+110 threshold to the director of the division of facilities
+
+SB 570 5
+111 management, design and construction for publication in the
+112 Missouri register prior to July first.
+1 8.255. 1. The director of the division of facilities
+2 management, design and construction may authorize any agency
+3 of the state to establish standing contracts for the purpose
+4 of accomplishing construction, renovation, maintenance and
+5 repair projects not exceeding [one] two hundred fifty
+6 thousand dollars. Such contracts shall be advertised and
+7 bid in the same manner as contracts for work which exceeds
+8 one hundred thousand dollars, except that each contract
+9 shall allow for multiple projects, the cost of each of which
+10 does not exceed one hundred thousand dollars. Each contract
+11 shall be of a stated duration and shall have a stated
+12 maximum total expenditure. For job order contracts, the
+13 total expenditure per project shall not exceed [three] seven
+14 hundred fifty thousand dollars.
+15 2. The director, with full documentation, shall have
+16 the authority to authorize any agency to contract for any
+17 design or construction, renovation, maintenance, or repair
+18 work which in his judgment can best be procured directly by
+19 such agency. The director shall establish, by rule, the
+20 procedures which the agencies must follow to procure
+21 contracts for design, construction, renovation, maintenance
+22 or repair work. Each agency which procures such contracts
+23 pursuant to a delegation shall file an annual report as
+24 required by rule. The director shall provide general
+25 supervision over the process. The director may establish
+26 procedures by which such contracts are to be procured,
+27 either generally or in accordance with each authorization.
+28 3. The director, in his sole discretion, may with full
+29 documentation approve a recommendation from a project
+30 designer that a material, product or system within a
+
+SB 570 6
+31 specification for construction, renovation or repair work be
+32 designated by brand, trade name or individual mark, when it
+33 is determined to be in the best interest of the state. The
+34 specification may include a preestablished price for
+35 purchase of the material, product or system where required
+36 by the director.
+37 4. Beginning July 1, 2029, and every two years after,
+38 the monetary thresholds for total expenditure per project,
+39 as established pursuant to subsection 1 of this section,
+40 shall be adjusted in accordance with the Engineering News-
+41 Record (ENR) Construction Cost Index as follows:
+42 (1) On or before May fifteenth of every odd-numbered
+43 year, the state treasurer shall calculate and determine the
+44 adjusted monetary threshold that shall take effect on July
+45 first, the first day of the subsequent state fiscal year;
+46 (2) The state treasurer shall calculate the annual
+47 percentage change in the Engineering News-Record
+48 Construction Cost Index for each of the two preceding twelve-
+49 month periods ending on March thirty-first of the current
+50 calendar year;
+51 (3) In no event shall the annual percentage increase
+52 applied to the monetary thresholds under this section exceed
+53 three percent in any single fiscal year, regardless of any
+54 higher percentage increase reflected in the index. If the
+55 annual percentage change for any year in the index is
+56 negative or zero, the rate applied for that period shall be
+57 zero percent;
+58 (4) The adjusted monetary threshold shall be
+59 determined by compounding the applicable rates calculated
+60 pursuant to this section across both twelve-month periods
+61 and applying the cumulative rate to the threshold in effect
+62 for the current fiscal year. The adjusted thresholds
+
+SB 570 7
+63 calculated pursuant to this section shall be rounded to the
+64 nearest one thousand dollars;
+65 (5) The state treasurer shall publish the adjusted
+66 monetary thresholds on the official website of the state
+67 treasurer on or before June first of each odd-numbered year
+68 and shall submit official notification of the adjusted
+69 threshold to the director of the division of facilities
+70 management, design and construction for publication in the
+71 Missouri Register prior to July first.
+1 8.260. All appropriations made by the general assembly
+2 [amounting to one hundred thousand dollars or more] equating
+3 to or exceeding the thresholds identified in section 8.250
+4 and 8.255, and as later adjusted based on those sections for
+5 the construction, renovation, or repair of facilities shall
+6 be expended in the following manner:
+7 (1) The agency requesting payment shall provide the
+8 commissioner of administration with satisfactory evidence
+9 that a bona fide contract, procured in accordance with all
+10 applicable procedures, exists for the work for which payment
+11 is requested;
+12 (2) All requests for payment shall be approved by the
+13 architect or engineer registered to practice in the state of
+14 Missouri who designed the project or who has been assigned
+15 to oversee it;
+16 (3) In order to guarantee completion of the contract,
+17 the agency or officer shall retain a portion of the contract
+18 value in accordance with the provisions of section 8.960;
+19 (4) A contractor may be paid for materials delivered
+20 to the site or to a storage facility approved by the
+21 director of the division of facilities management, design
+22 and construction as having adequate safeguards against loss,
+23 theft or conversion.
+
+SB 570 8
+24 In no case shall the amount contracted for exceed the amount
+25 appropriated by the general assembly for the purpose.
+✓

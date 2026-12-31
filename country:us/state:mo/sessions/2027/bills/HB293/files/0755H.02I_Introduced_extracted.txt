@@ -1,0 +1,36 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 293
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE VAN SCHOIACK.
+0755H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 572, RSMo, by adding thereto one new section relating to the offense of
+operation of a video lottery terminal, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 572, RSMo, is amended by adding thereto one new section, to be
+2 known as section 572.075, to read as follows:
+572.075. 1. A person commits the offense of operation of a video lottery terminal
+2 if he or she owns, rents, or leases video lottery games and video lottery terminals. For
+3 the purposes of this section, a "video lottery terminal" is any device that accepts legal
+4 tender, credits or tickets, or forms of digital currency to play video lottery games
+5 through an electronic, mechanical, or electromechanical process, including through the
+6 use of any application, software, or other system, and which generates a prize or form of
+7 credit that may be redeemed for cash, legal tender, or another form of payment that is
+8 presented to the player by a set or combination of alphanumeric symbols or lines of
+9 symbols that determine the amount of the prize, regardless of the operating system that
+10 determined the prize.
+11 2. The offense of operation of a video lottery terminal is a class E felony.
+12 3. The provisions of this section shall not apply to excursion gambling boats
+13 licensed by the Missouri gaming commission under sections 313.800 to 313.850.
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

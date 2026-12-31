@@ -1,0 +1,181 @@
+Title: 
+Official Title: 
+Source: versions - 0611S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 470
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+0611S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 217, RSMo, by adding thereto one new section relating to the collection of data
+regarding the use of segregation in Missouri prisons and jails.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 217, RSMo, is amended by adding thereto
+2 one new section, to be known as section 217.445, to read as
+3 follows:
+1 217.445. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Segregation", any type of detention, whether
+4 voluntary or involuntary, that involves:
+5 (a) The removal of a person from the general inmate
+6 population;
+7 (b) A restriction of access to a program or service
+8 provided by the correctional facility or jail;
+9 (c) A restriction or prohibition of interaction with
+10 other incarcerated people;
+11 (d) A loss of out-of-cell time or other condition of
+12 confinement; or
+13 (e) Being placed in a locked room or cell for
+14 seventeen hours or more in a twenty-four hour period;
+15 (2) "Serious mental illness", one of the following
+16 disorders as classified in the American Psychiatric
+
+SB 470 2
+17 Association's Diagnostic and Statistical Manual of Mental
+18 Disorders as it existed on January 1, 2025:
+19 (a) A disorder categorized under the schizophrenia
+20 spectrum and other psychotic disorders;
+21 (b) Bipolar disorder;
+22 (c) Major depressive disorder;
+23 (d) Delusional disorder;
+24 (e) Post-traumatic stress disorder; and
+25 (f) Traumatic brain injury;
+26 (3) "Suicide", the act of taking one's own life
+27 voluntarily and intentionally.
+28 2. The department of corrections shall coordinate with
+29 every jail and juvenile detention facility to submit a
+30 quarterly report to the general assembly that includes:
+31 (1) The number of persons disciplined with, held in,
+32 or transferred to segregation during the prior quarter,
+33 including the following information concerning those persons:
+34 (a) Racial composition;
+35 (b) Gender;
+36 (c) The number of persons:
+37 a. That are in protective custody;
+38 b. Who are twenty-one years of age or younger;
+39 c. Who are fifty-five years of age or older;
+40 d. With a serious mental illness;
+41 e. That are pregnant or were pregnant within the
+42 previous twelve weeks;
+43 f. With a disability, broken down by type of
+44 disability; and
+45 g. With a medical condition, categorized by type of
+46 condition;
+47 (d) The number of:
+48 a. Suicides by persons housed in segregation;
+
+SB 470 3
+49 b. Attempted suicides by persons housed in segregation;
+50 c. Incidents of self-harm by persons housed in
+51 segregation;
+52 d. Persons who died while in segregation, broken down
+53 by cause of death;
+54 (e) The number of persons in segregation currently who
+55 have already been in segregation for:
+56 a. Less than one day but not more that fifteen days;
+57 b. At least sixteen days, but not more than thirty
+58 days;
+59 c. At least thirty-one days, but not more than ninety
+60 days;
+61 d. At least ninety-one days, but not more than one
+62 hundred eighty days;
+63 e. At least one hundred eighty-one days, but not more
+64 than one year;
+65 f. At least one year and one day, but not more than
+66 three years;
+67 g. At least three years and one day, but not more than
+68 six years; and
+69 h. Six years and one day or more; and
+70 (f) The number of persons who are or have been
+71 sentenced to or otherwise scheduled to be in segregation for
+72 a total of:
+73 a. Less than one day but not more than fifteen days;
+74 b. At least sixteen days, but not more than thirty
+75 days;
+76 c. At least thirty-one days, but not more than ninety
+77 days;
+78 d. At least ninety-one days, but not more than one
+79 hundred eighty days;
+
+SB 470 4
+80 e. At least one hundred eighty-one days, but not more
+81 than one year;
+82 f. At least one year and one day, but not more than
+83 three years;
+84 g. At least three years and one day, but not more than
+85 six years; and
+86 h. Six years and one day or more;
+87 (2) The number of times segregation has been used as a
+88 sanction, punishment, or disciplinary action during the
+89 prior quarter, including extensions of segregation;
+90 (3) The total number of sanctions, punishments, or
+91 disciplinary actions taken other than segregation during the
+92 prior quarter, including without limitation:
+93 (a) Loss of any privilege;
+94 (b) Loss of or reduction in classification;
+95 (c) Loss of or demotion in a job or position at the
+96 division; and
+97 (d) Restitution;
+98 (4) The number of persons disciplined with, held in,
+99 or transferred to segregation during the prior quarter due
+100 to:
+101 (a) One or more disciplinary infractions;
+102 (b) Administrative reasons;
+103 (c) Protective custody; or
+104 (d) Other reasons to be listed in the report by type;
+105 and
+106 (5) Of the persons disciplined with, held in, or
+107 transferred to segregation during the prior quarter due to
+108 one or more disciplinary infractions, the type of
+109 disciplinary infraction, including without limitation:
+110 (a) Violence to self;
+111 (b) Violence to another;
+
+SB 470 5
+112 (c) Possession of drug-related contraband;
+113 (d) Masturbation or indecent exposure;
+114 (e) Sex with another person;
+115 (f) Failure to obey an order of a staff member;
+116 (g) Refusing a direct verbal order;
+117 (h) Threatening another verbally or in writing;
+118 (i) Insolence to a staff member;
+119 (j) Battery or use of force on an inmate;
+120 (k) Creating unnecessary noise;
+121 (l) Out of place of assignment;
+122 (m) Refusal to submit to testing;
+123 (n) Possession or use of controlled substances,
+124 alcohol, or chemicals;
+125 (o) Unauthorized use of state property;
+126 (p) Failure to keep himself or herself or his or her
+127 quarters within regulation;
+128 (q) Possession, introduction, or use of a cell phone;
+129 (r) Possession or introduction of fireworks;
+130 (s) Unexcused absence from a work or learning
+131 assignment;
+132 (t) Banding together or demonstration;
+133 (u) Provoking or agitating a fight;
+134 (v) Possession or introduction of unauthorized
+135 clothing;
+136 (w) Lying to a staff member;
+137 (x) Destruction of property;
+138 (y) Battery or use of force on staff;
+139 (z) Throwing or ejecting of bodily fluids or excrement;
+140 (aa) Purchase of unauthorized articles; or
+141 (bb) Other disciplinary infractions not listed under
+142 this subdivision, broken down by type of disciplinary
+143 infraction.
+
+SB 470 6
+144 3. As used in this section, "segregation" shall not
+145 include any juvenile under eighteen years of age that is
+146 housed in an adult correctional center, and subject to the
+147 protections of the federal Prison Rape Elimination Act
+148 (PREA).
+✓

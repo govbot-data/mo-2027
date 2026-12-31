@@ -1,0 +1,593 @@
+Title: 
+Official Title: 
+Source: versions - 1410S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 38
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1410S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 30.750, 30.753, 30.758, 30.760, and 30.765, RSMo, and to enact in lieu thereof
+six new sections relating to linked deposits, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 30.750, 30.753, 30.758, 30.760, and
+2 30.765, RSMo, are repealed and six new sections enacted in lieu
+3 thereof, to be known as sections 30.750, 30.753, 30.758, 30.759,
+4 30.760, and 30.765, to read as follows:
+1 30.750. As used in sections 30.750 to 30.765, the
+2 following terms mean:
+3 (1) "Eligible agribusiness", a person engaged in the
+4 processing or adding of value to agricultural products
+5 produced in Missouri;
+6 (2) "Eligible alternative energy consumer", an
+7 individual who wishes to borrow moneys for the purchase,
+8 installation, or construction of facilities or equipment
+9 related to the production of fuel or power primarily for the
+10 individual's own use from energy sources other than fossil
+11 fuels, including but not limited to solar, hydroelectric,
+12 wind, and qualified biomass;
+13 (3) "Eligible alternative energy operation", a
+14 business enterprise engaged in the production of fuel or
+15 power from energy sources other than fossil fuels, including
+16 but not limited to solar, hydroelectric, wind, and qualified
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 38 2
+17 biomass. Such business enterprise shall conform to the
+18 characteristics of paragraphs (a), (b), and (d) of
+19 subdivision (6) of this section;
+20 (4) "Eligible beginning farmer":
+21 (a) For any beginning farmer who seeks to participate
+22 in the linked deposit program alone, a farmer who:
+23 a. Is a Missouri resident;
+24 b. Wishes to borrow for a farm operation located in
+25 Missouri;
+26 c. Is at least eighteen years old; and
+27 d. In the preceding five years has not owned, either
+28 directly or indirectly, farm land greater than fifty percent
+29 of the average size farm in the county where the proposed
+30 farm operation is located or farm land with an appraised
+31 value greater than four hundred fifty thousand dollars. A
+32 farmer who qualifies as an eligible farmer under this
+33 provision may utilize the proceeds of a linked deposit loan
+34 to purchase agricultural land, farm buildings, new and used
+35 farm equipment, livestock and working capital;
+36 (b) For any beginning farmer who is participating in
+37 both the linked deposit program and the beginning farmer
+38 loan program administered by the Missouri agriculture and
+39 small business development authority, a farmer who:
+40 a. Qualifies under the definition of a beginning
+41 farmer utilized for eligibility for federal tax-exempt
+42 financing, including the limitations on the use of loan
+43 proceeds; and
+44 b. Meets all other requirements established by the
+45 Missouri agriculture and small business development
+46 authority;
+
+SB 38 3
+47 (5) "Eligible facility borrower", a borrower qualified
+48 under section 30.860 to apply for a reduced-rate loan under
+49 sections 30.750 to 30.765;
+50 (6) "Eligible farming operation", any person engaged
+51 in farming in an authorized farm corporation, family farm,
+52 or family farm corporation as defined in section 350.010
+53 that has all of the following characteristics:
+54 (a) Is headquartered in this state;
+55 (b) Maintains offices, operating facilities, or
+56 farming operations and transacts business in this state;
+57 (c) Employs less than ten employees;
+58 (d) Is organized for profit;
+59 (7) "Eligible first-time homeowner", except as
+60 otherwise permitted in section 30.759, includes any person
+61 who:
+62 (a) Is at least eighteen years of age but not older
+63 than thirty-five years of age;
+64 (b) Has filed a Missouri individual income tax return
+65 in each of the three taxable years immediately preceding the
+66 year of application. The filing of Missouri individual
+67 income tax returns shall satisfy the tax filing requirement
+68 regardless of whether the applicant incurred a positive
+69 Missouri income tax liability in each qualifying taxable
+70 year;
+71 (c) Has never previously held an ownership interest in
+72 a residential dwelling;
+73 (d) Has an annual household income not exceeding two
+74 hundred fifty thousand dollars, as determined by federal
+75 adjusted gross income for the immediately preceding taxable
+76 year;
+77 (e) Intends to purchase qualifying residential real
+78 property located within the state of Missouri;
+
+SB 38 4
+79 (f) Intends to occupy such residential real property
+80 as the person's principal residence;
+81 (g) Satisfies the applicable creditworthiness and
+82 underwriting requirements of an eligible lending
+83 institution; and
+84 (h) Has never previously received a mortgage loan or
+85 interest rate benefit under sections 30.750 to 30.768;
+86 (8) "Eligible governmental entity", any political
+87 subdivision of the state seeking to finance capital
+88 improvements, capital outlay, or other significant programs
+89 through an eligible lending institution;
+90 [(8)] (9) "Eligible higher education institution", any
+91 approved public or private institution as defined in section
+92 173.205;
+93 [(9)] (10) "Eligible job enhancement business", a new,
+94 existing, or expanding firm operating in Missouri, or as a
+95 condition of accepting the linked deposit, will locate a
+96 facility or office in Missouri associated with said linked
+97 deposit, which employs ten or more employees in Missouri on
+98 a yearly average and which, as nearly as possible, is able
+99 to establish or retain at least one job in Missouri for each
+100 fifty thousand dollars received from a linked deposit loan
+101 except when the applicant can demonstrate significant costs
+102 for equipment, capital outlay, or capital improvements
+103 associated with the physical expansion, renovation, or
+104 modernization of a facility or equipment. In such cases,
+105 the maximum amount of the linked deposit shall not exceed
+106 fifty thousand dollars per job created or retained plus the
+107 initial cost of the physical expansion, renovation or
+108 capital outlay;
+109 [(10)] (11) "Eligible lending institution", a
+110 financial institution that is eligible to make commercial or
+
+SB 38 5
+111 agricultural or student loans or discount or purchase such
+112 loans, is a public depository of state funds or obtains its
+113 funds through the issuance of obligations, either directly
+114 or through a related entity, eligible for the placement of
+115 state funds under the provisions of Section 15, Article IV,
+116 Constitution of Missouri, and agrees to participate in the
+117 linked deposit program;
+118 [(11)] (12) "Eligible livestock operation", any person
+119 engaged in production of livestock or poultry in an
+120 authorized farm corporation, family farm, or family farm
+121 corporation as defined in section 350.010;
+122 [(12)] (13) "Eligible locally owned business", any
+123 person seeking to establish a new firm, partnership,
+124 cooperative company, or corporation that shall retain at
+125 least fifty-one percent ownership by residents in a county
+126 in which the business is headquartered, that consists of the
+127 following characteristics:
+128 (a) The county has a median population of twelve
+129 thousand five hundred or less; and
+130 (b) The median income of residents in the county are
+131 equal to or less than the state median income; or
+132 (c) The unemployment rate of the county is equal to or
+133 greater than the state's unemployment rate;
+134 [(13)] (14) "Eligible marketing enterprise", a
+135 business enterprise operating in this state which is in the
+136 process of marketing its goods, products or services within
+137 or outside of this state or overseas, which marketing is
+138 designed to increase manufacturing, transportation, mining,
+139 communications, or other enterprises in this state, which
+140 has proposed its marketing plan and strategy to the
+141 department of economic development and which plan and
+142 strategy has been approved by the department for purposes of
+
+SB 38 6
+143 eligibility pursuant to sections 30.750 to 30.765. Such
+144 business enterprise shall conform to the characteristics of
+145 paragraphs (a), (b) and (d) of subdivision (6) of this
+146 section and also employ less than twenty-five employees;
+147 (15) "Eligible residential property", newly
+148 constructed or existing residential real property located
+149 within the state of Missouri, including single-family
+150 residential dwellings, townhomes, and residential
+151 condominium units;
+152 [(14)] (16) "Eligible multitenant development
+153 enterprise", a new enterprise that develops multitenant
+154 space for targeted industries as determined by the
+155 department of economic development and approved by the
+156 department for the purposes of eligibility pursuant to
+157 sections 30.750 to 30.765;
+158 [(15)] (17) "Eligible residential property developer",
+159 an individual who purchases and develops a residential
+160 structure of either two or four units, if such residential
+161 property developer uses and agrees to continue to use, for
+162 at least the five years immediately following the date of
+163 issuance of the linked deposit loan, one of the units as his
+164 principal residence or if such person's principal residence
+165 is located within one-half mile from the developed structure
+166 and such person agrees to maintain the principal residence
+167 within one-half mile of the developed structure for at least
+168 the five years immediately following the date of issuance of
+169 the linked deposit loan;
+170 [(16)] (18) "Eligible residential property owner", a
+171 person, firm or corporation who purchases, develops or
+172 rehabilitates a multifamily residential structure;
+173 [(17)] (19) "Eligible small business", a person
+174 engaged in an activity with the purpose of obtaining,
+
+SB 38 7
+175 directly or indirectly, a gain, benefit or advantage and
+176 which conforms to the characteristics of paragraphs (a), (b)
+177 and (d) of subdivision (6) of this section, and also employs
+178 less than one hundred employees or an eligible veteran-owned
+179 small business as defined in subdivision (19) of this
+180 section;
+181 [(18)] (20) "Eligible student borrower", any person
+182 attending, or the parent of a dependent undergraduate
+183 attending, an eligible higher education institution in
+184 Missouri who may or may not qualify for need-based student
+185 financial aid calculated by the federal analysis called
+186 Congressional Methodology Formula pursuant to 20 U.S.C.
+187 1078, as amended (the Higher Education Amendments of 1986);
+188 [(19)] (21) "Eligible veteran-owned small business",
+189 any business owned by an honorably discharged veteran and
+190 Missouri resident who has agreed to locate his or her
+191 business in Missouri for a minimum of three years and
+192 employs less than one hundred employees, a majority of whom
+193 are Missouri residents;
+194 [(20)] (22) "Eligible water supply system", a water
+195 system which serves fewer than fifty thousand persons and
+196 which is owned and operated by:
+197 (a) A public water supply district established
+198 pursuant to chapter 247; or
+199 (b) A municipality or other political subdivision; or
+200 (c) A water corporation;
+201 and which is certified by the department of natural
+202 resources in accordance with its rules and regulations to
+203 have suffered a significant decrease in its capacity to meet
+204 its service needs as a result of drought;
+
+SB 38 8
+205 [(21)] (23) "Farming", using or cultivating land for
+206 the production of agricultural crops, livestock or livestock
+207 products, forest products, poultry or poultry products, milk
+208 or dairy products, or fruit or other horticultural products;
+209 [(22)] (24) "Linked deposit", a certificate of
+210 deposit, or in the case of production credit associations,
+211 the subscription or purchase outright of obligations
+212 described in Section 15, Article IV, Constitution of
+213 Missouri, placed by the state treasurer with an eligible
+214 lending institution at rates otherwise provided by law in
+215 section 30.758, provided the institution agrees to lend the
+216 value of such deposit, according to the deposit agreement
+217 provided in sections 30.750 to 30.765, to eligible
+218 multitenant development enterprises, eligible small
+219 businesses, eligible alternative energy operations, eligible
+220 alternative energy consumers, eligible locally owned
+221 businesses, farming operations, eligible job enhancement
+222 businesses, eligible marketing enterprises, eligible
+223 residential property developers, eligible residential
+224 property owners, eligible governmental entities, eligible
+225 agribusinesses, eligible beginning farmers, eligible
+226 livestock operations, eligible student borrowers, eligible
+227 facility borrowers, or eligible water supply systems at
+228 below the present borrowing rate applicable to each
+229 multitenant development enterprise, small business,
+230 alternative energy operation, alternative energy consumer,
+231 farming operation, eligible job enhancement business,
+232 eligible marketing enterprise, eligible residential property
+233 developer, eligible residential property owner, eligible
+234 governmental entity, eligible agribusiness, eligible
+235 beginning farmer, eligible livestock operation, eligible
+
+SB 38 9
+236 student borrower, or supply system at the time of the
+237 deposit of state funds in the institution;
+238 [(23)] (25) "Market rate", the interest rate more
+239 specifically described in subsection 6 of section 30.260;
+240 [(24)] (26) "Professional forester", any individual
+241 who holds a bachelor of science degree in forestry from a
+242 regionally accredited college or university with a minimum
+243 of two years of professional forest management experience;
+244 [(25)] (27) "Qualified biomass", any agriculture-
+245 derived organic material or any wood-derived organic
+246 material harvested in accordance with a site-specific forest
+247 management plan focused on long-term forest sustainability
+248 developed by a professional forester and qualified, in
+249 consultation with the conservation commission, by the
+250 agriculture and small business development authority;
+251 [(26)] (28) "Water corporation", as such term is
+252 defined in section 386.020;
+253 [(27)] (29) "Water system", as such term is defined in
+254 section 386.020.
+1 30.753. 1. The state treasurer may invest in linked
+2 deposits; however, the total amount so deposited at any one
+3 time shall not exceed, in the aggregate, one billion [two]
+4 seven hundred million dollars. Such deposits shall be used
+5 for linked deposits to eligible first-time homeowners,
+6 eligible farming operations, eligible locally owned
+7 businesses, eligible agribusinesses, eligible beginning
+8 farmers, eligible livestock operations, eligible facility
+9 borrowers, and eligible small businesses. No more than five
+10 percent of the aggregate deposit shall be used for linked
+11 deposits to eligible multitenant development enterprises,
+12 and no more than five percent of the aggregate deposit shall
+13 be used for linked deposits to eligible residential property
+
+SB 38 10
+14 developers and eligible residential property owners, no more
+15 than twenty percent of the aggregate deposit shall be used
+16 for linked deposits to eligible job enhancement businesses,
+17 and no more than five percent of the aggregate deposit shall
+18 be used for linked deposit loans to eligible water systems.
+19 Linked deposit loans may be made to eligible student
+20 borrowers, eligible alternative energy operations, eligible
+21 alternative energy consumers, and eligible governmental
+22 entities from the aggregate deposits. If demand for a
+23 particular type of linked deposit exceeds the initial
+24 allocation, and funds initially allocated to another type
+25 are available and not in demand, the state treasurer may
+26 commingle allocations among the types of linked deposits.
+27 2. The minimum deposit to be made by the state
+28 treasurer to an eligible lending institution for eligible
+29 job enhancement business loans shall be ninety thousand
+30 dollars. The minimum deposit to be made by the state
+31 treasurer to an eligible lending institution for eligible
+32 first-time homeowners shall be five hundred million
+33 dollars. Linked deposit loans for eligible job enhancement
+34 businesses may be made for the purposes of assisting with
+35 relocation expenses, working capital, interim construction,
+36 inventory, site development, machinery and equipment, or
+37 other expenses necessary to create or retain jobs in the
+38 recipient firm.
+1 30.758. 1. The state treasurer may accept or reject a
+2 linked deposit loan package or any portion thereof.
+3 2. The state treasurer shall make a good faith effort
+4 to ensure that the linked deposits are placed with eligible
+5 lending institutions to make linked deposit loans to
+6 minority- or female-owned eligible multitenant enterprises,
+7 eligible first-time homeowners, eligible farming operations,
+
+SB 38 11
+8 eligible alternative energy operations, eligible alternative
+9 energy consumers, eligible locally owned businesses,
+10 eligible small businesses, eligible job enhancement
+11 businesses, eligible marketing enterprises, eligible
+12 residential property developers, eligible residential
+13 property owners, eligible governmental entities, eligible
+14 agribusinesses, eligible beginning farmers, eligible
+15 livestock operations, eligible student borrowers, eligible
+16 facility borrowers, or eligible water supply systems.
+17 Results of such effort shall be included in the linked
+18 deposit review committee's annual report to the governor.
+19 3. Upon acceptance of the linked deposit loan package
+20 or any portion thereof, the state treasurer may place linked
+21 deposits with the eligible lending institution as follows:
+22 when market rates are five percent or above, the state
+23 treasurer shall reduce the market rate by up to three
+24 percentage points to obtain the linked deposit rate; when
+25 market rates are less than five percent, the state treasurer
+26 shall reduce the market rate by up to sixty percent to
+27 obtain the linked deposit rate. All linked deposit rates
+28 are determined and calculated by the state treasurer. When
+29 necessary, the treasurer may place linked deposits prior to
+30 acceptance of a linked deposit loan package.
+31 4. The eligible lending institution shall enter into a
+32 deposit agreement with the state treasurer, which shall
+33 include requirements necessary to carry out the purposes of
+34 sections 30.750 to 30.765. The deposit agreement shall
+35 specify the length of time for which the lending institution
+36 will lend funds upon receiving a linked deposit, and the
+37 original deposit plus renewals shall not exceed five years,
+38 except as otherwise provided in this chapter. The agreement
+39 shall also include provisions for the linked deposit of a
+
+SB 38 12
+40 linked deposit for an eligible facility borrower, eligible
+41 multitenant enterprise, eligible first-time homeowner,
+42 eligible farming operation, eligible alternative energy
+43 operation, eligible alternative energy consumer, eligible
+44 locally owned business, eligible small business, eligible
+45 marketing enterprise, eligible residential property
+46 developer, eligible residential property owner, eligible
+47 governmental entity, eligible agribusiness, eligible
+48 beginning farmer, eligible livestock operation, eligible
+49 student borrower or job enhancement business. Interest
+50 shall be paid at the times determined by the state treasurer.
+51 5. The period of time for which such linked deposit is
+52 placed with an eligible lending institution shall be neither
+53 longer nor shorter than the period of time for which the
+54 linked deposit is used to provide loans at reduced interest
+55 rates. The agreement shall further provide that the state
+56 shall receive market interest rates on any linked deposit or
+57 any portion thereof for any period of time for which there
+58 is no corresponding linked deposit loan outstanding to an
+59 eligible multitenant enterprise, eligible farming operation,
+60 eligible alternative energy operation, eligible alternative
+61 energy consumer, eligible locally owned business, eligible
+62 small business, eligible job enhancement business, eligible
+63 marketing enterprise, eligible residential property
+64 developer, eligible residential property owner, eligible
+65 governmental entity, eligible agribusiness, eligible first-
+66 time homeowners, eligible beginning farmer, eligible
+67 livestock operation, eligible student borrower, eligible
+68 facility borrower, or eligible water supply system, except
+69 as otherwise provided in this subsection. Within thirty
+70 days after the annual anniversary date of the linked
+71 deposit, the eligible lending institution shall repay the
+
+SB 38 13
+72 state treasurer any linked deposit principal received from
+73 borrowers in the previous yearly period and thereafter repay
+74 such principal within thirty days of the yearly anniversary
+75 date calculated separately for each linked deposit loan, and
+76 repaid at the linked deposit rate. Such principal payment
+77 shall be accelerated when more than thirty percent of the
+78 linked deposit loan is repaid within a single monthly
+79 period. Any principal received and not repaid, up to the
+80 point of the thirty percent or more payment, shall be repaid
+81 within thirty days of that payment at the linked deposit
+82 rate. Finally, when the linked deposit is tied to a
+83 revolving line of credit agreement between the banking
+84 institution and its borrower, the full amount of the line of
+85 credit shall be excluded from the repayment provisions of
+86 this subsection.
+87 6. The state treasurer shall give priority to
+88 maintaining linked deposit agreement renewals over funding
+89 new linked deposit applications.
+1 30.759. 1. An eligible first-time homeowner shall not
+2 use a linked deposit loan for any of the following purchases:
+3 (1) Secondary residences;
+4 (2) Vacation homes;
+5 (3) Investment properties;
+6 (4) Short-term rental properties;
+7 (5) Multifamily residential properties; or
+8 (6) Properties acquired primarily for commercial
+9 purposes.
+10 2. The following shall apply to all eligible first-
+11 time homeowners who are married applicants:
+12 (1) At least one spouse shall satisfy the age
+13 requirement in paragraph (a) of subdivision (15) of section
+
+SB 38 14
+14 30.750 and the Missouri income tax filing requirement in
+15 paragraph (b) of subdivision (15) of section 30.750;
+16 (2) Both spouses shall satisfy the following:
+17 (a) The first-time homeownership requirement in
+18 paragraph (c) of subdivision (15) of section 30.750;
+19 (b) The prior participation requirement in paragraph
+20 (h) of subdivision (15) of section 30.750;
+21 (c) The occupancy requirement in paragraph (f) of
+22 subdivision (15) of section 30.750; and
+23 (d) The underwriting requirements in paragraph (g) of
+24 subdivision (15) of section 30.750;
+25 (3) The combined federal adjusted gross income of both
+26 spouses shall be considered for purposes of determining
+27 compliance with the household income limitation, regardless
+28 of whether the spouses filed joint or separate federal
+29 income tax returns.
+30 3. The state treasurer shall establish procedures to
+31 verify the prior receipt of linked deposit loans for
+32 mortgages issued for eligible residential property in order
+33 to prevent issuance of benefits to ineligible recipients.
+34 4. Eligibility for an eligible first-time homeowner
+35 shall be determined at the time of application.
+36 5. The original principal balance of a mortgage issued
+37 to an eligible first-time homeowner for an eligible
+38 residential property shall not exceed four hundred thousand
+39 dollars. An independent limitation shall not be imposed
+40 upon the purchase price of qualifying residential real
+41 property, provided that the principal balance of the
+42 qualifying mortgage loan does not exceed four hundred
+43 thousand dollars.
+44 6. The state treasurer shall establish the types of
+45 residential mortgage products eligible for participation in
+
+SB 38 15
+46 the program. Such products may include conventional fixed-
+47 rate residential mortgage loans and other residential
+48 mortgage products approved by the state treasurer that are
+49 consistent with the purposes of sections 30.750 to 30.768
+50 and applicable federal law.
+51 7. All approved mortgage products shall provide for
+52 adequate disclosure of future payment obligations and shall
+53 incorporate the appropriate interest rate reduction and
+54 graduation requirements in accordance with sections 30.750
+55 to 30.768.
+1 30.760. 1. Upon the placement of a linked deposit
+2 with an eligible lending institution, such institution is
+3 required to lend such funds to each approved eligible first-
+4 time homeowner, eligible multitenant enterprise, eligible
+5 farm operation, eligible alternative energy operation,
+6 eligible alternative energy consumer, eligible locally owned
+7 business, eligible small business, eligible job enhancement
+8 business, eligible marketing enterprise, eligible
+9 residential property developer, eligible residential
+10 property owner, eligible governmental entity, eligible
+11 agribusiness, eligible beginning farmer, eligible livestock
+12 operation, eligible student borrower, eligible facility
+13 borrower, or eligible water supply system listed in the
+14 linked deposit loan package required by section 30.756 and
+15 in accordance with the deposit agreement required by section
+16 30.758. The loan shall be at a fixed rate of interest
+17 reduced by the amount established under subsection 3 of
+18 section 30.758 to each eligible first-time homeowner,
+19 eligible multitenant enterprise, eligible farming operation,
+20 eligible alternative energy operation, eligible alternative
+21 energy consumer, eligible locally owned business, eligible
+22 small business, eligible job enhancement business, eligible
+
+SB 38 16
+23 marketing enterprise, eligible residential property
+24 developer, eligible residential property owner, eligible
+25 governmental entity, eligible agribusiness, eligible
+26 beginning farmer, eligible livestock operation, eligible
+27 student borrower, eligible facility borrower, or eligible
+28 water supply system as determined pursuant to rules and
+29 regulations promulgated by the state treasurer under the
+30 provisions of chapter 536, including emergency rules issued
+31 pursuant to section 536.025. In addition, the loan
+32 agreement shall specify that the eligible first-time
+33 homeowner, eligible multitenant enterprise, eligible farming
+34 operation, eligible alternative energy operation, eligible
+35 alternative energy consumer, eligible locally owned
+36 business, eligible small business, eligible job enhancement
+37 business, eligible marketing enterprise, eligible
+38 residential property developer, eligible residential
+39 property owner, eligible governmental entity, eligible
+40 agribusiness, eligible beginning farmer, eligible livestock
+41 operation, eligible student borrower, eligible facility
+42 borrower, or eligible water supply system shall use the
+43 proceeds as required by sections 30.750 to 30.765, and that
+44 in the event the loan recipient does not use the proceeds in
+45 the manner prescribed by sections 30.750 to 30.765, the
+46 remaining proceeds shall be immediately returned to the
+47 lending institution and that any proceeds used by the loan
+48 recipient shall be repaid to the lending institution as soon
+49 as practicable. All records and documents pertaining to the
+50 programs established by sections 30.750 to 30.765 shall be
+51 segregated by the lending institution for ease of
+52 identification and examination. A certification of
+53 compliance with this section in the form and manner as
+54 prescribed by the state treasurer shall be required of the
+
+SB 38 17
+55 eligible lending institution. Any lender or lending officer
+56 of an eligible lending institution who knowingly violates
+57 the provisions of sections 30.750 to 30.765 is guilty of a
+58 class A misdemeanor.
+59 2. The state treasurer shall take any and all steps
+60 necessary to implement the linked deposit program and
+61 monitor compliance of eligible first-time homeowners,
+62 eligible multitenant enterprises, eligible lending
+63 institutions, eligible farming operations, eligible
+64 alternative energy operations, eligible alternative energy
+65 consumers, eligible locally owned businesses, eligible small
+66 businesses, eligible job enhancement businesses, eligible
+67 marketing enterprises, eligible residential property
+68 developers, eligible residential property owners, eligible
+69 governmental entities, eligible agribusinesses, eligible
+70 beginning farmers, eligible livestock operations, eligible
+71 facility borrowers, or eligible water supply systems.
+1 30.765. The state and the state treasurer are not
+2 liable to any eligible lending institution in any manner for
+3 payment of the principal or interest on the loan to an
+4 eligible first-time homeowner, eligible multitenant
+5 enterprise, eligible farm operation, eligible alternative
+6 energy operation, eligible alternative energy consumer,
+7 eligible locally owned business, eligible small business,
+8 eligible job enhancement business, eligible marketing
+9 enterprise, eligible residential property developer,
+10 eligible residential property owner, eligible governmental
+11 entity, eligible agribusiness, eligible beginning farmer,
+12 eligible livestock operation, eligible student borrower,
+13 eligible facility borrower, or eligible water supply
+14 system. Any delay in payments or default on the part of an
+15 eligible first-time homeowner, eligible multitenant
+
+SB 38 18
+16 enterprise, eligible farming operation, eligible alternative
+17 energy operation, eligible alternative energy consumer,
+18 eligible locally owned business, eligible small business,
+19 eligible job enhancement business, eligible marketing
+20 enterprise, eligible residential property developer,
+21 eligible residential property owner, eligible governmental
+22 entity, eligible agribusiness, eligible beginning farmer,
+23 eligible livestock operation, eligible student borrower,
+24 eligible facility borrower, or eligible water supply system
+25 does not in any manner affect the deposit agreement between
+26 the eligible lending institution and the state treasurer.
+✓

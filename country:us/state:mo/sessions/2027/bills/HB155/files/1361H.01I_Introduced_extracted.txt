@@ -1,0 +1,99 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 155
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE COSTLOW.
+1361H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 314, RSMo, by adding thereto one new section relating to firearm privacy,
+with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 314, RSMo, is amended by adding thereto one new section, to be
+2 known as section 314.405, to read as follows:
+314.405. 1. This section shall be known and may be cited as "The Second
+2 Amendment Financial Privacy Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Ammunition", ammunition or cartridge cases, primers, bullets, or
+5 propellant powder designed for use in any firearm;
+6 (2) "Assign" or "assignment", a covered entity's policy, process, or practice that
+7 labels, links, or otherwise associates a merchant category code with a merchant or a
+8 payment card transaction in a manner that allows the covered entity or any other entity
+9 facilitating or processing the payment card transaction to identify whether a merchant
+10 is a firearm retailer or whether a transaction involves the sale of firearms or
+11 ammunition;
+12 (3) "Covered entity", an entity, or agent of an entity, that establishes a
+13 relationship with a retailer for the purpose of processing credit, debit, or prepaid
+14 transactions;
+15 (4) "Firearm", the same meaning as is ascribed to the term in section 571.010, or
+16 any firearm component or accessory;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 155 2
+17 (5) "Firearm retailer", any person or entity that is physically located in this state
+18 and that is engaged in the lawful selling or trading of firearms, antique firearms, or
+19 ammunition to be used in firearms or antique firearms;
+20 (6) "Government entity", the state, a political subdivision of the state, or any
+21 court, agency, or instrumentality of the state or a political subdivision of the state;
+22 (7) "Merchant category code", the code, approved by the International
+23 Organization for Standardization or an equivalent successor organization specifically
+24 for firearm retailers, that is assigned to a retailer based on the types of goods and
+25 services offered to a retailer's customers;
+26 (8) "Payment card", a credit card, charge card, debit card, or any other card
+27 that is issued to a customer and allows the customer to purchase goods or services from
+28 a merchant;
+29 (9) "Payment card network", an entity, or agent of an entity, that provides the
+30 proprietary services, infrastructure, or software to conduct payment card transaction
+31 authorizations, clearances, and settlements, and that an entity uses to accept as a form
+32 of payment a brand of payment card or other device that may be used to carry out debit
+33 or credit transactions;
+34 (10) "Payment card transaction", any transaction in which a payment card is
+35 accepted as payment.
+36 3. Except for those records kept during the regular course of a criminal
+37 investigation and prosecution, or as otherwise required by law, no government entity or
+38 official and no agent or employee of a government entity shall knowingly keep or cause
+39 to be kept any list, record, or registry of privately owned firearms or the owners of those
+40 firearms.
+41 4. No payment card network shall require or incentivize the use of a merchant
+42 category code in a manner that distinguishes a firearm retailer from other retailers.
+43 5. No covered entity shall assign a firearm retailer a merchant category code that
+44 distinguishes the firearm retailer from other retailers.
+45 6. The attorney general shall investigate reasonable allegations that a person or
+46 entity, including a government entity, has violated the provisions of this section and,
+47 upon finding a violation, provide written notice to the person or entity believed to have
+48 committed the violation. The person or entity shall cease the violation within thirty
+49 business days after receiving written notice from the attorney general in accordance
+50 with this section.
+51 7. (1) If a person or entity does not cease the violation within thirty days after
+52 receiving written notice from the attorney general in accordance with this section, the
+53 attorney general shall file an action against that person or entity to seek an injunction.
+
+HB 155 3
+54 (2) If the court finds that the person or entity violated the provisions of this
+55 section and has not ceased the activity constituting the violation, the court shall enjoin
+56 the person or entity from continuing such activity and shall award attorney's fees and
+57 costs.
+58 (3) If a person or entity purposely fails to comply with an injunction issued in
+59 accordance with this subsection after thirty business days of being served with the
+60 injunction, the attorney general, upon petition to the court, shall seek to impose on that
+61 person or entity a civil penalty in an amount not to exceed one thousand dollars per
+62 violation. In assessing such a civil penalty, the court shall consider factors resulting
+63 from the violation, including the financial resources of the violator and the harm or risk
+64 of harm to the rights under the Second Amendment to the Constitution of the United
+65 States and Article I, Section 23 of the Constitution of Missouri.
+66 (4) Any order assessing a civil penalty in accordance with this subsection shall be
+67 stayed pending appeal of the order.
+68 8. The attorney general has exclusive authority to enforce the provisions of this
+69 section. The remedies set forth in this section are the exclusive remedies for any
+70 violation of this section.
+71 9. It shall be a defense to a proceeding initiated in accordance with this section
+72 that a merchant category code was required to be permitted or assigned by law.
+�

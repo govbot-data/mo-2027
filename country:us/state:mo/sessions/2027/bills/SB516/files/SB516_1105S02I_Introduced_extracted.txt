@@ -1,0 +1,104 @@
+Title: 
+Official Title: 
+Source: versions - 1105S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 516
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1105S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 130, RSMo, by adding thereto one new section relating to artificial intelligence,
+with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 130, RSMo, is amended by adding thereto
+2 one new section, to be known as section 130.165, to read as
+3 follows:
+1 130.165. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Generative artificial intelligence" or
+4 "generative AI", a machine-based system that can, for a
+5 given set of human-defined objectives, make predictions,
+6 recommendations, or decisions influencing real or virtual
+7 environments. Artificial intelligence systems use machine
+8 and human-based inputs to:
+9 (a) Perceive real and virtual environments;
+10 (b) Abstract such perceptions into models through
+11 analysis in an automated manner; and
+12 (c) Use model inference to formulate options for
+13 information or action;
+14 (2) "Metadata", structural or descriptive information
+15 about data such as content, format, source, rights,
+16 accuracy, provenance, periodicity, granularity, publisher or
+
+SB 516 2
+17 responsible party, contact information, method of
+18 collection, and other relevant descriptions of the data.
+19 2. (1) A political advertisement, electioneering
+20 communication, or other miscellaneous advertisement of a
+21 political nature shall, in addition to any other disclaimer
+22 required by this chapter, contain the disclaimer described
+23 in subdivision (2) of this subsection if it contains images,
+24 video, audio, graphics, or other digital content created, in
+25 whole or in part, with the use of generative artificial
+26 intelligence and:
+27 (a) Appears to depict a real person performing an
+28 action that did not actually occur;
+29 (b) Manipulates the voice or actions of a candidate to
+30 show the candidate, audibly or visually, doing or saying
+31 something that the candidate did not do or say; or
+32 (c) Was created with intent to injure a candidate or
+33 to deceive voters regarding an election or ballot issue.
+34 (2) The disclaimer required by this subsection shall
+35 be in substantially the following form:
+36 Created in whole or in part with the use of
+37 generative artificial intelligence (AI). This
+38 (image/audio/video/multimedia) has been edited
+39 and depicts speech or conduct that falsely
+40 appears to be authentic or truthful.
+41 (3) The disclaimer required by this subsection shall
+42 meet the following specifications:
+43 (a) For a printed communication, the disclaimer shall
+44 be stated in bold font with a font size of at least twelve
+45 points;
+46 (b) For a television or video communication, the
+47 disclaimer shall be clearly readable throughout the
+
+SB 516 3
+48 communication and occupy at least four percent of the
+49 vertical picture height;
+50 (c) For an internet public communication that includes
+51 text or graphic components, the disclaimer shall be viewable
+52 without the user taking any action and be large enough to be
+53 clearly readable;
+54 (d) For any audio component of a communication, the
+55 disclaimer shall be at least three seconds in length and
+56 spoken in a clearly audible and intelligible manner at
+57 either the beginning or the end of the audio component of
+58 the communication;
+59 (e) For a graphic communication, the disclaimer shall
+60 be large enough to be clearly readable but no less than four
+61 percent of the vertical height of the communication.
+62 3. The metadata of the communication shall include the
+63 disclosure statement, the identity of the tool used to
+64 create the communication, and the date and time the
+65 communication was created.
+66 4. The disclosure statement, including the disclosure
+67 statement in any metadata, shall, to the extent technically
+68 feasible, be permanent or unable to be easily removed by a
+69 subsequent user.
+70 5. In addition to any civil penalties provided by this
+71 chapter, a person identified pursuant to a disclaimer
+72 required by law as paying for, sponsoring, or approving a
+73 political advertisement, an electioneering communication, or
+74 other miscellaneous advertisement of a political nature that
+75 is required to contain the disclaimer prescribed in this
+76 section and who fails to include the required disclaimer is
+77 guilty of a class A misdemeanor.
+✓

@@ -1,0 +1,402 @@
+Title: 
+Official Title: 
+Source: versions - 1406S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 314
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+1406S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 135, RSMo, by adding thereto two new sections relating to housing tax credits.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 135, RSMo, is amended by adding thereto
+2 two new sections, to be known as sections 135.1450 and 135.2600,
+3 to read as follows:
+1 135.1450. 1. This section shall be known and may be
+2 cited as the "Starter Home Construction Tax Credit Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Aging housing stock area", a census tract in this
+5 state in which the median year structure built, as reported
+6 in the most recent American Community Survey five-year
+7 estimates published by the United States Census Bureau, is
+8 earlier than the median year structure built for this state
+9 as a whole, as determined and published annually by the
+10 commission;
+11 (2) "Commission", the Missouri housing development
+12 commission established in section 215.020;
+13 (3) "Eligible home", a newly constructed single-family
+14 dwelling unit located in this state, including a detached
+15 dwelling, townhome, or condominium unit, that:
+16 (a) Receives a certificate of occupancy, or the
+17 equivalent issued by the applicable local authority, on or
+18 after January 1, 2028;
+
+SB 314 2
+19 (b) Is sold to a qualified buyer for a price that does
+20 not exceed the maximum sale price; and
+21 (c) Is the subject of a preliminary reservation issued
+22 under subsection 4 of this section;
+23 (4) "First-time homebuyer", a qualified buyer who has
+24 had no present ownership interest in a principal residence
+25 at any time during the three-year period ending on the date
+26 of purchase of the eligible home. In the case of a married
+27 couple, both spouses shall meet this requirement;
+28 (5) "Low housing production area", a county in this
+29 state in which the number of new residential housing units
+30 authorized by building permits per one thousand residents
+31 during the preceding five calendar years is less than
+32 seventy-five percent of the corresponding rate for this
+33 state as a whole, as determined and published annually by
+34 the commission using data from the United States Census
+35 Bureau;
+36 (6) "Maximum sale price", three hundred thousand
+37 dollars. Beginning January 1, 2029, and each January first
+38 thereafter, the commission shall adjust the maximum sale
+39 price by the percentage change in the All-Transactions House
+40 Price Index for Missouri, or its successor index, as
+41 published by the Federal Housing Finance Agency, for the
+42 most recent four-quarter period for which data are
+43 available. The commission shall publish the adjusted
+44 maximum sale price annually. The maximum sale price in
+45 effect on the date the commission issues a preliminary
+46 reservation for an eligible home shall apply to that
+47 eligible home;
+48 (7) "Qualified buyer", a natural person who purchases
+49 an eligible home and who executes an affidavit, in a form
+50 prescribed by the commission, certifying the person's intent
+
+SB 314 3
+51 to occupy the eligible home as his or her principal
+52 residence;
+53 (8) "Qualified construction costs", costs paid or
+54 incurred by the taxpayer for materials, labor, and site
+55 development directly attributable to the construction of an
+56 eligible home, as certified under subsection 5 of this
+57 section. Qualified construction costs shall not include
+58 costs of acquiring land, financing costs, marketing costs,
+59 sales commissions, or developer fees;
+60 (9) "Related party", any person or entity that
+61 directly or indirectly controls, is controlled by, or is
+62 under common control with the taxpayer, or that holds any
+63 ownership interest in the taxpayer;
+64 (10) "Tax credit", a credit against the tax otherwise
+65 due under chapter 143, excluding withholding tax imposed
+66 under sections 143.191 to 143.265, or under chapter 148;
+67 (11) "Taxpayer", any individual, firm, partnership,
+68 limited liability company, corporation, or other entity that
+69 constructs an eligible home and is subject to the tax
+70 imposed under chapter 143, excluding withholding tax imposed
+71 under sections 143.191 to 143.265, or the tax imposed under
+72 chapter 148, or any transferee of a tax credit under
+73 subsection 7 of this section.
+74 3. (1) For all tax years beginning on or after
+75 January 1, 2028, a taxpayer shall be allowed a tax credit
+76 for each eligible home constructed by the taxpayer and sold
+77 to a qualified buyer, in an amount equal to the sum of:
+78 (a) The greater of:
+79 a. Fifteen percent of the qualified construction costs
+80 of the eligible home; or
+81 b. Thirty thousand dollars, as adjusted under
+82 subdivision (4) of this subsection;
+
+SB 314 4
+83 (b) An additional ten percent of the qualified
+84 construction costs of the eligible home if the qualified
+85 buyer is a first-time homebuyer;
+86 (c) An additional five percent of the qualified
+87 construction costs of the eligible home if the eligible home
+88 is located in an aging housing stock area; and
+89 (d) An additional five percent of the qualified
+90 construction costs of the eligible home if the eligible home
+91 is located in a low housing production area.
+92 (2) The tax credit allowed for any eligible home under
+93 this subsection shall not exceed the lesser of thirty-five
+94 percent of the qualified construction costs of the eligible
+95 home or sixty thousand dollars, as adjusted under
+96 subdivision (4) of this subsection.
+97 (3) The designation of a census tract as an aging
+98 housing stock area or a county as a low housing production
+99 area that is in effect on the date the commission issues a
+100 preliminary reservation for an eligible home shall apply to
+101 that eligible home, notwithstanding any later change in
+102 designation.
+103 (4) Beginning January 1, 2029, and each January first
+104 thereafter, the commission shall adjust the dollar amounts
+105 in subparagraph b. of paragraph (a) of subdivision (1) of
+106 this subsection and in subdivision (2) of this subsection by
+107 the same percentage used to adjust the maximum sale price
+108 under subdivision (6) of subsection 2 of this section, and
+109 shall publish the adjusted amounts annually. The amounts in
+110 effect on the date the commission issues a preliminary
+111 reservation for an eligible home shall apply to that
+112 eligible home.
+113 4. (1) A taxpayer seeking a tax credit under this
+114 section shall, before commencing construction of one or more
+
+SB 314 5
+115 eligible homes, apply to the commission for a preliminary
+116 reservation of tax credits, in the form and manner
+117 prescribed by the commission. The application shall
+118 include, for each proposed eligible home, the proposed
+119 location, the estimated qualified construction costs, the
+120 anticipated sale price, and any other information the
+121 commission requires.
+122 (2) The commission shall approve or deny a complete
+123 application within forty-five days of receipt. Upon
+124 approval, the commission shall issue a preliminary
+125 reservation stating the estimated tax credit amount reserved
+126 for each eligible home.
+127 (3) A preliminary reservation shall expire twenty-four
+128 months after the date of issuance with respect to any
+129 eligible home for which a tax credit certificate has not
+130 been issued under subsection 5 of this section. Upon
+131 expiration, the reserved amount shall be returned to the
+132 amount available for reservation under subsection 6 of this
+133 section. The commission may extend a preliminary
+134 reservation once, for up to six months, upon a showing that
+135 construction has commenced and that the delay is beyond the
+136 control of the taxpayer.
+137 (4) The commission shall issue preliminary
+138 reservations in the order in which complete applications are
+139 received.
+140 5. (1) Within sixty days after the closing of the
+141 sale of an eligible home to a qualified buyer, the taxpayer
+142 shall submit to the commission:
+143 (a) A certification of the actual qualified
+144 construction costs of the eligible home, in a form
+145 prescribed by the commission. If the total amount of tax
+146 credits issued to the taxpayer and all related parties under
+
+SB 314 6
+147 this section in the fiscal year, including the tax credit
+148 for such eligible home, exceeds two hundred fifty thousand
+149 dollars, such certification shall be prepared by an
+150 independent certified public accountant licensed under
+151 chapter 326 and may, as provided by rule, cover multiple
+152 eligible homes. Otherwise, the taxpayer may certify such
+153 costs under penalty of perjury. The commission may audit or
+154 require independent verification of any certification,
+155 including by random sampling of taxpayer-certified eligible
+156 homes;
+157 (b) A copy of the closing statement and the
+158 certificate of occupancy; and
+159 (c) The affidavit of the qualified buyer required
+160 under subdivision (7) of subsection 2 of this section, and
+161 such documentation of the buyer's first-time homebuyer
+162 status as the commission may require.
+163 (2) Upon verifying that the requirements of this
+164 section have been met, the commission shall issue to the
+165 taxpayer a tax credit certificate for the eligible home in
+166 the amount determined under subsection 3 of this section.
+167 The amount of the tax credit certificate shall not exceed
+168 the amount stated in the preliminary reservation for that
+169 eligible home, except that the commission may issue a
+170 certificate for a greater amount, not to exceed the limit in
+171 subdivision (2) of subsection 3 of this section, to the
+172 extent that amounts remain available for reservation under
+173 subsection 6 of this section.
+174 6. (1) The total amount of tax credits reserved under
+175 this section in any fiscal year shall not exceed fifty
+176 million dollars. Amounts returned under subdivision (3) of
+177 subsection 4 of this section shall be available for
+178 reservation in the fiscal year in which they are returned.
+
+SB 314 7
+179 (2) No taxpayer, together with all related parties,
+180 shall receive preliminary reservations in any fiscal year
+181 totaling more than ten percent of the annual limit in
+182 subdivision (1) of this subsection.
+183 7. (1) Tax credits issued under this section may be
+184 claimed for the tax year in which the tax credit is issued.
+185 Tax credits issued under this section shall not be
+186 refundable. Any amount of the tax credit that exceeds the
+187 taxpayer's tax liability for that tax year may be carried
+188 forward to any of the taxpayer's five subsequent tax years.
+189 (2) Tax credits issued under this section may be
+190 transferred, sold, or assigned, in whole or in part, by a
+191 notarized endorsement that names the transferee, the amount
+192 of the tax credit transferred, and the value received for
+193 the tax credit. Within thirty days of the transfer, the
+194 transferor and transferee shall file a copy of the
+195 endorsement with the commission and the department of
+196 revenue. A transferee shall have only such carry-forward
+197 period as remains to the transferor.
+198 (3) For a taxpayer that is a partnership, limited
+199 liability company taxed as a partnership, or S corporation,
+200 the tax credit may be allocated to the partners, members, or
+201 shareholders in proportion to their ownership interests or
+202 as otherwise provided by agreement.
+203 8. If the commission determines that a tax credit
+204 certificate was issued on the basis of a material
+205 misrepresentation by the taxpayer, including a
+206 misrepresentation of qualified construction costs, square
+207 footage, sale price, or the eligibility of the buyer, if the
+208 taxpayer knew or should have known of the misrepresentation,
+209 the commission may revoke the certificate and shall notify
+210 the department of revenue. The taxpayer to whom the
+
+SB 314 8
+211 certificate was originally issued shall be liable to the
+212 state for the amount of any tax credit claimed under the
+213 revoked certificate, plus interest at the rate determined
+214 under section 32.065. The taxpayer may also be barred from
+215 receiving tax credits under this section for a period of up
+216 to five years. A transferee who acquired the tax credit in
+217 good faith and for value shall not be liable for repayment.
+218 9. The commission shall, by December thirty-first of
+219 each year, submit a report to the general assembly that
+220 includes, for the preceding fiscal year:
+221 (1) The number of preliminary reservations issued and
+222 the total amount of tax credits reserved;
+223 (2) The number of tax credit certificates issued and
+224 the total amount of tax credits issued, by county;
+225 (3) For eligible homes for which a certificate was
+226 issued, the median and range of sale price and qualified
+227 construction costs;
+228 (4) The number of eligible homes sold to first-time
+229 homebuyers and the number located in aging housing stock
+230 areas and low housing production areas; and
+231 (5) The total amount of tax credits redeemed,
+232 transferred, and revoked.
+233 10. The commission, in consultation with the
+234 department of revenue, may promulgate rules to implement the
+235 provisions of this section. Any rule or portion of a rule,
+236 as that term is defined in section 536.010, that is created
+237 under the authority delegated in this section shall become
+238 effective only if it complies with and is subject to all of
+239 the provisions of chapter 536 and, if applicable, section
+240 536.028. This section and chapter 536 are nonseverable, and
+241 if any of the powers vested with the general assembly
+242 pursuant to chapter 536 to review, to delay the effective
+
+SB 314 9
+243 date, or to disapprove and annul a rule are subsequently
+244 held unconstitutional, then the grant of rulemaking
+245 authority and any rule proposed or adopted after August 28,
+246 2027, shall be invalid and void.
+247 11. Pursuant to section 23.253 of the Missouri sunset
+248 act:
+249 (1) The program authorized pursuant to this section
+250 shall automatically sunset on December 31, 2033, unless
+251 reauthorized by an act of the general assembly;
+252 (2) This section shall terminate on September first of
+253 the calendar year immediately following the calendar year in
+254 which the program authorized pursuant to this section is
+255 sunset; and
+256 (3) The provisions of this subsection shall not be
+257 construed to impair or impede the state's fulfillment of any
+258 obligations, including the authorization, issuance, or
+259 redemption of tax credits, incurred pursuant to this section
+260 prior to the date the program authorized pursuant to this
+261 section is sunset.
+1 135.2600. 1. As used in this section, the following
+2 terms shall mean:
+3 (1) "Department", the Missouri department of revenue;
+4 (2) "First-time home buyer" or "buyer", an individual
+5 who:
+6 (a) Has never owned or purchased under contract for
+7 deed, either individually or jointly, a single-family, owner-
+8 occupied primary residence including, but not limited to, a
+9 condominium unit or a manufactured or mobile home that was
+10 assessed and taxed as real property; or
+11 (b) As a result of the individual's dissolution of
+12 marriage, has not been listed on a property title for at
+13 least three consecutive years;
+
+SB 314 10
+14 (3) "Homestead", residential real property located in
+15 this state and actually occupied by a buyer as the buyer's
+16 primary residence, the purchase price of which does not
+17 exceed the maximum purchase price established under
+18 subsection 3 of this section. A buyer shall not claim more
+19 than one primary residence;
+20 (4) "Purchase price", the total consideration paid for
+21 the homestead, including the cost of the land on which it is
+22 located, but excluding closing costs, financing costs, and
+23 prepaid items;
+24 (5) "State tax liability", any liability incurred by a
+25 buyer pursuant to the provisions of chapter 143, exclusive
+26 of the provisions relating to the withholding of tax as
+27 provided for in sections 143.191 to 143.265 and related
+28 provisions;
+29 2. (1) For all tax years beginning on or after
+30 January 1, 2028, a first-time home buyer who purchases a
+31 homestead on or after January 1, 2028, shall be allowed a
+32 tax credit against the buyer's state tax liability for the
+33 tax year in which the purchase closes, in an amount equal to
+34 two thousand dollars.
+35 (2) The tax credit allowed under this section shall
+36 not exceed the buyer's state tax liability for the tax year
+37 in which the credit is claimed and shall not be refundable.
+38 Any amount of tax credit that exceeds the buyer's state tax
+39 liability shall not be carried forward to any of the buyer's
+40 subsequent tax years and shall not be transferred, sold, or
+41 assigned.
+42 (3) A buyer shall be allowed only one tax credit under
+43 this section in the buyer's lifetime.
+44 (4) No more than one tax credit shall be allowed per
+45 homestead. If a homestead is purchased by two or more
+
+SB 314 11
+46 buyers, the tax credit shall be allocated among the buyers
+47 in proportion to each buyer's ownership interest in the
+48 homestead. A married couple filing a combined return shall
+49 be allowed a single tax credit.
+50 3. (1) The maximum purchase price of a homestead
+51 shall be three hundred thousand dollars.
+52 (2) Beginning January 1, 2029, and on each January
+53 first thereafter, the department shall adjust the maximum
+54 purchase price by the percentage change in the Consumer
+55 Price Index for All Urban Consumers, or its successor index,
+56 as published by the United States Department of Labor,
+57 Bureau of Labor Statistics, for the twelve-month period
+58 ending the preceding September thirtieth. The maximum
+59 purchase price shall not be reduced below the amount in
+60 effect for the preceding year. The adjusted amount shall be
+61 rounded to the nearest one thousand dollars and published on
+62 the department's website no later than January first of each
+63 year.
+64 4. To claim the tax credit, a buyer shall submit with
+65 the buyer's income tax return, in a form and manner
+66 prescribed by the department, a copy of the settlement
+67 statement or closing disclosure for the purchase and any
+68 other documentation the department requires to establish
+69 eligibility.
+70 5. The department may promulgate rules to implement
+71 the provisions of this section. Any rule or portion of a
+72 rule, as that term is defined in section 536.010, that is
+73 created under the authority delegated in this section shall
+74 become effective only if it complies with and is subject to
+75 all of the provisions of chapter 536 and, if applicable,
+76 section 536.028. This section and chapter 536 are
+77 nonseverable and if any of the powers vested with the
+
+SB 314 12
+78 general assembly pursuant to chapter 536 to review, to delay
+79 the effective date, or to disapprove and annul a rule are
+80 subsequently held unconstitutional, then the grant of
+81 rulemaking authority and any rule proposed or adopted after
+82 August 28, 2027, shall be invalid and void.
+83 6. Pursuant to section 23.253 of the Missouri sunset
+84 act:
+85 (1) The program authorized pursuant to this section
+86 shall automatically sunset on December 31, 2034, unless
+87 reauthorized by an act of the general assembly;
+88 (2) This section shall terminate on September first of
+89 the calendar year immediately following the calendar year in
+90 which the program authorized pursuant to this section is
+91 sunset; and
+92 (3) The provisions of this subsection shall not be
+93 construed to impair or impede the state's fulfillment of any
+94 obligations, including the authorization, issuance, or
+95 redemption of tax credits, incurred pursuant to this section
+96 prior to the date the program authorized pursuant to this
+97 section is sunset.
+✓

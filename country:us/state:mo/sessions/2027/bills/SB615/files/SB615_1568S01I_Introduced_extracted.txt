@@ -1,0 +1,273 @@
+Title: 
+Official Title: 
+Source: versions - 1568S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 615
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1568S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 67, RSMo, by adding thereto one new section relating to local building codes.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 67, RSMo, is amended by adding thereto
+2 one new section, to be known as section 67.283, to read as
+3 follows:
+1 67.283. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "License or permit", any form of prior
+4 authorization that a party must obtain prior to engaging in
+5 any of the following activities as they pertain to building
+6 projects:
+7 (a) Building;
+8 (b) Electrical;
+9 (c) Energy;
+10 (d) Fire;
+11 (e) Mechanical; and
+12 (f) Plumbing;
+13 (2) "Political subdivision", any county, incorporated
+14 city, town, or village, or any division, agency, commission,
+15 or entity thereof, including any employees acting on its
+16 behalf.
+17 2. (1) A political subdivision shall specify in clear
+18 and unambiguous language the criteria for approval of a
+
+SB 615 2
+19 license or permit. Before an application is submitted, the
+20 political subdivision shall make publicly available all
+21 forms, checklists, criteria, standards, and other
+22 requirements that the political subdivision will use in
+23 acting upon a permit or license application.
+24 (2) A political subdivision shall not deny a permit or
+25 license or impose a condition, correction, requirement, or
+26 request for information unless the condition, correction,
+27 requirement, or request is specifically authorized by law or
+28 regulation in effect on the day the application for the
+29 license or permit is submitted. Upon denying an application
+30 for a license or permit, a political subdivision shall
+31 provide written justification of the denial based upon
+32 specific and cited noncompliance with statutory or
+33 regulatory requirements. A political subdivision shall not
+34 deny an application or impose a condition on the basis of a
+35 guideline, policy, manual, custom, practice, unpublished
+36 standard, or interpretation that does not have the force of
+37 law.
+38 (3) The provisions in this section shall not apply to
+39 licenses or permits the criteria for which are established
+40 by federal law.
+41 3. (1) (a) Within ten business days after receipt of
+42 an initial license or permit application, a political
+43 subdivision shall notify the applicant in writing that the
+44 application is complete. If the political subdivision fails
+45 to issue such a determination within ten business days, the
+46 application shall be deemed complete.
+47 (b) If a political subdivision determines that an
+48 initial application for a license or permit is incomplete
+49 due to a missing component or other deficiency, the
+50 political subdivision shall notify the applicant within ten
+
+SB 615 3
+51 business days of receiving the application with a single,
+52 comprehensive written report that identifies every
+53 deficiency and provides instructions on how to cure the
+54 application. The notice shall cite the specific statute,
+55 rule, regulation, ordinance, or code requiring each missing
+56 or deficient component.
+57 (c) Notification of incompleteness does not constitute
+58 a written report of deficiency pursuant to subdivision (4)
+59 of this subsection. Upon receiving additional components to
+60 cure the application, a political subdivision shall
+61 determine whether the application is complete within five
+62 business days. No subsequent notice of incompleteness may
+63 identify a deficiency that was not already identified in the
+64 political subdivision's initial notice and that remains or
+65 was not adequately remedied after such notice. Once an
+66 application is determined or deemed complete, the political
+67 subdivision may not subsequently determine that the
+68 application is incomplete.
+69 (2) A political subdivision responsible for reviewing
+70 a completed application for a license or permit shall:
+71 (a) Approve the application within thirty business
+72 days from the date an application is deemed complete
+73 pursuant to subdivision (1) of this subsection, unless a
+74 different period is prescribed by applicable law; or
+75 (b) Provide the applicant with a single,
+76 comprehensive, detailed written report of all deficiencies
+77 with the application within thirty business days of the date
+78 of submission. All deficiencies identified in the written
+79 report shall be required by law, regulation, or ordinance
+80 and the relevant legal authorities shall be cited. A
+81 political subdivision shall consolidate all change requests
+82 pertaining to a single application into a single deliverable
+
+SB 615 4
+83 document or set of documents when responding to the
+84 applicant. The written report required by this paragraph
+85 constitutes the political subdivision's final and exhaustive
+86 identification of deficiencies in the application as
+87 submitted. After issuing the written report, the political
+88 subdivision may not identify, assert, rely on, or require
+89 correction of any substantive deficiency that was not
+90 specifically identified in the report.
+91 (3) If a political subdivision fails to issue an
+92 approval or an initial written report of deficiencies to the
+93 applicant within thirty business days from the date the
+94 application is received by the political subdivision, then
+95 the application is deemed approved.
+96 (4) If a political subdivision issues a written report
+97 of deficiencies and subsequently receives a response from
+98 the applicant addressing the deficiencies identified in the
+99 written report, then the political subdivision shall within
+100 fifteen business days after receipt of the applicant's
+101 response:
+102 (a) Approve the application; or
+103 (b) Issue a written remaining-deficiencies report
+104 identifying only deficiencies that were specifically
+105 identified in the initial written report and the political
+106 subdivision determines remain unresolved. The remaining-
+107 deficiencies report shall specifically explain why the
+108 applicant's response failed to resolve each remaining
+109 deficiency and shall cite the same legal requirement
+110 identified in the initial written report. The political
+111 subdivision may not change the legal or factual basis of a
+112 previously identified deficiency in a manner that creates a
+113 new requirement. If the political subdivision does not
+114 approve the application or timely issue a remaining-
+
+SB 615 5
+115 deficiencies report within fifteen business days, the
+116 application is deemed approved.
+117 (5) A political subdivision shall not issue more than
+118 one initial written report of substantive deficiencies and
+119 one remaining-deficiencies report for a single application
+120 for a license or permit. Upon determining that deficiencies
+121 in the remaining-deficiencies report are not resolved after
+122 receiving documentation seeking to remedy the deficiencies,
+123 the political subdivision shall within fifteen business days
+124 either approve or deny the application and provide written
+125 justification of any denial based upon specific and cited
+126 noncompliance with statutory or regulatory requirements. A
+127 denial under this subsection may be based only on a
+128 substantive deficiency specifically identified in the
+129 initial written report of deficiencies and identified as
+130 remaining unresolved in the remaining-deficiencies report.
+131 Upon such denial, the political subdivision shall return
+132 fifty percent of the total amount of fees the applicant paid
+133 to the political subdivision during the review process.
+134 4. (1) Unless knowingly and voluntarily waived by the
+135 applicant party, all political subdivision hearings shall
+136 comply with the rules of procedure and rules of evidence
+137 required in judicial proceedings. Notice may be taken of
+138 judicially cognizable facts, and of generally recognized
+139 technical or scientific facts within the political
+140 subdivision's specialized knowledge. Parties shall be
+141 notified either before or during the hearing or by reference
+142 in preliminary reports or otherwise of the material noticed,
+143 including any staff memoranda or data, and parties shall be
+144 afforded an opportunity to contest the material so noticed.
+145 The political subdivision's experience, technical
+
+SB 615 6
+146 competence, and specialized knowledge may be used in the
+147 evaluation of the evidence.
+148 (2) The parties to a contested case or appealable
+149 political subdivision action have the right to be
+150 represented by counsel or to proceed without counsel, to
+151 submit evidence, and to cross-examine witnesses.
+152 (3) All hearings shall be recorded. The presiding
+153 officer shall secure either a court reporter or an
+154 electronic means of producing a clear and accurate record of
+155 the proceeding at the political subdivision's expense.
+156 (4) On application of a party or the political
+157 subdivision and for use as evidence, the presiding officer
+158 may permit a deposition to be taken, in the manner and on
+159 the terms designated by the officer, of a witness who cannot
+160 be subpoenaed or who is unable to attend the hearing.
+161 Subpoenas for the production of documents may be ordered by
+162 the presiding officer if the party seeking the discovery
+163 demonstrates that the party has reasonable need of the
+164 materials being sought. All provisions of law compelling a
+165 person under subpoena to testify are applicable.
+166 (5) Disposition may be made by stipulation, agreed
+167 settlement, consent order, or default. Findings of fact
+168 shall be based exclusively on the evidence and on matters
+169 officially noticed. A final administrative decision shall
+170 include findings of fact and conclusions of law, separately
+171 stated. Findings of fact, if set forth in statutory
+172 language, shall be accompanied by a concise and explicit
+173 statement of the underlying facts supporting the findings.
+174 (6) The burden of proof in political subdivision
+175 hearings shall be preponderance of the evidence.
+176 Notwithstanding any other law, at a hearing on a political
+177 subdivision's denial of a license or permit or a denial of
+
+SB 615 7
+178 an application or request for modification of a license or
+179 permit, the political subdivision has the burden of
+180 persuasion. At a hearing on a political subdivision action
+181 to suspend, revoke, terminate, or modify on its own
+182 initiative material conditions of a license or permit, the
+183 political subdivision has the burden of proof. At a hearing
+184 on a political subdivision's imposition of fees or penalties
+185 or any political subdivision compliance order, the political
+186 subdivision has the burden of proof.
+187 5. (1) A person aggrieved by a violation of this
+188 section may bring an action for declaratory or injunctive
+189 relief, mandamus or other appropriate relief in a court of
+190 competent jurisdiction without first exhausting any
+191 administrative remedy. In any action to review a final
+192 administrative decision on a license or permit application,
+193 the parties shall be entitled to a speedy and public
+194 determination by a court of law. If requested by a party to
+195 an action within thirty days after filing a notice of appeal
+196 or petition for review, the court shall hold an evidentiary
+197 hearing, including testimony and argument, to the extent
+198 necessary to make the determination.
+199 (2) A court shall give no deference to a political
+200 subdivision's interpretation of this section or to a
+201 political subdivision's determination that it complied with
+202 any requirement or deadline imposed by this section. For
+203 review of final administrative decisions, the court shall
+204 decide de novo all relevant questions of law, including the
+205 interpretation of constitutional, statutory, and regulatory
+206 provisions, unless the parties stipulate otherwise.
+207 (3) On demand of any party, the determination of facts
+208 may be made by a jury. Relevant and admissible exhibits and
+209 testimony that were not received during the administrative
+
+SB 615 8
+210 hearing shall be admitted so long as compliant with the
+211 rules of evidence, and objections that a party failed to
+212 make to evidence offered at the administrative hearing shall
+213 be considered, unless either of the following is true:
+214 (a) The exhibit, testimony, or objection was withheld
+215 for purposes of delay, harassment, or other improper
+216 purpose; and
+217 (b) Allowing admission of the exhibit or testimony or
+218 consideration of the objection would cause substantial
+219 prejudice to another party.
+220 (4) In an action concerning whether an application was
+221 deemed approved, whether a political subdivision timely
+222 identified a deficiency, whether a requirement was
+223 authorized by law, or whether any exception under this
+224 section applies, the political subdivision bears the burden
+225 of proof.
+226 (5) A prevailing applicant in an action to enforce
+227 this section is entitled to reasonable attorney's fees and
+228 costs.
+229 (6) The rights and remedies provided by this section
+230 are cumulative and do not preclude any other right or remedy
+231 provided by law.
+232 (7) A political subdivision may not require an
+233 applicant to waive a right or protection provided by this
+234 section as a condition of accepting, processing, reviewing,
+235 or approving an application. Any purported waiver is void
+236 unless it is knowing, voluntary, in writing, and requested
+237 by the applicant for the applicant's benefit.
+✓

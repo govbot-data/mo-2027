@@ -1,0 +1,593 @@
+Title: 
+Official Title: 
+Source: versions - 1104S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 81
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR DEERING.
+1104S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 211.183, 211.447, and 452.423, RSMo, and to enact in lieu thereof four new
+sections relating to custody of children.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 211.183, 211.447, and 452.423, RSMo,
+2 are repealed and four new sections enacted in lieu thereof, to
+3 be known as sections 210.1600, 211.183, 211.447, and 452.423,
+4 to read as follows:
+1 210.1600. 1. There shall be hereby established within
+2 the children's division the "Missouri Guardian Ad Litem Task
+3 Force". The task force shall consist of the following
+4 members:
+5 (1) The director of the children's division, or his or
+6 her designee;
+7 (2) Two members of the senate from different political
+8 parties, appointed by the president pro tempore of the
+9 senate;
+10 (3) Two members of the house of representatives from
+11 different political parties, appointed by the speaker of the
+12 house of representatives;
+13 (4) Two members representing the juvenile courts, one
+14 representing an urban area of the state and one representing
+15 a rural area of the state;
+
+SB 81 2
+16 (5) Two attorneys with experience as guardians ad
+17 litem or who practice family law;
+18 (6) One member representing juvenile officers;
+19 (7) One member representing court-appointed special
+20 advocates;
+21 (8) One member representing families with children
+22 represented by guardians ad litem; and
+23 (9) One member representing children who have need of
+24 a guardian ad litem for reasons relating to abuse or neglect.
+25 2. Members of the task force, other than the
+26 legislative members and the director of the children's
+27 division, shall be appointed by the governor with the advice
+28 and consent of the senate.
+29 3. The task force shall elect a chair and vice chair
+30 at its first meeting, which shall be convened by the
+31 director of the children's division, or his or her
+32 designee. Meetings may be held by telephone or video
+33 conference at the discretion of the chair. Members shall
+34 serve on the task force without compensation but may,
+35 subject to appropriation, be reimbursed for actual and
+36 necessary expenses incurred in the performance of their
+37 official duties as members of the task force.
+38 4. The task force shall develop recommendations
+39 regarding guardian ad litem caseloads, training standards,
+40 compensation, and oversight to support consistent
+41 representation across judicial circuits. The task force
+42 shall consider what statutory and court rule changes may be
+43 needed.
+44 5. The task force shall submit a report of its
+45 findings to the governor, the general assembly, and the
+46 Missouri supreme court by December 31, 2028, and shall
+47 expire on January 1, 2029, or upon submission of the report.
+
+SB 81 3
+1 211.183. 1. In juvenile court proceedings regarding
+2 the removal of a child from his or her home, the court's
+3 order shall include a determination of whether the
+4 children's division has made reasonable efforts to prevent
+5 or eliminate the need for removal of the child and, after
+6 removal, to make it possible for the child to return home.
+7 If the first contact with the family occurred during an
+8 emergency in which the child could not safely remain at home
+9 even with reasonable in-home services, the division shall be
+10 deemed to have made reasonable efforts to prevent or
+11 eliminate the need for removal.
+12 2. "Reasonable efforts" means the exercise of
+13 reasonable diligence and care by the division to utilize all
+14 available services related to meeting the needs of the
+15 juvenile and the family. In determining reasonable efforts
+16 to be made and in making such reasonable efforts, such
+17 efforts shall be time-limited and consistent with the
+18 child's permanency objectives and the child's present and
+19 ongoing health and safety shall be the paramount
+20 consideration.
+21 3. In support of its determination of whether
+22 reasonable efforts have been made, the court shall enter
+23 findings, including a brief description of what preventive
+24 or reunification efforts were made and why further efforts
+25 could or could not have prevented or shortened the
+26 separation of the family. The division shall have the
+27 burden of demonstrating reasonable efforts.
+28 4. The juvenile court may authorize the removal of the
+29 child even if the preventive and reunification efforts of
+30 the division have not been reasonable, but further efforts
+31 could not permit the child to remain at home.
+
+SB 81 4
+32 5. Before a child may be removed from the parent,
+33 guardian, or custodian of the child by order of a juvenile
+34 court, excluding commitments to the division of youth
+35 services, the court shall in its orders:
+36 (1) State whether removal of the child is necessary to
+37 protect the child and the reasons therefor;
+38 (2) Describe the services available to the family
+39 before removal of the child, including in-home services;
+40 (3) Describe the efforts made to provide those
+41 services relevant to the needs of the family before the
+42 removal of the child;
+43 (4) State why efforts made to provide family services
+44 described did not prevent removal of the child; and
+45 (5) State whether efforts made to prevent removal of
+46 the child were reasonable, based upon the needs of the
+47 family and child.
+48 6. If continuation of reasonable efforts, as described
+49 in this section, is determined by the division to be
+50 inconsistent with establishing a permanent placement for the
+51 child, the division shall take such steps as are deemed
+52 necessary by the division, including seeking modification of
+53 any court order to modify the permanency plan for the child.
+54 7. The division shall not be required to make
+55 reasonable efforts, as defined in this section, but has the
+56 discretion to make reasonable efforts if a court of
+57 competent jurisdiction has determined that:
+58 (1) The parent has subjected the child to a severe act
+59 or recurrent acts of physical, emotional or sexual abuse
+60 toward the child, including an act of incest; or
+61 (2) The parent has:
+62 (a) Committed murder of another child of the parent;
+
+SB 81 5
+63 (b) Committed voluntary manslaughter of another child
+64 of the parent;
+65 (c) Aided or abetted, attempted, conspired or
+66 solicited to commit such a murder or voluntary manslaughter;
+67 or
+68 (d) Committed a felony assault that resulted in
+69 serious bodily injury to the child or to another child of
+70 the parent; or
+71 (3) The parent's parental rights to a sibling have
+72 been involuntarily terminated.
+73 8. If the court determines that reasonable efforts, as
+74 described in this section, are not required to be made by
+75 the division, the court shall hold a permanency hearing
+76 within thirty days after the court has made such
+77 determination. The division shall complete whatever steps
+78 are necessary to finalize the permanent placement of the
+79 child.
+80 9. The division may concurrently engage in reasonable
+81 efforts, as described in this section, while engaging in
+82 such other measures as are deemed appropriate by the
+83 division to establish a permanent placement for the child.
+1 211.447. 1. Any information that could justify the
+2 filing of a petition to terminate parental rights may be
+3 referred to the juvenile officer by any person. The
+4 juvenile officer shall make a preliminary inquiry and if it
+5 appears that the information could justify the filing of a
+6 petition, the juvenile officer may take further action,
+7 including filing a petition. If it does not appear to the
+8 juvenile officer that a petition should be filed, such
+9 officer shall so notify the informant in writing within
+10 thirty days of the referral. Such notification shall
+11 include the reasons that the petition will not be filed.
+
+SB 81 6
+12 2. Except as provided for in subsection 4 of this
+13 section, a petition to terminate the parental rights of the
+14 child's parent or parents shall be filed by the juvenile
+15 officer or the division, or if such a petition has been
+16 filed by another party, the juvenile officer or the division
+17 shall seek to be joined as a party to the petition, when:
+18 (1) Information available to the juvenile officer or
+19 the division establishes that the child has been in foster
+20 care for at least fifteen of the most recent twenty-two
+21 months; or
+22 (2) A court of competent jurisdiction has determined
+23 the child to be an abandoned child. For purposes of this
+24 subdivision, a "child" means any child under two years of
+25 age at the time of filing of the petition. The court may
+26 find that a child has been abandoned if:
+27 (a) The parent has left the child under circumstances
+28 that the identity of the child was unknown and could not be
+29 ascertained, despite diligent searching, and the parent has
+30 not come forward to claim the child; or
+31 (b) The parent has, without good cause, left the child
+32 without any provision for parental support and without
+33 making arrangements to visit or communicate with the child,
+34 although able to do so, or, for a period of sixty days when
+35 the child was under one year of age, willfully,
+36 substantially, and continuously neglected to provide the
+37 child with necessary care and protection; or
+38 (c) The parent has voluntarily relinquished a child
+39 under section 210.950; or
+40 (3) A court of competent jurisdiction has determined
+41 that the parent has:
+42 (a) Committed murder of another child of the parent; or
+
+SB 81 7
+43 (b) Committed voluntary manslaughter of another child
+44 of the parent; or
+45 (c) Aided or abetted, attempted, conspired or
+46 solicited to commit such a murder or voluntary manslaughter;
+47 or
+48 (d) Committed a felony assault that resulted in
+49 serious bodily injury to the child or to another child of
+50 the parent; or
+51 (4) The parent has been found guilty of or pled guilty
+52 to a felony violation of chapter 566, 567, 568, or 573 when
+53 the child or any child was a victim. As used in this
+54 subdivision, a "child" means any person who was under
+55 eighteen years of age at the time of the offense.
+56 3. A termination of parental rights petition shall be
+57 filed by the juvenile officer or the division, or if such a
+58 petition has been filed by another party, the juvenile
+59 officer or the division shall seek to be joined as a party
+60 to the petition, within sixty days of the judicial
+61 determinations required in subsection 2 of this section,
+62 except as provided in subsection 4 of this section. Failure
+63 to comply with this requirement shall not deprive the court
+64 of jurisdiction to adjudicate a petition for termination of
+65 parental rights which is filed outside of sixty days.
+66 4. If grounds exist for termination of parental rights
+67 pursuant to subsection 2 of this section, the juvenile
+68 officer or the division may, but is not required to, file a
+69 petition to terminate the parental rights of the child's
+70 parent or parents if:
+71 (1) The child is being cared for by a relative; or
+72 (2) There exists a compelling reason for determining
+73 that filing such a petition would not be in the best
+
+SB 81 8
+74 interest of the child, as documented in the permanency plan
+75 which shall be made available for court review; or
+76 (3) The family of the child has not been provided such
+77 services as provided for in section 211.183.
+78 5. The juvenile officer or the division may file a
+79 petition to terminate the parental rights of the child's
+80 parent when it appears that one or more of the following
+81 grounds for termination exist:
+82 (1) The child has been abandoned. For purposes of
+83 this subdivision a "child" means any child two years of age
+84 or older at the time of filing of the petition. The court
+85 shall find that the child has been abandoned if, for a
+86 period of six months or longer:
+87 (a) The parent has left the child under such
+88 circumstances that the identity of the child was unknown and
+89 could not be ascertained, despite diligent searching, and
+90 the parent has not come forward to claim the child; or
+91 (b) The parent has, for a period of six months
+92 immediately prior to the filing of the petition for
+93 termination of parental rights, willfully, substantially,
+94 and continuously neglected to provide the child with
+95 necessary care and protection;
+96 (2) The child has been abused or neglected. In
+97 determining whether to terminate parental rights pursuant to
+98 this subdivision, the court shall consider and make findings
+99 on the following conditions or acts of the parent:
+100 (a) A mental condition which is shown by competent
+101 evidence either to be permanent or such that there is no
+102 reasonable likelihood that the condition can be reversed and
+103 which renders the parent unable to knowingly provide the
+104 child the necessary care, custody and control;
+
+SB 81 9
+105 (b) Chemical dependency which prevents the parent from
+106 consistently providing the necessary care, custody and
+107 control of the child and which cannot be treated so as to
+108 enable the parent to consistently provide such care, custody
+109 and control;
+110 (c) A severe act or recurrent acts of physical,
+111 emotional or sexual abuse toward the child or any child in
+112 the family by the parent, including an act of incest, or by
+113 another under circumstances that indicate that the parent
+114 knew or should have known that such acts were being
+115 committed toward the child or any child in the family; or
+116 (d) Repeated or continuous failure by the parent,
+117 although physically or financially able, to provide the
+118 child with adequate food, clothing, shelter, or education as
+119 defined by law, or other care and control necessary for the
+120 child's physical, mental, or emotional health and
+121 development.
+122 Nothing in this subdivision shall be construed to permit
+123 discrimination on the basis of disability or disease;
+124 (3) The child has been under the jurisdiction of the
+125 juvenile court for a period of one year, and the court finds
+126 that the conditions which led to the assumption of
+127 jurisdiction still persist, or conditions of a potentially
+128 harmful nature continue to exist, that there is little
+129 likelihood that those conditions will be remedied at an
+130 early date so that the child can be returned to the parent
+131 in the near future, or the continuation of the parent-child
+132 relationship greatly diminishes the child's prospects for
+133 early integration into a stable and permanent home. In
+134 determining whether to terminate parental rights under this
+
+SB 81 10
+135 subdivision, the court shall consider and make findings on
+136 the following:
+137 (a) The terms of a social service plan entered into by
+138 the parent and the division and the extent to which the
+139 parties have made progress in complying with those terms;
+140 (b) The success or failure of the efforts of the
+141 juvenile officer, the division or other agency to aid the
+142 parent on a continuing basis in adjusting his circumstances
+143 or conduct to provide a proper home for the child;
+144 (c) A mental condition which is shown by competent
+145 evidence either to be permanent or such that there is no
+146 reasonable likelihood that the condition can be reversed and
+147 which renders the parent unable to knowingly provide the
+148 child the necessary care, custody and control;
+149 (d) Chemical dependency which prevents the parent from
+150 consistently providing the necessary care, custody and
+151 control over the child and which cannot be treated so as to
+152 enable the parent to consistently provide such care, custody
+153 and control; or
+154 (4) The child was conceived and born as a result of an
+155 act of forcible rape or rape in the first degree. When the
+156 biological father has pled guilty to, or is convicted of,
+157 the forcible rape or rape in the first degree of the birth
+158 mother, such a plea or conviction shall be conclusive
+159 evidence supporting the termination of the biological
+160 father's parental rights; or
+161 (5) (a) The parent is unfit to be a party to the
+162 parent and child relationship because of a consistent
+163 pattern of committing a specific abuse including, but not
+164 limited to, specific conditions directly relating to the
+165 parent and child relationship which are determined by the
+166 court to be of a duration or nature that renders the parent
+
+SB 81 11
+167 unable for the reasonably foreseeable future to care
+168 appropriately for the ongoing physical, mental, or emotional
+169 needs of the child.
+170 (b) It is presumed that a parent is unfit to be a
+171 party to the parent and child relationship upon a showing
+172 that:
+173 a. Within a three-year period immediately prior to the
+174 termination adjudication, the parent's parental rights to
+175 one or more other children were involuntarily terminated
+176 pursuant to subsection 2 or 4 of this section or subdivision
+177 (1), (2), or (3) of this subsection or similar laws of other
+178 states;
+179 b. If the parent is the birth mother and within eight
+180 hours after the child's birth, the child's birth mother
+181 tested positive and over eight-hundredths of one percent
+182 blood alcohol content pursuant to testing under section
+183 577.020 for alcohol, or tested positive for cocaine, heroin,
+184 methamphetamine, a controlled substance as defined in
+185 section 195.010, or a prescription drug as defined in
+186 section 196.973, excepting those controlled substances or
+187 prescription drugs present in the mother's body as a result
+188 of medical treatment administered to the mother, and the
+189 birth mother is the biological mother of at least one other
+190 child who was adjudicated an abused or neglected minor by
+191 the mother or the mother has previously failed to complete
+192 recommended treatment services by the children's division
+193 through a family-centered services case;
+194 c. If the parent is the birth mother and at the time
+195 of the child's birth or within eight hours after a child's
+196 birth the child tested positive for alcohol, cocaine,
+197 heroin, methamphetamine, a controlled substance as defined
+198 in section 195.010, or a prescription drug as defined in
+
+SB 81 12
+199 section 196.973, excepting those controlled substances or
+200 prescription drugs present in the mother's body as a result
+201 of medical treatment administered to the mother, and the
+202 birth mother is the biological mother of at least one other
+203 child who was adjudicated an abused or neglected minor by
+204 the mother or the mother has previously failed to complete
+205 recommended treatment services by the children's division
+206 through a family-centered services case;
+207 d. Within a three-year period immediately prior to the
+208 termination adjudication, the parent has pled guilty to or
+209 has been convicted of a felony involving the possession,
+210 distribution, or manufacture of cocaine, heroin, or
+211 methamphetamine, and the parent is the biological parent of
+212 at least one other child who was adjudicated an abused or
+213 neglected minor by such parent or such parent has previously
+214 failed to complete recommended treatment services by the
+215 children's division through a family-centered services case;
+216 or
+217 e. For at least fifteen of the twenty-two months prior
+218 to the filing of the petition, the child has been in foster
+219 care under the jurisdiction of the juvenile court.
+220 6. The juvenile court may terminate the rights of a
+221 parent to a child upon a petition filed by the juvenile
+222 officer or the division, or in adoption cases, by a
+223 prospective parent, if the court finds that the termination
+224 is in the best interest of the child and when it appears by
+225 clear, cogent and convincing evidence that grounds exist for
+226 termination pursuant to subsection 2, 4 or 5 of this section.
+227 7. When considering whether to terminate the parent-
+228 child relationship pursuant to subsection 2 or 4 of this
+229 section or subdivision (1), (2), or (3) of subsection 5 of
+230 this section, the court shall evaluate and make findings on
+
+SB 81 13
+231 the following factors, when appropriate and applicable to
+232 the case:
+233 (1) The emotional ties to the birth parent, as
+234 informed by review of an assessment performed by a person
+235 licensed under chapter 337 and filed by the juvenile officer
+236 or the children's division, or in adoption cases, by a
+237 prospective adoptive parent;
+238 (2) The extent to which the parent has maintained
+239 regular visitation or other contact with the child;
+240 (3) The extent of payment by the parent for the cost
+241 of care and maintenance of the child when financially able
+242 to do so including the time that the child is in the custody
+243 of the division or other child-placing agency;
+244 (4) Whether additional services would be likely to
+245 bring about lasting parental adjustment enabling a return of
+246 the child to the parent within an ascertainable period of
+247 time;
+248 (5) The parent's disinterest in or lack of commitment
+249 to the child;
+250 (6) The conviction of the parent of a felony offense
+251 that the court finds is of such a nature that the child will
+252 be deprived of a stable home for a period of years;
+253 provided, however, that incarceration in and of itself shall
+254 not be grounds for termination of parental rights;
+255 (7) Deliberate acts of the parent or acts of another
+256 of which the parent knew or should have known that subjects
+257 the child to a substantial risk of physical or mental harm.
+258 8. The court may attach little or no weight to
+259 infrequent visitations, communications, or contributions.
+260 It is irrelevant in a termination proceeding that the
+261 maintenance of the parent-child relationship may serve as an
+262 inducement for the parent's rehabilitation.
+
+SB 81 14
+263 9. In actions for adoption pursuant to chapter 453,
+264 the court may hear and determine the issues raised in a
+265 petition for adoption containing a prayer for termination of
+266 parental rights filed with the same effect as a petition
+267 permitted pursuant to subsection 2, 4, or 5 of this section.
+268 10. The disability or disease of a parent shall not
+269 constitute a basis for a determination that a child is a
+270 child in need of care, for the removal of custody of a child
+271 from the parent, or for the termination of parental rights
+272 without a specific showing that there is a causal relation
+273 between the disability or disease and harm to the child.
+274 11. A court of competent jurisdiction may terminate
+275 the parental rights of a biological father of a child if he
+276 is an alleged perpetrator of forcible rape under section
+277 566.030 as it existed prior to August 28, 2013, or rape in
+278 the first degree under section 566.030 that resulted in the
+279 conception and birth of the child. The biological mother
+280 who is the victim of the forcible rape or rape in the first
+281 degree or, if she is a minor, someone on her behalf may file
+282 a petition to terminate the parental rights of the
+283 biological father. The court may terminate the parental
+284 rights of the biological father if the court finds that by:
+285 (1) Clear, cogent, and convincing evidence the
+286 biological father committed the act of forcible rape or rape
+287 in the first degree against the biological mother;
+288 (2) Clear, cogent, and convincing evidence the child
+289 was conceived as a result of that act of forcible rape or
+290 rape in the first degree; and
+291 (3) The preponderance of the evidence the termination
+292 of the parental rights of the biological father is in the
+293 best interests of the child.
+
+SB 81 15
+294 12. In any action to terminate the parental rights of
+295 the biological father under subsection 11 of this section or
+296 subdivision (5) of subsection 5 of this section, a court of
+297 competent jurisdiction may order that the mother and the
+298 child conceived and born as a result of forcible rape or
+299 rape in the first degree are entitled to obtain from the
+300 biological father certain payments, support, beneficiary
+301 designations, or other financial benefits. The court shall
+302 issue such order only if the mother gives her consent;
+303 provided, that the court shall first inform the mother that
+304 such order may require or obligate the mother to have
+305 continuous or future communication and contact with the
+306 biological father. Such order shall be issued without the
+307 biological father being entitled to or granted any custody,
+308 guardianship, visitation privileges, or other parent-child
+309 relationship, and may include any or all of the following:
+310 (1) Payment for the reasonable expenses of the mother
+311 or the child, or both, related to pregnancy, labor,
+312 delivery, postpartum care, newborn care, or early childhood
+313 care;
+314 (2) Child support under this chapter or chapter 210,
+315 452, or 454;
+316 (3) All rights of the child to inherit under the
+317 probate code, as defined in section 472.010; provided that,
+318 for purposes of intestate succession, the biological father
+319 or his kindred shall have no right to inherit from or
+320 through the child;
+321 (4) The designation of the child as the beneficiary of
+322 a life or accidental death insurance policy, annuity,
+323 contract, plan, or other product sold or issued by a life
+324 insurance company; or
+
+SB 81 16
+325 (5) Any other payments, support, beneficiary
+326 designations, or financial benefits that are in the best
+327 interests of the child or for the reasonable expenses of the
+328 mother, or both.
+329 If the mother declines to seek a court order for child
+330 support under this subsection, no state agency shall require
+331 the mother to do so in order to receive public assistance
+332 benefits for herself or the child, including, but not
+333 limited to, benefits for temporary assistance for needy
+334 families, supplemental nutrition assistance program, or MO
+335 HealthNet. The court order terminating the parental rights
+336 of the biological father under subdivision (5) of subsection
+337 5 of this section or subsection 11 of this section shall
+338 serve as a sufficient basis for a good cause or other
+339 exemptions under 42 U.S.C. Section 654(29) and the state
+340 agency shall not require the mother or the child to
+341 otherwise provide the identity, location, income, or assets
+342 of the biological father or have contact or communicate with
+343 the biological father. However, nothing in this subsection
+344 shall prohibit a state agency from requesting that the
+345 mother assign any child support rights she receives under
+346 this subsection to the state as a condition of receipt of
+347 public assistance benefits under applicable federal and
+348 state law.
+1 452.423. 1. In all proceedings for child custody or
+2 for dissolution of marriage or legal separation where
+3 custody, visitation, or support of a child is a contested
+4 issue, the court may appoint a guardian ad litem.
+5 Disqualification of a guardian ad litem shall be ordered in
+6 any legal proceeding only pursuant to this chapter, upon the
+7 filing of a written application by any party within ten days
+
+SB 81 17
+8 of appointment, or within ten days of August 28, 1998, if
+9 the appointment occurs prior to August 28, 1998. Each party
+10 shall be entitled to one disqualification of a guardian ad
+11 litem appointed under this subsection in each proceeding,
+12 except a party may be entitled to additional
+13 disqualifications of a guardian ad litem for good cause
+14 shown.
+15 2. The court shall appoint a guardian ad litem in any
+16 proceeding in which child abuse or neglect is alleged.
+17 3. The guardian ad litem shall:
+18 (1) Be the legal representative of the child at the
+19 hearing, and may examine, cross-examine, subpoena witnesses
+20 and offer testimony;
+21 (2) Prior to the hearing, conduct all necessary
+22 interviews with persons having contact with or knowledge of
+23 the child in order to ascertain the child's wishes,
+24 feelings, attachments and attitudes. If appropriate, the
+25 child should be interviewed. The guardian ad litem shall
+26 visit the child at least twenty-four hours prior to the
+27 hearing, unless the court finds good cause for waiving this
+28 requirement;
+29 (3) Request the juvenile officer to cause a petition
+30 to be filed in the juvenile division of the circuit court if
+31 the guardian ad litem believes the child alleged to be
+32 abused or neglected is in danger.
+33 4. The appointing judge shall require the guardian ad
+34 litem to faithfully discharge such guardian ad litem's
+35 duties, and upon failure to do so shall discharge such
+36 guardian ad litem and appoint another. The judge in making
+37 appointments pursuant to this section shall give preference
+38 to persons who served as guardian ad litem for the child in
+
+SB 81 18
+39 the earlier proceeding, unless there is a reason on the
+40 record for not giving such preference.
+41 5. The guardian ad litem shall be awarded a reasonable
+42 fee for such services to be set by the court. The court, in
+43 its discretion, may:
+44 (1) Issue a direct payment order to the parties. If a
+45 party fails to comply with the court's direct payment order,
+46 the court may find such party to be in contempt of court; or
+47 (2) Award such fees as a judgment to be paid by any
+48 party to the proceedings or from public funds. Such an
+49 award of guardian fees shall constitute a final judgment in
+50 favor of the guardian ad litem. Such final judgment shall
+51 be enforceable against the parties in accordance with
+52 chapter 513.
+53 Reasonable fees for a guardian ad litem shall be no less
+54 than the average accustomed hourly rate for the
+55 jurisdiction. The guardian ad litem shall submit an
+56 affidavit setting forth such hourly rate to the court and
+57 the parties responsible for the payment.
+✓

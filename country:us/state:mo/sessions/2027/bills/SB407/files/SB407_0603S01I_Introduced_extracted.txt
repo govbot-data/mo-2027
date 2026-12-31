@@ -1,0 +1,389 @@
+Title: 
+Official Title: 
+Source: versions - 0603S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 407
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NURRENBERN.
+0603S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 167, RSMo, by adding thereto one new section relating to school-based health
+care.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 167, RSMo, is amended by adding thereto
+2 one new section, to be known as section 167.550, to read as
+3 follows:
+1 167.550. 1. This section shall be known and may be
+2 cited as the "Missouri School-Based Health Center Quality
+3 Recognition Act".
+4 2. As used in this section, unless the context clearly
+5 indicates otherwise, the following terms mean:
+6 (1) "Accreditation program", the Missouri school-based
+7 health clinic accreditation system developed and
+8 administered by the alliance, including provisional and full
+9 accreditation;
+10 (2) "Accredited center", a school-based health center
+11 or school-based clinical program to which the alliance has
+12 granted provisional or full accreditation under the
+13 accreditation program;
+14 (3) "Advanced school nurse", a registered professional
+15 nurse licensed under chapter 335 who holds a master's or
+16 doctoral degree in nursing conferred by a nursing program
+
+SB 407 2
+17 accredited by a nursing accrediting body recognized by the
+18 United States Department of Education;
+19 (4) "Alliance", the Show-Me School-Based Health
+20 Alliance, a nongovernmental organization;
+21 (5) "Annual performance report" or "APR", the state's
+22 yearly assessment of a school system's performance against
+23 the standards and indicators of the Missouri school
+24 improvement program established by the state board of
+25 education;
+26 (6) "APR incentive", the school-based health access
+27 APR incentive established in this section;
+28 (7) "Department", the department of elementary and
+29 secondary education;
+30 (8) "Full accreditation", full accreditation in good
+31 standing granted by the alliance under the accreditation
+32 program;
+33 (9) "Provisional accreditation", provisional
+34 accreditation granted by the alliance under the
+35 accreditation program;
+36 (10) "School-based health center", "center", or
+37 "SBHC", a health care site or organized school-based
+38 clinical program that provides primary care, behavioral
+39 health, or integrated health services to students on school
+40 property through a health care partner in collaboration with
+41 a school system;
+42 (11) "School system", a public school district or
+43 charter school for which the department issues a school-
+44 system-level annual performance report. Individual campuses
+45 within the same school system shall not constitute separate
+46 school systems for purposes of the APR incentive established
+47 in this section.
+
+SB 407 3
+48 3. The general assembly hereby recognizes the
+49 "Missouri School-Based Health Clinic Accreditation System"
+50 as a voluntary statewide framework for promoting quality,
+51 accountability, and continuous improvement in Missouri
+52 school-based health centers. For purposes of the annual
+53 performance report incentive established under subsections
+54 13 to 16 of this section, the Show-Me School-Based Health
+55 Alliance shall be the state-recognized SBHC accrediting
+56 entity. Provisional or full accreditation by the alliance
+57 shall not constitute state-issued clinical accreditation,
+58 health care licensure, or state approval or endorsement of
+59 an individual center or such center's clinical services.
+60 4. (1) A provisionally accredited center may state
+61 that it is provisionally accredited by the Show-Me School-
+62 Based Health Alliance under Missouri's recognized voluntary
+63 school-based health clinic accreditation system.
+64 (2) A fully accredited center may state that it is
+65 fully accredited by the Show-Me School-Based Health Alliance
+66 under Missouri's recognized voluntary school-based health
+67 clinic accreditation system.
+68 (3) No provisionally accredited or fully accredited
+69 center shall represent itself as holding or imply that it
+70 holds state-issued clinical accreditation, licensure,
+71 certification, approval, or endorsement by virtue of any
+72 provision of this section or the implementation thereof,
+73 including, but not limited to, the award of APR points as
+74 provided in subsections 13 to 16 of this section.
+75 5. The accreditation program shall remain
+76 independently owned, governed, and administered by the
+77 alliance. The alliance shall retain sole responsibility for:
+78 (1) Establishing and revising accreditation standards;
+
+SB 407 4
+79 (2) Determining eligibility and application
+80 requirements;
+81 (3) Conducting or facilitating self assessments,
+82 document reviews, interviews, and site reviews;
+83 (4) Granting, denying, renewing, suspending, or
+84 withdrawing provisional or full accreditation;
+85 (5) Establishing corrective-action and appeal
+86 procedures;
+87 (6) Determining the term of accreditation;
+88 (7) Establishing application, accreditation,
+89 subscription, and renewal fees;
+90 (8) Maintaining any accreditation seal and related
+91 intellectual property;
+92 (9) Maintaining a public registry identifying
+93 accredited centers, their provisional or full accreditation
+94 status, and the effective and expiration dates of that
+95 status; and
+96 (10) Providing technical assistance and quality-
+97 improvement support.
+98 6. No state department, agency, or political
+99 subdivision shall, solely under the authority of this
+100 section, approve, modify, replace, or direct the alliance's
+101 accreditation standards, procedures, or individual
+102 accreditation decisions. Nothing in this section shall
+103 confer upon the alliance any governmental, regulatory,
+104 licensing, enforcement, or rulemaking authority. This
+105 subsection shall not limit the authority of the state board
+106 of education or the department to administer the APR
+107 incentive under subsections 13 to 16 of this section.
+108 7. (1) The alliance may establish and maintain an
+109 accreditation advisory committee to advise the alliance
+
+SB 407 5
+110 regarding accreditation standards, implementation, and
+111 continuous improvement.
+112 (2) The alliance may:
+113 (a) Appoint all committee members;
+114 (b) Determine membership qualifications and terms;
+115 (c) Establish operating procedures;
+116 (d) Convene meetings; and
+117 (e) Accept, reject, or modify the committee's
+118 recommendations.
+119 (3) At the alliance's invitation, the advisory
+120 committee may include representatives of the department of
+121 health and senior services, the department of elementary and
+122 secondary education, the MO HealthNet division, schools,
+123 health care providers, parents, and other stakeholders. A
+124 representative of a state department or division shall serve
+125 only as a nonvoting liaison. Such participation shall not
+126 be construed as state approval or endorsement of the
+127 accreditation program or of any accreditation decision.
+128 8. Participation in the accreditation program shall be
+129 voluntary. Nothing in this section shall:
+130 (1) Create a state health care license, certification,
+131 designation, or mandatory clinical accreditation requirement;
+132 (2) Require a school, school system, health care
+133 provider, or school-based health center to participate in
+134 the accreditation program;
+135 (3) Make accreditation by the alliance a condition of
+136 MO HealthNet participation or reimbursement, professional or
+137 facility licensure, public contracting, or receipt of public
+138 funds. This subdivision shall not prohibit use of
+139 accreditation status to determine eligibility for the
+140 supplemental APR incentive under subsections 13 to 16 of
+141 this section;
+
+SB 407 6
+142 (4) Authorize the alliance to regulate professional
+143 practice, clinical services, or professional licensure;
+144 (5) Alter any requirement for parental or guardian
+145 notice, consent, or authorization;
+146 (6) Modify any obligation imposed by the Health
+147 Insurance Portability and Accountability Act of 1996, the
+148 Family Educational Rights and Privacy Act of 1974, or any
+149 other federal or state privacy law; or
+150 (7) Prevent an organization from obtaining any other
+151 accreditation, certification, or recognition.
+152 9. The department of health and senior services, the
+153 department of elementary and secondary education, and the
+154 department of social services may:
+155 (1) Provide public information concerning the
+156 voluntary accreditation program;
+157 (2) Include on an official website a link to the
+158 alliance's public registry of accredited centers; and
+159 (3) Participate in stakeholder discussions at the
+160 alliance's invitation.
+161 10. Nothing in this section shall authorize or require
+162 a state department, agency, or political subdivision to
+163 issue a state clinical designation, conduct a clinical
+164 accreditation review of an individual center, hear an appeal
+165 of an alliance accreditation decision, audit or supervise
+166 the alliance's accreditation program, adopt clinical
+167 accreditation standards, or promulgate rules to administer
+168 that program. The state board of education and the
+169 department shall retain authority to establish APR
+170 eligibility and scoring requirements, review supporting
+171 documentation, verify accreditation program status with the
+172 alliance, and resolve APR scoring disputes under subsections
+173 13 to 16 of this section. Such review shall not alter an
+
+SB 407 7
+174 alliance accreditation decision or limit authority granted
+175 to a public agency by other law.
+176 11. This section makes no appropriation, creates no
+177 entitlement of the alliance or a participating provider to
+178 public funds, and does not independently authorize payments
+179 of public funds to support the accreditation program.
+180 Nothing in this subsection shall prevent the state board of
+181 education or the department from using otherwise lawfully
+182 available funds to administer the APR incentive under
+183 subsections 13 to 16 of this section. Nothing in this
+184 section shall impose or create liability upon the state of
+185 Missouri, any state department or agency, or any political
+186 subdivision for an act or omission of the alliance, the
+187 accreditation program, an advisory committee, or an
+188 accredited center.
+189 12. The alliance may support the accreditation program
+190 through private fees, subscriptions, grants, donations, and
+191 voluntary contracts, subject to applicable law. Recognition
+192 of the alliance as provided in subsection 3 of this section
+193 shall not grant the alliance an exclusive right to provide
+194 accreditation or quality-improvement services to school-
+195 based health centers in this state.
+196 13. (1) Beginning with the annual performance report
+197 for the 2028-2029 school year and continuing with the annual
+198 performance report for each subsequent school year, the
+199 state board of education shall establish, and the department
+200 of elementary and secondary education shall administer, a
+201 "School-Based Health Access APR Incentive" within the
+202 Missouri school improvement program, aligned with such
+203 program's continuous improvement objectives. A school
+204 system satisfying subsection 14 of this section shall
+205 receive:
+
+SB 407 8
+206 (a) Two additional APR points for provisional SBHC
+207 accreditation by the alliance; or
+208 (b) Five additional APR points for full SBHC
+209 accreditation in good standing by the alliance.
+210 (2) The department shall award a school system the
+211 highest qualifying accreditation standing as verified for
+212 the applicable APR reporting year. The five-point award for
+213 full SBHC accreditation shall be in lieu of, and not in
+214 addition to, the two-point award for provisional
+215 accreditation. Awards shall not be cumulative or multiplied
+216 by the number of clinics, clinical programs, or campuses,
+217 and shall not exceed five points per school system per
+218 reporting year.
+219 (3) The awarded APR points:
+220 (a) Shall be added to the total APR points earned by a
+221 school system for the applicable reporting year, as
+222 represented in the numerator used in the determination of
+223 such school system's total APR score;
+224 (b) Shall supplement, and not replace, existing
+225 academic performance and continuous improvement measures;
+226 (c) Shall not reduce the APR point value of any
+227 existing measure;
+228 (d) Shall not increase the total possible APR points a
+229 school system may earn in a school year, as represented in
+230 the denominator used in the determination of such school
+231 system's total APR score; and
+232 (e) Shall not cause the reported APR score for any
+233 school system to exceed one hundred percent of all possible
+234 points.
+235 14. To qualify for the APR incentive, a school system
+236 shall meet the following requirements:
+
+SB 407 9
+237 (1) Provide recurring onsite primary care, behavioral
+238 health, or integrated health services during the school year
+239 through a licensed health care partner under a written
+240 agreement. Qualifying services shall include in-person
+241 delivery by appropriately licensed health care professionals
+242 physically present on school property. Telehealth may
+243 supplement such services but shall not, by itself, satisfy
+244 the onsite requirement;
+245 (2) Ensure that the health care entity, professionals,
+246 and services meet all applicable Missouri licensure and
+247 credentialing requirements and all applicable health,
+248 privacy, consent, quality, and payer requirements;
+249 (3) Obtain verification from the alliance of the
+250 accredited center's provisional or full accreditation status
+251 for the applicable APR reporting year. The alliance shall
+252 provide the department with the verified accreditation tier,
+253 covered service location or program, effective and
+254 expiration dates, and any suspension, withdrawal, or change
+255 affecting that reporting year. The department shall use
+256 that verification to determine the applicable award;
+257 (4) Document the locally identified student need,
+258 health care partnership, implementation responsibilities,
+259 and annual review through the school system's continuous
+260 school improvement plan. The review shall use aggregate,
+261 nonidentifiable measures, such as access, completed
+262 referrals, return-to-class, or attendance trends, to guide
+263 improvement;
+264 (5) Ensure that participation by students and families
+265 remains voluntary and subject to all applicable parental or
+266 guardian notice, consent, and authorization requirements.
+267 Nothing in this section shall require a student to receive
+
+SB 407 10
+268 services or alter any consent requirement or right otherwise
+269 provided by law; and
+270 (6) Protect student information in documenting
+271 eligibility and conducting the annual review. No APR points
+272 shall be based on a student diagnosis, protected health
+273 information, or a required level of health care
+274 utilization. Neither the department nor the alliance shall
+275 require identifiable student health information for APR
+276 eligibility verification or scoring under this section.
+277 15. School system participation in the accreditation
+278 program and APR incentive shall be voluntary. No school
+279 system shall be required to establish or operate an SBHC,
+280 employ clinical staff, or provide medical services
+281 directly. A school system without a qualifying accredited
+282 SBHC shall retain eligibility for all other applicable APR
+283 points and shall not lose eligibility for any other
+284 applicable APR points solely because such school system does
+285 not participate in the accreditation program or receive APR
+286 points through the APR incentive.
+287 16. (1) The state board of education shall establish
+288 the eligibility, accreditation verification, documentation,
+289 scoring, privacy, and implementation requirements necessary
+290 to administer the APR incentive, in consultation with the
+291 alliance. Such requirements shall be adopted through rules
+292 and scoring guides, as applicable, and shall be consistent
+293 with the provisions of this section.
+294 (2) Implementation requirements shall address
+295 recurring service schedules, reporting and verification
+296 deadlines, changes in accreditation status during a
+297 reporting year, and correction or appeal of APR scoring
+298 errors.
+
+SB 407 11
+299 (3) The state board of education and the department
+300 shall complete the applicable rulemaking, public notice,
+301 public meeting, and scoring-guide procedures required by
+302 section 161.092 and chapter 536 in time to implement the APR
+303 incentive in accordance with the beginning date and timeline
+304 established in subdivision (1) of subsection 13 of this
+305 section.
+306 17. (1) The alliance may offer or coordinate an
+307 advanced school nurse training component in collaboration
+308 with schools, nursing education programs, and health care
+309 partners. The training component shall support school
+310 nurses in care coordination, chronic condition management,
+311 recognition and referral of behavioral health concerns,
+312 collaboration with SBHC providers, consent, confidentiality,
+313 referral follow-up, and use of aggregate, nonidentifiable
+314 data for quality improvement.
+315 (2) The advanced school nurse training component shall
+316 complement accredited clinical services and remain within
+317 each nurse's existing licensure and scope of practice. The
+318 term "advanced school nurse" as used in this subsection
+319 shall not create a new professional license or confer
+320 advanced practice registered nurse status. Completion of
+321 such training alone shall not satisfy the degree requirement
+322 for a nurse or expand a nurse's scope of practice.
+323 (3) Participation in the advanced school nurse
+324 training component shall be voluntary. A school system
+325 shall not be required to employ a school nurse who has
+326 completed the training or to require current school nurses
+327 to complete such training in order for the school system to
+328 qualify for the APR incentive established under subsections
+329 13 to 16 of this section. The training component shall not
+
+SB 407 12
+330 be substituted for SBHC accreditation or earn separate or
+331 additional APR points for any school system.
+332 18. The state board of education shall promulgate
+333 rules to implement the provisions of this section. Any rule
+334 or portion of a rule, as that term is defined in section
+335 536.010, that is created under the authority delegated in
+336 this section shall become effective only if it complies with
+337 and is subject to all of the provisions of chapter 536 and,
+338 if applicable, section 536.028. This section and chapter
+339 536 are nonseverable and if any of the powers vested with
+340 the general assembly pursuant to chapter 536 to review, to
+341 delay the effective date, or to disapprove and annul a rule
+342 are subsequently held unconstitutional, then the grant of
+343 rulemaking authority and any rule proposed or adopted after
+344 August 28, 2027, shall be invalid and void.
+✓

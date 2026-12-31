@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 359
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE RUSH.
+0202H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 589, RSMo, by adding thereto one new section relating to the
+establishment of an animal abuse offender registry.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 589, RSMo, is amended by adding thereto one new section, to be
+2 known as section 589.765, to read as follows:
+589.765. 1. Beginning January 1, 2028, the Missouri state highway patrol shall
+2 post on its website, in a searchable format prescribed by the department of public safety,
+3 the names of any person convicted of animal abuse under section 578.012 on or after
+4 such date.
+5 2. All circuit court clerks shall forward a copy of the judgment and date of birth
+6 of each person convicted of animal abuse under section 578.012 to the Missouri state
+7 highway patrol within sixty calendar days of the date of judgment.
+8 3. Upon a person's first conviction for animal abuse under section 578.012, the
+9 Missouri state highway patrol shall maintain the person's name on the list described
+10 under subsection 1 of this section for two years following the date of conviction, after
+11 which time the highway patrol shall remove the person's name from the list, provided
+12 that the person is not convicted of a subsequent offense of animal abuse under section
+13 578.012 within such two-year period.
+14 4. Upon a person's second or subsequent conviction for animal abuse under
+15 section 578.012, the Missouri state highway patrol shall maintain the person's name on
+16 the list described under subsection 1 of this section for five years following the date of
+17 the most recent conviction, after which time the highway patrol shall remove the
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 359 2
+18 person's name from the list, provided that the person is not convicted of a subsequent
+19 offense of animal abuse under section 578.012 within such five-year period.
+20 5. The Missouri state highway patrol shall remove a person's name from the list
+21 described under subsection 1 of this section if the sole offense that subjected the person
+22 to the provisions of this section is expunged.
+23 6. The department of public safety may promulgate rules and regulations to
+24 implement the provisions of this section. Any rule or portion of a rule, as that term is
+25 defined in section 536.010, that is created under the authority delegated in this section
+26 shall become effective only if it complies with and is subject to all of the provisions of
+27 chapter 536 and, if applicable, section 536.028. This section and chapter 536 are
+28 nonseverable and if any of the powers vested with the general assembly pursuant to
+29 chapter 536 to review, to delay the effective date, or to disapprove and annul a rule are
+30 subsequently held unconstitutional, then the grant of rulemaking authority and any rule
+31 proposed or adopted after August 28, 2027, shall be invalid and void.
+�

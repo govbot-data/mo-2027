@@ -1,0 +1,198 @@
+Title: 
+Official Title: 
+Source: versions - 1787S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 578
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HARDWICK.
+1787S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 544.455, RSMo, and to enact in lieu thereof one new section relating to monetary
+conditions of pretrial release.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 544.455, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 544.455,
+3 to read as follows:
+1 544.455. 1. No court or political subdivision within
+2 this state shall enact, maintain, or enforce any ordinance,
+3 rule, or policy which mandates the elimination of monetary
+4 bail conditions or creates a presumption against the
+5 imposition of a financial bond. Any ordinance, rule, or
+6 policy contrary to this section is hereby expressly
+7 preempted and abrogated. It is the express intent of this
+8 section to abrogate Missouri supreme court rule 33.01 and
+9 any other rule inconsistent with this section.
+10 2. Notwithstanding any ordinance, rule, or policy to
+11 the contrary, there shall exist a rebuttable presumption
+12 that a monetary condition of release, consisting of a
+13 secured cash bond, property bond, or a bail bond executed by
+14 a licensed surety, is the minimum least restrictive
+15 condition necessary to reasonably assure court appearance
+16 and protect public safety if the defendant is charged with
+17 any of the following offenses:
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 578 2
+18 (1) Any dangerous felony as defined under section
+19 556.061;
+20 (2) Any felony involving the use, possession, or
+21 brandishing of a deadly weapon or firearm;
+22 (3) A felony violation of chapter 566 or chapter 568
+23 involving a minor victim;
+24 (4) Any felony offense committed while the defendant
+25 was on probation, parole, or pretrial release for a separate
+26 felony offense;
+27 (5) Any offense where the defendant has a documented
+28 history of failing to appear in court as required within the
+29 preceding three years; or
+30 (6) Any offense of domestic assault.
+31 Nothing in this subsection shall prohibit the imposition of
+32 a monetary condition of release on any other offense.
+33 3. In setting amounts for monetary conditions of
+34 release, circuit courts shall have the authority to maintain
+35 schedules of presumptive amounts based on the classification
+36 of the offense alleged, rebuttable in the manner detailed
+37 under subsection 4 of this section.
+38 4. The presumption established under subsections 2 and
+39 3 of this section may be overcome, and the defendant
+40 released on nonmonetary conditions, only if the court enters
+41 an individualized finding on the record, supported by clear
+42 and convincing evidence, that:
+43 (1) Nonmonetary conditions of release are sufficient
+44 to reasonably assure court appearance and the safety of the
+45 victim, witnesses, and the community; and
+46 (2) The defendant does not present an unacceptable
+47 risk of nonappearance or danger to public safety.
+
+SB 578 3
+48 5. In setting the specific conditions of release or
+49 the amount of any monetary bail, the associate circuit judge
+50 or judge shall prioritize the safety of the community, the
+51 severity of the alleged offense, and the defendant's prior
+52 criminal history. While a defendant's financial resources
+53 may be considered, the court shall not reduce or waive a
+54 monetary bail amount below what is necessary for public
+55 safety and court appearance based solely on a defendant's
+56 inability to pay.
+57 6. Except as otherwise provided under subsections 2 to
+58 5 of this section, any person charged with a bailable
+59 offense, at his or her appearance before an associate
+60 circuit judge or judge may be ordered released pending
+61 trial, appeal, or other stage of the proceedings against him
+62 on his personal recognizance, unless the associate circuit
+63 judge or judge determines, in the exercise of his
+64 discretion, that such a release will not reasonably assure
+65 the appearance of the person as required or the safety of
+66 the community. When such a determination is made, or where
+67 a monetary condition is imposed under subsection 2 of this
+68 section, the associate circuit judge or judge may either in
+69 lieu of or in addition to the above methods of release,
+70 impose any or any combination of the following conditions of
+71 release which will reasonably assure the appearance of the
+72 person for trial:
+73 (1) Place the person in the custody of a designated
+74 person or organization agreeing to supervise him;
+75 (2) Place restriction on the travel, association, or
+76 place of abode of the person during the period of release;
+77 (3) Require the execution of a bail bond with
+78 sufficient solvent sureties, or the deposit of cash in lieu
+79 thereof;
+
+SB 578 4
+80 (4) Require the person to report regularly to some
+81 officer of the court, or peace officer, in such manner as
+82 the associate circuit judge or judge directs;
+83 (5) Require the execution of a bond in a given sum and
+84 the deposit in the registry of the court of ten percent, or
+85 such lesser percent as the judge directs, of the sum in cash
+86 or negotiable bonds of the United States or of the state of
+87 Missouri or any political subdivision thereof;
+88 (6) Place the person on house arrest with electronic
+89 monitoring; except that all costs associated with the
+90 electronic monitoring shall be charged to the person on
+91 house arrest. If the judge finds the person unable to
+92 afford the costs associated with electronic monitoring, the
+93 judge may order that the person be placed on house arrest
+94 with electronic monitoring if the county commission agrees
+95 to pay from the general revenue of the county the costs of
+96 such monitoring. If the person on house arrest is unable to
+97 afford the costs associated with electronic monitoring and
+98 the county commission does not agree to pay the costs of
+99 such electronic monitoring, the judge shall not order that
+100 the person be placed on house arrest with electronic
+101 monitoring;
+102 (7) Impose any other condition deemed reasonably
+103 necessary to assure appearance as required, including a
+104 condition requiring that the person return to custody after
+105 specified hours.
+106 [2.] 7. In determining which conditions of release
+107 will reasonably assure appearance, consistent with
+108 subsections 2 and 5 of this section, the associate circuit
+109 judge or judge shall, on the basis of available information,
+110 take into account the nature and circumstances of the
+111 offense charged, the weight of the evidence against the
+
+SB 578 5
+112 accused, the accused's family ties, employment, financial
+113 resources, character and mental condition, the length of his
+114 residence in the community, his record of convictions, and
+115 his record of appearance at court proceedings or flight to
+116 avoid prosecution or failure to appear at court proceedings.
+117 [3.] 8. An associate circuit judge or judge
+118 authorizing the release of a person under this section shall
+119 issue an appropriate order containing a statement of the
+120 conditions imposed, if any, shall inform such person of the
+121 penalties applicable to violations of the conditions of his
+122 release and shall advise him that a warrant for his arrest
+123 will be issued immediately upon any such violation.
+124 [4.] 9. A person for whom conditions of release are
+125 imposed and who after twenty-four hours from the time of the
+126 release hearing continues to be detained as a result of his
+127 inability to meet the conditions of release, shall, upon
+128 application, be entitled to have the condition reviewed by
+129 the associate circuit judge or judge who imposed them. The
+130 motion shall be determined promptly, but any modification of
+131 conditions shall remain subject to the standards,
+132 presumptions, and limitations set forth in subsections 2, 4,
+133 and 5 of this section.
+134 [5.] 10. An associate circuit judge or judge ordering
+135 the release of a person on any condition specified in this
+136 section may at any time amend his order to impose additional
+137 or different conditions of release; except that, if the
+138 imposition of such additional or different conditions
+139 results in the detention of the person as a result of his
+140 inability to meet such conditions or in the release of the
+141 person on a condition requiring him to return to custody
+142 after specified hours, the provisions of subsection 4 of
+143 this section shall apply.
+
+SB 578 6
+144 [6.] 11. Information stated in, or offered in
+145 connection with, any order entered pursuant to this section
+146 need not conform to the rules pertaining to the
+147 admissibility of evidence in a court of law.
+148 [7.] 12. Nothing contained in this section shall be
+149 construed to prevent the disposition of any case or class of
+150 cases by forfeiture of collateral security where such
+151 disposition is authorized by the court.
+152 [8.] 13. Persons charged with violations of municipal
+153 ordinances may be released by a municipal judge or other
+154 judge who hears and determines municipal ordinance violation
+155 cases of the municipality involved under the same conditions
+156 and in the same manner as provided in this section for
+157 release by an associate circuit judge, consistent with the
+158 provisions of this section.
+159 [9.] 14. A circuit court may adopt a local rule
+160 authorizing the pretrial release on electronic monitoring
+161 pursuant to subdivision (6) of subsection [1] 6 of this
+162 section in lieu of incarceration of individuals charged with
+163 offenses specifically identified therein.
+✓

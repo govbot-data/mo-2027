@@ -1,0 +1,147 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 43
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE JORDAN.
+0944H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 196.010, 196.045, and 196.050, RSMo, and to enact in lieu thereof four
+new sections relating to insect protein, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 196.010, 196.045, and 196.050, RSMo, are repealed and four
+2 new sections enacted in lieu thereof, to be known as sections 196.010, 196.017, 196.045, and
+3 196.050, to read as follows:
+196.010. 1. For the purpose of sections 196.010 to 196.120:
+2 (1) The term "contaminated with filth" applies to any food, drug, device, or cosmetic
+3 not securely protected from dust, dirt, and as far as may be necessary by all reasonable means,
+4 from all foreign or injurious contaminations;
+5 (2) The term "cosmetic" means articles intended to be rubbed, poured, sprinkled, or
+6 sprayed on, introduced into, or otherwise applied to the human body or any part thereof for
+7 cleansing, beautifying, promoting attractiveness, or altering the appearance, and articles
+8 intended for use as a component of any such articles, except that such term shall not include
+9 soap;
+10 (3) The term "device" except when used in subsection 2 of this section and in sections
+11 196.015(10), 196.075(6), 196.100(3) and 196.115(3), means instruments, apparatus, and
+12 contrivances, including their components, parts, and accessories, intended for use in the
+13 diagnosis, cure, mitigation, treatment, or prevention of disease in man or other animals; or to
+14 affect the structure or any function of the body of man or other animals;
+15 (4) The term "department" shall be construed to mean the department of health and
+16 senior services;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 43 2
+17 (5) The term "drug" means (a) articles recognized in the official United States
+18 Pharmacopoeia, official Homeopathic Pharmacopoeia of the United States, or official
+19 National Formulary, or any supplement to any of them; and (b) articles intended for use in the
+20 diagnosis, cure, mitigation, treatment, or prevention of disease in man or other animals; and
+21 (c) articles, other than food, intended to affect the structure or any function of the body of man
+22 or other animals; and (d) articles intended for use as a component of any articles specified in
+23 clause (a), (b), or (c); but does not include devices or their components, parts or accessories;
+24 (6) The term "federal act" means the Federal Food, Drug and Cosmetic Act (Title 21
+25 U.S.C. 301 et seq.; 52 Stat. 1040 et seq.);
+26 (7) The term "food" means articles used for food or drink for man or other animals,
+27 chewing gum, and articles used for components of any such article;
+28 (8) The term "immediate container" does not include package liners;
+29 (9) The term "insect protein" means whole insects, insect parts, insect secretions,
+30 or protein derived from insects of the class Insecta, including insect flour, meal,
+31 concentrate, or isolate. The term "insect protein" excludes incidental insect fragments,
+32 honey, beeswax, shellac, and carmine;
+33 (10) The term "label" means a display of written, printed, or graphic matter upon the
+34 immediate container of any article; and a requirement made by or under authority of sections
+35 196.010 to 196.120 that any word, statement, or other information appearing on the label shall
+36 not be considered to be complied with unless such word, statement, or other information also
+37 appears on the outside container or wrapper, if any there be, of the retail package of such
+38 article, or is easily legible through the outside container or wrapper;
+39 [(10)] (11) The term "labeling" means all labels and other written, printed, or graphic
+40 matter upon any article or any of its containers or wrappers, or accompanying such article;
+41 [(11)] (12) The term "mixed-ingredient insect-protein product" means food,
+42 other than a stand-alone insect-protein product, containing intentionally added insect
+43 protein;
+44 (13) The term "new drug" means any drug the composition of which is such that such
+45 drug is not generally recognized, among experts qualified by scientific training and
+46 experience to evaluate the safety of drugs, as safe for use under the conditions prescribed,
+47 recommended or suggested in the labeling thereof; or any drug the composition of which is
+48 such that such drug, as a result of investigations to determine its safety for use under such
+49 conditions, has become so recognized, but which has not, otherwise than in such
+50 investigations, been used to a material extent or for a material time under such conditions;
+51 [(12)] (14) The term "official compendium" means the official United States
+52 Pharmacopoeia, official Homeopathic Pharmacopoeia of the United States, official National
+53 Formulary, or any supplement to any of them;
+
+HB 43 3
+54 [(13)] (15) The term "person" includes individual, partnership, corporation, and
+55 association;
+56 (16) The term "stand-alone insect-protein product" means insect protein sold as
+57 food or as an ingredient before incorporation into another food product.
+58 2. If an article is alleged to be misbranded because the labeling is misleading, then in
+59 determining whether the labeling is misleading, there shall be taken into account, among
+60 other things, not only representations made or suggested by statement, word, design, device,
+61 sound, or in any combination thereof, but also the extent to which the labeling fails to reveal
+62 facts material in the light of such representations or material with respect to consequences
+63 which may result from the use of the article to which the labeling relates under the conditions
+64 of use prescribed in the labeling thereof or under such conditions of use as are customary or
+65 usual.
+66 3. The representation of a drug, in its labeling, as an antiseptic shall be considered to
+67 be a representation that it is a germicide, except in the case of a drug purporting to be, or
+68 represented as, an antiseptic for inhibitory use as a wet dressing, ointment, dusting powder, or
+69 such other use as involves prolonged contact with the body.
+70 4. The provisions of sections 196.010 to 196.120 regarding the selling of food, drugs,
+71 devices, or cosmetics, shall be considered to include the manufacture, production, processing,
+72 packing, exposure, offer, possession, and holding of any such article for sale and the sale,
+73 dispensing, and giving of any such article, and the supplying of any such articles in the
+74 conduct of any food, drug, or cosmetic establishment.
+196.017. 1. A person shall not sell in this state, or offer for sale, hold for sale, or
+2 distribute in this state, including through delivery to an address in this state:
+3 (1) A stand-alone insect-protein product intended for food for humans; or
+4 (2) A mixed-ingredient insect-protein product intended for food for humans.
+5 2. A person shall not newly construct, establish, expand, or convert any site or
+6 structure in this state into a facility for breeding, rearing, hatching, raising, harvesting,
+7 manufacturing, or processing insects or insect-derived products with outputs of more
+8 than one million insects per year. The prohibition in this subsection shall not apply to
+9 facilities rearing bees or insects used for pest control.
+10 3. This section shall not apply to the sale or distribution of any stand-alone or
+11 mixed-ingredient insect-protein product, or the breeding, rearing, hatching, raising,
+12 harvesting, manufacturing, or processing of insects or insect-derived products, for
+13 noncommercial scientific research as long as the resulting material is not intended as
+14 food for humans.
+15 4. A violation of this section may be enforced in the same manner as a violation
+16 of section 196.015 is enforced under this chapter, and a person who violates this section
+
+HB 43 4
+17 shall be subject to the penalties imposed by section 196.025 for a violation of section
+18 196.015. Any product in violation of this section is subject to detention and embargo in
+19 the same manner as an adulterated food under section 196.030.
+196.045. 1. The authority to promulgate regulations for the efficient enforcement of
+2 sections 196.010 to 196.120 is hereby vested in the department of health and senior services.
+3 The department shall make the regulations promulgated under said sections conform, insofar
+4 as practicable, with those promulgated under the federal act.
+5 2. Hearings authorized or required by sections 196.010 to 196.120 shall be conducted
+6 by the department of health and senior services or such officer, agent, or employee as the
+7 department may designate for the purpose.
+8 3. The department of health and senior services shall promulgate rules to
+9 implement section 196.017. The rules promulgated in accordance with this subsection
+10 may impose requirements that are not imposed under federal law, and compliance with
+11 section 196.017 shall be required regardless of whether the federal act or the rules
+12 promulgated under the federal act impose such requirements.
+13 4. Regulations shall be promulgated pursuant to the requirements of this section and
+14 chapter 536. No rule or portion of a rule promulgated under the authority of this chapter shall
+15 become effective unless it has been promulgated pursuant to the provisions of section
+16 536.024.
+196.050. Except as otherwise provided in section 196.045,in no event shall the said
+2 department of health and senior services prescribe or promulgate any regulation fixing or
+3 establishing any definitions or standards which are more rigid or more stringent than those
+4 prescribed by the federal act applying to any commodity covered by sections 196.010 to
+5 196.120 and if any product or commodity covered by said sections shall comply with the
+6 definitions and standards prescribed by the federal act for such product or commodity, such
+7 product or commodity shall be deemed in all respects to comply with sections 196.010 to
+8 196.120.
+�

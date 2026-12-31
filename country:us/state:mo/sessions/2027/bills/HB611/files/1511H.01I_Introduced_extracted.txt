@@ -1,0 +1,147 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 611
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE JONES.
+1511H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 461, RSMo, by adding thereto one new section relating to charitable
+beneficiaries.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 461, RSMo, is amended by adding thereto one new section, to be
+2 known as section 461.900, to read as follows:
+461.900. 1. For purposes of this section, the following terms mean:
+2 (1) "Beneficiary designation", a provision in an instrument designating a
+3 beneficiary, other than in a will or an instrument creating a trust, and may also mean
+4 the instrument itself including, but not limited to, the following:
+5 (a) An account with a designation for payment on death;
+6 (b) A security registered in beneficiary form;
+7 (c) A pension, profit-sharing, retirement, or other employment-related benefit
+8 plan; and
+9 (d) Any other nonprobate transfer at death;
+10 (2) "Charitable organization", an organization with a charitable purpose that
+11 does business in this state or holds property in this state and is described in Section 501
+12 (c)(3) of the Internal Revenue Code of 1986, as amended, as being exempt from taxation
+13 under Section 501(a) of the Internal Revenue Code of 1986, as amended;
+14 (3) "Charitable purpose", a purpose described in Section 501(c)(3) of the
+15 Internal Revenue Code of 1986, as amended, or a benevolent, educational,
+16 philanthropic, humane, scientific, patriotic, social welfare or advocacy, public health,
+17 environmental conservation, civic, or other eleemosynary objective;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 611 2
+18 (4) "Holder of the property", any person or entity in possession of or responsible
+19 for property subject to a beneficiary designation.
+20 2. If a holder of the property becomes actually aware of the death of an account
+21 holder wherein a charitable beneficiary is identified as receiving property under a
+22 beneficiary designation, the holder of the property shall take reasonable steps to notify
+23 the charitable organization of the beneficiary designation.
+24 3. If a charitable organization is a beneficiary of an interest in property created
+25 by a beneficiary designation, the charitable organization may present an affidavit to the
+26 holder of the property or to any person with information about the property for the
+27 purpose of obtaining the property or information regarding the property. The affidavit
+28 shall state the following:
+29 (1) The decedent's name and last known address;
+30 (2) A general description of the property to the extent known;
+31 (3) The charitable organization's name, address, and primary contact
+32 information;
+33 (4) That the charitable organization is a charitable organization as defined in
+34 this section;
+35 (5) A request that the property be paid or transferred to the charitable
+36 organization or that information about the property be given to the charitable
+37 organization;
+38 (6) That no one other than the charitable organization has a right to the interest
+39 in the property listed in the affidavit;
+40 (7) That the affidavit has been signed by a duly authorized representative of the
+41 charitable organization under penalty of perjury before a notary public as provided in
+42 chapter 486; and
+43 (8) That the information in the affidavit is true and correct.
+44 4. The affidavit shall be accompanied by the following:
+45 (1) A copy of the charitable organization's determination letter from the
+46 Internal Revenue Service recognizing its tax-exempt status;
+47 (2) A copy of the charitable organization's certificate of good standing issued by
+48 the secretary of state as conclusive evidence that the domestic or foreign corporation is
+49 in good standing;
+50 (3) A death certificate of the decedent, or notice published by the personal
+51 representative or trustee of the decedent's estate or trust, or proof of payment of the
+52 decedent's funeral expenses, or the decedent's obituary, or other documentation
+53 authorized by the holder of the property as verification of the decedent's death;
+
+HB 611 3
+54 (4) A corporate resolution or similar statement of authority of the affiant to act
+55 on behalf of the charitable organization; and
+56 (5) The federal Internal Revenue Service Form W-9 completed by an authorized
+57 representative of the charitable organization.
+58 5. The holder of the property shall not:
+59 (1) Request any additional personal information from any individual employed
+60 by or serving on the board of the charitable organization including, but not limited to,
+61 the following:
+62 (a) Social security number or driver's license number;
+63 (b) Contact information; or
+64 (c) Personal financial information;
+65 (2) Require the charitable organization to open an account or otherwise become
+66 a customer of the holder of the property; or
+67 (3) To the extent that the beneficiary designation identifies one or more co-
+68 beneficiaries with the charitable organization, delay compliance with this section if
+69 other co-beneficiaries have not submitted required documentation or otherwise impose
+70 coordination requirements among co-beneficiaries.
+71 6. (1) Within sixty days after the holder of the property receives the information
+72 and documents required by subsections 3 and 4 of this section, the holder of the
+73 property shall:
+74 (a) Comply with the provisions of subsection 7 of this section; or
+75 (b) Provide the charitable organization with a written statement of reasonable
+76 justification specifically identifying why the holder of the property is unable to comply
+77 with the provisions of subsection 7 of this section and what actions the charitable
+78 organization may take to receive the property signed by an authorized employee of the
+79 holder of the property together with contact information for such employee; or
+80 (2) To the extent that the holder of the property determines that there are
+81 multiple claims to the property, including the claim of the charitable organization, the
+82 holder of the property may institute an interpleader action under section 507.060
+83 naming the charitable organization and any other party making claim to the property.
+84 7. If the holder of the property complies with this section by delivering the
+85 property or information to the charitable organization, the following apply:
+86 (1) The decedent's property shall be paid, delivered, or transferred to or for the
+87 benefit of the charitable organization by the holder of the property if the affidavit has
+88 requested the transfer of ownership of the property to the charitable organization;
+89 (2) A holder of the property of a security described in the affidavit shall change
+90 registered ownership on the books of the corporation from the decedent to or for the
+
+HB 611 4
+91 benefit of the charitable organization if the affidavit has requested the transfer of
+92 ownership of the property to the charitable organization; and
+93 (3) The information requested in the affidavit shall be delivered to the charitable
+94 organization.
+95 8. The holder of the property and any person who in good faith delivers the
+96 property or information requested in reliance on information a charitable organization
+97 provides under this section, who has no knowledge that information or documents
+98 provided under this section are incorrect, shall not be liable to any person for so acting
+99 and may assume without inquiry the existence of the facts contained in the affidavit.
+100 The right and title to property or information acquired by a charitable organization
+101 under this section shall not be attained by the misapplication of the property or
+102 information. Any lien on the property or an obligation arising from a transaction by the
+103 charitable organization shall be enforceable against the property transferred to the
+104 charitable organization.
+105 9. If the holder of the property fails to comply with subsection 6 of this section
+106 within the time frame contained therein or if the charitable organization believes that
+107 the justification provided by the holder of the property is not reasonable, the charitable
+108 organization may bring an action in the probate division of the circuit court against the
+109 holder of the property to compel the delivery of the property, compel delivery of the
+110 information, or determine whether reasonable justification exists for failing to deliver
+111 the property or information. In any such action, any party may join any other person or
+112 entity that may have an interest in the property. In such actions, the court may award
+113 monetary damages suffered by the charitable organization, together with reasonable
+114 costs and attorney's fees, if the court determines that the holder of the property failed to
+115 comply with this section or no reasonable justification existed. An action brought under
+116 this section shall be brought within one year after the date of the act or failure to act.
+117 10. This section does not apply to any insurance policy, annuity contract, or
+118 other product regulated under chapter 374.
+�

@@ -1,0 +1,142 @@
+Title: 
+Official Title: 
+Source: versions - 0788S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 312
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR DEERING.
+0788S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 167, RSMo, by adding thereto one new section relating to secondary school
+sports.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 167, RSMo, is amended by adding thereto
+2 one new section, to be known as section 167.792, to read as
+3 follows:
+1 167.792. 1. This section shall be known and may be
+2 cited as the "Missouri Fair Competition in High School
+3 Athletics Act of 2027".
+4 2. As used in this section, the following terms mean:
+5 (1) "Activities association", as such term is defined
+6 in section 167.795;
+7 (2) "Nonpublic school", a secondary school that is not
+8 operated by the school board of a public school district or
+9 the governing board of a charter school;
+10 (3) "Oversight commission", the interscholastic
+11 athletic oversight commission established in section 167.795;
+12 (4) "Postseason championship", a district, regional,
+13 sectional, semifinal, or state championship event conducted
+14 following the regular season of any team sport facilitated
+15 by the activities association;
+
+SB 312 2
+16 (5) "Public school", a secondary school operated by a
+17 public school district or a charter school serving secondary
+18 school students;
+19 (6) "Team sport", an interscholastic sport in which
+20 the championship is won by a school team rather than solely
+21 by individual competitors.
+22 3. Beginning with the 2028-29 school year, an
+23 activities association that conducts statewide postseason
+24 championships for public school members shall establish
+25 separate postseason championship divisions for public school
+26 members and nonpublic school members for each team sport in
+27 which a sufficient number of schools participate to support
+28 meaningful competition. The activities association shall
+29 establish reasonable classifications within each division
+30 using enrollment and other objective criteria, and shall
+31 publish the methodology used in determining such
+32 classifications before the beginning of the applicable
+33 regular season.
+34 4. The activities association may approve a sport-
+35 specific exception to the classifications established
+36 pursuant to subsection 3 of this section when the number or
+37 geographic distribution of participating schools would make
+38 separate postseason championships impracticable or
+39 materially reduce student opportunities. Each such
+40 exception shall be supported by written findings, published
+41 before the beginning of the applicable sport's regular
+42 season, and reviewed annually.
+43 5. Nothing in this section:
+44 (1) Requires the establishment of separate
+45 conferences, schedules, or competitions during the regular
+46 season for any sport;
+
+SB 312 3
+47 (2) Authorizes athletic recruiting prohibited by
+48 applicable law or association rules;
+49 (3) Restricts lawful parental choice of school; or
+50 (4) Changes the activities association's existing
+51 student transfer or eligibility standards.
+52 6. Public and nonpublic school teams may continue to
+53 compete against one another during the regular season of any
+54 sport, including, but not limited to, in invitationals and
+55 tournaments, subject to applicable eligibility and safety
+56 rules.
+57 7. The activities association shall conduct both
+58 postseason championship divisions specified in subsection 3
+59 of this section. Nothing in this section requires creation
+60 of a separate statewide activities association.
+61 8. No later than January 1, 2028, the activities
+62 association shall, after soliciting input from public and
+63 nonpublic member schools, publish an implementation plan
+64 addressing classifications, minimum participation
+65 thresholds, travel burdens, championship sites, costs, and
+66 procedures for sport-specific exceptions.
+67 9. No later than December 1, 2029, the activities
+68 association shall publish a report evaluating participation,
+69 travel, costs, competitive balance, and student
+70 opportunities under the separate postseason championship
+71 division structure.
+72 10. This section shall not affect postseason
+73 championships completed before the beginning of the 2028-29
+74 school year.
+75 11. (1) The oversight commission shall have
+76 jurisdiction to determine whether an activities association
+77 is compliant with the requirements of this section. The
+78 oversight commission may review the rules, policies,
+
+SB 312 4
+79 classification procedures, membership, and postseason
+80 championship structures of an activities association for
+81 purposes of determining compliance.
+82 (2) If the oversight commission determines that an
+83 activities association is not in compliance with this
+84 section, the commission may issue a written notice of
+85 noncompliance and provide the activities association a
+86 reasonable opportunity to achieve compliance.
+87 (3) If the activities association fails to achieve
+88 compliance within the period established by the oversight
+89 commission, the oversight commission may prohibit school
+90 districts, public schools, and charter schools from
+91 maintaining membership in the noncompliant activities
+92 association or participating in postseason championships
+93 conducted by the noncompliant activities association.
+94 (4) An activities association shall not be required to
+95 amend its articles of incorporation, constitution, bylaws,
+96 or other internal governing documents solely pursuant to
+97 this section.
+98 12. The department of elementary and secondary
+99 education may promulgate rules to implement the provisions
+100 of this section. Any rule or portion of a rule, as that
+101 term is defined in section 536.010, that is created under
+102 the authority delegated in this section shall become
+103 effective only if it complies with and is subject to all of
+104 the provisions of chapter 536 and, if applicable, section
+105 536.028. This section and chapter 536 are nonseverable and
+106 if any of the powers vested with the general assembly
+107 pursuant to chapter 536 to review, to delay the effective
+108 date, or to disapprove and annul a rule are subsequently
+109 held unconstitutional, then the grant of rulemaking
+
+SB 312 5
+110 authority and any rule proposed or adopted after August 28,
+111 2027, shall be invalid and void.
+✓

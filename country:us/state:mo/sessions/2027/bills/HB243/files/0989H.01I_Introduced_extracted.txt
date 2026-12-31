@@ -1,0 +1,204 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 243
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE STEINHOFF.
+0989H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 115.427, RSMo, and to enact in lieu thereof two new sections relating to
+elections.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 115.427, RSMo, is repealed and two new sections enacted in lieu
+2 thereof, to be known as sections 115.427 and 115.640, to read as follows:
+115.427. 1. Persons seeking to vote in a public election shall establish their identity
+2 and eligibility to vote at the polling place or, if voting absentee in person under section
+3 115.277, at the office of the election authority or other authorized location designated by the
+4 election authority by presenting a form of personal photo identification to election officials.
+5 No form of personal photo identification other than the forms listed in this section shall be
+6 accepted to establish a voter's qualifications to vote. Forms of personal photo identification
+7 that satisfy the requirements of this section are any one of the following:
+8 (1) Nonexpired Missouri driver's license;
+9 (2) Nonexpired or nonexpiring Missouri nondriver's license;
+10 (3) A document that satisfies all of the following requirements:
+11 (a) The document contains the name of the individual to whom the document was
+12 issued, and the name substantially conforms to the most recent signature in the individual's
+13 voter registration record;
+14 (b) The document shows a photograph of the individual;
+15 (c) The document includes an expiration date, and the document is not expired, or, if
+16 expired, the document expired after the date of the most recent general election; and
+17 (d) The document was issued by the United States or the state of Missouri; [or]
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 243 2
+18 (4) Any identification containing a photograph of the individual which is issued by
+19 the Missouri National Guard, the United States Armed Forces, including the Space Force, or
+20 the United States Department of Veteran Affairs to a member or former member of the
+21 Missouri National Guard or the United States Armed Forces, including the Space Force, and
+22 that is not expired or does not have an expiration date; or
+23 (5) A nonexpired student identification card issued by a Missouri high school, as
+24 defined in section 160.011, or an accredited institution of higher education within the
+25 state of Missouri.
+26 2. (1) An individual who appears at a polling place or, if voting absentee in person
+27 pursuant to section 115.277, at the office of the election authority or other authorized location
+28 designated by the election authority without a form of personal identification described in
+29 subsection 1 of this section and who is otherwise qualified to vote at that location shall be
+30 allowed to cast a provisional ballot. The election judges or election authority shall make a
+31 notation on the provisional ballot envelope to indicate that the voter's identity was not
+32 verified.
+33 (2) No person shall be entitled to receive a provisional ballot until such person has
+34 completed a provisional ballot affidavit on the provisional ballot envelope. All provisional
+35 ballots shall be marked with a conspicuous stamp or mark that makes them distinguishable
+36 from other ballots.
+37 (3) The provisional ballot envelope shall be completed by the voter for use in
+38 determining the voter's eligibility to cast a ballot.
+39 3. The provisional ballot envelope shall provide a place for the voter's name, address,
+40 date of birth, and last four digits of his or her Social Security number, followed by a
+41 certificate in substantially the following form:
+42 I do solemnly swear that I am the person identified above and the
+43 information provided is correct. I understand that my vote will
+44 not be counted unless:
+45 (1) (a) I return to this polling place today between 6:00 a.m. and
+46 7:00 p.m. and provide one of the following forms of
+47 identification:
+48 a. Nonexpired Missouri driver's license;
+49 b. Nonexpired or nonexpiring Missouri nondriver's license;
+50 c. A document that satisfies all of the following requirements:
+51 (i) The document contains my name, in substantially the same
+52 form as the most recent signature on my voter registration
+53 record;
+54 (ii) The document contains my photograph;
+
+HB 243 3
+55 (iii) The document contains an expiration date and is not
+56 expired, or if expired, the document expired after the date of the
+57 most recent general election; and
+58 (iv) The document was issued by the United States or the state
+59 of Missouri; [or]
+60 d. Identification containing my photograph issued to me by the
+61 Missouri National Guard, the United States Armed Forces,
+62 including Space Force, or the United States Department of
+63 Veteran Affairs as a member or former member of the Missouri
+64 National Guard or the United States Armed Forces that is not
+65 expired or does not have an expiration date; or
+66 e. Nonexpired student identification card issued by a
+67 Missouri high school, as defined in section 160.011, or an
+68 accredited institution of higher education within the state of
+69 Missouri; or
+70 (b) The election authority verifies my identity by comparing my
+71 signature on this envelope to the signature on file with the
+72 election authority and determines that I was eligible to cast a
+73 ballot at this polling place; and
+74 (2) This provisional ballot otherwise qualifies to be counted
+75 under the laws of the State of Missouri.
+76 __________________ ____________________
+77 Signature of Voter Date
+78 __________________ ____________________
+79 Signature of Election Officials
+80
+81 Once voted, the provisional ballot shall be sealed in the provisional ballot envelope and
+82 placed in a separate secured container by the election judge or election authority.
+83 4. The provisional ballot cast by such voter shall not be counted unless:
+84 (1) (a) The voter returns to the polling place during the uniform polling hours
+85 established by section 115.407 or, if voting by absentee ballot in person, the voter returns to
+86 the election authority's office by 7:00 p.m. on election day and provides a form of personal
+87 identification that allows the election judges to verify the voter's identity as provided in
+88 subsection 1 of this section; or
+
+HB 243 4
+89 (b) The election authority verifies the identity of the individual by comparing that
+90 individual's signature to the signature on file with the election authority and determines that
+91 the individual was eligible to cast a ballot at the location where the ballot was cast; and
+92 (2) The provisional ballot otherwise qualifies to be counted under section 115.430.
+93 5. The secretary of state shall provide notice of the personal photo identification
+94 requirements described in subsection 1 of this section on the official state internet website of
+95 the secretary of state.
+96 6. (1) Notwithstanding the provisions of section 136.055 and section 302.181 to the
+97 contrary, the state and all fee offices shall provide one nondriver's license at no cost to any
+98 otherwise qualified voter who does not already possess such identification and who desires
+99 the identification for voting.
+100 (2) This state and its agencies shall provide one copy of each of the following, free of
+101 charge, if needed by an individual seeking to obtain a form of personal photo identification
+102 described in subsection 1 of this section in order to vote:
+103 (a) A birth certificate;
+104 (b) A marriage license or certificate;
+105 (c) A divorce decree;
+106 (d) A certificate of decree of adoption;
+107 (e) A court order changing the person's name;
+108 (f) A Social Security card reflecting an updated name; and
+109 (g) Naturalization papers or other documents from the United States Department of
+110 State proving citizenship.
+111
+112 Any individual seeking one of the above documents in order to obtain a form of personal
+113 photo identification described in subsection 1 of this section for voting may request the
+114 secretary of state to facilitate the acquisition of such documents. The secretary of state shall
+115 pay any fee or fees charged by another state or its agencies, or any court of competent
+116 jurisdiction in this state or any other state, or the federal government or its agencies, in order
+117 to obtain any of the above documents from such state or the federal government.
+118 (3) Any applicant who requests a nondriver's license for voting shall not be required
+119 to pay a fee. The state of Missouri shall pay the legally required fees for any such applicant.
+120 The department of revenue and a local election authority may enter into a contract that allows
+121 the local election authority to assist the department in issuing nondriver's license photo
+122 identifications.
+123 7. The director of the department of revenue shall, by January first of each year,
+124 prepare and deliver to each member of the general assembly a report documenting the number
+125 of individuals who have requested and received a nondriver's license photo identification for
+
+HB 243 5
+126 the purposes of voting under this section. The report shall also include the number of persons
+127 requesting a nondriver's license for purposes of voting under this section, but not receiving
+128 such license, and the reason for the denial of the nondriver's license.
+129 8. The precinct register shall serve as the voter identification certificate. The
+130 following form shall be printed at the top of each page of the precinct register:
+131 VOTER'S IDENTIFICATION CERTIFICATE
+132 Warning: It is against the law for anyone to vote, or attempt to vote,
+133 without having a lawful right to vote.
+134 PRECINCT
+135 WARD OR TOWNSHIP ______
+136 GENERAL (SPECIAL, PRIMARY) ELECTION
+137 Held ______, 20______
+138 Date
+139 I hereby certify that I am qualified to vote at this election by signing
+140 my name and verifying my address by signing my initials next to my
+141 address.
+142 9. The secretary of state shall promulgate rules to effectuate the provisions of this
+143 section.
+144 10. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+145 created under the authority delegated in this section shall become effective only if it complies
+146 with and is subject to all of the provisions of chapter 536 and, if applicable, section 536.028.
+147 This section and chapter 536 are nonseverable and if any of the powers vested with the
+148 general assembly pursuant to chapter 536 to review, to delay the effective date or to
+149 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+150 rulemaking authority and any rule proposed or adopted after August 28, 2002, shall be invalid
+151 and void.
+152 11. If any voter is unable to sign his name at the appropriate place on the certificate or
+153 computer printout, an election judge or election authority shall print the name and address of
+154 the voter in the appropriate place on the precinct register, the voter shall make his mark in lieu
+155 of signature, and the voter's mark shall be witnessed by the signature of an election judge or
+156 election authority.
+115.640. 1. Any student entitled to vote at any election held within this state
+2 shall, on the day of such election, be entitled to absent himself or herself from school for
+3 a period of three hours between the time of opening and the time of closing the polls for
+4 the purpose of voting, and any absence for such purpose shall be counted as excused,
+5 and such student, if he or she votes, shall not, because of so absenting himself or herself,
+6 be liable to any penalty or discipline, provided that a request shall be made for such
+
+HB 243 6
+7 leave of absence prior to the day of such election. The school may designate any three
+8 hours between the time of opening and the time of closing the polls during which such
+9 student may absent himself or herself.
+10 2. Each school district shall adopt and implement a written policy relating to
+11 absences excused under this section beginning with the 2028-29 school year. The
+12 department of elementary and secondary education shall develop a model policy
+13 relating to absences excused under this section that all school districts may adopt. Such
+14 policy shall be completed and made available to school districts beginning with the 2028-
+15 29 school year.
+�

@@ -1,0 +1,585 @@
+Title: 
+Official Title: 
+Source: versions - 0954S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 344
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+0954S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 195.800, 195.819, and 195.900, RSMo, and to enact in lieu thereof eight new
+sections relating to cannabis, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 195.800, 195.819, and 195.900, RSMo,
+2 are repealed and eight new sections enacted in lieu thereof, to
+3 be known as sections 144.055, 195.900, 195.902, 195.904,
+4 195.906, 195.908, 195.910, and 195.912, to read as follows:
+1 144.055. 1. As used in this section, the term
+2 "intoxicating hemp-derived beverage" shall have the same
+3 meaning given to the term as in section 195.902.
+4 2. For all tax years beginning on or after January 1,
+5 2028, an excise tax is hereby levied and imposed upon the
+6 retail sale of intoxicating hemp-derived beverages to
+7 consumers within this state. The rate of tax shall be six
+8 percent of the retail purchase price paid or charged and
+9 shall be in addition to any tax imposed under any other
+10 provision of federal, state, or local law.
+11 3. The revenue derived from the six percent rate
+12 levied under this section shall be deposited by the
+13 department of revenue into the intoxicating hemp-derived
+14 beverage fund established under section 195.906.
+15 4. The tax imposed under this section is intended to
+16 be passed on to and borne by the purchaser of the
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 344 2
+17 intoxicating hemp-derived beverage. The tax is a debt from
+18 the purchaser to the retailer until paid and is recoverable
+19 at law by the retailer in the same manner as other debts. A
+20 retailer is considered to act as a trustee on behalf of the
+21 state when it collects tax from the purchaser on a taxable
+22 transaction. The tax shall be stated and charged separately
+23 on any documentation provided to the purchaser by the
+24 retailer at the time of the transaction.
+1 195.900. 1. This section shall be known and may be
+2 cited as the "Intoxicating Cannabinoid Control Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Department", the department of health and senior
+5 services;
+6 (2) "Division", the division of alcohol and tobacco
+7 control within the department of public safety;
+8 (3) "Hemp", the plant Cannabis sativa L. and any part
+9 of that plant, including the seeds thereof, and all
+10 derivatives, extracts, cannabinoids, isomers, acids, salts,
+11 and salts of isomers, whether growing or not, with a total
+12 tetrahydrocannabinol concentration, including
+13 tetrahydrocannabinolic acid, of not more than three-tenths
+14 of one percent on a dry-weight basis. Hemp shall include
+15 industrial hemp but shall not include the following:
+16 (a) Any viable seed from a Cannabis sativa L. plant
+17 that exceeds a total tetrahydrocannabinol concentration,
+18 including tetrahydrocannabinolic acid, of three-tenths of
+19 one percent on a dry-weight basis;
+20 (b) Any intermediate hemp-derived cannabinoid products
+21 containing:
+22 a. Cannabinoids that are not capable of being
+23 naturally produced by a Cannabis sativa L. plant;
+
+SB 344 3
+24 b. Cannabinoids that are capable of being naturally
+25 produced by a Cannabis sativa L. plant but that were
+26 synthesized or manufactured outside the plant; or
+27 c. More than three-tenths of one percent on a dry-
+28 weight basis of a combined total of tetrahydrocannabinols,
+29 including tetrahydrocannabinolic acid, and any other
+30 cannabinoids that have similar effects or are marketed as
+31 having similar effects on humans or animals as a
+32 tetrahydrocannabinol, as determined by the U.S. Secretary of
+33 Health and Human Services;
+34 (c) Any intermediate hemp-derived cannabinoid products
+35 marketed or sold as a final product or directly to an end
+36 consumer for personal or household use; or
+37 (d) Any final hemp-derived cannabinoid products
+38 containing:
+39 a. Cannabinoids that are not capable of being
+40 naturally produced by a Cannabis sativa L. plant;
+41 b. Cannabinoids that are capable of being naturally
+42 produced by a Cannabis sativa L. plant but that were
+43 synthesized or manufactured outside the plant; or
+44 c. Greater than four-tenths of one milligram combined
+45 total per container of tetrahydrocannabinols, including
+46 tetrahydrocannabinolic acid, and any other cannabinoids that
+47 have similar effects or are marketed as having similar
+48 effects on humans or animals as a tetrahydrocannabinol, as
+49 determined by the U.S. Secretary of Health and Human
+50 Services;
+51 (4) "Hemp-derived cannabinoid product", any
+52 intermediate or final product derived from hemp, other than
+53 industrial hemp, that contains cannabinoids in any form and
+54 is intended for human or animal use through any means of
+55 application or administration including, but not limited to,
+
+SB 344 4
+56 inhalation, ingestion, or topical application. Hemp-derived
+57 cannabinoid product shall not include a drug that is the
+58 subject of an application approved under subsection (c) or
+59 (j) of Section 505 of the Federal Food, Drug, and Cosmetic
+60 Act, 21 U.S.C. Section 355, as amended;
+61 (5) "Industrial hemp", hemp that is:
+62 (a) Grown for the use of the stalk of the plant, fiber
+63 produced from such a stalk, or any other noncannabinoid
+64 compound, derivative, mixture, preparation, or manufacture
+65 of such a stalk;
+66 (b) Grown for the use of the whole grain, oil, cake,
+67 nut, hull, or any other noncannabinoid compound, derivative,
+68 mixture, preparation, or manufacture of the seeds of such
+69 plant;
+70 (c) Grown for the purpose of producing microgreens or
+71 other edible hemp leaf products intended for human
+72 consumption that are derived from an immature hemp plant
+73 that is grown from seeds that do not exceed the threshold
+74 for total tetrahydrocannabinol concentration under paragraph
+75 (a) of subdivision (3) of this subsection;
+76 (d) A plant that does not enter the stream of commerce
+77 and is intended to support hemp research at an institution
+78 of higher education, as defined in Section 101 of the Higher
+79 Education Act of 1965, 20 U.S.C. Section 1001, as amended,
+80 or an independent research institute; or
+81 (e) Grown for the use of a viable seed of the plant
+82 produced solely for the production or manufacture of any
+83 material described in paragraphs (a) to (d) of this
+84 subdivision;
+85 (6) "Intermediate hemp-derived cannabinoid product", a
+86 hemp-derived cannabinoid product that is:
+
+SB 344 5
+87 (a) Not yet in the final form or preparation marketed
+88 or intended to be used or consumed by a human or animal; or
+89 (b) A powder, liquid, tablet, oil, or other product
+90 form that is intended or marketed to be mixed, dissolved,
+91 formulated, or otherwise added to or prepared with or into
+92 any other substance prior to administration or consumption;
+93 (7) "Marijuana", the same meaning given to the term in
+94 Article XIV of the Constitution of Missouri. The term
+95 marijuana shall not be construed to conform to or be
+96 included in the definition of hemp in this section;
+97 (8) "Transaction", the sale of a single unit of a hemp-
+98 derived cannabinoid product, including a single unit in a
+99 multiunit package.
+100 3. The cultivation, production, manufacturing,
+101 testing, transportation, and retail sale of all hemp-derived
+102 cannabinoid products within this state shall be conducted
+103 solely by entities licensed by the department under Article
+104 XIV of the Constitution of Missouri. Hemp-derived
+105 cannabinoid products shall be considered marijuana and shall
+106 be subject to the legal framework contained in Article XIV
+107 of the Constitution of Missouri under which the purchase,
+108 possession, consumption, use, delivery, manufacturing, and
+109 sale of marijuana is regulated by the department.
+110 4. The term hemp-derived cannabinoid product shall be
+111 construed to conform to, and be included in, the definition
+112 of marijuana under Article XIV of the Constitution of
+113 Missouri but shall not be construed to conform to or be
+114 included in the definition of hemp in this section or in the
+115 definition of industrial hemp in this section.
+116 5. Hemp and industrial hemp shall not be considered
+117 marijuana and shall not be subject to the legal framework
+118 contained in Article XIV of the Constitution of Missouri or
+
+SB 344 6
+119 in this section. Nothing in this section shall be construed
+120 to regulate hemp, industrial hemp, or products that do not
+121 fall within the definition of hemp-derived cannabinoid
+122 products, and the provisions of this section shall not be
+123 construed to conflict with or otherwise preempt the
+124 Agriculture Improvement Act of 2018, Pub. L. 115-334, as
+125 amended.
+126 6. Nothing in this section shall be construed to
+127 prohibit the interstate commerce of hemp or the
+128 transportation or shipment of hemp through this state.
+129 7. Notwithstanding any provision of law to the
+130 contrary, all hemp-derived cannabinoid products are
+131 marijuana and shall be subject to the jurisdiction of the
+132 department and the office of the attorney general consistent
+133 with Article XIV of the Constitution of Missouri and the
+134 provisions of this section. The department and the office
+135 of the attorney general shall be authorized to enforce the
+136 provisions of this section in such a manner as to ensure
+137 that no hemp-derived cannabinoid products are cultivated,
+138 manufactured, tested, transported, or sold within this state
+139 outside of a licensed comprehensive facility, medical
+140 facility, marijuana testing facility, or marijuana
+141 microbusiness facility, as such terms are defined in Article
+142 XIV of the Constitution of Missouri.
+143 8. No person or entity engaged in the sale of products
+144 that contain cannabidiol, hemp, marijuana, or cannabinoids;
+145 hemp-derived cannabinoid products; or paraphernalia to aid
+146 in the human or animal consumption of such products, other
+147 than a comprehensive marijuana dispensary facility, medical
+148 marijuana dispensary facility, or microbusiness dispensary
+149 facility, as such terms are defined in Article XIV of the
+150 Constitution of Missouri, shall carry on, conduct, or
+
+SB 344 7
+151 transact business under a name that contains as part of the
+152 name the word "dispensary" or any word of similar import.
+153 9. (1) The office of the attorney general, the
+154 department, the department of public safety, the division,
+155 the Missouri state highway patrol, and any other state
+156 agency deemed necessary by the office of the attorney
+157 general to aid in the enforcement of this section shall
+158 concurrently be authorized to enforce the provisions of this
+159 section including, but not limited to, the prohibition of
+160 the cultivation, manufacturing, testing, transportation, and
+161 retail sale of hemp-derived cannabinoid products outside of
+162 licensed comprehensive facilities, medical facilities,
+163 marijuana testing facilities, or marijuana microbusiness
+164 facilities, as such terms are defined in Article XIV of the
+165 Constitution of Missouri.
+166 (2) The office of the attorney general shall have
+167 primary jurisdiction to enforce the provisions of this
+168 section including, but not limited to:
+169 (a) Utilizing a multijurisdictional enforcement
+170 approach including, but not limited to, direct coordination
+171 with the department, the department of public safety, the
+172 division, the Missouri state highway patrol, prosecuting and
+173 circuit attorneys, and any other state agency deemed
+174 necessary by the office of the attorney general;
+175 (b) Collaborating and coordinating with local county
+176 and municipal governments and other political subdivisions;
+177 and
+178 (c) Utilizing the department's reference laboratory.
+179 10. Any person or entity that violates the provisions
+180 of this section shall be subject to a fine of five thousand
+181 dollars per transaction and shall be guilty of a class D
+182 felony.
+
+SB 344 8
+183 11. (1) The provisions of this section shall become
+184 effective November 12, 2026, for:
+185 (a) Hemp-derived cannabinoid products that:
+186 a. Contain cannabinoids that are not capable of being
+187 naturally produced by a Cannabis sativa L. plant;
+188 b. Contain cannabinoids that are capable of being
+189 naturally produced by a Cannabis sativa L. plant but that
+190 were synthesized or manufactured outside the plant;
+191 c. Are sold, distributed, or marketed to a consumer as
+192 a product that can be smokable or vapeable in the form of
+193 raw plant material, flower, or bud material and that contain
+194 any amount of tetrahydrocannabinolic acid; or
+195 d. Are sold, distributed, or marketed to a consumer in
+196 the form of any solid candy, gummy, chewable product,
+197 tablet, capsule, oil, baked good, or other solid edible
+198 product and that contain delta-9 tetrahydrocannabinol
+199 derived from hemp in any amount that exceeds naturally
+200 occurring concentrations in the source hemp plant material;
+201 and
+202 (b) Except as provided in subdivision (2) of this
+203 subsection, all other hemp-derived cannabinoid products not
+204 described in paragraph (a) of this subdivision.
+205 (2) For all other hemp-derived cannabinoid products
+206 not described in paragraph (a) of subdivision (1) of this
+207 subsection, the provisions of this section shall become
+208 effective November 12, 2026, except that if Congress delays
+209 the effective date of federal hemp restrictions under 7
+210 U.S.C. Section 1639 on or before November 12, 2026, this
+211 section shall apply to such products only during any period
+212 in which such federal restrictions prohibit such products;
+213 provided, that such products shall not be sold, distributed,
+214 or marketed to any person under the age of twenty-one and
+
+SB 344 9
+215 shall comply with the provisions of sections 195.902 to
+216 195.912.
+1 195.902. 1. This section and sections 195.904 to
+2 195.912 shall be known and may be cited as the "Intoxicating
+3 Hemp-Derived Beverage Control Act".
+4 2. As used in this section and sections 195.904 to
+5 195.912, the following terms mean:
+6 (1) "Department", the department of health and senior
+7 services;
+8 (2) "Intoxicating hemp-derived beverage", liquid
+9 intended for human ingestion that:
+10 (a) Contains no more than five milligrams of total
+11 tetrahydrocannabinol per container;
+12 (b) Is packaged in a sealed, child-resistant
+13 container, and sold either in a package of six twelve-ounce
+14 containers or a package of four sixteen-ounce containers;
+15 (c) Contains naturally-occurring cannabinoids; and
+16 (d) Does not contain synthetically-derived
+17 cannabinoids.
+18 "Intoxicating hemp-derived beverage" shall not include
+19 powders, mixes, syrups, tablets, drops, or other additives;
+20 (3) "Total tetrahydrocannabinol", includes all
+21 tetrahydrocannabinols, including tetrahydrocannabinolic acid.
+1 195.904. 1. A person or entity that is in the
+2 business of manufacturing, distributing, or selling an
+3 intoxicating hemp-derived beverage in this state shall first
+4 obtain a license to do so from the department. The
+5 department shall issue intoxicating hemp-derived beverage
+6 retail licenses, intoxicating hemp-derived beverage
+7 distributor licenses, and intoxicating hemp-derived beverage
+8 manufacturer licenses.
+
+SB 344 10
+9 2. No licensed intoxicating hemp-derived beverage
+10 manufacturer shall sell or otherwise convey intoxicating
+11 hemp-derived beverages to retailers. Intoxicating hemp-
+12 derived beverage manufacturers are authorized to solicit and
+13 sell intoxicating hemp-derived beverages to licensed
+14 intoxicating hemp-derived beverage distributors. Licensed
+15 intoxicating hemp-derived beverage distributors are
+16 authorized to solicit and sell intoxicating hemp-derived
+17 beverages to licensed intoxicating hemp-derived beverage
+18 retailers.
+19 3. A person or entity holding any one of the three
+20 types of intoxicating hemp-derived beverage licenses shall
+21 not hold either of the other two types of intoxicating hemp-
+22 derived beverage licenses and shall not have a financial
+23 interest, either direct or indirect, in a person or entity
+24 holding any of the other two types of intoxicating hemp-
+25 derived beverage licenses.
+26 4. (1) Any license granted to a retailer shall be
+27 location specific. The department shall require a retailer
+28 to obtain a separate license for each location at which the
+29 retailer sells intoxicating hemp-derived beverages. Such
+30 licenses may be subject to restrictions or requirements
+31 enacted by the political subdivision in which the licensed
+32 retailer is located governing the time, place, and manner of
+33 operations of the licensed retail location; provided, that
+34 such restrictions or requirements are not in conflict with
+35 the provisions of sections 195.902 to 195.912 or the
+36 regulations enacted pursuant to sections 195.902 to 195.912.
+37 (2) No license for a retail location shall be approved
+38 for any location within one thousand feet of a previously
+39 situated medical marijuana dispensary facility,
+40 comprehensive marijuana dispensary facility, or
+
+SB 344 11
+41 microbusiness dispensary facility, as such terms are defined
+42 in Article XIV of the Constitution of Missouri.
+43 (3) Nothing in the provisions of this section shall be
+44 construed to prohibit a retailer licensed under chapter 311
+45 to sell intoxicating liquor from obtaining a retail license
+46 under this section, including as a secondary retail
+47 license. The department shall coordinate with the division
+48 of alcohol and tobacco control within the department of
+49 public safety to implement a licensing process to facilitate
+50 such secondary retail license.
+51 5. Notwithstanding the provisions of this section to
+52 the contrary, any medical marijuana dispensary facility,
+53 comprehensive marijuana dispensary facility, or
+54 microbusiness dispensary facility, as such terms are defined
+55 in Article XIV of the Constitution of Missouri, may sell
+56 intoxicating hemp-derived beverages at licensed dispensary
+57 facilities without a separate intoxicating hemp-derived
+58 beverage retail license.
+59 6. To obtain and maintain an intoxicating hemp-derived
+60 beverage manufacturer, distributor, or retailer license
+61 under this section, a person or entity shall:
+62 (1) Submit to the department information the
+63 department prescribes as necessary for the efficient
+64 enforcement of sections 195.902 to 195.912;
+65 (2) For the initial licensing, pay to the department a
+66 fee set by the department in rule; and
+67 (3) Consent to inspection and sampling by the
+68 department of the person's or entity's inventory of
+69 intoxicating hemp-derived beverages.
+70 7. A license issued under this section shall be valid
+71 for a period of one year and may be renewed annually. The
+
+SB 344 12
+72 department shall charge an annual renewal fee set forth in
+73 rule.
+74 8. The department may warn or place on probation the
+75 holder of a license, or suspend, deny, or revoke a license
+76 for any violation of sections 195.902 to 195.912 or the
+77 rules promulgated under such sections.
+78 9. No more than two hundred ten days after August 28,
+79 2027, the department shall begin accepting license
+80 applications for intoxicating hemp-derived beverage
+81 manufacturers, distributors, and retailers and shall
+82 continue to accept applications thereafter. The department
+83 shall impose no limit on the number of intoxicating hemp-
+84 derived beverage manufacturer, distributor, or retailer
+85 licenses and shall not impose any merit-based requirements
+86 on applicants.
+87 10. All fees collected under this section shall be
+88 collected by the department and transmitted to the
+89 department of revenue for deposit in the state treasury to
+90 the credit of the intoxicating hemp-derived beverage fund
+91 established under section 195.906.
+1 195.906. 1. (1) There is hereby created in the state
+2 treasury the "Intoxicating Hemp-Derived Beverage Fund",
+3 which shall consist of moneys collected under section
+4 144.055 and sections 195.902 to 195.912. The state
+5 treasurer shall be custodian of the fund. In accordance
+6 with sections 30.170 and 30.180, the state treasurer may
+7 approve disbursements. The fund shall be a dedicated fund
+8 and, upon appropriation, moneys in this fund shall be used
+9 solely for the purposes described in subsection 2 of this
+10 section.
+11 (2) Notwithstanding the provisions of section 33.080
+12 to the contrary, any moneys remaining in the fund at the end
+
+SB 344 13
+13 of the biennium shall not revert to the credit of the
+14 general revenue fund.
+15 (3) The state treasurer shall invest moneys in the
+16 fund in the same manner as other funds are invested. Any
+17 interest and moneys earned on such investments shall be
+18 credited to the fund.
+19 2. The funds shall be distributed as follows:
+20 (1) First, as determined by appropriation, to the
+21 department an amount necessary for the department to carry
+22 out its responsibilities under sections 195.902 to 195.912,
+23 including repayment of any cash operating transfers,
+24 payments made through contract or agreement with other state
+25 and public agencies necessary to carry out sections 195.902
+26 to 195.912, and a reserve fund to maintain a reasonable
+27 working cash balance for the purpose of carrying out
+28 sections 195.902 to 195.912; and
+29 (2) Second, as determined by appropriation:
+30 (a) One-third of the remainder of the fund balance
+31 shall be transferred to the Missouri veterans commission and
+32 allied state agencies, as determined by appropriation,
+33 exclusively for health care and other services for military
+34 veterans and their families;
+35 (b) One-third of the remainder of the fund balance to
+36 the department, the department of mental health, and allied
+37 state agencies, as determined by appropriation, exclusively
+38 for drug abuse education and prevention programs; and
+39 (c) One-third of the remainder of the fund balance to
+40 state agencies, as determined by appropriation, for first
+41 responder programs.
+1 195.908. The department shall promulgate rules and
+2 regulations for packaging and labeling standards for all
+3 intoxicating hemp-derived beverages sold in this state.
+
+SB 344 14
+4 Such standards shall be no more stringent than those
+5 required for marijuana products and shall include, but not
+6 be limited to, the following:
+7 (1) Limited colors for use on the packaging;
+8 (2) Text indicating side effects and behavioral
+9 effects of usage;
+10 (3) A quick response code linking to a website where a
+11 purchaser may learn more about the product;
+12 (4) A clear label providing the term "Intoxicating
+13 Hemp-Derived Beverage" in order to clearly distinguish
+14 intoxicating hemp-derived beverages from products regulated
+15 under Article XIV of the Constitution of Missouri; and
+16 (5) A list of active ingredients, servings, testing
+17 results, and the license number of the manufacturer.
+1 195.910. 1. All intoxicating cannabinoids used in any
+2 intoxicating hemp-derived beverage sold in this state shall
+3 be derived from products grown and sold in this state and
+4 all intoxicating hemp-derived beverages sold in this state
+5 shall be manufactured in this state. No final intoxicating
+6 hemp-derived beverage shall be sold outside of this state.
+7 2. All intoxicating hemp-derived beverage
+8 manufacturing, distribution, and retail transactions shall
+9 be subject to the state's certified track and trace program
+10 utilized under Article XIV of the Constitution of Missouri.
+11 3. All intoxicating hemp-derived beverages sold in
+12 this state shall be tested prior to sale by a testing
+13 facility certified under Article XIV of the Constitution of
+14 Missouri.
+15 4. No person shall:
+16 (1) Knowingly sell or distribute an intoxicating hemp-
+17 derived beverage to a person who is under twenty-one years
+18 of age;
+
+SB 344 15
+19 (2) Knowingly purchase an intoxicating hemp-derived
+20 beverage on behalf of a person who is under twenty-one years
+21 of age;
+22 (3) Knowingly persuade, entice, send, or assist a
+23 person who is under twenty-one years of age to purchase,
+24 acquire, receive, or attempt to purchase an intoxicating
+25 hemp-derived beverage; or
+26 (4) Knowingly sell or distribute an intoxicating hemp-
+27 derived beverage without first having obtained proof of age
+28 from the prospective purchaser or recipient unless an
+29 ordinary person would conclude on the basis of appearance
+30 that the prospective purchaser or recipient is not under
+31 twenty-one years of age.
+32 5. A retailer shall maintain all intoxicating hemp-
+33 derived beverages on or behind the counter or in a separate,
+34 locked cooler. No consumption of an intoxicating hemp-
+35 derived beverage shall be permitted on the premises of a
+36 licensed retailer.
+37 6. Any person who violates the provisions of this
+38 section, or who manufactures, distributes, or sells
+39 intoxicating hemp-derived beverages in violation of the
+40 provisions of sections 195.902 to 195.912, shall be subject
+41 to a fine not to exceed five thousand dollars for the first
+42 violation to be paid into the state school moneys fund
+43 established under section 166.051 as provided by law for
+44 other fines and penalties. The penalty for any second or
+45 subsequent violation shall be a class D felony.
+46 7. The department shall be authorized to collaborate
+47 with the division of alcohol and tobacco control within the
+48 department of public safety for the administration and
+49 enforcement of sections 195.902 to 195.912.
+
+SB 344 16
+1 195.912. 1. The department shall promulgate such
+2 rules and regulations as are necessary to implement the
+3 provisions of sections 195.902 to 195.912, including, but
+4 not limited to, setting the application and renewal fees for
+5 licensees at an amount necessary to provide for the
+6 administrative requirements of such licensure. All rules
+7 and regulations promulgated shall be no less restrictive
+8 than the rules and regulations governing licensees under
+9 Article XIV of the Constitution of Missouri. Any rule or
+10 portion of a rule, as that term is defined in section
+11 536.010, that is created under the authority delegated in
+12 this section shall become effective only if it complies with
+13 and is subject to all of the provisions of chapter 536 and,
+14 if applicable, section 536.028. This section and chapter
+15 536 are nonseverable and if any of the powers vested with
+16 the general assembly pursuant to chapter 536 to review, to
+17 delay the effective date, or to disapprove and annul a rule
+18 are subsequently held unconstitutional, then the grant of
+19 rulemaking authority and any rule proposed or adopted after
+20 August 28, 2027, shall be invalid and void.
+21 2. The department shall promulgate the necessary rules
+22 and regulations to implement the provisions of sections
+23 195.902 to 195.912 no later than one hundred eighty days
+24 following August 28, 2027.
+25 3. The provisions of sections 144.055 and 195.902 to
+26 195.912 are severable, and if any clause, sentence,
+27 paragraph, or section of sections 144.055 and 195.902 to
+28 195.912, or any application thereof, is adjudged invalid by
+29 any court of competent jurisdiction, the other provisions
+30 shall continue to be in effect to the fullest extent
+31 possible.
+
+SB 344 17
+1 [195.800. 1. Notwithstanding any other
+2 provision of law to the contrary, no state
+3 agency, including employees therein, shall
+4 disclose to the federal government, any federal
+5 government employee, or any unauthorized third
+6 party the statewide list or any individual
+7 information of persons who have applied for or
+8 obtained a qualifying patient identification
+9 card, a qualifying patient cultivation
+10 identification card, or a primary caregiver
+11 identification card, as those cards are
+12 described in Article XIV, Section 1 of the
+13 Constitution of Missouri relating to the right
+14 to access medical marijuana, unless required to
+15 do so pursuant to a subpoena or court order
+16 issued by a court of competent jurisdiction.
+17 2. Any person who knowingly violates the
+18 provisions of this section shall be guilty of a
+19 class E felony.]
+1 [195.819. Marijuana dispensary facilities,
+2 as described in Article XIV of the Constitution
+3 of Missouri, shall not create or retain any
+4 record containing the consumer's identifying
+5 information; provided, that a facility may
+6 create or retain such records if the consumer
+7 affirmatively agrees to such, in writing, and if
+8 the facility does not refuse to provide services
+9 or sell goods to the consumer if he or she does
+10 not agree to the creation or retention of such
+11 records. The provisions of this section shall
+12 not apply to any record-keeping requirements
+13 relating to qualifying patients and primary
+14 caregivers under Article XIV, Section 1 of the
+15 Constitution of Missouri. Any dispensary
+16 facility that violates the provisions of this
+17 section shall be assessed a five hundred dollar
+18 fine per occurrence.]
+✓

@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 409
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HINMAN.
+1611H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 67, RSMo, by adding thereto one new section relating to requests for
+emergency services.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 67, RSMo, is amended by adding thereto one new section, to be
+2 known as section 67.205, to read as follows:
+67.205. 1. As used in this section, "emergency services" means any incident that
+2 requires a response from an ambulance service as defined in section 190.100, a law
+3 enforcement agency as defined in section 590.1040, or a fire department as defined in
+4 section 320.200.
+5 2. A political subdivision shall not enact, enforce or maintain an ordinance, rule,
+6 regulation, policy, or practice that imposes a fine or any other penalty on a business or
+7 commercial entity that is based on the number or frequency of requests for emergency
+8 services made by the business or commercial entity at any location of the business or
+9 commercial entity or that is based on the monetary value of property that belongs to the
+10 business or commercial entity that has been damaged or stolen.
+11 3. Notwithstanding subsection 2 of this section, a political subdivision may
+12 enforce or maintain an ordinance, rule, regulation, policy, or practice that imposes a
+13 fine or any other penalty on a business or commercial entity that is based on the number
+14 or frequency of requests for emergency services made by the business or commercial
+15 entity at any location of the business or commercial entity or that is based on the
+16 monetary value of property that belongs to the business or commercial entity that has
+17 been damaged or stolen if both of the following apply:
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 409 2
+18 (1) The requests for emergency services made by the business or commercial
+19 entity are any of the following:
+20 (a) Malicious;
+21 (b) Knowingly false; or
+22 (c) Frivolous; and
+23 (2) The political subdivision has provided the business or commercial entity with
+24 a written notice indicating that the political subdivision has determined that prior
+25 requests for emergency services made by the business or commercial entity are
+26 malicious, knowingly false, or frivolous.
+�

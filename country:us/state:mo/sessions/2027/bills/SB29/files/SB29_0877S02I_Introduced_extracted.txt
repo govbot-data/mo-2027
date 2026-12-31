@@ -1,0 +1,459 @@
+Title: 
+Official Title: 
+Source: versions - 0877S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 29
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BROWN.
+0877S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 302.181, RSMo, and to enact in lieu thereof two new sections relating to the
+verification of United States citizenship status by public officials.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 302.181, RSMo, is repealed and two new
+2 sections enacted in lieu thereof, to be known as sections
+3 115.134 and 302.181, to read as follows:
+1 115.134. 1. (1) The election authority shall
+2 identify applicants who have submitted a voter registration
+3 application who are potentially ineligible based on lack of
+4 United States citizenship by comparing or receiving
+5 information from other governmental entities as authorized
+6 by law.
+7 (2) Upon receipt of information from other
+8 governmental entities indicating an applicant may be
+9 ineligible based on lack of United States citizenship, the
+10 election authority shall review the information and make an
+11 initial determination as to whether the information is
+12 credible and reliable.
+13 (3) If the election authority determines that the
+14 information is credible and reliable, the election authority
+15 shall provide the applicant the opportunity to provide a
+16 document acceptable as evidence of United States
+17 citizenship, as described in subsection 3 of this section,
+
+SB 29 2
+18 before the denial of registration. The election authority
+19 shall provide the opportunity by sending the applicant
+20 written notice by mail, and by electronic mail if an address
+21 is on file, that states the reason for the inquiry and
+22 allows thirty days from the date of the notice to provide
+23 such a document. If the applicant does not provide such a
+24 document within that time, the election authority shall deny
+25 the registration and give the notice and statement of
+26 reasons required by subsection 5 of section 115.155.
+27 (4) If the applicant provides a document acceptable as
+28 evidence of United States citizenship, as described in
+29 subsection 3 of this section, the election authority shall
+30 record the type of document in the statewide voter
+31 registration system. The election authority shall also
+32 record each determination made under this section, and the
+33 documentation supporting it, in the statewide voter
+34 registration system.
+35 (5) United States citizenship is a qualification for
+36 registration under this chapter. The election authority
+37 shall determine whether an applicant for voter registration,
+38 or a registered voter, is a United States citizen, and the
+39 election authority's determination under this section is an
+40 eligibility determination within the meaning of subsections
+41 4 and 5 of section 115.155. The secretary of state shall
+42 provide election authorities with access to the data and
+43 comparisons described in subsection 4 of this section but
+44 shall not be required to make the initial determination for
+45 any applicant or registered voter. An election authority's
+46 authority under this section does not depend on prior action
+47 or direction by the secretary of state.
+
+SB 29 3
+48 2. (1) The election authority shall verify the
+49 citizenship status of all voters registered as of August 28,
+50 2027, whose citizenship has not previously been verified.
+51 (2) If the citizenship status of a registered voter
+52 cannot be verified or the voter record does not indicate
+53 that the registered voter's citizenship is verified, the
+54 election authority shall notify the registered voter. The
+55 election authority shall review the information provided
+56 from the division of motor vehicle and drivers licensing of
+57 the department of revenue, determine if there is evidence of
+58 United States citizenship, and make an initial determination
+59 as to whether the information is credible and reliable.
+60 (3) If the election authority determines that there is
+61 not evidence of citizenship and the information is credible
+62 and reliable, the election authority shall take steps to
+63 notify the voter in a timely manner of the lack of
+64 citizenship documentation and provide the voter with the
+65 opportunity to provide the acceptable documentation, as
+66 described in subsection 3 of this section, to the election
+67 authority within thirty days or the voter will receive
+68 notice of removal from the voter registration list. The
+69 voter shall have the opportunity to appeal the removal,
+70 provide necessary documentation, and restore the
+71 registration no later than the fourth Wednesday prior to the
+72 election. The notice of removal shall state the reason for
+73 the removal and the right to appeal. An appeal under this
+74 subdivision shall be to the election authority or the board
+75 of election commissioners.
+76 3. If the applicant's status as a United States
+77 citizen cannot be verified by the records of the division of
+78 motor vehicle and drivers licensing of the department of
+
+SB 29 4
+79 revenue, the documents acceptable as evidence of United
+80 States citizenship include the following:
+81 (1) An original or certified copy of a United States
+82 birth certificate;
+83 (2) A valid, unexpired United States passport;
+84 (3) A naturalization certificate issued by the United
+85 States Department of Homeland Security;
+86 (4) A Consular Report of Birth Abroad provided by the
+87 United States Department of State;
+88 (5) A current and valid Missouri driver's license or
+89 nondriver's license, if such license or identification card
+90 indicates United States citizenship on it and confirmation
+91 of underlying documentation of citizenship;
+92 (6) A current and valid photo identification issued by
+93 the federal government or the state of Missouri which
+94 indicates United States citizenship;
+95 (7) An order from a federal court granting United
+96 States citizenship;
+97 (8) Documentary evidence of citizenship issued by a
+98 federally recognized Indian tribe; or
+99 (9) Certificate of citizenship.
+100 4. (1) The secretary of state shall enter into an
+101 agreement with the Systematic Alien Verification for
+102 Entitlements (SAVE) program with United States Citizenship
+103 and Immigration Services (USCIS) to compare the official
+104 voter registration list with the SAVE databases on a regular
+105 basis to confirm the citizenship of applicants to register
+106 to vote and identify non-citizens on the voter registration
+107 list. The secretary of state shall provide the results of
+108 the comparison of the voter registration list with the SAVE
+109 program to all election authorities in a timely manner after
+110 review and assist all election authorities in confirming the
+
+SB 29 5
+111 citizenship of registered voters and obtaining documentation
+112 of citizenship.
+113 (2) Election authorities shall have access to and
+114 utilize the SAVE program to support the verification of
+115 citizenship and investigate the citizen status of applicants
+116 or registered voters.
+117 (3) The secretary of state shall record in the
+118 statewide voter registration system the information received
+119 under subsection 5 of this section and the results of
+120 comparisons under this subsection, and shall provide
+121 election authorities with information received from any
+122 governmental entity indicating that an applicant or
+123 registered voter may be ineligible based on lack of United
+124 States citizenship, so that the election authority may
+125 review the information and make the determinations required
+126 by this section.
+127 5. (1) On the first of each month, the division of
+128 motor vehicle and drivers licensing of the department of
+129 revenue shall furnish to the secretary of state information
+130 identifying those persons who during the preceding month
+131 presented evidence of United States citizenship upon being
+132 issued a new, renewed, or replacement driver's license or
+133 nondriver's license. Such information shall contain the
+134 following information with respect to each person:
+135 (a) Name;
+136 (b) Address;
+137 (c) Date of birth;
+138 (d) Last four digits of Social Security Number, if
+139 applicable;
+140 (e) Driver's license number or nondriver's license
+141 number, if available;
+
+SB 29 6
+142 (f) Type of documentary proof the person provided in
+143 support of his or her citizenship; and
+144 (g) Alien registration number of other legal status
+145 identifier, if applicable.
+146 (2) Information furnished under this subsection shall
+147 be transmitted in a secure electronic format compatible with
+148 the statewide voter registration system, and the secretary
+149 of state shall make it available to election authorities
+150 through that system. To the extent permitted by federal
+151 law, information furnished under this subsection shall be
+152 used only for voter registration and voter eligibility
+153 purposes, and the secretary of state and the division of
+154 motor vehicle and drivers licensing of the department of
+155 revenue shall ensure its confidentiality and integrity.
+156 6. (1) If a completed voter registration application
+157 has been received by the fourth Wednesday prior to any
+158 election and the records of the election authority indicate
+159 that the applicant is not a United States citizen or has not
+160 provided a document acceptable as evidence of United States
+161 citizenship, the applicant shall be labeled as a provisional
+162 voter until such time that the voter provides a document
+163 acceptable as evidence of United States citizenship, as
+164 described in subsection 3 of this section, at which time the
+165 election authority shall label the applicant as an active
+166 voter. If the applicant has not provided the necessary
+167 evidence or the applicant's citizenship has not otherwise
+168 been verified prior to the applicant presenting himself or
+169 herself to vote, the applicant shall only be allowed to cast
+170 a provisional ballot. The provisional ballot shall be
+171 counted only if the person's citizenship is verified by the
+172 deadline for counting provisional ballots or if the
+173 applicant presents a document acceptable as evidence of
+
+SB 29 7
+174 United States citizenship no later than the deadline for
+175 counting provisional ballots.
+176 (2) This subsection applies in the same manner to a
+177 registered voter whose citizenship has not been verified
+178 under subsection 2 of this section. An election judge shall
+179 give a person who casts a provisional ballot under this
+180 subsection a written notice that states the reason the
+181 ballot is provisional, the ways the person may provide a
+182 document acceptable as evidence of United States
+183 citizenship, and the deadline to do so. The election
+184 authority shall notify the person whether the ballot was
+185 counted and, if it was not, the reason, and the person may
+186 learn the status of the ballot free of charge. A person
+187 whose citizenship has not been verified and who requests an
+188 absentee ballot may cast a provisional ballot by mail, and
+189 the ballot shall be treated as a provisional ballot under
+190 this subsection. Casting a provisional ballot under this
+191 subsection is not a final determination of the person's
+192 eligibility under section 115.155, and nothing in this
+193 subsection limits any right to cast a provisional ballot
+194 under federal law.
+195 7. The secretary of state shall promulgate rules to
+196 ensure uniform procedures among election authorities in
+197 carrying out this section and complying with federal
+198 National Voter Registration Act requirements. Any rule or
+199 portion of a rule, as that term is defined in section
+200 536.010, that is created under the authority delegated in
+201 this section shall become effective only if it complies with
+202 and is subject to all of the provisions of chapter 536 and,
+203 if applicable, section 536.028. This section and chapter
+204 536 are nonseverable and if any of the powers vested with
+205 the general assembly pursuant to chapter 536 to review, to
+
+SB 29 8
+206 delay the effective date, or to disapprove and annul a rule
+207 are subsequently held unconstitutional, then the grant of
+208 rulemaking authority and any rule proposed or adopted after
+209 August 28, 2027, shall be invalid and void.
+210 8. The secretary of state shall, not later than
+211 January thirty-first each year, submit a report to the
+212 speaker of the house of representatives, the president pro
+213 tempore of the senate, the chair of the house committee with
+214 jurisdiction over election laws, and the chair of the senate
+215 committee with jurisdiction over election laws, with the
+216 following information:
+217 (1) The total number of applicants for voter
+218 registration in the previous year:
+219 (a) Who have been fully verified as United States
+220 citizens; and
+221 (b) Who have not been verified as United States
+222 citizens and whose applications were rejected;
+223 (2) The total number of registered voters during the
+224 previous year:
+225 (a) Whose United States citizenship could not be
+226 verified, did not provide a document acceptable as evidence
+227 of United States citizenship, and were removed from the
+228 statewide voter registration system; and
+229 (b) Whose registration record was updated with a
+230 document acceptable as evidence of United States citizenship.
+231 9. To the extent permissible under federal law, every
+232 state agency that provides public funds, scholarship, or
+233 other public funded benefits to noncitizens shall report the
+234 name, address, and all other identifying information in
+235 their possession, for each noncitizen recipient on a
+236 quarterly basis to the secretary of state.
+
+SB 29 9
+1 302.181. 1. The license issued pursuant to the
+2 provisions of sections 302.010 to 302.340 shall be in such
+3 form as the director shall prescribe, but the license shall
+4 be a card made of plastic or other comparable material. All
+5 licenses shall be manufactured of materials and processes
+6 that will prohibit, as nearly as possible, the ability to
+7 reproduce, alter, counterfeit, forge, or duplicate any
+8 license without ready detection. The license shall also
+9 bear the expiration date of the license, the classification
+10 of the license, the name, date of birth, residence address
+11 including the county of residence or a code number
+12 corresponding to such county established by the department,
+13 and brief description and colored digitized image of the
+14 licensee, and a facsimile of the signature of the licensee.
+15 The director shall provide by administrative rule the
+16 procedure and format for a licensee to indicate on the back
+17 of the license together with the designation for an
+18 anatomical gift as provided in section 194.240 the name and
+19 address of the person designated pursuant to sections
+20 404.800 to 404.865 as the licensee's attorney in fact for
+21 the purposes of a durable power of attorney for health care
+22 decisions. No license shall be valid until it has been so
+23 signed by the licensee. If any portion of the license is
+24 prepared by a private firm, any contract with such firm
+25 shall be made in accordance with the competitive purchasing
+26 procedures as established by the state director of the
+27 division of purchasing.
+28 2. All digital images produced for licenses shall
+29 become the property of the department of revenue.
+30 3. The license issued shall be carried at all times by
+31 the holder thereof while driving a motor vehicle, and shall
+32 be displayed upon demand of any officer of the highway
+
+SB 29 10
+33 patrol, or any police officer or peace officer, or any other
+34 duly authorized person, for inspection when demand is made
+35 therefor. Failure of any operator of a motor vehicle to
+36 exhibit his or her license to any duly authorized officer
+37 shall be presumptive evidence that such person is not a duly
+38 licensed operator.
+39 4. The director of revenue shall not issue a license
+40 without a facial digital image of the license applicant,
+41 except as provided pursuant to subsection 7 of this
+42 section. A digital image of the applicant's full facial
+43 features shall be taken in a manner prescribed by the
+44 director. No digital image shall be taken wearing anything
+45 which cloaks the facial features of the individual.
+46 5. The department of revenue may issue a temporary
+47 license or a full license without the photograph or with the
+48 last photograph or digital image in the department's records
+49 to members of the Armed Forces, except that where such
+50 temporary license is issued it shall be valid only until the
+51 applicant shall have had time to appear and have his or her
+52 picture taken and a license with his or her photograph
+53 issued.
+54 6. The department of revenue shall issue upon request
+55 a nondriver's license card containing essentially the same
+56 information and photograph or digital image, except as
+57 provided pursuant to subsection 7 of this section, as the
+58 driver's license upon payment of six dollars. All
+59 nondriver's licenses shall expire on the applicant's
+60 birthday in the sixth year after issuance. A person who has
+61 passed his or her seventieth birthday shall upon application
+62 be issued a nonexpiring nondriver's license card.
+63 Notwithstanding any other provision of this chapter, a
+64 nondriver's license containing a concealed carry endorsement
+
+SB 29 11
+65 shall expire three years from the date the certificate of
+66 qualification was issued pursuant to section 571.101, as
+67 section 571.101 existed prior to August 28, 2013. The fee
+68 for nondriver's licenses issued for a period exceeding three
+69 years is six dollars or three dollars for nondriver's
+70 licenses issued for a period of three years or less. The
+71 nondriver's license card shall be used for identification
+72 purposes only and shall not be valid as a license.
+73 7. If otherwise eligible, an applicant may receive a
+74 driver's license or nondriver's license without a photograph
+75 or digital image of the applicant's full facial features
+76 except that such applicant's photograph or digital image
+77 shall be taken and maintained by the director and not
+78 printed on such license. In order to qualify for a license
+79 without a photograph or digital image pursuant to this
+80 section the applicant must:
+81 (1) Present a form provided by the department of
+82 revenue requesting the applicant's photograph be omitted
+83 from the license or nondriver's license due to religious
+84 affiliations. The form shall be signed by the applicant and
+85 another member of the religious tenant verifying the
+86 photograph or digital image exemption on the license or
+87 nondriver's license is required as part of their religious
+88 affiliation. The required signatures on the prescribed form
+89 shall be properly notarized;
+90 (2) Provide satisfactory proof to the director that
+91 the applicant has been a United States citizen for at least
+92 five years and a resident of this state for at least one
+93 year, except that an applicant moving to this state
+94 possessing a valid driver's license from another state
+95 without a photograph shall be exempt from the one-year state
+96 residency requirement. The director may establish rules
+
+SB 29 12
+97 necessary to determine satisfactory proof of citizenship and
+98 residency pursuant to this section;
+99 (3) Applications for a driver's license or nondriver's
+100 license without a photograph or digital image must be made
+101 in person at a license office determined by the director.
+102 The director is authorized to limit the number of offices
+103 that may issue a driver's or nondriver's license without a
+104 photograph or digital image pursuant to this section.
+105 8. The department of revenue shall make available, at
+106 one or more locations within the state, an opportunity for
+107 individuals to have their full facial photograph taken by an
+108 employee of the department of revenue, or their designee,
+109 who is of the same sex as the individual being photographed,
+110 in a segregated location.
+111 9. Beginning July 1, 2005, the director shall not
+112 issue a driver's license or a nondriver's license for a
+113 period that exceeds an applicant's lawful presence in the
+114 United States. The director may, by rule or regulation,
+115 establish procedures to verify the lawful presence of the
+116 applicant and establish the duration of any driver's license
+117 or nondriver's license issued under this section.
+118 10. (1) Notwithstanding any biometric data
+119 restrictions contained in section 302.170, the department of
+120 revenue is hereby authorized to design and implement a
+121 secure digital driver's license program that allows
+122 applicants applying for a driver's license in accordance
+123 with this chapter to obtain a secure digital driver's
+124 license in addition to the physical card-based license
+125 specified in this section.
+126 (2) A digital driver's license as described in this
+127 subsection shall be accepted for all purposes for which a
+128 license, as defined in section 302.010, is used.
+
+SB 29 13
+129 (3) The department may contract with one or more
+130 entities to develop the secure digital driver's license
+131 system. The department or entity may develop a mobile
+132 software application capable of being utilized through a
+133 person's electronic device to access the person's secure
+134 digital driver's license.
+135 (4) The department shall suspend, disable, or
+136 terminate a person's participation in the secure digital
+137 driver's license program if:
+138 (a) The person's driving privilege is suspended,
+139 revoked, denied, withdrawn, or cancelled as provided in this
+140 chapter; or
+141 (b) The person reports that the person's electronic
+142 device has been lost, stolen, or compromised.
+143 11. Beginning July 1, 2028, any driver's license or
+144 nondriver's license issued to a person who is a citizen of
+145 the United States, including naturalized citizens, shall
+146 have a distinguishing mark on the front of the license that
+147 specifies that the license holder is a citizen of the United
+148 States. The department of revenue shall coordinate with the
+149 United States Department of State to establish criteria for
+150 establishing citizen status and a procedure for verifying
+151 status. If the person meets the exemption requirements of
+152 subsection 9 or 11 of section 302.171 and provides
+153 satisfactory proof to the director that the applicant has
+154 been a United States citizen for at least five years and
+155 signs an affidavit to that effect, the applicant's driver's
+156 license or nondriver's license shall have a distinguishing
+157 mark on the front of the license and shall be readable and
+158 referenced by scanning on the back of the license that
+159 specifies that the license holder is a citizen of the United
+160 States.
+
+SB 29 14
+161 12. The director of the department of revenue may
+162 promulgate rules as necessary for the implementation of this
+163 section. Any rule or portion of a rule, as that term is
+164 defined in section 536.010 that is created under the
+165 authority delegated in this section shall become effective
+166 only if it complies with and is subject to all of the
+167 provisions of chapter 536 and, if applicable, section
+168 536.028. This section and chapter 536 are nonseverable and
+169 if any of the powers vested with the general assembly
+170 pursuant to chapter 536 to review, to delay the effective
+171 date, or to disapprove and annul a rule are subsequently
+172 held unconstitutional, then the grant of rulemaking
+173 authority and any rule proposed or adopted after August 28,
+174 2020, shall be invalid and void.
+✓

@@ -1,0 +1,164 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 58
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE OVERCAST.
+0368H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 324.006, RSMo, and to enact in lieu thereof one new section relating to
+licensure requirements for military spouses.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 324.006, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 324.006, to read as follows:
+324.006. 1. As used in this section, the following terms mean:
+2 (1) "Eligible military spouse", a spouse of an active duty member of the Armed
+3 Forces of the United States who, by reason of such military relationship, qualifies as a
+4 nonresident military or law enforcement spouse, or a resident military or law
+5 enforcement spouse, as defined under section 324.009;
+6 (2) "Oversight body", any board, department, agency, or office of a jurisdiction
+7 that issues licenses. The term "oversight body" excludes:
+8 (a) Any court; or
+9 (b) Any office or entity that exercises authority delegated by a court to regulate
+10 admission to the practice of law.
+11 2. All professional licensing boards and commissions shall give first priority to
+12 eligible military spouses [of members of the active duty component of the Armed Forces of
+13 the United States] in the processing of all professional licensure or certification applications.
+14 3. Notwithstanding any other provision of Missouri law that requires the
+15 issuance of an occupational or professional license before practice, an eligible military
+16 spouse shall be authorized to practice temporarily in this state in the same occupation or
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 58 2
+17 profession and at the same practice level for which the spouse seeks licensure under
+18 section 324.009, provided that the spouse meets the following requirements:
+19 (1) Holds a valid current license in good standing issued by another state, a
+20 branch or unit of the military, a territory of the United States, or the District of
+21 Columbia, has been licensed for at least one year in such other jurisdiction, and is
+22 eligible for a waiver under subsection 4 of section 324.009;
+23 (2) Submits the following to the appropriate oversight body:
+24 (a) An application under section 324.009, along with all information and
+25 documents the applicant is required by law to provide;
+26 (b) A written election to practice under this section;
+27 (c) Documentation establishing military-spouse eligibility; and
+28 (d) A signed statement certifying that the requirements for temporary practice
+29 under this section are met;
+30 (3) Satisfies applicable bond, surety bond, insurance, and fingerprint-submission
+31 requirements, completes any criminal background check expressly required by law as a
+32 condition for practice to begin, and meets applicable fee requirements, subject to
+33 subsection 7 of this section; and
+34 (4) Is not subject to a current order prohibiting practice in this state and is not
+35 otherwise disqualified from licensure under the laws governing the occupation or
+36 profession.
+37 4. (1) Upon receipt of documentation of the service member's current or future
+38 military assignment, an oversight body shall accept an application and election for
+39 temporary practice before the eligible military spouse arrives in this state.
+40 (2) (a) Within two business days after receiving the application and election, the
+41 oversight body shall acknowledge receipt of the application by mailing the
+42 acknowledgment by first class mail to the applicant's last known address or
+43 electronically to the email address provided.
+44 (b) The acknowledgment shall include the date of receipt, applicant's name,
+45 occupation or profession, practice level, and an explanation that the temporary practice
+46 is authorized upon the applicant meeting the requirements of this section.
+47 (c) An applicant may establish receipt of the application by the oversight body
+48 by electronic confirmation or other legally accepted proof of delivery.
+49 (d) Temporary authority begins when the requirements of subsection 3 of this
+50 section have been satisfied and failure to provide an acknowledgment shall not
+51 otherwise delay the lawful temporary practice. No separate board vote or issuance of a
+52 license or acknowledgment shall be required for that authority to begin.
+
+HB 58 3
+53 (3) (a) Within five business days after receiving an application, the oversight
+54 body shall notify the applicant in writing by first class mail or email of any missing
+55 information or documentation that needs to be submitted, based upon the oversight
+56 body's initial review.
+57 (b) The oversight body shall state the legal basis for each requested item or
+58 documentation that an applicant is required to provide.
+59 (c) An oversight body's failure to notify an applicant of missing information or
+60 documentation shall not excuse an applicant's failure to meet a substantive eligibility
+61 requirement.
+62 (4) The oversight body shall assign first priority to background checks. Neither
+63 temporary practice nor a request for information shall extend the thirty-day period
+64 provided in subdivision (2) of subsection 3 of section 324.009.
+65 5. A spouse practicing under this section shall be considered licensed in this state
+66 for the limited purpose of the authorized practice and may work for any employer or be
+67 self-employed. The practice shall be limited to acts permitted by both the license relied
+68 upon and Missouri law at the corresponding practice level. The spouse shall comply
+69 with Missouri standards of practice, supervision, continuing education, and professional
+70 conduct and shall be subject to the oversight body's jurisdiction. This section does not
+71 confer prescribing, facility, business, or other authority requiring a separate
+72 authorization.
+73 6. (1) The temporary authority issued under the provisions of this section ceases
+74 upon the occurrence of any of the following:
+75 (a) Issuance of a Missouri license, after which the practice is governed by the
+76 license;
+77 (b) The oversight body's service on the applicant of a written denial of the
+78 application, unless the denial is stayed by an order from an authority having the
+79 appropriate jurisdiction;
+80 (c) An applicant's withdrawal of the application;
+81 (d) An applicant's failure to maintain the eligibility standards required by
+82 subsection 3 of this section; or
+83 (e) The effective date of an order from a certifying entity or any governmental
+84 regulatory agency or court of competent jurisdiction suspending or revoking the
+85 temporary authority.
+86 (2) (a) A temporary authority shall be treated as a license issued by the
+87 oversight body for purposes of investigation, disciplinary action, emergency action, and
+88 administrative or judicial review. The grounds, procedures, and rights of review
+
+HB 58 4
+89 otherwise applicable to the license shall be in accordance with and governed by the
+90 applicable provisions under chapters 536 and 621.
+91 (b) A denial, suspension, or revocation of the temporary authority shall be in
+92 writing; shall include the factual and legal grounds that form the basis of the denial,
+93 suspension, or revocation; and shall advise the eligible military spouse of the applicable
+94 procedures relating to further appeals for review.
+95 (c) An eligible military spouse shall promptly notify the oversight body and any
+96 employer of a change that terminates the temporary authority.
+97 7. (1) No additional fees shall be charged for temporary practice or any
+98 acknowledgment required by this section.
+99 (2) Fees that are required to be paid under this section shall be waived in
+100 accordance with the provisions of section 324.015.
+101 (3) For purposes of temporary practice under this section, an application that
+102 includes a request for waiver of fees and which is accompanied by documentation
+103 evidencing eligibility for such waiver shall satisfy a fee requirement until the waiver is
+104 decided.
+105 (4) If the waiver is denied, the eligible military spouse shall pay any lawfully
+106 required fee under subsection 3 of this section within ten business days after receiving
+107 notice of the denial in order to practice temporarily in this state or retain temporary
+108 authority.
+109 8. The provisions of this section shall not:
+110 (1) Apply to business, professional, or occupational licenses issued or required
+111 by political subdivisions;
+112 (2) Be construed to alter the authority granted by, or any requirements
+113 promulgated under, any interjurisdictional or interstate compacts adopted by Missouri
+114 statute or any reciprocity agreements with other states in effect, and whenever possible
+115 this section shall be interpreted so as to imply no conflict between it and any compact or
+116 any reciprocity agreements with other states in effect; or
+117 (3) Apply to any occupation set forth in subsection 6 of section 290.257, or any
+118 electrical contractor licensed under sections 324.900 to 324.945.
+119 9. Notwithstanding any other provision of law, the temporary authority issued
+120 under this section shall be valid only in this state and shall not make a licensee eligible to
+121 be part of an interstate compact. An applicant who is licensed in another state under an
+122 interstate compact shall not be eligible for the temporary authority available under the
+123 provisions of this section.
+124 10. The temporary authority granted under this section is valid only in this state
+125 and does not create eligibility for participation in an interstate compact.
+
+HB 58 5
+126 11. Nothing in this section shall restrict, condition or delay a right arising under
+127 50 U.S.C. Section 4025a, as amended, or other applicable federal law. The state-granted
+128 temporary practice is optional and is not a prerequisite to invoking a federal right. A
+129 person applying solely under federal law shall not be required to satisfy additional
+130 requirements of this section or section 324.009, including the one-year prior-licensure
+131 requirement, except to the extent permitted by federal law.
+132 12. Nothing in this section shall change the requirements of an applicable
+133 interstate compact.
+�

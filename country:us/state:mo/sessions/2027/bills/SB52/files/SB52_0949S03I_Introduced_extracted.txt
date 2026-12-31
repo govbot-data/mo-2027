@@ -1,0 +1,1805 @@
+Title: 
+Official Title: 
+Source: versions - 0949S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 52
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+0949S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 137.016, 137.073, 137.079, 137.085, 137.115, 137.180, 137.355, 138.390,
+139.053, 140.110, 140.160, 140.850, 141.260, and 163.021, RSMo, and to enact in lieu
+thereof fifteen new sections relating to property taxes, with a severability clause and an
+emergency clause for certain sections.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 137.016, 137.073, 137.079, 137.085,
+2 137.115, 137.180, 137.355, 138.390, 139.053, 140.110, 140.160,
+3 140.850, 141.260, and 163.021, RSMo, are repealed and fifteen
+4 new sections enacted in lieu thereof, to be known as sections
+5 137.016, 137.067, 137.073, 137.079, 137.085, 137.115, 137.180,
+6 137.355, 138.390, 139.053, 140.110, 140.160, 140.850, 141.260,
+7 and 163.021, to read as follows:
+1 137.016. 1. As used in Section 4(b) of Article X of
+2 the Missouri Constitution, the following terms mean:
+3 (1) "Residential property", all real property improved
+4 by a structure which is used or intended to be used for
+5 residential living by human occupants, vacant land in
+6 connection with an airport, land used as a golf course,
+7 manufactured home parks, bed and breakfast inns in which the
+8 owner resides and uses as a primary residence with six or
+9 fewer rooms for rent, and time-share units as defined in
+10 section 407.600, except to the extent such units are
+11 actually rented and subject to sales tax under subdivision
+12 (6) of subsection 1 of section 144.020, but residential
+13 property shall not include other similar facilities used
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 52 2
+14 primarily for transient housing. For the purposes of this
+15 section, "transient housing" means all rooms available for
+16 rent or lease for which the receipts from the rent or lease
+17 of such rooms are subject to state sales tax pursuant to
+18 subdivision (6) of subsection 1 of section 144.020;
+19 (2) "Agricultural and horticultural property", all
+20 real property used for agricultural purposes and devoted
+21 primarily to the raising and harvesting of crops; to the
+22 feeding, breeding and management of livestock which shall
+23 include breeding, showing, and boarding of horses; to
+24 dairying, or to any other combination thereof; and buildings
+25 and structures customarily associated with farming,
+26 agricultural, and horticultural uses. Agricultural and
+27 horticultural property shall also include land devoted to
+28 and qualifying for payments or other compensation under a
+29 soil conservation or agricultural assistance program under
+30 an agreement with an agency of the federal government.
+31 Agricultural and horticultural property shall further
+32 include any reliever airport. Real property classified as
+33 forest croplands shall not be agricultural or horticultural
+34 property so long as it is classified as forest croplands and
+35 shall be taxed in accordance with the laws enacted to
+36 implement Section 7 of Article X of the Missouri
+37 Constitution. Agricultural and horticultural property shall
+38 also include any sawmill or planing mill defined in the U.S.
+39 Department of Labor's Standard Industrial Classification
+40 (SIC) Manual under Industry Group 242 with the SIC number
+41 2421. Agricultural and horticultural property shall also
+42 include urban and community gardens. For the purposes of
+43 this section, "urban and community gardens" shall include
+44 real property cultivated by residents of a neighborhood or
+45 community for the purposes of providing agricultural
+
+SB 52 3
+46 products, as defined in section 262.900, for the use of
+47 residents of the neighborhood or community, and shall not
+48 include a garden intended for individual or personal use;
+49 (3) "Utility, industrial, commercial, railroad and
+50 other real property", all real property used directly or
+51 indirectly for any commercial, mining, industrial,
+52 manufacturing, trade, professional, business, or similar
+53 purpose, including all property centrally assessed by the
+54 state tax commission but shall not include floating docks,
+55 portions of which are separately owned and the remainder of
+56 which is designated for common ownership and in which no one
+57 person or business entity owns more than five individual
+58 units. All other real property not included in the property
+59 listed in subclasses (1) and (2) of Section 4(b) of Article
+60 X of the Missouri Constitution, as such property is defined
+61 in this section, shall be deemed to be included in the term
+62 "utility, industrial, commercial, railroad and other real
+63 property".
+64 2. Pursuant to Article X of the state Constitution,
+65 any taxing district may adjust its operating levy to recoup
+66 any loss of property tax revenue, except revenues from the
+67 surtax imposed pursuant to Article X, Subsection 2 of
+68 Section 6 of the Constitution, as the result of changing the
+69 classification of structures intended to be used for
+70 residential living by human occupants which contain five or
+71 more dwelling units if such adjustment of the levy does not
+72 exceed the highest tax rate in effect subsequent to the 1980
+73 tax year. For purposes of this section, loss in revenue
+74 shall include the difference between the revenue that would
+75 have been collected on such property under its
+76 classification prior to enactment of this section and the
+77 amount to be collected under its classification under this
+
+SB 52 4
+78 section. The county assessor of each county or city not
+79 within a county shall provide information to each taxing
+80 district within its boundaries regarding the difference in
+81 assessed valuation of such property as the result of such
+82 change in classification.
+83 3. All reclassification of property as the result of
+84 changing the classification of structures intended to be
+85 used for residential living by human occupants which contain
+86 five or more dwelling units shall apply to assessments made
+87 after December 31, 1994.
+88 4. Where real property is used or held for use for
+89 more than one purpose and such uses result in different
+90 classifications, the county assessor shall allocate to each
+91 classification the percentage of the true value in money of
+92 the property devoted to each use; except that, where
+93 agricultural and horticultural property, as defined in this
+94 section, also contains a dwelling unit or units, the farm
+95 dwelling, appurtenant residential-related structures and up
+96 to five acres immediately surrounding such farm dwelling
+97 shall be residential property, as defined in this section,
+98 provided that the portion of property used or held for use
+99 as an urban and community garden shall not be residential
+100 property. This subsection shall not apply to any reliever
+101 airport.
+102 5. All real property which is vacant, unused, or held
+103 for future use; which is used for a private club, a not-for-
+104 profit or other nonexempt lodge, club, business, trade,
+105 service organization, or similar entity; or for which a
+106 determination as to its classification cannot be made under
+107 the definitions set out in subsection 1 of this section,
+108 shall be classified according to its immediate most suitable
+
+SB 52 5
+109 economic use, which use shall be determined after
+110 consideration of:
+111 (1) Immediate prior use, if any, of such property;
+112 (2) Location of such property;
+113 (3) Zoning classification of such property; except
+114 that, such zoning classification shall not be considered
+115 conclusive if, upon consideration of all factors, it is
+116 determined that such zoning classification does not reflect
+117 the immediate most suitable economic use of the property;
+118 (4) Other legal restrictions on the use of such
+119 property;
+120 (5) Availability of water, electricity, gas, sewers,
+121 street lighting, and other public services for such property;
+122 (6) Size of such property;
+123 (7) Access of such property to public thoroughfares;
+124 and
+125 (8) Any other factors relevant to a determination of
+126 the immediate most suitable economic use of such property.
+127 6. All lands classified as forest croplands shall not,
+128 for taxation purposes, be classified as subclass (1),
+129 subclass (2), or subclass (3) real property, as such classes
+130 are prescribed in Section 4(b) of Article X of the Missouri
+131 Constitution and defined in this section, but shall be taxed
+132 in accordance with the laws enacted to implement Section 7
+133 of Article X of the Missouri Constitution.
+134 7. An assessor shall not reclassify any real property
+135 without first conducting an in-person consultation with the
+136 owner of record of such property. An assessor shall be
+137 considered to have satisfied the provisions of this
+138 subsection if the assessor can document that a good-faith
+139 effort was made to contact the owner of record, including,
+
+SB 52 6
+140 but not limited to, documenting any mailings, phone calls,
+141 or electronic notifications sent to the owner of record.
+1 137.067. Notwithstanding any other provision of law to
+2 the contrary, any ballot measure seeking approval to add,
+3 change, or modify a tax on real property shall express the
+4 effect of the proposed change within the ballot language in
+5 terms of the change in real dollars owed per one hundred
+6 thousand dollars of a property's market valuation.
+1 137.073. 1. As used in this section, the following
+2 terms mean:
+3 (1) "General reassessment", changes in value, entered
+4 in the assessor's books, of a substantial portion of the
+5 parcels of real property within a county resulting wholly or
+6 partly from reappraisal of value or other actions of the
+7 assessor or county equalization body or ordered by the state
+8 tax commission or any court;
+9 (2) "New construction and improvements", a new
+10 structure, including improvements to land for development
+11 purposes, but not including additions affixed to an existing
+12 structure currently assessed or renovations,
+13 rehabilitations, or physical alterations to an existing
+14 property that do not result in a change of classification or
+15 use;
+16 (3) "Tax rate", "rate", or "rate of levy", singular or
+17 plural, includes the tax rate for each purpose of taxation
+18 of property a taxing authority is authorized to levy without
+19 a vote and any tax rate authorized by election, including
+20 bond interest and sinking fund;
+21 [(3)] (4) "Tax rate ceiling", a tax rate as revised by
+22 the taxing authority to comply with the provisions of this
+23 section or when a court has determined the tax rate; except
+24 that, other provisions of law to the contrary
+
+SB 52 7
+25 notwithstanding, a school district may levy the operating
+26 levy for school purposes required for the current year
+27 pursuant to subsection 2 of section 163.021, less all
+28 adjustments required pursuant to Article X, Section 22 of
+29 the Missouri Constitution, if such tax rate does not exceed
+30 the highest tax rate in effect subsequent to the 1980 tax
+31 year. This is the maximum tax rate that may be levied,
+32 unless a higher tax rate ceiling is approved by voters of
+33 the political subdivision as provided in this section;
+34 [(4)] (5) "Tax revenue", when referring to the
+35 previous year, means the actual receipts from ad valorem
+36 levies on all classes of property, including state-assessed
+37 property, in the immediately preceding fiscal year of the
+38 political subdivision, plus an allowance for taxes billed
+39 but not collected in the fiscal year and plus an additional
+40 allowance for the revenue which would have been collected
+41 from property which was annexed by such political
+42 subdivision but which was not previously used in determining
+43 tax revenue pursuant to this section. The term "tax
+44 revenue" shall not include any receipts from ad valorem
+45 levies on any property of a railroad corporation or a public
+46 utility, as these terms are defined in section 386.020,
+47 which were assessed by the assessor of a county or city in
+48 the previous year but are assessed by the state tax
+49 commission in the current year. All school districts and
+50 those counties levying sales taxes pursuant to chapter 67
+51 shall include in the calculation of tax revenue an amount
+52 equivalent to that by which they reduced property tax levies
+53 as a result of sales tax pursuant to section 67.505 and
+54 section 164.013 [or as excess home dock city or county fees
+55 as provided in subsection 4 of section 313.820] in the
+56 immediately preceding fiscal year but not including any
+
+SB 52 8
+57 amount calculated to adjust for prior years. For purposes
+58 of political subdivisions which were authorized to levy a
+59 tax in the prior year but which did not levy such tax or
+60 levied a reduced rate, the term "tax revenue", as used in
+61 relation to the revision of tax levies mandated by law,
+62 shall mean the revenues equal to the amount that would have
+63 been available if the voluntary rate reduction had not been
+64 made.
+65 2. (1) Whenever changes in assessed valuation are
+66 entered in the assessor's books for any personal property,
+67 in the aggregate, or for any subclass of real property as
+68 such subclasses are established in Section 4(b) of Article X
+69 of the Missouri Constitution and defined in section 137.016,
+70 the county clerk in all counties and the assessor of St.
+71 Louis City shall notify each political subdivision wholly or
+72 partially within the county or St. Louis City of the change
+73 in valuation of each subclass of real property,
+74 individually, and personal property, in the aggregate,
+75 exclusive of new construction and improvements. All
+76 political subdivisions shall immediately revise the
+77 applicable rates of levy for each purpose for each subclass
+78 of real property, individually, and personal property, in
+79 the aggregate, for which taxes are levied to the extent
+80 necessary to produce from all taxable property, exclusive of
+81 new construction and improvements, substantially the same
+82 amount of tax revenue as was produced in the previous year
+83 for each subclass of real property, individually, and
+84 personal property, in the aggregate, except that the rate
+85 shall not exceed the greater of the most recent voter-
+86 approved rate or the most recent voter-approved rate as
+87 adjusted under subdivision (2) of subsection 5 of this
+88 section.
+
+SB 52 9
+89 (2) Any political subdivision that has received
+90 approval from voters for a tax increase after August 27,
+91 2008, may levy a rate to collect substantially the same
+92 amount of tax revenue as the amount of revenue that would
+93 have been derived by applying the voter-approved increased
+94 tax rate ceiling to the total assessed valuation of the
+95 political subdivision as most recently certified by the city
+96 or county clerk on or before the date of the election in
+97 which such increase is approved, increased by the percentage
+98 increase in the consumer price index, as provided by law,
+99 except that the [rate] rates of levy for each subclass of
+100 real property, individually, and personal property, in the
+101 aggregate, shall not exceed the greater of the most recent
+102 voter-approved rate or the most recent voter-approved rate
+103 as adjusted under subdivision (2) of subsection 5 of this
+104 section. Such tax revenue shall not include any receipts
+105 from ad valorem levies on any real property which was
+106 assessed by the assessor of a county or city in such
+107 previous year but is assessed by the assessor of a county or
+108 city in the current year in a different subclass of real
+109 property.
+110 (3) Where the taxing authority is a school district
+111 for the purposes of revising the applicable rates of levy
+112 for each subclass of real property, the tax revenues from
+113 state-assessed railroad and utility property shall be
+114 apportioned and attributed to each subclass of real property
+115 based on the percentage of the total assessed valuation of
+116 the county that each subclass of real property represents in
+117 the current [taxable] tax year.
+118 (4) As provided in Section 22 of Article X of the
+119 constitution, a political subdivision may also revise each
+120 levy to allow for inflationary assessment growth occurring
+
+SB 52 10
+121 within the political subdivision. The inflationary growth
+122 factor for any such subclass of real property or personal
+123 property shall be limited to the actual assessment growth in
+124 such subclass or class, exclusive of new construction and
+125 improvements, and exclusive of the assessed value on any
+126 real property which was assessed by the assessor of a county
+127 or city in the current year in a different subclass of real
+128 property, but not to exceed the consumer price index or five
+129 percent, whichever is lower. [Should the tax revenue of a
+130 political subdivision from the various tax rates determined
+131 in this subsection be different than the tax revenue that
+132 would have been determined from a single tax rate as
+133 calculated pursuant to the method of calculation in this
+134 subsection prior to January 1, 2003, then the political
+135 subdivision shall revise the tax rates of those subclasses
+136 of real property, individually, and/or personal property, in
+137 the aggregate, in which there is a tax rate reduction,
+138 pursuant to the provisions of this subsection. Such
+139 revision shall yield an amount equal to such difference and
+140 shall be apportioned among such subclasses of real property,
+141 individually, and/or personal property, in the aggregate,
+142 based on the relative assessed valuation of the class or
+143 subclasses of property experiencing a tax rate reduction.
+144 Such revision in the tax rates of each class or subclass
+145 shall be made by computing the percentage of current year
+146 adjusted assessed valuation of each class or subclass with a
+147 tax rate reduction to the total current year adjusted
+148 assessed valuation of the class or subclasses with a tax
+149 rate reduction, multiplying the resulting percentages by the
+150 revenue difference between the single rate calculation and
+151 the calculations pursuant to this subsection and dividing by
+152 the respective adjusted current year assessed valuation of
+
+SB 52 11
+153 each class or subclass to determine the adjustment to the
+154 rate to be levied upon each class or subclass of property.
+155 The adjustment computed herein shall be multiplied by one
+156 hundred, rounded to four decimals in the manner provided in
+157 this subsection, and added to the initial rate computed for
+158 each class or subclass of property. For school districts
+159 that levy separate tax rates on each subclass of real
+160 property and personal property in the aggregate, if voters
+161 approved a ballot before January 1, 2011, that presented
+162 separate stated tax rates to be applied to the different
+163 subclasses of real property and personal property in the
+164 aggregate, or increases the separate rates that may be
+165 levied on the different subclasses of real property and
+166 personal property in the aggregate by different amounts, the
+167 tax rate that shall be used for the single tax rate
+168 calculation shall be a blended rate, calculated in the
+169 manner provided under subdivision (1) of subsection 6 of
+170 this section. Notwithstanding any provision of this
+171 subsection to the contrary, no revision to the rate of levy
+172 for personal property shall cause such levy to increase over
+173 the levy for personal property from the prior year.]
+174 3. (1) Where the taxing authority is a school
+175 district, it shall be required to revise the rates of levy
+176 to the extent necessary to produce from all taxable
+177 property, including state-assessed railroad and utility
+178 property, which shall be separately estimated in addition to
+179 other data required in complying with section 164.011,
+180 substantially the amount of tax revenue permitted in this
+181 section. In the year following tax rate reduction, the tax
+182 rate ceiling may be adjusted to offset such district's
+183 reduction in the apportionment of state school moneys due to
+184 its reduced tax rate. However, in the event any school
+
+SB 52 12
+185 district, in calculating a tax rate ceiling pursuant to this
+186 section, requiring the estimating of effects of state-
+187 assessed railroad and utility valuation or loss of state
+188 aid, discovers that the estimates used result in receipt of
+189 excess revenues, which would have required a lower rate if
+190 the actual information had been known, the school district
+191 shall reduce the tax rate ceiling in the following year to
+192 compensate for the excess receipts, and the recalculated
+193 rate shall become the tax rate ceiling for purposes of this
+194 section.
+195 (2) For any political subdivision which experiences a
+196 reduction in the amount of assessed valuation relating to a
+197 prior year, due to decisions of the state tax commission or
+198 a court pursuant to sections 138.430 to 138.433, or due to
+199 clerical errors or corrections in the calculation or
+200 recordation of any assessed valuation:
+201 (a) Such political subdivision may revise the tax rate
+202 ceiling for each purpose it levies taxes to compensate for
+203 the reduction in assessed value occurring after the
+204 political subdivision calculated the tax rate ceiling for
+205 the particular subclass of real property or for personal
+206 property, in the aggregate, in a prior year. Such revision
+207 by the political subdivision shall be made at the time of
+208 the next calculation of the tax rate for the particular
+209 subclass of real property or for personal property, in the
+210 aggregate, after the reduction in assessed valuation has
+211 been determined and shall be calculated in a manner that
+212 results in the revised tax rate ceiling being the same as it
+213 would have been had the corrected or finalized assessment
+214 been available at the time of the prior calculation;
+215 (b) In addition, for up to three years following the
+216 determination of the reduction in assessed valuation as a
+
+SB 52 13
+217 result of circumstances defined in this subdivision, such
+218 political subdivision may levy a tax rate for each purpose
+219 it levies taxes above the revised tax rate ceiling provided
+220 in paragraph (a) of this subdivision to recoup any revenues
+221 it was entitled to receive had the corrected or finalized
+222 assessment been available at the time of the prior
+223 calculation.
+224 4. (1) In order to implement the provisions of this
+225 section and Section 22 of Article X of the Constitution of
+226 Missouri, the term improvements shall apply to [both] real
+227 [and personal] property. In order to determine the value of
+228 new construction and improvements, each county assessor
+229 shall maintain a record of real property valuations in such
+230 a manner as to identify each year the increase in valuation
+231 for each political subdivision in the county as a result of
+232 new construction and improvements. The value of new
+233 construction and improvements shall include the additional
+234 assessed value of all improvements or additions to real
+235 property which were begun after and were not part of the
+236 prior year's assessment, except that the additional assessed
+237 value of all improvements or additions to real property
+238 which had been totally or partially exempt from ad valorem
+239 taxes pursuant to sections 99.800 to 99.865, sections
+240 135.200 to 135.255, and section 353.110 shall be included in
+241 the value of new construction and improvements when the
+242 property becomes totally or partially subject to assessment
+243 and payment of all ad valorem taxes. [The aggregate
+244 increase in valuation of personal property for the current
+245 year over that of the previous year is the equivalent of the
+246 new construction and improvements factor for personal
+247 property. Notwithstanding any opt-out implemented pursuant
+248 to subsection 14 of section 137.115,] The assessor shall
+
+SB 52 14
+249 certify the amount of new construction and improvements and
+250 the amount of assessed value on any real property which was
+251 assessed by the assessor of a county or city in such
+252 previous year but is assessed by the assessor of a county or
+253 city in the current year in a different subclass of real
+254 property separately for each of the three subclasses of real
+255 property for each political subdivision to the county clerk
+256 in order that political subdivisions shall have this
+257 information for the purpose of calculating tax rates
+258 pursuant to this section and Section 22, Article X,
+259 Constitution of Missouri. In addition, the state tax
+260 commission shall certify each year to each county clerk the
+261 increase in the general price level as measured by the
+262 Consumer Price Index for All Urban Consumers for the United
+263 States, or its successor publications, as defined and
+264 officially reported by the United States Department of
+265 Labor, or its successor agency. The state tax commission
+266 shall certify the increase in such index on the latest
+267 twelve-month basis available on February first of each year
+268 over the immediately preceding prior twelve-month period in
+269 order that political subdivisions shall have this
+270 information available in setting their tax rates according
+271 to law and Section 22 of Article X of the Constitution of
+272 Missouri. For purposes of implementing the provisions of
+273 this section and Section 22 of Article X of the Missouri
+274 Constitution, the term "property" means all taxable
+275 property, including state-assessed property.
+276 (2) Each political subdivision required to revise
+277 rates of levy pursuant to this section or Section 22 of
+278 Article X of the Constitution of Missouri shall calculate
+279 each tax rate it is authorized to levy and, in establishing
+280 each tax rate, shall consider each provision for tax rate
+
+SB 52 15
+281 revision provided in this section and Section 22 of Article
+282 X of the Constitution of Missouri, separately and without
+283 regard to annual tax rate reductions provided in section
+284 67.505 and section 164.013. Each political subdivision
+285 shall set each tax rate it is authorized to levy using the
+286 calculation that produces the lowest tax rate ceiling. It
+287 is further the intent of the general assembly, pursuant to
+288 the authority of Section 10(c) of Article X of the
+289 Constitution of Missouri, that the provisions of such
+290 section be applicable to tax rate revisions mandated
+291 pursuant to Section 22 of Article X of the Constitution of
+292 Missouri as to reestablishing tax rates as revised in
+293 subsequent years, enforcement provisions, and other
+294 provisions not in conflict with Section 22 of Article X of
+295 the Constitution of Missouri. Annual tax rate reductions
+296 provided in section 67.505 and section 164.013 shall be
+297 applied to the tax rate as established pursuant to this
+298 section and Section 22 of Article X of the Constitution of
+299 Missouri, unless otherwise provided by law.
+300 5. (1) In all political subdivisions, the tax rate
+301 ceiling established pursuant to this section shall not be
+302 increased unless approved by a vote of the people. Approval
+303 of the higher tax rate shall be by at least a majority of
+304 votes cast. When a proposed higher tax rate requires
+305 approval by more than a simple majority pursuant to any
+306 provision of law or the constitution, the tax rate increase
+307 must receive approval by at least the majority required.
+308 Notwithstanding any other provision of law to the contrary,
+309 all tax levy increases applied to any real and personal
+310 property shall be applied to each subclass of property
+311 equally.
+
+SB 52 16
+312 (2) When voters approve an increase in the tax rate,
+313 the amount of the increase shall be added to the tax rate
+314 ceiling as calculated pursuant to this section to the extent
+315 the total rate does not exceed any maximum rate prescribed
+316 by law. If a ballot question presents a stated tax rate for
+317 approval rather than describing the amount of increase in
+318 the question, the stated tax rate approved shall be adjusted
+319 as provided in this section and, so adjusted, shall be the
+320 current tax rate ceiling. The increased tax rate ceiling as
+321 approved shall be adjusted such that when applied to the
+322 current total assessed valuation of the political
+323 subdivision, excluding new construction and improvements
+324 since the date of the election approving such increase, the
+325 revenue derived from the adjusted tax rate ceiling is equal
+326 to the sum of: the amount of revenue which would have been
+327 derived by applying the voter-approved increased tax rate
+328 ceiling to total assessed valuation of the political
+329 subdivision, as most recently certified by the city or
+330 county clerk on or before the date of the election in which
+331 such increase is approved, increased by the percentage
+332 increase in the consumer price index, as provided by law.
+333 Such adjusted tax rate ceiling may be applied to the total
+334 assessed valuation of the political subdivision at the
+335 setting of the next tax rate. If a ballot question presents
+336 a phased-in tax rate increase, upon voter approval, each tax
+337 rate increase shall be adjusted in the manner prescribed in
+338 this section to yield the sum of: the amount of revenue
+339 that would be derived by applying such voter-approved
+340 increased rate to the total assessed valuation, as most
+341 recently certified by the city or county clerk on or before
+342 the date of the election in which such increase was
+343 approved, increased by the percentage increase in the
+
+SB 52 17
+344 consumer price index, as provided by law, from the date of
+345 the election to the time of such increase and, so adjusted,
+346 shall be the current tax rate ceiling.
+347 (3) Notwithstanding the provisions of subdivision (2)
+348 of this subsection to the contrary, if prior to the
+349 expiration of a temporary levy increase, voters approve a
+350 subsequent levy increase, the new tax rate ceiling shall
+351 remain in effect only until such time as the temporary levy
+352 expires under the terms originally approved by a vote of the
+353 people, at which time the tax rate ceiling shall be
+354 decreased by the amount of the temporary levy increase. If,
+355 prior to the expiration of a temporary levy increase, voters
+356 of a political subdivision are asked to approve an
+357 additional, permanent increase to the political
+358 subdivision's tax rate ceiling, voters shall be submitted
+359 ballot language that clearly indicates that if the permanent
+360 levy increase is approved, the temporary levy shall be made
+361 permanent.
+362 (4) The governing body of any political subdivision
+363 may levy a tax rate lower than its tax rate ceiling [and].
+364 Such reduction to the tax rate ceiling in a nonreassessment
+365 year shall be applied in the immediately following year of
+366 general reassessment. The governing body of any political
+367 subdivision may, in a nonreassessment year, increase that
+368 previously lowered tax rate to a level not exceeding the tax
+369 rate ceiling without voter approval in the manner provided
+370 under subdivision [(4)] (5) of this subsection. Such
+371 increase to the tax rate ceiling in a nonreassessment year
+372 shall be applied in the immediately following year of
+373 general reassessment. Nothing in this section shall be
+374 construed as prohibiting a political subdivision from
+375 voluntarily levying a tax rate lower than that which is
+
+SB 52 18
+376 required under the provisions of this section or from
+377 seeking voter approval of a reduction to such political
+378 subdivision's tax rate ceiling.
+379 [(4)] (5) In a year of general reassessment, a
+380 governing body whose tax rate is lower than its tax rate
+381 ceiling shall revise its tax rate pursuant to the provisions
+382 of subsection 4 of this section as if its tax rate was at
+383 the tax rate ceiling. In a year following general
+384 reassessment, if such governing body intends to increase its
+385 tax rate, the governing body shall conduct a public hearing,
+386 and in a public meeting it shall adopt an ordinance,
+387 resolution, or policy statement justifying its action prior
+388 to setting and certifying its tax rate. The provisions of
+389 this subdivision shall not apply to any political
+390 subdivision which levies a tax rate lower than its tax rate
+391 ceiling solely due to a reduction required by law resulting
+392 from sales tax collections. The provisions of this
+393 subdivision shall not apply to any political subdivision
+394 which has received voter approval for an increase to its tax
+395 rate ceiling subsequent to setting its most recent tax rate.
+396 (6) (a) As used in this subdivision, the following
+397 terms shall mean:
+398 a. "Current tax rate ceiling", the tax rate ceiling in
+399 effect before the voters approve a higher tax rate;
+400 b. "Increased tax rate ceiling", the new tax rate
+401 ceiling in effect after the voters approve a higher tax rate.
+402 (b) Notwithstanding any other provision of law to the
+403 contrary, when the required majority of voters in a
+404 political subdivision approves an increase in the political
+405 subdivision's tax rate, the political subdivision shall use
+406 the current tax rate ceiling and the increase approved by
+
+SB 52 19
+407 the voters in establishing the rates of levy for the tax
+408 year immediately following the election.
+409 (c) If the assessed valuation of real property in such
+410 political subdivision is reduced in such tax year
+411 immediately following the election, such political
+412 subdivision may raise its rates of levy so that the revenue
+413 received from its local real property tax rates equals the
+414 amount the political subdivision would have received from
+415 the increased rates of levy had there been no reduction in
+416 the assessed valuation of real property in the political
+417 subdivision.
+418 (d) Using the increased tax rate ceiling shall be
+419 revenue neutral as required in Article X, Section 22 of the
+420 Constitution of Missouri.
+421 6. (1) For the purposes of calculating state aid for
+422 public schools pursuant to section 163.031, each taxing
+423 authority which is a school district shall determine its
+424 proposed tax rate as a blended rate of the classes or
+425 subclasses of property. Such blended rate shall be
+426 calculated by first determining the total tax revenue of the
+427 property within the jurisdiction of the taxing authority,
+428 which amount shall be equal to the sum of the products of
+429 multiplying the assessed valuation of each class and
+430 subclass of property by the corresponding tax rate for such
+431 class or subclass, then dividing the total tax revenue by
+432 the total assessed valuation of the same jurisdiction, and
+433 then multiplying the resulting quotient by a factor of one
+434 hundred. Where the taxing authority is a school district,
+435 such blended rate shall also be used by such school district
+436 for calculating revenue from state-assessed railroad and
+437 utility property as defined in chapter 151 and for
+438 apportioning the tax rate by purpose.
+
+SB 52 20
+439 (2) Each taxing authority proposing to levy a tax rate
+440 in any year shall notify the clerk of the county commission
+441 in the county or counties where the tax rate applies of its
+442 tax rate ceiling and its proposed tax rate. Each taxing
+443 authority shall express its proposed tax rate in a fraction
+444 equal to the nearest one-tenth of a cent, unless its
+445 proposed tax rate is in excess of one dollar, then one/one-
+446 hundredth of a cent. If a taxing authority shall round to
+447 one/one-hundredth of a cent, it shall round up a fraction
+448 greater than or equal to five/one-thousandth of one cent to
+449 the next higher one/one-hundredth of a cent; if a taxing
+450 authority shall round to one-tenth of a cent, it shall round
+451 up a fraction greater than or equal to five/one-hundredths
+452 of a cent to the next higher one-tenth of a cent. Any
+453 taxing authority levying a property tax rate shall provide
+454 data, in such form as shall be prescribed by the state
+455 auditor by rule, substantiating such tax rate complies with
+456 Missouri law. All forms for the calculation of rates
+457 pursuant to this section shall be promulgated as a rule and
+458 shall not be incorporated by reference. The state auditor
+459 shall promulgate rules for any and all forms for the
+460 calculation of rates pursuant to this section which do not
+461 currently exist in rule form or that have been incorporated
+462 by reference. In addition, each taxing authority proposing
+463 to levy a tax rate for debt service shall provide data, in
+464 such form as shall be prescribed by the state auditor by
+465 rule, substantiating the tax rate for debt service complies
+466 with Missouri law. A tax rate proposed for annual debt
+467 service requirements will be prima facie valid if, after
+468 making the payment for which the tax was levied, bonds
+469 remain outstanding and the debt fund reserves do not exceed
+470 twenty-five percent of the following year's payments. The
+
+SB 52 21
+471 county clerk shall keep on file and available for public
+472 inspection all such information for a period of three
+473 years. The clerk shall, within three days of receipt,
+474 forward a copy of the notice of a taxing authority's tax
+475 rate ceiling and proposed tax rate and any substantiating
+476 data to the state auditor. The state auditor shall, within
+477 fifteen days of the date of receipt, examine such
+478 information and return to the county clerk his or her
+479 findings as to compliance of the tax rate ceiling with this
+480 section and as to compliance of any proposed tax rate for
+481 debt service with Missouri law. If the state auditor
+482 believes that a taxing authority's proposed tax rate does
+483 not comply with Missouri law, then the state auditor's
+484 findings shall include a recalculated tax rate, and the
+485 state auditor may request a taxing authority to submit
+486 documentation supporting such taxing authority's proposed
+487 tax rate. The county clerk shall immediately forward a copy
+488 of the auditor's findings to the taxing authority and shall
+489 file a copy of the findings with the information received
+490 from the taxing authority. The taxing authority shall have
+491 fifteen days from the date of receipt from the county clerk
+492 of the state auditor's findings and any request for
+493 supporting documentation to accept or reject in writing the
+494 rate change certified by the state auditor and to submit all
+495 requested information to the state auditor. A copy of the
+496 taxing authority's acceptance or rejection and any
+497 information submitted to the state auditor shall also be
+498 mailed to the county clerk. If a taxing authority rejects a
+499 rate change certified by the state auditor and the state
+500 auditor does not receive supporting information which
+501 justifies the taxing authority's original or any subsequent
+502 proposed tax rate, then the state auditor shall refer the
+
+SB 52 22
+503 perceived violations of such taxing authority to the
+504 attorney general's office and the attorney general is
+505 authorized to obtain injunctive relief to prevent the taxing
+506 authority from levying a violative tax rate.
+507 (3) In the event that the taxing authority incorrectly
+508 completes the forms created and promulgated under
+509 subdivision (2) of this subsection, or makes a clerical
+510 error, the taxing authority may submit amended forms with an
+511 explanation for the needed changes. If such amended forms
+512 are filed under regulations prescribed by the state auditor,
+513 the state auditor shall take into consideration such amended
+514 forms for the purposes of this subsection.
+515 7. No tax rate shall be extended on the tax rolls by
+516 the county clerk unless the political subdivision has
+517 complied with the foregoing provisions of this section.
+518 8. Whenever a taxpayer has cause to believe that a
+519 taxing authority has not complied with the provisions of
+520 this section, the taxpayer may make a formal complaint with
+521 the prosecuting attorney of the county. Where the
+522 prosecuting attorney fails to bring an action within ten
+523 days of the filing of the complaint, the taxpayer may bring
+524 a civil action pursuant to this section and institute an
+525 action as representative of a class of all taxpayers within
+526 a taxing authority if the class is so numerous that joinder
+527 of all members is impracticable, if there are questions of
+528 law or fact common to the class, if the claims or defenses
+529 of the representative parties are typical of the claims or
+530 defenses of the class, and if the representative parties
+531 will fairly and adequately protect the interests of the
+532 class. In any class action maintained pursuant to this
+533 section, the court may direct to the members of the class a
+534 notice to be published at least once each week for four
+
+SB 52 23
+535 consecutive weeks in a newspaper of general circulation
+536 published in the county where the civil action is commenced
+537 and in other counties within the jurisdiction of a taxing
+538 authority. The notice shall advise each member that the
+539 court will exclude him or her from the class if he or she so
+540 requests by a specified date, that the judgment, whether
+541 favorable or not, will include all members who do not
+542 request exclusion, and that any member who does not request
+543 exclusion may, if he or she desires, enter an appearance.
+544 In any class action brought pursuant to this section, the
+545 court, in addition to the relief requested, shall assess
+546 against the taxing authority found to be in violation of
+547 this section the reasonable costs of bringing the action,
+548 including reasonable attorney's fees, provided no attorney's
+549 fees shall be awarded any attorney or association of
+550 attorneys who receive public funds from any source for their
+551 services. Any action brought pursuant to this section shall
+552 be set for hearing as soon as practicable after the cause is
+553 at issue.
+554 9. If in any action, including a class action, the
+555 court issues an order requiring a taxing authority to revise
+556 the tax rates as provided in this section or enjoins a
+557 taxing authority from the collection of a tax because of its
+558 failure to revise the rate of levy as provided in this
+559 section, any taxpayer paying his or her taxes when an
+560 improper rate is applied has erroneously paid his or her
+561 taxes in part, whether or not the taxes are paid under
+562 protest as provided in section 139.031 or otherwise
+563 contested. The part of the taxes paid erroneously is the
+564 difference in the amount produced by the original levy and
+565 the amount produced by the revised levy. The township or
+566 county collector of taxes or the collector of taxes in any
+
+SB 52 24
+567 city shall refund the amount of the tax erroneously paid.
+568 The taxing authority refusing to revise the rate of levy as
+569 provided in this section shall make available to the
+570 collector all funds necessary to make refunds pursuant to
+571 this subsection. No taxpayer shall receive any interest on
+572 any money erroneously paid by him or her pursuant to this
+573 subsection. Effective in the 1994 tax year, nothing in this
+574 section shall be construed to require a taxing authority to
+575 refund any tax erroneously paid prior to or during the third
+576 tax year preceding the current tax year.
+577 10. Any rule or portion of a rule, as that term is
+578 defined in section 536.010, that is created under the
+579 authority delegated in this section shall become effective
+580 only if it complies with and is subject to all of the
+581 provisions of chapter 536 and, if applicable, section
+582 536.028. This section and chapter 536 are nonseverable and
+583 if any of the powers vested with the general assembly
+584 pursuant to chapter 536 to review, to delay the effective
+585 date, or to disapprove and annul a rule are subsequently
+586 held unconstitutional, then the grant of rulemaking
+587 authority and any rule proposed or adopted after August 28,
+588 2004, shall be invalid and void.
+1 137.079. Prior to setting its [rate or] rates as
+2 required by section 137.073, each taxing authority shall
+3 exclude from its total assessed valuation seventy-two
+4 percent of the total amount of assessed value of business
+5 personal property that is the subject of an appeal at the
+6 state tax commission or in a court of competent jurisdiction
+7 in this state. This exclusion shall only apply to the
+8 portion of the assessed value of business personal property
+9 that is disputed in the appeal, and shall not exclude any
+10 portion of the same property that is not disputed. [If the
+
+SB 52 25
+11 taxing authority uses a multirate approach] For the purpose
+12 of setting rates as provided in section 137.073, this
+13 exclusion shall be made from the personal property class.
+14 The state tax commission shall provide each taxing authority
+15 with the total assessed value of business personal property
+16 within the jurisdiction of such taxing authority for which
+17 an appeal is pending no later than August twentieth of each
+18 year. Whenever any appeal is resolved, whether by final
+19 adjudication or settlement, and the result of the appeal
+20 causes money to be paid to the taxing authority, the taxing
+21 authority shall not be required to make an additional
+22 adjustment to its rate or rates due to such payment once the
+23 deadline for setting its rates, as provided by this chapter,
+24 has passed in a taxable year, but shall adjust its rate or
+25 rates due to such payment in the next rate setting cycle to
+26 offset the payment in the next taxable year. For the
+27 purposes of this section, the term "business personal
+28 property" means tangible personal property which is used in
+29 a trade or business or used for production of income and
+30 which has a determinable life of longer than one year except
+31 that supplies used by a business shall also be considered
+32 business personal property, but shall not include livestock,
+33 farm machinery, property subject to the motor vehicle
+34 registration provisions of chapter 301, property subject to
+35 the tables provided in section 137.078, the property of
+36 rural electric cooperatives under chapter 394, or property
+37 assessed by the state tax commission under chapters 151,
+38 153, and 155, section 137.022, and sections 137.1000 to
+39 137.1030.
+1 137.085. 1. Government lands entered or located on
+2 prior to the first day of January shall be taxable for that
+3 year and every year thereafter; school and swamp land and
+
+SB 52 26
+4 lots shall become taxable whenever the county sells, conveys
+5 or agrees to convey its title.
+6 2. (1) Real property shall in all cases be liable for
+7 the taxes thereon, and a lien is hereby vested in favor of
+8 the state on all real property for all taxes thereon, which
+9 lien shall accrue and become a fixed encumbrance as soon as
+10 the amount of the taxes is determined by assessment and
+11 levy, and said lien shall be enforced as provided by law;
+12 said lien shall continue to be enforced until all taxes,
+13 forfeitures, back taxes and costs shall be fully paid or the
+14 land sold or released as provided by law.
+15 (2) Notwithstanding any provision of law to the
+16 contrary, no county or other political subdivision of this
+17 state shall relinquish the authority to enforce the state's
+18 lien and collect delinquent taxes or assessments to any
+19 other entity.
+1 137.115. 1. (1) All other laws to the contrary
+2 notwithstanding, the assessor or the assessor's deputies in
+3 all counties of this state including the City of St. Louis
+4 shall annually make a list of all real and tangible personal
+5 property taxable in the assessor's city, county, town or
+6 district. Except as otherwise provided in subsection 3 of
+7 this section and section 137.078, the assessor shall
+8 annually assess all personal property at thirty-three and
+9 one-third percent of its true value in money as of January
+10 first of each calendar year.
+11 (2) The assessor shall annually assess all real
+12 property, including any new construction and improvements to
+13 real property, and possessory interests in real property at
+14 the percent of its true value in money set in subsection 5
+15 of this section. The true value in money of any possessory
+16 interest in real property in subclass (3), where such real
+
+SB 52 27
+17 property is on or lies within the ultimate airport boundary
+18 as shown by a federal airport layout plan, as defined by 14
+19 CFR 151.5, of a commercial airport having a FAR Part 139
+20 certification and owned by a political subdivision, shall be
+21 the otherwise applicable true value in money of any such
+22 possessory interest in real property, less the total dollar
+23 amount of costs paid by a party, other than the political
+24 subdivision, towards any new construction or improvements on
+25 such real property completed after January 1, 2008, and
+26 which are included in the above-mentioned possessory
+27 interest, regardless of the year in which such costs were
+28 incurred or whether such costs were considered in any prior
+29 year.
+30 (3) The assessor shall annually assess all real
+31 property in the following manner: new assessed values shall
+32 be determined as of January first of each odd-numbered year
+33 and shall be entered in the assessor's books; those same
+34 assessed values shall apply in the following even-numbered
+35 year, except for new construction and property improvements
+36 which shall be valued as though they had been completed as
+37 of January first of the preceding odd-numbered year.
+38 (4) The assessor may call at the office, place of
+39 doing business, or residence of each person required by this
+40 chapter to list property, and require the person to make a
+41 correct statement of all taxable tangible personal property
+42 owned by the person or under his or her care, charge or
+43 management, taxable in the county.
+44 (5) On or before January first of each even-numbered
+45 year, the assessor shall prepare and submit a two-year
+46 assessment maintenance plan to the county governing body and
+47 the state tax commission for their respective approval or
+48 modification. The county governing body shall approve and
+
+SB 52 28
+49 forward such plan or its alternative to the plan to the
+50 state tax commission by February first. If the county
+51 governing body fails to forward the plan or its alternative
+52 to the plan to the state tax commission by February first,
+53 the assessor's plan shall be considered approved by the
+54 county governing body. If the state tax commission fails to
+55 approve a plan and if the state tax commission and the
+56 assessor and the governing body of the county involved are
+57 unable to resolve the differences, in order to receive state
+58 cost-share funds outlined in section 137.750, the county or
+59 the assessor shall petition the administrative hearing
+60 commission, by May first, to decide all matters in dispute
+61 regarding the assessment maintenance plan. Upon agreement
+62 of the parties, the matter may be stayed while the parties
+63 proceed with mediation or arbitration upon terms agreed to
+64 by the parties. The final decision of the administrative
+65 hearing commission shall be subject to judicial review in
+66 the circuit court of the county involved.
+67 (6) In the event a valuation of subclass (1) real
+68 property within any county with a charter form of
+69 government, or within a city not within a county, is made by
+70 a computer, computer-assisted method or a computer program,
+71 the burden of proof, supported by clear, convincing and
+72 cogent evidence to sustain such valuation, shall be on the
+73 assessor at any hearing or appeal. In any such county,
+74 Unless the assessor proves otherwise, there shall be a
+75 presumption that the assessment was made by a computer,
+76 computer-assisted method or a computer program. Such
+77 evidence shall include, but shall not be limited to, the
+78 following:
+
+SB 52 29
+79 [(1)] (a) The findings of the assessor based on an
+80 appraisal of the property by generally accepted appraisal
+81 techniques; and
+82 [(2)] (b) The purchase prices from sales of at least
+83 three comparable properties and the address or location
+84 thereof. As used in this subdivision, the word "comparable"
+85 means that:
+86 [(a)] a. Such sale was closed at a date relevant to
+87 the property valuation; and
+88 [(b)] b. Such properties are not more than one mile
+89 from the site of the disputed property, except where no
+90 similar properties exist within one mile of the disputed
+91 property, the nearest comparable property shall be used.
+92 Such property shall be within five hundred square feet in
+93 size of the disputed property, and resemble the disputed
+94 property in age, floor plan, number of rooms, and other
+95 relevant characteristics.
+96 2. Assessors in each county of this state and the City
+97 of St. Louis may send personal property assessment forms
+98 through the mail.
+99 3. The following items of personal property shall each
+100 constitute separate subclasses of tangible personal property
+101 and shall be assessed and valued for the purposes of
+102 taxation at the following percentages of their true value in
+103 money:
+104 (1) Grain and other agricultural crops in an
+105 unmanufactured condition, one-half of one percent;
+106 (2) Livestock, twelve percent;
+107 (3) Farm machinery, twelve percent;
+108 (4) Motor vehicles which are eligible for registration
+109 as and are registered as historic motor vehicles pursuant to
+110 section 301.131 and aircraft which are at least twenty-five
+
+SB 52 30
+111 years old and which are used solely for noncommercial
+112 purposes and are operated less than two hundred hours per
+113 year or aircraft that are home built from a kit, five
+114 percent;
+115 (5) Poultry, twelve percent;
+116 (6) Tools and equipment used for pollution control and
+117 tools and equipment used in retooling for the purpose of
+118 introducing new product lines or used for making
+119 improvements to existing products by any company which is
+120 located in a state enterprise zone and which is identified
+121 by any standard industrial classification number cited in
+122 subdivision (7) of section 135.200, twenty-five percent; and
+123 (7) Solar panels, racking systems, inverters, and
+124 related solar equipment, components, materials, and supplies
+125 installed in connection with solar photovoltaic energy
+126 systems, as described in subdivision (46) of subsection 2 of
+127 section 144.030, that were constructed and producing solar
+128 energy prior to August 9, 2022, five percent.
+129 4. The person listing the property shall enter a true
+130 and correct statement of the property, in a printed blank
+131 prepared for that purpose. The statement, after being
+132 filled out, shall be signed and either affirmed or sworn to
+133 as provided in section 137.155. The list shall then be
+134 delivered to the assessor.
+135 5. (1) All subclasses of real property, as such
+136 subclasses are established in Section 4(b) of Article X of
+137 the Missouri Constitution and defined in section 137.016,
+138 shall be assessed at the following percentages of true value:
+139 (a) For real property in subclass (1), nineteen
+140 percent;
+141 (b) For real property in subclass (2), twelve percent;
+142 and
+
+SB 52 31
+143 (c) For real property in subclass (3), thirty-two
+144 percent.
+145 (2) A taxpayer may apply to the county assessor, or,
+146 if not located within a county, then the assessor of such
+147 city, for the reclassification of such taxpayer's real
+148 property if the use or purpose of such real property is
+149 changed after such property is assessed under the provisions
+150 of this chapter. If the assessor determines that such
+151 property shall be reclassified, he or she shall determine
+152 the assessment under this subsection based on the percentage
+153 of the tax year that such property was classified in each
+154 subclassification.
+155 6. Manufactured homes, as defined in section 700.010,
+156 which are actually used as dwelling units shall be assessed
+157 at the same percentage of true value as residential real
+158 property for the purpose of taxation. The percentage of
+159 assessment of true value for such manufactured homes shall
+160 be the same as for residential real property. If the county
+161 collector cannot identify or find the manufactured home when
+162 attempting to attach the manufactured home for payment of
+163 taxes owed by the manufactured home owner, the county
+164 collector may request the county commission to have the
+165 manufactured home removed from the tax books, and such
+166 request shall be granted within thirty days after the
+167 request is made; however, the removal from the tax books
+168 does not remove the tax lien on the manufactured home if it
+169 is later identified or found. For purposes of this section,
+170 a manufactured home located in a manufactured home rental
+171 park, rental community or on real estate not owned by the
+172 manufactured home owner shall be considered personal
+173 property. For purposes of this section, a manufactured home
+
+SB 52 32
+174 located on real estate owned by the manufactured home owner
+175 may be considered real property.
+176 7. Each manufactured home assessed shall be considered
+177 a parcel for the purpose of reimbursement pursuant to
+178 section 137.750, unless the manufactured home is deemed to
+179 be real estate as defined in subsection 7 of section 442.015
+180 and assessed as a realty improvement to the existing real
+181 estate parcel.
+182 8. Any amount of tax due and owing based on the
+183 assessment of a manufactured home shall be included on the
+184 personal property tax statement of the manufactured home
+185 owner unless the manufactured home is deemed to be real
+186 estate as defined in subsection 7 of section 442.015, in
+187 which case the amount of tax due and owing on the assessment
+188 of the manufactured home as a realty improvement to the
+189 existing real estate parcel shall be included on the real
+190 property tax statement of the real estate owner.
+191 9. The assessor of each county and each city not
+192 within a county shall use a nationally recognized automotive
+193 trade publication such as the National Automobile Dealers'
+194 Association Official Used Car Guide, Kelley Blue Book,
+195 Edmunds, or other similar publication as the recommended
+196 guide of information for determining the true value of motor
+197 vehicles described in such publication. The state tax
+198 commission shall select and make available to all assessors
+199 which publication shall be used. The assessor of each
+200 county and each city not within a county shall use the trade-
+201 in value published in the current October issue of the
+202 publication selected by the state tax commission. The
+203 assessor shall not use a value that is greater than the
+204 average trade-in value in determining the true value of the
+205 motor vehicle without performing a physical inspection of
+
+SB 52 33
+206 the motor vehicle. For vehicles two years old or newer from
+207 a vehicle's model year, the assessor may use a value other
+208 than average without performing a physical inspection of the
+209 motor vehicle. In the absence of a listing for a particular
+210 motor vehicle in such publication, the assessor shall use
+211 such information or publications that, in the assessor's
+212 judgment, will fairly estimate the true value in money of
+213 the motor vehicle. For motor vehicles with a true value of
+214 less than fifty thousand dollars as of January 1, 2025, the
+215 assessor shall not assess such motor vehicle for an amount
+216 greater than such motor vehicle was assessed in the previous
+217 year, provided that such motor vehicle was properly assessed
+218 in the previous year.
+219 10. (1) Before the assessor may increase the assessed
+220 valuation of any parcel of subclass (1) real property by
+221 more than fifteen percent since the last assessment,
+222 excluding increases due to new construction or improvements,
+223 the assessor shall conduct a physical inspection of such
+224 property consisting of an exterior inspection pursuant to
+225 subsection 12 of this section, and an interior inspection if
+226 requested by the owner as provided in subsection 11 of this
+227 section.
+228 (2) The property owner of any parcel of subclass (3)
+229 real property may request the assessor to conduct an
+230 exterior inspection of such property if the assessed
+231 valuation of such property has increased by more than
+232 fifteen percent since the last assessment, excluding
+233 increases due to new construction or improvements. Such
+234 exterior inspection shall comply with the provisions of
+235 subsection 12 of this section.
+236 11. If a physical inspection is required, pursuant to
+237 subsection 10 of this section, the assessor shall notify the
+
+SB 52 34
+238 property owner of that fact in writing and shall provide the
+239 owner clear written notice of the owner's rights relating to
+240 the physical inspection. If a physical inspection is
+241 required, the property owner may request that an interior
+242 inspection be performed [during the physical inspection].
+243 The owner shall have no less than thirty days to notify the
+244 assessor of a request for an interior [physical]
+245 inspection. If the owner requests an interior inspection,
+246 the assessor, at the same time as the exterior inspection or
+247 at a different time, shall perform an interior inspection,
+248 which shall include an observation and review of the
+249 interior of any buildings or improvements on the property.
+250 12. [A physical] An exterior inspection, as required
+251 by subsection 10 of this section, may be performed at any
+252 time since the last assessment and shall include, but not be
+253 limited to, an on-site personal observation and review of
+254 all exterior portions of the land and any buildings and
+255 improvements to which the inspector has or may reasonably
+256 and lawfully gain external access[, and shall include an
+257 observation and review of the interior of any buildings or
+258 improvements on the property upon the timely request of the
+259 owner pursuant to subsection 11 of this section]. Mere
+260 observation of the property via a drive-by inspection or the
+261 like shall not be considered sufficient to constitute [a
+262 physical] an exterior inspection as required by this section.
+263 13. A county or city collector may accept credit cards
+264 as proper form of payment of outstanding property tax or
+265 license due. No county or city collector may charge
+266 surcharge for payment by credit card which exceeds the fee
+267 or surcharge charged by the credit card bank, processor, or
+268 issuer for its service. A county or city collector may
+269 accept payment by electronic transfers of funds in payment
+
+SB 52 35
+270 of any tax or license and charge the person making such
+271 payment a fee equal to the fee charged the county by the
+272 bank, processor, or issuer of such electronic payment.
+273 14. [Any county or city not within a county in this
+274 state may, by an affirmative vote of the governing body of
+275 such county, opt out of the provisions of this section and
+276 sections 137.073, 138.060, and 138.100 as enacted by house
+277 bill no. 1150 of the ninety-first general assembly, second
+278 regular session and section 137.073 as modified by house
+279 committee substitute for senate substitute for senate
+280 committee substitute for senate bill no. 960, ninety-second
+281 general assembly, second regular session, for the next year
+282 of the general reassessment, prior to January first of any
+283 year. No county or city not within a county shall exercise
+284 this opt-out provision after implementing the provisions of
+285 this section and sections 137.073, 138.060, and 138.100 as
+286 enacted by house bill no. 1150 of the ninety-first general
+287 assembly, second regular session and section 137.073 as
+288 modified by house committee substitute for senate substitute
+289 for senate committee substitute for senate bill no. 960,
+290 ninety-second general assembly, second regular session, in a
+291 year of general reassessment. For the purposes of applying
+292 the provisions of this subsection, a political subdivision
+293 contained within two or more counties where at least one of
+294 such counties has opted out and at least one of such
+295 counties has not opted out shall calculate a single tax rate
+296 as in effect prior to the enactment of house bill no. 1150
+297 of the ninety-first general assembly, second regular
+298 session. A governing body of a city not within a county or
+299 a county that has opted out under the provisions of this
+300 subsection may choose to implement the provisions of this
+301 section and sections 137.073, 138.060, and 138.100 as
+
+SB 52 36
+302 enacted by house bill no. 1150 of the ninety-first general
+303 assembly, second regular session, and section 137.073 as
+304 modified by house committee substitute for senate substitute
+305 for senate committee substitute for senate bill no. 960,
+306 ninety-second general assembly, second regular session, for
+307 the next year of general reassessment, by an affirmative
+308 vote of the governing body prior to December thirty-first of
+309 any year.
+310 15. The governing body of any city of the third
+311 classification with more than twenty-six thousand three
+312 hundred but fewer than twenty-six thousand seven hundred
+313 inhabitants located in any county that has exercised its
+314 authority to opt out under subsection 14 of this section may
+315 levy separate and differing tax rates for real and personal
+316 property only if such city bills and collects its own
+317 property taxes or satisfies the entire cost of the billing
+318 and collection of such separate and differing tax rates.
+319 Such separate and differing rates shall not exceed such
+320 city's tax rate ceiling.
+321 16.] 15. Any portion of real property that is
+322 available as reserve for strip, surface, or coal mining for
+323 minerals for purposes of excavation for future use or sale
+324 to others that has not been bonded and permitted under
+325 chapter 444 shall be assessed based upon how the real
+326 property is currently being used. Any information provided
+327 to a county assessor, state tax commission, state agency, or
+328 political subdivision responsible for the administration of
+329 tax policies shall, in the performance of its duties, make
+330 available all books, records, and information requested,
+331 except such books, records, and information as are by law
+332 declared confidential in nature, including individually
+333 identifiable information regarding a specific taxpayer or
+
+SB 52 37
+334 taxpayer's mine property. For purposes of this subsection,
+335 "mine property" shall mean all real property that is in use
+336 or readily available as a reserve for strip, surface, or
+337 coal mining for minerals for purposes of excavation for
+338 current or future use or sale to others that has been bonded
+339 and permitted under chapter 444.
+1 137.180. 1. Whenever any assessor shall increase the
+2 valuation of any real property he shall forthwith notify the
+3 record owner of such increase, either in person, or by mail
+4 directed to the last known address; every such increase in
+5 assessed valuation made by the assessor shall be subject to
+6 review by the county board of equalization whereat the
+7 landowner shall be entitled to be heard, and the notice to
+8 the landowner shall so state.
+9 2. Effective January 1, 2009, for all counties with a
+10 charter form of government, other than any county adopting a
+11 charter form of government after January 1, 2008, whenever
+12 any assessor shall increase the valuation of any real
+13 property, he or she shall forthwith notify the record owner
+14 on or before June fifteenth of such increase and, in a year
+15 of general reassessment, the county shall notify the record
+16 owner of the projected tax liability likely to result from
+17 such an increase, either in person, or by mail directed to
+18 the last known address; every such increase in assessed
+19 valuation made by the assessor shall be subject to review by
+20 the county board of equalization whereat the landowner shall
+21 be entitled to be heard, and the notice to the landowner
+22 shall so state. Notice of the projected tax liability from
+23 the county shall accompany the notice of increased valuation
+24 from the assessor.
+25 3. For all calendar years prior to the first day of
+26 January of the year following receipt of software necessary
+
+SB 52 38
+27 for the implementation of the requirements provided under
+28 subsections 4 and 5 of this section from the state tax
+29 commission, for any county not subject to the provisions of
+30 subsection 2 of this section or subsection 2 of section
+31 137.355, whenever any assessor shall increase the valuation
+32 of any real property, he or she shall forthwith notify the
+33 record owner on or before June fifteenth of the previous
+34 assessed value and such increase either in person, or by
+35 mail directed to the last known address and include in such
+36 notice a statement indicating that the change in assessed
+37 value may impact the record owner's tax liability and
+38 provide all processes and deadlines for appealing
+39 determinations of the assessed value of such property. Such
+40 notice shall be provided in a font and format sufficient to
+41 alert a record owner of the potential impact upon tax
+42 liability and the appellate processes available.
+43 4. Effective January first of the year following
+44 receipt of software necessary for the implementation of the
+45 requirements provided under this subsection and subsection 5
+46 of this section from the state tax commission, for all
+47 counties not subject to the provisions of subsection 2 of
+48 this section or subsection 2 of section 137.355, whenever
+49 any assessor shall increase the valuation of any real
+50 property, he or she shall forthwith notify the record owner
+51 on or before June fifteenth of such increase and, in a year
+52 of general reassessment, the county shall notify the record
+53 owner of the projected tax liability likely to result from
+54 such an increase, either in person, or by mail directed to
+55 the last known address; every such increase in assessed
+56 valuation made by the assessor shall be subject to review by
+57 the county board of equalization whereat the landowner shall
+58 be entitled to be heard, and the notice to the landowner
+
+SB 52 39
+59 shall so state. Notice of the projected tax liability from
+60 the county shall accompany the notice of increased valuation
+61 from the assessor.
+62 5. The notice of projected tax liability, required
+63 under subsections 2 and 4 of this section, from the county
+64 shall include:
+65 (1) The record owner's name, address, and the parcel
+66 number of the property;
+67 (2) A list of all political subdivisions levying a tax
+68 upon the property of the record owner;
+69 (3) The projected tax rate for each political
+70 subdivision levying a tax upon the property of the record
+71 owner, and the purpose for each levy of such political
+72 subdivisions;
+73 (4) The previous year's tax rates for each individual
+74 tax levy imposed by each political subdivision levying a tax
+75 upon the property of the record owner;
+76 (5) The tax rate ceiling for each levy imposed by each
+77 political subdivision levying a tax upon the property of the
+78 record owner;
+79 (6) The contact information for each political
+80 subdivision levying a tax upon the property of the record
+81 owner;
+82 (7) A statement identifying any projected tax rates
+83 for political subdivisions levying a tax upon the property
+84 of the record owner, which were not calculated and provided
+85 by the political subdivision levying the tax; and
+86 (8) The total projected property tax liability of the
+87 taxpayer.
+88 6. In addition to the requirements provided under
+89 subsections 1, 2, and 5 of this section, effective January
+90 1, 2011, in any county with a charter form of government and
+
+SB 52 40
+91 with more than one million inhabitants, whenever any
+92 assessor shall notify a record owner of any change in
+93 assessed value, such assessor shall provide notice that
+94 information regarding the specific assessment method and the
+95 basis of the computation of value for such property is
+96 available on the assessor's website and provide the exact
+97 website address at which such information may be accessed.
+98 Such notification shall provide the assessor's contact
+99 information to enable taxpayers without internet access to
+100 request and receive information regarding the assessment
+101 method and computation of value for such property. If any
+102 third party documents, reports, or other data was relied
+103 upon by the assessor in the computation of assessed value,
+104 the same shall be disclosed to the record owner on the
+105 assessor's website.
+1 137.355. 1. If an assessor increases the valuation of
+2 any tangible personal property as estimated in the itemized
+3 list furnished to the assessor, and if an assessor increases
+4 the valuation of any real property, he shall forthwith
+5 notify the record owner of the increase either in person or
+6 by mail directed to the last known address, and if the
+7 address of the owner is unknown notice shall be given by
+8 publication in two newspapers published in the county.
+9 2. For all calendar years prior to the first day of
+10 January of the year following receipt of software necessary
+11 for the implementation of the requirements provided under
+12 subsections 3 and 4 of this section from the state tax
+13 commission, whenever any assessor shall increase the
+14 valuation of any real property, he or she shall forthwith
+15 notify the record owner on or before June fifteenth of the
+16 previous assessed value and such increase either in person,
+17 or by mail directed to the last known address and include on
+
+SB 52 41
+18 the face of such notice, in no less than twelve-point font,
+19 the following statement:
+20 NOTICE TO TAXPAYER: IF YOUR ASSESSED VALUE
+21 HAS INCREASED, IT MAY INCREASE YOUR REAL
+22 PROPERTY TAXES WHICH ARE DUE DECEMBER THIRTY-
+23 FIRST. IF YOU DO NOT AGREE THAT THE VALUE OF
+24 YOUR PROPERTY HAS INCREASED, YOU MUST CHALLENGE
+25 THE VALUE ON OR BEFORE ______ (INSERT DATE BY
+26 WHICH APPEAL MUST BE FILED) BY CONTACTING YOUR
+27 COUNTY ASSESSOR.
+28 3. Effective January first of the year following
+29 receipt of software necessary for the implementation of the
+30 requirements provided under this subsection and subsection 4
+31 of this section from the state tax commission, if an
+32 assessor increases the valuation of any real property, the
+33 assessor, on or before June fifteenth, shall notify the
+34 record owner of the increase and, in a year of general
+35 reassessment, the county shall notify the record owner of
+36 the projected tax liability likely to result from such an
+37 increase either in person or by mail directed to the last
+38 known address, and, if the address of the owner is unknown,
+39 notice shall be given by publication in two newspapers
+40 published in the county. Notice of the projected tax
+41 liability from the county shall accompany the notice of
+42 increased valuation from the assessor.
+43 4. The notice of projected tax liability, required
+44 under subsection 3 of this section, from the county shall
+45 include:
+46 (1) Record owner's name, address, and the parcel
+47 number of the property;
+48 (2) A list of all political subdivisions levying a tax
+49 upon the property of the record owner;
+
+SB 52 42
+50 (3) The projected tax rate for each political
+51 subdivision levying a tax upon the property of the record
+52 owner, and the purpose for each levy of such political
+53 subdivisions;
+54 (4) The previous year's tax rates for each individual
+55 tax levy imposed by each political subdivision levying a tax
+56 upon the property of the record owner;
+57 (5) The tax rate ceiling for each levy imposed by each
+58 political subdivision levying a tax upon the property of the
+59 record owner;
+60 (6) The contact information for each political
+61 subdivision levying a tax upon the property of the record
+62 owner;
+63 (7) A statement identifying any projected tax rates
+64 for political subdivisions levying a tax upon the property
+65 of the record owner, which were not calculated and provided
+66 by the political subdivision levying the tax; and
+67 (8) The total projected property tax liability of the
+68 taxpayer.
+69 5. Whenever any assessor shall notify a record owner
+70 of any increase in assessed value as required by subsection
+71 3 of this section, such assessor shall provide notice that
+72 information regarding the specific assessment method and the
+73 basis of the computation of value for such property is
+74 available on the assessor's website, and shall provide the
+75 exact website address at which such information may be
+76 accessed. Such notification shall provide the assessor's
+77 contact information to enable taxpayers without internet
+78 access to request and receive information regarding the
+79 assessment method and computation of value for such
+80 property. If any third-party documents, reports, or other
+81 data was relied upon by the assessor in the computation of
+
+SB 52 43
+82 assessed value, the same shall be disclosed to the record
+83 owner on the assessor's website.
+1 138.390. 1. The state tax commission shall equalize
+2 the valuation of real and tangible personal property among
+3 the several counties in the state in the following manner:
+4 with the abstracts of all the taxable property in the
+5 several counties of the state and the abstracts of the sales
+6 of real estate in such counties as returned by the
+7 respective county clerks and the assessor of the city of St.
+8 Louis, the commission shall classify all real estate situate
+9 in cities, towns, and villages, as town lots, and all other
+10 real estate as farming lands, and shall classify all
+11 tangible personal property as follows: banking
+12 corporations, railroad corporations, street railroad
+13 corporations, all other corporations, horses, mares and
+14 geldings, mules, asses and jennets, neat cattle, sheep,
+15 swine, goats, [domesticated small animals and] all other
+16 livestock, poultry, power machinery, farm implements, other
+17 tangible personal property.
+18 2. (1) The state tax commission shall equalize the
+19 valuation of each class or subclass of property thereof
+20 among the respective counties of the state in the following
+21 manner:
+22 [(1)] (a) It shall add to the valuation of each class,
+23 subclass, or portion thereof of the property, real or
+24 tangible personal, of each county which it believes to be
+25 valued below its real value in money such amount or percent
+26 as will increase the same in each case to its true value;
+27 [(2)] (b) It shall deduct from the valuation of each
+28 class, subclass, or portion thereof of the property, real or
+29 tangible personal, of each county which it believes to be
+
+SB 52 44
+30 valued above its real value in money such amount or percent
+31 as will reduce the same in each case to its true value.
+32 (2) (a) For the purposes of this subsection, the
+33 state tax commission shall utilize ratio studies to
+34 determine whether a class or subclass of property is valued
+35 below or above its true value in money.
+36 (b) A class or subclass of property shall be
+37 considered to be valued below its true value in money if:
+38 a. The weighted median ratio is less than seventy-five
+39 percent and the coefficient of dispersion is greater than
+40 twenty-five percent; or
+41 b. The weighted median ratio is less than seventy-five
+42 percent and the upper bound of the ninety-five percent
+43 confidence interval for the weighted median is less than
+44 seventy-five percent.
+45 (c) A class or subclass of property shall be
+46 considered to be valued above its true value in money if:
+47 a. The weighted median ratio is greater than one
+48 hundred percent and the coefficient of dispersion is greater
+49 than twenty-five percent; or
+50 b. The weighted median ratio is greater than one
+51 hundred percent and the upper bound of the ninety-five
+52 percent confidence interval for the weighted median is
+53 greater than one hundred percent.
+1 139.053. 1. The governing body of any county[,
+2 excluding township counties,] may by ordinance or order
+3 provide for the payment of all or any part of current real
+4 and personal property taxes which are owed, at the option of
+5 the taxpayer, on an annual, semiannual or quarterly basis at
+6 such times as determined by such governing body.
+7 2. The ordinance shall provide the method by which the
+8 amount of property taxes owed for the current tax year in
+
+SB 52 45
+9 which the payments are to be made shall be estimated. The
+10 collector shall submit to the governing body the procedures
+11 by which taxes will be collected pursuant to the ordinance
+12 or order. The estimate shall be based on the previous tax
+13 year's liability. A taxpayer's payment schedule shall be
+14 based on the estimate divided by the number of pay periods
+15 in which payments are to be made. The taxpayer shall at the
+16 end of the tax year pay any amounts owed in excess of the
+17 estimate for such year. The county shall at the end of the
+18 tax year refund to the taxpayer any amounts paid in excess
+19 of the property tax owed for such year. No interest shall
+20 be paid by the county on excess amounts owed to the
+21 taxpayer. Any refund paid the taxpayer pursuant to this
+22 subsection shall be an amount paid by the county only once
+23 in a calendar year.
+24 3. If a taxpayer fails to make an installment payment
+25 of a portion of the real or personal property taxes owed to
+26 the county, then such county may charge the taxpayer
+27 interest on the amount of property taxes still owed for that
+28 year.
+29 4. Any governing body enacting the ordinance or order
+30 specified in this section shall first agree to provide the
+31 county collector with reasonable and necessary funds to
+32 implement the ordinance or order.
+33 5. Subsection 1 of this section shall not apply to
+34 payment for real property taxes by financial institutions,
+35 as defined in section 381.410, who pay tax obligations which
+36 they service from escrow accounts, as defined in Title 24,
+37 Part 3500, Section 17, Code of Federal Regulation, as
+38 amended.
+1 140.110. 1. The collectors of the respective counties
+2 shall collect the taxes contained in the back tax book. Any
+
+SB 52 46
+3 person interested in or the owner of any tract of land or
+4 lot contained in the back tax book may redeem the tract of
+5 land or town lot, or any part thereof, from the state's lien
+6 thereon, by paying to the proper collector the amount of the
+7 original taxes, as charged against the tract of land or town
+8 lot described in the back tax book together with interest
+9 from the day upon which the tax first became delinquent at
+10 the rate specified in section 140.100.
+11 2. Any payment for personal property taxes received by
+12 the county collector shall be accepted and first be applied
+13 to the oldest of any back delinquent personal taxes on the
+14 back tax book before a county collector accepts any payment
+15 for all or any part of personal property taxes due and
+16 assessed on the current tax book.
+17 3. Any payment for real property taxes received by the
+18 county collector shall be accepted and first be applied to
+19 the oldest of any back delinquent taxes on the same
+20 individual parcel of real estate on the back tax book before
+21 a county collector accepts payment for real property taxes
+22 due and assessed on the current tax book.
+23 4. Subsection 3 of this section shall not apply to
+24 payment for real property taxes by financial institutions,
+25 as defined in section 381.410, who pay tax obligations which
+26 they service from escrow accounts, as defined in Title 24,
+27 Part 3500, Section 17, Code of Federal Regulations.
+1 140.160. 1. (1) No proceedings for the sale of land
+2 and lots for delinquent taxes or unpaid special assessments
+3 pursuant to this chapter, relating to the collection of
+4 delinquent and back taxes and unpaid special assessments and
+5 providing for foreclosure sale and redemption of land and
+6 lots therefor, shall be commenced until the expiration of a
+7 seven year period beginning on the date such taxes and
+
+SB 52 47
+8 special assessments become delinquent. Notwithstanding any
+9 provision of law to the contrary, no additional penalties or
+10 interest shall be assessed against such lands or lots during
+11 such seven year period.
+12 (2) The provisions of this subsection shall not apply
+13 to any delinquent property with an assessed value that is
+14 less than the amount of the lien of the state as of the most
+15 recent reassessment, and the sale of such delinquent
+16 property may commence pursuant to this chapter without
+17 regard for the seven year period provided in subdivision (1)
+18 of this subsection.
+19 2. No proceedings for the sale of land and lots for
+20 delinquent taxes pursuant to this chapter or unpaid special
+21 assessments, relating to the collection of delinquent and
+22 back taxes and unpaid special assessments and providing for
+23 foreclosure sale and redemption of land and lots therefor,
+24 shall be valid unless initial proceedings therefor shall be
+25 commenced within three years after [delinquency of such
+26 taxes and unpaid special assessments] the expiration of the
+27 seven year period provided for in subsection 1 of this
+28 section, and any sale held pursuant to initial proceedings
+29 commenced within such period of three years shall be deemed
+30 to have been in compliance with the provisions of said law
+31 insofar as the time at which such sales are to be had is
+32 specified therein; provided further, that in suits or
+33 actions to collect delinquent drainage and/or levee
+34 assessments on real estate such suits or actions shall be
+35 commenced within three years after [delinquency] the
+36 expiration of the seven year period provided for in
+37 subsection 1 of this section, otherwise no suit or action
+38 therefor shall be commenced, had or maintained, except that
+39 the three-year limitation described in this subsection shall
+
+SB 52 48
+40 not be applicable if any written instrument conveys any real
+41 estate having a tax-exempt status, if such instrument causes
+42 such real estate to again become taxable real property and
+43 if such instrument has not been recorded in the office of
+44 the recorder in the county in which the real estate has been
+45 situated. Such three-year limitation shall only be
+46 applicable once the recording of the title has occurred.
+47 [2.] 3. The county auditor in all counties having a
+48 county auditor shall annually audit collections, deposits,
+49 and supporting reports of the collector and provide a copy
+50 of such audit to the county collector and to the governing
+51 body of the county. A copy of the audit may be provided to
+52 all applicable taxing entities within the county at the
+53 discretion of the county collector.
+1 140.850. 1. For all taxes administered by the
+2 department of revenue, the director may enter into contracts
+3 with private attorneys or professional collection agencies
+4 for the collection of delinquent taxes owed by residents or
+5 nonresidents of the state of Missouri; except that, any
+6 contract let pursuant to this section shall be awarded in
+7 the manner prescribed by chapter 34 and shall be subject to
+8 appropriation made therefor. Any contract entered into
+9 pursuant to this section shall not provide for a collection
+10 fee in excess of twenty-five percent of the amount collected.
+11 2. Neither the director of revenue nor any other state
+12 or county official shall enter into any contract with a
+13 private attorney or professional collection agency for the
+14 collection of delinquent property taxes owed by residents or
+15 nonresidents of the state of Missouri.
+1 141.260. 1. Whenever it shall appear that a tax bill
+2 has been due and unpaid for a period of at least [two] seven
+3 years after the date on which, if a general tax bill, it
+
+SB 52 49
+4 became delinquent, or, if a special tax bill, such bill or
+5 any installment thereof became due, the tax lien,
+6 represented by such tax bill, and the tax liens of other
+7 delinquent tax bills, shall be summarily foreclosed in the
+8 manner provided in sections 141.210 to 141.810.
+9 2. Ownership of a tax bill, or of a tax sale
+10 certificate, or certificate of purchase, or tax deed, or any
+11 other instrument or record of a tax bill not bearing
+12 evidence of cancellation or payment, by the tax district or
+13 taxing authority issuing the same, or by any other owner
+14 thereof, shall be prima facie evidence of the fact that the
+15 tax bill or tax lien represented thereby has not been paid
+16 to the tax district or to the owner of the tax bill or tax
+17 lien.
+18 3. The holders of tax sale certificates, certificates
+19 of purchase, or tax deeds, issued by any municipality, shall
+20 be on a parity as to priority of liens and shall have the
+21 same rights as the taxing authorities holding or owning
+22 general tax bills for the same tax year, and may in like
+23 manner foreclose their liens under sections 141.210 to
+24 141.810.
+1 163.021. 1. A school district shall receive state aid
+2 for its education program only if it:
+3 (1) Provides for at least a minimum school term as
+4 provided in section 171.031. When the aggregate hours lost
+5 in a term due to inclement weather decreases the total hours
+6 of the school term below the required minimum number of
+7 hours by more than twelve hours for all-day students or six
+8 hours for one-half-day kindergarten students, all such hours
+9 below the minimum must be made up as provided in section
+10 171.033;
+
+SB 52 50
+11 (2) Maintains adequate and accurate records of
+12 attendance, personnel and finances, as required by the state
+13 board of education, which shall include the preparation of a
+14 financial statement which shall be submitted to the state
+15 board of education the same as required by the provisions of
+16 section 165.111 for districts;
+17 (3) Levies an operating levy for school purposes of
+18 not less than one dollar and twenty-five cents after all
+19 adjustments and reductions on each one hundred dollars
+20 assessed valuation of the district; and
+21 (4) Computes average daily attendance as defined in
+22 subdivision (2) of section 163.011 as modified by section
+23 171.031. Whenever there has existed within the district an
+24 infectious disease, contagion, epidemic, plague or similar
+25 condition whereby the school attendance is substantially
+26 reduced for an extended period in any school year, the
+27 apportionment of school funds and all other distribution of
+28 school moneys shall be made on the basis of the school year
+29 next preceding the year in which such condition existed.
+30 2. (1) For the 2006-07 school year and thereafter, no
+31 school district shall receive more state aid, as calculated
+32 under subsections 1 and 2 of section 163.031, for its
+33 education program, exclusive of categorical add-ons, than it
+34 received per weighted average daily attendance for the
+35 school year 2005-06 from the foundation formula, line 14,
+36 gifted, remedial reading, exceptional pupil aid, fair share,
+37 and free textbook payment amounts, unless it has an
+38 operating levy for school purposes, as determined pursuant
+39 to section 163.011, of not less than:
+40 (a) For school years ending on or before June 30,
+41 2027, two dollars and seventy-five cents after all
+42 adjustments and reductions;
+
+SB 52 51
+43 (b) For the 2027-28 school year and all subsequent
+44 school years, two dollars and twenty cents after all
+45 adjustments and reductions. The maximum levy for any school
+46 district that imposed a levy of two dollars and seventy-five
+47 cents in 2027 shall be two dollars and seventy-five cents in
+48 2028 and shall be subject to the provisions of Article X,
+49 Section 22 of the Constitution of Missouri thereafter.
+50 (2) Any district which is required, pursuant to
+51 Article X, Section 22 of the Missouri Constitution, to
+52 reduce its operating levy below the minimum tax rate
+53 otherwise required under this subsection shall not be
+54 construed to be in violation of this subsection for making
+55 such tax rate reduction.
+56 (3) Pursuant to Section 10(c) of Article X of the
+57 state constitution, a school district may levy the operating
+58 levy for school purposes required by this subsection less
+59 all adjustments required pursuant to Article X, Section 22
+60 of the Missouri Constitution if such rate does not exceed
+61 the highest tax rate in effect subsequent to the 1980 tax
+62 year.
+63 (4) Nothing in this section shall be construed to mean
+64 that a school district is guaranteed to receive an amount
+65 not less than the amount the school district received per
+66 eligible pupil for the school year 1990-91.
+67 (5) The provisions of this subsection shall not apply
+68 to any school district located in a county of the second
+69 classification which has a nuclear power plant located in
+70 such district or to any school district located in a county
+71 of the third classification which has an electric power
+72 generation unit with a rated generating capacity of more
+73 than one hundred fifty megawatts which is owned or operated
+74 or both by a rural electric cooperative except that such
+
+SB 52 52
+75 school districts may levy for current school purposes and
+76 capital projects an operating levy not to exceed two dollars
+77 and seventy-five cents less all adjustments required
+78 pursuant to Article X, Section 22 of the Missouri
+79 Constitution.
+80 3. No school district shall receive more state aid, as
+81 calculated in section 163.031, for its education program,
+82 exclusive of categorical add-ons, than it received per
+83 eligible pupil for the school year 1993-94, if the state
+84 board of education determines that the district was not in
+85 compliance in the preceding school year with the
+86 requirements of section 163.172, until such time as the
+87 board determines that the district is again in compliance
+88 with the requirements of section 163.172.
+89 4. No school district shall receive state aid,
+90 pursuant to section 163.031, if such district was not in
+91 compliance, during the preceding school year, with the
+92 requirement, established pursuant to section 160.530 to
+93 allocate revenue to the professional development committee
+94 of the district.
+95 5. No school district shall receive more state aid, as
+96 calculated in subsections 1 and 2 of section 163.031, for
+97 its education program, exclusive of categorical add-ons,
+98 than it received per weighted average daily attendance for
+99 the school year 2005-06 from the foundation formula, line
+100 14, gifted, remedial reading, exceptional pupil aid, fair
+101 share, and free textbook payment amounts, if the district
+102 did not comply in the preceding school year with the
+103 requirements of subsection 5 of section 163.031.
+104 6. Any school district that levies an operating levy
+105 for school purposes that is less than the performance levy,
+106 as such term is defined in section 163.011, shall provide
+
+SB 52 53
+107 written notice to the department of elementary and secondary
+108 education asserting that the district is providing an
+109 adequate education to the students of such district. If a
+110 school district asserts that it is not providing an adequate
+111 education to its students, such inadequacy shall be deemed
+112 to be a result of insufficient local effort. The provisions
+113 of this subsection shall not apply to any special district
+114 established under sections 162.815 to 162.940.
+1 Section B. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+1 Section C. Because of the importance of protecting,
+2 the repeal and reenactment of sections 137.085, 140.110,
+3 140.160, 140.850, and 141.260 of this act is deemed
+4 necessary for the immediate preservation of the public
+5 health, welfare, peace, and safety, and is hereby declared
+6 to be an emergency act within the meaning of the
+7 constitution, and the repeal and reenactment of sections
+8 137.085, 140.110, 140.160, 140.850, and 141.260 of this act
+
+SB 52 54
+9 shall be in full force and effect upon its passage and
+10 approval.
+✓

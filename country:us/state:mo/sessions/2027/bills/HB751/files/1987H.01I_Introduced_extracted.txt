@@ -1,0 +1,293 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 751
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GRAGG.
+1987H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapters 160 and 186, RSMo, by adding thereto three new sections relating to
+instructional methods in schools.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapters 160 and 186, RSMo, are amended by adding thereto three new
+2 sections, to be known as sections 160.068, 186.085, and 186.095, to read as follows:
+160.068. 1. This section shall be known and may be cited as the "Student
+2 Technology Education and EdTech Standards Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Instructional technology", technology that a local education agency issues to
+5 a student in connection with the student's education, including:
+6 (a) A laptop, tablet, computer, Chromebook, smart device, or other electronic
+7 device;
+8 (b) A digital tool;
+9 (c) A digital application or software platform; or
+10 (d) Any other similar device or platform used for student learning;
+11 (2) "Manipulatives", hands-on physical learning items including, but not limited
+12 to, blocks, counters, cubes, rulers, cards, science materials, and similar educational
+13 tools;
+14 (3) "Screen time", the time a student spends using an electronic device with a
+15 screen in a classroom setting when the use of the electronic device does not involve
+16 instruction, guidance, or other direct, in-person interaction with a teacher, instructor, or
+17 other educational personnel;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 751 2
+18 (4) "Traditional materials", printed books, paper-based workbooks, notebooks,
+19 handwriting materials, and physical educational resources.
+20 3. (1) In establishing the academic standards under section 160.514, the state
+21 board shall:
+22 (a) Include artificial intelligence standards that educate a student on artificial
+23 intelligence generally and on the appropriate use of artificial intelligence as a tool; and
+24 (b) Adopt computer science standards and objectives that address:
+25 a. Digital skills concepts;
+26 b. Age-appropriate social media literacy and healthy usage strategies, including
+27 recognition of social media's impact on mental health and civic discourse;
+28 c. Artificial intelligence awareness and ethical interaction, including
+29 understanding artificial intelligence's role in information filtering and decision making;
+30 d. Screen-time management and mental health considerations in digital
+31 environments;
+32 e. Technology that relates to digital responsibility, privacy, and security; and
+33 f. Critical evaluation of digital information sources and media literacy skills
+34 necessary for informed digital responsibility.
+35 (2) The state board of education shall ensure that any standards created under
+36 this subsection do not require a school to provide one-to-one instructional technology for
+37 students in kindergarten through grade eight.
+38 (3) The state board of education shall not require any assessment authorized
+39 under section 160.518, section 167.645, or any other provision of law to be administered
+40 using instructional technology and shall ensure that any assessment required under
+41 section 160.518 or section 167.645 is readily available in paper form in sufficient
+42 quantities to meet all testing required under such sections.
+43 4. Before a school district or charter school allows a public school to use
+44 instructional technology in the classroom, the school district or charter school shall
+45 ensure that instructional technology is:
+46 (1) Demonstrated to have significant educational value;
+47 (2) Absent of design features that:
+48 (a) Interfere with learning;
+49 (b) Distract from instruction; or
+50 (c) Reduce academic focus;
+51 (3) Supported by evidence, data, or demonstrated educational value appropriate
+52 to the grade level;
+53 (4) Safe for a student's physical, cognitive, and emotional development;
+54 (5) Effective in supporting student learning outcomes;
+
+HB 751 3
+55 (6) Not used as a substitute for instruction;
+56 (7) Intentionally integrated into instruction to enhance student learning
+57 outcomes; and
+58 (8) Compliant with state standards and law, including all requirements
+59 established under this section.
+60 5. No school district or charter school shall allow any public school to use any
+61 instructional technology if the vendor revises the user agreement in any way that
+62 violates any provision of this section.
+63 6. (1) A school district or charter school shall adopt a written technology
+64 education and EdTech policy consistent with the provisions of this section. The policy
+65 implementation shall minimize nonessential screen time, prioritize purposeful
+66 engagement with instructional technology that directly supports instructional goals,
+67 restore evidence-based practices, provide training to faculty and staff on the
+68 requirements of this section, and adopt internal monitoring and accountability
+69 policies to ensure compliance with the requirements of this section.
+70 (2) The technology education and EdTech policy shall also include:
+71 (a) A resource plan for students who demonstrate a pattern of difficulty with
+72 learning through technology-based instruction as provided in subsection 8 of this
+73 section;
+74 (b) A requirement of transparency with parents regarding instructional
+75 technology;
+76 (c) An artificial intelligence use policy as provided in subsection 9 of this section;
+77 and
+78 (d) A grade-level framework with a structure as described in subsection 10 of
+79 this section.
+80 7. Before a school district or charter school adopts a policy under subsection 6 of
+81 this section, the school district or charter school shall hold at least one public hearing to
+82 present and discuss the proposed policy. Any such public hearing shall allow for public
+83 comment and meet all applicable requirements of chapter 610.
+84 8. A school district or charter school shall create a resource plan for
+85 accommodating a student who demonstrates a technology-related learning difficulty.
+86 The resource plan shall be adopted by the board, provided to all parents and students,
+87 and posted on the district's or charter school's website. A school district or charter
+88 school may:
+89 (1) Provide additional resources and accommodations to a student who
+90 demonstrates a technology-related learning difficulty, including:
+91 (a) Access to printed materials;
+
+HB 751 4
+92 (b) Alternative assignment formats;
+93 (c) Access to a technology resource center;
+94 (d) Access to an educational professional with expertise in technology and
+95 technology-related learning difficulties; and
+96 (e) Extra time for technology-based tasks; and
+97 (2) Provide a student with a technology-related learning difficulty access to
+98 alternative learning pathways, including:
+99 (a) Hands-on, project-based learning;
+100 (b) Book-based curriculum; and
+101 (c) Verbal instruction.
+102 9. Policies adopted under subsection 6 of this section shall include an artificial
+103 intelligence use policy that:
+104 (1) Supports and guides any educator instruction conducted through the use of
+105 AI tools;
+106 (2) Guides a reduction in educator workload through the appropriate use of AI
+107 tools;
+108 (3) Limits student-facing AI tools to those approved by the district or charter
+109 school;
+110 (4) Requires educators to retain professional judgment and instructional
+111 responsibility when using AI tools in the educator's classroom;
+112 (5) Prohibits educators from using generative artificial intelligence to
+113 independently grade student work or issue high-stakes determinations;
+114 (6) Requires a student to produce work that reflects the student's knowledge,
+115 skill, and understanding;
+116 (7) Prohibits a student from using generative artificial intelligence to complete
+117 academic work unless an educator authorizes the use for a specific instructional
+118 purpose;
+119 (8) Ensures that all AI tools available to a student meet developmental
+120 expectations and align with digital literacy standards for each grade level;
+121 (9) When the school or an educator uses generative artificial intelligence for
+122 instruction, assessment, or activities in the classroom, requires the school or educator to
+123 notify the student's parent in writing and provide a link in the notice to the district's or
+124 charter school's data dictionary;
+125 (10) Identifies the purpose of each approved AI tool, describes to a student how
+126 to use the AI tool, and ensures that AI tools do not expose a student to content that is
+127 harmful, manipulative, or inappropriate;
+
+HB 751 5
+128 (11) Prohibits the use of AI tools for any practice that threatens student safety or
+129 well-being, including biometric surveillance or psychological profiling;
+130 (12) Provides a student's parent with clear expectations regarding allowed and
+131 prohibited uses of AI tools in the classroom; and
+132 (13) Requires educators to communicate assignment-specific guidance on the
+133 expectations regarding the use of AI tools.
+134 10. Policies adopted under subsection 6 of this section shall include a grade-level
+135 instructional framework that:
+136 (1) Prioritizes hands-on, print-based, and developmentally appropriate learning
+137 experiences;
+138 (2) Limits or eliminates use of school-owned instructional technology away from
+139 school for students in kindergarten through grade eight;
+140 (3) Limits or eliminates a ratio of one electronic device to one student in
+141 kindergarten through grade eight;
+142 (4) Limits or eliminates screen time for students in kindergarten through grade
+143 eight;
+144 (5) Limits or prohibits homework that requires access to the internet or
+145 instructional technology for students in kindergarten through grade eight; and
+146 (6) Specifies the process for a parent or guardian to obtain information
+147 regarding his or her child's screen time and instructional technology use and the process
+148 for a parent or guardian to limit or eliminate his or her child's screen time and
+149 instructional technology use.
+150 11. In creating the policy under subsection 6 of this section, the district or
+151 charter school shall consider and document research on best practices in literacy
+152 instruction, instructional technology, and assessment and the optimal role for the use of
+153 handwriting and cursive writing in promoting literacy for all students.
+154 12. Each school district or charter school shall notify parents of students in
+155 kindergarten through grade eight annually of the policy adopted under subsection 6 of
+156 this section. Parents and guardians of students in kindergarten through grade eight
+157 may, upon request, receive information about their child's login time and use of district-
+158 provided instructional technology and online learning platforms. The district or charter
+159 school shall provide such available information within a reasonable time and at no cost
+160 to the parent or guardian.
+161 13. Each school serving kindergarten through grade eight shall publish the
+162 policy adopted under subsection 6 of this section on such school's website.
+163 14. Each policy adopted under subsection 6 of this section shall be periodically
+164 updated, including incorporating the best practices recommendations from the
+
+HB 751 6
+165 recommended model school board policy on screen time and use of technology in
+166 instruction from the framework on classroom use of screens (FOCUS) council created
+167 under section 186.095, when such recommendations become available.
+168 15. This section shall be implemented in the 2028-29 school year and in all
+169 subsequent school years.
+170 16. This section shall not apply to virtual instruction programs operating under
+171 the provisions of section 161.670.
+186.085. The literacy advisory council established under section 186.080 shall
+2 provide advice on the inclusion of instruction and assessment of cursive writing and
+3 reading, including the optimal role for the use of cursive writing and reading in
+4 promoting literacy for all students. Such advice shall include recommendations for a
+5 related model policy on cursive.
+186.095. 1. The commissioner of education shall establish a "Framework on
+2 Classroom Use of Screens Council" or "FOCUS Council". The council shall consist of
+3 the commissioner, or the commissioner's designee, who shall serve as chair of the
+4 council, while the other members of the council shall be appointed as specified in this
+5 subsection and shall include the following:
+6 (1) One parent of a child currently enrolled in kindergarten through grade five
+7 selected by the president pro tempore of the senate;
+8 (2) One parent of a child currently enrolled in kindergarten through grade five
+9 selected by the speaker of the house of representatives;
+10 (3) One education professional selected by the state board of education from
+11 names submitted to it by the professional teachers' organizations of the state;
+12 (4) One education professional selected by a statewide association of Missouri
+13 school boards;
+14 (5) One education professional selected by the state board of education from
+15 names submitted to it by a statewide coalition of school administrators;
+16 (6) Two education professionals selected by the president pro tempore of the
+17 senate in addition to the member selected under subdivision (1) of this subsection;
+18 (7) Two education professionals selected by the speaker of the house of
+19 representatives in addition to the member selected under subdivision (2) of this
+20 subsection;
+21 (8) One education professional selected by the governor;
+22 (9) One education professional selected by the lieutenant governor;
+23 (10) One education professional selected by the commissioner of higher
+24 education;
+
+HB 751 7
+25 (11) One education professional selected by the state board of education from
+26 names submitted to it by nationally recognized career and technical education student
+27 organizations in Missouri;
+28 (12) One education professional selected by the state board of education from
+29 names submitted to it by heads of state-approved baccalaureate-level teacher
+30 preparation programs located in Missouri;
+31 (13) A pediatric mental health professional or board-certified behavioral analyst
+32 licensed in the state, preferably with experience in technology and behavioral responses,
+33 selected by the speaker of the house of representatives; and
+34 (14) A medical professional with expertise in child health and development
+35 selected by the governor.
+36 2. The department of elementary and secondary education shall provide
+37 necessary staff and resources for the work of the advisory council.
+38 3. (1) The council shall meet at least four times in its initial year and at least
+39 twice per year thereafter to conduct a comprehensive survey and analysis of screen time
+40 and instructional technology use in public schools and to review best practices regarding
+41 screen use and the use of technology in instruction and related policy provisions. Items
+42 and information related to such best practices and policies shall include, but not be
+43 limited to:
+44 (a) Impacts on educational outcomes;
+45 (b) Impacts on behavioral and disciplinary outcomes;
+46 (c) Impacts on special education;
+47 (d) Impacts on early childhood brain development, including reading and
+48 writing skills;
+49 (e) The deterioration of student competency in reading, writing, arithmetic, and
+50 science;
+51 (f) The need to strengthen human connection in classrooms and support healthy,
+52 respectful relationships;
+53 (g) The isolation of students in a digital and virtual world; and
+54 (h) Other such items and information to be determined by the council.
+55 (2) The council shall meet for the first time for purposes of this subsection before
+56 December 1, 2027, and the whole council or a subcommittee thereof shall hold at least
+57 three additional meetings for purposes of this subsection before July 1, 2028.
+58 (3) On or before July 1, 2028, the council shall submit a report containing the
+59 council's actions, findings, recommendations, and policy proposals to the state board of
+60 education, the governor, and the joint committee on education.
+
+HB 751 8
+61 (4) The recommendations shall include a model school board policy on screen
+62 time and instructional technology use. The model policy shall recommend best practices
+63 regarding:
+64 (a) Standards for allowed use of instructional technology in the classroom;
+65 (b) Accommodations for students who demonstrate technology-related learning
+66 difficulties;
+67 (c) Guidelines for allowable use of artificial intelligence in the educational
+68 setting;
+69 (d) Grade-level frameworks for instructional technology;
+70 (e) Student use of manipulatives and traditional materials, as such terms are
+71 defined in section 160.068;
+72 (f) The process for a parent or guardian to obtain information regarding his or
+73 her child's screen time and instructional technology use; and
+74 (g) The process for a parent or guardian to limit or eliminate his or her child's
+75 screen time and instructional technology use.
+76 (5) The recommendations may include suggested changes to state law.
+77 (6) The report shall be presented to the state board of education and to the joint
+78 committee on education in public hearings. The report shall be updated at least every
+79 two years to provide additional information regarding the council's actions,
+80 recommendations, and policy proposals.
+�
