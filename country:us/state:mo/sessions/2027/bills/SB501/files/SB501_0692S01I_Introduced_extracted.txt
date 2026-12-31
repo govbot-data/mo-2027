@@ -1,0 +1,188 @@
+Title: 
+Official Title: 
+Source: versions - 0692S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 501
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+0692S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to the right to repair
+motorcycles, with an effective date.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 one new section, to be known as section 407.645, to read as
+3 follows:
+1 407.645. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Authorized repair provider", an individual or
+4 business who has an arrangement with the original equipment
+5 manufacturer under which the original equipment manufacturer
+6 grants to the individual or business a license to use a
+7 trade name, service mark, or other proprietary identifier
+8 for the purposes of offering the services of diagnosis,
+9 maintenance, or repair of a motorcycle under the name of the
+10 original equipment manufacturer, or other arrangement with
+11 the original equipment manufacturer to offer such services
+12 on behalf of the original equipment manufacturer. An
+13 original equipment manufacturer who offers the services of
+14 diagnosis, maintenance, or repair of its own motorcycle and
+15 who does not have an arrangement with an unaffiliated
+16 individual or business shall be considered an authorized
+17 repair provider with respect to motorcycles;
+
+SB 501 2
+18 (2) "Documentation", any manual, diagram, reporting
+19 output, service code description, schematic diagram,
+20 security codes, passwords, or other guidance or information
+21 used in effecting the services of diagnosis, maintenance, or
+22 repair of a motorcycle;
+23 (3) "Fair and reasonable terms", making available
+24 parts, tools, or documentation as follows:
+25 (a) That documentation is made available by the
+26 original equipment manufacturer at no charge, except when
+27 the documentation is requested in physical printed form, a
+28 charge may be included for the reasonable, actual costs of
+29 preparing and sending the copy;
+30 (b) That tools are made available by the original
+31 equipment manufacturer at no charge and without requiring
+32 authorization or internet access for use or operation of the
+33 tool, or imposing impediments to access or use of the tools
+34 to diagnose, maintain, or repair and enable full
+35 functionality of digital motorcycle equipment, or in a
+36 manner that impairs the efficient and cost-effective
+37 performance of any such diagnosis, maintenance, or repair,
+38 except that when the tool is requested in physical form, a
+39 charge may be included for the reasonable, actual costs of
+40 preparing and sending the tool; and
+41 (c) That parts are made available by the original
+42 equipment manufacturer, either directly or through an
+43 authorized repair provider, to independent repair providers
+44 and owners at costs and terms that are equivalent to the
+45 most favorable costs and terms under which an original
+46 equipment manufacturer offers the parts to an authorized
+47 repair provider and that:
+48 a. Accounts for any discount, rebate, and convenient
+49 and timely means of delivery; means of enabling fully
+
+SB 501 3
+50 restored and updated functionality, rights of use, or other
+51 incentive and preference the original manufacturer offers to
+52 an authorized repair provider; or any additional cost,
+53 burden, or impediment the original equipment manufacturer
+54 imposes on an owner or independent repair provider;
+55 b. Is not conditioned on or imposing a substantial
+56 obligation or restriction that is not reasonably necessary
+57 for enabling the owner or independent repair provider to
+58 engage in the diagnosis, maintenance, or repair of equipment
+59 made by or on behalf of the original equipment manufacturer;
+60 and
+61 c. Is not conditioned on an arrangement with the
+62 original equipment manufacturer;
+63 (4) "Independent repair provider", an individual or
+64 business operating in this state that is unaffiliated with
+65 an original equipment manufacturer that is engaged in the
+66 services of diagnosis, maintenance, or repair of motorcycles;
+67 (5) "Motorcycle", a motorcycle as defined in section
+68 300.010, excluding any equipment not primarily designed for
+69 use on highways;
+70 (6) "Original equipment manufacturer", a business
+71 engaged in the business of selling, leasing, or otherwise
+72 supplying new motorcycles manufactured by, or on behalf of
+73 itself, to any individual or business;
+74 (7) "Owner", an individual or business that owns or
+75 leases a motorcycle purchased or used in this state;
+76 (8) "Part", any replacement part, either new or used,
+77 made available by an original equipment manufacturer for
+78 purposes of effecting the services of maintenance or repair
+79 of a motorcycle manufactured by or on behalf of, sold, or
+80 otherwise supplied by the original equipment manufacturer;
+
+SB 501 4
+81 (9) "Tool", any software program, hardware implement,
+82 or other apparatus used for diagnosis, maintenance, or
+83 repair of a motorcycle, including software or other
+84 mechanisms that provision, program, or pair a new part,
+85 calibrate functionality, or perform any other function
+86 required to bring the product back to fully functional
+87 condition, including any updates;
+88 (10) "Trade secret", the same meaning as such term is
+89 defined in section 417.453.
+90 2. (1) For motorcycles and parts for motorcycles that
+91 are sold or used in this state, an original equipment
+92 manufacturer shall make available to any independent repair
+93 provider and owner of a motorcycle manufactured by or on
+94 behalf of, or sold by such original equipment manufacturer,
+95 on fair and reasonable terms, any documentation, parts, and
+96 tools required for the diagnosis, maintenance, or repair of
+97 such a motorcycle and parts for the motorcycle, inclusive of
+98 any updates to information. The documentation, parts, and
+99 tools shall be made available either directly by the
+100 original equipment manufacturer or via an authorized repair
+101 provider.
+102 (2) For equipment that contains a motorcycle security
+103 lock or other security-related function, the original
+104 equipment manufacturer shall make available to any owner and
+105 independent repair provider, on fair and reasonable terms,
+106 any special documentation, tools, and parts needed to access
+107 and reset the lock or function when disabled in the course
+108 of diagnosis, maintenance, or repair of the motorcycle. The
+109 documentation, tools, and parts may be made available
+110 through appropriate secure-release systems.
+111 3. With respect to equipment that contains an
+112 electronic security lock or other security-related function,
+
+SB 501 5
+113 a manufacturer shall, with fair and reasonable terms and
+114 costs, make available to independent repair providers and
+115 owners any documentation, parts, embedded software,
+116 firmware, or tools, or, with owner authorization, data
+117 needed to reset the lock or function when disabled in the
+118 course of providing services. The manufacturer may make the
+119 documentation, parts, embedded software, firmware, or tools,
+120 or, with owner authorization, data available to independent
+121 repair providers and owners through appropriate secure
+122 release systems.
+123 4. Violation of this section is an unlawful practice
+124 under sections 407.010 to 407.130 of the merchandising
+125 practices act. All remedies, penalties, and authority
+126 granted to the attorney general under sections 407.010 to
+127 407.130 shall be available for the enforcement of this
+128 section.
+129 5. (1) Nothing in this section shall require an
+130 original equipment manufacturer to divulge any trade secret
+131 to any owner or independent service provider.
+132 (2) Nothing in this section shall alter the terms of
+133 any arrangement in force between an authorized repair
+134 provider and an original equipment manufacturer including,
+135 but not limited to, the performance or provision of warranty
+136 or recall repair work by an authorized repair provider on
+137 behalf of an original equipment manufacturer and pursuant to
+138 such arrangement, except that any provision in the terms
+139 that purports to waive, avoid, restrict, or limit the
+140 original equipment manufacturer's obligations to comply with
+141 this section shall be void and unenforceable.
+142 (3) Nothing in this section shall be construed to
+143 require a manufacturer to make available special
+144 documentation, tools, and parts that would disable or
+
+SB 501 6
+145 override antitheft security measures set by the owner of the
+146 product without the owner's authorization.
+147 (4) No original equipment manufacturer or authorized
+148 repair provider shall be liable for any damage or injury
+149 caused to any motorcycle by an independent repair provider
+150 or owner that occurs during the course of repair, diagnosis,
+151 or maintenance.
+152 6. This section shall apply with respect to
+153 motorcycles sold or in use on or after January 1, 2028.
+1 Section B. The enactment of this section shall become
+2 effective on January 1, 2028.
+✓

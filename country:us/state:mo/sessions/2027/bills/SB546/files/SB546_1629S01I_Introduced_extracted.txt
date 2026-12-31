@@ -1,0 +1,1120 @@
+Title: 
+Official Title: 
+Source: versions - 1629S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 546
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR AVERY.
+1629S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 643.300, 643.303, 643.305, 643.310, 643.312, 643.315, 643.320, 643.325,
+643.330, 643.335, 643.337, 643.340, 643.345, 643.350, 643.353, and 643.355, RSMo,
+and to enact in lieu thereof one new section relating to motor vehicle emissions
+inspection requirements.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 643.300, 643.303, 643.305, 643.310,
+2 643.312, 643.315, 643.320, 643.325, 643.330, 643.335, 643.337,
+3 643.340, 643.345, 643.350, 643.353, and 643.355, RSMo, are
+4 repealed and one new section enacted in lieu thereof, to be
+5 known as section 643.300, to read as follows:
+1 643.300. [Sections 643.300 to 643.355 shall be known
+2 as the "Air Quality Attainment Act". The enactment of the
+3 air quality attainment act and any subsequent amendments to
+4 such act are a mandate of the United States Congress under]
+5 Beginning August 28, 2027, motor vehicles in this state
+6 shall not be subject to the vehicle emissions inspection
+7 program or the requirements of the federal Clean Air Act, as
+8 amended, 42 U.S.C. Section 7401, et seq.
+1 [643.303. 1. Beginning September 1, 2007,
+2 emissions inspections required by sections
+3 643.300 to 643.355 shall be conducted through a
+4 decentralized emissions program that meets the
+5 requirements of this section. Prior to
+6 September 1, 2007, the air conservation
+7 commission shall develop a decentralized
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 546 2
+8 emissions inspection program that allows
+9 official inspection stations to conduct on-board
+10 diagnostic emission inspections of 1996 model
+11 year and newer motor vehicles equipped with on-
+12 board diagnostic systems meeting the federal
+13 Environmental Protection Agency On-Board
+14 Diagnostics II (OBDII) standards. The
+15 decentralized emissions inspection program
+16 shall, at a minimum, provide for the following:
+17 (1) The periodic inspection of certain
+18 motor vehicles as required under section 643.315;
+19 (2) The certification and operation of
+20 official emissions inspection stations and the
+21 licensing of emission inspectors;
+22 (3) The testing of motor vehicles through
+23 on-board diagnostic testing technologies;
+24 (4) The training, certification, and
+25 supervision of emission inspectors and other
+26 personnel; and
+27 (5) Procedures for certifying test results
+28 and for reporting and maintaining relevant data
+29 records.
+30 2. In addition to any other criteria
+31 established by the commission under section
+32 643.320 or by rule, the decentralized emissions
+33 inspection program shall allow any official
+34 inspection station located in an area described
+35 in subsection 1 of section 643.305 otherwise
+36 qualified by the Missouri state highway patrol
+37 to conduct motor vehicle safety inspections
+38 under section 307.360 to conduct on-board
+39 diagnostic emission inspections. Any motor
+40 vehicle safety inspection station that desires
+41 to conduct emissions inspections shall submit an
+42 application for a certificate of authorization
+43 to the commission as provided for under section
+44 643.320. Other individuals, corporations, or
+45 entities that do not conduct motor vehicle
+46 safety inspections may conduct emission
+47 inspections provided they meet the
+48 qualifications set forth in sections 643.300 to
+49 643.355 and the rules promulgated by the
+50 commission. Applications shall be made upon a
+51 form designated by the commission and shall
+
+SB 546 3
+52 contain such information as may be required by
+53 the commission. A certificate of authorization
+54 issued under section 643.320 to conduct emission
+55 inspections shall be issued only after the
+56 commission has made a determination that the
+57 applicant's proposed inspection station will be
+58 properly equipped, has the necessary licensed
+59 emission inspectors to conduct inspections, and
+60 meets all other requirements of sections 643.300
+61 to 643.355 or rules promulgated to carry out the
+62 provisions of those sections.
+63 3. The decentralized emissions inspection
+64 program shall allow any official inspection
+65 station that is certified to conduct an on-board
+66 diagnostic emission inspection under sections
+67 643.300 to 643.355 to repair motor vehicles in
+68 order to bring such vehicles into compliance
+69 with sections 643.300 to 643.355, if such
+70 station and personnel meet the qualifications to
+71 conduct emission repairs as set forth in
+72 sections 643.300 to 643.355. An official
+73 emission inspection station may elect to be an
+74 emissions test-only station or may elect to
+75 conduct both emission inspections and repairs.
+76 4. The commission is authorized to begin
+77 certification of official inspection stations
+78 prior to September 1, 2007, in order to
+79 implement the decentralized emissions inspection
+80 program. Prior to January 1, 2007, the
+81 department of natural resources shall issue a
+82 report to the general assembly and the governor
+83 regarding the progress of implementing the
+84 decentralized emissions inspection program. The
+85 report shall include, but not be limited to, a
+86 summary describing how many inspection stations
+87 or individuals the department expects to
+88 participate in the program and how many
+89 inspection stations or individuals will be
+90 qualified by September 1, 2007, to conduct such
+91 emissions inspections.
+92 5. The commission may, as a part of
+93 implementing the decentralized emissions
+94 inspection program, use remote sensing devices
+95 to collect information regarding the vehicle
+
+SB 546 4
+96 fleet emissions characteristics and registration
+97 compliance within the area described in
+98 subsection 1 of section 643.305. The
+99 decentralized emissions inspection program
+100 established by the commission may also include a
+101 clean screen program that utilizes remote
+102 sensing devices. Owners of eligible vehicles
+103 who comply with clean screen/remote sensing
+104 procedures shall be deemed to have complied with
+105 the mandatory inspection requirements for the
+106 next inspection cycle. As used in this
+107 subsection, the term "clean screen program"
+108 shall mean a procedure or system that utilizes
+109 remote sensing technologies to determine whether
+110 a motor vehicle has acceptable emission levels
+111 and then allows the motor vehicle owner to
+112 bypass the emissions inspection test required
+113 under section 643.315.
+114 6. The decentralized emissions inspection
+115 program may include a gas cap pressure test and
+116 a visual inspection component, and such tests
+117 may be included as part of the motor vehicle
+118 safety inspection test under section 307.350.
+119 7. As used in sections 643.300 to 643.355,
+120 "decentralized emissions inspection program"
+121 means an emissions inspection program under
+122 which a certified emissions inspector conducts
+123 emissions inspection testing at an official
+124 inspection station.
+125 8. The decentralized emission inspection
+126 program shall satisfy the requirements
+127 established by regulation of the United States
+128 Environmental Protection Agency.
+129 9. The decentralized emissions inspection
+130 program established by the commission and
+131 sections 643.300 to 643.355 shall not be
+132 construed to be a new program as described in
+133 section 23.253, and the decentralized emissions
+134 inspection program shall not be subject to the
+135 sunset mandate prescribed by sections 23.250 to
+136 23.298.
+137 10. No later than July 1, 2007, the
+138 department of natural resources and the Missouri
+139 highway patrol shall enter into an interagency
+
+SB 546 5
+140 agreement covering all aspects of the
+141 administration and enforcement of sections
+142 643.300 to 643.355.
+143 11. No later than July 1, 2007, the air
+144 conservation commission shall promulgate rules
+145 for the implementation of this section. Any
+146 rule or portion of a rule, as that term is
+147 defined in section 536.010, that is created
+148 under the authority delegated in this section
+149 shall become effective only if it complies with
+150 and is subject to all of the provisions of
+151 chapter 536 and, if applicable, section
+152 536.028. This section and chapter 536 are
+153 nonseverable and if any of the powers vested
+154 with the general assembly under chapter 536 to
+155 review, to delay the effective date, or to
+156 disapprove and annul a rule are subsequently
+157 held unconstitutional, then the grant of
+158 rulemaking authority and any rule proposed or
+159 adopted after August 28, 2006, shall be invalid
+160 and void.
+161 12. Prior to September 1, 2007, the
+162 department of natural resources shall actively
+163 promote participation in the decentralized
+164 emissions inspection program among qualified
+165 motor vehicle dealers, service stations, and
+166 other individuals. After the implementation of
+167 the decentralized emission inspection program,
+168 the department shall monitor participation in
+169 such program. In determining whether there are
+170 a sufficient number of individuals conducting
+171 motor vehicle emission inspections under the
+172 decentralized program, the department shall
+173 attempt to ensure, through promotional efforts,
+174 that no more than twenty percent of all persons
+175 residing in the affected nonattainment area
+176 reside farther than five miles from the nearest
+177 inspection station.]
+1 [643.305. 1. The air conservation
+2 commission shall adopt a state implementation
+3 plan to bring all nonattainment areas of the
+4 state which are located within a city not within
+5 a county, any county with a charter form of
+
+SB 546 6
+6 government and with more than one million
+7 inhabitants, any county with a charter form of
+8 government and with more than two hundred fifty
+9 thousand but fewer than three hundred fifty
+10 thousand inhabitants, any county of the first
+11 classification with more than one hundred ninety-
+12 eight thousand but fewer than one hundred ninety-
+13 nine thousand two hundred inhabitants, and any
+14 county of the first classification with more
+15 than ninety-three thousand eight hundred but
+16 fewer than ninety-three thousand nine hundred
+17 inhabitants into compliance with and to maintain
+18 the National Ambient Air Quality Standards and
+19 any regulations promulgated by the United States
+20 Environmental Protection Agency under the
+21 federal Clean Air Act, as amended, 42 U.S.C.
+22 7401, et seq., on the required date or dates as
+23 such dates are established under the federal
+24 Clean Air Act, as amended, 42 U.S.C. 7401, et
+25 seq., including any extensions authorized
+26 pursuant to that act.
+27 2. The commission shall establish the
+28 amount of emissions reductions required to
+29 achieve the goal established pursuant to
+30 subsection 1 of this section.
+31 3. The department shall establish an air
+32 quality baseline for all nonattainment areas of
+33 the state which are located within a
+34 metropolitan statistical area with a population
+35 of at least one million inhabitants as defined
+36 by the federal Office of Management and Budget
+37 or its successor agency. The air quality
+38 baseline shall include, where practical, actual
+39 air contaminant emissions data and data on the
+40 atmospheric concentrations of pollution and
+41 pollution precursors for all nonattainment areas.
+42 4. The department shall determine the
+43 costs and benefits of alternative reduction
+44 measures including reductions of emissions from
+45 stationary and mobile sources and traffic
+46 control measures. The department of
+47 transportation, regional planning commissions
+48 and metropolitan planning organizations shall
+49 participate with the department and provide
+
+SB 546 7
+50 information necessary to determine the costs and
+51 benefits of emissions reduction measures.
+52 5. The department shall evaluate any motor
+53 vehicle emissions inspection program established
+54 under sections 643.300 to 643.355 and shall
+55 annually include in the report to the commission
+56 and the general assembly required under section
+57 643.192, beginning on January 1, 1996, a
+58 detailed accounting of the inspection costs and
+59 repair costs incurred by vehicle owners and of
+60 the emissions reductions produced or incurred by
+61 the program. The department may use a
+62 representative sample of vehicles to provide a
+63 statistically valid estimate of the repair costs
+64 and emissions reductions. The report shall also
+65 include a recommendation to the general assembly
+66 on whether the emissions inspection program
+67 should be continued, modified or terminated.
+68 6. The department shall establish a
+69 program of public information and education to
+70 educate the citizens of the state about the
+71 costs and benefits associated with reaching
+72 attainment of the National Ambient Air Quality
+73 Standards and the costs and benefits of all
+74 measures which are considered to attain those
+75 standards. This shall be done prior to the
+76 commission's action under subsection 1 of this
+77 section.]
+1 [643.310. 1. The commission may, by rule,
+2 establish a decentralized motor vehicle
+3 emissions inspection program pursuant to
+4 sections 643.300 to 643.355 for any portion of a
+5 nonattainment area located within the area
+6 described in subsection 1 of section 643.305.
+7 The decentralized motor vehicle emissions
+8 inspection program shall be implemented and
+9 applied in the same manner throughout every
+10 portion of a nonattainment area located within
+11 the area described in subsection 1 of section
+12 643.305. The commission shall ensure that, for
+13 each nonattainment area, the state
+14 implementation plan established pursuant to
+15 subsection 1 of section 643.305 incorporates and
+
+SB 546 8
+16 receives all applicable credits allowed by the
+17 United States Environmental Protection Agency
+18 for emission reduction programs in other
+19 nonattainment areas of like designation in other
+20 states. The commission shall ensure that
+21 emission reduction amounts established pursuant
+22 to subsection 2 of section 643.305 shall be
+23 consistent with and not exceed the emissions
+24 reduction amounts required by the United States
+25 Environmental Protection Agency for other
+26 nonattainment areas of like designation in other
+27 states. No motor vehicle emissions inspection
+28 program shall be required to comply with
+29 subsection 1 of section 643.305 unless the plan
+30 established thereunder takes full advantage of
+31 any changes in requirements or any agreements
+32 made or entered into by the United States
+33 Environmental Protection Agency and any entity
+34 or entities on behalf of a nonattainment area
+35 concerning compliance with National Ambient Air
+36 Quality Standards of the federal Clean Air Act,
+37 as amended, 42 U.S.C. Section 7401, et seq., and
+38 the regulations promulgated thereunder.
+39 2. (1) The department, with the
+40 cooperation and approval of the commissioner of
+41 administration, shall select a person or persons
+42 to operate an inspection facility or inspection
+43 program pursuant to sections 643.300 to 643.355,
+44 under a bid procedure or under a negotiated
+45 process or a combination thereof based on
+46 criteria and expectations established by the
+47 department. This process may use either a
+48 licensing arrangement or contractual arrangement
+49 with the selected party or parties. The
+50 selection of persons to operate inspection
+51 facilities or inspection programs shall be
+52 exempt from the provisions of all site
+53 procurement laws. Each person who is authorized
+54 to operate a station pursuant to this section
+55 shall be capable of providing adequate and cost-
+56 effective service to customers.
+57 (2) Service management, coordination and
+58 data processing may be provided by the
+59 department or by another person, including a
+
+SB 546 9
+60 contractor or licensee, based upon the most cost-
+61 effective proposal for service.
+62 (3) A license or contract shall be for a
+63 period of up to seven years, consistent with the
+64 provisions of Article IV, Section 28 of the
+65 Missouri Constitution, and licenses or contracts
+66 shall be annually reviewed. A license or
+67 contract may be suspended or revoked if the
+68 licensee or contractor is not meeting the
+69 conditions of sections 643.300 to 643.355, all
+70 applicable rules, the license agreement or
+71 contract as determined by the department. A
+72 licensee or contractor found to have violated
+73 sections 643.300 to 643.355, applicable rules or
+74 the conditions of the license agreement or
+75 contract shall be in violation of section
+76 643.151 and subject to the penalties provided
+77 thereunder.
+78 3. The commission, the department of
+79 economic development and the office of
+80 administration shall, in cooperation with the
+81 minority business advocacy commission, select
+82 the contractor or contractors to provide an
+83 inspection program which satisfies the minimum
+84 requirements of this section in accordance with
+85 the requirements of section 37.014 and chapter
+86 34. The commission, the office of
+87 administration and the department of economic
+88 development, in cooperation with the minority
+89 business advocacy commission, shall ensure
+90 adequate minority business participation in the
+91 selection of the contractor or contractors to
+92 provide an inspection program pursuant to this
+93 section. The commission, the office of
+94 administration and the department of economic
+95 development shall ensure adequate participation
+96 of Missouri businesses in the selection of the
+97 contractor or contractors to provide an
+98 inspection program pursuant to this section.
+99 4. With approval of the commission and
+100 pursuant to rules adopted by the commission, an
+101 organization whose members are motor vehicle
+102 dealers or leasing companies may establish one
+103 or more additional emissions inspection
+
+SB 546 10
+104 facilities, which may be either mobile or
+105 stationary, to be used solely to inspect motor
+106 vehicles owned and held for sale or lease by the
+107 members of the organization. With approval of
+108 the commission and pursuant to rules adopted by
+109 the commission, any person operating a fleet of
+110 motor vehicles may establish one or more
+111 additional emissions inspection facilities,
+112 which may be either mobile or stationary, to be
+113 used solely to inspect motor vehicles owned or
+114 leased and operated by the person establishing
+115 the facility. The inspections performed in
+116 facilities established pursuant to this
+117 subsection shall be performed by a contractor
+118 selected by the commission pursuant to this
+119 section and the contractor performing such
+120 inspections shall be responsible solely to the
+121 department and shall satisfy all applicable
+122 requirements of sections 643.300 to 643.355.
+123 5. If the governor applies to the
+124 administrator of the Environmental Protection
+125 Agency to require federal reformulated gasoline
+126 in nonattainment areas, nothing in sections
+127 643.300 to 643.355 shall prevent the storage of
+128 conventional gasoline in nonattainment areas
+129 which is intended for sale to agricultural,
+130 commercial or retail customers outside said
+131 nonattainment areas subject to reformulated
+132 gasoline.]
+1 [643.312. The air conservation commission
+2 may establish, by rule, a state reformulated
+3 gasoline program to prohibit the sale or
+4 dispensing of conventional gasoline for use in
+5 motor vehicles. If established, such program
+6 shall be implemented and reformulated gasoline
+7 shall be available at the retail level in the
+8 nonattainment area described in section 643.305
+9 by June 1, 1999. The effectiveness of such
+10 program in improving air quality shall be at
+11 least equal to, and cost competitive with, the
+12 federal reformulated gasoline program, 42 U.S.C.
+13 7545. Subject to the conditions of this
+14 section, any reformulated gasoline program
+
+SB 546 11
+15 established pursuant to this section shall not
+16 preclude the use of ethanol.]
+1 [643.315. 1. Except as provided in
+2 sections 643.300 to 643.355, all motor vehicles
+3 which are domiciled, registered or primarily
+4 operated in an area for which the commission has
+5 established a motor vehicle emissions inspection
+6 program pursuant to sections 643.300 to 643.355
+7 shall be inspected and approved prior to sale or
+8 transfer; provided that, if such vehicle is
+9 inspected and approved prior to sale or
+10 transfer, such vehicle shall not be subject to
+11 another emissions inspection for ninety days
+12 after the date of sale or transfer of such
+13 vehicle. In addition, any such vehicle
+14 manufactured as an even-numbered model year
+15 vehicle shall be inspected and approved under
+16 the emissions inspection program established
+17 pursuant to sections 643.300 to 643.355 in each
+18 even-numbered calendar year and any such vehicle
+19 manufactured as an odd-numbered model year
+20 vehicle shall be inspected and approved under
+21 the emissions inspection program established
+22 pursuant to sections 643.300 to 643.355 in each
+23 odd-numbered calendar year. All motor vehicles
+24 subject to the inspection requirements of
+25 sections 643.300 to 643.355 shall display a
+26 valid emissions inspection sticker, and when
+27 applicable, a valid emissions inspection
+28 certificate shall be presented at the time of
+29 registration or registration renewal of such
+30 motor vehicle. The department of revenue shall
+31 require evidence of the safety and emission
+32 inspection and approval required by this section
+33 in issuing the motor vehicle annual registration
+34 in conformity with the procedure required by
+35 sections 307.350 to 307.390 and sections 643.300
+36 to 643.355. The director of revenue may verify
+37 that a successful safety and emissions
+38 inspection was completed via electronic means.
+39 2. The inspection requirement of
+40 subsection 1 of this section shall apply to all
+41 motor vehicles except:
+
+SB 546 12
+42 (1) Motor vehicles with a manufacturer's
+43 gross vehicle weight rating in excess of eight
+44 thousand five hundred pounds;
+45 (2) Motorcycles and motortricycles if such
+46 vehicles are exempted from the motor vehicle
+47 emissions inspection under federal regulation
+48 and approved by the commission by rule;
+49 (3) Model year vehicles manufactured prior
+50 to 1996;
+51 (4) Vehicles which are powered exclusively
+52 by electric or hydrogen power or by fuels other
+53 than gasoline which are exempted from the motor
+54 vehicle emissions inspection under federal
+55 regulation and approved by the commission by
+56 rule;
+57 (5) Motor vehicles registered in an area
+58 subject to the inspection requirements of
+59 sections 643.300 to 643.355 which are domiciled
+60 and operated exclusively in an area of the state
+61 not subject to the inspection requirements of
+62 sections 643.300 to 643.355, but only if the
+63 owner of such vehicle presents to the department
+64 an affidavit that the vehicle will be operated
+65 exclusively in an area of the state not subject
+66 to the inspection requirements of sections
+67 643.300 to 643.355 for the next twenty-four
+68 months, and the owner applies for and receives a
+69 waiver which shall be presented at the time of
+70 registration or registration renewal;
+71 (6) New and unused motor vehicles, of
+72 model years of the current calendar year and of
+73 any calendar year within two years of such
+74 calendar year, which have an odometer reading of
+75 less than six thousand miles at the time of
+76 original sale by a motor vehicle manufacturer or
+77 licensed motor vehicle dealer to the first user;
+78 (7) Historic motor vehicles registered
+79 pursuant to section 301.131;
+80 (8) School buses;
+81 (9) Heavy-duty diesel-powered vehicles
+82 with a gross vehicle weight rating in excess of
+83 eight thousand five hundred pounds;
+84 (10) New motor vehicles that have not been
+85 previously titled and registered, for the four-
+
+SB 546 13
+86 year period following their model year of
+87 manufacture, provided the odometer reading for
+88 such motor vehicles are under forty thousand
+89 miles at their first required biennial safety
+90 inspection conducted under sections 307.350 to
+91 307.390; otherwise such motor vehicles shall be
+92 subject to the emissions inspection requirements
+93 of subsection 1 of this section during the same
+94 period that the biennial safety inspection is
+95 conducted;
+96 (11) Motor vehicles that are driven fewer
+97 than twelve thousand miles between biennial
+98 safety inspections;
+99 (12) Qualified plug-in electric drive
+100 vehicles. For the purposes of this section,
+101 "qualified plug-in electric drive vehicle" shall
+102 mean a plug-in electric drive vehicle that is
+103 made by a manufacturer, has not been modified
+104 from original manufacturer specifications, and
+105 can operate solely on electric power and is
+106 capable of recharging its battery from an on-
+107 board generation source and an off-board
+108 electricity source; and
+109 (13) Motor vehicles over ten years old
+110 that are registered as local commercial motor
+111 vehicles used for farm or farming transportation
+112 operations, as described in section 301.010, or
+113 that are otherwise defined as covered farm
+114 vehicles under federal laws and regulations.
+115 3. The commission may, by rule, allow
+116 inspection reciprocity with other states having
+117 equivalent or more stringent testing and waiver
+118 requirements than those established pursuant to
+119 sections 643.300 to 643.355.
+120 4. (1) At the time of sale, a licensed
+121 motor vehicle dealer, as defined in section
+122 301.550, may choose to sell a motor vehicle
+123 subject to the inspection requirements of
+124 sections 643.300 to 643.355 either:
+125 (a) With prior inspection and approval as
+126 provided in subdivision (2) of this subsection;
+127 or
+
+SB 546 14
+128 (b) Without prior inspection and approval
+129 as provided in subdivision (3) of this
+130 subsection.
+131 (2) If the dealer chooses to sell the
+132 vehicle with prior inspection and approval, the
+133 dealer shall disclose, in writing, prior to
+134 sale, whether the vehicle obtained approval by
+135 meeting the emissions standards established
+136 pursuant to sections 643.300 to 643.355 or by
+137 obtaining a waiver pursuant to section 643.335.
+138 A vehicle sold pursuant to this subdivision by a
+139 licensed motor vehicle dealer shall be inspected
+140 and approved within the one hundred twenty days
+141 immediately preceding the date of sale, and, for
+142 the purpose of registration of such vehicle,
+143 such inspection shall be considered timely.
+144 (3) If the dealer chooses to sell the
+145 vehicle without prior inspection and approval,
+146 the purchaser may return the vehicle within ten
+147 days of the date of purchase, provided that the
+148 vehicle has no more than one thousand additional
+149 miles since the time of sale, if the vehicle
+150 fails, upon inspection, to meet the emissions
+151 standards specified by the commission and the
+152 dealer shall have the vehicle inspected and
+153 approved without the option for a waiver of the
+154 emissions standard and return the vehicle to the
+155 purchaser with a valid emissions certificate and
+156 sticker within five working days or the
+157 purchaser and dealer may enter into any other
+158 mutually acceptable agreement. If the dealer
+159 chooses to sell the vehicle without prior
+160 inspection and approval, the dealer shall
+161 disclose conspicuously on the sales contract and
+162 bill of sale that the purchaser has the option
+163 to return the vehicle within ten days, provided
+164 that the vehicle has no more than one thousand
+165 additional miles since the time of sale, to have
+166 the dealer repair the vehicle and provide an
+167 emissions certificate and sticker within five
+168 working days if the vehicle fails, upon
+169 inspection, to meet the emissions standards
+170 established by the commission, or enter into any
+171 mutually acceptable agreement with the dealer.
+
+SB 546 15
+172 A violation of this subdivision shall be an
+173 unlawful practice as defined in section
+174 407.020. No emissions inspection shall be
+175 required pursuant to sections 643.300 to 643.360
+176 for the sale of any motor vehicle which may be
+177 sold without a certificate of inspection and
+178 approval, as provided pursuant to subsection 2
+179 of section 307.380.]
+1 [643.320. 1. The commission shall
+2 prescribe the standards and equipment necessary
+3 for an official emissions inspection station and
+4 the qualifications for persons who conduct the
+5 inspections, and no applicant for certificate of
+6 authorization to conduct emissions inspections
+7 may be approved to operate an official emissions
+8 inspection station until the applicant meets the
+9 standards and has the required equipment and
+10 qualified inspectors as prescribed by the
+11 commission. An official emissions inspection
+12 station shall maintain liability insurance at
+13 all times to cover possible damage to vehicles
+14 during the inspection process as a condition of
+15 operating an official emissions inspection
+16 station. The commission shall establish
+17 standards and procedures to be followed in the
+18 making of inspections required by sections
+19 643.300 to 643.355 and shall prescribe rules for
+20 the operation of emissions inspection stations.
+21 2. The application for a certificate of
+22 authorization to operate as an official
+23 emissions inspection station shall be made to
+24 the commission on a form furnished by the
+25 commission. The application shall be
+26 accompanied by a fee established by the
+27 commission by rule, but in no case shall the fee
+28 exceed one hundred dollars. The certificate of
+29 authorization shall be renewed annually on the
+30 date of issue. All fees shall be payable to the
+31 director of revenue and shall be deposited by
+32 the director of revenue in the state treasury to
+33 the credit of the Missouri air emission
+34 reduction fund established under section 643.350.
+
+SB 546 16
+35 3. The commission or its designee shall
+36 cause unannounced inspections to be made of the
+37 operation of each emissions inspection station
+38 at least once during each calendar year. The
+39 inspection may include submitting a known high
+40 emission vehicle for inspection without prior
+41 disclosure to the inspection station. At any
+42 time the commission or its designee shall have
+43 reason to believe that any person has violated
+44 any provisions of the provisions of sections
+45 643.300 to 643.355 or the rules promulgated
+46 thereunder, the commission or its designee shall
+47 refuse to issue or shall revoke or suspend any
+48 certificate of authority under this section.
+49 The suspension or revocation of a certificate of
+50 authority shall be in writing to the operator,
+51 inspector, or the person in charge of the
+52 emissions inspection station. Before suspending
+53 or revoking the certificate of authority to
+54 conduct emissions inspections, the commission or
+55 its designee shall serve notice in writing by
+56 certified mail or by personal service to the
+57 inspection station at the operator's address of
+58 record giving the permittee the opportunity to
+59 appear in the office of the commission on a
+60 stated date, not less than ten nor more than
+61 thirty days after the mailing or service of the
+62 notice, for a hearing to show cause why the
+63 inspection station's certificate of authority
+64 should not be suspended or revoked. An
+65 inspection station owner or an inspector may
+66 appear in person or by counsel in the office of
+67 the commission or its designee to show cause why
+68 the proposed suspension or revocation is in
+69 error, or to present any other facts or
+70 testimony that would bear on the final decision
+71 of the commission or its designee. If the
+72 operator, owner, or inspector does not appear on
+73 the stated day after receipt of notice, it shall
+74 be presumed that such party admits the
+75 allegations of fact contained in the hearing
+76 notification letter. The decision of the
+77 commission or its designee may in such case be
+78 based upon the written reports submitted by the
+
+SB 546 17
+79 commission's officers. The order of the
+80 commission, specifying his findings of fact and
+81 conclusions of law, shall be considered final
+82 immediately after receipt of notice thereof by
+83 the inspection station.
+84 4. The department may require emissions
+85 inspection stations to furnish reports, upon
+86 forms furnished by the department for that
+87 purpose, that the department considers necessary
+88 for the administration of sections 643.300 to
+89 643.355.
+90 5. The commission may impose alternative
+91 administrative enforcement mechanisms in lieu of
+92 suspending or revoking a certificate of
+93 authority. Such alternative administrative
+94 enforcement mechanisms may include, but not be
+95 limited to, requiring inspectors to successfully
+96 complete a commission-approved retraining
+97 program. The commission also may require any
+98 individual who has his or her certificate of
+99 authority suspended to undergo remedial
+100 retraining as a condition of removing such
+101 suspension.
+102 6. The commission shall design and furnish
+103 each official emissions inspection station, at
+104 no cost, one official sign made of metal or
+105 other durable material to be displayed in a
+106 conspicuous location to designate the station as
+107 an official emissions inspection station.
+108 Additional signs may be obtained by an official
+109 inspection station for a fee equal to the cost
+110 to the state. Each official emissions
+111 inspection station shall also be supplied with
+112 one or more posters which must be displayed in a
+113 conspicuous location at the place of inspection
+114 and which informs the public that required
+115 repairs or corrections need not be made at the
+116 inspection station.]
+1 [643.325. 1. The commission shall
+2 establish, by rule, an emissions inspection
+3 certificate and an emissions inspection sticker
+4 which indicate that a vehicle has been inspected
+5 and given approval under sections 643.300 to
+
+SB 546 18
+6 643.355. The commission shall also establish,
+7 by rule, requirements for display of the sticker
+8 on a motor vehicle and requirements for the
+9 replacement of a sticker or certificate which
+10 has been lost or stolen. The emissions
+11 inspection certificate and the emissions
+12 inspection sticker shall each bear, in a
+13 conspicuous place, the legend: "This inspection
+14 is mandated by your United States Congress."
+15 2. Each emissions inspection station shall
+16 provide an emissions inspection certificate and
+17 emissions inspection sticker to the owner of a
+18 vehicle which has been inspected and approved
+19 under the emissions inspection program.]
+1 [643.330. 1. An owner whose vehicle
+2 fails, upon inspection, to meet the emissions
+3 standards specified by the commission may have
+4 the vehicle reinspected after making repairs or
+5 adjustments to the vehicle to reduce emissions.
+6 2. No motor vehicle owner shall be charged
+7 an additional emissions inspection fee for one
+8 additional emissions reinspection completed
+9 within twenty consecutive days, excluding
+10 Saturdays, Sundays, and holidays, of the initial
+11 emissions inspection. Such fee only shall be
+12 waived or not charged if the reinspection is
+13 made by the station making the initial
+14 inspection.
+15 3. The inspector shall provide in writing
+16 to the owner of a vehicle which fails, upon
+17 inspection, to meet the emissions standards, the
+18 nature of the vehicle's failure, the components
+19 or equipment responsible for the failure and the
+20 estimated cost of repair to the extent practical
+21 pursuant to rules promulgated by the commission.
+22 4. The department shall cause unannounced
+23 tests of facilities which repair, service or
+24 maintain motor vehicle emissions components and
+25 equipments, including submitting known high
+26 emission vehicles with known defects for repair
+27 without prior disclosure to the repair
+28 facility. Any suspected violations of chapter
+29 407 shall be reported by the department to the
+
+SB 546 19
+30 attorney general who shall institute appropriate
+31 proceedings under sections 407.095 and 407.100
+32 regarding unlawful merchandising practices.]
+1 [643.335. 1. The commission shall
+2 establish, by rule, a waiver amount which shall
+3 be no greater than four hundred and fifty
+4 dollars.
+5 2. The commission shall establish, by
+6 rule, a form and a procedure for verifying that
+7 repair and adjustment was performed on a failing
+8 vehicle prior to the granting of a waiver and
+9 approval.
+10 3. The waiver form established pursuant to
+11 subsection 2 of this section shall be an
+12 affidavit requiring:
+13 (1) A statement signed by the repairer
+14 that the specified work was done and stating the
+15 itemized charges for the work; and
+16 (2) A statement signed by the commission
+17 or designee that an inspection of the vehicle
+18 verified, to the extent practical, that the
+19 specified work was done. An inspection to
+20 verify whether repair work was performed or not
+21 shall not be conducted by the same inspection
+22 station, inspector, or affiliate that performed
+23 the repair work.
+24 4. A vehicle which fails upon reinspection
+25 to meet the emissions standards specified by the
+26 commission shall have the emissions standards
+27 waived and receive approval only if the owner
+28 furnishes a complete, signed affidavit
+29 satisfying the requirements of subsection 3 of
+30 this section and the cost of the parts, repairs
+31 and adjustment work performed is equal to or
+32 greater than the waiver amount established by
+33 the commission. Costs for repair work may only
+34 be included toward reaching the waiver amount if
+35 the repairs are performed by a recognized repair
+36 technician. As used in this section, a
+37 "recognized repair technician" means a repair
+38 technician who has obtained and possesses valid
+39 A6, A8, and L1 certifications from the National
+40 Institute for Automotive Service Excellence.
+
+SB 546 20
+41 5. No cost for parts, repairs or
+42 adjustments shall be included toward reaching
+43 the waiver amount if such costs are covered by
+44 an emission control performance warranty
+45 provided by the manufacturer at no additional
+46 cost to the vehicle owner unless the vehicle
+47 owner provides, with the affidavit, a written
+48 denial of warranty remedy from the motor vehicle
+49 manufacturer, dealer or other person providing
+50 the warranty.
+51 6. No cost for parts, repairs or
+52 adjustments shall be included toward reaching
+53 the waiver amount if such costs are required to
+54 correct the effects of tampering with emissions
+55 systems or air pollution control devices.
+56 7. Notwithstanding subsection 1 of this
+57 section, the waiver amount for an owner that
+58 performs repair work on his or her own vehicle
+59 shall be four hundred dollars, provided that the
+60 cost of the parts utilized by the owner to
+61 perform the repair is equal to or greater than
+62 four hundred dollars. The types of parts that
+63 shall account toward the waiver amount described
+64 in this subsection shall include only emission
+65 control components described in 40 CFR Section
+66 51.360, as amended. The cost for labor
+67 performed by the owner shall not count toward
+68 the waiver limit. The commission shall
+69 establish, by rule, a waiver form for repair
+70 work performed by a vehicle owner. Such form
+71 shall include, but not be limited to:
+72 (1) A statement signed by the owner that
+73 the owner expended a minimum of four hundred
+74 dollars on qualified emission control components
+75 and that the owner installed such components; and
+76 (2) A statement signed by the commission
+77 or its designee that an inspection of the
+78 vehicle verified, to the extent practical, that
+79 the qualified components were installed.
+80 The owner also shall submit all original
+81 receipts for emission-related parts.
+82 8. The commission may establish, by rule,
+83 a waiver amount which may be lower for owners
+84 who provide reasonable and reliable proof to the
+
+SB 546 21
+85 commission that the owner is financially
+86 dependant solely on state and federal disability
+87 benefits and other public assistance programs.
+88 Such proof shall be submitted to the commission
+89 thirty calendar days prior to each subsequent
+90 emissions inspection before the lowered waiver
+91 amount is allowed. For the purposes of this
+92 section, "reasonable and reliable proof" shall
+93 mean government-issued documentation providing
+94 explanation of said customer's disability and
+95 financial assistance with regard to personal
+96 income.]
+1 [643.337. 1. The department of natural
+2 resources and the state highway patrol shall
+3 provide oversight for the vehicle emissions
+4 inspection program, including oversight of the
+5 repair services provided by recognized repair
+6 technicians for such vehicles. The department
+7 and highway patrol may promulgate joint rules
+8 for the implementation of this subsection.
+9 2. Beginning October 1, 2008, and every
+10 October first thereafter, the department and the
+11 highway patrol shall jointly submit an annual
+12 report to the general assembly detailing the
+13 oversight measures implemented for the program
+14 and data collected regarding compliance and
+15 incidents of fraud, and any recommendations for
+16 improvements to the program, including but not
+17 limited to statutory and regulatory changes.
+18 3. Any rule or portion of a rule, as that
+19 term is defined in section 536.010, that is
+20 created under the authority delegated in this
+21 section shall become effective only if it
+22 complies with and is subject to all of the
+23 provisions of chapter 536 and, if applicable,
+24 section 536.028. This section and chapter 536
+25 are nonseverable and if any of the powers vested
+26 with the general assembly pursuant to chapter
+27 536 to review, to delay the effective date, or
+28 to disapprove and annul a rule are subsequently
+29 held unconstitutional, then the grant of
+30 rulemaking authority and any rule proposed or
+
+SB 546 22
+31 adopted after August 28, 2006, shall be invalid
+32 and void.]
+1 [643.340. 1. For the purpose of obtaining
+2 an emissions inspection only, a vehicle may be
+3 lawfully operated over the most direct route
+4 between the owner's usual domicile and an
+5 inspection station of the owner's choice,
+6 notwithstanding that the vehicle does not have a
+7 current state registration license.
+8 2. A vehicle may be lawfully operated from
+9 an emissions inspection station to another place
+10 for the purpose of making repairs and back to
+11 the emissions inspection station,
+12 notwithstanding that the vehicle does not have a
+13 current state registration license.
+14 3. For the purpose of obtaining an
+15 emissions inspection only, a vehicle may be
+16 lawfully operated for thirty days beyond the
+17 vehicle's registration expiration,
+18 notwithstanding that the vehicle does not have a
+19 current state registration license, if the
+20 vehicle is being driven to reset the vehicle's
+21 readiness monitors to pass the on-board
+22 diagnostic (OBD) emission inspection described
+23 in section 643.303. Vehicle operators shall
+24 keep a copy of the most recent failing OBD test
+25 results with them to present to law enforcement
+26 officers while they are operating the vehicle to
+27 reset the vehicle's readiness monitors. The
+28 late registration penalty fee described in
+29 section 301.050 shall still apply if the vehicle
+30 is registered after its current registration
+31 expires.]
+1 [643.345. In the year in which an
+2 emissions inspection is required under section
+3 643.315, a certificate of registration for a
+4 motor vehicle shall not be transferred, renewed
+5 or issued unless the application for the
+6 transfer, renewal or issuance is accompanied by
+7 a current emissions inspection certificate
+8 issued not more than sixty days prior to the
+9 date of application, except that the director of
+10 revenue shall renew a vehicle's certificate of
+
+SB 546 23
+11 registration without a current emissions
+12 inspection certificate accompanying the
+13 application if satisfactory documentary evidence
+14 is presented at the time of application that the
+15 registration being renewed was properly
+16 transferred within a six-month period prior to
+17 the expiration of the registration.]
+1 [643.350. 1. A fee, not to exceed twenty-
+2 four dollars, may be charged for an emissions
+3 inspection conducted under the emissions
+4 inspection program established pursuant to
+5 sections 643.300 to 643.355.
+6 2. The fee shall be conspicuously posted
+7 on the premises of each emissions inspection
+8 station.
+9 3. The commission shall establish, by
+10 rule, the portion of the fee amount to be
+11 remitted by the emission inspection station to
+12 the director of revenue and the number of days
+13 allowed for remitting fees.
+14 4. The official emission inspection
+15 station shall remit the portion of fees
+16 collected, as established by the commission
+17 pursuant to this section, to the state treasurer
+18 within the time period established by the
+19 commission. The state treasurer shall deposit
+20 the fees received in the state treasury to the
+21 credit of the "Missouri Air Emission Reduction
+22 Fund", which is hereby created. Moneys in the
+23 fund shall, subject to appropriation, be
+24 expended for the administration and enforcement
+25 of sections 643.300 to 643.355 by the department
+26 of natural resources, the Missouri highway
+27 patrol, and other appropriate agencies. Any
+28 balance in the fund at the end of the biennium
+29 shall remain in the fund and shall not be
+30 subject to the provisions of section 33.080.
+31 All interest earned by moneys in the fund shall
+32 accrue to the fund.
+33 5. In addition to funds from the Missouri
+34 air emission reduction fund, costs of capital or
+35 operations may be supplemented, upon
+36 appropriation, from the general revenue fund,
+
+SB 546 24
+37 the state highway department fund, federal funds
+38 or other funds available for that purpose.]
+1 [643.353. Beginning January 15, 2008, and
+2 annually thereafter, the department of natural
+3 resources shall submit a report to the governor
+4 and general assembly that describes the overall
+5 effectiveness of the decentralized emissions
+6 inspection program. Such report shall be based
+7 upon the latest available data, including data
+8 derived from EPA model analysis. The report
+9 shall contain an interpretative analysis
+10 detailing whether or not the ambient air quality
+11 achieved by the decentralized emissions
+12 inspection program exceeds the ambient air
+13 quality achieved by the current centralized
+14 emissions inspection program.]
+1 [643.355. 1. Any person who knowingly
+2 misrepresents himself or herself as an official
+3 emissions inspection station or an inspector or
+4 a recognized repair technician is guilty of a
+5 class C misdemeanor for the first offense and a
+6 class B misdemeanor for any subsequent offense.
+7 Any person who is found guilty or who has
+8 pleaded guilty to a violation of this subsection
+9 shall be considered to have committed an offense
+10 for the purposes of this subsection.
+11 2. Any person who knowingly manufactures,
+12 conveys or possesses any counterfeit or
+13 illegally obtained emissions inspection
+14 certificate or a counterfeit or illegally
+15 obtained emissions inspection sticker is guilty
+16 of a class C misdemeanor for the first offense
+17 and a class B misdemeanor for any subsequent
+18 offense. Any person who is found guilty or who
+19 has pleaded guilty to a violation of this
+20 subsection shall be considered to have committed
+21 an offense for the purposes of this subsection.
+22 3. Any person who knowingly displays or
+23 permits to be displayed, on any motor vehicle
+24 owned by such person, any counterfeit or
+25 illegally obtained emissions inspection sticker
+26 is guilty of an infraction.
+
+SB 546 25
+27 4. Any person who knowingly uses any
+28 counterfeit or illegally obtained emissions
+29 inspection certificate for the purpose of
+30 obtaining any motor vehicle registration is
+31 guilty of an infraction for the first offense, a
+32 class C misdemeanor for the second offense and a
+33 class B misdemeanor for any subsequent offense.
+34 5. Any person who knowingly operates a
+35 motor vehicle required to be inspected and
+36 approved pursuant to sections 643.300 to 643.355
+37 without displaying a valid emissions inspection
+38 sticker as required pursuant to section 643.315
+39 is guilty of an infraction for the first
+40 offense, a class C misdemeanor for the second
+41 offense and a class B misdemeanor for any
+42 subsequent offense.
+43 6. Except as otherwise provided in this
+44 section, any person who violates a requirement
+45 of sections 643.300 to 643.355 or a rule
+46 promulgated to enforce sections 643.300 to
+47 643.355 is guilty of an infraction.
+48 7. The superintendent of the highway
+49 patrol may seize documents which the
+50 superintendent suspects are counterfeit or
+51 illegally obtained in violation of this section
+52 for the purpose of enforcing this section. Any
+53 person who violates any procedural requirement
+54 of sections 643.300 to 643.355 is subject to a
+55 fine, and such fine shall be not less than five
+56 times the amount of the fee charged pursuant to
+57 section 643.350 or one hundred dollars,
+58 whichever is greater, if the violation is
+59 intentional or one involving gross negligence.]
+✓

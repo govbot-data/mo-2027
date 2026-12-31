@@ -1,0 +1,594 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 512
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HINMAN.
+1154H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 375.772, 375.773, 375.775, 382.190, and 382.195, RSMo, and to enact in
+lieu thereof six new sections relating to guaranty associations, with penalty
+provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 375.772, 375.773, 375.775, 382.190, and 382.195, RSMo, are
+2 repealed and six new sections enacted in lieu thereof, to be known as sections 375.772,
+3 375.773, 375.775, 375.1231, 382.190, and 382.195, to read as follows:
+375.772. 1. There is created a nonprofit unincorporated legal entity to be known as
+2 the "Missouri Property and Casualty Insurance Guaranty Association", hereinafter referred to
+3 as "association". All member insurers shall be and remain members of the association as a
+4 condition of their authority to transact insurance in this state. The association shall perform
+5 its functions under a plan of operation and through a board of directors established by section
+6 375.776.
+7 2. As used in sections 375.771 to 375.779, the following terms mean:
+8 (1) "Account", any one of the four accounts established by section 375.773;
+9 (2) "Affiliate", a person who directly or indirectly through one or more intermediaries
+10 controls, is controlled by, or is under common control with another person;
+11 (3) "Affiliate of an insolvent insurer", a person who directly or indirectly through one
+12 or more intermediaries controls, is controlled by, or is under common control with an
+13 insolvent insurer on December thirty-first of the year immediately preceding the date the
+14 insurer becomes an insolvent insurer;
+15 (4) "Association", the Missouri property and casualty insurance guaranty association;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 512 2
+16 (5) "Claimant", any insured making a first-party claim or any person instituting a
+17 liability claim, provided that no person who is an affiliate of the insolvent insurer may be a
+18 claimant;
+19 (6) "Control", the possession, direct or indirect, of the power to direct or cause the
+20 direction of the management and policies of a person, whether through the ownership of
+21 voting securities, by contract other than a commercial contract for goods or nonmanagement
+22 services, or otherwise, unless the power is the result of an official position with the corporate
+23 office held by the person. Control shall be presumed to exist if any person, directly or
+24 indirectly, owns, controls, holds the power to vote, or holds proxies representing ten percent
+25 or more of the voting securities of any other person. Such presumption may be rebutted by a
+26 showing that control does not exist in fact;
+27 (7) "Covered claim", an unpaid claim including those for unearned premiums,
+28 presented by a claimant within the time specified in accordance with subsection 1 and
+29 subdivision (2) of subsection 2 of section 375.775, and is for a loss arising out of and is within
+30 the coverage of an insurance policy to which sections 375.771 to 375.779 apply made by a
+31 person insured under such policy or by a person suffering injury or for which a person insured
+32 under such policy is legally liable, if:
+33 (a) The policy is issued by a member insurer [and such member insurer] that
+34 becomes an insolvent insurer after August 28, 2004; [and]
+35 (b) The claimant or insured is a resident of this state at the time of the insured event,
+36 or the claim is a first-party claim by an insured for damage to property and the property from
+37 which the claim arises is permanently located in this state or in the case of an unearned
+38 premium, the policyholder is a resident of this state at the time the policy is issued. The
+39 residency of the claimant, insured, or policyholder, other than an individual, is the state in
+40 which its principal place of business is located at the time of the insured event;
+41 (c) The claim obligation arose under an insurance policy issued by a member
+42 insurer that is allocated, transferred, merged into, novated, assumed by, or otherwise
+43 made the sole responsibility of a member or nonmember insurer, if:
+44 a. The original member insurer has no remaining obligations on the policy after
+45 the transfer;
+46 b. A final order of liquidation with a finding of insolvency has been entered
+47 against the insurer that assumed the member's coverage obligations by a court of
+48 competent jurisdiction in the insurer's state of domicile;
+49 c. The claim would have been a covered claim if the claim had remained the
+50 responsibility of the original member insurer and the order of liquidation had been
+51 entered against the original member insurer, with the same claim submission date and
+52 liquidation date; and
+
+HB 512 3
+53 d. The member's coverage obligations were assumed by a nonmember insurer
+54 and the transaction received prior regulatory or judicial approval; and
+55 (d) "Covered claim" shall not include:
+56 a. Any amount awarded as punitive or exemplary damages, or which is a fine or
+57 penalty;
+58 b. Any amount sought as a return of premium under any retrospective rating plan; or
+59 c. Any amount due any reinsurer, insurer, insurance pool, or underwriting association,
+60 health maintenance organization, hospital plan corporation, health services corporation, or
+61 self-insurer as subrogation recoveries, reinsurance recoveries, contribution, indemnity, or
+62 otherwise. To the extent of any amount due any reinsurer, insurer, insurance pool, or
+63 underwriting association, health maintenance organization, hospital plan corporation, health
+64 services corporation, or self-insurer as subrogation recoveries or otherwise there shall be no
+65 right of recovery by any person against a tort-feasor insured of an insolvent insurer, except
+66 that such limitation shall not apply with respect to those amounts that exceed the limits of the
+67 policy issued such tort-feasor by the insolvent insurer;
+68 d. A claim by or against an insured of an insolvent insurer, if such insured has a net
+69 worth of more than twenty-five million dollars on the later of the end of the insured's most
+70 recent fiscal year or the December thirty-first of the year next preceding the date the insurer
+71 becomes an insolvent insurer; provided that an insured's net worth on such date shall be
+72 deemed to include the aggregate net worth of the insured and all of its affiliates as calculated
+73 on a consolidated basis;
+74 e. Any first-party claim by an insured which is an affiliate of the insolvent insurer;
+75 f. Supplementary payment obligations incurred prior to the final order of liquidation,
+76 including but not limited to adjustment fees and expenses, fees for medical cost containment
+77 services, including but not limited to medical case management fees, attorney's fees and
+78 expenses, court costs, penalties, and bond premiums;
+79 g. Any claims for interest;
+80 h. Any amount that constitutes a portion of a covered claim that is within an insured's
+81 deductible or self-insured retention;
+82 i. Any fee or other amount sought by or on behalf of an attorney or other provider of
+83 goods or services retained by an insured or claimant in connection with the assertion or
+84 prosecuting of any claim, covered or otherwise, against the association;
+85 j. Any amount that constitutes a claim under a policy, except in the case of a claim for
+86 benefits under workers' compensation coverage, issued by an insolvent insurer with a
+87 deductible or self-insured retention of three hundred thousand dollars or more. However,
+88 such a claim shall be considered a covered claim, if, as of the deadline set forth for the filing
+
+HB 512 4
+89 of claims against the insolvent insurer or its liquidator, the insured is a debtor under 11 U.S.C.
+90 Section 701, et seq.;
+91 k. Any amount to the extent that it is covered by any insurance that is available to the
+92 claimant or the insured, whether such other insurance is primary, pro rata, or excess. In all
+93 such instances, the association's obligations to the insured or claimant shall not be deemed to
+94 be other insurance;
+95 (8) "Cybersecurity insurance", includes first-party and third-party coverage in
+96 a policy or endorsement written on a direct or admitted basis for losses and loss
+97 mitigation arising out of or relating to data privacy breaches, unauthorized information
+98 network security intrusions, computer viruses, ransomware, cyber extortion, identity
+99 theft, and similar exposures;
+100 (9) "Insolvent insurer", an insurer licensed to transact insurance in this state, either at
+101 the time the policy was issued or when the insured event occurred, and against whom a final
+102 order of liquidation with a finding of insolvency has been entered by a court of competent
+103 jurisdiction in the insurer's state of domicile or of this state under the provisions of sections
+104 375.950 to 375.990 or sections 375.1150 to 375.1246, and which such order of liquidation has
+105 not been stayed or been the subject of a writ of supersedeas or other comparable order;
+106 [(9)] (10) "Insured", any named insured, additional insured, vendor, lessor, or any
+107 other party identified as an insured under the policy;
+108 [(10)] (11) "Member insurer", any person who writes any kind of insurance to which
+109 sections 375.771 to 375.779 apply, including the exchange of reciprocal or interinsurance
+110 contracts, and possesses a certificate of authority to transact the business of insurance in this
+111 state issued by the director of the department of commerce and insurance. Whether or not
+112 approved by the director of the department of commerce and insurance for the placing of lines
+113 of insurance by producers so authorized under the provisions of chapter 384, an insurance
+114 company not licensed to do business in this state shall not be a member insurer. Missouri
+115 mutual and extended Missouri mutual insurance companies doing business under chapter 380
+116 shall be considered member insurers for the purposes of sections 375.771 to 375.779, and a
+117 special account shall be established applicable only to such companies;
+118 [(11)] (12) "Net direct written premiums", direct gross premiums written in this state
+119 on insurance policies to which sections 375.771 to 375.779 apply, less return premiums
+120 thereon and dividends paid or credited to policyholders on such direct business. "Net direct
+121 written premiums" does not include premiums on contracts between insurers or reinsurers;
+122 [(12)] (13) "Net worth", the total assets of a person less the total liabilities against
+123 those assets. Where the person is one who prepares an annual report to shareholders such
+124 report for the fiscal year immediately preceding the date of insolvency of the insurance carrier
+125 shall be used to determine net worth. If the person is one who does not prepare such an
+
+HB 512 5
+126 annual report, but does prepare an annual financial report for management which reflects net
+127 worth, then such report for the fiscal year immediately preceding the date of insolvency of the
+128 insurance carrier shall be used to determine net worth;
+129 [(13)] (14) "Ocean marine insurance" includes marine insurance that insures against
+130 maritime perils or risks and other related perils or risks which are usually insured against by
+131 traditional marine insurance, such as hull and machinery, marine builders' risks, and marine
+132 protection and indemnity. Such perils and risks insured against include, without limitation,
+133 loss, damage, or expense or legal liability of the insured arising out of an incident related to
+134 ownership, operation, chartering, maintenance, use, repair, or construction of any vessel,
+135 craft, or instrumentality in use in ocean or inland waters for commercial purposes, including
+136 liability of the insured for personal injury, illness, or death for loss or damage to the property
+137 of the insured or another person;
+138 [(14)] (15) "Person", any individual, corporation, partnership, association or
+139 voluntary organization, municipality, or political subdivision;
+140 [(15)] (16) "Political subdivision", the same meaning as such term is defined in
+141 section 70.210;
+142 [(16)] (17) "Self-insurer", a person that covers its liability through a qualified
+143 individual or group self-insurance program or any other formal program created for the
+144 specific purpose of covering liabilities typically covered by insurance. Self-insurer does not
+145 include the Missouri private sector individual self-insurers guaranty corporation created
+146 pursuant to [section] sections 287.860[, et seq] to 287.886.
+375.773. 1. For purposes of administration and assessment, the association shall be
+2 divided into four separate accounts:
+3 (1) The workers' compensation insurance account;
+4 (2) The automobile insurance account;
+5 (3) The Missouri mutual and extended Missouri mutual insurance company account;
+6 and
+7 (4) The account for all other insurance to which sections 375.771 to 375.779 apply.
+8 2. Sections 375.771 to 375.779 shall apply to all kinds of direct insurance, but shall
+9 not be applicable to the following:
+10 (1) Life, annuity, accident, and health or disability insurance;
+11 (2) Mortgage guaranty, financial guaranty, or other forms of insurance offering
+12 protection against investment risk;
+13 (3) Fidelity or surety bonds, or any other bonding obligations;
+14 (4) Credit insurance, vendors' single-interest insurance, or collateral protection
+15 insurance, or any similar insurance protecting the interest of a creditor arising out of a
+16 creditor-debtor transaction;
+
+HB 512 6
+17 (5) Insurance of warranties or service contracts, including insurance that provides for
+18 the repair, replacement, or service of goods or property, or indemnification for repair,
+19 replacement, or service for the operational or structural failure of the goods or property due to
+20 a defect in material, workmanship, or normal wear and tear, or provides reimbursement for
+21 the liability incurred by the issuers of agreements or service contracts that provide such
+22 benefits but excluding coverage that may be included in a cybersecurity insurance
+23 policy;
+24 (6) Title insurance;
+25 (7) Ocean marine insurance;
+26 (8) Any transaction or combination of transactions between a person, including
+27 affiliates of such person, and an insurer, including affiliates of such insurer, which involves
+28 the transfer of investment or credit risk unaccompanied by the transfer of insurance risk;
+29 (9) That portion of any insurance provided or guaranteed by any government; or
+30 (10) Insurance written by a company formed and operating under sections 383.010 to
+31 383.040.
+375.775. 1. The association shall be obligated to the extent of the covered claims
+2 existing prior to the date of a final order of liquidation or a judicial determination by a court
+3 of competent jurisdiction in the insurer's domiciliary state that an insolvent insurer exists and
+4 arising within thirty days from the date or at the time of the first such order or determination,
+5 or before the policy expiration date if less than thirty days after such date, or before or at the
+6 time the insured replaces the policy or causes its cancellation, if he does so within thirty days
+7 of such date. Such obligation shall be satisfied by paying to the claimant an amount as
+8 follows:
+9 (1) The full amount of a covered claim for benefits under workers' compensation
+10 insurance coverage;
+11 (2) An amount not exceeding twenty-five thousand dollars per policy for a covered
+12 claim for the return of unearned premium;
+13 (3) An amount not exceeding [three] five hundred thousand dollars per claim for all
+14 other covered claims.
+15 2. In no event shall the association be obligated to pay an amount in excess of five
+16 hundred thousand dollars for all first-party and third-party claims under a policy or
+17 endorsement that provides, or is deemed to provide, cybersecurity insurance coverage
+18 that arises out of or is related to a single insured event, regardless of the number of
+19 claims made or the number of claimants. The association may, at its sole discretion and
+20 without any ongoing duty to do so, pay any cybersecurity insurance obligations covered
+21 under a policy or endorsement of an insolvent company for a high net worth insured or
+22 third-party claimant. In such case, the association shall recover from the high net worth
+
+HB 512 7
+23 insured or third-party claimant all amounts paid on their behalf, all allocated claim-
+24 adjusted expenses related to such claims, the association's attorney's fees, and all court
+25 costs in any action necessary to collect the full reimbursement amount due to the
+26 association under this section.
+27 3. In no event shall the association be obligated to an insured or claimant in an
+28 amount in excess of the face amount or the limits of the policy from which a claim arises or
+29 be obligated for the payment of unearned premium in excess of the amount of twenty-five
+30 thousand dollars, or to an insured or claimant on any covered claim until it receives
+31 confirmation from the receiver or liquidator of an insolvent insurer that the claim is within the
+32 coverage of an applicable policy of the insolvent insurer, except that within the sole discretion
+33 of the association, if the association deems it has sufficient evidence from other sources,
+34 including any claim forms which may be propounded by the association, that the claim is
+35 within the coverage of an applicable policy of the insolvent insurer, it shall proceed to process
+36 the claim, pursuant to its statutory obligations, without such confirmation by the receiver or
+37 liquidator:
+38 (1) All covered claims shall be filed with the association on the claim information
+39 form required by this subdivision no later than the final date first set by the court for the filing
+40 of claims against the liquidator or receiver of an insolvent insurer, except that if the time first
+41 set by the court for filing claims is one year or less from the date of insolvency, and an
+42 extension of the time to file claims is granted by the court, claims may be filed with the
+43 association no later than the new date set by the court or within one year of the date of
+44 insolvency, whichever first occurs. In no event shall the association be obligated on a claim
+45 filed after such date or on one not filed on the required form. A claim information form shall
+46 consist of a statement verified under oath by the claimant which includes all of the following:
+47 (a) The particulars of the claim;
+48 (b) A statement that the sum claimed is justly owing and that there is no setoff,
+49 counterclaim, or defense to said claim;
+50 (c) The name and address of the claimant and the attorney who represents the
+51 claimant, if any; and
+52 (d) If the claimant is an insured, that the insured's net worth did not exceed twenty-
+53 five million dollars on the date the insurer became an insolvent insurer.
+54
+55 The association may require that a prescribed form be used and may require that other
+56 information and documents be included. A covered claim shall not include any claim not
+57 described in a timely filed claim information form even though the existence of the claim was
+58 not known to the claimant at the time a claim information form was filed;
+
+HB 512 8
+59 (2) In the case of claims arising from a member insurer subject to a final order of
+60 liquidation issued on or after September 1, 2000, the provisions of subdivision (1) of this
+61 subsection [2 of this section] shall not apply and in lieu thereof, such claims shall be governed
+62 by this subdivision. All covered claims shall be filed with the association, liquidator or
+63 receiver. Notwithstanding any other provisions of sections 375.771 to 375.779, a covered
+64 claim shall not include a claim filed after the earlier of eighteen months after the date of the
+65 order of liquidation, or the final date set by the court for the filing of claims against the
+66 liquidator or receiver of an insolvent insurer. The association may require that other
+67 information and documents be included in confirming the existence of a covered claim or in
+68 determining eligibility of any claimant. Such information may include, but is not limited to:
+69 (a) The particulars of the claim;
+70 (b) A statement that the sum claimed is justly owing and that there is no setoff,
+71 counterclaim, or defense to said claim;
+72 (c) The name and address of the claimant and the attorney who represents the
+73 claimant, if any; and
+74 (d) A verification under oath of such requested information.
+75
+76 In no event shall the association be obligated on a claim filed with the association, liquidator
+77 or receiver for protection afforded under the insured's policy for incurred but not reported
+78 losses. A covered claim shall not include any claim that is not filed prior to the final date for
+79 filing claims, even though the existence of the claims was not known to the claimant prior to
+80 such final date.
+81 [3.] 4. In the case of claims arising from bodily injury, sickness or disease, the amount
+82 of any such award shall not exceed the claimant's reasonable expenses incurred for necessary
+83 medical, surgical, X-ray, dental services and comparable services for individuals who, in the
+84 exercise of their constitutional rights, rely on spiritual means alone for healing in accordance
+85 with the tenets and practices of a recognized church or religious denomination by a duly
+86 accredited practitioner thereof, including prosthetic devices and necessary ambulance,
+87 hospital, professional nursing, and any amounts lost or to be lost by reason of claimant's
+88 inability to work and earn wages or salary or their equivalent, except that the association shall
+89 pay the full amount of any covered claim arising out of a workers' compensation policy. Such
+90 award may also include payments in fact made to others, not members of claimant's
+91 household, which were reasonably incurred to obtain from such other persons ordinary and
+92 necessary services for the production of income in lieu of those services the claimant would
+93 have performed for himself had he not been injured. Verdicts as respect only those civil
+94 actions as may be brought to recover damages as provided in this section shall specifically set
+95 out the sums applicable to each item in this section for which an award may be made.
+
+HB 512 9
+96 [4.] 5. In the case of claims arising from a member insurer subject to a final order of
+97 liquidation dated on or after August 31, 2004, the provisions of subsection [3] 4 of this
+98 section shall not apply.
+99 [5.] 6. Notwithstanding any other provision of sections 375.771 to 375.779, except in
+100 the case of a claim for benefits under workers' compensation coverage, any obligation of the
+101 association to or on behalf of the insured and its affiliates on covered claims shall cease when
+102 ten million dollars has been paid in the aggregate by the association and any one or more
+103 associations similar to the association in any other state or states to or on behalf of such
+104 insured, its affiliates, and additional insureds on covered claims or allowed claims arising
+105 under the policy or policies of any one insolvent insurer.
+106 [6.] 7. If the association determines that there may be more than one claimant having
+107 a covered claim or allowed claim against the association, or any associations similar to the
+108 association in other states, under the policy or policies of any one solvent insurer, the
+109 association may establish a plan to allocate amounts payable by the association in such
+110 manner as the association in its discretion deems equitable.
+111 [7.] 8. The association shall be deemed the insurer only to the extent of its obligations
+112 on the covered claims and to such extent, subject to the limitations provided in sections
+113 375.771 to 375.779, shall have all rights, duties, and obligations of the insolvent insurer as if
+114 the insurer had not become insolvent, including but not limited to the right to pursue and
+115 retain salvage and subrogation recoverable on paid covered claim obligations. The
+116 association shall not be deemed the insolvent insurer for any purpose relating to the issue of
+117 whether the association is amenable to the personal jurisdiction of the courts of any states.
+118 However, any obligation to defend an insured shall cease upon:
+119 (1) The association's payment by settlement releasing the insured or on a judgment of
+120 an amount equal to the lesser of the association's covered claim obligation limit or the
+121 applicable policy limit; or
+122 (2) The association's tender of such amount.
+123 [8.] 9. The association shall allocate claims paid and expenses incurred among the
+124 four accounts separately, and assess member insurers separately for each account amounts
+125 necessary to pay the obligations of the association under subsection 1 of this section to an
+126 insolvency, the expenses of handling covered claims subsequent to an insolvency, the cost of
+127 examinations under subdivision (3) of subsection [9] 10 of this section, and other expenses
+128 authorized by sections 375.771 to 375.779. The assessments of each member insurer shall be
+129 in the proportion that the net direct written premiums of the member insurer for the preceding
+130 calendar year on the kinds of insurance in the account bears to the net direct written premiums
+131 of all member insurers for the preceding calendar year of the kinds of insurance in the
+132 account. Each member insurer's assessment may be rounded to the nearest ten dollars. Each
+
+HB 512 10
+133 member insurer shall be notified of the assessment not later than thirty days before it is due.
+134 No member insurer may be assessed in any year on any account an amount greater than two
+135 percent of that member insurer's net direct written premiums for the preceding calendar year
+136 on the kinds of insurance in the account. If the maximum assessment, together with the other
+137 assets of the association in any account, does not provide in any one year in any account an
+138 amount sufficient to make all necessary payments from that account, the funds available shall
+139 be prorated and the unpaid portion shall be paid as soon thereafter as funds become available.
+140 The association may defer, in whole or in part, the assessment of any member insurer, if the
+141 assessment would cause the member insurer's financial statement to reflect amounts of capital
+142 or surplus less than the minimum amounts required for a certificate of authority by any
+143 jurisdiction in which the member insurer is authorized to transact insurance. Deferred
+144 assessments shall be paid when such payment will not reduce capital or surplus below
+145 required minimums. Such payments shall be refunded to those companies receiving larger
+146 assessments by virtue of such deferment, or, in the discretion of any such company, credited
+147 against future assessments. No dividends shall be paid stockholders or policyholders of a
+148 member insurer so long as all or part of any assessment against such insurer remains deferred.
+149 Each member insurer may set off against any assessment, authorized payments made on
+150 covered claims and expenses incurred in the payment of such claims by the member insurer if
+151 they are chargeable to the account for which the assessment is made. Assessments made
+152 under sections 375.771 to 375.779 and section 375.916 shall not be subject to subsection 1 of
+153 section 375.916.
+154 [9.] 10. The association shall:
+155 (1) Handle claims through its employees or through one or more insurers or other
+156 persons designated as servicing facilities. Designation of a servicing facility is subject to the
+157 approval of the director, but such designation may be declined by a member insurer;
+158 (2) Reimburse each servicing facility for obligations of the association paid by the
+159 facility and for actual expenses incurred by the facility while handling claims on behalf of the
+160 association and shall pay the other expenses of the association authorized by this section;
+161 (3) Be subject to examination and regulation by the director. The board of directors
+162 shall submit, not later than March thirtieth of each year, a financial report for the preceding
+163 calendar year in a form approved by the director; and
+164 (4) Proceed to investigate, settle, and determine covered claims.
+165 [10.] 11. The association may:
+166 (1) Appear in, defend and appeal any action on a claim brought against the
+167 association;
+168 (2) Employ or retain such persons as are necessary to handle claims and perform
+169 other duties of the association;
+
+HB 512 11
+170 (3) Act as a servicing facility for other similar entities created by similar laws in this
+171 state or other states;
+172 (4) Borrow funds necessary to effect the purposes of sections 375.771 to 375.779 in
+173 accord with the plan of operation;
+174 (5) Sue or be sued. Such power to sue includes the power and right to intervene as a
+175 party before any court that has jurisdiction over an insolvent insurer as defined in section
+176 375.772;
+177 (6) Negotiate and become a party to such contracts as are necessary to carry out the
+178 purpose of sections 375.771 to 375.779;
+179 (7) Perform such other acts as are necessary or proper to effectuate the purpose of
+180 sections 375.771 to 375.779;
+181 (8) Refund to the member insurers in proportion to the contribution of each member
+182 insurer to that account that amount by which the assets of the account exceed the liabilities, if,
+183 at the end of any calendar year, the board of directors finds that the assets of the association in
+184 any account exceed the liabilities of that account as estimated by the board of directors for the
+185 coming year; and
+186 (9) Become a member of the National Conference on Insurance Guaranty Funds.
+375.1231. 1. Upon a determination by the director that a rehabilitation or
+2 liquidation proceeding should be initiated against a domestic insurer, the director, in his
+3 or her sole discretion, shall advise the National Conference of Insurance Guaranty
+4 Funds, the National Organization of Life and Health Guaranty Associations, and any
+5 potentially obligated guaranty associations of the decision to seek an order of
+6 rehabilitation or an order of liquidation. As determined by the director in his or her
+7 sole discretion, the director shall make available to the National Conference of
+8 Insurance Guaranty Funds, the National Organization of Life and Health Guaranty
+9 Associations, and any potentially obligated guaranty associations information in the
+10 director's possession necessary for an orderly transition to liquidation.
+11 2. (1) The following information applies to lines of business written by an
+12 insurer that is or is not covered by a guaranty association:
+13 (a) A general description of the different types of business written or assumed by
+14 the insurer;
+15 (b) Claim counts and policy counts by state and by lines of business;
+16 (c) Claim and unearned premium reserves;
+17 (d) Sample policies and endorsements;
+18 (e) Information about claims in litigation; and
+19 (f) Information concerning states in which the insurer is or was licensed and a
+20 listing of policyholders including current addresses.
+
+HB 512 12
+21 (2) The director, in his or her sole discretion, shall provide information in
+22 addition to the information mentioned in subdivision (1) of subsection 2 of this section in
+23 order to ensure an orderly transition until liquidation occurs.
+24 3. Prior to receiving any information, the National Conference of Insurance
+25 Guaranty Funds, the National Organization of Life and Health Guaranty Associations,
+26 and any potentially obligated guaranty associations shall agree in writing to hold such
+27 information as confidential, and notwithstanding any other law to the contrary, the
+28 documents, materials, or other information shared under this section shall be
+29 confidential and not subject to subpoena or discovery directed to a recipient and
+30 shall not be public records subject to disclosure for public examination under chapter
+31 610. Access to the information disclosed by the director under this section shall be
+32 limited to the associations' staff and legal counsel. The board of directors of an
+33 association may have access to the information disclosed by the director to the
+34 association once the insurer is subject to an order of rehabilitation or liquidation.
+35 Nothing in this section shall limit the power of the director to disclose such information
+36 under other applicable federal or state law. In the event of an unauthorized release of
+37 any information shared under this section by the National Conference of Insurance
+38 Guaranty Funds, the National Organization of Life and Health Guaranty Associations,
+39 or any potentially obligated guaranty associations, the department shall not be liable for
+40 any damages including, but not limited to, attorney's fees resulting from such
+41 unauthorized release.
+42 4. The confidentiality obligations imposed under this section shall cease upon the
+43 entry of an order of liquidation against the insurer, unless otherwise agreed to by the
+44 parties, or under an order entered by a court of competent jurisdiction.
+45 5. No waiver of any applicable privilege or claim of confidentiality shall occur as
+46 a result of any disclosure or sharing of documents, materials, or other information made
+47 under this section.
+382.190. 1. Material transactions by registered insurers with their affiliates are
+2 subject to the following standards:
+3 (1) The terms shall be fair and reasonable;
+4 (2) Charges or fees for services shall be reasonable;
+5 (3) Expenses incurred and payment received shall be allocated to the insurer in
+6 conformity with customary insurance accounting practices consistently applied;
+7 (4) The books, accounts and records of each party shall be maintained so as to clearly
+8 and accurately disclose the precise nature and details of the transactions including such
+9 accounting information as is necessary to support the reasonableness of the charges or fees to
+10 the respective parties;
+
+HB 512 13
+11 (5) The insurer's surplus as regards policyholders following any dividends or
+12 distributions to shareholder affiliates shall be reasonable in relation to the insurer's
+13 outstanding liabilities and adequate to its financial needs; and
+14 (6) Agreements for cost-sharing services and management shall include such
+15 provisions as required by the director by rule.
+16 2. If the director deems an insurer, subject to sections 382.010 to 382.302, to be in
+17 a hazardous financial condition as defined by section 375.539, or a condition that would
+18 be grounds for supervision or a delinquency proceeding, the director shall require the
+19 insurer to secure and maintain either a deposit to be held by the director, a bond as
+20 determined by the insurer at the insurer's discretion for the protection of the insurer for
+21 the duration of the contracts or agreements, or the existence of the condition for which
+22 the director required the deposit or bond. In determining whether a deposit or a bond is
+23 required, the director should consider whether concerns exist with respect to the
+24 affiliated person's ability to fulfill the contracts or agreements if the insurer was placed
+25 into liquidation. Once the insurer is deemed to be in a hazardous financial condition or
+26 a condition that would be grounds for supervision or a delinquency proceeding and a
+27 deposit or bond is necessary, the director has discretion to determine the amount of the
+28 deposit or bond that shall not exceed the value of the contracts or agreements in any
+29 year, and whether such deposit or bond should be required for a single contract,
+30 multiple contracts, or a contract only with a specific person.
+31 3. All records and data of the insurer held by an affiliate are and remain the
+32 property of the insurer, are subject to control of the insurer, and are identifiable,
+33 segregated, or readily capable of segregation at no additional cost to the insurer from all
+34 other persons' records and data. This includes all records and data that are otherwise
+35 the property of the insurer, in whatever form maintained including, but not limited to,
+36 claims and claim files, policyholder lists, application files, litigation files, premium
+37 records, rate books, underwriting manuals, personnel records, financial records, and
+38 similar records within the possession, custody, or control of an affiliate. At the request
+39 of the insurer, an affiliate shall provide the receiver with a complete set of all records of
+40 any type that pertain to the insurer's business, access to the operating systems on which
+41 the data is maintained, the software that runs those systems either through assumption
+42 of licensing agreements or otherwise, and restrictions on the affiliate's use of the data if
+43 the affiliate is not operating the insurer's business. The affiliate shall provide a waiver
+44 of any landlord lien or other encumbrance to give the insurer access to all records and
+45 data in the event of the affiliate's default under a lease or other agreement.
+46 4. Premiums or other funds belonging to the insurer that are collected by or held
+47 by an affiliate are the exclusive property of the insurer and are subject to the control of
+
+HB 512 14
+48 the insurer. In the event an insurer is placed into receivership, any right of offset shall
+49 be subject to sections 375.1150 to 375.1246.
+382.195. 1. The following transactions involving a domestic insurer and any person
+2 in its holding company system, including amendments or modifications of affiliate
+3 agreements previously filed under this section that are subject to any materiality standards
+4 contained in subdivisions (1) to (7) of this subsection, shall not be entered into unless the
+5 insurer has notified the director in writing of its intention to enter into such transaction at least
+6 thirty days prior thereto, or such shorter period as the director may permit, and the director
+7 has not disapproved it within such period:
+8 (1) Sales, purchases, exchanges, loans, extensions of credit, or investments if such
+9 transactions are equal to or exceed, with respect to nonlife insurers, the lesser of three percent
+10 of the insurer's admitted assets or twenty-five percent of surplus as regards policyholders, or
+11 with respect to life insurers, three percent of the insurer's admitted assets, each as of the
+12 thirty-first day of December of the preceding year;
+13 (2) Loans or extensions of credit to any person who is not an affiliate, where the
+14 insurer makes such loans or extensions of credit with agreement or understanding that the
+15 proceeds of such transactions, in whole or in substantial part, are to be used to make loans or
+16 extensions of credit to, to purchase assets of, or to make investments in, any affiliate of the
+17 insurer making such loans or extensions of credit provided such transactions are equal to or
+18 exceed, with respect to nonlife insurers, the lesser of three percent of the insurer's admitted
+19 assets or twenty-five percent of surplus as regards policyholders, or with respect to life
+20 insurers, three percent of the insurer's admitted assets; each as of the thirty-first day of
+21 December of the preceding year;
+22 (3) Reinsurance agreements or modifications thereto, including:
+23 (a) All reinsurance pooling agreements;
+24 (b) Agreements in which the reinsurance premium or a change in the insurer's
+25 liabilities, or the projected reinsurance premium or a change in the insurer's liabilities in any
+26 of the next three years equals or exceeds five percent of the insurer's surplus as regards
+27 policyholders, as of the thirty-first day of December of the preceding year, including those
+28 agreements which may require as consideration the transfer of assets from an insurer to a
+29 nonaffiliate, if an agreement or understanding exists between the insurer and nonaffiliate that
+30 any portion of such assets will be transferred to one or more affiliates of the insurer;
+31 (4) All management agreements, tax allocation agreements, service contracts, and all
+32 cost-sharing arrangements;
+33 (5) Guarantees when made by a domestic insurer; provided, however, that a guarantee
+34 which is quantifiable as to amount is not subject to the notice requirements of this subdivision
+35 unless it exceeds the lesser of one-half of one percent of the insurer's admitted assets or ten
+
+HB 512 15
+36 percent of surplus as regards policyholders as of the thirty-first day of December next
+37 preceding. Further, all guarantees which are not quantifiable as to amount are subject to the
+38 notice requirements of this subdivision;
+39 (6) Direct or indirect acquisitions or investments in a person that controls the insurer
+40 or in an affiliate of the insurer in an amount which, together with its present holding in such
+41 investments, exceeds two and one-half percent of the insurer's surplus to policyholders.
+42 Direct or indirect acquisitions or investments in subsidiaries acquired under section 382.020
+43 or authorized under any other provision of this chapter or in nonsubsidiary insurance affiliates
+44 that are subject to the provisions of this chapter are exempt from such requirement; and
+45 (7) Any material transactions, specified by regulation, which the director determines
+46 may adversely affect the interests of the insurer's policyholders.
+47
+48 The notice for amendments or modifications shall include the reasons for the change and the
+49 financial impact on the domestic insurer.
+50 2. The provisions of subsection 1 of this section shall not be deemed to authorize or
+51 permit any transactions which, in the case of an insurer not a member of the same holding
+52 company system, would be otherwise contrary to law.
+53 3. A domestic insurer shall not enter into transactions which are part of a plan or
+54 series of like transactions with persons within the insurance holding company system if the
+55 purpose of those separate transactions is to avoid the statutory threshold amount and thus
+56 avoid the review that would occur otherwise. If the director determines that such separate
+57 transactions were entered into over any twelve-month period for such purpose, the director
+58 may exercise his or her authority under section 382.265.
+59 4. In reviewing transactions under subsection 1 of this section, the director shall
+60 consider whether the transactions comply with the standards set forth in section 382.190 and
+61 whether they may adversely affect the interest of policyholders.
+62 5. The director shall be notified within thirty days of any investment of the domestic
+63 insurer in any one corporation if the total investment in the corporation by the insurance
+64 holding company system exceeds ten percent of the corporation's voting securities.
+65 6. (1) Any affiliate that is a party to an agreement or contract with a domestic
+66 insurer who is subject to subsection 1 of this section shall be subject to the jurisdiction of
+67 any supervision, seizure, or receivership proceedings against such insurer and to the
+68 authority of any supervisor, rehabilitator, or liquidator for the insurer appointed under
+69 sections 375.1150 to 375.1246 for the purpose of interpreting, enforcing, and overseeing
+70 the affiliate’s obligations under the agreement or contract to perform services for the
+71 insurer that are:
+
+HB 512 16
+72 (a) An integral part of the insurer’s operations including, but not limited to,
+73 management, administrative, accounting, data processing, marketing, underwriting,
+74 claims handling, investment, or any other similar functions; or
+75 (b) Essential to the insurer’s ability to fulfill its obligations under insurance
+76 policies.
+77 (2) The director shall require that an agreement or contract under subdivision
+78 (1) of this subsection for the provision of services described in paragraphs (a) and (b) of
+79 subdivision (1) of this subsection specifies that the affiliate consents to the jurisdiction
+80 under this subsection.
+�

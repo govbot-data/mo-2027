@@ -1,0 +1,279 @@
+Title: 
+Official Title: 
+Source: versions - 0948S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 384
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR CARTER.
+0948S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 375, RSMo, by adding thereto seven new sections relating to the financial
+exploitation of eligible adults in insurance transactions, with an effective date.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 375, RSMo, is amended by adding thereto
+2 seven new sections, to be known as sections 375.1350, 375.1351,
+3 375.1352, 375.1355, 375.1360, 375.1365, and 375.1370, to read
+4 as follows:
+1 375.1350. Sections 375.1350 to 375.1370 shall be known
+2 and may be cited as the "Safeguarding Adults From Financial
+3 Exploitation Act".
+1 375.1351. As used in sections 375.1350 to 375.1370,
+2 the following terms mean:
+3 (1) "Director", the director of the department of
+4 commerce and insurance, or his or her designee within the
+5 department, or any successor or state official charged with
+6 regulating insurance;
+7 (2) "Disbursement", a request or attempt to withdraw,
+8 transfer, surrender, access, or otherwise obtain money,
+9 funds, or benefits from a life insurance policy, annuity,
+10 settlement, or other insurance policy, contract, or account,
+11 including by means of a loan, withdrawal, partial
+12 withdrawal, surrender, accelerated benefit, payment, or
+
+SB 384 2
+13 other distribution, regardless of how the transaction is
+14 characterized;
+15 (3) "Eligible adult":
+16 (a) An individual sixty years of age or older; or
+17 (b) An "eligible adult" as defined in section
+18 192.2400, including a person with a disability, as defined
+19 in section 192.2005, between the ages of eighteen and fifty-
+20 nine who is unable to protect his or her own interests or
+21 adequately perform or obtain services necessary to meet his
+22 or her essential human needs;
+23 (4) "Financial exploitation", the wrongful or
+24 unauthorized taking, withholding, appropriation, or use of
+25 money, assets, benefits, or property of an eligible adult
+26 through deception, intimidation, coercion, fraud, undue
+27 influence, or other improper means;
+28 (5) "Permissible third party":
+29 (a) An individual designated by the eligible adult to
+30 receive notifications regarding the eligible adult's account
+31 or policy;
+32 (b) A person otherwise authorized by law to receive
+33 such notifications; or
+34 (c) An individual reasonably associated with the care
+35 or financial affairs of the eligible adult, provided that
+36 such person is not reasonably believed to be involved in the
+37 suspected financial exploitation; and
+38 (6) "Qualified individual":
+39 (a) An insurance producer licensed under this chapter
+40 who has completed training concerning the identification and
+41 reporting of suspected financial exploitation;
+42 (b) An employee, supervisor, compliance officer, fraud
+43 investigator, claims handler, or other individual employed
+44 by or acting on behalf of an insurer who reviews, processes,
+
+SB 384 3
+45 supervises, or investigates transactions or disbursements
+46 involving eligible adults; or
+47 (c) Any other individual who has completed training
+48 approved by the insurer concerning suspected financial
+49 exploitation of eligible adults.
+1 375.1352. 1. If an insurer or qualified individual
+2 reasonably believes that financial exploitation of an
+3 eligible adult has occurred, has been attempted, or is being
+4 attempted, the insurer or qualified individual shall notify
+5 the director.
+6 2. After receiving a notification under subsection 1
+7 of this section, the director shall notify:
+8 (1) An appropriate law enforcement agency;
+9 (2) Any other governmental agency authorized by law to
+10 investigate such conduct; or
+11 (3) The National Insurance Crime Bureau.
+12 3. An insurer or qualified individual may notify a
+13 permissible third party of suspected financial exploitation
+14 unless the insurer or qualified individual reasonably
+15 believes that the permissible third party is involved in the
+16 suspected exploitation.
+17 4. An insurer or qualified individual acting under
+18 this section shall be immune from administrative, civil, or
+19 criminal liability for making a notification or disclosure
+20 authorized by sections 375.1350 to 375.1370.
+1 375.1355. 1. If an insurer or qualified individual
+2 reasonably believes that a requested disbursement or
+3 transaction involving an eligible adult may result in
+4 financial exploitation, the insurer may delay the
+5 disbursement or transaction for purposes of conducting an
+6 internal review.
+
+SB 384 4
+7 2. A delay authorized under this section may continue
+8 for not more than fifteen business days after the date the
+9 delay is first initiated unless extended pursuant to
+10 subsection 3 of this section.
+11 3. The delay authorized under subsection 1 of this
+12 section may be extended for additional periods, not to
+13 exceed a total delay of fifty-five business days, if:
+14 (1) The insurer's or qualified individual's reasonable
+15 belief of financial exploitation continues following the
+16 internal review;
+17 (2) A governmental agency or law enforcement agency
+18 requests an extension; or
+19 (3) A court of competent jurisdiction orders the
+20 extension.
+21 4. Within seven business days after initiating a delay
+22 under this section, the insurer shall:
+23 (1) Notify the director of the delay and the reason
+24 for the delay; and
+25 (2) Provide notice of the delay to all persons
+26 authorized to transact business on the policy, contract, or
+27 account, unless such person is reasonably believed to be
+28 involved in the suspected financial exploitation.
+29 5. An insurer or qualified individual acting under
+30 this section shall be immune from administrative, civil, or
+31 criminal liability for:
+32 (1) Delaying or refusing a disbursement or transaction;
+33 (2) Conducting an internal review;
+34 (3) Making notifications or disclosures authorized or
+35 required by sections 375.1350 to 375.1370; or
+36 (4) Providing records or information to governmental
+37 agencies authorized by law.
+
+SB 384 5
+38 Such immunity extends to liability arising under the terms
+39 of any policy, contract, or account agreement for actions
+40 described in this subsection, including any obligation to
+41 pay, credit, or disburse benefits, or to pay interest or
+42 other amounts, or statutory liability, including any
+43 penalty, interest, or attorney's fees recoverable under
+44 section 375.420 for the period of a delay authorized under
+45 this section.
+46 6. Immunity under this section shall not apply to acts
+47 constituting gross negligence, recklessness, or willful
+48 misconduct.
+49 7. An insurer or qualified individual acting pursuant
+50 to this section shall document the basis for any delay,
+51 review, notification, or disclosure made under sections
+52 375.1350 to 375.1370.
+53 8. A court of competent jurisdiction may enter an
+54 order terminating, extending, or modifying a delay
+55 authorized under sections 375.1350 to 375.1370 upon petition
+56 by the director, an interested party, or the insurer.
+1 375.1360. 1. Insurers shall provide, or ensure the
+2 provision of, through a third party, training to employees,
+3 supervisors, producers, and qualified individuals
+4 responsible for handling complaints, investigations,
+5 disbursement reviews, fraud detection, or transactions
+6 involving eligible adults.
+7 2. The training required under this section shall
+8 include:
+9 (1) Identification of suspected financial
+10 exploitation, including indicators of coercion, deception,
+11 undue influence, diminished capacity, or suspicious
+12 transaction activity;
+
+SB 384 6
+13 (2) Procedures for reporting and escalating suspected
+14 financial exploitation;
+15 (3) Procedures for delaying disbursements or
+16 transactions under sections 375.1350 to 375.1370; and
+17 (4) Applicable privacy, confidentiality, and record
+18 retention requirements.
+19 3. Training required under this section shall be
+20 satisfied if:
+21 (1) An insurance producer completes continuing
+22 education approved by the director concerning financial
+23 exploitation; or
+24 (2) A qualified individual completes substantially
+25 similar insurer- or third-party-provided training.
+1 375.1365. 1. A notification under section 375.1352
+2 shall include the information reasonably necessary to
+3 identify the eligible adult and the affected product and to
+4 evaluate the suspected financial exploitation, limited to:
+5 (1) The eligible adult's name, date of birth, and last
+6 known address and telephone number;
+7 (2) The insurer's name and NAIC company code, the
+8 product type, such as life insurance or annuity, and the
+9 full policy or contract number;
+10 (3) A description of each disbursement or transaction
+11 in question, including the date, type, and amount requested;
+12 (4) The name and relationship to the eligible adult of
+13 any person requesting the disbursement, if known;
+14 (5) A general description of the indicators on which
+15 the insurer or qualified individual relied; and
+16 (6) Any delay initiated under section 375.1355,
+17 including its start date.
+18 2. Unless requested under subsection 3 of this section
+19 or ordered by a court, a notification shall not include:
+
+SB 384 7
+20 (1) Social Security, taxpayer identification, driver's
+21 license, or passport numbers;
+22 (2) Bank, card, or other financial account numbers,
+23 except the last four digits;
+24 (3) Medical or health information, except a general
+25 description of any indicator of diminished capacity, without
+26 diagnosis or treatment details;
+27 (4) Internal fraud-detection models, scoring criteria,
+28 or proprietary investigative methods; or
+29 (5) Communications protected by the attorney-client
+30 privilege or the work-product doctrine.
+31 3. The director may request in writing any additional
+32 records or information reasonably necessary to investigate
+33 the suspected exploitation. The insurer or qualified
+34 individual may redact information excluded under subsection
+35 2 of this section and shall identify each redaction.
+36 4. An insurer may satisfy subsection 1 by submitting a
+37 standardized form prescribed by the commissioner under
+38 section 375.1370.
+39 5. The director may share information received under
+40 this section with the agencies listed in subsection 2 of
+41 section 375.1352. Each recipient shall use the information
+42 only to investigate or prosecute the suspected exploitation,
+43 to protect the eligible adult, or to administer its
+44 authority under law provided that the recipient agrees to
+45 maintain the confidentiality and privileged status of the
+46 document, material, or other information.
+47 6. Records and information disclosed pursuant to
+48 sections 375.1350 to 375.1370 shall remain confidential and
+49 shall not be subject to public inspection or disclosure
+50 under chapter 610 except:
+51 (1) As otherwise required by law; or
+
+SB 384 8
+52 (2) Pursuant to a lawful court order.
+53 7. Disclosure of records or information pursuant to
+54 sections 375.1350 to 375.1370 shall not:
+55 (1) Constitute a waiver of any privilege or
+56 confidentiality protection otherwise provided by law; or
+57 (2) Constitute a violation of any state privacy or
+58 confidentiality law.
+1 375.1370. 1. The director may promulgate rules to
+2 implement the provisions of sections 375.1350 to 375.1370.
+3 Any rule or portion of a rule, as that term is defined in
+4 section 536.010, that is created under the authority
+5 delegated in this section shall become effective only if it
+6 complies with and is subject to all of the provisions of
+7 chapter 536 and, if applicable, section 536.028. This
+8 section and chapter 536 are nonseverable, and if any of the
+9 powers vested with the general assembly pursuant to chapter
+10 536 to review, to delay the effective date, or to disapprove
+11 and annul a rule are subsequently held unconstitutional,
+12 then the grant of rulemaking authority and any rule proposed
+13 or adopted after August 28, 2027, shall be invalid and void.
+14 2. Nothing in sections 375.1350 to 375.1370 shall:
+15 (1) Limit the authority of an insurer or qualified
+16 individual to refuse or delay a transaction under sections
+17 375.991 to 375.994 or any other applicable law;
+18 (2) Require an insurer or qualified individual to take
+19 any action not otherwise authorized by law;
+20 (3) Create a private cause of action against an
+21 insurer, qualified individual, or other person acting in
+22 good faith under sections 375.1350 to 375.1370;
+23 (4) Supersede obligations imposed under federal law,
+24 including applicable federal privacy requirements.
+
+SB 384 9
+1 Section B. The enactment of sections 375.1350,
+2 375.1351, 375.1352, 375.1355, 375.1360, 375.1365, and
+3 375.1370 of this act shall become effective on January 1,
+4 2028.
+✓

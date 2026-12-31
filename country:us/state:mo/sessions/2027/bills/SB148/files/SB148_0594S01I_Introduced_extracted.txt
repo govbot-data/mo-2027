@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - 0594S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 148
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NURRENBERN.
+0594S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 167.061, RSMo, and to enact in lieu thereof one new section relating to
+compulsory school attendance.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 167.061, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 167.061,
+3 to read as follows:
+1 167.061. Any parent, guardian or other person having
+2 charge, control or custody of a child, who violates the
+3 provisions of section 167.031 is guilty of [a class C
+4 misdemeanor] an infraction. Upon conviction and pending any
+5 judicial appeal, the defendant shall be required to enroll
+6 the child in a public, private, parochial, parish, home
+7 school, or FPE school within three public school days, after
+8 which each successive school day shall constitute a separate
+9 violation of section 167.031. The fine [or imprisonment, or
+10 both,] may be suspended and finally remitted by the court,
+11 with or without the payment of costs, at the discretion of
+12 the court, if the child is immediately placed and kept in
+13 regular attendance at a public, private, parochial, parish,
+14 home school, or FPE school and if the fact of regular
+15 attendance is proved subsequently to the satisfaction of the
+16 court. A certificate stating that the child is regularly
+17 attending a public, private, parochial or parish school and
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 148 2
+18 properly attested by the superintendent, principal or person
+19 in charge of the school is prima facie evidence of regular
+20 attendance by the child.
+✓

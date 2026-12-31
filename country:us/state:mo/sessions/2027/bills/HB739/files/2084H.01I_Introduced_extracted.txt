@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 739
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE LAUBINGER.
+2084H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapters 192 and 660, RSMo, by adding thereto two new sections relating to public
+assistance benefits.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapters 192 and 660, RSMo, are amended by adding thereto two new
+2 sections, to be known as sections 192.023 and 660.080, to read as follows:
+192.023. 1. The department of health and senior services shall, on a monthly
+2 basis, make a report available on its website that lists, for each public assistance
+3 program administered by the department, the following statistics on the program's
+4 usage in each city, town, or village with more than one thousand inhabitants and in each
+5 county with more than one thousand inhabitants:
+6 (1) The total number of households enrolled;
+7 (2) The total number of people served;
+8 (3) The average monthly benefit received per household receiving benefits; and
+9 (4) The number of households that became ineligible to receive benefits.
+10 2. Nothing in this section shall require the disclosure of personally identifiable
+11 information. The department shall not report confidential information and shall use
+12 only aggregate data.
+660.080. 1. The department of social services shall, on a monthly basis, make a
+2 report available on its website that lists, for each public assistance program
+3 administered by the department including, but not limited to, the Supplemental
+4 Nutrition Assistance Program, Temporary Assistance for Needy Families, and Women,
+5 Infants and Children, the following statistics on the program's usage in each city, town,
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 739 2
+6 or village with more than one thousand inhabitants and in each county with more than
+7 one thousand inhabitants:
+8 (1) The total number of households enrolled;
+9 (2) The total number of people served;
+10 (3) The average monthly benefit received per household receiving benefits; and
+11 (4) The number of households that became ineligible to receive benefits.
+12 2. Nothing in this section shall require the disclosure of personally identifiable
+13 information. The department shall not report confidential information and shall use
+14 only aggregate data.
+�

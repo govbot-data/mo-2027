@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - 1257S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 117
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR CARTER.
+1257S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 205.981, RSMo, and to enact in lieu thereof one new section relating to
+community mental health services.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 205.981, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 205.981,
+3 to read as follows:
+1 205.981. 1. (1) The board of trustees may contract
+2 with a community mental health center, mental health clinic,
+3 or other public facility or not-for-profit corporation as
+4 designated by the department for such comprehensive mental
+5 health services for the residents of such county as may be
+6 mutually agreeable between the board of trustees or
+7 officials of such center, clinic, facility, or corporation
+8 and the board of trustees of the county requesting the
+9 services for the residents thereof.
+10 (2) The board of trustees may contract with the county
+11 sheriff or other county agency or department for the
+12 operation of a mental health treatment program for the
+13 residents of such county.
+14 2. The consideration for the provision of services
+15 under this section shall be appropriated out of the county's
+16 community mental health fund or may be appropriated out of
+17 the county's general revenue fund and shall not exceed an
+
+SB 117 2
+18 amount of revenue that could be derived from a tax levy
+19 authorized by sections 205.977 to 205.980.
+20 3. Each contract may be for a term of not exceeding
+21 five years, but may be renewed from time to time.
+✓

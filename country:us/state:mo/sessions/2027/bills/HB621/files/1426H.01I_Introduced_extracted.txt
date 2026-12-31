@@ -1,0 +1,843 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 621
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE OVERCAST.
+1426H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 191.480, RSMo, and to enact in lieu thereof fourteen new sections relating
+to patient access to experimental treatments.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 191.480, RSMo, is repealed and fourteen new sections enacted in
+2 lieu thereof, to be known as sections 191.480, 191.2640, 191.2643, 191.2646, 191.2649,
+3 191.2652, 191.2654, 191.2655, 191.2656, 191.2657, 191.2658, 191.2661, 191.2667, and
+4 191.2670, to read as follows:
+191.480. 1. For purposes of this section, the following terms shall mean:
+2 (1) "Eligible patient", a person who meets all of the following:
+3 (a) Has a terminal condition or illness, a life-threatening condition or illness, or a
+4 severely debilitating condition or illness;
+5 (b) Has considered all other treatment options currently approved by the United
+6 States Food and Drug Administration and all relevant clinical trials conducted in this state;
+7 (c) Has received a prescription or recommendation from the person's physician for an
+8 investigational drug, biological product, or device;
+9 (d) Has given written informed consent which shall be at least as comprehensive as
+10 the consent used in clinical trials for the use of the investigational drug, biological product, or
+11 device or, if the patient is a minor or lacks the mental capacity to provide informed consent, a
+12 parent or legal guardian has given written informed consent on the patient's behalf; and
+13 (e) Has documentation from the person's physician that the person has met the
+14 requirements of this subdivision;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 621 2
+15 (2) "Investigational drug, biological product, or device", a drug, biological product, or
+16 device, any of which are used to treat the patient's terminal condition or illness, life-
+17 threatening condition or illness, or severely debilitating condition or illness, that has
+18 successfully completed phase one of a clinical trial but has not been approved for general use
+19 by the United States Food and Drug Administration and remains under investigation in a
+20 clinical trial[. The term shall not include Schedule I controlled substances];
+21 (3) "Life-threatening condition or illness", a disease or condition:
+22 (a) In which the likelihood of death is high unless the course of the disease or
+23 condition is interrupted; and
+24 (b) With potentially fatal outcomes, where the end point of clinical trial analysis
+25 is survival;
+26 (4) "Severely debilitating condition or illness", a disease or condition that causes
+27 major irreversible morbidity;
+28 (5) "Terminal condition or illness", a disease or condition that without life-
+29 sustaining procedures will result in death in the near future or a state of permanent
+30 unconsciousness from which recovery is unlikely.
+31 2. A manufacturer of an investigational drug, biological product, or device may make
+32 available the manufacturer's investigational drug, biological product, or device to eligible
+33 patients under this section. This section does not require that a manufacturer make available
+34 an investigational drug, biological product, or device to an eligible patient. A manufacturer
+35 may:
+36 (1) Provide an investigational drug, biological product, or device to an eligible patient
+37 without receiving compensation; or
+38 (2) Require an eligible patient to pay the costs of or associated with the manufacture
+39 of the investigational drug, biological product, or device.
+40 3. A manufacturer of any investigational drug, biological product, or device that
+41 involves a controlled substance shall register with the department of health and senior
+42 services. Before November 1, 2027, the department of health and senior services shall
+43 create a registry of such manufacturers that manufacture any investigational drug,
+44 biological product, or device that involves a controlled substance.
+45 4. This section does not require a health care insurer to provide coverage for the cost
+46 of any investigational drug, biological product, or device. A health care insurer may provide
+47 coverage for an investigational drug, biological product, or device.
+48 [4.] 5. This section does not require the department of corrections to provide coverage
+49 for the cost of any investigational drug, biological product, or device.
+50 [5.] 6. Notwithstanding any other provision of law to the contrary, no state agency or
+51 regulatory board shall revoke, fail to renew, or take any other action against a physician's
+
+HB 621 3
+52 license issued under chapter 334 based solely on the physician's recommendation to an
+53 eligible patient regarding prescription for or treatment with an investigational drug, biological
+54 product, or device. Action against a health care provider's Medicare certification based solely
+55 on the health care provider's recommendation that a patient have access to an investigational
+56 drug, biological product, or device is prohibited.
+57 [6.] 7. If a provision of this section or its application to any person or circumstance is
+58 held invalid, the invalidity does not affect other provisions or applications of this section that
+59 can be given effect without the invalid provision or application, and to this end the provisions
+60 of this section are severable.
+61 [7.] 8. If the clinical trial is closed due to lack of efficacy or toxicity, the drug shall not
+62 be offered. If notice is given on a drug, product, or device taken by a patient outside of a
+63 clinical trial, the pharmaceutical company or patient's physician shall notify the patient of the
+64 information from the safety committee of the clinical trial.
+65 [8.] 9. Except in the case of gross negligence or willful misconduct, any person who
+66 manufactures, imports, distributes, prescribes, dispenses, or administers an investigational
+67 drug or device to an eligible patient [with a terminal illness] in accordance with this section
+68 shall not be liable in any action under state law for any loss, damage, or injury arising out of,
+69 relating to, or resulting from:
+70 (1) The design, development, clinical testing and investigation, manufacturing,
+71 labeling, distribution, sale, purchase, donation, dispensing, prescription, administration, or
+72 use of the drug or device; or
+73 (2) The safety or effectiveness of the drug or device.
+74 10. An investigational drug, biological product, or device may be offered to
+75 patients despite the failure to meet any requirements of this section if the drug,
+76 biological product, or device is offered to patients in accordance with the requirements
+77 of sections 191.2640 to 191.2670.
+191.2640. 1. Sections 191.2640 to 191.2670 shall be known and may be cited as
+2 the "Missouri Patient Right to Trial Act".
+3 2. Sections 191.2640 to 191.2670 shall not limit any right or protection available
+4 under section 191.480. Any manufacturer that qualifies to make a product available
+5 under section 191.480 and chooses to do so in accordance with the requirements of
+6 section 191.480 shall not be subject to the requirements of sections 191.2640 to 191.2670.
+7 3. Eligibility as an experimental treatment under sections 191.2640 to 191.2670
+8 shall not require federal marketing approval.
+9 4. Nothing in sections 191.2640 to 191.2670 alters an obligation imposed by
+10 applicable federal law or constitutes a determination of compliance with federal law.
+
+HB 621 4
+191.2643. As used in sections 191.2640 to 191.2670, unless the context requires
+2 otherwise, the following terms mean:
+3 (1) "Active protocol", an approved protocol under which experimental
+4 treatment is currently being administered;
+5 (2) "Applicant", a person who submits a treatment protocol for approval by an
+6 experimental treatment review board;
+7 (3) "Approved protocol", a protocol for the provision of an experimental
+8 treatment that has been approved by an experimental treatment review board;
+9 (4) "Department", the department of health and senior services;
+10 (5) "Experimental treatment", the provision of a medical intervention by a
+11 provider involving a drug, biological product, device, or procedure, or combination
+12 thereof, including an individualized or single-patient intervention, for a use, dose, route,
+13 duration, combination, patient population, or purpose for which evidence remains
+14 limited or developing and that satisfies the following requirements:
+15 (a) The intervention does not involve the use of a Schedule I controlled
+16 substance;
+17 (b) If the intervention involves the use of a drug, biological product, or
+18 procedure, the intervention:
+19 a. Has successfully completed Phase I of a clinical trial or a comparable initial
+20 human, early-feasibility, or other early-stage clinical investigation, and the available
+21 evidence is sufficient for the experimental treatment review board to make a reasoned
+22 assessment of the known and reasonably foreseeable risks under the proposed protocol;
+23 b. Has documented human safety experience sufficient to characterize known
+24 harms and support a reasoned assessment of reasonably foreseeable risks under the
+25 proposed protocol. Such experience may consist of an integrated body of evidence
+26 across multiple studies, institutions, or indications and may have been generated under
+27 the framework of a World Health Organization-Listed Authority or another regulatory,
+28 institutional, or professional framework that the experimental treatment review board
+29 determines has substantially equivalent or stronger standards for data quality,
+30 monitoring, and patient protection; or
+31 c. Is based on a well-characterized biological platform or modality selected
+32 according to the patient's clinical, pathological, or genetic risk factors as determined by
+33 the treating physician, including an individualized or single-patient intervention or a
+34 regulated human cell, tissue, or cellular or tissue-based product, and the experimental
+35 treatment review board has determined all of the following with regard to the
+36 intervention:
+
+HB 621 5
+37 (i) There is a documented, reproducible basis, including the mechanism of
+38 action, manufacturing or preparation process, and prior clinical or preclinical use in
+39 humans or analogous biological systems, sufficient to support a reasoned prediction of
+40 the known and reasonably foreseeable risks for the proposed mode of administration,
+41 dosage form, dose, and duration of the intervention;
+42 (ii) Available evidence specific to the intervention, which may include nonclinical
+43 evidence such as in vitro or animal data, is consistent with the prediction described in
+44 item (i) of this subparagraph; and
+45 (iii) Continuing review of the experimental treatment's safety will be conducted
+46 as provided in section 191.2655; and
+47 (c) If the intervention involves the use of a device, the intervention:
+48 a. Has completed a clinical investigation, including an early-feasibility or
+49 feasibility study, under an investigational device exemption under 21 CFR Part 812, or
+50 under a comparable authorization from a regulatory authority or other framework
+51 qualifying under subparagraph b. of paragraph (b) of this subdivision, that remains in
+52 effect without unresolved serious device-related safety findings;
+53 b. Has received a determination, documented by the experimental treatment
+54 review board, that the device is not a significant-risk device as defined in 21 CFR 812.3
+55 (m); or
+56 c. Has received a marketing authorization, approval, or certification that
+57 remains in effect for any indication from a regulatory authority or other framework
+58 qualifying under subparagraph b. of paragraph (b) of this subdivision;
+59 (6) "Experimental treatment review board", "registered board", or "board", a
+60 board registered under section 191.2654 that reviews and approves experimental-
+61 treatment protocols;
+62 (7) "Health benefit plan", the same meaning given to the term in section
+63 376.1350;
+64 (8) "Health carrier", the same meaning given to the term in section 376.1350;
+65 (9) "Manufacturer", any person that designs or develops a drug, biological
+66 product, or device or that holds the rights to it and on whose behalf it is manufactured;
+67 (10) "Physician", a person licensed to practice medicine under chapter 334;
+68 (11) "Provider", a physician, a physician's office or practice, or a facility as
+69 defined in section 376.1350 licensed or otherwise authorized to provide health care
+70 services under Missouri law;
+71 (12) "Regulated human cell, tissue, or cellular or tissue-based product", a
+72 human cell, tissue, or cellular or tissue-based product, as defined in 21 CFR 1271.3(d),
+73 that does not satisfy the criteria for regulation solely under Section 361 of the federal
+
+HB 621 6
+74 Public Health Service Act and 21 CFR Part 1271 as described in 21 CFR 1271.10(a) and
+75 is therefore regulated as a drug, device, or biological product;
+76 (13) "Treating physician", the physician providing medical care or treatment to
+77 the specified patient.
+191.2646. 1. A provider shall administer experimental treatment only to a
+2 patient who has received a recommendation from the patient's treating physician for the
+3 experimental treatment, as documented in the patient's medical record together with
+4 the physician's clinical rationale, and for whom written informed consent has been given
+5 under this section. Eligibility to receive experimental treatment under sections 191.2640
+6 to 191.2670 shall not be conditioned on a diagnosis, medical necessity, minimum
+7 severity, terminal condition, treatment purpose, clinical trial ineligibility, or exhaustion
+8 of approved options, except as provided in an approved protocol.
+9 2. (1) An adult patient with decision-making capacity shall provide consent
+10 personally.
+11 (2) If the patient is a minor or lacks decision-making capacity, a parent, legal
+12 guardian, or other person legally authorized under Missouri law may provide consent
+13 on the patient's behalf. Such person shall be deemed the patient's legally authorized
+14 representative for purposes of sections 191.2640 to 191.2670. The treating physician
+15 shall involve the patient in the decision and seek the patient's assent when reasonably
+16 practicable and clinically appropriate.
+17 (3) The recommendation and consent discussion may occur through
+18 telemedicine when otherwise lawful and clinically appropriate. Written consent may
+19 be executed electronically.
+20 3. Written informed consent shall be provided only after the treating physician
+21 has discussed with the patient or the patient's legally authorized representative, as
+22 applicable, the information described in this subsection. Written informed consent shall
+23 include at least:
+24 (1) Clear identification of the specific experimental treatment sought by the
+25 patient;
+26 (2) The physician's assessment of realistic health outcomes;
+27 (3) Available treatment options, including the option of forgoing treatment and
+28 any relevant generally available or lawfully marketed alternatives;
+29 (4) The known risks and benefits of the experimental treatment and of the
+30 alternatives described in subdivision (3) of this subsection;
+31 (5) The unknown risks and benefits of the experimental treatment, including a
+32 statement that its risk-benefit profile has not been established to the standard applicable
+33 to generally accepted treatment; the applicable federal approval, authorization,
+
+HB 621 7
+34 clearance, or marketing status of the treatment and proposed use; a statement that
+35 initial human, platform, or comparable safety evidence does not establish that the
+36 treatment is safe or effective; and, if applicable, a statement that an assessment based on
+37 a platform or modality may not fully predict the treatment's safety or benefit for the
+38 patient;
+39 (6) The patient's voluntary decision, or the decision of the patient's legally
+40 authorized representative, to receive the experimental treatment to treat, prevent,
+41 diagnose, mitigate, or monitor disease or impairment, or maintain or improve physical
+42 or mental health or function, without any requirement that the patient establish or
+43 document a diagnosis, medical necessity, minimum severity, terminal condition,
+44 treatment purpose, clinical trial ineligibility, or exhaustion of approved options;
+45 (7) An acknowledgment by the patient or the patient's legally authorized
+46 representative that evidence concerning the treatment's safety and effectiveness for the
+47 proposed use, dose, route, duration, combination, patient population, or purpose
+48 remains limited or developing;
+49 (8) An acknowledgment by the patient or the patient's legally authorized
+50 representative that insurance is not obligated to pay for treatment or consequent care
+51 and, if applicable, that the patient is liable for treatment expenses, together with a
+52 written statement of the amount the patient will be charged for the treatment;
+53 (9) A description of the outcome information the provider is required to collect
+54 under section 191.2649, the use of coded patient information, and the publication of data
+55 only in deidentified form; and
+56 (10) A prominent statement that the patient is receiving experimental treatment
+57 under sections 191.2640 to 191.2670.
+58 4. The provider shall retain the written or electronic consent document for at
+59 least seven years following the conclusion of the patient's treatment.
+60 5. The consent discussion shall be recorded only with the separate agreement of
+61 the patient or the patient's legally authorized representative. Recording shall not be a
+62 condition of treatment. If a provider records the discussion, the provider shall protect
+63 the recording under applicable privacy and security law; shall limit access to persons
+64 authorized by the patient or the patient's legally authorized representative, as
+65 applicable, or by law; and shall not disclose an identifiable recording for another
+66 purpose without separate written authorization from the patient or the patient's legally
+67 authorized representative, as applicable, unless disclosure is otherwise required by law.
+191.2649. 1. A provider may administer experimental treatment if all of the
+2 following conditions are met:
+
+HB 621 8
+3 (1) The treatment protocol, including the adequacy of the informed consent
+4 process, is approved by a registered experimental treatment review board;
+5 (2) Informed consent has been given for the patient under section 191.2646; and
+6 (3) The provider has demonstrated to the registered board that it possesses the
+7 medical competence to administer the protocol. Competence is presumed upon a
+8 showing that:
+9 (a) The mode of administration and dosage form are within the lawful scope of
+10 the provider's license or the lawful scope of practice of its physicians; and
+11 (b) The staff who will administer or oversee the treatment are qualified to do so.
+12 A statement from the provider's medical director or supervising physician may satisfy
+13 this requirement.
+14 2. A provider shall report to the registered board, and to each manufacturer
+15 whose product is the subject of the protocol, a serious adverse event, or an unexpected
+16 adverse event that materially changes the known risk assessment of the treatment,
+17 within five calendar days after the provider becomes aware of the event. A provider
+18 shall report to the department each serious adverse event within five calendar days after
+19 the provider becomes aware of the event, concurrently with the report to the registered
+20 board. Other adverse events shall be included in the periodic outcome record according
+21 to the approved protocol. An adverse event shall be deemed serious under this
+22 subsection if it meets the definition of that term in 21 CFR 312.32(a). Each report to the
+23 department shall include, at a minimum, the type of experimental treatment involved,
+24 the nature and severity of the adverse event, the date of occurrence, any corrective
+25 actions taken, and information about the patient's medical condition, excluding
+26 personally identifiable information.
+27 3. For every patient receiving experimental treatment under sections 191.2640 to
+28 191.2670, the provider shall collect and submit to the registered board a concise outcome
+29 record containing information reasonably available from the ordinary course of care,
+30 including:
+31 (1) A coded patient identifier that permits follow-up without public
+32 identification;
+33 (2) The patient's treatment purpose and goal, if stated, and the patient's health,
+34 condition, or function before treatment;
+35 (3) The treatment dose or device settings, if applicable, and treatment dates;
+36 (4) One or more outcomes identified in the protocol and the times at which they
+37 will be measured;
+
+HB 621 9
+38 (5) The observed results, including whether the patient improved, had no
+39 material change, worsened, discontinued treatment, or died, together with the reason
+40 for discontinuation if known;
+41 (6) Adverse events and serious adverse events known to the provider; and
+42 (7) Missing information, loss to follow-up, and the reason for missing
+43 information or loss to follow-up if known.
+44 4. The registered board shall provide a concise electronic method for submitting
+45 the outcome record and shall accept equivalent information from ordinary medical
+46 records. The registered board shall not require duplicate manual entry when the same
+47 information is available in an accepted form. A provider may authorize a registered
+48 board, central sponsor, coordinating entity, electronic health record system, or
+49 contractor to collect or submit the information on the provider's behalf.
+50 5. Inability to obtain follow-up after documented reasonable efforts shall not be
+51 deemed a violation of sections 191.2640 to 191.2670 if the provider reports the loss to
+52 follow-up.
+53 6. Participation in experimental treatment under sections 191.2640 to 191.2670
+54 shall not, by itself, alter a provider's licensing status or require additional facility
+55 licensure under Missouri law.
+191.2652. 1. Any provider and any manufacturer of a drug, biological product,
+2 or device used as a component of experimental treatment may make the treatment or
+3 component available to patients in accordance with the requirements of sections
+4 191.2640 to 191.2670 either without compensation or through a required payment or
+5 payment arrangement. A required payment shall not be limited to the costs of or
+6 associated with the manufacture of a drug, biological product, or device. A payment
+7 arrangement may include a reduced payment amount conditioned on the patient's
+8 voluntary agreement to participate in data collection beyond the outcome record
+9 required under section 191.2649. Regardless of whether payment is required, the
+10 provider or manufacturer may ask patients to participate voluntarily in additional data
+11 collection relating to the use of the treatment or component.
+12 2. An investigational drug or biological product that is the subject of an
+13 approved protocol may be dispensed to the provider's patients by a pharmacist licensed
+14 under chapter 338, whether employed by or under written agreement with the provider,
+15 in accordance with the labeling, recordkeeping, and storage provisions of the protocol.
+16 A pharmacist or pharmacy shall not be subject to discipline under chapter 338 solely for
+17 dispensing under this subsection. Nothing in this subsection restricts a provider from
+18 administering, or where otherwise permitted by law dispensing, an investigational drug,
+19 biological product, or device to a patient in the course of experimental treatment.
+
+HB 621 10
+20 3. A provider may agree with a patient or any willing third party on any
+21 payment arrangement for experimental treatment, including direct payment,
+22 subscription or membership structures, installment payments, and other mutually
+23 agreed-upon arrangements, without regard to insurance coverage requirements and
+24 notwithstanding any state law or regulation to the contrary. Payment may be made by
+25 the patient, a family member, an employer, a charity, a patient-assistance organization, a
+26 research sponsor, a manufacturer, a crowdfunding source, or any other willing third
+27 party.
+28 4. Notwithstanding any other provision of law to the contrary, state insurance
+29 coverage mandates, network adequacy requirements, and prior authorization
+30 procedures shall not apply to experimental treatment provided under sections
+31 191.2640 to 191.2670.
+32 5. Nothing in sections 191.2640 to 191.2670:
+33 (1) Requires a health carrier, health benefit plan, or state agency to provide
+34 coverage for any experimental treatment;
+35 (2) Requires that a patient be unable to participate in a clinical trial as a
+36 condition of receiving experimental treatment; or
+37 (3) Requires a provider or manufacturer to make an experimental treatment
+38 available to any patient.
+39 6. If an experimental treatment as administered under an approved protocol
+40 later receives federal approval, authorization, or clearance for general marketing for
+41 the same use, dose, route, combination, and patient population, the following provisions
+42 shall apply:
+43 (1) The manufacturer may decline to provide further supply of the experimental
+44 treatment under sections 191.2640 to 191.2670. This subdivision shall not restrict a
+45 provider's administration of supply already provided before the date on which the
+46 treatment received federal approval, authorization, or clearance for general marketing;
+47 and
+48 (2) Federal marketing status shall not by itself terminate an approved protocol.
+49 The manufacturer may allow a provider to continue providing the treatment to willing
+50 patients under the approved protocol using the payment arrangements authorized by
+51 sections 191.2640 to 191.2670. Treatment provided outside an approved protocol after
+52 such federal action is taken shall be governed by the standard of care and informed
+53 consent requirements generally applicable to the practice of medicine. Nothing in this
+54 subdivision prohibits coverage or reimbursement by a private or public health
+55 insurance program.
+
+HB 621 11
+191.2654. 1. Before serving as an experimental treatment review board, a board
+2 shall register with the department, identifying its members, compliance officer, and
+3 contact information. The board shall update the registration upon any material change.
+4 2. Registration shall be effective upon filing. The registration fee shall be five
+5 hundred dollars initially and two hundred fifty dollars annually.
+6 3. A registered board may contract with and serve multiple providers, facilities,
+7 and locations.
+8 4. An experimental treatment review board shall be independently contracted
+9 and shall include at least five members with appropriate expertise, including at least:
+10 (1) One physician licensed to practice medicine under chapter 334;
+11 (2) One member with experience in clinical outcomes research;
+12 (3) One ethicist;
+13 (4) One member whose primary concerns are in nonscientific areas; and
+14 (5) One member who is not otherwise affiliated with any provider or
+15 manufacturer whose protocol the board reviews and who is not part of the immediate
+16 family of a person so affiliated.
+17 5. (1) As used in this subsection, the terms "control", "controlling", "controlled
+18 by", and "under common control with" mean the possession, direct or indirect, of the
+19 power to direct or cause the direction of the management and policies of a person,
+20 whether through ownership of voting securities, by contract, or otherwise. The term
+21 "affiliate" when used to refer to an affiliate of a specified person in this subsection
+22 means a person that directly, or indirectly through one or more intermediaries, controls,
+23 is controlled by, or is under common control with the specified person.
+24 (2) An experimental treatment review board and each of its members shall have
+25 no personal, financial, employment, ownership, or other conflicting interest in any
+26 provider for which it is contracted or in any manufacturer of a drug, biological product,
+27 or device that is the subject of a protocol reviewed by the board. A member is not in
+28 violation of this subdivision if the member discloses the interest to the board and does
+29 not participate in any determination concerning that provider or that manufacturer's
+30 product, and such a disclosure shall satisfy the declaration required of that member
+31 under subdivision (6) of this subsection.
+32 (3) An experimental treatment review board shall not be owned or controlled by,
+33 under common ownership or control with, or an affiliate of any provider or
+34 manufacturer described in subdivision (2) of this subsection.
+35 (4) Payment of fees to the experimental treatment review board by a provider,
+36 manufacturer, or applicant, and compensation based on the overall performance or
+37 profitability of the board, shall not by themselves constitute an interest or exercise of
+
+HB 621 12
+38 control under this subsection. No compensation of the board or of any member shall be
+39 conditioned on the approval of, or on procuring the review of, any particular product or
+40 protocol.
+41 (5) An experimental treatment review board shall disclose to the department
+42 annually its fee schedules and the general structure of its compensation arrangements
+43 with each provider for which it is contracted.
+44 (6) Each provider shall maintain a list of all members of its contracted registered
+45 board and documentation that each member has declared no interest described in this
+46 subsection, signed under penalty of making a false declaration under section 575.060 or
+47 any successor provision. A manufacturer whose product is the subject of a protocol
+48 reviewed by the board shall provide a corresponding declaration of no interest in the
+49 board, signed under the same penalty, which the board shall maintain. A board
+50 member shall promptly disclose any change in circumstances affecting the accuracy of
+51 the member's declaration and shall not participate in the review of any protocol for
+52 which such a change creates an interest described in this subsection.
+53 6. (1) Each board shall appoint a nonvoting compliance officer with training or
+54 experience in health care compliance, clinical research administration, quality
+55 assurance, bioethics, law, regulatory affairs, or another relevant field. The
+56 compliance officer may be a nonattorney and may be an employee or independent
+57 contractor of the board. The board shall identify the officer, the officer's contact
+58 information, and the officer's relevant qualifications to the department upon
+59 appointment and upon any change. A compliance officer may serve more than one
+60 board.
+61 (2) The compliance officer shall have access to all protocols, records, and
+62 deliberations of the board and shall certify to the department annually, under penalty of
+63 making a false declaration under section 575.060 or any successor provision, whether
+64 the board is in compliance with subsection 5 of this section. The compliance officer shall
+65 facilitate correction of any noncompliance with sections 191.2640 to 191.2670, by the
+66 board or a provider for which the board is contracted, that comes to the officer's
+67 attention. The compliance officer's identification and facilitation of such correction
+68 shall not itself constitute a conflict of interest under subsection 5 of this section. The
+69 compliance officer shall not be required to report to the department a deviation from
+70 subsection 5 of this section that the officer identifies and that is promptly corrected, and
+71 a deviation so corrected shall not by itself render the board out of compliance for
+72 purposes of the annual certification. The compliance officer shall report to the
+73 department any violation of sections 191.2640 to 191.2670 if the violation is not
+
+HB 621 13
+74 promptly corrected after notice, the violation reflects a pattern of repeated
+75 noncompliance, or the officer reasonably believes the violation was knowing or reckless.
+76 (3) A communication between the compliance officer and the board or a
+77 provider concerning identification or correction of a deviation or violation under
+78 subdivision (2) of this subsection, and any record prepared solely for that purpose, shall
+79 be confidential and privileged and shall not be subject to discovery, subpoena, or
+80 admission into evidence in any judicial or administrative proceeding other than a
+81 proceeding brought by the department under sections 191.2640 to 191.2670. This
+82 subsection shall not render privileged any information otherwise available from its
+83 original source, including a protocol, consent document, or adverse-event report, merely
+84 because it was provided to or reviewed by the compliance officer. The privilege shall not
+85 apply to a communication or record concerning conduct the compliance officer
+86 reasonably believed to be knowing or reckless. The board or provider to which the
+87 privilege belongs may waive the privilege.
+88 7. (1) A review board constituted under another state's substantially similar law
+89 shall be registered as an experimental treatment review board upon filing the
+90 information and paying the fee required under subsections 1 and 2 of this section and
+91 submitting a certification, signed under penalty of making a false declaration under
+92 section 575.060 or any successor provision, that the board satisfies the composition and
+93 independence requirements of this section and operates under a law providing for
+94 independent review board approval of experimental-treatment protocols.
+95 (2) Registration under this subsection shall be effective upon filing and shall not
+96 require a prior determination by the department. Another state's law is presumptively
+97 substantially similar if it requires independent protocol review and professional, clinical
+98 research, and ethics expertise substantially similar to the composition required by this
+99 section. The department may rebut the presumption through the disqualification
+100 procedure in section 191.2656 after notice and a reasonable opportunity to respond or
+101 correct.
+102 (3) The department may enter into reciprocal agreements with other states for
+103 cross-border treatment coordination and shared review board recognition.
+191.2655. 1. A registered board shall review treatment protocols to determine
+2 whether to grant approval for their use under sections 191.2640 to 191.2670. A
+3 registered board shall approve a treatment protocol only if it determines that the
+4 treatment qualifies as an experimental treatment and that the informed consent process
+5 is adequate. The protocol shall identify the patient population, the treatment goal, one
+6 or more outcomes to be measured, and a follow-up schedule appropriate to the
+7 treatment and condition. One protocol approval may cover multiple providers and
+
+HB 621 14
+8 locations, provided each provider separately satisfies the competence requirement in
+9 section 191.2649.
+10 2. A registered board shall use good-faith efforts to act on a complete submission
+11 as promptly as reasonably practicable by approving the protocol, denying it with
+12 written reasons, or requesting specific additional information. In doing so, the board
+13 shall consider the urgency of the proposed treatment, the complexity of the protocol, the
+14 availability of qualified reviewers, and any need for additional information. If the
+15 board lacks capacity to conduct a reasonably prompt review, it shall promptly notify the
+16 applicant. A request for additional information may extend the review for the time
+17 reasonably necessary to receive and evaluate the information.
+18 3. A registered board may approve a protocol subject to conditions and may
+19 designate one or more members to confirm satisfaction of conditions. A material
+20 amendment to an approved protocol requires approval by the board.
+21 4. A registered board shall maintain a record of each approval, including the
+22 basis for its determinations and any conditions imposed, for at least seven years.
+23 5. A protocol submitted for approval shall include a certification signed by the
+24 applicant under penalty of making a false declaration under section 575.060 or any
+25 successor provision stating the basis on which the treatment qualifies as an experimental
+26 treatment under section 191.2643 and identifying the supporting documentation. If the
+27 applicant is aware of a material question as to whether the treatment qualifies, the
+28 certification shall state the question and the applicant's basis for resolving the question.
+29 6. The applicant bears the burden of establishing that a treatment qualifies as an
+30 experimental treatment. In determining whether a treatment qualifies, the registered
+31 board:
+32 (1) May reasonably rely on a facially complete, internally consistent, and
+33 adequately supported certification under subsection 5 of this section, provided the
+34 board exercises independent judgment and documents its findings;
+35 (2) May obtain and rely on a written analysis prepared by its compliance officer,
+36 a qualified subject-matter expert, or legal counsel, as appropriate to the question
+37 presented, which shall be included in the record;
+38 (3) Shall request additional information from the applicant or decline approval
+39 when a material question of eligibility remains unresolved on the record;
+40 (4) Shall consider the evidence for each component in a combination protocol as
+41 well as known and reasonably foreseeable interaction risks; and
+42 (5) Shall determine whether the treatment satisfies the requirements of sections
+43 191.2640 to 191.2670.
+
+HB 621 15
+44 7. A registered board shall review aggregate safety and outcome data for every
+45 active protocol at least annually. For a treatment approved on the basis of a well-
+46 characterized biological platform or modality, the board shall conduct that review at
+47 least every six months and after the first ten patients treated under the protocol, in
+48 conjunction with a review of adverse-event reports. If the board learns that a clinical
+49 investigation of the intervention for the same or a materially similar use, route, and dose
+50 has been suspended, placed on clinical hold, or terminated because of lack of efficacy or
+51 a serious safety or toxicity finding, the board shall promptly reassess the protocol. If a
+52 serious safety or toxicity finding remains unresolved, the board shall immediately
+53 suspend administration to new patients. The board may lift the suspension only after
+54 documenting that the concern has been resolved or adequately mitigated or does not
+55 apply to the approved protocol. The board may permit an existing patient to continue
+56 treatment if the treating physician and the board determine that abrupt discontinuation
+57 presents a greater risk to the patient. Based on its continuing review, the board may
+58 suspend, modify, or condition further approval of the protocol. The board shall
+59 document each review and maintain that documentation with its approval records.
+60 8. (1) Each registered board shall publish annually a public report containing
+61 aggregate, deidentified information for each approved protocol, to the extent consistent
+62 with patient privacy, including:
+63 (a) The number of patients treated and the number completing each required
+64 follow-up;
+65 (b) The outcomes identified in the protocol and the observed results, including
+66 the number of patients who improved, had no material change, worsened, discontinued
+67 treatment, or died;
+68 (c) Adverse events and serious adverse events, including their number and
+69 general category;
+70 (d) Missing information and loss to follow-up; and
+71 (e) Any material limitation affecting interpretation of the results.
+72 (2) For a protocol involving one or few patients, the board may combine reports,
+73 generalize categories, or suppress granular details only to the extent reasonably
+74 necessary to prevent identification and shall report deidentified benefits and harms to
+75 the greatest extent practicable. The board shall not omit an unfavorable, harmful, null,
+76 or inconclusive result that can be reported without identifying a patient.
+191.2656. 1. No manufacturer whose product is the subject of a protocol
+2 reviewed by an experimental treatment review board, and no provider, shall knowingly
+3 or recklessly withhold information that would significantly alter the board's assessment
+4 of the safety profile of the treatment. No board or member thereof shall knowingly
+
+HB 621 16
+5 withhold such information. The compliance officer for the board shall promptly report
+6 to the department any suspected violation of this subsection identified in the course of
+7 the officer's duties for the board. Upon a determination that a violation has occurred,
+8 the following provisions shall apply:
+9 (1) If committed by a provider, the department may prohibit the provider from
+10 administering experimental treatment under sections 191.2640 to 191.2670 until the
+11 department determines the violation has been remedied and is unlikely to recur;
+12 (2) If committed by a registered board or member thereof, the violation
+13 constitutes noncompliance for purposes of disqualification under this section, and the
+14 department may direct the board to remove any member who committed the violation
+15 from further participation in review of protocols under sections 191.2640 to 191.2670;
+16 and
+17 (3) If committed by a manufacturer, the department may prohibit
+18 administration of that manufacturer's drug, biological product, or device under
+19 sections 191.2640 to 191.2670 until the department determines the violation has been
+20 remedied and is unlikely to recur.
+21 2. If the department determines that a registered board has repeatedly or
+22 seriously failed to comply with sections 191.2654 to 191.2657 and that such
+23 noncompliance adversely affects patient safety, the department may disqualify the
+24 board from serving as a registered board after notice to the board and a reasonable
+25 opportunity to correct. A provider shall not rely on a disqualified board to satisfy the
+26 requirements of sections 191.2640 to 191.2670.
+27 3. Before taking action under subsection 1 of this section, the department shall
+28 give the affected person written notice of the alleged violation and an opportunity for a
+29 hearing. The department may act immediately, pending the hearing, if it finds an
+30 imminent threat to patient safety.
+191.2657. 1. Before first administering an experimental treatment under an
+2 approved protocol, a provider or its authorized representative shall submit to the
+3 experimental treatment review board a signed election-to-participate form. The election
+4 form shall acknowledge the provider's duties under sections 191.2640 to 191.2670,
+5 designate public business contact information, and consent to inclusion in the public
+6 directory. The registered board shall add the provider to the protocol roster after the
+7 provider submits the election form and satisfies the competence requirement in
+8 subdivision (3) of subsection 1 of section 191.2649.
+9 2. For each approved protocol, the registered board shall maintain a current
+10 electronic roster of participating providers. Not later than five business days after a
+11 provider begins, ceases, or is suspended from participation under the protocol, the
+
+HB 621 17
+12 registered board shall electronically notify the department. The notice shall include the
+13 provider's name; each applicable professional license, facility license, or other
+14 authorization number; each participating practice or facility location; the public
+15 business contact information designated by the provider; the name of the experimental
+16 treatment review board; the protocol identifier and the experimental treatment by name
+17 or general category; the provider's participation status; and the effective date of that
+18 status.
+19 3. The department shall maintain a publicly accessible, searchable electronic
+20 directory of participating providers using information submitted under subsection 2 of
+21 this section. The directory shall not include patient information, trade secrets,
+22 confidential commercial information, a provider's residential address, or personal
+23 contact information not designated by the provider for public use. The directory shall
+24 conspicuously state that inclusion is not an endorsement or a determination by the
+25 department that a treatment is safe, effective, or in compliance with federal law. The
+26 department may satisfy this subsection using its existing website or an existing
+27 electronic filing or directory system and shall not be required to develop a separate
+28 database or software platform.
+29 4. A notice or listing under this section is solely for notice and public
+30 information. It shall not constitute licensure, registration, certification, or approval of a
+31 provider by the department; require a fee; or authorize the department to delay, deny,
+32 or condition participation.
+33 5. A provider may begin participation when the experimental treatment review
+34 board approves the protocol, receives the provider's signed election form, and
+35 determines that the provider has satisfied the competence requirement in section
+36 191.2649. The provider shall not be required to delay participation until submission,
+37 receipt, or publication of the notice.
+38 6. A physician who recommends or discusses experimental treatment but does
+39 not administer it or serve as a provider under the approved protocol is not required to
+40 submit an election form or appear in the directory.
+41 7. Nothing in sections 191.2640 to 191.2670 prohibits a provider from conducting
+42 clinical research protocols, including protocols enrolling participants who are not
+43 receiving experimental treatment under sections 191.2640 to 191.2670. A clinical
+44 research protocol may include lawfully marketed treatments used according to their
+45 labeling or for another lawful use; experimental treatments, devices, procedures, or care
+46 strategies; or usual care. Ordinary lawful prescribing or administration outside a
+47 research protocol shall not require approval by an experimental treatment review board
+48 solely because the use differs from labeling or accepted use.
+
+HB 621 18
+191.2658. 1. As used in this section, the term "pragmatic clinical trial" means
+2 prospective clinical research integrated into ordinary health care that compares one or
+3 more treatments, doses, devices, care strategies, or usual care through randomization or
+4 another scientifically justified assignment method and limits special research
+5 procedures and data collection to those reasonably necessary to answer the research
+6 question and protect participants.
+7 2. Any provider appropriately licensed or authorized under Missouri law may
+8 enroll, treat, and follow patients as a participating site under a centrally managed
+9 pragmatic clinical trial protocol when the provider acts within the lawful scope of
+10 practice and the protocol is approved under subsection 4 of this section. Participation
+11 shall not require an additional facility or research site license under Missouri law and
+12 shall not, by itself, make the provider the sponsor of the trial.
+13 3. A central trial sponsor or coordinating entity may manage the protocol,
+14 regulatory submissions, central review, eligibility system, randomization, treatment
+15 supply, safety monitoring, data collection, statistical analysis, and publication of results
+16 for all participating providers.
+17 4. A clinical research protocol may be approved by a central institutional review
+18 board or a central experimental treatment review board. Participating providers may
+19 rely on the central review board's approval and a standard participation agreement. A
+20 separate protocol approval shall not be required solely because an additional provider
+21 participates under the same protocol approved under this section.
+22 5. A pragmatic clinical trial protocol may use electronic or remote informed
+23 consent, electronic eligibility review, point-of-care randomization, remote follow-up,
+24 ordinary medical records, insurance claims, registries, pharmacy records, and patient-
+25 reported outcomes, subject to applicable privacy, security, and professional
+26 requirements of this state.
+27 6. The protocol shall identify a common minimum dataset, the primary outcome
+28 or outcomes, and a follow-up schedule. The central sponsor or coordinating entity shall
+29 obtain information electronically when reasonably available and shall not require
+30 duplicate manual entry of equivalent information. The protocol shall be registered
+31 publicly before the first patient is enrolled. Deidentified aggregate results shall be
+32 published not later than one year after completion of the primary analysis and shall
+33 include enrollment, baseline characteristics, treatment adherence, follow-up
+34 completeness, observed benefits and harms, and unfavorable, null, and inconclusive
+35 results.
+36 7. Research protocols may employ any study design, participant stratification,
+37 outcome measurement, or monitoring approach consistent with their scientific and
+
+HB 621 19
+38 ethical justification. If a study is intended to estimate comparative effectiveness, the
+39 protocol shall use randomization or another adequate comparator when scientifically
+40 and ethically appropriate. The approving institutional review board or experimental
+41 treatment review board shall consider whether the design can reasonably answer the
+42 stated research question.
+43 8. A pragmatic clinical trial protocol may provide reasonable payment to a
+44 participating provider for eligibility review, consent, treatment administration,
+45 monitoring, follow-up, and data submission. Provider payment shall be disclosed to
+46 the approving board and shall not depend on a favorable patient or study outcome. A
+47 protocol may also provide for a reduced patient payment or a payment to the
+48 participant conditioned on agreement to randomization or other study procedures. If
+49 an experimental treatment review board rather than an institutional review board
+50 approves the protocol, the experimental treatment review board shall determine
+51 whether a participant payment creates an undue inducement.
+52 9. Sites conducting research under sections 191.2640 to 191.2670 consent to
+53 inspection by Missouri regulatory authorities at reasonable times and upon reasonable
+54 request as necessary to verify compliance with sections 191.2640 to 191.2670. Nothing in
+55 this subsection requires the department or another Missouri regulatory authority to
+56 establish a separate or routine inspection program or to inspect every participating site.
+57 10. All records relating to research under sections 191.2640 to 191.2670,
+58 including protocols, consent forms, case reports, safety data, and outcome data, shall be
+59 maintained for at least seven years and shall be made available to the department or
+60 another Missouri regulatory authority upon reasonable request or when disclosure is
+61 required under Missouri law.
+62 11. Nothing in this section requires the department to sponsor or operate a trial
+63 platform, maintain a research database, pay treatment or research costs, or compel a
+64 patient, provider, manufacturer, insurer, or other person to participate in a study.
+191.2661. 1. Outcome records, adverse-event reports, and public reports under
+2 sections 191.2640 to 191.2670 shall, to the extent reasonably practicable, use
+3 nonproprietary, machine-readable formats and nationally or internationally
+4 recognized health data standards for clinical concepts, medications, laboratory
+5 results, and outcomes so that equivalent information can be exchanged, aggregated,
+6 and independently analyzed without duplicate manual entry.
+7 2. An experimental treatment review board, provider, central sponsor, or
+8 coordinating entity may satisfy a collection, submission, or reporting duty under
+9 sections 191.2640 to 191.2670 through any qualified electronic evidence system,
+10 including a federated or distributed system that analyzes records where they are held
+
+HB 621 20
+11 and transmits only deidentified or aggregate results. Neither the department nor an
+12 experimental treatment review board shall require the use of a particular system,
+13 network, or vendor or condition participation under sections 191.2640 to 191.2670 on
+14 such use.
+15 3. A patient or the patient's legally authorized representative may authorize,
+16 decline, or revoke contribution of the patient's coded or deidentified treatment and
+17 outcome information to a registry, research network, or comparable evidence system
+18 beyond the reporting required by sections 191.2640 to 191.2670. A decision to decline or
+19 revoke shall not affect the patient's access to treatment under sections 191.2640 to
+20 191.2670. A voluntarily accepted, disclosed reduced payment conditioned on additional
+21 data collection under section 191.2652 shall not be deemed to violate this subsection. A
+22 revocation applies prospectively and shall not require retraction of previously published
+23 aggregate results.
+24 4. No person shall sell identifiable patient information collected under sections
+25 191.2640 to 191.2670, use such information for marketing without the separate written
+26 authorization of the patient or the patient's legally authorized representative, or attempt
+27 to reidentify or contract to reidentify information disclosed in deidentified or aggregate
+28 form. Disclosures under sections 191.2640 to 191.2670 shall be limited to the minimum
+29 information reasonably necessary for the purpose of the disclosure. Personally
+30 identifiable health information remains subject to applicable state and federal privacy
+31 laws.
+32 5. Nothing in this section requires the department to build, operate, or fund an
+33 evidence system or database; creates a new state data-collection program beyond the
+34 reports expressly required by sections 191.2640 to 191.2670; or compels any patient,
+35 provider, manufacturer, experimental treatment review board, or other person to join
+36 any network or system.
+191.2667. 1. Notwithstanding any provision of law to the contrary, the state
+2 board of registration for the healing arts shall not revoke, refuse to renew, suspend,
+3 condition, or take any other action against a physician's license issued under chapter
+4 334 based primarily on the physician's recommendation to a patient regarding,
+5 prescription for, or administration of treatment under sections 191.2640 to 191.2670.
+6 2. Notwithstanding any provision of law to the contrary, the department shall
+7 not take action against a provider licensed or otherwise authorized under Missouri law
+8 based primarily on the provider's participation in treatment authorized under sections
+9 191.2640 to 191.2670.
+10 3. Except for gross negligence, reckless or willful misconduct, an intentional tort,
+11 fraud, knowing concealment of material safety information, or a material violation of
+
+HB 621 21
+12 sections 191.2640 to 191.2670, no person, including an experimental treatment review
+13 board and its members, compliance officer, employees, agents, and contractors, shall be
+14 liable under Missouri law for loss, damage, or injury arising from the review, approval,
+15 conditional approval, denial, suspension, modification, or continuing oversight of a
+16 protocol; from the design, development, testing, manufacture, labeling, distribution,
+17 sale, purchase, donation, dispensation, prescription, administration, monitoring,
+18 reporting, or use of an experimental treatment; or from the safety or effectiveness of
+19 an experimental treatment.
+20 4. No liability shall arise solely from a decision to approve, condition, deny,
+21 suspend, or modify a protocol or from a decision not to provide, recommend,
+22 manufacture, finance, dispense, or administer treatment under sections 191.2640 to
+23 191.2670.
+24 5. No heir or devisee shall be personally liable for a patient's treatment debt. If
+25 death is proximately caused by an experimental treatment, the patient's estate, heirs,
+26 and devisees shall not be liable for unpaid charges directly attributable to that
+27 treatment after available third-party payment. This subsection shall not eliminate
+28 agreed charges for unrelated care.
+29 6. (1) The department may promulgate rules and provide forms, electronic filing
+30 instructions, and procedures reasonably necessary to administer registrations, renewals,
+31 fees, electronic filings, the participating provider directory, required reports,
+32 confidentiality protections, and notice and hearing procedures for enforcement
+33 expressly authorized by sections 191.2640 to 191.2670. A rule shall not:
+34 (a) Alter the statutory eligibility requirements to qualify as an experimental
+35 treatment but may implement such requirements;
+36 (b) Impose a new provider, professional, facility, or research site license;
+37 (c) Require an additional protocol approval;
+38 (d) Condition eligibility as an experimental treatment under sections 191.2640 to
+39 191.2670 on federal approval; or
+40 (e) Impose a fee or reporting obligation not expressly authorized by sections
+41 191.2640 to 191.2670.
+42 (2) This subsection shall not limit enforcement of generally applicable
+43 professional standards or a duty or enforcement power expressly provided by sections
+44 191.2640 to 191.2670.
+45 7. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+46 created under the authority delegated in this section shall become effective only if it
+47 complies with and is subject to all of the provisions of chapter 536 and, if applicable,
+48 section 536.028. This section and chapter 536 are nonseverable and if any of the powers
+
+HB 621 22
+49 vested with the general assembly pursuant to chapter 536 to review, to delay the
+50 effective date, or to disapprove and annul a rule are subsequently held unconstitutional,
+51 then the grant of rulemaking authority and any rule proposed or adopted after August
+52 28, 2027, shall be invalid and void.
+191.2670. 1. Each provider that receives payment for experimental treatment
+2 under sections 191.2640 to 191.2670 shall allocate two percent of its net receipts derived
+3 from such treatment to patient assistance or further clinical research and shall
+4 document and report the allocation to the department before February first of each year
+5 on a form provided by the department. For purposes of this section, the term "net
+6 receipts" means amounts actually collected by the provider for experimental treatment,
+7 less refunds and documented direct acquisition costs paid by the provider for a drug,
+8 biological product, device, or other treatment component. The provider shall retain
+9 records supporting the calculation and allocation for at least seven years and shall make
+10 the records available to the department upon reasonable request.
+11 2. The requirement in subsection 1 of this section may be fulfilled by one or a
+12 combination of the following:
+13 (1) Paying or subsidizing experimental treatment costs for patients who
+14 otherwise could not afford all or part of the treatment;
+15 (2) Allocating the funds to clinical research, including grants to persons or
+16 entities conducting clinical research;
+17 (3) Contributing the funds to a qualified third-party entity that administers a
+18 patient assistance or clinical research grant program, provided the entity is not the
+19 provider's contracted experimental treatment review board or an affiliate of that board;
+20 or
+21 (4) If no suitable recipient is identified, contributing an equal amount to one or
+22 more existing funds administered by the state for uncompensated care, opioid
+23 abatement, alcohol or substance use treatment, lead poisoning prevention, or services
+24 for persons with developmental disabilities, as designated by the department. Nothing
+25 in this subdivision requires the creation of a new state fund or state-administered grant
+26 program.
+�

@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - 1144S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 549
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HARDWICK.
+1144S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 191, RSMo, by adding thereto one new section relating to covenants not to
+compete involving physicians.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 191, RSMo, is amended by adding thereto
+2 one new section, to be known as section 191.260, to read as
+3 follows:
+1 191.260. 1. The provisions of this section shall be
+2 known and may be cited as the "Missouri Rural Doctors Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Covenant not to compete", an agreement or part of
+5 a contract of employment in which the employee agrees to:
+6 (a) Refrain from competition with an employer for a
+7 specific period of time upon termination or conclusion of
+8 the employment;
+9 (b) Refrain from competition with an employer within a
+10 particular geographic area upon termination or conclusion of
+11 the employment; or
+12 (c) Refrain from competition with an employer for a
+13 specific period of time and within a particular geographic
+14 area upon termination or conclusion of the employment;
+15 (2) "Nonprofit employer", an entity that employs one
+16 or more physicians and that is owned or operated by a
+17 nonprofit corporation that is exempt from federal income tax
+
+SB 549 2
+18 under Section 501(c)(3) of the Internal Revenue Code of
+19 1986, as amended;
+20 (3) "Physician", a physician licensed under chapter
+21 334;
+22 (4) "Research university hospital", a hospital, as
+23 defined in section 197.020, owned or operated by a research
+24 university.
+25 3. A covenant not to compete between a physician and a
+26 nonprofit employer shall be valid and enforceable only if:
+27 (1) The physician is providing health care services in
+28 a clinical setting;
+29 (2) The covenant not to compete does not restrict the
+30 physician's competitive activities for a period of more than
+31 three hundred sixty-five days; and
+32 (3) The covenant not to compete does not restrict the
+33 physician's competitive activities in a geographic area of
+34 more than five miles from the address of the office or
+35 facility in which the physician provides health care
+36 services in a clinical setting.
+37 4. The provisions of this section shall not apply to
+38 any covenant not to compete between a physician and a
+39 research university hospital.
+✓

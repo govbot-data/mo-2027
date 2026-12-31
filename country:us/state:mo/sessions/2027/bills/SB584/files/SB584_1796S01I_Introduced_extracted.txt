@@ -1,0 +1,164 @@
+Title: 
+Official Title: 
+Source: versions - 1796S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 584
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR CARTER.
+1796S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 570, RSMo, by adding thereto one new section relating to motor vehicle key
+programming and relay attack devices, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 570, RSMo, is amended by adding thereto
+2 one new section, to be known as section 570.097, to read as
+3 follows:
+1 570.097. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Key", a key fob, transponder, card, digital or
+4 virtual key, mobile application, code, or other device or
+5 credential, whether physical or electronic, that is capable
+6 of being used to unlock, enter, or start a motor vehicle;
+7 (2) "Motor vehicle", the same meaning given to the
+8 term in section 301.010;
+9 (3) "Motor vehicle key programming or emulating
+10 device", any device, computer program, application, or
+11 software designed or used to electronically communicate with
+12 a motor vehicle for the purpose of programming or emulating
+13 a key that is capable of being used to unlock or start the
+14 motor vehicle;
+15 (4) "Relay attack device", any device, computer
+16 program, application, or software designed or used to
+17 intercept, amplify, relay, extend, record, or retransmit the
+
+SB 584 2
+18 signal from a key of a motor vehicle to unlock or start the
+19 motor vehicle.
+20 2. Except as provided in subsection 3 of this section,
+21 a person commits the offense of unlawful use of a motor
+22 vehicle key programming or relay attack device if the person
+23 shall knowingly manufacture, sell, offer to sell, transfer,
+24 or possess a motor vehicle key programming or emulating
+25 device or a relay attack device, or aid or permit another to
+26 use a motor vehicle key programming or emulating device or
+27 relay attack device. The offense of unlawful use of a motor
+28 vehicle key programming or relay attack device is a class D
+29 felony; except that, a second or subsequent violation
+30 arising from a separate incident is a class C felony.
+31 3. The provisions of subsection 2 of this section
+32 shall not apply to the manufacture, sale, offering to sell,
+33 transfer, possession, or use of a motor vehicle key
+34 programming or emulating device or relay attack device by,
+35 or to the manufacture, sale, offering to sell, or transfer
+36 of any such device to, any of the following persons acting
+37 within the scope of such person’s employment, business,
+38 office, or official duties:
+39 (1) A law enforcement officer, as defined in section
+40 556.061, a law enforcement officer of any other state, a law
+41 enforcement agency of this state, any other state, or the
+42 United States, or any officer, employee, or agent of such
+43 agency, or a person acting at the direction of such officer,
+44 employee, or agency;
+45 (2) The National Insurance Crime Bureau, or any
+46 organization established to detect and prevent fraudulent
+47 insurance acts as described in section 375.993, or any
+48 employee, agent, or contractor thereof;
+
+SB 584 3
+49 (3) An insurer authorized to transact the business of
+50 insurance in this state, or any employee, agent, adjuster,
+51 or independent contractor of such insurer, when acting in
+52 connection with the investigation, adjustment, or settlement
+53 of a claim, the recovery or disposition of a motor vehicle,
+54 or the investigation of a suspected fraudulent insurance act
+55 under section 375.991;
+56 (4) A motor vehicle dealer licensed under sections
+57 301.550 to 301.580;
+58 (5) A public motor vehicle auction, as defined in
+59 section 301.550;
+60 (6) A manufacturer or distributor of motor vehicles,
+61 as those terms are defined in section 407.815;
+62 (7) A manufacturer, distributor, or seller of motor
+63 vehicle keys, locks, immobilizers, or antitheft systems;
+64 (8) A person engaged in the business of repairing,
+65 servicing, diagnosing, towing, storing, salvaging, or
+66 recycling motor vehicles;
+67 (9) A person engaged in the business of originating,
+68 duplicating, programming, or replacing motor vehicle keys,
+69 or of opening locked motor vehicles, for compensation;
+70 (10) A secured party entitled to take possession of a
+71 motor vehicle under section 400.9-609, a person acting on
+72 behalf of such secured party, or a towing company, as
+73 defined in section 304.001, acting under sections 304.155 to
+74 304.158;
+75 (11) A private investigator or private investigator
+76 agency licensed under sections 324.1100 to 324.1148;
+77 (12) The owner or lessee of the motor vehicle, or a
+78 person acting with the express consent of such owner or
+79 lessee, with respect to that motor vehicle;
+
+SB 584 4
+80 (13) A person engaged in the business of renting or
+81 leasing motor vehicles, a fleet operator, or a car-sharing
+82 program, with respect to motor vehicles owned, leased, or
+83 otherwise controlled by such person;
+84 (14) An officer or employee of this state, of any
+85 political subdivision of this state, or of the United
+86 States, when acting in the performance of official duties,
+87 including the inspection, identification, titling,
+88 registration, custody, forensic examination, or disposition
+89 of motor vehicles;
+90 (15) A person conducting research, testing,
+91 evaluation, or instruction relating to motor vehicle
+92 security with the authorization of the motor vehicle’s owner
+93 or manufacturer;
+94 (16) A person retained by a party to a criminal or
+95 civil proceeding, or appointed by a court, for the purpose
+96 of examining such a device or evidence derived from such a
+97 device; or
+98 (17) A common carrier, warehouse, or other person
+99 transporting or storing such a device in the ordinary course
+100 of business on behalf of a person described in this
+101 subsection.
+102 For purposes of this subsection, a reference to a person
+103 engaged in a business, trade, or occupation includes any
+104 owner, officer, director, employee, agent, or independent
+105 contractor of such person acting within the scope of that
+106 business, trade, or occupation. A person claiming the
+107 benefit of this subsection shall have the burden of
+108 injecting the issue, as that term is defined in section
+109 556.061.
+
+SB 584 5
+110 4. A person described in subsection 3 of this section
+111 commits the offense of failure to report a lost or stolen
+112 motor vehicle key programming or relay attack device if such
+113 person possesses a motor vehicle key programming or
+114 emulating device or relay attack device and does not, within
+115 forty-eight hours of becoming aware that the device has been
+116 lost or stolen, report the loss or theft to the law
+117 enforcement agency having jurisdiction over the place where
+118 the device was lost or stolen or, if that place is unknown,
+119 to the law enforcement agency having jurisdiction over such
+120 person’s residence or principal place of business in this
+121 state. The offense of failure to report a lost or stolen
+122 motor vehicle key programming or relay attack device is a
+123 class A misdemeanor.
+124 5. Any motor vehicle key programming or emulating
+125 device or relay attack device manufactured, sold, offered
+126 for sale, transferred, possessed, or used in violation of
+127 subsection 2 of this section is subject to forfeiture under
+128 sections 513.600 to 513.653.
+129 6. If any provision of this section, or its
+130 application to any person or circumstance, is held invalid,
+131 the remaining provisions of this section and the application
+132 of such provisions to other persons or circumstances shall
+133 not be affected.
+✓

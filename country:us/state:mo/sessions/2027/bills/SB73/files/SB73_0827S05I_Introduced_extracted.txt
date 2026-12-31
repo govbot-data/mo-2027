@@ -1,0 +1,87 @@
+Title: 
+Official Title: 
+Source: versions - 0827S.05I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 73
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ROOK.
+0827S.05I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 67, RSMo, by adding thereto one new section relating to data centers, with
+penalty provisions, an emergency clause, and a severability clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 67, RSMo, is amended by adding thereto
+2 one new section, to be known as section 67.5550, to read as
+3 follows:
+1 67.5550. 1. Notwithstanding any provision of law to
+2 the contrary, beginning on the effective date of this
+3 section, there shall immediately be a statewide moratorium
+4 placed on the construction of any data center in the state.
+5 For purposes of this section, "data center" means a facility
+6 with an anticipated monthly peak electric load of ten
+7 megawatts or more and which is constructed, extended, or
+8 improved for the purpose of:
+9 (1) Data processing, hosting, and related services; or
+10 (2) Internet publishing and broadcasting, and web
+11 search portals.
+12 2. For any data center for which construction began
+13 before the effective date of this section, all construction
+14 of the data center shall be suspended during the period of
+15 the moratorium under this section.
+16 3. The attorney general shall enforce the provisions
+17 of this section. If any county, city, town or village, or
+
+SB 73 2
+18 political subdivision in the state finds that a data center
+19 is being constructed within the geographic boundaries of the
+20 county, city, town or village, or political subdivision in
+21 violation of the moratorium pursuant to the provisions of
+22 this section, the governing body of the county, city, town
+23 or village, or political subdivision shall request the
+24 attorney general to commence a civil action in a court of
+25 competent jurisdiction.
+26 4. If the court finds that a violation occurred, the
+27 court may grant injunctive relief, civil penalties, attorney
+28 fees, and any such other relief the court finds
+29 appropriate. Civil penalties shall not exceed one million
+30 dollars for each day a violation occurs or continues to
+31 occur.
+32 5. Nothing in this section shall preclude any person
+33 in the state from bringing a private civil action in a court
+34 of competent jurisdiction for any violation of this section
+35 for actual damages, damages in the amount of one million
+36 dollars per violation, injunctive relief, attorney fees, and
+37 any such other relief the court finds appropriate.
+38 6. The moratorium under this section shall expire on
+39 August 28, 2030.
+1 Section B. Because of the hazards relating to the
+2 construction and operation of data centers, section A of
+3 this act is deemed necessary for the immediate preservation
+4 of the public health, welfare, peace, and safety, and is
+5 hereby declared to be an emergency act within the meaning of
+6 the constitution, and section A of this act shall be in full
+7 force and effect upon its passage and approval.
+1 Section C. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+
+SB 73 3
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+✓

@@ -1,0 +1,153 @@
+Title: 
+Official Title: 
+Source: versions - 2270S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 621
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOSLEY.
+2270S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 407 and 441, RSMo, by adding thereto two new sections relating to the
+misrepresentation of bedrooms in certain real property agreements.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 407 and 441, RSMo, are amended by
+2 adding thereto two new sections, to be known as sections
+3 407.3115 and 441.940, to read as follows:
+1 407.3115. 1. For purposes of this section, the
+2 following terms shall mean:
+3 (1) "Bedroom", a room within a residential dwelling
+4 that is designed, intended, designated, advertised, listed,
+5 represented, or otherwise held out for sleeping purposes and
+6 contains at least one operable window that opens directly to
+7 the outdoors and qualifies as an emergency escape and rescue
+8 opening pursuant to an applicable ordinance, code, or
+9 regulation;
+10 (2) "Emergency escape and rescue opening", an operable
+11 window opening that provides a direct means of escape from a
+12 bedroom to the outdoors and meets applicable requirements
+13 for minimum opening dimensions, clear opening area, opening
+14 height, sill height, and accessibility pursuant to an
+15 applicable ordinance, code, or regulation;
+
+SB 621 2
+16 (3) "Owner", any individual, corporation, partnership,
+17 limited liability company, trust, or other legal entity that
+18 owns residential real property;
+19 (4) "Person", any owner, landlord, property manager,
+20 real estate broker, real estate salesperson, leasing agent,
+21 advertising agent, or other individual or entity acting on
+22 behalf of an owner or person offering residential real
+23 property for sale or lease;
+24 (5) "Residential property", any house, apartment,
+25 condominium, duplex, multifamily dwelling, or other
+26 structure offered for sale or lease for residential
+27 occupancy.
+28 2. (1) On or after August 28, 2027, a person shall
+29 not advertise, market, list, represent, or otherwise
+30 identify a room as a bedroom if the room is not considered a
+31 bedroom pursuant to subdivision (1) of subsection 1 of this
+32 section.
+33 (2) On or after August 28, 2027, a person shall not
+34 advertise, market, list, or offer residential property for
+35 sale or lease using any bedroom count that includes any room
+36 that does not constitute a bedroom pursuant to subdivision
+37 (1) of subsection 1 of this section.
+38 (3) The prohibition under this subsection shall apply
+39 to any form of advertisement and representation, including,
+40 but not limited to:
+41 (a) Online real estate and rental listings;
+42 (b) Printed advertisements, brochures, and promotional
+43 materials;
+44 (c) Social media advertisements and posts;
+45 (d) Multiple listing service records and property
+46 descriptions;
+47 (e) Rental applications and lease agreements;
+
+SB 621 3
+48 (f) Purchase agreements and property disclosures; or
+49 (g) Oral or written representations made to
+50 prospective tenants or buyers.
+51 3. Any room that does not constitute a bedroom
+52 pursuant to subdivision (1) of subsection 1 of this section
+53 may be advertised or identified as an office, den, bonus
+54 room, recreational room, storage room, or any other
+55 appropriate designation, but shall not be included in the
+56 advertised or represented bedroom count.
+57 4. On or after August 28, 2027, any person advertising
+58 any residential property for sale or lease shall accurately
+59 disclose the number of bedrooms that meet the requirements
+60 of this section. A disclaimer or alternative designation in
+61 a lease, purchase agreement, or other document shall not
+62 constitute a valid excuse of a prior false or misleading
+63 representation that a room is a bedroom.
+64 5. Any violation of this section shall constitute an
+65 unlawful practice pursuant to section 407.020. The
+66 provisions of this section shall be enforced pursuant to the
+67 provisions in sections 407.005 to 407.315.
+1 441.940. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Bedroom", the same meaning as in section 407.3115;
+4 (2) "Residential property", the same meaning as in
+5 section 407.3115.
+6 2. (1) Any tenant who enters into a lease agreement
+7 in reasonable reliance upon a representation by a landlord,
+8 property owner, property manager, or their agent, that a
+9 room within the residential property is a bedroom, when such
+10 room does not constitute a bedroom, shall have the right to
+11 terminate the lease agreement without penalty.
+
+SB 621 4
+12 (2) The tenant shall exercise such right to terminate
+13 the lease agreement by providing written notice to the
+14 landlord, property owner, property manager, or their agent,
+15 identifying the misrepresented room and stating the tenant's
+16 intent to terminate the lease agreement pursuant to this
+17 section.
+18 3. (1) Upon termination of any lease pursuant to
+19 subsection 2 of this section, a tenant shall not be liable
+20 for any early termination fee, lease-breaking penalties,
+21 liquidated damages, or other charges resulting from the
+22 lease termination.
+23 (2) The tenant shall not be responsible for any lease
+24 accruing after the effective date of the lease termination
+25 and surrender of possession.
+26 (3) Any prepaid lease attributable to the period
+27 following the effective date of the lease termination shall
+28 be refunded to the tenant by the landlord, property owner,
+29 property manager, or their agent.
+30 (4) The landlord, property owner, property manager, or
+31 their agent, shall return the tenant's security deposit
+32 pursuant to the provisions of section 535.300, subject only
+33 to lawful deductions unrelated to the tenant's exercise of
+34 the tenant's termination rights pursuant to this section.
+35 (5) The landlord, property owner, property manager, or
+36 their agent, shall not report the termination as a lease
+37 violation, abandonment, or breach of contract.
+38 (6) The landlord, property owner, property manager, or
+39 their agent, shall not take any adverse action against the
+40 tenant, including providing a knowingly negative rental
+41 reference, solely because the tenant exercised the tenant's
+42 termination rights pursuant to this section.
+
+SB 621 5
+43 4. A landlord, property owner, property manager, or
+44 their agent, shall not retaliate against a tenant for
+45 exercising the tenant's rights pursuant to this section.
+46 5. Any provision in a lease agreement or any other
+47 contract that attempts to waive, limit, or eliminate a
+48 tenant's rights pursuant to this section shall be void and
+49 unenforceable as against the public policy.
+50 6. Nothing in this section shall preclude a tenant
+51 from bringing a private civil action for any violation of
+52 this section.
+53 7. The provisions of this section shall apply to
+54 residential properties advertised, listed, or offered for
+55 lease on or after August 28, 2027.
+✓

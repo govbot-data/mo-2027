@@ -1,0 +1,140 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 250
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE DOLAN.
+0932H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 640, RSMo, by adding thereto one new section relating to a battery
+collection and recycling program, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 640, RSMo, is amended by adding thereto one new section, to be
+2 known as section 640.041, to read as follows:
+640.041. 1. The provisions of this act shall be known as the "Safe Battery
+2 Collection and Recycling Act".
+3 2. For the purposes of this section, the following definitions apply:
+4 (1) (a) "Battery containing product", a product that contains or is packaged
+5 with a covered battery.
+6 (b) Battery containing product does not include computers, small-scale servers,
+7 computer monitors, electronic keyboards and mice, printers, fax machines, scanners,
+8 televisions, digital video disc players and recorders, video cassette recorders, digital
+9 converter boxes, cable receivers, satellite receivers, portable digital music players, and
+10 video game consoles;
+11 (2) (a) "Covered Battery", a portable battery or a medium format battery;
+12 (b) Covered battery does not include:
+13 a. A battery that is contained in a medical device regulated under the Federal
+14 Food, Drug, and Cosmetic Act, 21 U.S.C. 301 et seq., and that is not designed or
+15 marketed for sale or resale at retail locations for personal use;
+16 b. A battery that contains an electrolyte as a free liquid or a product that
+17 contains such a battery;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 250 2
+18 c. A battery designed to power a motor vehicle, part of a motor vehicle, or a
+19 component part of a motor vehicle assembled by, or for, a vehicle manufacturer or
+20 franchised dealer, including replacement parts for use in a motor vehicle;
+21 d. A battery in a product that is not intended or designed to be easily removable
+22 from the product; or
+23 e. A battery or battery containing product that is being recalled for safety
+24 reasons;
+25 (3) "Medium format battery", any of the following:
+26 (a) For batteries that are not capable of being recharged, a battery that weighs
+27 more than four and four-tenths pounds but not more than twenty-five pounds; or
+28 (b) For rechargeable batteries, a battery that weighs more than eleven pounds or
+29 that has a rating of more than three hundred watt-hours, or both, but that does not
+30 weigh more than twenty-five pounds or have a rating of more than two thousand watt-
+31 hours;
+32 (4) "Portable Battery", any of the following:
+33 (a) For batteries that are not capable of being recharged, a battery that weighs
+34 no more than four and four-tenths pounds; or
+35 (b) For rechargeable batteries, a battery that weighs no more than eleven
+36 pounds and that has a rating of no more than three hundred watt-hours;
+37 (5) "Producer", a person that sells, offers for sale, or distributes for sale a
+38 covered battery or battery containing product in or into this state and that is any of the
+39 following:
+40 (a) If the covered battery or battery containing product is sold under a brand of
+41 the battery's or product's manufacturer, the person that manufactures the battery or
+42 product;
+43 (b) If the covered battery or battery containing product is sold under a retail
+44 brand or under a brand owned by a person other than the battery's or product's
+45 manufacturer, the person that owns the brand;
+46 (c) If paragraphs (a) and (b) of this subsection do not apply, the person that is
+47 the licensee of a brand or trademark under which the covered battery or battery
+48 containing product is sold, offered for sale, or distributed for sale in or into this state,
+49 regardless of whether the trademark is registered in this state;
+50 (d) If paragraphs (a) to (c) of this subsection do not apply to any person within
+51 the United States, the person that is the importer of record for the covered battery or
+52 battery containing product into the United States for the purpose of selling, offering for
+53 sale, or distributing for sale the battery or product in or into this state; or
+
+HB 250 3
+54 (e) If paragraphs (a) to (d) of this subsection do not apply to any person with a
+55 commercial presence in this state, the person who first sells, offers for sale, or distributes
+56 for sale the covered battery or battery containing product in or into this state;
+57 (6) "Rechargeable battery", a battery that contains one or more voltaic or
+58 galvanic cells electronically connected to produce electric energy and that is designed to
+59 be recharged;
+60 (7) (a) "Recycling", preparing batteries for use in manufacturing processes or
+61 for recovery of usable materials and delivering the materials for use;
+62 (b) Recycling does not include destruction by incineration or other processes or
+63 land disposal of recyclable materials and does not include reuse, repair, or any other
+64 process through which batteries are returned in their original form;
+65 (8) "Recycling efficiency rate", the percentage calculated by dividing the weight
+66 of components and materials recycled by a battery stewardship organization by the
+67 weight of covered batteries collected by the battery stewardship organization;
+68 (9) "Retailer", a person that sells or offers for sale a covered battery and battery
+69 containing product in or into this state.
+70 3. (1) Beginning January 1, 2028, no producer or retailer shall sell, offer for sale,
+71 or distribute for sale in or into this state any covered battery or battery containing
+72 product unless the covered battery or battery in the battery containing product is
+73 marked with an identification of the producer of the battery. This subsection does not
+74 apply if the battery is less than one-half inch in diameter or does not contain a surface
+75 with a length that exceeds one-half inch.
+76 (2) Beginning January 1, 2029, no producer or retailer shall sell, offer for sale, or
+77 distribute for sale in or into this state any covered battery or battery containing product
+78 unless the covered battery or battery in the battery containing product is marked to
+79 ensure proper collection and recycling by:
+80 (a) Identifying the chemistry of the battery; and
+81 (b) Including an indication that the battery should not be disposed of as
+82 household waste. This subdivision does not apply if the battery is less than one-half inch
+83 in diameter or does not contain a surface with a length that exceeds one-half inch.
+84 4. (1) Beginning January 1, 2028, all of the following shall apply:
+85 (a) A person shall dispose of a covered battery or battery containing product
+86 only by delivery to a collection site or collection event operated unless the battery is
+87 regulated as hazardous waste;
+88 (b) No person shall knowingly cause or allow the mixing of a covered battery or
+89 battery containing product with recyclable materials that are intended for processing
+90 and sorting at a material recovery facility;
+
+HB 250 4
+91 (c) No person shall knowingly cause or allow the mixing of a covered battery or
+92 battery containing product with municipal waste that is intended for disposal at a
+93 landfill;
+94 (d) No person shall knowingly cause or allow the disposal of a covered battery or
+95 battery containing product in a landfill;
+96 (e) No person shall knowingly cause or allow the mixing of a covered battery or
+97 battery containing product with waste that is intended for burning or incineration;
+98 (f) No person shall knowingly cause or allow the burning or incineration of a
+99 covered battery or battery containing product.
+100 (2) An owner or operator of a solid waste facility shall not be found in violation
+101 of this section if the facility has posted in a conspicuous location a sign stating covered
+102 batteries shall be managed through collection sites and are not accepted for disposal.
+103 (3) A solid waste collector shall not be found in violation of this section for a
+104 covered battery or battery containing product placed in a disposal container by a third
+105 party.
+106 5. (1) Any person who violates this act shall be subject to a civil penalty of one
+107 thousand dollars per violation.
+108 (2) The attorney general may, in addition to any other penalty, bring an action to
+109 enjoin any person from violating the act.
+110 6. The department of natural resources shall adopt and promulgate rules and
+111 regulations to carry out the provisions of this act.
+�

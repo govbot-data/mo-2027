@@ -1,0 +1,365 @@
+Title: 
+Official Title: 
+Source: versions - 1304S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 445
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+1304S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 115.642, 347.179, 347.740, 351.065, 351.127, 354.150, 355.021, 355.023,
+356.233, 357.060, 359.651, 359.653, 400.9-528, 417.018, and 417.220, RSMo, and to
+enact in lieu thereof fifteen new sections relating to functions of the secretary of state.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 115.642, 347.179, 347.740, 351.065,
+2 351.127, 354.150, 355.021, 355.023, 356.233, 357.060, 359.651,
+3 359.653, 400.9-528, 417.018, and 417.220, RSMo, are repealed
+4 and fifteen new sections enacted in lieu thereof, to be known
+5 as sections 115.642, 347.179, 347.740, 351.065, 351.127,
+6 354.150, 355.021, 355.023, 356.233, 357.060, 359.651, 359.653,
+7 400.9-528, 417.018, and 417.220, to read as follows:
+1 115.642. 1. Any person may file a complaint with the
+2 secretary of state stating the name of any person who has
+3 violated any of the provisions of sections 115.629 to
+4 115.646 and stating the facts of the alleged offense, sworn
+5 to, under penalty of perjury.
+6 2. Within thirty days of receiving a complaint, the
+7 secretary of state shall notify the person filing the
+8 complaint whether or not the secretary has dismissed the
+9 complaint or will commence an investigation. The secretary
+10 of state shall dismiss frivolous complaints. For purposes
+11 of this subsection, "frivolous complaint" shall mean an
+12 allegation clearly lacking any basis in fact or law. Any
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 445 2
+13 person who makes a frivolous complaint pursuant to this
+14 section shall be liable for actual and compensatory damages
+15 to the alleged violator for holding the alleged violator
+16 before the public in a false light. If reasonable grounds
+17 appear that the alleged offense was committed, the secretary
+18 of state may issue a probable cause statement. If the
+19 secretary of state issues a probable cause statement, he or
+20 she may refer the offense to the appropriate prosecuting
+21 attorney.
+22 3. Notwithstanding the provisions of section 27.060,
+23 56.060, or 56.430 to the contrary, when requested by the
+24 prosecuting attorney or circuit attorney, the secretary of
+25 state or his or her authorized representatives may aid any
+26 prosecuting attorney or circuit attorney in the commencement
+27 and prosecution of election offenses as provided in sections
+28 115.629 to 115.646.
+29 4. (1) The secretary of state may investigate any
+30 suspected violation of any of the provisions of sections
+31 115.629 to 115.646.
+32 (2) (a) The secretary of state or an authorized
+33 representative of the secretary of state shall have the
+34 power to require the production of books, papers,
+35 correspondence, memoranda, contracts, agreements, and other
+36 records by subpoena or otherwise when necessary to conduct
+37 an investigation under this section. Such powers shall be
+38 exercised only at the specific written direction of the
+39 secretary of state or his or her chief deputy.
+40 (b) If any person refuses to comply with a subpoena
+41 issued under this [subsection] subdivision, the secretary of
+42 state may seek to enforce the subpoena before a court of
+43 competent jurisdiction to require the production of books,
+44 papers, correspondence, memoranda, contracts, agreements,
+
+SB 445 3
+45 and other records. The court may issue an order requiring
+46 the person to produce records relating to the matter under
+47 investigation or in question. Any person who fails to
+48 comply with the order may be held in contempt of court.
+49 [(c) The provisions of this subdivision shall expire
+50 on August 28, 2025.]
+1 347.179. 1. The secretary shall charge and collect:
+2 (1) For filing the original articles of organization,
+3 a fee of one hundred dollars;
+4 (2) For filing the original articles of organization
+5 online, in an electronic format prescribed by the secretary
+6 of state, a fee of forty-five dollars;
+7 (3) Applications for registration of foreign limited
+8 liability companies and issuance of a certificate of
+9 registration to transact business in this state, a fee of
+10 one hundred dollars;
+11 (4) Amendments to and restatements of articles of
+12 limited liability companies to application for registration
+13 of a foreign limited liability company or any other filing
+14 otherwise provided for, a fee of twenty dollars;
+15 (5) Articles of termination of limited liability
+16 companies or cancellation of registration of foreign limited
+17 liability companies, a fee of twenty dollars;
+18 (6) For filing notice of merger or consolidation, a
+19 fee of twenty dollars;
+20 (7) For filing a notice of winding up, a fee of twenty
+21 dollars;
+22 (8) For issuing a certificate of good standing, a fee
+23 of five dollars;
+24 (9) For a notice of the abandonment of merger or
+25 consolidation, a fee of twenty dollars;
+
+SB 445 4
+26 (10) For furnishing a copy of any document or
+27 instrument, a fee of fifty cents per page;
+28 (11) For accepting an application for reservation of a
+29 name, or for filing a notice of the transfer or cancellation
+30 of any name reservation, a fee of twenty dollars;
+31 (12) For filing a statement of change of address of
+32 registered office or registered agent, or both, a fee of
+33 five dollars;
+34 (13) For any service of notice, demand, or process
+35 upon the secretary as resident agent of a limited liability
+36 company, a fee of twenty dollars, which amount may be
+37 recovered as taxable costs by the party instituting such
+38 suit, action, or proceeding causing such service to be made
+39 if such party prevails therein;
+40 (14) For filing an amended certificate of registration
+41 a fee of twenty dollars; and
+42 (15) For filing a statement of correction a fee of
+43 five dollars.
+44 2. Fees mandated in subdivisions (1) and (2) of
+45 subsection 1 of this section and for application for
+46 reservation of a name in subdivision (11) of subsection 1 of
+47 this section shall be waived if an organizer who is listed
+48 as a member in the operating agreement of the limited
+49 liability company is a veteran, as that term is defined in
+50 section 42.002, or a member of the Missouri National Guard
+51 or any other active duty military, resides in the state of
+52 Missouri, and provides proof of such service to the
+53 secretary of state.
+1 347.740. The secretary of state may collect an
+2 additional fee of five dollars on each and every fee
+3 required in this chapter. All fees collected as provided in
+4 this section shall be deposited in the state treasury and
+
+SB 445 5
+5 credited to the secretary of state's technology trust fund
+6 account. The provisions of this section shall expire on
+7 December 31, [2026] 2031.
+1 351.065. 1. No corporation shall be organized under
+2 the general and business corporation law of Missouri unless
+3 the persons named as incorporators shall at or before the
+4 filing of the articles of incorporation pay to the director
+5 of revenue three dollars for the issuance of the certificate
+6 and fifty dollars for the first thirty thousand dollars or
+7 less of the authorized shares of the corporation and a
+8 further sum of five dollars for each additional ten thousand
+9 dollars of its authorized shares, and no increase in the
+10 authorized shares of the corporation shall be valid or
+11 effectual unless the corporation has paid the director of
+12 revenue five dollars for each ten thousand dollars or less
+13 of the increase in the authorized shares of the corporation,
+14 and the corporation shall file a duplicate receipt issued by
+15 the director of revenue for the payments required by this
+16 section to be made with the secretary of state as is
+17 provided by this chapter for the filing of articles of
+18 incorporation; except that the requirements of this section
+19 to pay incorporation taxes and fees shall not apply to
+20 foreign railroad corporations which built their lines of
+21 railway into or through this state prior to November 21,
+22 1943.
+23 2. For the purpose of this section, the dollar amount
+24 of authorized shares is the par value thereof in the case of
+25 shares with par value and is one dollar per share in the
+26 case of shares without par value.
+27 3. Fees mandated in subsection 1 of this section shall
+28 be waived if a majority shareholder, officer, or director of
+29 the organizing corporation is a veteran, as that term is
+
+SB 445 6
+30 defined in section 42.002, or a member of the Missouri
+31 National Guard or any other active duty military, resides in
+32 the state of Missouri, and provides proof of such service to
+33 the secretary of state.
+1 351.127. The secretary of state may collect an
+2 additional fee of five dollars on each and every fee
+3 required in this chapter, provided that the secretary of
+4 state may collect an additional fee of ten dollars on each
+5 corporate registration report fee filed under section
+6 351.122. All fees collected as provided in this section
+7 shall be deposited in the state treasury and credited to the
+8 secretary of state's technology trust fund account. The
+9 provisions of this section shall expire on December 31,
+10 [2026] 2031.
+1 354.150. 1. Every health services corporation subject
+2 to the provisions of sections 354.010 to 354.380 shall pay
+3 to the director the fees specified in section 374.230.
+4 2. Fees mandated in subdivision (1) of section 374.230
+5 shall be waived if a majority shareholder, officer, or
+6 director of the organizing corporation is a veteran, as that
+7 term is defined in section 42.002, or a member of the
+8 Missouri National Guard or any other active duty military,
+9 resides in the state of Missouri, and provides proof of such
+10 service to the secretary of state.
+1 355.021. 1. The secretary of state shall collect the
+2 following fees when the documents described in this
+3 subsection are delivered for filing:
+4 (1) Articles of incorporation, twenty dollars;
+5 (2) Application for reserved name, twenty dollars;
+6 (3) Notice of transfer of reserved name, two dollars;
+7 (4) Application for renewal of reserved name, twenty
+8 dollars;
+
+SB 445 7
+9 (5) Corporation's statement of change of registered
+10 agent or registered office or both, five dollars;
+11 (6) Agent's statement of change of registered office
+12 for each affected corporation, five dollars;
+13 (7) Agent's statement of resignation, five dollars;
+14 (8) Amendment of articles of incorporation, five
+15 dollars;
+16 (9) Restatement of articles of incorporation with
+17 amendments, five dollars;
+18 (10) Articles of merger, five dollars;
+19 (11) Articles of dissolution, five dollars;
+20 (12) Articles of revocation of dissolution, five
+21 dollars;
+22 (13) Application for reinstatement following
+23 administrative dissolution, twenty dollars;
+24 (14) Application for certificate of authority, twenty
+25 dollars;
+26 (15) Application for amended certificate of authority,
+27 five dollars;
+28 (16) Application for certificate of withdrawal, five
+29 dollars;
+30 (17) Corporate registration report filed annually, ten
+31 dollars if filed in a written format or five dollars if
+32 filed electronically in a format prescribed by the secretary
+33 of state;
+34 (18) Corporate registration report filed biennially,
+35 twenty dollars if filed in a written format or ten dollars
+36 if filed electronically in a format prescribed by the
+37 secretary of state;
+38 (19) Articles of correction, five dollars;
+39 (20) Certificate of existence or authorization, five
+40 dollars;
+
+SB 445 8
+41 (21) Any other document required or permitted to be
+42 filed by this chapter, five dollars.
+43 2. The secretary of state shall collect a fee of ten
+44 dollars upon being served with process under this chapter.
+45 The party to a proceeding causing service of process is
+46 entitled to recover the fee paid the secretary of state as
+47 costs if the party prevails in the proceeding.
+48 3. The secretary of state shall collect the following
+49 fees for copying and certifying the copy of any filed
+50 document relating to a domestic or foreign corporation: in
+51 a written format fifty cents per page plus five dollars for
+52 certification, or in an electronic format five dollars for
+53 certification and copies.
+54 4. Fees mandated in subdivisions (1) and (2) of
+55 subsection 1 of this section shall be waived if an initial
+56 officer or director of the nonprofit corporation is a
+57 veteran, as that term is defined in section 42.002, or a
+58 member of the Missouri National Guard or any other active
+59 duty military, resides in the state of Missouri, and
+60 provides proof of such service to the secretary of state.
+1 355.023. The secretary of state may collect an
+2 additional fee of five dollars on each and every fee
+3 required in this chapter. All fees collected as provided in
+4 this section shall be deposited in the state treasury and
+5 credited to the secretary of state's technology trust fund
+6 account. The provisions of this section shall expire on
+7 December 31, [2026] 2031.
+1 356.233. The secretary of state may collect an
+2 additional fee of five dollars on each and every fee
+3 required in this chapter. All fees collected as provided in
+4 this section shall be deposited in the state treasury and
+5 credited to the secretary of state's technology trust fund
+
+SB 445 9
+6 account. The provisions of this section shall expire on
+7 December 31, [2026] 2031.
+1 357.060. 1. For incorporation under this chapter as
+2 herein provided, there shall be paid to and collected by the
+3 state director of revenue a fee of fifty dollars for the
+4 first fifty thousand dollars or less of capital stock, and
+5 the further sum of five dollars for each additional ten
+6 thousand dollars of its capital stock. The limitation upon
+7 the aggregate amount of capital stock shall be the same as
+8 in respect to other corporations.
+9 2. Fees mandated in subsection 1 of this section shall
+10 be waived if the association of persons signing the written
+11 articles of association and agreement includes a veteran, as
+12 that term is defined in section 42.002, or a member of the
+13 Missouri National Guard or any other active duty military,
+14 who resides in the state of Missouri, and provides proof of
+15 such service to the secretary of state.
+1 359.651. 1. The secretary of state shall charge the
+2 fee specified for filing the following:
+3 (1) Certificates of limited partnership: one hundred
+4 dollars;
+5 (2) Applications for registration of foreign limited
+6 partnerships and issuance of a certificate of registration
+7 to transact business in this state: one hundred dollars;
+8 (3) Amendments to and restatements of certificates of
+9 limited partnerships or to applications for registration of
+10 foreign limited partnerships or any other filing not
+11 otherwise provided for: twenty dollars;
+12 (4) Cancellations of certificates of limited
+13 partnerships or of registration of foreign limited
+14 partnerships: twenty dollars;
+
+SB 445 10
+15 (5) A consent required to be filed under this
+16 chapter: twenty dollars;
+17 (6) A change of address of registered agent, or change
+18 of registered agent, or both: five dollars;
+19 (7) A partner list: one dollar each page;
+20 (8) Reservation of name: twenty dollars;
+21 (9) Rescission fee: one hundred dollars.
+22 2. Fees mandated in subdivision (1) of subsection 1 of
+23 this section shall be waived if a general partner of the
+24 partnership is a veteran, as that term is defined in section
+25 42.002, or a member of the Missouri National Guard or any
+26 other active duty military, resides in the state of
+27 Missouri, and provides proof of such service to the
+28 secretary of state.
+1 359.653. The secretary of state may collect an
+2 additional fee of five dollars on each and every fee
+3 required in this chapter. All fees collected as provided in
+4 this section shall be deposited in the state treasury and
+5 credited to the secretary of state's technology trust fund
+6 account. The provisions of this section shall expire on
+7 December 31, [2026] 2031.
+1 400.9-528. The secretary of state may collect an
+2 additional fee of five dollars on each and every fee paid to
+3 the secretary of state as required in chapter 400.9. All
+4 fees collected as provided in this section shall be
+5 deposited in the state treasury and credited to the
+6 secretary of state's technology trust fund account. The
+7 provisions of this section shall expire on December 31,
+8 [2026] 2031.
+1 417.018. The secretary of state may collect an
+2 additional fee of five dollars on each and every fee
+3 required in this chapter. All fees collected as provided in
+
+SB 445 11
+4 this section shall be deposited in the state treasury and
+5 credited to the secretary of state's technology trust fund
+6 account. The provisions of this section shall expire on
+7 December 31, [2026] 2031.
+1 417.220. 1. For the registration or renewal of each
+2 fictitious name under sections 417.200 to 417.230 there
+3 shall be paid to the state director of revenue a fee of two
+4 dollars if filed electronically in a format prescribed by
+5 the secretary of state or if filed in a written format
+6 prescribed by the secretary of state.
+7 2. Fees mandated in subsection 1 of this section shall
+8 be waived if a party owning any interest or part in the
+9 business is a veteran, as that term is defined in section
+10 42.002, or a member of the Missouri National Guard or any
+11 other active duty military, resides in the state of
+12 Missouri, and provides proof of such service to the
+13 secretary of state.
+✓

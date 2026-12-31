@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 459
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE BROWN.
+1650H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to artificial
+intelligence in mental health, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 407, RSMo, is amended by adding thereto one new section, to be
+2 known as section 407.3008, to read as follows:
+407.3008. 1. As used in this section, the following terms mean:
+2 (1) "Artificial intelligence" or "AI", a machine-based system that can, for a
+3 given set of human-defined objectives, make predictions, recommendations, or decisions
+4 influencing real or virtual environments;
+5 (2) "Mental health professional", the same as defined in section 632.005. The
+6 term "mental health professional" shall also include any person licensed in a profession
+7 regulated under chapter 337.
+8 2. Any person or entity that develops or deploys artificial intelligence in this
+9 state shall not advertise or represent to the public that the AI is or is able to act as a
+10 mental health professional or is capable of providing therapy services, psychotherapy
+11 services, assessments, including psychometric-based assessments, or a mental health
+12 diagnosis.
+13 3. Any violation of this section shall be considered an unlawful practice under
+14 the Missouri merchandising practices act under this chapter.
+15 4. The attorney general shall have the exclusive authority to enforce the
+16 provisions of this section. Any individual may report violations of this section to the
+17 attorney general. If the attorney general finds that a violation occurred, the attorney
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 459 2
+18 general shall commence a civil action in a court of competent jurisdiction. If the court
+19 finds that a violation occurred, the court may grant damages, civil penalties, injunctive
+20 relief, attorney's fees, and any such other relief the court finds appropriate.
+21 Notwithstanding section 407.100 to the contrary, civil penalties shall be as follows:
+22 (1) Ten thousand dollars for the first violation; and
+23 (2) Twenty thousand dollars for any subsequent violation.
+�

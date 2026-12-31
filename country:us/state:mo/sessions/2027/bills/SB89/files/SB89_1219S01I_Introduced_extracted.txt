@@ -1,0 +1,275 @@
+Title: 
+Official Title: 
+Source: versions - 1219S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 89
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MITTEN.
+1219S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 130.021, RSMo, and to enact in lieu thereof one new section relating to the
+process for applying for an identification number from the ethics commission for
+purposes of forming a committee under campaign finance law.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 130.021, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 130.021,
+3 to read as follows:
+1 130.021. 1. Every committee shall have a treasurer
+2 who, except as provided in subsection 10 of this section,
+3 shall be a resident of this state and reside in the district
+4 or county in which the committee sits. A committee may also
+5 have a deputy treasurer who, except as provided in
+6 subsection 10 of this section, shall be a resident of this
+7 state and reside in the district or county in which the
+8 committee sits, to serve in the capacity of committee
+9 treasurer in the event the committee treasurer is unable for
+10 any reason to perform the treasurer's duties.
+11 2. Every candidate for offices listed in subsection 1
+12 of section 130.016 who has not filed a statement of
+13 exemption pursuant to that subsection and every candidate
+14 for offices listed in subsection 6 of section 130.016 who is
+15 not excluded from filing a statement of organization and
+16 disclosure reports pursuant to subsection 6 of section
+
+SB 89 2
+17 130.016 shall form a candidate committee and appoint a
+18 treasurer. Thereafter, all contributions on hand and all
+19 further contributions received by such candidate and any of
+20 the candidate's own funds to be used in support of the
+21 person's candidacy shall be deposited in a candidate
+22 committee depository account established pursuant to the
+23 provisions of subsection 4 of this section, and all
+24 expenditures shall be made through the candidate, treasurer
+25 or deputy treasurer of the person's candidate committee.
+26 Nothing in this chapter shall prevent a candidate from
+27 appointing himself or herself as a committee of one and
+28 serving as the person's own treasurer, maintaining the
+29 candidate's own records and filing all the reports and
+30 statements required to be filed by the treasurer of a
+31 candidate committee.
+32 3. A candidate who has more than one candidate
+33 committee supporting the person's candidacy shall designate
+34 one of those candidate committees as the committee
+35 responsible for consolidating the aggregate contributions to
+36 all such committees under the candidate's control and
+37 direction as required by section 130.041.
+38 4. (1) Every committee shall have a single official
+39 fund depository within this state which shall be a federally
+40 or state-chartered bank, a federally or state-chartered
+41 savings and loan association, or a federally or state-
+42 chartered credit union in which the committee shall open and
+43 thereafter maintain at least one official depository account
+44 in its own name. An "official depository account" shall be
+45 a checking account or some type of negotiable draft or
+46 negotiable order of withdrawal account, and the official
+47 fund depository shall, regarding an official depository
+48 account, be a type of financial institution which provides a
+
+SB 89 3
+49 record of deposits, cancelled checks or other cancelled
+50 instruments of withdrawal evidencing each transaction by
+51 maintaining copies within this state of such instruments and
+52 other transactions. All contributions which the committee
+53 receives in money, checks and other negotiable instruments
+54 shall be deposited in a committee's official depository
+55 account. Contributions shall not be accepted and
+56 expenditures shall not be made by a committee except by or
+57 through an official depository account and the committee
+58 treasurer, deputy treasurer or candidate; however, a
+59 committee may utilize a credit card or debit card in the
+60 name of the committee when authorized by the treasurer,
+61 deputy treasurer, or candidate, provided that all
+62 expenditures made by the committee through a credit card are
+63 paid through the official depository account. Contributions
+64 received by a committee shall not be commingled with any
+65 funds of an agent of the committee, a candidate or any other
+66 person, except that contributions from a candidate of the
+67 candidate's own funds to the person's candidate committee
+68 shall be deposited to an official depository account of the
+69 person's candidate committee. No expenditure shall be made
+70 by a committee when the office of committee treasurer is
+71 vacant except that when the office of a candidate committee
+72 treasurer is vacant, the candidate shall be the treasurer
+73 until the candidate appoints a new treasurer.
+74 (2) A committee treasurer, deputy treasurer or
+75 candidate may withdraw funds from a committee's official
+76 depository account and deposit such funds in one or more
+77 savings accounts in the committee's name in any bank,
+78 savings and loan association or credit union within this
+79 state, and may also withdraw funds from an official
+80 depository account for investment in the committee's name in
+
+SB 89 4
+81 any certificate of deposit, bond or security. Proceeds from
+82 interest or dividends from a savings account or other
+83 investment or proceeds from withdrawals from a savings
+84 account or from the sale of an investment shall not be
+85 expended or reinvested, except in the case of renewals of
+86 certificates of deposit, without first redepositing such
+87 proceeds in an official depository account. Investments,
+88 other than savings accounts, held outside the committee's
+89 official depository account at any time during a reporting
+90 period shall be disclosed by description, amount, any
+91 identifying numbers and the name and address of any
+92 institution or person in which or through which it is held
+93 in an attachment to disclosure reports the committee is
+94 required to file. Proceeds from an investment such as
+95 interest or dividends or proceeds from its sale, shall be
+96 reported by date and amount. In the case of the sale of an
+97 investment, the names and addresses of the persons involved
+98 in the transaction shall also be stated. Funds held in
+99 savings accounts and investments, including interest earned,
+100 shall be included in the report of money on hand as required
+101 by section 130.041.
+102 (3) Notwithstanding any other provision of law to the
+103 contrary, funds held in candidate committees, campaign
+104 committees, debt service committees, and exploratory
+105 committees shall be liquid such that these funds shall be
+106 readily available for the specific and limited purposes
+107 allowed by law. These funds may be invested only in short-
+108 term treasury instruments or short-term bank certificates
+109 with durations of one year or less, or that allow the
+110 removal of funds at any time without any additional
+111 financial penalty other than the loss of interest income.
+112 Continuing committees, political party committees, and other
+
+SB 89 5
+113 committees such as out-of-state committees not formed for
+114 the benefit of any single candidate or ballot issue shall
+115 not be subject to the provisions of this subdivision. This
+116 subdivision shall not be interpreted to restrict the
+117 placement of funds in an interest-bearing checking account.
+118 (4) A treasurer of a committee may apply for an
+119 identification number from the ethics commission prior to
+120 opening an official depository account, provided that such
+121 account shall be opened and the information pertaining to
+122 the official depository account shall be provided to the
+123 ethics commission within fourteen days of receiving an
+124 identification number from the ethics commission. If the
+125 treasurer does not provide the information pertaining to the
+126 official depository account to the ethics commission within
+127 fourteen calendar days of receiving an identification
+128 number, the committee shall be terminated.
+129 5. The treasurer or deputy treasurer acting on behalf
+130 of any person or organization or group of persons which is a
+131 committee by virtue of the definitions of committee in
+132 section 130.011 and any candidate who is not excluded from
+133 forming a committee in accordance with the provisions of
+134 section 130.016 shall file a statement of organization with
+135 the appropriate officer within twenty days after the person
+136 or organization becomes a committee but no later than the
+137 date for filing the first report required pursuant to the
+138 provisions of section 130.046. The statement of
+139 organization shall contain the following information:
+140 (1) The name, mailing address and telephone number, if
+141 any, of the committee filing the statement of organization.
+142 If the committee is deemed to be affiliated with a connected
+143 organization as provided in subdivision (11) of section
+144 130.011, the name of the connected organization, or a
+
+SB 89 6
+145 legally registered fictitious name which reasonably
+146 identifies the connected organization, shall appear in the
+147 name of the committee. If the committee is a candidate
+148 committee, the name of the candidate shall be a part of the
+149 committee's name;
+150 (2) The name, mailing address and telephone number of
+151 the candidate;
+152 (3) The name, mailing address and telephone number of
+153 the committee treasurer, and the name, mailing address and
+154 telephone number of its deputy treasurer if the committee
+155 has named a deputy treasurer;
+156 (4) The name and mailing address of any connected
+157 organizations with which the committee is affiliated;
+158 (5) The names, mailing addresses, and titles of its
+159 officers, if any;
+160 (6) The name and mailing address of its depository,
+161 the name and account number of each account the committee
+162 has in the depository, and the account number and issuer of
+163 any credit card in the committee's name. The account number
+164 of each account shall be redacted prior to disclosing the
+165 statement to the public;
+166 (7) Identification of the major nature of the
+167 committee such as a candidate committee, campaign committee,
+168 continuing committee, political party committee, incumbent
+169 committee, or any other committee according to the
+170 definition of committee in section 130.011;
+171 (8) In the case of the candidate committee designated
+172 in subsection 3 of this section, the full name and address
+173 of each other candidate committee which is under the control
+174 and direction of the same candidate, together with the name,
+175 address and telephone number of the treasurer of each such
+176 other committee;
+
+SB 89 7
+177 (9) The name and office sought of each candidate
+178 supported or opposed by the committee;
+179 (10) The ballot measure concerned, if any, and whether
+180 the committee is in favor of or opposed to such measure.
+181 6. A committee may omit the information required in
+182 subdivisions (9) and (10) of subsection 5 of this section
+183 if, on the date on which it is required to file a statement
+184 of organization, the committee has not yet determined the
+185 particular candidates or particular ballot measures it will
+186 support or oppose.
+187 7. A committee which has filed a statement of
+188 organization and has not terminated shall not be required to
+189 file another statement of organization, except that when
+190 there is a change in any of the information previously
+191 reported as required by subdivisions (1) to (8) of
+192 subsection 5 of this section an amended statement of
+193 organization shall be filed within twenty days after the
+194 change occurs, but no later than the date of the filing of
+195 the next report required to be filed by that committee by
+196 section 130.046.
+197 8. Upon termination of a committee, a termination
+198 statement indicating dissolution shall be filed not later
+199 than ten days after the date of dissolution with the
+200 appropriate officer or officers with whom the committee's
+201 statement of organization was filed. The termination
+202 statement shall include: the distribution made of any
+203 remaining surplus funds and the disposition of any deficits;
+204 and the name, mailing address and telephone number of the
+205 individual responsible for preserving the committee's
+206 records and accounts as required in section 130.036.
+207 9. Any statement required by this section shall be
+208 signed and attested by the committee treasurer or deputy
+
+SB 89 8
+209 treasurer, and by the candidate in the case of a candidate
+210 committee.
+211 10. A committee domiciled outside this state shall be
+212 required to file a statement of organization and appoint a
+213 treasurer residing in this state and open an account in a
+214 depository within this state; provided that either of the
+215 following conditions prevails:
+216 (1) The aggregate of all contributions received from
+217 persons domiciled in this state exceeds twenty percent in
+218 total dollar amount of all funds received by the committee
+219 in the preceding twelve months; or
+220 (2) The aggregate of all contributions and
+221 expenditures made to support or oppose candidates and ballot
+222 measures in this state exceeds one thousand five hundred
+223 dollars in the current calendar year.
+224 11. If a committee domiciled in this state receives a
+225 contribution of one thousand five hundred dollars or more
+226 from any committee domiciled outside of this state, the
+227 committee domiciled in this state shall file a disclosure
+228 report with the commission. The report shall disclose the
+229 full name, mailing address, telephone numbers and domicile
+230 of the contributing committee and the date and amount of the
+231 contribution. The report shall be filed within forty-eight
+232 hours of the receipt of such contribution if the
+233 contribution is received after the last reporting date
+234 before the election.
+235 12. Each legislative and senatorial district committee
+236 shall retain only one address in the district it sits for
+237 the purpose of receiving contributions.
+✓

@@ -1,0 +1,109 @@
+Title: 
+Official Title: 
+Source: versions - 1904S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 574
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+1904S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 376.1190, RSMo, and to enact in lieu thereof two new sections relating to state
+health plans.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 376.1190, RSMo, is repealed and two
+2 new sections enacted in lieu thereof, to be known as sections
+3 103.180 and 376.1190, to read as follows:
+1 103.180. 1. Beginning January 1, 2028, pursuant to
+2 the provisions of section 376.1190, the board of the
+3 Missouri consolidated health care plan shall implement any
+4 new health care benefit mandate enacted by the general
+5 assembly. Such mandates shall include requirements for the
+6 provision of specific health care services, specific
+7 diseases, or for certain health care providers. Coverage of
+8 a new health care benefit mandate under the Missouri
+9 consolidated health care plan shall be effective for a
+10 period of thirty-six consecutive months.
+11 2. No later than July first of the year following the
+12 first full calendar year of coverage for a new health care
+13 benefit mandate and quarterly thereafter, the board of the
+14 Missouri consolidated health care plan shall submit to the
+15 director of the department of commerce and insurance data
+16 outlining the impact of the new health care benefit
+17 mandate. Such data shall not include personal health
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 574 2
+18 information of any enrollee and shall be given confidential
+19 treatment and not be subject to subpoena, nor be made
+20 publicly available by the director or any other person. The
+21 contents of the report shall include, but not be limited to,
+22 the following data:
+23 (1) Number of covered individuals utilizing the
+24 benefit mandate;
+25 (2) Overall cost to the plan to provide the services
+26 required by the benefit mandate;
+27 (3) The operational costs to the plan associated with
+28 the implementation of the benefit mandate;
+29 (4) The cost to provide the services required by the
+30 benefit mandate on a per insured per month basis, and on the
+31 basis of the total average cost of such coverage per insured
+32 per month.
+33 3. No later than March first of the year following the
+34 second full calendar year of coverage for a new health
+35 benefit mandate, the director of the department of commerce
+36 and insurance shall submit to the president pro tempore of
+37 the senate and the speaker of the house of representatives a
+38 final report outlining the impact of the new health care
+39 benefit mandate on the Missouri consolidated health care
+40 plan, including data on utilization and costs of such new
+41 mandate, containing the same set of data elements required
+42 by subsection 2 of this section.
+1 376.1190. 1. Any new health care benefit mandate
+2 [proposed] enacted after August 28, [2011,] 2027, which
+3 would require a health carrier to provide coverage under a
+4 health benefit plan for specific health care services,
+5 specific diseases, or for certain health care providers
+6 shall [be subject to review by the oversight division of the
+7 joint committee on legislative research. The oversight
+
+SB 574 3
+8 division shall perform an actuarial analysis of the cost
+9 impact to private and public payers of any new or revised
+10 mandated health care benefit proposed by the general
+11 assembly after August 28, 2011, and a recommendation shall
+12 be delivered to the speaker and the president pro tem prior
+13 to mandate being enacted] only apply to the Missouri
+14 consolidated health care plan established in chapter 103.
+15 Such coverage under the Missouri consolidated health care
+16 plan shall be effective for a period of thirty-six
+17 consecutive months and shall remain in effect until the
+18 general assembly takes action pursuant to subsection 2 of
+19 this section or expires pursuant to subsection 3 of this
+20 section.
+21 2. Prior to continuing the mandate for the Missouri
+22 consolidated health care plan or extending the applicability
+23 of any new health care benefit mandate to health benefit
+24 plans offered by health carriers in this state pursuant to
+25 the provisions of this chapter, the general assembly shall
+26 conduct a thorough review of the report prepared pursuant to
+27 section 103.180 and take legislative action. Any such
+28 legislation to extend the applicability of a new mandate
+29 shall include whether to extend the new health care benefit
+30 mandate to health benefit plans as defined in section
+31 376.1350, the health care plan as defined in section
+32 103.003, or both.
+33 3. Absent legislative action taken by the general
+34 assembly to extend the new mandate to health benefit plans
+35 offered by health carriers in this state or continuation of
+36 the mandate for the health care plan as defined in section
+37 103.003, the new health care benefit mandate shall
+38 automatically expire.
+✓

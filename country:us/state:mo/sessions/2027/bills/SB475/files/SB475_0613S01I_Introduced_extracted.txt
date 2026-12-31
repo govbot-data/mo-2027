@@ -1,0 +1,734 @@
+Title: 
+Official Title: 
+Source: versions - 0613S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 475
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+0613S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 208.215, 473.398, and 473.399, RSMo, and to enact in lieu thereof four new
+sections relating to recovery of assets of persons receiving public benefits.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 208.215, 473.398, and 473.399, RSMo,
+2 are repealed and four new sections enacted in lieu thereof, to
+3 be known as sections 208.215, 473.398, 473.399, and 473.402, to
+4 read as follows:
+1 208.215. 1. MO HealthNet is payer of last resort
+2 unless otherwise specified by law. When any person,
+3 corporation, institution, public agency or private agency is
+4 liable, either pursuant to contract or otherwise, to a
+5 participant receiving public assistance on account of
+6 personal injury to or disability or disease or benefits
+7 arising from a health insurance plan to which the
+8 participant may be entitled, payments made by the department
+9 of social services or MO HealthNet division shall be a debt
+10 due the state and recoverable from the liable party or
+11 participant for all payments made on behalf of the
+12 participant and the debt due the state shall not exceed the
+13 payments made from MO HealthNet benefits provided under
+14 sections 208.151 to 208.158 and section 208.162 and section
+15 208.204 on behalf of the participant, minor or estate for
+16 payments on account of the injury, disease, or disability or
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 475 2
+17 benefits arising from a health insurance program to which
+18 the participant may be entitled. Any health benefit plan as
+19 defined in section 376.1350, third-party administrator,
+20 administrative service organization, and pharmacy benefits
+21 manager shall process and pay all properly submitted medical
+22 assistance subrogation claims or MO HealthNet subrogation
+23 claims using standard electronic transactions or paper claim
+24 forms:
+25 (1) For a period of three years from the date services
+26 were provided or rendered; however, an entity:
+27 (a) Shall respond to any inquiry by the state
+28 regarding a claim for payment for any health care item or
+29 service not later than sixty days after receiving any such
+30 inquiry;
+31 (b) Shall not be required to reimburse for items or
+32 services which are not covered under MO HealthNet;
+33 (c) Shall not deny a claim submitted by the state
+34 solely on the basis of the date of submission of the claim,
+35 the type or format of the claim form, failure to present
+36 proper documentation of coverage at the point of sale, or
+37 failure to provide prior authorization for the item or
+38 service for which the claim is being submitted, except that
+39 such shall not apply to the original Medicare fee-for-
+40 service program under Parts A and B of Subchapter XVIII of
+41 42 U.S.C. Chapter 7, a Medicare Advantage plan offered by a
+42 Medicare Advantage organization under Part C of such
+43 subchapter, a reasonable cost reimbursement plan under 42
+44 U.S.C. Section 1395mm, a health care prepayment plan under
+45 42 U.S.C. Section 1395l, or a prescription drug plan offered
+46 by a PDP sponsor under Part D of Subchapter XVIII of 42
+47 U.S.C. Chapter 7 with regards to prior authorizations;
+
+SB 475 3
+48 (d) Shall not be required to reimburse for items or
+49 services for which a claim was previously submitted to the
+50 health benefit plan, third-party administrator,
+51 administrative service organization, or pharmacy benefits
+52 manager by the health care provider or the participant and
+53 the claim was properly denied by the health benefit plan,
+54 third-party administrator, administrative service
+55 organization, or pharmacy benefits manager for procedural
+56 reasons, except for timely filing, type or format of the
+57 claim form, failure to present proper documentation of
+58 coverage at the point of sale, or failure to obtain prior
+59 authorization;
+60 (e) Shall accept authorization provided by the state
+61 that the item or service is covered under the state plan or
+62 waiver of such plan for such individual, as if such
+63 authorization were the prior authorization made by the third
+64 party for such item or service, except that such shall not
+65 apply to the original Medicare fee-for-service program under
+66 Parts A and B of Subchapter XVIII of 42 U.S.C. Chapter 7, a
+67 Medicare Advantage plan offered by a Medicare Advantage
+68 organization under Part C of such subchapter, a reasonable
+69 cost reimbursement plan under 42 U.S.C. Section 1395mm, a
+70 health care prepayment plan under 42 U.S.C. Section 1395l,
+71 or a prescription drug plan offered by a PDP sponsor under
+72 Part D of Subchapter XVIII of 42 U.S.C. Chapter 7;
+73 (f) Shall not be required to reimburse for items or
+74 services which are not covered under or were not covered
+75 under the plan offered by the entity against which a claim
+76 for subrogation has been filed; and
+77 (g) Shall reimburse for items or services to the same
+78 extent that the entity would have been liable as if it had
+79 been properly billed at the point of sale, and the amount
+
+SB 475 4
+80 due is limited to what the entity would have paid as if it
+81 had been properly billed at the point of sale; and
+82 (2) If any action by the state to enforce its rights
+83 with respect to such claim is commenced within six years of
+84 the state's submission of such claim.
+85 2. The department of social services, MO HealthNet
+86 division, or its contractor may maintain an appropriate
+87 action to recover funds paid by the department of social
+88 services or MO HealthNet division or its contractor that are
+89 due under this section in the name of the state of Missouri
+90 against the person, corporation, institution, public agency,
+91 or private agency liable to the participant, minor or estate.
+92 3. Any participant, minor, guardian, conservator,
+93 personal representative, estate, including persons entitled
+94 under section 537.080 to bring an action for wrongful death
+95 who pursues legal rights against a person, corporation,
+96 institution, public agency, or private agency liable to that
+97 participant or minor for injuries, disease or disability or
+98 benefits arising from a health insurance plan to which the
+99 participant may be entitled as outlined in subsection 1 of
+100 this section shall upon actual knowledge that the department
+101 of social services or MO HealthNet division has paid MO
+102 HealthNet benefits as defined by this chapter promptly
+103 notify the MO HealthNet division as to the pursuit of such
+104 legal rights.
+105 4. Every applicant or participant by application
+106 assigns his right to the department of social services or MO
+107 HealthNet division of any funds recovered or expected to be
+108 recovered to the extent provided for in this section. All
+109 applicants and participants, including a person authorized
+110 by the probate code, shall cooperate with the department of
+111 social services, MO HealthNet division in identifying and
+
+SB 475 5
+112 providing information to assist the state in pursuing any
+113 third party who may be liable to pay for care and services
+114 available under the state's plan for MO HealthNet benefits
+115 as provided in sections 208.151 to 208.159 and sections
+116 208.162 and 208.204. All applicants and participants shall
+117 cooperate with the agency in obtaining third-party resources
+118 due to the applicant, participant, or child for whom
+119 assistance is claimed. Failure to cooperate without good
+120 cause as determined by the department of social services, MO
+121 HealthNet division in accordance with federally prescribed
+122 standards shall render the applicant or participant
+123 ineligible for MO HealthNet benefits under sections 208.151
+124 to 208.159 and sections 208.162 and 208.204. A participant
+125 who has notice or who has actual knowledge of the
+126 department's rights to third-party benefits who receives any
+127 third-party benefit or proceeds for a covered illness or
+128 injury is either required to pay the division within sixty
+129 days after receipt of settlement proceeds the full amount of
+130 the third-party benefits up to the total MO HealthNet
+131 benefits provided or to place the full amount of the third-
+132 party benefits in a trust account for the benefit of the
+133 division pending judicial or administrative determination of
+134 the division's right to third-party benefits.
+135 5. Every person, corporation or partnership who acts
+136 for or on behalf of a person who is or was eligible for MO
+137 HealthNet benefits under sections 208.151 to 208.159 and
+138 sections 208.162 and 208.204 for purposes of pursuing the
+139 applicant's or participant's claim which accrued as a result
+140 of a nonoccupational or nonwork-related incident or
+141 occurrence resulting in the payment of MO HealthNet benefits
+142 shall notify the MO HealthNet division upon agreeing to
+143 assist such person and further shall notify the MO HealthNet
+
+SB 475 6
+144 division of any institution of a proceeding, settlement or
+145 the results of the pursuit of the claim and give thirty
+146 days' notice before any judgment, award, or settlement may
+147 be satisfied in any action or any claim by the applicant or
+148 participant to recover damages for such injuries, disease,
+149 or disability, or benefits arising from a health insurance
+150 program to which the participant may be entitled.
+151 6. Every participant, minor, guardian, conservator,
+152 personal representative, estate, including persons entitled
+153 under section 537.080 to bring an action for wrongful death,
+154 or his attorney or legal representative shall promptly
+155 notify the MO HealthNet division of any recovery from a
+156 third party and shall immediately reimburse the department
+157 of social services, MO HealthNet division, or its contractor
+158 from the proceeds of any settlement, judgment, or other
+159 recovery in any action or claim initiated against any such
+160 third party. A judgment, award, or settlement in an action
+161 by a participant to recover damages for injuries or other
+162 third-party benefits in which the division has an interest
+163 may not be satisfied without first giving the division
+164 notice and a reasonable opportunity to file and satisfy the
+165 claim or proceed with any action as otherwise permitted by
+166 law.
+167 7. The department of social services, MO HealthNet
+168 division or its contractor shall have a right to recover the
+169 amount of payments made to a provider under this chapter
+170 because of an injury, disease, or disability, or benefits
+171 arising from a health insurance plan to which the
+172 participant may be entitled for which a third party is or
+173 may be liable in contract, tort or otherwise under law or
+174 equity. Upon request by the MO HealthNet division, all
+175 third-party payers shall provide the MO HealthNet division
+
+SB 475 7
+176 with information contained in a 270/271 Health Care
+177 Eligibility Benefits Inquiry and Response standard
+178 transaction mandated under the federal Health Insurance
+179 Portability and Accountability Act, except that third-party
+180 payers shall not include accident-only, specified disease,
+181 disability income, hospital indemnity, or other fixed
+182 indemnity insurance policies.
+183 8. The department of social services or MO HealthNet
+184 division shall have a lien upon any moneys to be paid by any
+185 insurance company or similar business enterprise, person,
+186 corporation, institution, public agency or private agency in
+187 settlement or satisfaction of a judgment on any claim for
+188 injuries or disability or disease benefits arising from a
+189 health insurance program to which the participant may be
+190 entitled which resulted in medical expenses for which the
+191 department or MO HealthNet division made payment. This lien
+192 shall also be applicable to any moneys which may come into
+193 the possession of any attorney who is handling the claim for
+194 injuries, or disability or disease or benefits arising from
+195 a health insurance plan to which the participant may be
+196 entitled which resulted in payments made by the department
+197 or MO HealthNet division. In each case, a lien notice shall
+198 be served by certified mail or registered mail, upon the
+199 party or parties against whom the applicant or participant
+200 has a claim, demand or cause of action. The lien shall
+201 claim the charge and describe the interest the department or
+202 MO HealthNet division has in the claim, demand or cause of
+203 action. The lien shall attach to any verdict or judgment
+204 entered and to any money or property which may be recovered
+205 on account of such claim, demand, cause of action or suit
+206 from and after the time of the service of the notice.
+
+SB 475 8
+207 9. On petition filed by the department, or by the
+208 participant, or by the defendant, the court, on written
+209 notice of all interested parties, may adjudicate the rights
+210 of the parties and enforce the charge. The court may
+211 approve the settlement of any claim, demand or cause of
+212 action either before or after a verdict, and nothing in this
+213 section shall be construed as requiring the actual trial or
+214 final adjudication of any claim, demand or cause of action
+215 upon which the department has charge. The court may
+216 determine what portion of the recovery shall be paid to the
+217 department against the recovery. In making this
+218 determination the court shall conduct an evidentiary hearing
+219 and shall consider competent evidence pertaining to the
+220 following matters:
+221 (1) The amount of the charge sought to be enforced
+222 against the recovery when expressed as a percentage of the
+223 gross amount of the recovery; the amount of the charge
+224 sought to be enforced against the recovery when expressed as
+225 a percentage of the amount obtained by subtracting from the
+226 gross amount of the recovery the total attorney's fees and
+227 other costs incurred by the participant incident to the
+228 recovery; and whether the department should, as a matter of
+229 fairness and equity, bear its proportionate share of the
+230 fees and costs incurred to generate the recovery from which
+231 the charge is sought to be satisfied;
+232 (2) The amount, if any, of the attorney's fees and
+233 other costs incurred by the participant incident to the
+234 recovery and paid by the participant up to the time of
+235 recovery, and the amount of such fees and costs remaining
+236 unpaid at the time of recovery;
+237 (3) The total hospital, doctor and other medical
+238 expenses incurred for care and treatment of the injury to
+
+SB 475 9
+239 the date of recovery therefor, the portion of such expenses
+240 theretofore paid by the participant, by insurance provided
+241 by the participant, and by the department, and the amount of
+242 such previously incurred expenses which remain unpaid at the
+243 time of recovery and by whom such incurred, unpaid expenses
+244 are to be paid;
+245 (4) Whether the recovery represents less than
+246 substantially full recompense for the injury and the
+247 hospital, doctor and other medical expenses incurred to the
+248 date of recovery for the care and treatment of the injury,
+249 so that reduction of the charge sought to be enforced
+250 against the recovery would not likely result in a double
+251 recovery or unjust enrichment to the participant;
+252 (5) The age of the participant and of persons
+253 dependent for support upon the participant, the nature and
+254 permanency of the participant's injuries as they affect not
+255 only the future employability and education of the
+256 participant but also the reasonably necessary and
+257 foreseeable future material, maintenance, medical
+258 rehabilitative and training needs of the participant, the
+259 cost of such reasonably necessary and foreseeable future
+260 needs, and the resources available to meet such needs and
+261 pay such costs;
+262 (6) The realistic ability of the participant to repay
+263 in whole or in part the charge sought to be enforced against
+264 the recovery when judged in light of the factors enumerated
+265 above.
+266 10. The burden of producing evidence sufficient to
+267 support the exercise by the court of its discretion to
+268 reduce the amount of a proven charge sought to be enforced
+269 against the recovery shall rest with the party seeking such
+270 reduction. The computerized records of the MO HealthNet
+
+SB 475 10
+271 division, certified by the director or his or her designee,
+272 shall be prima facie evidence of proof of moneys expended
+273 and the amount of the debt due the state.
+274 11. The court may reduce and apportion the
+275 department's or MO HealthNet division's lien proportionate
+276 to the recovery of the claimant. The court may consider the
+277 nature and extent of the injury, economic and noneconomic
+278 loss, settlement offers, comparative negligence as it
+279 applies to the case at hand, hospital costs, physician
+280 costs, and all other appropriate costs. The department or
+281 MO HealthNet division shall pay its pro rata share of the
+282 attorney's fees based on the department's or MO HealthNet
+283 division's lien as it compares to the total settlement
+284 agreed upon. This section shall not affect the priority of
+285 an attorney's lien under section 484.140. The charges of
+286 the department or MO HealthNet division or contractor
+287 described in this section, however, shall take priority over
+288 all other liens and charges existing under the laws of the
+289 state of Missouri with the exception of the attorney's lien
+290 under such statute.
+291 12. Whenever the department of social services or MO
+292 HealthNet division has a statutory charge under this section
+293 against a recovery for damages incurred by a participant
+294 because of its advancement of any assistance, such charge
+295 shall not be satisfied out of any recovery until the
+296 attorney's claim for fees is satisfied, regardless of
+297 whether an action based on participant's claim has been
+298 filed in court. Nothing herein shall prohibit the director
+299 from entering into a compromise agreement with any
+300 participant, after consideration of the factors in
+301 subsections 9 to 13 of this section.
+
+SB 475 11
+302 13. [This section shall be inapplicable to any claim,
+303 demand or cause of action arising under the workers'
+304 compensation act, chapter 287. From funds recovered
+305 pursuant to this section the federal government shall be
+306 paid a portion thereof equal to the proportionate part
+307 originally provided by the federal government to pay for MO
+308 HealthNet benefits to the participant or minor involved.
+309 The department or MO HealthNet division shall enforce TEFRA
+310 liens, 42 U.S.C. Section 1396p, as authorized by federal law
+311 and regulation on permanently institutionalized
+312 individuals.] The department or MO HealthNet division shall
+313 [have the right to enforce TEFRA liens, 42 U.S.C. Section
+314 1396p, as authorized by federal law and regulation on all
+315 other institutionalized individuals] collect costs of
+316 medical assistance paid for permanently institutionalized
+317 individuals pursuant to and to the extent authorized under
+318 section 473.402. For the purposes of this subsection,
+319 "permanently institutionalized individuals" includes those
+320 people who the department or MO HealthNet division
+321 determines, in compliance with 42 U.S.C. Section
+322 1396p(a)(1)(B), cannot reasonably be expected to be
+323 discharged and return home[, and "property" includes the
+324 homestead and all other personal and real property in which
+325 the participant has sole legal interest or a legal interest
+326 based upon co-ownership of the property which is the result
+327 of a transfer of property for less than the fair market
+328 value within thirty months prior to the participant's
+329 entering the nursing facility. The following provisions
+330 shall apply to such liens:
+331 (1) The lien shall be for the debt due the state for
+332 MO HealthNet benefits paid or to be paid on behalf of a
+
+SB 475 12
+333 participant. The amount of the lien shall be for the full
+334 amount due the state at the time the lien is enforced;
+335 (2) The MO HealthNet division shall file for record,
+336 with the recorder of deeds of the county in which any real
+337 property of the participant is situated, a written notice of
+338 the lien. The notice of lien shall contain the name of the
+339 participant and a description of the real estate. The
+340 recorder shall note the time of receiving such notice, and
+341 shall record and index the notice of lien in the same manner
+342 as deeds of real estate are required to be recorded and
+343 indexed. The director or the director's designee may
+344 release or discharge all or part of the lien and notice of
+345 the release shall also be filed with the recorder. The
+346 department of social services, MO HealthNet division, shall
+347 provide payment to the recorder of deeds the fees set for
+348 similar filings in connection with the filing of a lien and
+349 any other necessary documents;
+350 (3) No such lien may be imposed against the property
+351 of any individual prior to the individual's death on account
+352 of MO HealthNet benefits paid except:
+353 (a) In the case of the real property of an individual:
+354 a. Who is an inpatient in a nursing facility,
+355 intermediate care facility for the intellectually disabled,
+356 or other medical institution, if such individual is
+357 required, as a condition of receiving services in such
+358 institution, to spend for costs of medical care all but a
+359 minimal amount of his or her income required for personal
+360 needs; and
+361 b. With respect to whom the director of the MO
+362 HealthNet division or the director's designee determines,
+363 after notice and opportunity for hearing, that he cannot
+364 reasonably be expected to be discharged from the medical
+
+SB 475 13
+365 institution and to return home. The hearing, if requested,
+366 shall proceed under the provisions of chapter 536 before a
+367 hearing officer designated by the director of the MO
+368 HealthNet division; or
+369 (b) Pursuant to the judgment of a court on account of
+370 benefits incorrectly paid on behalf of such individual;
+371 (4) No lien may be imposed under paragraph (b) of
+372 subdivision (3) of this subsection on such individual's home
+373 if one or more of the following persons is lawfully residing
+374 in such home:
+375 (a) The spouse of such individual;
+376 (b) Such individual's child who is under twenty-one
+377 years of age, or is blind or permanently and totally
+378 disabled; or
+379 (c) A sibling of such individual who has an equity
+380 interest in such home and who was residing in such
+381 individual's home for a period of at least one year
+382 immediately before the date of the individual's admission to
+383 the medical institution;
+384 (5) Any lien imposed with respect to an individual
+385 pursuant to subparagraph b. of paragraph (a) of subdivision
+386 (3) of this subsection shall dissolve upon that individual's
+387 discharge from the medical institution and return home].
+388 14. The debt due the state provided by this section is
+389 subordinate to the lien provided by section 484.130 or
+390 section 484.140, relating to an attorney's lien and to the
+391 participant's expenses of the claim against the third party.
+392 15. Application for and acceptance of MO HealthNet
+393 benefits under this chapter shall constitute an assignment
+394 to the department of social services or MO HealthNet
+395 division of any rights to support for the purpose of medical
+
+SB 475 14
+396 care as determined by a court or administrative order and of
+397 any other rights to payment for medical care.
+398 16. All participants receiving benefits as defined in
+399 this chapter shall cooperate with the state by reporting to
+400 the family support division or the MO HealthNet division,
+401 within thirty days, any occurrences where an injury to their
+402 persons or to a member of a household who receives MO
+403 HealthNet benefits is sustained, on such form or forms as
+404 provided by the family support division or MO HealthNet
+405 division.
+406 17. If a person fails to comply with the provision of
+407 any judicial or administrative decree or temporary order
+408 requiring that person to maintain medical insurance on or be
+409 responsible for medical expenses for a dependent child,
+410 spouse, or ex-spouse, in addition to other remedies
+411 available, that person shall be liable to the state for the
+412 entire cost of the medical care provided pursuant to
+413 eligibility under any public assistance program on behalf of
+414 that dependent child, spouse, or ex-spouse during the period
+415 for which the required medical care was provided. Where a
+416 duty of support exists and no judicial or administrative
+417 decree or temporary order for support has been entered, the
+418 person owing the duty of support shall be liable to the
+419 state for the entire cost of the medical care provided on
+420 behalf of the dependent child or spouse to whom the duty of
+421 support is owed.
+422 18. The department director or the director's designee
+423 may compromise, settle or waive any such claim in whole or
+424 in part in the interest of the MO HealthNet program.
+425 Notwithstanding any provision in this section to the
+426 contrary, the department of social services, MO HealthNet
+427 division is not required to seek reimbursement from a liable
+
+SB 475 15
+428 third party on claims for which the amount it reasonably
+429 expects to recover will be less than the cost of recovery or
+430 for which recovery efforts will not be cost-effective. Cost-
+431 effectiveness is determined based on the following:
+432 (1) Actual and legal issues of liability as may exist
+433 between the participant and the liable party;
+434 (2) Total funds available for settlement; and
+435 (3) An estimate of the cost to the division of
+436 pursuing its claim.
+1 473.398. 1. This section shall apply to estates of
+2 persons whose deaths occur on or after April 1, 1995, but
+3 not on or after August 28, 2027.
+4 2. Upon the death of a person, who has been a
+5 participant of aid, assistance, care, services, or who has
+6 had moneys expended on his behalf by the department of
+7 health and senior services, department of social services,
+8 or the department of mental health, or by a county
+9 commission, the total amount paid to the decedent or
+10 expended upon his behalf after January 1, 1978, shall be a
+11 debt due the state or county, as the case may be, from the
+12 estate of the decedent. The debt shall be collected as
+13 provided by the probate code of Missouri[,] in chapters 472,
+14 473, 474, and 475.
+15 [2.] 3. Procedures for the allowance of such claims
+16 shall be in accordance with this chapter, and such claims
+17 shall be allowed as a claim of either the sixth or eighth
+18 class under subdivisions (6) and (8) of section 473.397.
+19 [3.] 4. Such claim shall not be filed or allowed if it
+20 is determined that:
+21 (1) The cost of collection will exceed the amount of
+22 the claim;
+
+SB 475 16
+23 (2) The collection of the claim will adversely affect
+24 the need of the surviving spouse or dependents of the
+25 decedent to reasonable care and support from the estate.
+26 [4.] 5. Claims consisting of moneys paid on the behalf
+27 of a participant as defined in 42 U.S.C. Section 1396 shall
+28 be allowed, except as provided in subsection [3] 4 of this
+29 section, upon the showing by the claimant of proof of moneys
+30 expended. Such proof may include but is not limited to
+31 computerized records maintained by any governmental entity
+32 as described in subsection [1] 2 of this section of a
+33 request for payment for services rendered to the
+34 participant, which shall be deemed to be competent and
+35 substantial evidence of payment.
+36 [5.] 6. The provisions of this section shall not apply
+37 to any claims, adjustments, or recoveries specifically
+38 prohibited by federal statutes or regulations duly
+39 promulgated thereunder. Further, the federal government
+40 shall receive from the amount recovered any portion to which
+41 it is entitled.
+42 [6.] 7. Before any probate estate may be closed under
+43 this chapter, with respect to a decedent who, at the time of
+44 death, was enrolled in MO HealthNet, the personal
+45 representative of the estate shall file with the clerk of
+46 the court exercising probate jurisdiction a release from the
+47 MO HealthNet division evidencing payment of all MO HealthNet
+48 benefits, premiums, or other such costs due from the estate
+49 under law, unless waived by the MO HealthNet division.
+1 473.399. 1. This section shall apply to estates of
+2 persons whose deaths occur on or after April 1, 1995, but
+3 not on or after August 28, 2027.
+4 2. As used in this section, the following terms mean:
+
+SB 475 17
+5 (1) "Assistance", funds expended by a state agency to
+6 or on behalf of a person in the form of aid, care, or
+7 services, except that for the purposes of this section, aid
+8 to families with dependent children shall not be considered
+9 assistance;
+10 (2) "Obligor estate", the estate against which an
+11 obligation under this section arises;
+12 (3) "Recipient", a person to whom or on whose behalf
+13 assistance is provided;
+14 (4) "State agency", the department of social services,
+15 department of health and senior services and department of
+16 mental health of the state of Missouri.
+17 [2.] 3. For the purposes of this section, the
+18 providing of assistance shall create an obligation which may
+19 be recovered by filing a claim in the probate division of
+20 the circuit court against the decedent estate of the spouse
+21 of the deceased recipient upon such spouse's death as
+22 provided by the probate code of Missouri[,] in chapters 472,
+23 473, 474, and 475. The amount of the state debt shall be
+24 the full amount of assistance without interest provided to
+25 the recipient during the marriage of such recipient and
+26 spouse; provided that the liability of the obligor estate
+27 shall not exceed the value of the combined resources of the
+28 recipient and the spouse of the recipient on the date of
+29 death of the recipient.
+30 [3.] 4. The state agency providing the assistance may
+31 initiate a claim on the debt against the obligor estate.
+32 [4.] 5. The obligor estate may assert as a defense to
+33 the state agency's claim that more than two years prior to
+34 the providing of assistance, the recipient voluntarily
+35 abandoned the spouse.
+
+SB 475 18
+36 [5.] 6. An obligor estate shall have the right of
+37 setoff against the state debt for any amounts recovered by
+38 the state agency from the estate of the deceased recipient
+39 pursuant to section 473.398.
+40 [6.] 7. Claims shall not be filed under this section
+41 when collection of the state debt would be contrary to
+42 federal statutes for assistance programs in which federal
+43 funds are received.
+1 473.402. 1. This section shall apply to estates of
+2 persons whose deaths occur on or after August 28, 2027.
+3 2. As used in this section, the following terms mean:
+4 (1) "Assistance", medical assistance provided under MO
+5 HealthNet;
+6 (2) "Department", the department of social services;
+7 (3) "Estate", the estate of the deceased recipient,
+8 exclusive of any real or personal property transferred by a
+9 nonprobate transfer in accordance with chapter 461;
+10 (4) "Heir", a person who inherits or receives an
+11 interest in the deceased recipient's estate;
+12 (5) "Recipient", a person to whom or on whose behalf
+13 assistance is provided.
+14 3. There may be no adjustments or recovery of
+15 assistance correctly paid except for recovery from the
+16 estate of a recipient who was:
+17 (1) Regardless of age, a resident in a nursing
+18 facility or other medical institution within the meaning of
+19 42 U.S.C. Section 1396p(a)(1)(B) when the recipient received
+20 such assistance; provided, however, that recovery of such
+21 assistance shall be limited to assistance provided on or
+22 after March 22, 1991; or
+23 (2) Fifty-five years of age or older when the
+24 recipient received such assistance, where such assistance
+
+SB 475 19
+25 was for services provided on or after October 1, 1993, but
+26 only for medical assistance consisting of nursing facility
+27 services, home and community-based services, and related
+28 hospital and prescription drug services for which estate
+29 recovery is mandated in 42 U.S.C. Section 1396p(b)(1)(B)(i)
+30 or other federal law.
+31 4. Any recovery allowable under subsection 3 of this
+32 section may be made only after the death of the surviving
+33 spouse, if any, and only at a time when the recipient has no
+34 surviving child who is:
+35 (1) Under the age of twenty-one; or
+36 (2) A person who is blind or a person with a
+37 disability.
+38 5. Upon the death of a recipient, recovery allowable
+39 under subsection 3 of this section may be collected as
+40 provided by the probate code of Missouri in chapters 472,
+41 473, 474, and 475.
+42 6. Recovery against a recipient's estate may be made
+43 only when recovery would meet all of the following criteria:
+44 (1) Recovery would not create an undue hardship. An
+45 undue hardship includes the following circumstances:
+46 (a) Heirs would be eligible for public or medical
+47 assistance following the execution of the recovery claim;
+48 (b) The Medicaid recipient received medical assistance
+49 because the recipient was the victim of a crime, as defined
+50 by Missouri law;
+51 (c) Recovery is pursued against real property that
+52 meets any one of the following criteria:
+53 a. The property subject to recovery is the sole income-
+54 producing asset of heirs or legatees, such as a family farm
+55 or other family business, and recovery by the state would
+
+SB 475 20
+56 affect the property and result in the heirs losing their
+57 primary source of income;
+58 b. The value of the property is less than fifty
+59 percent of the average price of homes in the county where
+60 the property is located or is less than two hundred thousand
+61 dollars, which amount shall be annually adjusted on January
+62 first of each year by the department for inflation based on
+63 the cost of living adjustment, as provided and officially
+64 recorded by the United States Social Security
+65 Administration. The director of the department shall
+66 furnish the value to the secretary of state for publication
+67 in the Missouri Register on the first business day following
+68 January first. The value of the real property is the value
+69 assessed by the county in which the property is located,
+70 minus any debt owed; or
+71 c. An heir was using the property as a principal place
+72 of residence on a continual basis for at least six months
+73 prior to the recipient's death and meets all of the
+74 following conditions:
+75 (i) The heir continues to live in the property at the
+76 time the notice of claim is filed; and
+77 (ii) The heir is not being forced to sell the property
+78 by other heirs and legatees by a partition action;
+79 (d) Any heir, evaluated separately from other heirs,
+80 has a family income below three hundred percent of the
+81 United States Department of Health and Human Services
+82 federal poverty level guidelines as published annually in
+83 the Federal Register. As used in this paragraph, the phrase
+84 "family income" means that each person will be considered
+85 separately. Heirs will not be aggregated into one family
+86 unless the heirs are minor children who are siblings. An
+87 adult heir's family will be limited to the heir, the heir's
+
+SB 475 21
+88 spouse, and the heir's biological or legally adopted minor
+89 children and stepchildren residing in the household. A
+90 minor heir's family will be the heir, their parent or
+91 parents, or stepparent residing in the household, and the
+92 heir's minor siblings residing in the household, including
+93 half-siblings, stepsiblings, and legally adopted siblings; or
+94 (e) Any other compelling circumstances exist that
+95 would result in placing an unreasonable financial burden on
+96 an heir;
+97 (2) Recovery is cost effective. Collection of a claim
+98 is cost effective only if the department determines, prior
+99 to initiating a claim or lien, that the potential recovery
+100 amount would be at least twice the administrative and legal
+101 cost of pursuing the claim. In assessing the net value of
+102 the estate, the department will account for allowances, all
+103 encumbrances on property, and all other claims against the
+104 estate having precedence under state statute. As used in
+105 this subdivision, the phrase "administrative and legal
+106 costs" includes the costs of:
+107 (a) Advertising, filing, and exercising a lien;
+108 (b) Legal representation of the state;
+109 (c) Tracking property with potential for a lien and
+110 then tracking its subsequent recovery;
+111 (d) Repair of property to bring it into saleable
+112 condition;
+113 (e) Insurance to protect property;
+114 (f) Advertising, listing, and selling property,
+115 including all applicable closing fees; and
+116 (g) Any other applicable administrative or legal costs.
+117 In no event shall collection be considered cost effective if
+118 the net value of the estate is at or below fifty thousand
+
+SB 475 22
+119 dollars as of December 31, 2027, which amount shall be
+120 annually adjusted by the department for inflation based on
+121 the cost of living adjustment, as provided and officially
+122 recorded by the United States Social Security
+123 Administration. The department's accounting and all
+124 supporting documents shall be filed by the department
+125 concurrently with any claim for recovery of public
+126 assistance funds from the estate; and
+127 (3) Recovery does not violate any of the limitations
+128 set forth in 42 U.S.C. Section 1396.
+129 7. The department shall make information about estate
+130 recovery and hardship exemptions easily accessible. The
+131 department shall maintain information about how to request a
+132 hardship exemption on its website, including a short guide
+133 and simple form to facilitate requesting hardship
+134 exemptions. On an annual basis, the department shall
+135 publicly report on the number of estate recovery cases that
+136 are pursued and the number of undue hardship exemptions
+137 granted, including demographic data and zip code of the
+138 deceased beneficiaries if available.
+✓

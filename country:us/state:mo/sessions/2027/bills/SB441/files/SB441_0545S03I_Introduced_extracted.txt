@@ -1,0 +1,91 @@
+Title: 
+Official Title: 
+Source: versions - 0545S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 441
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NURRENBERN.
+0545S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to dynamic pricing.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 one new section, to be known as section 407.1503, to read as
+3 follows:
+1 407.1503. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Customer", a natural person who is seeking or
+4 solicited to purchase, lease, or receive a good or service
+5 for personal, family, or household use;
+6 (2) "Dynamic pricing", a digital process that uses a
+7 software program to determine, adjust, or change the price
+8 of merchandise in real time displayed on an electronic
+9 shelving label in a store, rather than using fixed price
+10 lists;
+11 (3) "Electronic shelving label", a digital label or
+12 price tag used by a store that displays the price of
+13 merchandise offered for sale by the store. Such term shall
+14 include any price displayed directly on a website, mobile
+15 app, online store or online marketplace, or digital platform;
+16 (4) "Merchandise", the same as defined in section
+17 407.010;
+18 (5) "Person", the same as defined in section 407.010;
+
+SB 441 2
+19 (6) "Personal data", any data that identifies or could
+20 reasonably be linked, directly, or indirectly, with a
+21 specific person including, but not limited to, the person's
+22 name, phone number, address, email address, or social
+23 security number;
+24 (7) "Sale", the same as defined in section 407.010;
+25 (8) "Store", any grocery store, retail store, online
+26 marketplace, online store, internet website, mobile app, or
+27 a digital platform that allows the sale of merchandise to
+28 customers.
+29 2. It shall be unlawful for a store doing business in
+30 the state to use dynamic pricing on an electronic shelving
+31 label to change the price of merchandise sold by the store
+32 by using personal data or purchasing patterns collected from
+33 any person by the store, including data collection by a
+34 facial recognition system or any other digital or electronic
+35 process.
+36 3. If any personal data or purchasing patterns of
+37 customers are being collected by a store, the store shall
+38 inform the customers how the customers' personal data is
+39 collected and used by the store and with whom the
+40 information is shared. Stores shall provide customers with
+41 an option to opt out of the collection of personal data or
+42 purchasing patterns.
+43 4. Any person may report violations of this section to
+44 the attorney general. Any violation of this section shall
+45 constitute a violation of the provisions of section
+46 407.020. Provisions of this section shall be enforced
+47 pursuant to the provisions of sections 407.005 to 407.315.
+48 5. This section shall not apply to:
+
+SB 441 3
+49 (1) Offering a price to a customer through a loyalty,
+50 membership, or rewards program in which any customer may
+51 voluntarily enroll or consent to participate;
+52 (2) Setting a different price based on objective costs
+53 attributable to providing consumer goods or services to
+54 different customers, such as a difference in price caused by
+55 shipping costs or taxes based on a customer's physical
+56 location;
+57 (3) Setting a different price based on costs or
+58 differences in supply or demand associated with providing or
+59 selling a good or service in different locations or
+60 geographies;
+61 (4) Offering a price to a customer in connection with
+62 a subscription-based contract or agreement; or
+63 (5) Offering a price to a customer who consents to
+64 providing personal data or other information in exchange for
+65 obtaining the price.
+✓

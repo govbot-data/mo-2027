@@ -1,0 +1,129 @@
+Title: 
+Official Title: 
+Source: versions - 0092S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 45
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SCHNELTING.
+0092S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 442, RSMo, by adding thereto one new section relating to homeownership.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 442, RSMo, is amended by adding thereto
+2 one new section, to be known as section 442.703, to read as
+3 follows:
+1 442.703. 1. (1) This section shall be known and may
+2 be cited as the "American Dream Act".
+3 (2) The general assembly finds that:
+4 (a) Excessive institutional ownership of single-family
+5 homes contributes to housing scarcity, inflates prices, and
+6 denies young families access to homeownership;
+7 (b) Young families are increasingly priced out of the
+8 housing market, creating barriers to entry for first-time
+9 homebuyers and discouraging Missourians from raising
+10 families in our state;
+11 (c) It is unhealthy for entire generations of young
+12 people to be unable to own property. Individuals who own
+13 homes have greater stability, stronger community ties, and a
+14 deeper sense of civic responsibility;
+15 (d) Homeownership is an integral part of the American
+16 dream. In light of this fact, it is incumbent upon this
+17 general assembly to preserve and protect the American way of
+18 life for generations of Americans to come. This can be
+
+SB 45 2
+19 accomplished by setting reasonable regulations pertaining to
+20 the institutional ownership of residential real estate.
+21 These regulations should prevent market concentration by
+22 institutional investors, since such concentration undermines
+23 the long-term stability of our communities.
+24 2. For purposes of this section, the following terms
+25 mean:
+26 (1) "Commission", the Missouri housing development
+27 commission, established pursuant to section 215.020;
+28 (2) "Institutional buyer", any corporation,
+29 partnership, limited liability company, real estate
+30 investment trust, private equity firm, hedge fund, or
+31 similar business entity, including any subsidiary or
+32 affiliate thereof, that collectively owns three hundred
+33 fifty or more single-family residential properties within
+34 the United States, and is engaged in the business of
+35 acquiring such properties for investment or profit through
+36 rental or resale, provided that the term institutional buyer
+37 shall not include any home builder; residential land
+38 developer; land bank entity; investment entity or financing
+39 entity providing land banking, investment, or financing to a
+40 home builder or residential land developer and that is
+41 affiliated with a home builder or residential land
+42 developer; not-for-profit corporation; or public housing
+43 agency;
+44 (3) "Investment entity", an entity that manages funds
+45 pooled from twenty-five or less investors. Two or more
+46 investment entities under common management shall be
+47 aggregated and treated as one for purposes of this
+48 definition;
+49 (4) "Single-family residential property", real
+50 property improved with one dwelling unit intended for
+
+SB 45 3
+51 occupancy by one family, including detached homes, but shall
+52 not include:
+53 (a) Any residential structure situated on a single
+54 legal lot on which multiple residential structures are
+55 situated; or
+56 (b) Two or more contiguous residential structures in a
+57 community of twenty or more units in which residential
+58 rental occupancy is allowed.
+59 3. Except as provided in subsection 4 of this section,
+60 an institutional buyer shall not acquire a single-family
+61 residential property in this state unless such single-family
+62 residential property has been publicly listed for sale for
+63 more than ninety days and is not during such time subject to
+64 a binding sales agreement.
+65 4. Nothing in this section shall be construed to:
+66 (1) Prohibit, restrict, or interfere with any bank,
+67 credit union, land bank or investor for a home builder,
+68 mortgage lender, or other financial institution from
+69 offering, issuing, or servicing loans or mortgages for the
+70 acquisition, financing, or land banking or refinancing of
+71 single-family residential property;
+72 (2) Affect the rights, obligations, or activities of
+73 such financial institutions under state or federal law;
+74 (3) Apply to any person or entity which is not an
+75 institutional buyer;
+76 (4) Apply to any entity acquiring a single-family
+77 residential property built and permitted as a rental
+78 community;
+79 (5) Apply to the acquisition of a single-family
+80 residential property in a sale leaseback, as defined in
+81 section 442.920, provided that the institutional buyer
+
+SB 45 4
+82 complies with the requirements of section 442.920 with
+83 respect to such sale leaseback; or
+84 (6) Apply to any excepted purchase as defined in
+85 section 1001(a)(2) of the 21st Century ROAD to Housing Act,
+86 42 U.S.C. Section 19521, as enacted on July 11, 2026.
+87 5. The commission may promulgate rules necessary to
+88 implement and enforce this act, with respect to the
+89 responsibilities granted to them, respectively, pursuant to
+90 this section. Any rule or portion of a rule, as that term
+91 is defined in section 536.010, that is created under the
+92 authority delegated in this section shall become effective
+93 only if it complies with and is subject to all of the
+94 provisions of chapter 536 and, if applicable, section
+95 536.028. This section and chapter 536 are nonseverable and
+96 if any of the powers vested with the general assembly
+97 pursuant to chapter 536 to review, to delay the effective
+98 date, or to disapprove and annul a rule are subsequently
+99 held unconstitutional, then the grant of rulemaking
+100 authority and any rule proposed or adopted after August 28,
+101 2027, shall be invalid and void.
+✓

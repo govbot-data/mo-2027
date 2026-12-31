@@ -1,0 +1,34 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 480
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE VOSS.
+1445H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 174.150, RSMo, relating to employee termination at state colleges and
+universities.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 174.150, RSMo, is repealed, to read as follows:
+[174.150. 1. No president, professor or teacher shall be removed
+2 except for incompetency, neglect or refusal to perform his duties, dishonesty,
+3 drunkenness or immoral conduct; nor shall such president, professor or teacher
+4 be removed until after ten days' notice, in writing, stating the nature and cause
+5 of removal; and he shall have an opportunity to make a defense before the
+6 board by counsel or otherwise; and be allowed to introduce testimony which
+7 shall be heard and determined by the board.
+8 2. In every case of suspension or expulsion by the faculty the person
+9 suspended or expelled shall be allowed an appeal to the board from the
+10 decision of the faculty, and the board shall prescribe the manner and mode of
+11 proceeding in the matter of such appeal; but the decision of the board upon
+12 such appeal shall be final.]
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

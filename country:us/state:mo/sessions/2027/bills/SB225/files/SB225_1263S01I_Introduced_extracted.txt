@@ -1,0 +1,293 @@
+Title: 
+Official Title: 
+Source: versions - 1263S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 225
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1263S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 105, 302, and 407, RSMo, by adding thereto three new sections relating to
+protecting personally identifiable information, with a severability clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 105, 302, and 407, RSMo, are amended
+2 by adding thereto three new sections, to be known as sections
+3 105.2000, 302.029, and 407.2102, to read as follows:
+1 105.2000. 1. The general assembly finds and declares
+2 that an individual possesses an identity that is innate to
+3 the individual's existence and independent of the state,
+4 which identity is fundamental and inalienable; that an
+5 individual has a right to manage and control the
+6 individual's digital identity to protect individual privacy;
+7 and that an individual has a right to choose, receive, and
+8 use a physical form of identification endorsed by the state.
+9 2. As used in this section, the following terms mean:
+10 (1) "Digital identification", an electronic
+11 credential, application, or system that stores, transmits,
+12 or verifies information used to establish the identity of an
+13 individual and that is:
+14 (a) A mobile driver's license or other credential
+15 issued by or on behalf of a government;
+16 (b) A biometric identification system; or
+
+SB 225 2
+17 (c) A centralized or shared identity system that
+18 verifies identity for more than one entity.
+19 The term does not include a name, number, or other
+20 identifier that an individual provides on a form or in
+21 person, or a username, password, email address, or account
+22 that an individual creates with a private entity for that
+23 entity's own services;
+24 (2) "Minor", any person under eighteen years of age;
+25 (3) "Parent", a biological, foster, or adoptive
+26 parent, a stepparent, or a legal guardian;
+27 (4) "Personal data", information relating to an
+28 identifiable natural person that is collected, stored, or
+29 transmitted through a digital identification;
+30 (5) "Physical identification", a physical document or
+31 card, endorsed by the state, that does not require an
+32 electronic device or network to be presented or accepted,
+33 including a driver's license, nondriver's license, passport,
+34 or other government-issued identification;
+35 (6) "Profiling", using personal data to evaluate,
+36 analyze, or predict an individual's behavior, location,
+37 associations, or characteristics;
+38 (7) "Public entity", the state of Missouri, any
+39 department, division, board, commission, or other
+40 instrumentality of the state, and any political subdivision
+41 of the state, including any school district or public
+42 institution of higher education;
+43 (8) "Public facility or service", any building, park,
+44 museum, library, office, program, service, benefit, or
+45 license operated, administered, or issued by a public entity;
+46 (9) "Tracking", logging, recording, or compiling
+47 information about when, where, or to whom an individual
+
+SB 225 3
+48 presents or uses a digital identification, other than a
+49 record necessary to complete the transaction for which it
+50 was presented.
+51 3. A public entity shall not require any person to
+52 obtain, possess, use, or rely upon a digital identification,
+53 or to use a digital identification in place of physical
+54 identification, as a condition of entering a public facility
+55 or receiving a public service, benefit, or license.
+56 4. A public entity may offer the use of a digital
+57 identification only if the person is not required to use it
+58 and physical identification is accepted in every instance in
+59 which digital identification is accepted. Each public
+60 entity that issues identification shall continue to make
+61 physical identification available to every eligible person
+62 on request.
+63 5. A public entity shall not deny, diminish, delay, or
+64 condition, including by imposing an additional fee or
+65 burden, any public service, benefit, or license to which a
+66 person is otherwise lawfully entitled because the person
+67 chooses physical identification instead of digital
+68 identification.
+69 6. A public entity shall not require a person to
+70 surrender, unlock, or hand over a mobile device in order to
+71 present a digital identification.
+72 7. A public entity shall not engage in tracking,
+73 profiling, or persistent monitoring of a person's use of a
+74 digital identification, and shall not create or maintain a
+75 database of such use, except as authorized by subsection 11
+76 of this section.
+77 8. (1) A person who has agreed to use a digital
+78 identification with a public entity may, upon request, view,
+79 correct, delete, or restrict the use of the personal data
+
+SB 225 4
+80 associated with that digital identification held by the
+81 public entity, except where retention is required by law, in
+82 which case the public entity shall state the legal basis.
+83 (2) A public entity shall collect personal data only
+84 for the stated purpose, only the data necessary for that
+85 purpose, and only with the consent of each individual person
+86 or, for a minor, a parent.
+87 (3) Consent to use personal data for one purpose is
+88 not consent for any other purpose. A new purpose requires
+89 new consent under subsection 9 of this section.
+90 (4) A public entity shall not sell or transfer
+91 personal data to any public or private entity without the
+92 person's consent, except as required by law or as authorized
+93 by subsection 11 of this section.
+94 9. Consent required by this section shall be given in
+95 a separate, plain-language agreement that is not combined
+96 with terms of service or an end user license agreement. The
+97 agreement shall state each purpose and whether the person
+98 authorizes it, and shall be signed or initialed by the
+99 person for each purpose, including by electronic signature
+100 or initials. A parent may sign for a minor and may withdraw
+101 the consent or opt the minor out at any time. A person may
+102 decline any purpose without losing access to a service
+103 otherwise available through physical identification.
+104 10. This section does not apply to personal data that
+105 a public entity collects other than through a digital
+106 identification, and does not prohibit a public entity from
+107 collecting, using, or sharing information it is required by
+108 state or federal law to collect, use, or share.
+109 11. This section does not prohibit a public entity
+110 from complying with a valid warrant, court order, or
+
+SB 225 5
+111 subpoena, or from acting in an exigent circumstance as
+112 permitted by law, with respect to a person's personal data.
+113 12. A person may bring a civil action in a court of
+114 competent jurisdiction if the person alleges that a public
+115 entity has violated this section. A public entity found to
+116 have violated this section is liable to the person affected
+117 for actual damages and such additional amount as the court
+118 finds appropriate, not to exceed one hundred fifty thousand
+119 dollars per occurrence, together with injunctive relief and
+120 reasonable attorney's fees. For purposes of this
+121 subsection, an "occurrence" is a separate act of requiring,
+122 collecting, using, transferring, or tracking as to one
+123 affected person; the collection of several data elements in
+124 a single transaction is one occurrence. Sovereign immunity
+125 is waived to the extent of liability under this subsection.
+1 302.029. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Automated license plate reader", a system of one
+4 or more cameras and associated software that automatically
+5 captures images of vehicle license plates and associated
+6 data, such as date, time, and location;
+7 (2) "Linked", associated, matched, or cross-referenced
+8 with identifying information in a way that identifies an
+9 individual;
+10 (3) "Mobile driver's license", a data file that is:
+11 (a) Available on a mobile device that has connectivity
+12 to the internet through an application that allows the
+13 mobile device to download the data file from the department
+14 of revenue;
+15 (b) Contains all of the same data elements visible on
+16 the face and back of the driver's license issued by the
+17 department of revenue; and
+
+SB 225 6
+18 (c) Displays the current status of the driver's
+19 license.
+20 2. No person shall be required to obtain a mobile
+21 driver's license. The department of revenue shall continue
+22 to issue a physical driver's license and nondriver's license
+23 to every eligible person, and shall not charge a higher fee,
+24 impose a longer wait, or otherwise condition issuance
+25 because the person chooses a physical license.
+26 3. A driver's license, nondriver's license, mobile
+27 driver's license, or other digital identification issued by
+28 the department of revenue shall not be linked with any
+29 automated license plate reader or any database of automated
+30 license plate reader data in this state without the written
+31 consent of the person to whom it belongs, except as required
+32 by a valid warrant or court order.
+1 407.2102. 1. As used in this section the following
+2 terms shall mean:
+3 (1) "Digital identification", the same meaning as
+4 ascribed to such term in section 105.2000;
+5 (2) "Minor", the same meaning as ascribed to such term
+6 in section 105.2000;
+7 (3) "Parent", the same meaning as ascribed to such
+8 term in section 105.2000;
+9 (4) "Personal data", the same meaning as ascribed to
+10 such term in section 105.2000;
+11 (5) "Private entity", any for-profit or not-for-profit
+12 organization, association, corporation, partnership, joint
+13 venture, limited partnership, limited liability partnership,
+14 limited liability company, or other entity or business
+15 association, including all wholly-owned subsidiaries,
+16 majority-owned subsidiaries, parent companies, or affiliates
+17 of those entities or business associations;
+
+SB 225 7
+18 (6) "Profiling", the same meaning as ascribed to such
+19 term in section 105.2000;
+20 (7) "Tracking", the same meaning as ascribed to such
+21 term in section 105.2000.
+22 2. A private entity may offer the use of a digital
+23 identification. No private entity shall require a person to
+24 obtain or use a digital identification as a condition of:
+25 (1) Using the internet, the World Wide Web, or any
+26 social media platform;
+27 (2) Using a web-based business, medical, legal, or
+28 governmental service; or
+29 (3) Completing a commercial transaction.
+30 This subsection does not apply where identity or age
+31 verification by digital identification is required by
+32 federal or state law, or where the person voluntarily
+33 chooses it. A private entity that requires identity
+34 verification not required by law shall accept physical
+35 identification or another method of verification that does
+36 not use a digital identification.
+37 3. A person who has agreed to use a digital
+38 identification with a private entity may, upon request,
+39 view, correct, delete, or restrict the use of the personal
+40 data associated with that digital identification held by the
+41 private entity, except where retention is required by law.
+42 4. A private entity shall collect personal data only
+43 for the stated purpose, only the data necessary for that
+44 purpose, and only with the consent of each individual person
+45 or, for a minor, a parent. Consent to use personal data for
+46 one purpose is not consent for any other purpose. A private
+47 entity shall not sell or transfer personal data to any
+48 public or private entity without the person's consent.
+
+SB 225 8
+49 5. Consent required by this section shall be given in
+50 a separate, plain-language agreement that is not combined
+51 with terms of service or an end user license agreement. The
+52 agreement shall state each purpose and whether the person
+53 authorizes it, and shall be signed or initialed by the
+54 person for each purpose, including by electronic signature
+55 or initials. A parent may sign for a minor and may withdraw
+56 the consent or opt the minor out at any time. A person may
+57 decline any purpose that is not necessary to provide the
+58 requested service without losing access to that service.
+59 6. A private entity shall not use personal data
+60 collected through a digital identification to track or
+61 profile a person, or to deny, condition, or set the price or
+62 terms of the sale or rental of a home, health insurance,
+63 credit, the purchase or lease of a vehicle, or employment,
+64 unless the person consented to that use under subsection 5
+65 of this section and the use is otherwise lawful.
+66 7. This section does not apply to personal data that a
+67 private entity collects other than through a digital
+68 identification, does not prohibit a private entity from
+69 collecting, using, or sharing information it is required by
+70 state or federal law to collect, use, or share, and does not
+71 prohibit a private entity from complying with a valid
+72 warrant, court order, or subpoena.
+73 8. A person may bring a civil action in a court of
+74 competent jurisdiction if the person alleges that a private
+75 entity has violated this section. A private entity found to
+76 have violated this section is liable to the person affected
+77 for actual damages and such additional amount as the court
+78 finds appropriate, not to exceed one hundred fifty thousand
+79 dollars per occurrence, together with injunctive relief and
+80 reasonable attorney's fees. "Occurrence" has the meaning
+
+SB 225 9
+81 given in subsection 12 of section 105.2000. A violation of
+82 this section is an unlawful practice enforceable by the
+83 attorney general under chapter 407.
+1 Section B. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+✓
