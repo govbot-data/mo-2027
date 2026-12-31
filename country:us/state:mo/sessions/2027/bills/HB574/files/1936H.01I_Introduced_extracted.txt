@@ -1,0 +1,356 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 574
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HURLBERT.
+1936H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 209.253, 386.370, 392.248, and 660.141, RSMo, and to enact in lieu
+thereof four new sections relating to telecommunications providers.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 209.253, 386.370, 392.248, and 660.141, RSMo, are repealed
+2 and four new sections enacted in lieu thereof, to be known as sections 209.253, 386.370,
+3 392.248, and 660.141, to read as follows:
+209.253. 1. The commission [shall provide a statewide dual-party system, using
+2 third-party intervention to connect deaf, hearing-impaired and speech-impaired persons and
+3 offices of organizations representing the deaf, hearing-impaired and speech-impaired with
+4 telecommunication devices for the deaf (TDDs) and the telephone system, making] may
+5 make available reasonable access to telephone service to eligible subscribers in accordance
+6 with sections 209.251 to 209.259. Notwithstanding any other provision of law to the
+7 contrary, and if permitted by federal law, policy, or regulation, the services described in
+8 section 209.251 to 209.259, or similar services that replace the described services, may
+9 be offered. Such services may utilize cellular communication equipment and may
+10 include internet and wireless services or similar technologies.
+11 2. The Missouri assistive technology advisory council shall provide a statewide
+12 telecommunications equipment distribution program making available reasonable access to
+13 basic telecommunications service for eligible subscribers who are unable to use traditional
+14 telecommunications equipment due to disability.
+15 3. The program administrator of the statewide telecommunications equipment
+16 distribution program shall:
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 574 2
+17 (1) Provide consumer support and outreach;
+18 (2) Develop administrative procedures to assure an appropriate match between an
+19 individual with a disability and adaptive telecommunications equipment;
+20 (3) Provide a full range of adaptive telecommunications equipment to meet the needs
+21 of individuals with all types of disabilities;
+22 (4) Procure and distribute adaptive telecommunications equipment in the most cost-
+23 effective manner possible; and
+24 (5) Expend no less than ten percent of total expenditures for consumer support and
+25 outreach and no more than twenty percent of total expenditures for program administration in
+26 any fiscal year.
+27 4. Missouri public or nonpublic organizations shall be used to deliver consumer
+28 support and outreach and administrative services in all contracts and subcontracts for a
+29 statewide telecommunications equipment distribution program.
+30 5. The Missouri assistive technology advisory council shall be the program
+31 administrator for the statewide telecommunications equipment distribution program.
+32 6. The Missouri assistive technology advisory council may promulgate rules
+33 necessary to implement and administer the telecommunications equipment distribution
+34 program, but no rule or portion of a rule promulgated pursuant to the authority of this section
+35 shall become effective unless it has been promulgated pursuant to chapter 536.
+36 7. The Missouri assistive technology advisory council may enter into contracts as
+37 necessary to carry out the telecommunications equipment distribution program, including but
+38 not limited to contracts with disability organizations.
+39 8. Nothing in sections 209.251 to 209.259 shall be construed to require the state to
+40 purchase, install or maintain equipment on an eligible subscriber's premises which will enable
+41 the eligible subscriber to participate in the dual-party relay system.
+42 9. Nothing in sections 209.251 to 209.259 shall be construed to require the state to
+43 provide adaptive telecommunications equipment at no cost to all eligible subscribers. The
+44 Missouri assistive technology advisory council shall adopt procedures to limit eligibility
+45 based on financial means, existing access to adaptive telecommunications equipment, prior
+46 usage of the equipment distribution program, and other factors deemed appropriate by the
+47 program administrator. The scope of the program shall be limited to reasonable access to
+48 basic telecommunications as defined by the program administrator, subject to federal and
+49 state appropriations, and in the event that the program is no longer required by federal
+50 law, policy, or regulation, whether the program as designed is still necessary due to
+51 advances in other technologies. If the program is found to no be longer necessary, all
+52 unexpended moneys in the deaf relay service fund established in section 209.258 shall, at
+
+HB 574 3
+53 the end of the fiscal year in which such finding occurs, be transferred by the director of
+54 revenue to the Missouri assistive technology advisory council.
+386.370. 1. The commission shall, prior to the beginning of each fiscal year
+2 beginning with the fiscal year commencing on July 1, 1947, make an estimate of the expenses
+3 to be incurred by it during such fiscal year reasonably attributable to the regulation of public
+4 utilities as provided in chapters 386, 392 and 393 and shall also separately estimate the
+5 amount of such expenses directly attributable to such regulation of each of the following
+6 groups of public utilities: electrical corporations, gas corporations, water corporations,
+7 heating companies and telephone corporations, telegraph corporations, sewer corporations,
+8 and any other public utility as defined in section 386.020, as well as the amount of such
+9 expenses not directly attributable to any such group. For purposes of this section, water
+10 corporations and sewer corporations will be combined and considered one group of public
+11 utilities.
+12 2. The commission shall allocate to each such group of public utilities the estimated
+13 expenses directly attributable to the regulation of such group and an amount equal to such
+14 proportion of the estimated expenses not directly attributable to any group as the gross
+15 intrastate operating revenues of such group during the preceding calendar year bears to the
+16 total gross intrastate operating revenues of all public utilities subject to the jurisdiction of the
+17 commission, as aforesaid, during such calendar year. The commission shall then assess the
+18 amount so allocated to each group of public utilities, subject to reduction as herein provided,
+19 to the public utilities in such group in proportion to their respective gross intrastate operating
+20 revenues during the preceding calendar year, except that the total amount so assessed to all
+21 such public utilities, except telecommunications corporations, shall not exceed four hundred
+22 fifty thousandths of one percent of the total gross intrastate operating revenues of all public
+23 utilities, except telecommunications corporations, subject to the jurisdiction of the
+24 commission. The total amount to be assessed to all telecommunications corporations,
+25 including interconnected voice over internet protocol service providers, shall not exceed two
+26 hundred fifty thousandths of one percent of the total gross intrastate operating revenues of all
+27 telecommunications corporations and interconnected voice over internet protocol service
+28 providers subject to the jurisdiction of the commission.
+29 3. The commission shall render a statement of such assessment to each such public
+30 utility on or before July first and the amount so assessed to each such public utility shall be
+31 paid by it to the director of revenue in full on or before July fifteenth next following the
+32 rendition of such statement, except that any such public utility may at its election pay such
+33 assessment in four equal installments not later than the following dates next following the
+34 rendition of said statement, to wit: July fifteenth, October fifteenth, January fifteenth and
+35 April fifteenth. The director of revenue shall remit such payments to the state treasurer.
+
+HB 574 4
+36 4. The state treasurer shall credit such payments to a special fund, which is hereby
+37 created, to be known as "The Public Service Commission Fund", which fund, or its successor
+38 fund created pursuant to section 33.571, shall be devoted solely to the payment of
+39 expenditures actually incurred by the commission and attributable to the regulation of such
+40 public utilities subject to the jurisdiction of the commission, as aforesaid. Any amount
+41 remaining in such special fund or its successor fund at the end of any fiscal year shall not
+42 revert to the general revenue fund, but shall be applicable by appropriation of the general
+43 assembly to the payment of such expenditures of the commission in the succeeding fiscal year
+44 and shall be applied by the commission to the reduction of the amount to be assessed to such
+45 public utilities in such succeeding fiscal year, such reduction to be allocated to each group of
+46 public utilities in proportion to the respective gross intrastate operating revenues of the
+47 respective groups during the preceding calendar year.
+48 5. In order to enable the commission to make the allocations and assessments herein
+49 provided for, each public utility subject to the jurisdiction of the commission as aforesaid
+50 shall file with the commission, within ten days after August 28, 1996, and thereafter on or
+51 before March thirty-first of each year, a statement under oath showing its gross intrastate
+52 operating revenues for the preceding calendar year, and if any public utility shall fail to file
+53 such statement within the time aforesaid the commission shall estimate such revenue which
+54 estimate shall be binding on such public utility for the purpose of this section. For any
+55 public utility regulated under chapter 392 that fails to timely file a statementshowing its
+56 gross intrastate operating revenue or which has an unpaid assessment in the amount of
+57 ten dollars or less outstanding for more than ninety days, the commission may, in its
+58 discretion, cancel all registrations, certificates, and permits issued to such public utility
+59 rather than seeking penalties under section 386.600. A public utility may seek a new
+60 registration, certificate, or permit with the appropriate qualifying information.
+392.248. 1. In order to ensure just, reasonable, and affordable rates for reasonably
+2 comparable essential local telecommunications services throughout the state, there is hereby
+3 established the "Universal Service Board" which shall consist of the members of the public
+4 service commission and the public counsel, and which shall be incorporated as a not-for-
+5 profit, public benefit corporation in the manner provided pursuant to chapter 355, except as
+6 otherwise provided in this section. Consistent with rules adopted by the commission, the
+7 universal service board shall create a universal service fund. The universal service board
+8 shall supervise the management of the universal service fund. Funds deposited in the
+9 universal service fund are not state funds. The commission shall adopt rules governing the
+10 operations of the state universal service fund within three months of the adoption of the rules
+11 adopted by the Federal Communication Commission for the federal Universal Service Fund.
+12 Nothing in the rules adopted by the commission shall be inconsistent with the support
+
+HB 574 5
+13 mechanisms established for the federal Universal Service Fund, but the commission may
+14 adopt any additional definitions and standards it believes are necessary to preserve and
+15 advance universal service in the state of Missouri. The commission shall adopt rules
+16 governing the operations of the universal service fund and the operation of the universal
+17 service board. Meetings of the universal service board shall be open meetings pursuant to
+18 chapter 610. The universal service board shall also retain an independent neutral fund
+19 administrator who will be responsible for the day-to-day operations of the universal service
+20 fund. The fund administrator shall be a fiduciary with trust company powers. The universal
+21 service board shall provide for periodic review of the fund administrator and the opportunity
+22 for selection of an alternate fund administrator no less frequently than every four years. The
+23 agency, individual, firm, partnership, or corporation that is selected by the commission as the
+24 neutral administrator of the universal service fund may neither contribute to nor receive
+25 disbursements from the universal service fund, except as provided in subsection 2 of this
+26 section. The administrator may not have any financial interest in a telecommunications
+27 company, as defined in section 386.020. The commission shall cause the books and records
+28 of the universal service fund administrator to be independently audited on an annual basis.
+29 The independent audit shall be paid for from funds held in the universal service fund.
+30 Notwithstanding any other provision of law, and if permitted by federal law, policy, or
+31 regulation, the services described in this section, or similar services that replace those
+32 referenced, may be offered. Such services may utilize cellular communication
+33 equipment and may include internet and wireless services, or similar technologies.
+34 2. The commission shall adopt and enforce rules to be implemented by the universal
+35 service board, governing the system of funding and disbursing funds from the universal
+36 service fund in a manner that does not grant a preference or competitive advantage to any
+37 telecommunications company or subject a telecommunications company to prejudice or
+38 disadvantage. Funds from the universal service fund shall only be used:
+39 (1) To ensure the provision of reasonably comparable essential local
+40 telecommunications service, as that definition may be updated by the commission by rule,
+41 throughout the state including high-cost areas, at just, reasonable and affordable rates;
+42 (2) To assist low-income customers and disabled customers in obtaining affordable
+43 essential telecommunications services; and
+44 (3) To pay the reasonable, audited costs of administering the universal service fund.
+45 3. The universal service fund shall be funded through assessments on all
+46 telecommunications companies in the state which shall be based on Missouri jurisdictional
+47 telecommunications services revenue and other nondiscriminatory factors as determined by
+48 the commission. Such assessments shall be paid to the universal service board. A
+49 telecommunications company regulated under section 392.245 may, upon providing written
+
+HB 574 6
+50 notice to the commission, increase the maximum allowable prices for any or all of its
+51 telecommunications services except residential basic local telecommunications services
+52 above those maximum allowable prices otherwise established in section 392.245 by an
+53 amount not to exceed the amount required to recover fifty percent of its assessment under this
+54 section. Any increases in the maximum allowable prices for exchange access and basic local
+55 telecommunications services other than residential basic local telecommunications services
+56 shall be calculated to recover revenues in the same percentage as the revenues from such
+57 services bear to such company's total revenues for nonbasic, exchange access and basic local
+58 other than residential telecommunications services for the preceding twelve months. A
+59 telecommunications company regulated under section 392.245 may seek to have the
+60 remaining fifty percent of its assessment under this section included in its funding
+61 requirements under this section. The commission shall establish the level of the universal
+62 service fund funding requirement necessary to fund the purposes set forth in subsection 2 of
+63 this section. The universal service fund funding requirements shall be paid by the universal
+64 service board in accordance with procedures approved by the commission. A
+65 telecommunications company that fails to file any report or pay an assessment that is due
+66 and payable pursuant to this [section] chapter, chapter 386, or chapter 393 may have its
+67 certificate, registration, or permit revoked or be required to pay appropriate penalties under
+68 chapter 386 after notice and hearing. A public utility may seek a new registration,
+69 certificate, or permit with the appropriate qualifying information.
+70 4. To facilitate provision of essential local telecommunications service, and subject
+71 to federal and state appropriations, the commission shall determine whether and to what
+72 extent any telecommunications company in the state providing essential local
+73 telecommunications service in any part of the state, shall be eligible to receive funding.
+74 Eligibility shall be determined as follows:
+75 (1) A telecommunications company's eligibility to receive support for high-cost areas
+76 from the universal service fund shall be conditioned upon:
+77 (a) The telecommunications company offering essential local telecommunications
+78 service, using its own facilities, in whole or in part, throughout an entire high-cost area and
+79 having carrier of last resort obligations in that high-cost area; and
+80 (b) The telecommunications company charging a rate not in excess of that set by the
+81 commission for essential services in a particular geographic area; and
+82 (2) A telecommunications company's eligibility to receive support to assist low-
+83 income customers and disabled customers shall be conditioned on the company's providing
+84 essential local telecommunications services to such customers pursuant to the discounted rate
+85 established by the commission for such customers. Distributions from the universal service
+
+HB 574 7
+86 fund shall be made by the universal service board in accordance with rules approved by the
+87 commission.
+88 5. In local exchange areas subject to competition for essential local
+89 telecommunications service, the incumbent local exchange telecommunications company
+90 shall be designated as a carrier of last resort for essential local telecommunications service.
+91 The commission may, consistent with section 214(e)(2) of the federal Telecommunications
+92 Act of 1996, after notice and hearing, designate one or more additional carriers of last resort
+93 for any exchange or other area designated by the commission upon a finding that such
+94 designation is in the public interest. In exchanges where the commission has designated more
+95 than one carrier of last resort, the commission may permit a local exchange
+96 telecommunications company to relinquish such obligation, consistent with section 214(e)
+97 (4) of the federal Telecommunications Act of 1996, upon a finding that at least one carrier of
+98 last resort will continue to serve that area. In local exchange areas not subject to competition
+99 for essential local telecommunications service, the incumbent local exchange
+100 telecommunications company shall continue to act as the carrier of last resort.
+101 6. In determining whether, and to what extent, universal service fund funding is
+102 required to facilitate provision of essential local telecommunications service, the commission
+103 shall:
+104 (1) Determine the definition of essential local telecommunications service no later
+105 than three months after the adoption of the essential local exchange telecommunications
+106 service definition for the federal Universal Service Fund, and consider revision of the
+107 definition on a periodic basis not to exceed every three years thereafter, with the goal that
+108 every citizen of this state shall have access to a wider range of services, that are reasonably
+109 comparable between urban and rural areas, at rates that are reasonably comparable between
+110 urban and rural areas;
+111 (2) Upon request from an eligible telecommunications company for assistance from
+112 the universal service fund for a high-cost area, determine if the high-cost area qualifies for
+113 assistance from the universal service fund. The commission shall review its determination
+114 that a high-cost area qualifies for assistance from the universal service fund no less frequently
+115 than once every five years;
+116 (3) Determine for each requesting, eligible local exchange telecommunications
+117 company, by high-cost area, the costs of providing essential local telecommunications
+118 services in those high-cost areas and establish support payments necessary to such companies
+119 to ensure just, reasonable and affordable rates for essential telecommunications service. The
+120 commission shall review such support payments no less frequently than once every five
+121 years; provided, however, that if the commission adopts a different definition of essential
+122 local telecommunications service, pursuant to subdivision (1) of this subsection, then the
+
+HB 574 8
+123 commission shall review and adjust accordingly the previously authorized support payments
+124 in order to ensure just, reasonable and affordable rates for essential telecommunications
+125 service, as revised by commission rule. In determining and reviewing such support payments,
+126 the commission shall ensure that no telecommunications company receives more or less
+127 support than necessary to further the purposes established in subsection 2 of this section;
+128 (4) Establish a standard to determine whether and to what extent particular end-user
+129 customers, without regard to location within the state, may be eligible for assistance in paying
+130 for essential local telecommunications service;
+131 (5) In the event that the Universal Service Board and Fund are no longer
+132 required by federal law, policy, or regulation, the board may determine whether the
+133 program is still necessary for reasons including, but not limited to, advances in other
+134 technologies.
+135 7. The commission shall arrange for the time and place for the initial organizational
+136 meeting of the universal service board.
+137 8. The universal service board shall submit to the commission a plan of operation.
+138 After notice and hearing, the commission shall approve the plan of operation, provided that it
+139 does not grant a preference or competitive advantage to any telecommunications company or
+140 subject a telecommunications company to prejudice or disadvantage. In its plan, the universal
+141 service board shall establish procedures for the handling and accounting of assets and
+142 establish procedures for the collection of assessments from all telecommunications companies
+143 to provide for universal service payments and for administrative expenses.
+144 9. The universal service board shall have authority to:
+145 (1) Enter into contracts as are necessary or proper to carry out the provisions of this
+146 section; and
+147 (2) Sue or be sued, including taking any legal actions necessary or proper for
+148 recovery of any assessments.
+149 10. No member of the universal service board shall be civilly liable, either jointly or
+150 separately, as a result of any act, omission or decision in performance of the member's duties
+151 as specifically required by this section. Such immunity shall not attach for any intentional or
+152 reckless act affecting the property or rights of any person.
+153 11. Nothing in this section shall require the commission, the universal service board,
+154 the universal service fund administrator, or any other person or agency to take any actions that
+155 are inconsistent with federal statutes, administrative rules, or court decisions concerning
+156 provision of essential local telecommunications service.
+157 12. The commission and the universal service board may do all things necessary and
+158 convenient to implement and administer the universal service fund.
+
+HB 574 9
+159 13. In the event of a Federal Communications Commission order, rule or policy
+160 announced no later than December 31, 1997, pursuant to section 254(a)(2) of the federal
+161 Telecommunications Act of 1996, the effect of which is to change the federal Universal
+162 Service Fund revenues of an incumbent local exchange telecommunications company, the
+163 commission shall either increase the maximum allowable prices for basic local
+164 telecommunications service or increase the company's recovery from the state universal
+165 service fund or a combination thereof to replace the reasonably projected change in revenues.
+166 The commission shall review the continuing need for such revenues in its periodic reviews
+167 pursuant to subdivision (3) of subsection 6 of this section.
+168 14. If the program is found to no longer be necessary, all unexpended moneys in
+169 the universal service fund established by this section shall, at the end of the fiscal year in
+170 which such finding occurs, be expended for the purposes enumerated in this section, and
+171 the fund for the program closed.
+660.141. 1. Notwithstanding the provisions of section 392.220 to the contrary, the
+2 public service commission, subject to federal and state appropriations, may designate one
+3 or more classes of economy rate telephone service for eligible subscribers pursuant to the
+4 provisions of this section. Notwithstanding any other provision of law, and if permitted
+5 by federal law, policy, or regulation, the services described in this section, or similar
+6 services that replace those referenced, may be offered. These services may utilize
+7 cellular communication equipment.
+8 2. The rates to be charged to eligible subscribers for economy rate telephone service
+9 shall be:
+10 (1) Determined by the commission separately for each local exchange
+11 telecommunications company which elects to provide the service, however, the
+12 commission may hear and decide issues relating to the provision of the service common to
+13 all such companies in one proceeding;
+14 (2) Set at levels which enhance the affordability to eligible subscribers of such service
+15 in comparison to other comparable levels of service offered by the local exchange
+16 telecommunications company.
+17
+18 Such rates shall not apply to any service or charge other than that for a basic access line,
+19 including any mileage or zone charges, except as provided in this section.
+20 3. Every local exchange telecommunications company which elects to provide
+21 economy rate telephone service shall accept applications for economy rate telephone service
+22 according to a procedure approved by the commission.
+
+HB 574 10
+23 4. An economy rate telephone service subscriber shall not be provided with more than
+24 one basic access line in his or her principal place of residence. An applicant for economy rate
+25 telephone service may report only one address in this state as the principal place of residence.
+26 5. In the event that the economy rate is no longer required by federal law, policy,
+27 or regulation, the commission may find that the programs and services described in this
+28 section are no longer necessary for reasons including, but not limited to, advances in
+29 other technologies.
+�

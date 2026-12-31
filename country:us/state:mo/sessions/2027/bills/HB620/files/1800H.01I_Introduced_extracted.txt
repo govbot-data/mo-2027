@@ -1,0 +1,139 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 620
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE OVERCAST.
+1800H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 142.803 and 142.822, RSMo, and to enact in lieu thereof one new section
+relating to motor fuel tax.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 142.803 and 142.822, RSMo, are repealed and one new section
+2 enacted in lieu thereof, to be known as section 142.803, to read as follows:
+142.803. 1. A tax is levied and imposed on all motor fuel used or consumed in this
+2 state as follows:
+3 (1) Motor fuel, seventeen cents per gallon;
+4 (2) Alternative fuels, not subject to the decal fees as provided in section 142.869, with
+5 a power potential equivalent of motor fuel. In the event alternative fuel, which is not
+6 commonly sold or measured by the gallon, is used in motor vehicles on the highways of this
+7 state, the director is authorized to assess and collect a tax upon such alternative fuel measured
+8 by the nearest power potential equivalent to that of one gallon of regular grade gasoline. The
+9 determination by the director of the power potential equivalent of such alternative fuel shall
+10 be prima facie correct;
+11 (3) Aviation fuel used in propelling aircraft with reciprocating engines, nine cents per
+12 gallon as levied and imposed by section 155.080 to be collected as required under this
+13 chapter;
+14 (4) Compressed natural gas fuel, five cents per gasoline gallon equivalent until
+15 December 31, 2019, eleven cents per gasoline gallon equivalent from January 1, 2020, until
+16 December 31, 2024, and then seventeen cents per gasoline gallon equivalent thereafter. The
+17 gasoline gallon equivalent and method of sale for compressed natural gas shall be as
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 620 2
+18 published by the National Institute of Standards and Technology in Handbooks 44 and 130,
+19 and supplements thereto or revisions thereof. In the absence of such standard or agreement,
+20 the gasoline gallon equivalent and method of sale for compressed natural gas shall be equal to
+21 five and sixty-six-hundredths pounds of compressed natural gas. All applicable provisions
+22 contained in this chapter governing administration, collections, and enforcement of the state
+23 motor fuel tax shall apply to the tax imposed on compressed natural gas, including but not
+24 limited to licensing, reporting, penalties, and interest;
+25 (5) Liquefied natural gas fuel, five cents per diesel gallon equivalent until December
+26 31, 2019, eleven cents per diesel gallon equivalent from January 1, 2020, until December 31,
+27 2024, and then seventeen cents per diesel gallon equivalent thereafter. The diesel gallon
+28 equivalent and method of sale for liquefied natural gas shall be as published by the National
+29 Institute of Standards and Technology in Handbooks 44 and 130, and supplements thereto or
+30 revisions thereof. In the absence of such standard or agreement, the diesel gallon equivalent
+31 and method of sale for liquefied natural gas shall be equal to six and six-hundredths pounds of
+32 liquefied natural gas. All applicable provisions contained in this chapter governing
+33 administration, collections, and enforcement of the state motor fuel tax shall apply to the tax
+34 imposed on liquefied natural gas, including but not limited to licensing, reporting, penalties,
+35 and interest;
+36 (6) Propane gas fuel, five cents per gallon until December 31, 2019, eleven cents per
+37 gallon from January 1, 2020, until December 31, 2024, and then seventeen cents per gallon
+38 thereafter. All applicable provisions contained in this chapter governing administration,
+39 collection, and enforcement of the state motor fuel tax shall apply to the tax imposed on
+40 propane gas including, but not limited to, licensing, reporting, penalties, and interest;
+41 (7) If a natural gas, compressed natural gas, liquefied natural gas, electric, or propane
+42 connection is used for fueling motor vehicles and for another use, such as heating, the tax
+43 imposed by this section shall apply to the entire amount of natural gas, compressed natural
+44 gas, liquefied natural gas, electricity, or propane used unless an approved separate metering
+45 and accounting system is in place.
+46 2. All taxes, surcharges and fees are imposed upon the ultimate consumer, but are to
+47 be precollected as described in this chapter, for the facility and convenience of the consumer.
+48 The levy and assessment on other persons as specified in this chapter shall be as agents of this
+49 state for the precollection of the tax.
+50 [3. In addition to any tax collected under subdivision (1) of subsection 1 of this
+51 section, the following tax is levied and imposed on all motor fuel used or consumed in this
+52 state, subject to the exemption on tax liability set forth in section 142.822: from October 1,
+53 2021, to June 30, 2022, two and a half cents per gallon; from July 1, 2022, to June 30, 2023,
+54 five cents per gallon; from July 1, 2023, to June 30, 2024, seven and a half cents per gallon;
+
+HB 620 3
+55 from July 1, 2024, to June 30, 2025, ten cents per gallon; and on and after July 1, 2025,
+56 twelve and a half cents per gallon.]
+[142.822. 1. Motor fuel used for purposes of propelling motor
+2 vehicles on highways shall be exempt from the fuel tax collected under
+3 subsection 3 of section 142.803, and an exemption and refund may be claimed
+4 by the taxpayer if the tax has been paid and no refund has been previously
+5 issued, provided that the taxpayer applies for the exemption and refund as
+6 specified in this section. The exemption and refund shall be issued on a fiscal
+7 year basis to each person who pays the fuel tax collected under subsection 3 of
+8 section 142.803 and who claims an exemption and refund in accordance with
+9 this section, and shall apply so that the fuel taxpayer has no liability for the tax
+10 collected in that fiscal year under subsection 3 of section 142.803.
+11 2. To claim an exemption and refund in accordance with this section, a
+12 person shall present to the director a statement containing a written verification
+13 that the claim is made under penalty of perjury and that states the total fuel tax
+14 paid in the applicable fiscal year for each vehicle for which the exemption and
+15 refund is claimed. The claim shall not be transferred or assigned, and shall be
+16 filed on or after July first, but not later than September thirtieth, following the
+17 fiscal year for which the exemption and refund is claimed. The claim
+18 statement may be submitted electronically, and shall at a minimum include the
+19 following information:
+20 (1) Vehicle identification number of the motor vehicle into which the
+21 motor fuel was delivered;
+22 (2) Date of sale;
+23 (3) Name and address of purchaser;
+24 (4) Name and address of seller;
+25 (5) Number of gallons purchased; and
+26 (6) Number of gallons purchased and charged Missouri fuel tax, as a
+27 separate item.
+28 3. Every person shall maintain and keep records supporting the claim
+29 statement filed with the department of revenue for a period of three years to
+30 substantiate all claims for exemption and refund of the motor fuel tax, together
+31 with invoices, original sales receipts marked paid by the seller, bills of lading,
+32 and other pertinent records and paper as may be required by the director for
+33 reasonable administration of this chapter.
+34 4. The director may make any investigation necessary before issuing
+35 an exemption and refund under this section, and may investigate an exemption
+36 and refund under this section after it has been issued and within the time frame
+37 for making adjustments to the tax pursuant to this chapter.
+38 5. If an exemption and refund is not issued within forty-five days of an
+39 accurate and complete filing, as required by this chapter, the director shall pay
+40 interest at the rate provided in section 32.065 accruing after the expiration of
+41 the forty-five-day period until the date the exemption and refund is issued.
+42 6. The exemption and refund specified in this section shall be available
+43 only with regard to motor fuel delivered into a motor vehicle with a gross
+44 weight, as defined in section 301.010, of twenty-six thousand pounds or less.
+
+HB 620 4
+45 7. The director shall promulgate rules as necessary to implement the
+46 provisions of this section. Any rule or portion of a rule, as that term is defined
+47 in section 536.010, that is created under the authority delegated in this section
+48 shall become effective only if it complies with and is subject to all of the
+49 provisions of chapter 536 and, if applicable, section 536.028. This section and
+50 chapter 536 are nonseverable and if any of the powers vested with the general
+51 assembly pursuant to chapter 536 to review, to delay the effective date, or to
+52 disapprove and annul a rule are subsequently held unconstitutional, then the
+53 grant of rulemaking authority and any rule proposed or adopted after August
+54 28, 2021, shall be invalid and void.]
+�

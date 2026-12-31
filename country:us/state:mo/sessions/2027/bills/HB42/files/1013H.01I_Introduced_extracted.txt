@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 42
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE JORDAN.
+1013H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 196, RSMo, by adding thereto one new section relating to the disclosure of
+insect-derived ingredients in food for human consumption, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 196, RSMo, is amended by adding thereto one new section, to be
+2 known as section 196.189, to read as follows:
+196.189. 1. As used in this section, the term "insect-derived ingredient" means
+2 an intentionally added body, part, tissue, or extract of an insect of the class Insecta,
+3 including insect flour, protein, oil, or pigment. The term "insect-derived ingredient"
+4 excludes incidental insect fragments, honey, and beeswax.
+5 2. Beginning on the date specified in subsection 3 of this section, a person who
+6 manufactures, distributes, sells, or offers for sale food for human consumption in this
+7 state, including food delivered to an address in this state, shall conspicuously state
+8 "CONTAINS INSECT-DERIVED INGREDIENTS" in capital letters if the food
+9 contains an insect-derived ingredient. The statement shall appear, as applicable:
+10 (1) On the principal display panel of packaged food;
+11 (2) On a menu, placard, or written description of unpackaged food before
+12 purchase; and
+13 (3) With the product description before an online order is submitted.
+14 3. The disclosure under subsection 2 of this section shall be required:
+15 (1) Beginning February 28, 2028, for unpackaged food, including online orders;
+16 and
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 42 2
+17 (2) Beginning August 28, 2028, for packaged food, including online orders. Any
+18 food packaged or labeled before August 28, 2028, shall not be subject to the requirement
+19 for the disclosure to appear on the principal display panel of the packaged food.
+20 4. Each duty to disclose under subsection 2 of this section applies independently.
+21 A duty to disclose shall not arise solely from access to a website. A carrier, payment
+22 processor, or passive website host shall not be required to disclose solely because of its
+23 service transporting food as a carrier, processing payments, or acting as a passive
+24 website host.
+25 5. This section shall not apply to the manufacture, distribution, or sale of food
+26 for noncommercial scientific research as long as any such food with an insect-derived
+27 ingredient is not sold or served to the public.
+28 6. After providing written notice of an alleged violation of this section and thirty
+29 days to cure, the attorney general may seek an injunction and a civil penalty for the
+30 violation not exceeding one thousand dollars per distinct food product per day.
+31 7. A violation of this section shall not create a private cause of action.
+�

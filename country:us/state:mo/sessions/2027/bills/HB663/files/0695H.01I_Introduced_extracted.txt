@@ -1,0 +1,1427 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 663
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE THOMPSON.
+0695H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 135.800, 143.111, 143.113, 143.118, 143.119, 143.121, 143.177, 143.436,
+143.471, 148.030, 148.040, 148.064, 148.090, 148.112, 148.140, 148.150, 148.210,
+148.620, 148.630, 148.655, 148.657, 148.690, and 376.975, RSMo, and to enact in
+lieu thereof fifteen new sections relating to taxation, with effective dates for certain
+sections.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 135.800, 143.111, 143.113, 143.118, 143.119, 143.121, 143.177,
+2 143.436, 143.471, 148.030, 148.040, 148.064, 148.090, 148.112, 148.140, 148.150, 148.210,
+3 148.620, 148.630, 148.655, 148.657, 148.690, and 376.975, RSMo, are repealed and fifteen
+4 new sections enacted in lieu thereof, to be known as sections 135.800, 143.111, 143.121,
+5 143.436, 143.471, 148.030, 148.040, 148.064, 148.090, 148.140, 148.150, 148.210, 148.620,
+6 148.630, and 148.690, to read as follows:
+135.800. 1. The provisions of sections 135.800 to 135.830 shall be known and may
+2 be cited as the "Tax Credit Accountability Act of 2004".
+3 2. As used in sections 135.800 to 135.830, the following terms mean:
+4 (1) "Administering agency", the state agency or department charged with
+5 administering a particular tax credit program, as set forth by the program's enacting
+6 statute; where no department or agency is set forth, the department of revenue;
+7 (2) "Agricultural tax credits", the agricultural product utilization contributor tax credit
+8 created pursuant to section 348.430, the new generation cooperative incentive tax credit
+9 created pursuant to section 348.432, the family farm breeding livestock loan tax credit created
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 663 2
+10 under section 348.505, the qualified beef tax credit created under section 135.679, and the
+11 wine and grape production tax credit created pursuant to section 135.700;
+12 (3) "Business recruitment tax credits", the business facility tax credit created pursuant
+13 to sections 135.110 to 135.150 and section 135.258, the enterprise zone tax benefits created
+14 pursuant to sections 135.200 to 135.270, the business use incentives for large-scale
+15 development programs created pursuant to sections 100.700 to 100.850, the development tax
+16 credits created pursuant to sections 32.100 to 32.125, the rebuilding communities tax credit
+17 created pursuant to section 135.535, the [film production] show MO act tax credit created
+18 pursuant to section 135.750, the enhanced enterprise zone created pursuant to sections
+19 135.950 to 135.970, and the Missouri quality jobs program created pursuant to sections
+20 620.1875 to 620.1900;
+21 (4) "Community development tax credits", the neighborhood assistance tax credit
+22 created pursuant to sections 32.100 to 32.125, the family development account tax credit
+23 created pursuant to sections 208.750 to 208.775, the dry fire hydrant tax credit created
+24 pursuant to section 320.093, and the transportation development tax credit created pursuant to
+25 section 135.545;
+26 (5) "Domestic and social tax credits", the youth opportunities tax credit created
+27 pursuant to section 135.460 and sections 620.1100 to 620.1103, the shelter for victims of
+28 domestic violence or rape crisis center tax credit created pursuant to section 135.550, the
+29 senior citizen or disabled person property tax credit created pursuant to sections 135.010 to
+30 135.035, the adoption tax credit created pursuant to sections 135.325 to 135.339, the
+31 champion for children tax credit created pursuant to section 135.341, the maternity home tax
+32 credit created pursuant to section 135.600, the surviving spouse tax credit created pursuant to
+33 section 135.090, the residential treatment agency tax credit created pursuant to section
+34 135.1150, the pregnancy resource center tax credit created pursuant to section 135.630, the
+35 food pantry tax credit created pursuant to section 135.647, the residential dwelling access tax
+36 credit created pursuant to section 135.562, the developmental disability care provider tax
+37 credit created under section 135.1180, the shared care tax credit created pursuant to section
+38 192.2015, the health, hunger, and hygiene tax credit created pursuant to section 135.1125, and
+39 the diaper bank tax credit created pursuant to section 135.621;
+40 (6) "Entrepreneurial tax credits", the capital tax credit created pursuant to sections
+41 135.400 to [135.429] 135.432, the certified capital company tax credit created pursuant to
+42 sections 135.500 to 135.529, the seed capital tax credit created pursuant to sections 348.300
+43 to 348.318, the new enterprise creation tax credit created pursuant to sections 620.635 to
+44 620.653, the research tax credit created pursuant to section 620.1039, the small business
+45 incubator tax credit created pursuant to section 620.495, the guarantee fee tax credit created
+
+HB 663 3
+46 pursuant to section 135.766, and the new generation cooperative incentive tax credit created
+47 pursuant to [sections 32.105 to 32.125] section 348.432;
+48 (7) "Environmental tax credits", the charcoal producer tax credit created pursuant to
+49 section 135.313, the wood energy tax credit created pursuant to sections 135.300 to 135.311,
+50 and the alternative fuel stations tax credit created pursuant to section 135.710;
+51 (8) "Financial and insurance tax credits", the bank franchise tax credit created
+52 pursuant to section 148.030, the bank tax credit for S corporations created pursuant to section
+53 143.471, the exam fee tax credit created pursuant to section 148.400, [the health insurance
+54 pool tax credit created pursuant to section 376.975,] the life and health insurance guaranty
+55 association tax credit created pursuant to section 376.745, and the property and casualty
+56 guaranty association tax credit created pursuant to section 375.774, and the self-employed
+57 health insurance tax credit created pursuant to section 143.119;
+58 (9) "Housing tax credits", the neighborhood preservation tax credit created pursuant
+59 to sections 135.475 to 135.487, the low-income housing tax credit created pursuant to
+60 sections 135.350 to 135.363, and the affordable housing tax credit created pursuant to
+61 sections 32.105 to 32.125;
+62 (10) "Recipient", the individual or entity who both:
+63 (a) Is the original applicant for a tax credit; and
+64 (b) Who directly receives a tax credit or the right to transfer a tax credit under a tax
+65 credit program, regardless as to whether the tax credit has been used or redeemed; a recipient
+66 shall not include the transferee of a transferable tax credit;
+67 (11) "Redevelopment tax credits", the historic preservation tax credit created pursuant
+68 to sections 253.545 to 253.559, the brownfield redevelopment program tax credit created
+69 pursuant to sections 447.700 to 447.718, the community development corporations tax credit
+70 created pursuant to sections 135.400 to [135.430] 135.432, the infrastructure tax credit
+71 created pursuant to subsection 6 of section 100.286, the bond guarantee tax credit created
+72 pursuant to section 100.297, the disabled access tax credit created pursuant to section
+73 135.490, the new markets tax credit created pursuant to section 135.680, and the distressed
+74 areas land assemblage tax credit created pursuant to section 99.1205;
+75 (12) "Tax credit program", any of the tax credit programs included in the definitions
+76 of agricultural tax credits, business recruitment tax credits, community development tax
+77 credits, domestic and social tax credits, entrepreneurial tax credits, environmental tax credits,
+78 housing tax credits, redevelopment tax credits, and training and educational tax credits;
+79 (13) "Training and educational tax credits", the Missouri [works] one start new jobs
+80 tax credit and Missouri [works] one start retained jobs credit created pursuant to sections
+81 620.800 to 620.809.
+
+HB 663 4
+143.111. The Missouri taxable income of a resident shall be such resident's Missouri
+2 adjusted gross income less:
+3 (1) Either the Missouri standard deduction or the Missouri itemized deduction;
+4 (2) The Missouri deduction for personal exemptions;
+5 (3) The Missouri deduction for dependency exemptions; and
+6 (4) The deduction for federal income taxes provided in section 143.171[; and
+7 (5) The deduction for a self-employed individual's health insurance costs provided in
+8 section 143.113].
+143.121. 1. The Missouri adjusted gross income of a resident individual shall be the
+2 taxpayer's federal adjusted gross income subject to the modifications in this section.
+3 2. There shall be added to the taxpayer's federal adjusted gross income:
+4 (1) The amount of any federal income tax refund received for a prior year which
+5 resulted in a Missouri income tax benefit. The amount added pursuant to this subdivision
+6 shall not include any amount of a federal income tax refund attributable to a tax credit
+7 reducing a taxpayer's federal tax liability pursuant to Public Law 116-136 or 116-260, enacted
+8 by the 116th United States Congress, for the tax year beginning on or after January 1, 2020,
+9 and ending on or before December 31, 2020, and deducted from Missouri adjusted gross
+10 income pursuant to section 143.171. The amount added under this subdivision shall also not
+11 include any amount of a federal income tax refund attributable to a tax credit reducing a
+12 taxpayer's federal tax liability under any other federal law that provides direct economic
+13 impact payments to taxpayers to mitigate financial challenges related to the COVID-19
+14 pandemic, and deducted from Missouri adjusted gross income under section 143.171;
+15 (2) Interest on certain governmental obligations excluded from federal gross income
+16 by 26 U.S.C. Section 103 of the Internal Revenue Code, as amended. The previous sentence
+17 shall not apply to interest on obligations of the state of Missouri or any of its political
+18 subdivisions or authorities and shall not apply to the interest described in subdivision (1) of
+19 subsection 3 of this section. The amount added pursuant to this subdivision shall be reduced
+20 by the amounts applicable to such interest that would have been deductible in computing the
+21 taxable income of the taxpayer except only for the application of 26 U.S.C. Section 265 of the
+22 Internal Revenue Code, as amended. The reduction shall only be made if it is at least five
+23 hundred dollars;
+24 (3) The amount of any deduction that is included in the computation of federal
+25 taxable income pursuant to 26 U.S.C. Section 168 of the Internal Revenue Code as amended
+26 by the Job Creation and Worker Assistance Act of 2002 to the extent the amount deducted
+27 relates to property purchased on or after July 1, 2002, but before July 1, 2003, and to the
+28 extent the amount deducted exceeds the amount that would have been deductible pursuant to
+29 26 U.S.C. Section 168 of the Internal Revenue Code of 1986 as in effect on January 1, 2002;
+
+HB 663 5
+30 (4) The amount of any deduction that is included in the computation of federal
+31 taxable income for net operating loss allowed by 26 U.S.C. Section 172 of the Internal
+32 Revenue Code of 1986, as amended, [other than the deduction allowed by 26 U.S.C. Section
+33 172(b)(1)(G) and 26 U.S.C. Section 172(i) of the Internal Revenue Code of 1986, as
+34 amended,] for a net operating loss the taxpayer claims in the tax year in which the net
+35 operating loss occurred or carries forward for a period of more than twenty years and carries
+36 backward for more than two years. Any amount of net operating loss taken against federal
+37 taxable income but disallowed for Missouri income tax purposes pursuant to this subdivision
+38 after June 18, 2002, may be carried forward and taken against any income on the Missouri
+39 income tax return for a period of not more than twenty years from the year of the initial loss;
+40 and
+41 (5) For nonresident individuals in all [taxable] tax years ending on or after December
+42 31, 2006, the amount of any property taxes paid to another state or a political subdivision of
+43 another state for which a deduction was allowed on such nonresident's federal return in the
+44 [taxable] tax year unless such state, political subdivision of a state, or the District of
+45 Columbia allows a subtraction from income for property taxes paid to this state for purposes
+46 of calculating income for the income tax for such state, political subdivision of a state, or the
+47 District of Columbia;
+48 (6) For all tax years beginning on or after January 1, 2018, any interest expense paid
+49 or accrued in a previous [taxable] tax year, but allowed as a deduction under 26 U.S.C.
+50 Section 163, as amended, in the current [taxable] tax year by reason of the carryforward of
+51 disallowed business interest provisions of 26 U.S.C. Section 163(j), as amended. For the
+52 purposes of this subdivision, an interest expense is considered paid or accrued only in the first
+53 [taxable] tax year the deduction would have been allowable under 26 U.S.C. Section 163, as
+54 amended, if the limitation under 26 U.S.C. Section 163(j), as amended, did not exist.
+55 3. There shall be subtracted from the taxpayer's federal adjusted gross income the
+56 following amounts to the extent included in federal adjusted gross income:
+57 (1) Interest received on deposits held at a federal reserve bank or interest or dividends
+58 on obligations of the United States and its territories and possessions or of any authority,
+59 commission or instrumentality of the United States to the extent exempt from Missouri
+60 income taxes pursuant to the laws of the United States. The amount subtracted pursuant to
+61 this subdivision shall be reduced by any interest on indebtedness incurred to carry the
+62 described obligations or securities and by any expenses incurred in the production of interest
+63 or dividend income described in this subdivision. The reduction in the previous sentence
+64 shall only apply to the extent that such expenses including amortizable bond premiums are
+65 deducted in determining the taxpayer's federal adjusted gross income or included in the
+
+HB 663 6
+66 taxpayer's Missouri itemized deduction. The reduction shall only be made if the expenses
+67 total at least five hundred dollars;
+68 (2) The portion of any gain, from the sale or other disposition of property having a
+69 higher adjusted basis to the taxpayer for Missouri income tax purposes than for federal
+70 income tax purposes on December 31, 1972, that does not exceed such difference in basis. If
+71 a gain is considered a long-term capital gain for federal income tax purposes, the modification
+72 shall be limited to one-half of such portion of the gain;
+73 (3) The amount necessary to prevent the taxation pursuant to this chapter of any
+74 annuity or other amount of income or gain which was properly included in income or gain and
+75 was taxed pursuant to the laws of Missouri for a [taxable] taxyear prior to January 1, 1973, to
+76 the taxpayer, or to a decedent by reason of whose death the taxpayer acquired the right to
+77 receive the income or gain, or to a trust or estate from which the taxpayer received the income
+78 or gain;
+79 (4) Accumulation distributions received by a taxpayer as a beneficiary of a trust to the
+80 extent that the same are included in federal adjusted gross income;
+81 (5) The amount of any state income tax refund for a prior year which was included in
+82 the federal adjusted gross income;
+83 (6) The portion of capital gain specified in section 135.357 that would otherwise be
+84 included in federal adjusted gross income;
+85 (7) The amount that would have been deducted in the computation of federal taxable
+86 income pursuant to 26 U.S.C. Section 168 of the Internal Revenue Code as in effect on
+87 January 1, 2002, to the extent that amount relates to property purchased on or after July 1,
+88 2002, but before July 1, 2003, and to the extent that amount exceeds the amount actually
+89 deducted pursuant to 26 U.S.C. Section 168 of the Internal Revenue Code as amended by the
+90 Job Creation and Worker Assistance Act of 2002;
+91 (8) For all tax years beginning on or after January 1, 2005, the amount of any income
+92 received for military service while the taxpayer serves in a combat zone which is included in
+93 federal adjusted gross income and not otherwise excluded therefrom. As used in this section,
+94 "combat zone" means any area which the President of the United States by Executive Order
+95 designates as an area in which Armed Forces of the United States are or have engaged in
+96 combat. Service is performed in a combat zone only if performed on or after the date
+97 designated by the President by Executive Order as the date of the commencing of combat
+98 activities in such zone, and on or before the date designated by the President by Executive
+99 Order as the date of the termination of combatant activities in such zone;
+100 (9) For all tax years ending on or after July 1, 2002, with respect to qualified property
+101 that is sold or otherwise disposed of during a [taxable] tax year by a taxpayer and for which
+102 an additional modification was made under subdivision (3) of subsection 2 of this section, the
+
+HB 663 7
+103 amount by which additional modification made under subdivision (3) of subsection 2 of this
+104 section on qualified property has not been recovered through the additional subtractions
+105 provided in subdivision (7) of this subsection;
+106 (10) For all tax years beginning on or after January 1, 2014, the amount of any
+107 income received as payment from any program which provides compensation to agricultural
+108 producers who have suffered a loss as the result of a disaster or emergency, including the:
+109 (a) Livestock Forage Disaster Program;
+110 (b) Livestock Indemnity Program;
+111 (c) Emergency Assistance for Livestock, Honeybees, and Farm-Raised Fish;
+112 (d) Emergency Conservation Program;
+113 (e) Noninsured Crop Disaster Assistance Program;
+114 (f) Pasture, Rangeland, Forage Pilot Insurance Program;
+115 (g) Annual Forage Pilot Program;
+116 (h) Livestock Risk Protection Insurance Plan;
+117 (i) Livestock Gross Margin Insurance Plan;
+118 (11) For all tax years beginning on or after January 1, 2018, any interest expense paid
+119 or accrued in the current [taxable] tax year, but not deducted as a result of the limitation
+120 imposed under 26 U.S.C. Section 163(j), as amended. For the purposes of this subdivision, an
+121 interest expense is considered paid or accrued only in the first [taxable] taxyear the deduction
+122 would have been allowable under 26 U.S.C. Section 163, as amended, if the limitation under
+123 26 U.S.C. Section 163(j), as amended, did not exist;
+124 (12) One hundred percent of any retirement benefits received by any taxpayer as a
+125 result of the taxpayer's service in the Armed Forces of the United States, including reserve
+126 components and the National Guard of this state, as defined in 32 U.S.C. Sections 101(3) and
+127 109, and any other military force organized under the laws of this state;
+128 (13) For all tax years beginning on or after January 1, 2022, one hundred percent of
+129 any federal, state, or local grant moneys received by the taxpayer if the grant money was
+130 disbursed for the express purpose of providing or expanding access to broadband internet to
+131 areas of the state deemed to be lacking such access;
+132 (14) (a) For all tax years beginning on or after January 1, 2025, one hundred percent
+133 of all income reported as a capital gain for federal income tax purposes by an individual
+134 subject to tax pursuant to section 143.011; and
+135 (b) For all tax years beginning on or after January first of the tax year following the
+136 tax year in which the top rate of tax imposed pursuant to section 143.011 is equal to or less
+137 than four and one-half percent, one hundred percent of all income reported as a capital gain
+138 for federal income tax purposes by an entity subject to tax pursuant to section 143.071; and
+
+HB 663 8
+139 (15) For all tax years beginning on or after January 1, 2026, the portion of capital gain
+140 on the sale or exchange of specie, as that term is defined in section 408.010, that are otherwise
+141 included in the taxpayer's federal adjusted gross income.
+142 4. There shall be added to or subtracted from the taxpayer's federal adjusted gross
+143 income the taxpayer's share of the Missouri fiduciary adjustment provided in section 143.351.
+144 5. There shall be added to or subtracted from the taxpayer's federal adjusted gross
+145 income the modifications provided in section 143.411.
+146 6. In addition to the modifications to a taxpayer's federal adjusted gross income in this
+147 section, to calculate Missouri adjusted gross income there shall be subtracted from the
+148 taxpayer's federal adjusted gross income any gain recognized pursuant to 26 U.S.C. Section
+149 1033 of the Internal Revenue Code of 1986, as amended, arising from compulsory or
+150 involuntary conversion of property as a result of condemnation or the imminence thereof.
+151 7. (1) As used in this subsection, "qualified health insurance [premium] premiums
+152 and health care sharing ministry payments" means the amount paid during the tax year by
+153 such taxpayer, including a self-employed individual, for any insurance policy primarily
+154 providing health care coverage for the taxpayer, the taxpayer's spouse, or the taxpayer's
+155 dependents, and further includes the amount that an individual taxpayer has paid during
+156 the tax year as a member of a health care sharing ministry as defined in section
+157 376.1750.
+158 (2) In addition to the subtractions in subsection 3 of this section, one hundred percent
+159 of the amount of qualified health insurance premiums and health care sharing ministry
+160 payments shall be subtracted from the taxpayer's federal adjusted gross income to the extent
+161 the amount paid for such qualified health insurance premiums and health care sharing
+162 ministry payments is [included] not otherwise excluded, subtracted, or deducted in
+163 arriving at federal taxable income or Missouri taxable income, or used as the basis for
+164 any state tax credit. The taxpayer shall provide the department of revenue with proof of the
+165 amount of qualified health insurance premiums and health care sharing ministry payments
+166 paid.
+167 8. [(1) Beginning January 1, 2014, in addition to the subtractions provided in this
+168 section, one hundred percent of the cost incurred by a taxpayer for a home energy audit
+169 conducted by an entity certified by the department of natural resources under section 640.153
+170 or the implementation of any energy efficiency recommendations made in such an audit shall
+171 be subtracted from the taxpayer's federal adjusted gross income to the extent the amount paid
+172 for any such activity is included in federal taxable income. The taxpayer shall provide the
+173 department of revenue with a summary of any recommendations made in a qualified home
+174 energy audit, the name and certification number of the qualified home energy auditor who
+175 conducted the audit, and proof of the amount paid for any activities under this subsection for
+
+HB 663 9
+176 which a deduction is claimed. The taxpayer shall also provide a copy of the summary of any
+177 recommendations made in a qualified home energy audit to the department of natural
+178 resources.
+179 (2) At no time shall a deduction claimed under this subsection by an individual
+180 taxpayer or taxpayers filing combined returns exceed one thousand dollars per year for
+181 individual taxpayers or cumulatively exceed two thousand dollars per year for taxpayers
+182 filing combined returns.
+183 (3) Any deduction claimed under this subsection shall be claimed for the tax year in
+184 which the qualified home energy audit was conducted or in which the implementation of the
+185 energy efficiency recommendations occurred. If implementation of the energy efficiency
+186 recommendations occurred during more than one year, the deduction may be claimed in more
+187 than one year, subject to the limitations provided under subdivision (2) of this subsection.
+188 (4) A deduction shall not be claimed for any otherwise eligible activity under this
+189 subsection if such activity qualified for and received any rebate or other incentive through a
+190 state-sponsored energy program or through an electric corporation, gas corporation, electric
+191 cooperative, or municipally owned utility.
+192 9. The provisions of subsection 8 of this section shall expire on December 31, 2020.]
+193 In addition to the subtractions under subsection 3 of this section, a taxpayer shall
+194 subtract the qualified percentage of the amount of the federal earned income tax credit
+195 under 26 U.S.C. Section 32 of the Internal Revenue Code of 1986, as amended, allowed
+196 to and properly claimed by the taxpayer for the tax year. The qualified percentage shall
+197 be twenty percent divided by the highest Missouri individual income tax rate, expressed
+198 as a percentage, applicable to the taxpayer for the tax year. The resulting qualified
+199 percentage may exceed one hundred percent and shall be zero percent if no Missouri
+200 individual income tax rate applies to the taxpayer. No subtraction shall be allowed
+201 under this subsection for any tax year for which the taxpayer also receives a deduction,
+202 subtraction, or state tax credit based wholly or partially on the federal earned income
+203 tax credit.
+204 [10.] 9. (1) As used in this subsection, the following terms mean:
+205 (a) "Beginning farmer", a taxpayer who:
+206 a. Has filed at least one but not more than ten Internal Revenue Service Schedule F
+207 (Form 1040) Profit or Loss From Farming forms since turning eighteen years of age;
+208 b. Is approved for a beginning farmer loan through the USDA Farm Service Agency
+209 Beginning Farmer direct or guaranteed loan program;
+210 c. Has a farming operation that is determined by the department of agriculture to be
+211 new production agriculture but is the principal operator of a farm and has substantial farming
+212 knowledge; or
+
+HB 663 10
+213 d. Has been determined by the department of agriculture to be a qualified family
+214 member;
+215 (b) "Farm owner", an individual who owns farmland and disposes of or relinquishes
+216 use of all or some portion of such farmland as follows:
+217 a. A sale to a beginning farmer;
+218 b. A lease or rental agreement not exceeding ten years with a beginning farmer; or
+219 c. A crop-share arrangement not exceeding ten years with a beginning farmer;
+220 (c) "Qualified family member", an individual who is related to a farm owner within
+221 the fourth degree by blood, marriage, or adoption and who is purchasing or leasing or is in a
+222 crop-share arrangement for land from all or a portion of such farm owner's farming operation.
+223 (2) (a) In addition to all other subtractions authorized in this section, a taxpayer who
+224 is a farm owner who sells all or a portion of such farmland to a beginning farmer may subtract
+225 from such taxpayer's Missouri adjusted gross income an amount to the extent included in
+226 federal adjusted gross income as provided in this subdivision.
+227 (b) Subject to the limitations in paragraph (c) of this subdivision, the amount that may
+228 be subtracted shall be equal to the portion of capital gains received from the sale of such
+229 farmland that such taxpayer receives in the tax year for which such taxpayer subtracts such
+230 capital gain.
+231 (c) A taxpayer may subtract the following amounts and percentages per tax year in
+232 total capital gains received from the sale of such farmland under this subdivision:
+233 a. For the first two million dollars received, one hundred percent;
+234 b. For the next one million dollars received, eighty percent;
+235 c. For the next one million dollars received, sixty percent;
+236 d. For the next one million dollars received, forty percent; and
+237 e. For the next one million dollars received, twenty percent.
+238 (d) The department of revenue shall prepare an annual report reviewing the costs and
+239 benefits and containing statistical information regarding the subtraction of capital gains
+240 authorized under this subdivision for the previous tax year including, but not limited to, the
+241 total amount of all capital gains subtracted and the number of taxpayers subtracting such
+242 capital gains. Such report shall be submitted before February first of each year to the
+243 committee on agriculture policy of the Missouri house of representatives and the committee
+244 on agriculture, food production and outdoor resources of the Missouri senate, or the successor
+245 committees.
+246 (3) (a) In addition to all other subtractions authorized in this section, a taxpayer who
+247 is a farm owner who enters a lease or rental agreement for all or a portion of such farmland
+248 with a beginning farmer may subtract from such taxpayer's Missouri adjusted gross income an
+
+HB 663 11
+249 amount to the extent included in federal adjusted gross income as provided in this
+250 subdivision.
+251 (b) Subject to the limitation in paragraph (c) of this subdivision, the amount that may
+252 be subtracted shall be equal to the portion of cash rent income received from the lease or
+253 rental of such farmland that such taxpayer receives in the tax year for which such taxpayer
+254 subtracts such income.
+255 (c) No taxpayer shall subtract more than twenty-five thousand dollars per tax year in
+256 total cash rent income received from the lease or rental of such farmland under this
+257 subdivision.
+258 (4) (a) In addition to all other subtractions authorized in this section, a taxpayer who
+259 is a farm owner who enters a crop-share arrangement on all or a portion of such farmland with
+260 a beginning farmer may subtract from such taxpayer's Missouri adjusted gross income an
+261 amount to the extent included in federal adjusted gross income as provided in this
+262 subdivision.
+263 (b) Subject to the limitation in paragraph (c) of this subdivision, the amount that may
+264 be subtracted shall be equal to the portion of income received from the crop-share
+265 arrangement on such farmland that such taxpayer receives in the tax year for which such
+266 taxpayer subtracts such income.
+267 (c) No taxpayer shall subtract more than twenty-five thousand dollars per tax year in
+268 total income received from the lease or rental of such farmland under this subdivision.
+269 (5) The department of agriculture shall, by rule, establish a process to verify that a
+270 taxpayer is a beginning farmer for purposes of this section and shall provide verification to
+271 the beginning farmer and farm seller of such farmer's and seller's certification and
+272 qualification for the exemption provided in this subsection.
+143.436. 1. This section shall be known and may be cited as the "SALT Parity Act".
+2 2. For the purposes of this section, the following terms shall mean:
+3 (1) "Affected business entity", any partnership or S corporation that elects to be
+4 subject to tax pursuant to subsection 11 of this section;
+5 (2) "Direct member", a member that holds an interest directly in an affected business
+6 entity;
+7 (3) "Indirect member", a member that itself holds an interest, through a direct or
+8 indirect member that is a partnership or an S corporation, in an affected business entity;
+9 (4) "Member":
+10 (a) A shareholder of an S corporation;
+11 (b) A partner in a general partnership, a limited partnership, or a limited liability
+12 partnership; or
+
+HB 663 12
+13 (c) A member of a limited liability company that is treated as a partnership or S
+14 corporation for federal income tax purposes;
+15 (5) "Partnership", the same meaning as provided in 26 U.S.C. Section 7701(a)(2), but
+16 not including a publicly traded partnership. The term partnership shall include a limited
+17 liability company that is treated as a partnership for federal income tax purposes;
+18 (6) "S corporation", a corporation or limited liability company that is treated as an S
+19 corporation for federal income tax purposes;
+20 (7) "Tax year", the tax year of a partnership or S corporation for federal income tax
+21 purposes.
+22 3. (1) Notwithstanding any provision of law to the contrary, a tax is hereby imposed
+23 on each affected business entity that is a partnership and that is doing business in this state.
+24 Such affected business entity shall, at the time that the affected business entity's return is due,
+25 pay a tax as determined in this subsection.
+26 (a) For all tax years ending before December 31, 2027, the sum of the separately
+27 and nonseparately computed income and deduction items, as described in 26 U.S.C. Section
+28 702(a), of the affected business entity, to the extent derived from or connected with sources
+29 within this state, as determined pursuant to section 143.455, shall be decreased by the
+30 percentage deduction that would be allowable to the owners under section 143.022, and
+31 increased or decreased by any modification made pursuant to sections 143.121 and 143.141
+32 that relates to an item of the affected business entity's income, gain, loss, or deduction, to the
+33 extent derived from or connected with sources within this state, as determined pursuant to
+34 section 143.455. The resulting amount shall be the partnership's Missouri net income or loss,
+35 which, if greater than zero, shall be multiplied by the highest rate of tax used to determine a
+36 Missouri income tax liability for an individual pursuant to section 143.011 to arrive at the tax
+37 due.
+38 (b) For all tax years ending on or after December 31, 2027, the sum of the
+39 separately and nonseparately computed income and deduction items, as described in 26
+40 U.S.C. Section 702(a), of the affected business entity shall be decreased by twenty
+41 percent of the affected business entity's ordinary business income as properly reported
+42 on the partnership's federal Form 1065 for the same tax year and shall be increased or
+43 decreased by any modification made under sections 143.121 and 143.141 that relates to
+44 an item of the affected business entity's income, gain, loss, or deduction. The resulting
+45 amount, to the extent derived from sources within this state as determined under section
+46 143.455, shall be the partnership's Missouri net income or loss, which, if greater than
+47 zero, shall be multiplied by the highest rate of tax used to determine a Missouri income
+48 tax liability for an individual under section 143.011 to arrive at the tax due.
+
+HB 663 13
+49 (c) An affected business entity paying the tax pursuant to this subsection shall include
+50 with the payment of such taxes each report provided to a member pursuant to subsection 7 of
+51 this section.
+52 (2) If a Missouri net loss is calculated pursuant to subdivision (1) of this subsection,
+53 such net loss may be carried forward to succeeding tax years for which the affected business
+54 entity [elects to be] issubject to tax pursuant to [subsection 11 of] this section until fully used.
+55 4. (1) Notwithstanding any provision of law to the contrary, a tax is hereby imposed
+56 on each affected business entity that is an S corporation and that is doing business in this
+57 state. Such affected business entity shall, at the time that the affected business entity's tax
+58 return is due, pay a tax as determined in this subsection.
+59 (a) For tax years ending before December 31, 2027, the sum of the separately and
+60 nonseparately computed income and deduction items, as described in 26 U.S.C. Section 1366,
+61 of the affected business entity, to the extent derived from or connected with sources within
+62 this state, as determined pursuant to section 143.455, shall be decreased by the percentage
+63 deduction that would be allowable to the owners under section 143.022, and increased or
+64 decreased by any modification made pursuant to sections 143.121 and 143.141 that relates to
+65 an item of the affected business entity's income, gain, loss, or deduction, to the extent derived
+66 from or connected with sources within this state, as determined pursuant to section 143.455.
+67 The resulting amount shall be the S corporation's Missouri net income or loss, which if
+68 greater than zero, shall be multiplied by the highest rate of tax used to determine a Missouri
+69 income tax liability for an individual pursuant to section 143.011 to arrive at the tax due.
+70 (b) For all tax years ending on or after December 31, 2027, the sum of the
+71 separately and nonseparately computed income and deduction items, as described in 26
+72 U.S.C. Section 1366, of the affected business entity shall be decreased by twenty percent
+73 of the affected business entity's ordinary business income as properly reported on the S
+74 corporation's federal Form 1120-S for the same tax year and shall be increased or
+75 decreased by any modification made under sections 143.121 and 143.141 that relates to
+76 an item of the affected business entity's income, gain, loss, or deduction. The resulting
+77 amount, to the extent derived from sources within this state as determined under section
+78 143.455, shall be the S corporation's Missouri net income or loss, which, if greater than
+79 zero, shall be multiplied by the highest rate of tax used to determine a Missouri income
+80 tax liability for an individual under section 143.011 to arrive at the tax due.
+81 (c) An affected business entity paying the tax pursuant to this subsection shall include
+82 with the payment of such taxes each report provided to a member pursuant to subsection 7 of
+83 this section.
+
+HB 663 14
+84 (2) If a Missouri net loss is calculated pursuant to subdivision (1) of this section, such
+85 net loss may be carried forward to succeeding tax years for which the affected business entity
+86 [elects to be] is subject to tax pursuant to [subsection 11 of] this section until fully used.
+87 5. (1) If an affected business entity is a direct or indirect member of another affected
+88 business entity, the member affected business entity shall, when calculating its Missouri net
+89 income or loss pursuant to subsection 3 or 4 of this section, subtract its distributive share of
+90 Missouri net income or add its distributive share of Missouri net loss from the affected
+91 business entity in which it is a direct or indirect member.
+92 (2) Any member of an affected business entity may elect not to have tax imposed
+93 under this section with respect to the affected business entity's separately and nonseparately
+94 computed items described in subsection 3 or 4 of this section, as the case may be, and
+95 otherwise subject to tax under this section, to the extent such items are allocable to that
+96 member; however, any such opt-out election made by a nonresident member shall also
+97 comply with subdivision (3) of this subsection. If and to the extent one or more members of
+98 the affected business entity make an opt-out election, the affected business entity shall, in
+99 computing the tax under this section, subtract the opt-out members' allocable items described
+100 in the preceding sentence. The affected business entity shall, in applying the provisions of
+101 this section, take into account the effect of any opt-out election on each opt-out member's
+102 share of deductions, credits, and any other relevant items.
+103 (3) Any opt-out election by a nonresident member shall be effective only if that
+104 member has agreed to:
+105 (a) File a return in accordance with the provisions of section 143.181 and to make
+106 timely payment of all taxes imposed on the member by this state with respect to income of the
+107 affected business entity; and
+108 (b) Be subject to personal jurisdiction in this state for purposes of the collection of
+109 income taxes, together with related interest and penalties, imposed on the member by this
+110 state with respect to the income of the affected business entity.
+111 (4) An opt-out election shall be considered timely filed for a tax year, and for all
+112 subsequent tax years, if it is filed before or in conjunction with the annual return for such tax
+113 year under section 143.511. If a member of an affected business entity does not timely file an
+114 opt-out election for a tax year, that member shall not be precluded from timely filing an opt-
+115 out election for subsequent tax years.
+116 6. A nonresident individual who is a member shall not be required to file an income
+117 tax return pursuant to this chapter for a tax year if, for such tax year, the only source of
+118 income derived from or connected with sources within the state for such member, or the
+119 member and the member's spouse if a joint federal income tax return is or shall be filed, is
+
+HB 663 15
+120 from one or more affected business entities and such affected business entity or entities file
+121 and pay the tax due under this section.
+122 7. Each [partnership and S corporation] affected business entity shall report to each
+123 of its members, for each tax year, such member's direct pro rata share of the tax imposed
+124 pursuant to this section by such [partnership or S corporation if it is an] affected business
+125 entity and its indirect pro rata share of the tax imposed on any affected business entity in
+126 which such affected business entity is a direct or indirect member. For each tax year in which
+127 it is subject to a tax under this section, the affected business entity shall file an affected
+128 business entity tax return on a date prescribed by the director of revenue. The payment of any
+129 interest, additions to tax, or penalties shall not be considered part of the tax imposed under
+130 this section.
+131 8. (1) For all tax years beginning on or before December 31, 2027, each member
+132 that is subject to the tax imposed pursuant to section 143.011 or 143.041 shall be entitled to a
+133 credit against the tax imposed pursuant to section 143.011 or 143.041. Such credit shall be in
+134 an amount equal to such member's direct and indirect pro rata share of the tax paid pursuant to
+135 this section by any affected business entity of which such member is directly or indirectly a
+136 member.
+137 (2) If the amount of the credit authorized by subdivision (1) of this subsection
+138 exceeds such member's tax liability for the tax imposed pursuant to section 143.011 or
+139 143.041, the excess amount shall not be refunded but may be carried forward to each
+140 succeeding tax year until such credit is fully taken.
+141 (3) For all tax years beginning on or after January 1, 2028, for each member that
+142 is subject to the tax imposed under section 143.011 or 143.041, there shall be deducted
+143 from the Missouri adjusted gross income, in determining Missouri taxable income, an
+144 amount equal to the sum of such member's direct and indirect pro rata share of the tax
+145 paid under this section by any affected business entity of which such member is directly
+146 or indirectly a member, divided by a percentage equal to the highest rate of tax imposed
+147 on individuals under section 143.011 for that tax year.
+148 9. (1) Each member that is subject to the tax imposed pursuant to section 143.011 as
+149 a resident or part-year resident of this state shall be entitled to a credit under section 143.081
+150 against the tax imposed pursuant to section 143.011 for such member's direct and indirect pro
+151 rata share of taxes paid to another state of the United States or to the District of Columbia, on
+152 income of any partnership or S corporation of which such person is a member that is derived
+153 therefrom, provided the taxes paid to another state of the United States or to the District of
+154 Columbia results from a tax that the director of revenue determines is substantially similar to
+155 the tax imposed pursuant to this section. Any such credit shall be calculated in a manner to be
+156 prescribed by the director of revenue, provided such calculation is consistent with the
+
+HB 663 16
+157 provisions of this section, and further provided that the limitations provided in subsection 2 of
+158 section 143.081 shall apply to the credit authorized by this subsection.
+159 (2) If the amount of the credit authorized by this subsection exceeds such member's
+160 tax liability for the tax imposed pursuant to section 143.011, the excess amount shall not be
+161 refunded and shall not be carried forward.
+162 10. (1) For all tax years beginning on or before December 31, 2027, each
+163 corporation or fiduciary that is subject to the tax imposed pursuant to section 143.061 or
+164 143.071 and that is a member, or, in the case of a fiduciary subject to tax under section
+165 143.061, is the fiduciary of an estate or trust that is a member, shall be entitled to a credit
+166 against the tax imposed pursuant to section 143.061 or 143.071. Such credit shall be in an
+167 amount equal to such corporation's, estate's, or trust's direct and indirect pro rata share of the
+168 tax paid pursuant to this section by any affected business entity of which such corporation,
+169 estate, or trust is directly or indirectly a member. Such credit shall be applied after all other
+170 credits.
+171 (2) If the amount of the credit authorized by subdivision (1) of this subsection
+172 exceeds such corporation's or fiduciary's tax liability for the tax imposed pursuant to section
+173 143.061 or 143.071, the excess amount shall not be refunded but may be carried forward to
+174 each succeeding tax year until such credit is fully taken.
+175 (3) For all tax years beginning on or after January 1, 2028, for each corporation
+176 or fiduciary that is subject to the tax imposed under section 143.061 or 143.071 and that
+177 is a member or, in the case of a fiduciary subject to tax under section 143.061, is the
+178 fiduciary of an estate or trust that is a member, there shall be deducted, in determining
+179 Missouri taxable income, an amount equal to the sum of such corporation's, estate's, or
+180 trust's direct and indirect pro rata share of the tax paid under this section by any
+181 affected business entity of which such corporation, estate, or trust is directly or
+182 indirectly a member, divided by a percentage equal to the highest rate of tax imposed on
+183 individuals under section 143.011 for that tax year.
+184 11. A partnership or an S corporation may elect to become an affected business entity
+185 that is required to pay the tax pursuant to this section. A separate election shall be made for
+186 each tax year. Such election shall be made on such form and in such manner as the director of
+187 revenue may prescribe by rule. An election made pursuant to this subsection shall be signed
+188 by:
+189 (1) Each member of the electing entity who is a member at the time the election is
+190 filed;
+191 (2) Any officer, manager, or member of the electing entity who is authorized to make
+192 the election and who attests to having such authorization under penalty of perjury; or
+193 (3) The designated affected business entity representative of the electing entity.
+
+HB 663 17
+194 12. The provisions of sections 143.425 and 143.601 shall apply to any modifications
+195 made to an affected business entity's federal return, and such affected business entity shall pay
+196 any resulting underpayment of tax to the extent not already paid pursuant to section 143.425.
+197 13. (1) With respect to an action required or permitted to be taken by an affected
+198 business entity pursuant to this section, a proceeding under section 143.631 for
+199 reconsideration by the director of revenue, an appeal to the administrative hearing
+200 commission, or a review by the judiciary with respect to such action, a partnership or S
+201 corporation shall designate an affected business entity representative for the tax year, and
+202 such affected business entity representative shall have the sole authority to act on behalf of
+203 the affected business entity, and the affected business entity's members shall be bound by
+204 those actions.
+205 (2) The department of revenue may establish reasonable qualifications and
+206 procedures for designating a person to be the affected business entity representative.
+207 (3) The affected business entity representative shall be considered an authorized
+208 representative of the affected business entity and its members under section 32.057 for the
+209 purposes of compliance with this section, or participating in a proceeding described in
+210 subdivision (1) of this subsection.
+211 14. [The provisions of this section shall only apply to tax years ending on or after
+212 December 31, 2022.
+213 15.] The department of revenue may promulgate rules to implement the provisions of
+214 this section. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+215 created under the authority delegated in this section shall become effective only if it complies
+216 with and is subject to all of the provisions of chapter 536 and, if applicable, section 536.028.
+217 This section and chapter 536 are nonseverable and if any of the powers vested with the
+218 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+219 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+220 rulemaking authority and any rule proposed or adopted after August 28, 2022, shall be invalid
+221 and void.
+143.471. 1. An S corporation, as defined by Section 1361 (a)(1) of the Internal
+2 Revenue Code, shall not be subject to the taxes imposed by section 143.071, or other sections
+3 imposing income tax on corporations.
+4 2. A shareholder of an S corporation shall determine such shareholder's S corporation
+5 modification and pro rata share, including its character, by applying the following:
+6 (1) Any modification described in sections 143.121 and 143.141 which relates to an
+7 item of S corporation income, gain, loss, or deduction shall be made in accordance with the
+8 shareholder's pro rata share, for federal income tax purposes, of the item to which the
+9 modification relates. Where a shareholder's pro rata share of any such item is not required to
+
+HB 663 18
+10 be taken into account separately for federal income tax purposes, the shareholder's pro rata
+11 share of such item shall be determined in accordance with his pro rata share, for federal
+12 income tax purposes, of S corporation taxable income or loss generally;
+13 (2) Each item of S corporation income, gain, loss, or deduction shall have the same
+14 character for a shareholder pursuant to sections 143.005 to 143.998 as it has for federal
+15 income tax purposes. Where an item is not characterized for federal income tax purposes, it
+16 shall have the same character for a shareholder as if realized directly from the source from
+17 which realized by the S corporation or incurred in the same manner as incurred by the S
+18 corporation.
+19 3. A nonresident shareholder of an S corporation shall determine such shareholder's
+20 Missouri nonresident adjusted gross income and his or her nonresident shareholder
+21 modification by applying the provisions of this subsection. Items shall be determined to
+22 be from sources within this state pursuant to regulations of the director of revenue in a manner
+23 consistent with the division of income provisions of section 143.451, section 143.461, or
+24 section 32.200 (Multistate Tax Compact). In determining the adjusted gross income of a
+25 nonresident shareholder of any S corporation, there shall be included only that part derived
+26 from or connected with sources in this state of the shareholder's pro rata share of items of S
+27 corporation income, gain, loss or deduction entering into shareholder's federal adjusted gross
+28 income, as such part is determined pursuant to regulations prescribed by the director of
+29 revenue in accordance with the general rules in section 143.181. Any modification described
+30 in subsections 2 and 3 of section 143.121 and in section 143.141, which relates to an item of S
+31 corporation income, gain, loss, or deduction shall be made in accordance with the
+32 shareholder's pro rata share, for federal income tax purposes, of the item to which the
+33 modification relates, but limited to the portion of such item derived from or connected with
+34 sources in this state.
+35 4. Notwithstanding subsection 3 of this section to the contrary, for all tax years
+36 beginning on or after January 1, 2020, the items referred to in that subsection shall be
+37 determined to be from sources within this state pursuant to regulations of the director of
+38 revenue in a manner consistent with the division of income provisions of section 143.455 and
+39 section 143.461.
+40 5. The director of revenue shall permit S corporations to file composite returns and to
+41 make composite payments of tax on behalf of its nonresident shareholders not otherwise
+42 required to file a return. If the nonresident shareholder's filing requirements result solely
+43 from one or more interests in any other partnerships or subchapter S corporations, that
+44 nonresident shareholder may be included in the composite return.
+45 6. If an S corporation pays or credits amounts to any of its nonresident individual
+46 shareholders as dividends or as their share of the S corporation's undistributed taxable income
+
+HB 663 19
+47 for the [taxable] tax year, the S corporation shall either timely file with the department of
+48 revenue an agreement as provided in subsection 7 of this section or withhold Missouri income
+49 tax as provided in subsection 8 of this section. An S corporation that timely files an
+50 agreement as provided in subsection 7 of this section with respect to a nonresident
+51 shareholder for a [taxable] tax year shall be considered to have timely filed such an
+52 agreement for each subsequent [taxable] tax year. An S corporation that does not timely file
+53 such an agreement for a [taxable] tax year shall not be precluded from timely filing such an
+54 agreement for subsequent [taxable] tax years. An S corporation is not required to deduct and
+55 withhold Missouri income tax for a nonresident shareholder if:
+56 (1) The nonresident shareholder not otherwise required to file a return agrees to have
+57 the Missouri income tax due paid as part of the S corporation's composite return;
+58 (2) The nonresident shareholder not otherwise required to file a return had Missouri
+59 assignable federal adjusted gross income from the S corporation of less than twelve hundred
+60 dollars;
+61 (3) The S corporation is liquidated or terminated;
+62 (4) Income was generated by a transaction related to termination or liquidation; or
+63 (5) No cash or other property was distributed in the current and prior [taxable] tax
+64 year.
+65 7. The agreement referred to in subdivision (1) of subsection 6 of this section is an
+66 agreement of a nonresident shareholder of the S corporation to:
+67 (1) File a return in accordance with the provisions of section 143.481 and to make
+68 timely payment of all taxes imposed on the shareholder by this state with respect to income of
+69 the S corporation; and
+70 (2) Be subject to personal jurisdiction in this state for purposes of the collection of
+71 income taxes, together with related interest and penalties, imposed on the shareholder by this
+72 state with respect to the income of the S corporation.
+73
+74 The agreement will be considered timely filed for a [taxable] tax year, and for all subsequent
+75 [taxable] tax years, if it is filed at or before the time the annual return for such [taxable] tax
+76 year is required to be filed pursuant to section 143.511.
+77 8. The amount of Missouri income tax to be withheld is determined by multiplying
+78 the amount of dividends or undistributed income allocable to Missouri that is paid or credited
+79 to a nonresident shareholder during the [taxable] tax year by the highest rate used to
+80 determine a Missouri income tax liability for an individual, except that the amount of the tax
+81 withheld may be determined based on withholding tables provided by the director of revenue
+82 if the shareholder submits a Missouri withholding allowance certificate.
+
+HB 663 20
+83 9. An S corporation shall be entitled to recover for a shareholder on whose behalf a
+84 tax payment was made pursuant to this section, if such shareholder has no tax liability.
+85 10. With respect to S corporations that are banks or bank holding companies, each S
+86 corporation shareholder may deduct, in arriving at Missouri taxable income, a pro rata
+87 share of [the tax credit for the] such S corporation's tax [payable pursuant to chapter 148
+88 shall be allowed against each S corporation shareholders' state income tax as follows,
+89 provided the bank otherwise complies with section 148.112] paid under sections 148.030
+90 and 148.031 (after reduction for all credits other than credits of payment or carried-
+91 forward overpayment), multiplied by the ratio of one over the S corporation
+92 shareholder's highest rate of tax imposed under this chapter for the tax year, as follows:
+93 (1) The [credit] deduction allowed by this subsection to the qualifying shareholder
+94 shall be equal to the ratio of one over such S corporation shareholder's highest rate of tax
+95 imposed under this chapter for the tax year, multiplied by the bank tax both calculated
+96 and paid pursuant to chapter 148 [based on bank income in 1999 and] (after reduction for
+97 all credits against such tax other than credits of payment or carried-forward
+98 overpayment), on a bank that makes an election pursuant to 26 U.S.C. Section 1362, and
+99 [such credit shall be allocated to the qualifying shareholder according to stock ownership,
+100 determined by multiplying] then multiplied further bya fraction, where the numerator is the
+101 shareholder's stock, and the denominator is the total stock issued by such bank or bank
+102 holding company; and
+103 (2) The tax [credit] deduction authorized in this subsection shall be permitted only to
+104 the shareholders that qualify as S corporation shareholders, provided the stock at all times
+105 during the taxable period qualifies as S corporation stock as defined in 26 U.S.C. Section
+106 1361, and such stock is held by the shareholder during the taxable period. The [credit]
+107 deductioncreated by this section on a yearly basis is available to each qualifying shareholder,
+108 including shareholders filing joint returns. A bank holding company is not allowed this
+109 [credit] deduction, except that, such [credit] deduction shall flow through to such bank
+110 holding company's qualified shareholders, and be allocated to such shareholders under the
+111 same conditions[; and
+112 (3) In the event such shareholder cannot use all or part of the tax credit in the taxable
+113 period of receipt, such shareholder may carry forward such tax credit for a period of the lesser
+114 of five years or until used, provided such credits are used as soon as the taxpayer has Missouri
+115 taxable income].
+116 11. With respect to S corporations that are associations, each S corporation
+117 shareholder may deduct, in arriving at Missouri taxable income, a pro rata share of [the
+118 tax credit for the] such S corporation's tax [payable under chapter 148 shall be allowed
+119 against each S corporation shareholders' state income tax as follows, provided the association
+
+HB 663 21
+120 otherwise complies with section 148.655] paid under section 148.620 (after reduction for
+121 all credits other than credits of payment or carried-forward overpayment), multiplied
+122 by the ratio of one over the S corporation shareholder's highest rate of tax imposed
+123 under this chapter for the tax year, as follows:
+124 (1) The [credit] deduction allowed by this subsection to the qualifying shareholder
+125 shall be equal to the ratio of one over such S corporation shareholder’s highest rate of tax
+126 imposed under this chapter for the tax year, multiplied bythe savings and loan association
+127 tax both calculated and paid under chapter 148 based on the computations provided in
+128 section 148.630 (and after reduction for all credits against such tax other than credits of
+129 payment or carried-forward overpayment), on an association that makes an election under
+130 26 U.S.C. Section 1362, [and such credit shall be allocated to the qualifying shareholder
+131 according to stock ownership, determined by multiplying] and then multiplied further by a
+132 fraction, where the numerator is the shareholder's stock, and the denominator is the total stock
+133 issued by the association; and
+134 (2) The tax [credit] deduction authorized in this subsection shall be permitted only to
+135 the shareholders that qualify as S corporation shareholders, provided the stock at all times
+136 during the taxable period qualifies as S corporation stock as defined in 26 U.S.C. Section
+137 1361, and such stock is held by the shareholder during the taxable period. The [credit]
+138 deductioncreated by this section on a yearly basis is available to each qualifying shareholder,
+139 including shareholders filing joint returns. A savings and loan association holding company
+140 is not allowed this [credit] deduction, except that, such [credit] deduction shall flow through
+141 to such savings and loan association holding company's qualified shareholders, and be
+142 allocated to such shareholders under the same conditions[; and
+143 (3) In the event such shareholder cannot use all or part of the tax credit in the taxable
+144 period of receipt, such shareholder may carry forward such tax credit for a period of the lesser
+145 of five years or until used, provided such credits are used as soon as the taxpayer has Missouri
+146 taxable income].
+147 12. With respect to S corporations that are credit institutions, each S corporation
+148 shareholder may deduct, in arriving at Missouri taxable income, a pro rata share of [the
+149 tax credit for the] such S corporation's tax [payable under chapter 148 shall be allowed
+150 against each S corporation shareholders' state income tax as follows, provided the credit
+151 institution otherwise complies with section 148.657] paid under section 148.140 (after
+152 reduction for all credits other than credits of payment or carried-forward
+153 overpayment), multiplied by the ratio of one over the S corporation shareholder's
+154 highest rate of tax imposed under this chapter for the tax year, as follows:
+155 (1) The [credit] deduction allowed by this subsection to the qualifying shareholder
+156 shall be equal to the ratio of one over such S corporation shareholder’s highest rate of tax
+
+HB 663 22
+157 imposed under this chapter for the tax year, multiplied by the credit institution tax both
+158 calculated and paid under chapter 148 based on the computations provided in section
+159 148.150 (and after reduction for all credits against such tax other than credits of
+160 payment or carried-forward overpayment), on a credit institution that makes an election
+161 under 26 U.S.C. Section 1362, and [such credit shall be allocated to the qualifying
+162 shareholder according to stock ownership, determined by multiplying] then multiplied
+163 further by a fraction, where the numerator is the shareholder's stock, and the denominator is
+164 the total stock issued by such credit institution; and
+165 (2) The tax [credit] deduction authorized in this subsection shall be permitted only to
+166 the shareholders that qualify as S corporation shareholders, provided the stock at all times
+167 during the taxable period qualifies as S corporation stock as defined in 26 U.S.C. Section
+168 1361, and such stock is held by the shareholder during the taxable period. The [credit]
+169 deductioncreated by this section on a yearly basis is available to each qualifying shareholder,
+170 including shareholders filing joint returns. A credit institution holding company is not
+171 allowed this [credit] deduction, except that, such [credit] deduction shall flow through to
+172 such credit institution holding company's qualified shareholders, and be allocated to such
+173 shareholders under the same conditions[; and
+174 (3) In the event such shareholder cannot use all or part of the tax credit in the taxable
+175 period of receipt, such shareholder may carry forward such tax credit for a period of the lesser
+176 of five years or until used, provided such credits are used as soon as the taxpayer has Missouri
+177 taxable income].
+148.030. 1. Every banking institution shall be subject to an annual tax for the
+2 privilege of exercising its corporate franchises within the state determined in accordance with
+3 subsection 2 of this section.
+4 2. The annual franchise tax imposed by subsection 1 of this section shall be the sum
+5 of the amounts determined under subdivisions (1) and (2) of this subsection:
+6 (1) For taxable years beginning after December 31, 1986, the amount determined
+7 under this subdivision shall be determined in accordance with section 147.010;
+8 (2) The amount determined under this subdivision shall be [seven] five and one-half
+9 percent of the taxpayer's net income for the income period, [from which product shall be
+10 subtracted the sum of the amount determined under subdivision (1) of this subsection and the
+11 credits allowable under subsection 3 of this section. However,] prior to consideration of
+12 any proportional reduction in the rate of tax provided under section 148.720. The
+13 amount determined under this subdivision shall not be less than zero.
+14 [3. For purposes of subdivision (2) of subsection 2 of this section, the allowable
+15 credits are all taxes paid to the state of Missouri or any political subdivision thereof during the
+16 relevant income period, including, without limitation, state and local sales and use taxes paid
+
+HB 663 23
+17 to seller's, vendors, or the state of Missouri with respect to the taxpayer's purchases of
+18 tangible personal property and the services enumerated in chapter 144. However, a taxpayer
+19 shall not be entitled to credits for taxes on real estate and tangible personal property owned by
+20 the taxpayer and held for lease or rental to others, contributions paid pursuant to the
+21 unemployment compensation tax law of Missouri, taxes imposed by this law, taxes imposed
+22 under chapter 147 for taxable years after 1985, or state and local sales and use taxes collected
+23 by the taxpayer on its sales of tangible personal property and the services enumerated in
+24 chapter 144.]
+148.040. 1. As used in sections 148.010 to 148.110, the following terms mean:
+2 (1) "Deduction multiplier", the ratio of one over the rate of tax imposed under
+3 sections 148.010 to 148.110 on the taxpayer’s net income, after accounting for any
+4 proportional reduction in such rate of tax provided in section 148.720;
+5 (2) "Gross income", includes all gains, profits, earnings and other income of the
+6 taxpayer from whatever sources derived during the income period, including but not limited
+7 to interest from obligations issued by the United States government or any political
+8 subdivision or any instrumentality thereof, or any state or political subdivision thereof, or
+9 issued by any foreign country or nation or political subdivision thereof; all rents,
+10 compensation for services, commissions, brokerage and other fees; all gains or profits
+11 from the sale or other disposition of any property, real or personal, tangible or intangible; and
+12 all recoveries on losses sustained in the ordinary course of business subsequent to July 1,
+13 1946; provided, however, that recoveries on such losses sustained during any prior income
+14 period within which the deductions, as permitted by subsection [3] 2 of this section, exceeded
+15 the taxpayer's gross income for such income period, computed in accordance with this
+16 subsection, shall not be included in the taxpayer's gross income for the income period in
+17 which they were received to the extent of such excess. Dividends received on shares of stock
+18 of any banking institution liable to a tax under [this law] sections 148.010 to 148.110 shall
+19 not be included in gross income[.];
+20 [2.] (3) "Net income" [means], gross income as defined in [subsection 1 of] this
+21 section minus the deductions allowed in [subsection] subsections 2 and 3 of this section, and
+22 adjusted to the extent provided in section 148.097[.];
+23 (4) "Select taxes", all taxes paid, or accrued or incurred and owed to, the state of
+24 Missouri or any political subdivision of Missouri during the income period including,
+25 but not limited to, state and local sales and use taxes paid to sellers, vendors, or the state
+26 of Missouri with respect to the taxpayer's purchases of tangible personal property and
+27 the services enumerated in chapter 144. However, the term "select taxes" shall not
+28 include taxes on real estate and tangible personal property owned by the taxpayer and
+29 held for lease or rental to others, contributions paid pursuant to the unemployment
+
+HB 663 24
+30 compensation tax law of Missouri, taxes imposed under sections 148.010 to 148.110,
+31 taxes imposed under chapter 147, and state and local sales and use taxes collected by the
+32 taxpayer on its sales of tangible personal property and the services enumerated in
+33 chapter 144.
+34 [3.] 2. In computing net income there shall be allowed as deductions all ordinary and
+35 necessary expenses paid or incurred by the taxpayer during the income period in carrying on
+36 its trade or business, with the exception of select taxes paid, accrued, or otherwise
+37 incurred. Without limiting the generality of the foregoing, there shall be allowed as
+38 deductions a reasonable allowance for salaries and other compensation for personal services
+39 actually rendered; rents, repairs, and bad debts and debts ordered to be charged off by the
+40 director of finance or the comptroller of the currency or their respective examiners as the case
+41 may be; interest; cost of insurance and advertising; all taxes paid or accrued during the
+42 income period to the United States and all taxes paid or accrued on real estate or tangible
+43 personal property owned by the taxpayer and held for lease or rental to others, to the state of
+44 Missouri or any political subdivision thereof; all contributions paid or accrued pursuant to the
+45 unemployment compensation law of Missouri; reasonable allowances for depreciation and
+46 depletion; amortization of premiums on bonds, debentures, notes or other securities or
+47 evidences of indebtedness; a reasonable allowance for payments or contributions to or on
+48 account of any pension or retirement fund or plan for its officers or employees; contributions
+49 to any corporation, association or fund organized and operated exclusively for religious,
+50 charitable, scientific, literary or educational purposes, no part of the net earnings of which
+51 inure to the benefit of any private shareholder or individual to an amount which does not
+52 exceed five percent of the taxpayer's net income as computed without the benefit of this
+53 deduction; losses from the sale or disposition of any property, real or personal, tangible or
+54 intangible; and all other losses sustained during the income period not compensated for by
+55 insurance.
+56 3. In computing net income, there shall be allowed as a deduction the amount of
+57 select taxes actually paid during the income period multiplied by the deduction
+58 multiplier. To qualify for a deduction under this subsection, the select taxes shall have
+59 been actually paid during the income period. In no event shall any tax be deducted
+60 under both this subsection and subsection 2 of this section, regardless of the year for
+61 which such deduction is taken.
+62 4. Net income shall be computed in accordance with the method of accounting
+63 regularly employed in keeping the books of the taxpayer, unless such method does not clearly
+64 reflect the income, in which case the computation shall be made in accordance with such
+65 method as in the opinion of the director does clearly reflect the income.
+
+HB 663 25
+148.064. 1. Notwithstanding any law to the contrary, this section shall determine the
+2 ordering and limit reductions for certain [taxes and] tax credits which may be used as credits
+3 against various taxes paid or payable by banking institutions. [Except as adjusted in
+4 subsections 2, 3 and 6 of this section,] Such credits shall be applied in the following order
+5 until used against:
+6 (1) The tax on banks determined under subdivision (2) of subsection 2 of section
+7 148.030;
+8 (2) The tax on banks determined under subdivision (1) of subsection 2 of section
+9 148.030;
+10 (3) The state income tax in section 143.071.
+11 2. [The tax credits permitted against taxes payable pursuant to subdivision (2) of
+12 subsection 2 of section 148.030 shall be utilized first and include taxes referenced in
+13 subdivisions (2) and (3) of subsection 1 of this section, which shall be determined without
+14 reduction for any tax credits identified in subsection 5 of this section which are used to reduce
+15 such taxes. Where a banking institution subject to this section joins in the filing of a
+16 consolidated state income tax return under chapter 143, the credit allowed under this section
+17 for state income taxes payable under chapter 143 shall be determined based upon the
+18 consolidated state income tax liability of the group and allocated to a banking institution,
+19 without reduction for any tax credits identified in subsection 5 of this section which are used
+20 to reduce such consolidated taxes as provided in chapter 143.
+21 3. The taxes referenced in subdivisions (2) and (3) of subsection 1 of this section may
+22 be reduced by the tax credits in subsection 5 of this section without regard to any adjustments
+23 in subsection 2 of this section.
+24 4.] To the extent that certain tax credits which the taxpayer is entitled to claim are
+25 transferable, such transferability may include transfers among such taxpayers who are
+26 members of a single consolidated income tax return, and this subsection shall not impact
+27 other tax credit transferability.
+28 [5.] 3. For the purpose of this section, the tax credits referred to in [subsections 2 and
+29 3] subsection 4 of this section shall include tax credits available for economic development,
+30 low-income housing and neighborhood assistance which the taxpayer is entitled to claim for
+31 the year, including by way of example and not of limitation, tax credits pursuant to the
+32 following sections: section 32.115, section 100.286, and sections 135.110, 135.225, 135.352
+33 and 135.403.
+34 [6. For tax returns filed on or after January 1, 2001, including returns based on
+35 income in the year 2000, and after, a banking institution shall be entitled to an annual tax
+36 credit equal to one-sixtieth of one percent of its outstanding shares and surplus employed in
+37 this state if the outstanding shares and surplus exceed one million dollars, determined in the
+
+HB 663 26
+38 same manner as in section 147.010. This tax credit shall be taken as a dollar-for-dollar credit
+39 against the bank tax provided for in subdivision (2) of subsection 2 of section 148.030; if such
+40 bank tax was already reduced to zero by other credits, then against the corporate income tax
+41 provided for in chapter 143. For all tax years beginning on or after January 1, 2020, no tax
+42 credit shall be authorized under this subsection.
+43 7. In the event the corporation franchise tax in chapter 147 is repealed by the general
+44 assembly, there shall also be a reduction in the taxation of banks as follows: in lieu of the loss
+45 of the corporation franchise tax credit reduction in subdivision (1) of subsection 2 of section
+46 148.030, the bank shall receive a tax credit equal to one and one-half percent of net income as
+47 determined in this chapter. This subsection shall take effect at the same time the corporation
+48 franchise tax in chapter 147 is repealed.
+49 8.] 4. An S corporation bank or bank holding company that otherwise qualifies to
+50 distribute tax credits to its shareholders shall pass through any tax credits referred to in
+51 subsection [5] 3 of this section to its shareholders [as otherwise provided for in subsection 10
+52 of section 143.471] who qualify as S corporation shareholders, pro rata according to
+53 stock ownership, with no reductions or limitations resulting from the transfer through such S
+54 corporation, and on the same terms originally made available to the original taxpayer, subject
+55 to any original dollar or percentage limitations on such credits, and when such S corporation
+56 is the original taxpayer, treating such S corporation as having not elected Subchapter S status.
+57 For purposes of this subsection, "pro rata according to stock ownership" means, for
+58 each shareholder holding stock during the relevant tax period, the multiplication of such
+59 tax credit or tax credits by a fraction, the numerator of which is the shareholder's stock
+60 and the denominator of which is the total stock issued by such bank or bank holding
+61 company.
+62 [9. Notwithstanding any law to the contrary, in the event the corporation franchise tax
+63 in chapter 147 is repealed by the general assembly, after such repeal all Missouri taxes of any
+64 nature and type imposed directly or used as a tax credit against the bank's taxes shall be
+65 passed through to the S corporation bank or bank holding company shareholder in the form
+66 otherwise permitted by law, except for the following:
+67 (1) Credits for taxes on real estate and tangible personal property owned by the bank
+68 and held for lease or rental to others;
+69 (2) Contributions paid pursuant to the unemployment compensation tax law of
+70 Missouri; or
+71 (3) State and local sales and use taxes collected by the bank on its sales of tangible
+72 personal property and the services enumerated in chapter 144.]
+148.090. Each bank and each trust company organized under the laws of this state and
+2 each national banking association organized under the laws of the United States to be located
+
+HB 663 27
+3 in Missouri, with the date of its certificate of due organization, or the equivalent thereof as a
+4 result of determination on appeal, or its certificate of authority to commence business, as the
+5 case may be (which are relevantly herein referred to as "its certificate" ) subsequent to July 1,
+6 1946, shall be subject to the tax imposed by this law for the calendar year in which it receives
+7 its certificate and the first taxable year thereafter measured by its net income, as defined in
+8 section 148.040, for the portion of the calendar year unelapsed on the date borne by its
+9 certificate with the rate of tax as provided by section 148.030[, and with credit against said tax
+10 for all taxes and contributions for which credit is permitted by section 148.030, which taxes or
+11 contributions are paid during the portion of the calendar year unelapsed on the date borne by
+12 its certificate]. For each other taxable year each banking institution in this section referred to
+13 shall be subject to all the provisions of this law. Any tax imposed by this law due for the
+14 calendar year in which it receives its certificate shall be payable by each banking institution to
+15 which this section applies to the director on or before June first of the year following the year
+16 in which it receives its certificate, and except as to this particular the provisions of sections
+17 148.040 to 148.070 and section 148.100 shall be applicable.
+148.140. 1. Every credit institution as herein defined shall be subject to an annual tax
+2 for the privilege of exercising its franchise within the state of Missouri, according to and
+3 measured by its net income for the preceding calendar year.
+4 2. The rate of tax for each taxable year shall be seven percent of such net income.
+5 [3. Each taxpayer shall be entitled to credits against the tax imposed by sections
+6 148.120 to 148.230 for all taxes paid to the state of Missouri or any political subdivision
+7 thereof during the relevant income period, other than taxes on real estate, contributions paid
+8 pursuant to the unemployment compensation tax law of Missouri and taxes imposed by said
+9 sections.]
+148.150. 1. ["Net income" means gross income as defined in subsection 2 of this
+2 section minus the deductions allowed in subsection 3 of this section.] As used in sections
+3 148.120 to 148.230, the following terms mean:
+4 (1) "Deduction multiplier", the ratio of one over the rate of tax imposed under
+5 section 148.140 on the taxpayer's net income, after accounting for any proportional
+6 reduction in such rate of tax provided in section 148.720;
+7 [2.] (2) "Gross income" includes all gains, profits, earnings and other income of the
+8 taxpayer derived from sources within the state of Missouri, during the income period,
+9 including but not limited to interest from obligations issued by the United States government
+10 or any political subdivision or any instrumentality thereof, or any state or political subdivision
+11 thereof, or issued by any foreign country or nation or political subdivision thereof, all rents,
+12 compensation for services, commissions, brokerage and other fees, all gains or profits from
+13 the sale or other disposition of any property, real or personal, tangible or intangible; and all
+
+HB 663 28
+14 recoveries on losses sustained in the ordinary course of business subsequent to the effective
+15 date of sections 148.120 to 148.230; provided, however, that recoveries on such losses
+16 sustained during any prior income period within which the deductions, as permitted by
+17 subsection 3 of this section, exceed the taxpayer's gross income for said income period,
+18 computed in accordance with this subsection, shall not be included in the taxpayer's gross
+19 income for the income period in which they were received to the extent of said excess.
+20 Dividends received on shares of stock of any credit institution liable to tax under sections
+21 148.120 to 148.230 shall not be included in gross income; provided, however, that gross
+22 income as defined in said sections when applied to pawnbrokers shall be the gross income or
+23 interest received by said pawnbrokers on their money lending activities alone and shall not
+24 include that part of their total income that is derived from the buying and selling of
+25 merchandise.
+26 (3) "Net income", gross income as defined under this section minus the
+27 deductions allowed in subsections 2 and 3 of this section;
+28 (4) "Select taxes", all taxes paid, or accrued or incurred and owed to, the state of
+29 Missouri or any political subdivision of Missouri during the income period, other than
+30 taxes on real estate, contributions paid pursuant to the unemployment compensation tax
+31 law of Missouri, and taxes imposed under sections 148.120 to 148.230.
+32 [3.] 2. In computing net income there shall be allowed as deductions all ordinary and
+33 necessary expenses paid or incurred by the taxpayer during the income period in carrying on
+34 its trade or business in the state of Missouri, with the exception of select taxes paid,
+35 accrued, or otherwise incurred. Without limiting the generality of the foregoing there shall
+36 be allowed as deduction a reasonable allowance for salaries and other compensation for
+37 personal services actually rendered; rents, repairs, bad debts and debts ordered to be charged
+38 off by the director of finance; interest, cost of insurance and advertising; all taxes paid or
+39 accrued during the income period to the United States and all taxes paid or accrued on real
+40 estate to the state of Missouri or any political subdivision thereof; all contributions paid or
+41 accrued pursuant to the unemployment compensation law of Missouri; reasonable allowances
+42 for depreciation and depletion; amortization of premiums on bonds, debentures, notes or other
+43 securities or evidences of indebtedness; a reasonable allowance for payments or contributions
+44 to or on account of any pension or retirement fund or plan for its officers or employees;
+45 contributions to any corporation, association or fund organized and operated exclusively for
+46 religious, charitable, scientific, literary or educational purposes, no part of the net earnings of
+47 which inure to the benefit of any private shareholder or individual to an amount which does
+48 not exceed five percent of the taxpayer's net income as computed without the benefit of this
+49 deduction; losses from the sale or disposition of any property, real or personal, tangible or
+50 intangible; and all other losses sustained during the income period not compensated for by
+
+HB 663 29
+51 insurance; provided, however, that deductions allowed to pawnbrokers shall be the same
+52 percent of the total deductions allowable under this section as the total volume of their loan
+53 business bears to the total volume of their loan and merchandise business combined.
+54 3. In computing net income, there shall be allowed as a deduction the amount of
+55 select taxes actually paid during the income period multiplied by the deduction
+56 multiplier. To qualify for a deduction under this subsection, the select taxes shall have
+57 been actually paid during the income period. In no event shall any tax be deducted
+58 under both this subsection and subsection 2 of this section, regardless of the year for
+59 which such deduction is taken.
+60 4. Net income shall be computed in accordance with the method of accounting
+61 regularly employed in keeping the books of the taxpayer, unless such method does not clearly
+62 reflect the income, in which case the computation shall be made in accordance with such
+63 method as in the opinion of the director does clearly reflect the income. Where income of
+64 taxpayer is derived partly from sources within the state of Missouri and partly from sources
+65 without the state of Missouri, gross income, deductions and net income shall be computed on
+66 the basis of a separate accounting method.
+148.210. Each credit institution, subsequent to the effective date of sections 148.120
+2 to 148.230 shall be subject to the tax imposed by said sections for the calendar year in which
+3 it receives its certificate or franchise authorizing it to engage in business in this state on the
+4 basis of its net income for the portion of the calendar year unelapsed [and with credit against
+5 said tax for all taxes and contributions for which credit is permitted by section 148.140, which
+6 taxes or contributions are paid during the portion of the calendar year unelapsed on the date
+7 borne by its certificate or franchise]. For each other taxable year, each credit institution shall
+8 be subject to all the provisions of sections 148.120 to 148.230. Any tax imposed by said
+9 sections due for the calendar year in which the taxpayer receives its certificate or franchise
+10 shall be payable by each credit institution to which this section applies to the director on or
+11 before June first of the year following the year in which it receives its certificate or franchise.
+148.620. 1. Every taxpayer shall be subject to an annual tax for the privilege of
+2 exercising its corporate franchises within the state according to and measured by its net
+3 income for the preceding year.
+4 2. The rate of tax for each taxable year shall be seven percent of such net income.
+5 3. The tax imposed on the net income by this law shall be exclusive and in lieu of all
+6 other state and local taxes against and upon credit unions and associations, their capital, or
+7 income, except taxes on all property, contributions paid pursuant to the unemployment
+8 compensation law of Missouri, Social Security taxes, sales and use taxes.
+9 [4. Each taxpayer shall be entitled to credits against the tax imposed by this law for all
+10 taxes paid to the state of Missouri or any political subdivision thereof during the relevant
+
+HB 663 30
+11 income period, except taxes on real estate and tangible personal property owned by the
+12 taxpayer and held for lease or rental to others, contributions paid pursuant to the
+13 unemployment compensation law of Missouri, Social Security taxes, sales and use taxes,
+14 and taxes imposed by this law.]
+148.630. 1. As used in sections 148.610 to 148.710, the following terms mean:
+2 (1) "Deduction multiplier", the ratio of one over the rate of tax imposed by
+3 section 148.620 on the taxpayer's net income, after accounting for any proportional
+4 reduction in such rate of tax provided in section 148.720;
+5 (2) "Gross income" shall include all gains, profits, earnings and other income of the
+6 taxpayer from whatever sources derived during the income period, including but not limited
+7 to interest from obligations issued by the United States government or any political
+8 subdivision or any instrumentality thereof, or any state or political subdivision thereof, or
+9 issued by any foreign country or nation or political subdivision thereof; all rents,
+10 compensation for services, commissions, brokerage and other fees; all gains or profits
+11 from the sale or other disposition of any property, real or personal, tangible or intangible; and
+12 all recoveries on losses sustained in the ordinary course of business subsequent to May 25,
+13 1982; provided, however, that recoveries on such losses sustained during any prior income
+14 period within which the deductions, as permitted by subsection 3 of this section, exceeded the
+15 taxpayer's gross income for said income period, computed in accordance with this subsection,
+16 shall not be included in the taxpayer's gross income for the income period in which they were
+17 received to the extent of such excess. Interest or dividends received on shares of stock of any
+18 wholly owned subsidiary of associations or credit unions shall not be included in gross
+19 income[.];
+20 [2.] (3) "Net income" [means], gross income as defined in [subsection 1 of] this
+21 section minus the deductions allowed in [subsection] subsections 2 and 3 of this section[.];
+22 (4) "Select taxes", all taxes paid, or accrued or incurred and owed to, the state of
+23 Missouri or any political subdivision of Missouri during the income period, other than
+24 taxes on real estate, taxes on tangible personal property owned by the taxpayer and held
+25 for lease or rental to others, contributions paid pursuant to the unemployment
+26 compensation tax law of Missouri, Social Security taxes, sales and use taxes, and taxes
+27 imposed by sections 148.610 to 148.710.
+28 [3.] 2. In computing net income there shall be allowed as deductions all ordinary and
+29 necessary expenses paid or incurred by the taxpayer during the income period in carrying on
+30 its trade or business, with the exception of select taxes paid, accrued, or otherwise
+31 incurred. Without limiting the generality of the foregoing, there shall be allowed as
+32 deductions a reasonable allowance for salaries and other compensation for personal services
+33 actually rendered; rents, repairs, bad debts; interest; dividends; cost of insurance and
+
+HB 663 31
+34 advertising; all taxes paid or accrued during the income period to the United States and all
+35 taxes paid or accrued on real estate or tangible personal property owned by the taxpayer and
+36 held for lease or rental to others, to the state of Missouri, or any political subdivision thereof;
+37 all contributions paid or accrued pursuant to the unemployment compensation law of
+38 Missouri; reasonable allowances for depreciation and depletion; amortization of premiums on
+39 bonds, debentures, notes or other securities or evidences of indebtedness; a reasonable
+40 allowance for payments or contributions to or on account of any pension or retirement fund or
+41 plan for its officers or employees; contributions to any corporation, association or fund
+42 organized and operated exclusively for religious, charitable, scientific, literary or educational
+43 purposes, no part of the net earnings of which inure to the benefit of any private shareholder
+44 or individual; losses from the sale or disposition of any property, real or personal, tangible or
+45 intangible; and all other losses sustained during the income period not compensated for by
+46 insurance.
+47 3. In computing net income, there shall be allowed as a deduction the amount of
+48 select taxes actually paid during the income period multiplied by the deduction
+49 multiplier. To qualify for a deduction under this subsection, the select taxes shall have
+50 been actually paid during the income period. In no event shall any tax be deducted
+51 under both this subsection and subsection 2 of this section, regardless of the year for
+52 which such deduction is taken.
+53 4. Net income shall be computed in accordance with the method of accounting
+54 regularly employed in keeping the books of the taxpayer, unless such method does not clearly
+55 reflect the income, in which case the computation shall be made in accordance with such
+56 method as in the opinion of the director does clearly reflect the income.
+57 5. When the income of a taxpayer is derived from business activity conducted within
+58 and without this state and the business activity is taxable in another state, then income shall be
+59 apportioned to this state by multiplying the gross income minus the [deduction in subsection]
+60 deductions in subsections 2 and3 of this section by a fraction, the numerator of which is the
+61 sum of the property factor, the payroll factor, the receivables factor and the deposits factor,
+62 and the denominator of which is four reduced by the number of factors which have a
+63 denominator of zero.
+64 6. For purposes of subsection 5 of this section, the property factor is a fraction, the
+65 numerator of which is the average value of the taxpayer's real and tangible personal property
+66 owned or rented and used in this state during the income year, and the denominator is the
+67 average value of all the taxpayer's real and tangible personal property owned or rented and
+68 used during the income year. Property owned by the taxpayer shall be valued at its original
+69 cost. Property rented by the taxpayer is valued at eight times the net annual rental rate. The
+70 net annual rental rate is the total rental rate paid by the taxpayer, less total annual rental rates
+
+HB 663 32
+71 received by the taxpayer from subrentals. The average value of property owned by the
+72 taxpayer shall be determined by averaging the values at the beginning and ending of the
+73 income year, but the director of revenue may require averaging by monthly values if
+74 reasonably required to reflect the average value of the taxpayer's property for the income year.
+75 7. For purposes of subsection 5 of this section, the payroll factor is a fraction, the
+76 numerator of which is the total amount paid in this state during the income year by the
+77 taxpayer for compensation, and the denominator of which is the total compensation paid
+78 everywhere during the income year by the taxpayer. Compensation is paid in this state if:
+79 (1) The employee's service is performed entirely within this state;
+80 (2) The employee's service is performed both within and without this state, but the
+81 service performed without this state is incidental to the employee's service within this state; or
+82 (3) The employee's services are performed both within and without this state, and:
+83 (a) The employee's base of operations is in this state; or
+84 (b) There is no base of operations in any state in which some part of the service is
+85 performed, but the place from which the service is directed or controlled is in this state; or
+86 (c) The base of operations or the place from which the service is directed or
+87 controlled is not in any state in which some part of the service is performed but the
+88 employee's residence is in this state.
+89 8. For purposes of subsection 5 of this section, the receivables factor is a fraction, the
+90 numerator of which is the average of contract obligations owing to the taxpayer on an open
+91 account held by an office, facility or branch within this state during the income year, and the
+92 denominator is the average of contract obligations owing to the taxpayer everywhere during
+93 the income year.
+94 9. For purposes of subsection 5 of this section, the deposits factor is a fraction, the
+95 numerator of which is the average of deposits held by an office, facility or branch of the
+96 taxpayer within this state during the income year, and the denominator of which is the average
+97 deposits held everywhere by the taxpayer during the income year.
+148.690. Each association and credit union organized under the laws of this state and
+2 each association organized under the laws of the United States to be located in Missouri, with
+3 the date of its certificate of incorporation, or the date of the completion of the organization
+4 thereof, as the case may be, which are relevantly herein referred to as "its certificate",
+5 subsequent to May 25, 1982, shall be subject to the tax imposed by this law for the calendar
+6 year in which it receives its certificate and the first taxable year thereafter measured by its net
+7 income as defined in section 148.630, for the portion of the calendar year unelapsed on the
+8 date borne by its certificate with the rate of tax as provided in section 148.620[, and with
+9 credit against said tax for all taxes and contributions for which credit is permitted by section
+10 148.620, which taxes or contributions are paid during the portion of the calendar year
+
+HB 663 33
+11 unelapsed on the date of its certificate]. For each other taxable year each taxpayer in this
+12 section referred to shall be subject to all the provisions of this law. Any tax imposed by this
+13 law due for the calendar year of its certificate shall be payable by each taxpayer to which this
+14 section applies to the director on or before June first of the year following the year of its
+15 certificate, and except as to this particular the provisions of sections 148.630 to 148.680 and
+16 section 148.700 shall be applicable.
+[143.113. 1. For all taxable years beginning on or after January 1,
+2 2000, an individual taxpayer who is an employee within the meaning of
+3 Section 401(c)(1) of the Internal Revenue Code of 1986, as amended, shall be
+4 allowed to subtract from the taxpayer's Missouri adjusted gross income to
+5 determine Missouri taxable income an amount equal to the amount which the
+6 taxpayer has paid during the taxable year for insurance which constitutes
+7 medical care for the taxpayer, the taxpayer's spouse, and dependents to the
+8 extent that such amounts qualify as deductible pursuant to Section 162(l) of
+9 the Internal Revenue Code of 1986, as amended, for the same taxable year, and
+10 shall only be deductible to the extent that such amounts are not deducted on
+11 the taxpayer's federal income tax return for that taxable year.
+12 2. The director of the department of revenue shall promulgate rules
+13 and regulations to administer the provisions of this section. No rule or portion
+14 of a rule promulgated pursuant to the authority of this section shall become
+15 effective unless it has been promulgated pursuant to the provisions of chapter
+16 536.]
+[143.118. 1. For all taxable years beginning on or after January 1,
+2 2007, an individual taxpayer shall be allowed to subtract from the taxpayer's
+3 Missouri adjusted gross income to determine Missouri taxable income an
+4 amount equal to the amount which the taxpayer has paid during the taxable
+5 year as a member of a health care sharing ministry as defined in section
+6 376.1750 and shall only be deductible to the extent that such amounts are not
+7 deducted on the taxpayer's federal income tax return for that taxable year.
+8 2. The director of the department of revenue shall promulgate rules
+9 and regulations to administer the provisions of this section. Any rule or
+10 portion of a rule, as that term is defined in section 536.010, that is created
+11 under the authority delegated in this section shall become effective only if it
+12 complies with and is subject to all of the provisions of chapter 536 and, if
+13 applicable, section 536.028. This section and chapter 536 are nonseverable
+14 and if any of the powers vested with the general assembly pursuant to chapter
+15 536 to review, to delay the effective date, or to disapprove and annul a rule are
+16 subsequently held unconstitutional, then the grant of rulemaking authority and
+17 any rule proposed or adopted after August 28, 2007, shall be invalid and void.]
+[143.119. 1. A self-employed taxpayer, as such term is used in the
+2 federal internal revenue code, who is otherwise ineligible for the federal
+3 income tax health insurance deduction under Section 162 of the federal
+4 internal revenue code shall be entitled to a credit against the tax otherwise due
+5 under this chapter, excluding withholding tax imposed by sections 143.191 to
+
+HB 663 34
+6 143.265, in an amount equal to the portion of such taxpayer's federal tax
+7 liability incurred due to such taxpayer's inclusion of such payments in federal
+8 adjusted gross income. To be eligible for a credit under this section, the self-
+9 employed taxpayer shall have a Missouri income tax liability, before any other
+10 tax credits, of less than three thousand dollars. The tax credits authorized
+11 under this section shall be nontransferable, nonrefundable, and shall not be
+12 carried back or forward to any other tax year. A self-employed taxpayer shall
+13 not claim both a tax credit under this section and a subtraction under section
+14 143.113 for the same tax year.
+15 2. The director of the department of revenue shall promulgate rules
+16 and regulations to administer the provisions of this section. Any rule or
+17 portion of a rule, as that term is defined in section 536.010, that is created
+18 under the authority delegated in this section shall become effective only if it
+19 complies with and is subject to all of the provisions of chapter 536 and, if
+20 applicable, section 536.028. This section and chapter 536 are nonseverable
+21 and if any of the powers vested with the general assembly pursuant to chapter
+22 536 to review, to delay the effective date, or to disapprove and annul a rule are
+23 subsequently held unconstitutional, then the grant of rulemaking authority and
+24 any rule proposed or adopted after August 28, 2007, shall be invalid and void.
+25 3. Pursuant to section 23.253 of the Missouri sunset act:
+26 (1) The provisions of this section shall sunset automatically on
+27 December 31, 2028, unless reauthorized by an act of the general assembly; and
+28 (2) If such program is reauthorized, this section shall sunset
+29 automatically December thirty-first six years after the effective date of the
+30 reauthorization of this section; and
+31 (3) This section shall terminate on September first of the calendar year
+32 immediately following the calendar year in which the program authorized
+33 under this section is sunset; and
+34 (4) The provisions of this subsection shall not be construed to limit or
+35 in any way impair the department's ability to redeem tax credits authorized on
+36 or before the date the program authorized pursuant to this section expires, or a
+37 taxpayer's ability to redeem such tax credits.]
+[143.177. 1. This section shall be known and may be cited as the
+2 "Missouri Working Family Tax Credit Act".
+3 2. For purposes of this section, the following terms shall mean:
+4 (1) "Department", the department of revenue;
+5 (2) "Eligible taxpayer", a resident individual with a filing status of
+6 single, head of household, widowed, or married filing combined who is subject
+7 to the tax imposed under this chapter, excluding withholding tax imposed
+8 under sections 143.191 to 143.265, and who is allowed a federal earned
+9 income tax credit under 26 U.S.C. Section 32, as amended;
+10 (3) "Tax credit", a credit against the tax otherwise due under this
+11 chapter, excluding withholding tax imposed under sections 143.191 to
+12 143.265.
+13 3. (1) Beginning with the 2023 calendar year, an eligible taxpayer
+14 shall be allowed a tax credit in an amount equal to a percentage of the amount
+15 such taxpayer would receive under the federal earned income tax credit as
+
+HB 663 35
+16 such credit existed under 26 U.S.C. Section 32 as of January 1, 2021, as
+17 provided pursuant to subdivision (2) of this subsection. The tax credit allowed
+18 by this section shall be claimed by such taxpayer at the time such taxpayer
+19 files a return and shall be applied against the income tax liability imposed by
+20 this chapter after reduction for all other credits allowed thereon. If the amount
+21 of the credit exceeds the tax liability, the difference shall not be refunded to the
+22 taxpayer and shall not be carried forward to any subsequent tax year.
+23 (2) Subject to the provisions of subdivision (3) of this subsection, the
+24 percentage of the federal earned income tax credit to be allowed as a tax credit
+25 pursuant to subdivision (1) of this subsection shall be ten percent, which may
+26 be increased to twenty percent subject to the provisions of subdivision (3) of
+27 this subsection. The maximum percentage that may be claimed as a tax credit
+28 pursuant to this section shall be twenty percent of the federal earned income
+29 tax credit that may be claimed by such taxpayer. Any increase in the
+30 percentage that may be claimed as a tax credit shall take effect on January first
+31 of a calendar year and such percentage shall continue in effect until the next
+32 percentage increase occurs. An increase shall only apply to tax years that
+33 begin on or after the increase takes effect.
+34 (3) The initial percentage to be claimed as a tax credit and any increase
+35 in the percentage that may be claimed pursuant to subdivision (2) of this
+36 subsection shall only occur if the amount of net general revenue collected in
+37 the previous fiscal year exceeds the highest amount of net general revenue
+38 collected in any of the three fiscal years prior to such fiscal year by at least one
+39 hundred fifty million dollars.
+40 4. Notwithstanding the provisions of section 32.057 to the contrary,
+41 the department shall determine whether any taxpayer filing a report or return
+42 with the department who did not apply for the credit authorized under this
+43 section may qualify for the credit and, if so, determines a taxpayer may qualify
+44 for the credit, shall notify such taxpayer of his or her potential eligibility. In
+45 making a determination of eligibility under this section, the department shall
+46 use any appropriate and available data including, but not limited to, data
+47 available from the Internal Revenue Service, the U.S. Department of Treasury,
+48 and state income tax returns from previous tax years.
+49 5. The department shall prepare an annual report containing statistical
+50 information regarding the tax credits issued under this section for the previous
+51 tax year, including the total amount of revenue expended, the number of
+52 credits claimed, and the average value of the credits issued to taxpayers whose
+53 earned income falls within various income ranges determined by the
+54 department.
+55 6. The director of the department may promulgate rules and
+56 regulations to administer the provisions of this section. Any rule or portion
+57 of a rule, as that term is defined in section 536.010, that is created under the
+58 authority delegated in this section shall become effective only if it complies
+59 with and is subject to all of the provisions of chapter 536 and, if applicable,
+60 section 536.028. This section and chapter 536 are nonseverable and if any of
+61 the powers vested with the general assembly pursuant to chapter 536 to review,
+62 to delay the effective date, or to disapprove and annul a rule are subsequently
+
+HB 663 36
+63 held unconstitutional, then the grant of rulemaking authority and any rule
+64 proposed or adopted after January 1, 2023, shall be invalid and void.
+65 7. Tax credits authorized under this section shall not be subject to the
+66 requirements of sections 135.800 to 135.830.]
+[148.112. Subchapter S corporation shareholders of: (i) a bank; or (ii)
+2 a bank holding company of a bank permitted to file a substitute bank franchise
+3 tax pursuant to section 148.031, may take a tax credit against such
+4 shareholder's state income tax return, as provided in section 143.471. Such
+5 tax credit shall be the taxpayer's pro rata share of either the franchise tax, or
+6 the tax in lieu of the franchise tax, paid by the bank as provided in this
+7 chapter.]
+[148.655. Subchapter S corporation shareholders of an association
+2 required to pay franchise taxes under section 148.620 may take a tax credit
+3 against such shareholder's state income tax return, as provided in section
+4 143.471. Such tax credit shall be the taxpayer's pro rata share of the franchise
+5 tax paid by the association as provided in this chapter.]
+[148.657. Subchapter S corporation shareholders of a credit institution
+2 required to pay franchise taxes under section 148.140 may take a tax credit
+3 against such shareholder's state income tax return, as provided in section
+4 143.471. Such tax credit shall be the taxpayer's pro rata share of the franchise
+5 tax paid by the credit institution as provided in this chapter.]
+[376.975. Each member's proportion of participation in the pool shall
+2 be determined annually by the board based on annual statements and other
+3 reports deemed necessary by the board and filed by the member with it. Any
+4 deficit incurred by the pool shall be recouped by assessments apportioned as
+5 provided in subsections 1, 2, and 3 of section 376.973 by the board among
+6 members. The amount of assessments incurred by each member of the pool
+7 shall be allowed as an offset against certain taxes, and shall be subject to
+8 certain limitations, as follows: Each pool member subject to chapter 148 may
+9 deduct from premium taxes payable for any calendar year to the state any and
+10 all assessments paid for the same year pursuant to sections 376.960 to 376.989.
+11 All assessments, for a fiscal year, shall not exceed the net premium tax due and
+12 payable by such member in the previous year. If the assessment exceeds any
+13 premium tax due or payable in such year, the excess shall be a credit or offset
+14 carried forward against any premium tax due or payable in succeeding years
+15 until the excess is exhausted.]
+Section B. The repeal and reenactment of sections 148.030, 148.040, 148.064,
+2 148.090, 148.140, 148.150, 148.210, 148.620, 148.630, and 148.690, and the repeal of
+3 sections 148.112, 148.655, and 148.657 of section A of this act shall apply for all taxable
+4 years beginning on or after January 1, 2029, and all income periods beginning on or after
+5 January 1, 2028. The repeal and reenactment of sections 143.111, 143.121, and 143.471, and
+
+HB 663 37
+6 the repeal of sections 143.113, 143.118, 143.119, and 143.177 of section A of this act shall
+7 apply for all tax periods beginning on or after January 1, 2028.
+�

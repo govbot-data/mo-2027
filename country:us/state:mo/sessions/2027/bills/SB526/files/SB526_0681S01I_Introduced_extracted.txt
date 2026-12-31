@@ -1,0 +1,131 @@
+Title: 
+Official Title: 
+Source: versions - 0681S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 526
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+0681S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 167.765, RSMo, and to enact in lieu thereof two new sections relating to coaches
+of youth athletic activities.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 167.765, RSMo, is repealed and two new
+2 sections enacted in lieu thereof, to be known as sections
+3 167.760 and 167.765, to read as follows:
+1 167.760. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Public school", as such term is defined in
+4 section 160.011. The term shall be construed to include a
+5 charter school;
+6 (2) "Youth athlete", a participant in a youth athletic
+7 activity who is eleven years of age or older and eighteen
+8 years of age or younger;
+9 (3) "Youth athletic activity", an organized athletic
+10 activity where the majority of participants are eleven years
+11 of age or older and eighteen years of age or younger, and
+12 are engaging in an organized athletic game or competition
+13 against another team, club, or entity or in practice or
+14 preparation for an organized game or competition against
+15 another team, club, or entity.
+
+SB 526 2
+16 2. (1) Each public school shall require each coach of
+17 a youth athletic activity to complete a biennial mental
+18 health education course.
+19 (2) Each athletic league, organization, or association
+20 that sponsors or facilitates youth athletic activities shall
+21 require a biennial mental health education course to be
+22 completed by each coach of a youth athletic activity who is
+23 formally engaged, employed, or contracted with such league,
+24 organization, or association.
+25 3. The mental health education course required under
+26 subsection 2 of this section shall include, but shall not be
+27 limited to, information regarding the following:
+28 (1) A coach's impact on the mental health of youth
+29 athletes;
+30 (2) A wellness framework for youth athletes;
+31 (3) Stress, anxiety disorders, and depression;
+32 (4) Trauma;
+33 (5) Substance abuse; and
+34 (6) Suicide prevention.
+35 4. An athletic league, organization, or association of
+36 which a public school or school district is a member may
+37 designate specific education courses as sufficient to meet
+38 the requirements described in subsection 3 of this section.
+39 5. If a youth athlete is removed from play for a
+40 suspected concussion, the youth athlete's coach or the
+41 school's, league's, organization's, or association's other
+42 designated personnel shall notify the athlete's parent or
+43 legal guardian and advise that the athlete seek evaluation
+44 from a licensed health care provider for appropriate medical
+45 and behavioral health guidance regarding potential physical,
+46 cognitive, or psychological symptoms associated with a
+47 concussion.
+
+SB 526 3
+48 6. A coach of a youth athletic activity who acts in
+49 good faith to comply with the requirements of this section
+50 shall not be subject to civil liability for any act or
+51 omission related to the implementation of this section
+52 unless the act or omission constitutes gross negligence or
+53 willful and wanton misconduct.
+1 167.765. 1. The provisions of this section shall be
+2 known as the "Interscholastic Youth Sports Brain Injury
+3 Prevention Act". No later than December 31, 2011, the
+4 department of health and senior services shall work with a
+5 statewide association of school boards, a statewide
+6 activities association that provides oversight for athletic
+7 or activity eligibility for students and school districts,
+8 and an organization named by the department of health and
+9 senior services that specializes in support services,
+10 education, and advocacy of those with brain injuries to
+11 promulgate rules which develop guidelines, pertinent
+12 information, and forms to educate coaches, youth athletes,
+13 and parents or guardians of youth athletes of the nature and
+14 risk of concussion and brain injury including continuing to
+15 play after concussion or brain injury. The primary focus of
+16 rules promulgated under this section shall be the safety and
+17 protection against long-term injury to the youth athlete.
+18 2. On a yearly basis, each school district shall
+19 distribute a concussion and brain injury information sheet
+20 to each youth athlete participating in the district's
+21 athletic program. The information form shall be signed by
+22 the youth athlete's parent or guardian and submitted to the
+23 school district prior to the youth athlete's participation
+24 in any athletic practice or competition.
+25 3. A youth athlete who is suspected of sustaining a
+26 concussion or brain injury in a practice or game shall be
+
+SB 526 4
+27 removed from competition at that time and for no less than
+28 twenty-four hours, and the youth athlete's coach or the
+29 school district's other designated personnel shall follow
+30 the procedures specified in subsection 5 of section 167.760.
+31 4. A youth athlete who has been removed from play
+32 shall not return to competition until the athlete is
+33 evaluated by a licensed health care provider trained in the
+34 evaluation and management of concussions as defined in the
+35 guidelines developed under subsection 1 of this section and
+36 receives written clearance to return to competition from
+37 that health care provider.
+38 5. Any rule or portion of a rule, as that term is
+39 defined in section 536.010, that is created under the
+40 authority delegated in this section shall become effective
+41 only if it complies with and is subject to all of the
+42 provisions of chapter 536 and, if applicable, section
+43 536.028. This section and chapter 536 are nonseverable and
+44 if any of the powers vested with the general assembly
+45 pursuant to chapter 536 to review, to delay the effective
+46 date, or to disapprove and annul a rule are subsequently
+47 held unconstitutional, then the grant of rulemaking
+48 authority and any rule proposed or adopted after August 28,
+49 2011, shall be invalid and void.
+✓

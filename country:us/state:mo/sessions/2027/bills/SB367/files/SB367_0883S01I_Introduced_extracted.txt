@@ -1,0 +1,158 @@
+Title: 
+Official Title: 
+Source: versions - 0883S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 367
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+0883S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 137, RSMo, by adding thereto one new section relating to a local personal
+property tax credit for certain disabled veterans.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 137, RSMo, is amended by adding thereto
+2 one new section, to be known as section 137.1054, to read as
+3 follows:
+1 137.1054. 1. This section shall be known and may be
+2 cited as the "Missouri Disabled Veteran Personal Property
+3 Tax Credit Act".
+4 2. As used in this section, the following terms mean:
+5 (1) "County", any county or city not within a county
+6 in this state;
+7 (2) "Credit percentage", the same percentage as the
+8 eligible veteran's disability rating, not to exceed one
+9 hundred percent;
+10 (3) "Disability rating", the percentage of disability
+11 assigned to a disabled veteran by the United States
+12 Department of Veterans Affairs, reflecting the degree to
+13 which the veteran's disability impacts his or her ability to
+14 work and perform daily activities, expressed as a whole
+15 number percentage;
+16 (4) "Disabled veteran", a Missouri resident who has
+17 been separated under honorable conditions from active
+
+SB 367 2
+18 service in any branch or reserve component of the Armed
+19 Forces of the United States or the National Guard of a state
+20 as defined in 32 U.S.C. Section 101, as amended, and has a
+21 service-connected disability and has received a disability
+22 rating of seventy percent or greater, as certified by the
+23 United States Department of Veterans Affairs;
+24 (5) "Eligible veteran", an individual who is a
+25 disabled veteran, is a resident of the county adopting an
+26 ordinance under this section, owns and maintains a qualified
+27 vehicle in this state, and is liable for the payment of
+28 personal property taxes on the qualified vehicle;
+29 (6) "Personal property tax credit", a credit against
+30 an eligible owner's liability for tax on the qualified
+31 residence that is levied and imposed by the governing body
+32 of a county or other political subdivision of this state
+33 with the power to levy and impose taxes on real property in
+34 this state;
+35 (7) "Qualified personal property assessment", the
+36 total assessed valuation of each qualified vehicle as
+37 determined annually by the county assessor;
+38 (8) "Qualified tax liability", the total personal
+39 property taxes levied on each qualifying vehicle for the tax
+40 year, excluding any taxes levied for the blind pension fund;
+41 (9) "Qualified vehicle", a motor vehicle titled solely
+42 in the name of the eligible veteran or jointly with the
+43 eligible veteran's spouse, licensed in Missouri as required
+44 under chapter 301, and used primarily for personal,
+45 noncommercial purposes.
+46 3. (1) For all tax years beginning on or after
+47 January 1, 2028, a county may authorize a personal property
+48 tax credit for eligible veterans in an amount equal to the
+49 credit percentage applied to the qualified tax liability for
+
+SB 367 3
+50 each qualified vehicle, up to two vehicles, if such county
+51 adopts an order, ordinance, or resolution authorizing such
+52 personal property tax credit.
+53 (2) A county that adopts and authorizes a personal
+54 property tax credit under the provisions of this section may
+55 authorize:
+56 (a) A uniform credit percentage equal to the eligible
+57 veteran's disability rating; or
+58 (b) A schedule of credit percentages based on
+59 disability rating tiers, provided that no credit shall be
+60 granted for a disability rating below seventy percent.
+61 4. (1) For each tax year in which a personal property
+62 tax credit is authorized under this section, the county
+63 collector shall apply the credit or credits to the eligible
+64 veteran's personal property tax bill after determining the
+65 total amount of his or her qualified tax liability.
+66 (2) Personal property tax credits authorized under the
+67 provisions of this section shall reduce the amount of
+68 personal property taxes the eligible veteran is required to
+69 pay but shall not alter the assessed valuation of the
+70 qualified vehicle, the levy applied by any taxing authority,
+71 or the tax base used by any taxing authority and shall not
+72 be construed as an exemption from personal property taxes.
+73 The eligible veteran shall remain responsible for all taxes
+74 levied for the blind pension fund, which shall not be
+75 subject to any credit authorized under this section.
+76 (3) Personal property tax credits issued under the
+77 provisions of this section shall not be refundable. No
+78 personal property tax credit claimed under this section
+79 shall be carried forward to any subsequent tax year. The
+80 personal property tax credit allowed under this section
+
+SB 367 4
+81 shall not be transferred, assigned, sold, or otherwise
+82 conveyed.
+83 5. An eligible veteran shall annually provide a copy
+84 of his or her current disability rating letter from the
+85 United States Department of Veterans Affairs and proof of
+86 ownership and registration for each qualified vehicle. A
+87 county may create a simplified renewal process for eligible
+88 veterans whose disability rating is permanent and total or
+89 otherwise designated as static by the United States
+90 Department of Veterans Affairs.
+91 6. The governing body of the county may adopt
+92 reasonable procedures and promulgate ordinances, rules, and
+93 regulations in order to implement and administer the
+94 provisions of this section, including application deadlines,
+95 documentation requirements, and renewal processes.
+96 Eligibility determinations shall be made in accordance with
+97 guidelines established by this section and any additional
+98 local rules or regulations. The department of revenue may
+99 provide optional guidance, but implementation shall be
+100 conducted at the county level.
+101 7. (1) For the purposes of calculating property tax
+102 rates, school district operating levy determinations, county
+103 revenue reporting, constitutional rollback calculations, and
+104 all other state or local revenue adjustment formulas, the
+105 total amount of personal property tax credits authorized
+106 under this section shall be considered tax revenue actually
+107 received by the county, political subdivision, or other
+108 taxing authority.
+109 (2) No taxing authority shall increase its operating
+110 levy or debt service levy, or claim a revenue shortfall as a
+111 result of credits granted under the provisions of this
+112 section.
+
+SB 367 5
+113 (3) A personal property tax credit granted under this
+114 section shall not affect the process of setting the tax rate
+115 as required under Article X, Section 22 of the Constitution
+116 of Missouri and section 137.073 in any prior, current, or
+117 subsequent tax year.
+118 (4) Nothing in this section shall impair the
+119 obligation of any contract, reduce or restrict the taxing
+120 authority of any political subdivision, or alter the
+121 calculation of assessed valuation for the purposes of bonded
+122 indebtedness.
+123 8. Nothing in this section shall be construed to
+124 require any county to adopt or authorize the personal
+125 property tax credit provided under this section. Adoption
+126 shall be solely at the discretion of the county governing
+127 body.
+✓

@@ -1,0 +1,111 @@
+Title: 
+Official Title: 
+Source: versions - 1465S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 136
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SCHNELTING.
+1465S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 166, RSMo, by adding thereto one new section relating to investment accounts
+for the benefit of minors.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 166, RSMo, is amended by adding thereto
+2 one new section, to be known as section 166.800, to read as
+3 follows:
+1 166.800. 1. This section shall be known and may be
+2 cited as the "Show-Me Prosperity Accounts Act".
+3 2. For purposes of this section, the following terms
+4 mean:
+5 (1) "Beneficiary", any person younger than eighteen
+6 years of age who is a Missouri resident and is designated by
+7 a show-me prosperity account agreement to benefit from
+8 contributions to a show-me prosperity account;
+9 (2) "Financial institution", a bank, insurance
+10 company, or registered investment company;
+11 (3) "Internal Revenue Code", the Internal Revenue Code
+12 of 1986, as amended;
+13 (4) "Participant", a person who has entered into a show-
+14 me prosperity account agreement pursuant to this section on
+15 behalf of a beneficiary;
+16 (5) "Show-me prosperity account agreement", an
+17 agreement between a participant and the state treasurer
+
+SB 136 2
+18 pursuant to and conforming with the requirements of this
+19 section.
+20 2. The state treasurer may enter into a show-me
+21 prosperity account agreement with a participant on behalf of
+22 a beneficiary, including the following terms and conditions:
+23 (1) The agreement shall stipulate the terms and
+24 conditions of the program in which the participant makes
+25 contributions;
+26 (2) The agreement shall specify the method for
+27 calculating the return on the contribution made by the
+28 participant;
+29 (3) The agreement shall specify that upon reaching the
+30 age of eighteen years, the beneficiary shall be entitled to
+31 withdraw from the fund;
+32 (4) The agreement shall clearly and prominently
+33 disclose to participants the risk associated with depositing
+34 moneys with the state treasurer;
+35 (5) The agreement shall be organized and presented in
+36 a way and with language that is easily understandable by the
+37 general public; and
+38 (6) The agreement shall clearly and prominently
+39 disclose to participants the existence of any load charge or
+40 similar charge assessed against the accounts of the
+41 participants for administration or services.
+42 3. (1) All money paid by a participant in connection
+43 with a show-me prosperity account agreement shall be
+44 deposited as received and shall be promptly invested by the
+45 state treasurer as provided by subsection 5 of this section.
+46 (2) Subject to appropriation, upon the execution of
+47 each show-me prosperity account agreement, a sum of two
+48 hundred fifty dollars shall be deposited in the name of the
+49 beneficiary, provided that in the case of any beneficiary
+
+SB 136 3
+50 who is a foster child, the amount shall be five hundred
+51 dollars. Any such contributions may be from funds donated
+52 to the show-me prosperity account fund for that purpose.
+53 (3) Contributions and earnings thereon accumulated on
+54 behalf of participants in the program may be used solely by
+55 the beneficiary on or after his or her eighteenth birthday.
+56 4. The state treasurer shall send to each beneficiary,
+57 upon reaching the age of eighteen years, a letter explaining
+58 the importance of long-term investing, the power of compound
+59 interest with examples, and projections for what their fund
+60 could look like if left invested until retirement.
+61 5. (1) There is hereby established within the state
+62 treasury a fund to be known as the "Show-Me Prosperity
+63 Account Fund", which shall consist of moneys collected under
+64 this section. The state treasurer shall be custodian of the
+65 fund. In accordance with sections 30.170 and 30.180, the
+66 state treasurer may approve disbursements. The fund shall
+67 be a dedicated fund and, upon appropriation, moneys in this
+68 fund shall be used solely as provided in this section. The
+69 fund shall consist of moneys appropriated to it by the
+70 general assembly, and may also receive gifts, donations,
+71 grants, and bequests from any source.
+72 (2) Notwithstanding the provisions of section 33.080
+73 to the contrary, any moneys remaining in the fund at the end
+74 of the biennium shall not revert to the credit of the
+75 general revenue fund.
+76 (3) The state treasurer shall invest the fund in
+77 exchange-traded funds tracking the stock performance of the
+78 Standard and Poor's 500, or a comparable successor index to
+79 be determined by law, in a manner consistent with fiduciary
+80 standards applicable to public trust funds. Any interest
+
+SB 136 4
+81 and moneys earned on such investments shall be credited to
+82 the fund.
+✓

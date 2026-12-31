@@ -1,0 +1,214 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 201
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GALLICK.
+1124H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 139.053, 139.090, 139.210, 139.230, 139.235, 139.270, 139.320, 139.340,
+139.420, 139.430, and 139.460, RSMo, and to enact in lieu thereof ten new sections
+relating to county collector-treasurers.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 139.053, 139.090, 139.210, 139.230, 139.235, 139.270, 139.320,
+2 139.340, 139.420, 139.430, and 139.460, RSMo, are repealed and ten new sections enacted in
+3 lieu thereof, to be known as sections 139.053, 139.090, 139.210, 139.230, 139.235, 139.270,
+4 139.320, 139.420, 139.430, and 139.460, to read as follows:
+139.053. 1. The governing body of any county [, excluding township counties,] may
+2 by ordinance or order provide for the payment of all or any part of current or delinquent real
+3 and personal property taxes which are owed, at the option of the taxpayer, [on an annual,
+4 semiannual or quarterly basis at such times] in installments and under any terms as
+5 determined by such governing body.
+6 2. The ordinance shall provide the method by which the amount of property taxes
+7 owed for the current tax year in which the payments are to be made shall be estimated. The
+8 collector shall submit to the governing body the procedures by which taxes will be collected
+9 pursuant to the ordinance or order. The estimate shall be based on the previous tax year's
+10 liability. A taxpayer's payment schedule shall be based on the estimate divided by the number
+11 of pay periods in which payments are to be made. The taxpayer shall at the end of the tax
+12 year pay any amounts owed in excess of the estimate for such year. The county shall at the
+13 end of the tax year refund to the taxpayer any amounts paid in excess of the property tax owed
+14 for such year. No interest shall be paid by the county on excess amounts owed to the
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 201 2
+15 taxpayer. Any refund paid the taxpayer pursuant to this subsection shall be an amount paid by
+16 the county only once in a calendar year.
+17 3. If a taxpayer fails to make an installment payment of a portion of the real or
+18 personal property taxes owed to the county, then such county may charge the taxpayer interest
+19 on the amount of property taxes still owed for that year.
+20 4. Any governing body enacting the ordinance or order specified in this section shall
+21 first agree to provide the county collector with reasonable and necessary funds to implement
+22 the ordinance or order.
+23 5. Subsection 1 of this section shall not apply to payment for real property taxes by
+24 financial institutions, as defined in section 381.410, who pay tax obligations which they
+25 service from escrow accounts, as defined in Title 24, Part 3500, Section 17, Code of Federal
+26 Regulation, as amended.
+139.090. 1. Whenever any person shall pay taxes charged on the tax book, the
+2 collector shall enter such payment in his list, and give the person paying the same a receipt,
+3 specifying the name of the person for whom paid, the amount paid, what year paid for, and
+4 the property and value thereof on which the same was paid, according to its description on the
+5 collector's list, in whole or in part, as the case may be, and the collector shall enter "paid"
+6 against each tract or lot of land when he collects the tax thereon. The collector [shall] may
+7 charge a fee of one dollar for any duplicate personal tax receipt issued by him.
+8 2. The collector shall receive taxes on part of any lot, piece or parcel of land charged
+9 with taxes; provided, the persons paying such tax shall furnish a particular specification of the
+10 part, and if the tax on the remainder of such lot and parcel of land shall remain unpaid, the
+11 collector shall enter such specification in his return, to the end that the part on which the tax
+12 remains unpaid may be clearly known.
+13 3. If payment is made on an undivided share of real estate, the collector shall enter on
+14 his record the name of the owner of such share, so as to designate upon whose undivided
+15 share the tax has been paid.
+139.210. 1. Every county collector and collector-treasurer, other than the county
+2 collector of revenue of each county of the first or second classifications, and except in the city
+3 of St. Louis, shall, on or before the [fifth] fifteenth day of each month, file with the county
+4 clerk a detailed statement, verified by affidavit of all state, county, school, road and municipal
+5 taxes, and of all licenses by the collector collected during the preceding month, and shall,
+6 except for tax payments made pursuant to section 139.053, on or before the fifteenth day of
+7 the month, pay the same, less the collector's commissions, into the county treasuries and to
+8 the director of revenue.
+9 2. The county collector of revenue of each county of the first or second classification
+10 shall, before the fifteenth day of each month, file with the county clerk and auditor a detailed
+
+HB 201 3
+11 statement, verified by affidavit, of all state, county, school, road, and municipal taxes and of
+12 all licenses collected by the collector during the preceding month, and shall, except for tax
+13 payments made under section 139.053, on or before the fifteenth day of the month, pay such
+14 taxes and licenses, less commissions, into the treasuries of the appropriate taxing entities and
+15 to the director of revenue.
+16 3. It shall be the duty of the county clerk, and the clerk is hereby required, to forward
+17 immediately a certified copy of such detailed statement to the director of revenue, who shall
+18 keep an account of the state taxes with the collector.
+139.230. 1. Every county collector shall, on or before the fifteenth day of each
+2 month, pay to the director of revenue all state taxes and licenses received by him prior to the
+3 first day of the month.
+4 2. [Upon receipt of such money, the director of revenue shall execute a receipt
+5 therefor, which he shall forward or deliver to the collector.
+6 3.] Any collector who shall fail to forward the sum as herein required within the time
+7 prescribed, [shall] may forfeit to the state the sum of two hundred dollars for each such
+8 failure as directed by the director of revenue, to be recovered of him or his sureties on his
+9 official bond. This forfeiture can be appealed to the director of revenue to be waived for
+10 good cause as determined by the director. The director's decision shall be final.
+11 [4.] 3. Within thirty days after the final settlement of his account every collector, after
+12 deducting his commissions, shall remit to the director of revenue the balance of all revenue
+13 and licenses then due the state [and the director of revenue shall issue the collector a receipt
+14 for the amount received].
+15 [5.] 4. All sums received by the director of revenue from the county collectors shall
+16 be deposited in the state treasury and apportioned to the state funds established by law.
+139.235. Any person required to pay any tax who issues or passes a check, or other
+2 similar sight order, which is returned to the department of revenue, county collector, or
+3 [treasurer ex officio collector] collector-treasurerbecause the account upon which the check
+4 or order was drawn was closed or did not have sufficient funds at the time of presentation for
+5 payment by the department of revenue, county collector, or [treasurer ex officio collector]
+6 collector-treasurer to meet the face amount of the check or order, may, unless there be good
+7 cause shown, be assessed by the department of revenue, in addition to any other penalty or
+8 interest that may be owed, a penalty of ten dollars or five percent of the total amount of the
+9 returned check or order, whichever amount is greater, but in no event shall such penalty
+10 imposed exceed one hundred dollars. Such person may also be assessed by the county
+11 collector or [treasurer ex officio collector] collector-treasurer, in addition to any other
+12 penalty or interest that may be owed, a penalty not to exceed twenty-five dollars. The
+13 department of revenue, county collector, or [treasurer ex officio collector] collector-
+
+HB 201 4
+14 treasurer may refuse to accept any check or other similar sight order in payment of any tax
+15 currently owed plus penalty or interest from a person who previously attempted to pay such
+16 amount with a check or order that was returned to the department of revenue, county
+17 collector, or [treasurer ex officio collector] collector-treasurer unless the remittance is in the
+18 form of a cashier's check, certified check, or money order.
+139.270. 1. If any county collector, or [ex officio county collector] collector-
+2 treasurer, fails or refuses to pay the taxes and license fees into the county treasuries and to
+3 the director of revenue as provided in section 139.210, he shall forfeit his commissions on the
+4 amount wrongfully withheld and in addition shall pay a penalty of ten percent of the amount
+5 wrongfully withheld.
+6 2. The director of revenue within thirty days shall issue a distress warrant for such
+7 state taxes and penalties, and the prosecuting attorney within thirty days shall proceed to
+8 collect the county, school, road and municipal taxes by suit on the official bond of the
+9 defaulting collector.
+139.320. 1. To each assessment roll a warrant under the hand of the county clerk and
+2 seal of the county commission shall be annexed, commanding such collector to collect from
+3 the several persons named in the assessment roll the several sums mentioned in the last
+4 columns of such roll, opposite their respective names; the warrant shall direct the collector,
+5 out of the moneys collected, after deducting the compensation to which he may be lawfully
+6 entitled, to pay over to the county treasurer the [state and] county tax collected by him.
+7 2. He shall pay over to the township treasurer [all school moneys collected by him,
+8 and] all moneys collected for township expenses, and all moneys collected for road and
+9 bridge purposes.
+139.420. 1. The collector-treasurer of any county that has adopted township
+2 organization, at the term of the county commission to be held on the first Monday in March of
+3 each year, shall make a final settlement of the collector-treasurer's accounts with the county
+4 commission for state, county, school and township taxes; produce receipts from the proper
+5 officers for all school and township taxes collected by the collector-treasurer's; pay over to the
+6 county treasury all moneys remaining in his or her hands, collected by the collector-treasurer
+7 on state and county taxes; make his or her return of all delinquent or unpaid taxes, as required
+8 by law, and make oath before the commission that the collector-treasurer has exhausted all the
+9 remedies required by law for the collection of such taxes.
+10 [2. On or before the twentieth day of March in each year, the collector-treasurer shall
+11 make a final settlement with the township board.
+12 3.] 2. If any collector-treasurer shall fail or refuse to make the settlement required by
+13 this section, or shall fail or refuse to pay over the state and county taxes, as provided in this
+14 section, the county commission shall attach the collector-treasurer until the collector-treasurer
+
+HB 201 5
+15 shall make such settlement of his or her accounts or pay over the money found due from the
+16 collector-treasurer; and the commission shall cause the clerk thereof to notify the director of
+17 revenue and the prosecuting attorney of the county at once of the failure of such collector-
+18 treasurer to settle his or her accounts, or pay over the money found due from the collector-
+19 treasurer, and the director of revenue and the prosecuting attorney shall proceed against such
+20 collector in the manner provided in section 139.440, and such collector shall be liable to the
+21 penalties provided in section 139.440.
+139.430. 1. The collector-treasurer in any county that has a township organization,
+2 on or before the tenth day of each month, shall make and file in the office of the county clerk
+3 a statement showing the amount of taxes collected by the collector-treasurer for all purposes
+4 during the preceding month, which statement shall be sworn to by such collector-treasurer
+5 before the county clerk, or some other officer authorized to administer oaths.
+6 2. On or before the tenth day in each month, the collector-treasurer shall pay over to
+7 the county treasury all [state and] county taxes collected by the collector-treasurer during the
+8 preceding month, as shown by the statement required by this section, and take duplicate
+9 receipts therefor, one of which the collector-treasurer shall retain and the other the collector-
+10 treasurer shall file with the county clerk; and the county clerk shall charge the collector-
+11 treasurer with the amounts so receipted for, to be accounted for at the annual settlement.
+12 3. The collector-treasurer, in like manner, on or before the twentieth day of each
+13 month, shall pay over to the township trustee and [ex officio treasurer] all township taxes and
+14 funds of every kind belonging to the township, collected by the collector-treasurer during the
+15 preceding month, and take duplicate receipts therefor, one of which the collector-treasurer
+16 shall retain and the other the collector-treasurer shall deposit with the township clerk, who
+17 shall charge the township trustee [and ex officio treasurer] with the amount so receipted.
+139.460. 1. The collector-treasurer shall [be required to draw or procure a plat of
+2 each school district or fractional part thereof in the collector-treasurer's county, and shall]
+3 keep a true and correct account of all school moneys collected by him or her in each school
+4 district or fractional part thereof; and when said collector pays the moneys so collected by
+5 him or her to the [township treasurer or] school district treasurer, he or she shall state the
+6 amount collected from each school district or fractional part thereof, and take duplicate
+7 receipts therefor, one of which he or she shall retain, and file the other with the [township
+8 clerk] school district treasurer.
+9 [2. As soon as the school funds are apportioned, the township treasurer shall apply to
+10 the county collector-treasurer for the school moneys belonging to each school district or
+11 fractional part thereof, in his or her township, and the county collector-treasurer shall pay
+12 over to him or her all of said school money, taking duplicate receipts therefor, one of which he
+13 or she shall file with the township clerk and one of which shall be retained.
+
+HB 201 6
+14 3. The township treasurer shall safely keep such money until paid out upon the order
+15 of the board of directors of the various school districts in his or her township.
+16 4.] 2. When any school district is divided by township or county lines, the district
+17 shall be considered in the township or county in which the schoolhouse is located, and the
+18 [township treasurer] collector or collector-treasurer holding any money belonging to
+19 fractional parts of districts in which no schoolhouse is located shall pay over all such money
+20 to the [township treasurer of the township] school district treasurer in which the fractional
+21 part of the district having the schoolhouse is located, taking duplicate receipts therefor, one of
+22 which shall be filed with the[ township clerk, and the township treasurer shall settle annually
+23 with the township board on or before the twentieth day of March in each year] school district
+24 treasurer.
+[139.340. The county clerk shall notify the county treasurer that said
+2 books are completed, and shall furnish the treasurer with a statement setting
+3 forth the name of each collector, the amount of money to be collected and paid
+4 over for each purpose for which the tax is levied in each of the several
+5 townships.]
+�

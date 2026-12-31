@@ -1,0 +1,122 @@
+Title: 
+Official Title: 
+Source: versions - 0506S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 98
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOON.
+0506S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 640, RSMo, by adding thereto one new section relating to certain environment
+altering activities, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 640, RSMo, is amended by adding thereto
+2 one new section, to be known as section 640.1000, to read as
+3 follows:
+1 640.1000. 1. This section shall be known and may be
+2 cited as the "Clean Skies Act".
+3 2. As used in this section, the following terms shall
+4 mean:
+5 (1) "Cloud seeding", a type of weather engineering or
+6 experimentation that involves the release of chemicals,
+7 chemical compounds, and pollutants into the atmosphere that
+8 serve as cloud condensation or ice nuclei, which alter the
+9 microphysical process within the cloud to change the amount
+10 or type of precipitation;
+11 (2) "Department", the department of natural resources;
+12 (3) "Geoengineering", alteration or manipulation of
+13 the environment including, but not limited to, the release
+14 of aerosols, chemicals, chemical compounds, or biological
+15 agents that increase air pollutants which affect changes to
+16 the earth's atmosphere or surface through methods including,
+17 but not limited to the following:
+
+SB 98 2
+18 (a) Solar radiation modification;
+19 (b) Stratospheric aerosol injection;
+20 (c) Cirrus cloud thinning; or
+21 (d) Enhanced weathering;
+22 (4) "Release", any activity that results in the
+23 issuance of contaminants such as the emitting, transmitting,
+24 discharging, or injecting of one or more nuclear,
+25 biological, trans-biological, chemical, or physical agents,
+26 into the ambient atmosphere, whether once, intermittently,
+27 or continuously;
+28 (5) "Serious physical injury", a physical injury that
+29 creates a substantial risk of death or that causes serious
+30 disfigurement or protracted loss or impairment of the
+31 function of any part of the body;
+32 (6) "Weather modification", changing, controlling, or
+33 interfering with or attempting to alter, change, control, or
+34 interfere with the natural development of cloud forms,
+35 precipitation, barometric pressure, temperature,
+36 conductivity, or other electromagnetic or sonic
+37 characteristics of the atmosphere.
+38 3. Notwithstanding any other provision of law to the
+39 contrary, it shall be unlawful to engage in any form of
+40 geoengineering, weather modification, or cloud seeding in
+41 this state.
+42 4. The department may ask local law enforcement
+43 agencies, the Missouri state highway patrol, or the Missouri
+44 National Guard to assist with the investigation and
+45 enforcement of the provisions of this section as deemed
+46 necessary.
+47 5. If the department determines that a violation
+48 occurred, the department shall forward the results of any
+49 investigation by the department to the attorney general or
+
+SB 98 3
+50 the prosecuting attorney. The attorney general or the
+51 prosecuting attorney shall have the authority to commence a
+52 civil action or a criminal action in a court of competent
+53 jurisdiction.
+54 6. In a civil action, if the court finds that a
+55 violation occurred, the court may order damages, injunctive
+56 relief, attorney's fees, and any such other relief the court
+57 finds appropriate.
+58 7. In a criminal action, any person found to be in
+59 violation of the provisions of this section shall be guilty
+60 of:
+61 (a) A class A misdemeanor for the first offense;
+62 (b) A class E felony for any second or subsequent
+63 offense; or
+64 (c) If any serious physical injury or death resulted
+65 from a violation of this section, the person shall be guilty
+66 of a class C felony.
+67 8. Nothing in this section shall preclude a person
+68 from filing a private civil action for any harm suffered as
+69 a result of any violation of the provisions of this section.
+70 9. Nothing in this section shall be construed to
+71 prevent the use of pesticides or herbicides on any farming
+72 or ranching.
+73 10. The department shall establish rules and
+74 procedures for public-use airports to document and report
+75 the presence of any aircraft equipped with cloud seeding,
+76 weather modification, or geoengineering equipment to the
+77 department. The department shall also establish procedures
+78 for individuals to report suspected violations of the
+79 provisions of this section to the department. The
+80 department shall further establish procedures to investigate
+81 every such report to determine whether any such violation
+
+SB 98 4
+82 occurred. Any rule or portion of a rule, as that term is
+83 defined in section 536.010, that is created under the
+84 authority delegated in this section shall become effective
+85 only if it complies with and is subject to all of the
+86 provisions of chapter 536 and, if applicable, section
+87 536.028. This section and chapter 536 are nonseverable and
+88 if any of the powers vested with the general assembly
+89 pursuant to chapter 536 to review, to delay the effective
+90 date, or to disapprove and annul a rule are subsequently
+91 held unconstitutional, then the grant of rulemaking
+92 authority and any rule proposed or adopted after August 28,
+93 2027, shall be invalid and void.
+✓

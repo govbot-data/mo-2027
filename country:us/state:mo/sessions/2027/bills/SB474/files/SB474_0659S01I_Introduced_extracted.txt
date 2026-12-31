@@ -1,0 +1,475 @@
+Title: 
+Official Title: 
+Source: versions - 0659S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 474
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MCCREERY.
+0659S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 409.4-410, 409.6-601, and 409.6-604, RSMo, and to enact in lieu thereof three
+new sections relating to the regulation of securities.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 409.4-410, 409.6-601, and 409.6-604,
+2 RSMo, are repealed and three new sections enacted in lieu
+3 thereof, to be known as sections 409.4-410, 409.6-601, and
+4 409.6-604, to read as follows:
+1 409.4-410. (a) A person shall pay a fee of two
+2 hundred dollars when initially filing an application for
+3 registration as a broker-dealer and a fee of one hundred
+4 dollars when filing a renewal of registration as a broker-
+5 dealer. If the filing results in a denial or withdrawal,
+6 the commissioner shall retain the entire fee.
+7 (b) The fee for an individual is fifty dollars when
+8 filing an application for registration as an agent, a fee of
+9 fifty dollars when filing a renewal of registration as an
+10 agent, and a fee of fifty dollars when filing for a change
+11 of registration as an agent. If the filing results in a
+12 denial or withdrawal, the commissioner shall retain the
+13 entire fee.
+14 (c) A person shall pay a fee of two hundred dollars
+15 when filing an application for registration as an investment
+16 adviser and a fee of one hundred dollars when filing a
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 474 2
+17 renewal of registration as an investment adviser. If the
+18 filing results in a denial or withdrawal, the commissioner
+19 shall retain the entire fee.
+20 (d) The fee for an individual is fifty dollars when
+21 filing an application for registration as an investment
+22 adviser representative, a fee of fifty dollars when filing a
+23 renewal of registration as an investment adviser
+24 representative, and a fee of fifty dollars when filing a
+25 change of registration as an investment adviser
+26 representative. If the filing results in a denial or
+27 withdrawal, the commissioner shall retain the entire fee.
+28 (e) A federal covered investment adviser required to
+29 file a notice under section 409.4-405 shall pay an initial
+30 fee of two hundred dollars and an annual notice fee of one
+31 hundred dollars.
+32 (f) A person required to pay a filing or notice fee
+33 under this section may transmit the fee through or to a
+34 designee as a rule or order provides under this act.
+35 (g) An investment adviser representative who is
+36 registered as an agent under section 409.4-402 and who
+37 represents a person that is both registered as a broker-
+38 dealer under section 409.4-401 and registered as an
+39 investment adviser under section 409.4-403 or required as a
+40 federal covered investment adviser to make a notice filing
+41 under section 409.4-405 [is not required to] shall pay [an
+42 initial or annual registration fee] the application,
+43 renewal, and change fees for registration as an investment
+44 adviser representative required in subsection (d) of this
+45 section.
+46 (h) (1) The commissioner may, by rule, adjust the
+47 fees in this section to generate the moneys necessary to
+
+SB 474 3
+48 cover the expenses or costs associated with administering
+49 this chapter.
+50 (2) For an adjustment to the fees by rule occurring
+51 after June 30, 2031, such adjustment shall be subject to the
+52 following:
+53 (A) The commissioner shall file a final order of
+54 rulemaking for such rule with the joint committee on
+55 administrative rules under chapter 536 after October thirty-
+56 first but before December first of the calendar year before
+57 the calendar year in which the rule takes effect;
+58 (B) If the general assembly deems such rule to be
+59 beyond the scope and authority provided in this subsection,
+60 the general assembly may reject the fee adjustment by
+61 adopting a concurrent resolution pursuant to Article IV,
+62 Section 8 of the Constitution of Missouri disapproving such
+63 rule before March fifteenth of the calendar year immediately
+64 following the filing of the final order of rulemaking for
+65 such rule; and
+66 (C) If the general assembly:
+67 (i) Adopts a concurrent resolution disapproving such
+68 rule, the rule shall not take effect, the commissioner shall
+69 not implement the fee adjustment, and the commissioner shall
+70 continue to use fees established in this section or in the
+71 most recent preceding rule promulgated under this
+72 subdivision; or
+73 (ii) Does not adopt a concurrent resolution
+74 disapproving the rule, the rule shall take effect after the
+75 publication of such rule as provided in chapter 536.
+76 (3) (A) A fee increase shall not be made more than one
+77 time in any four-year period and in no case shall the total
+78 of all fee increases exceed the amount of twenty-five
+79 dollars in an eight-year period.
+
+SB 474 4
+80 (B) No fee increase shall be made under this
+81 subsection after December 31, 2046.
+82 (4) In determining whether a fee increase is
+83 necessary, the commissioner shall consider the following
+84 factors:
+85 (A) The cost of administering and enforcing this
+86 chapter, including personnel, equipment, and operational
+87 expenses;
+88 (B) Inflation and changes in the cost of living, as
+89 measured by the Consumer Price Index or other appropriate
+90 indices;
+91 (C) The adequacy of current fee levels to cover
+92 regulatory and oversight functions;
+93 (D) The growth or decline in the number of
+94 registrations;
+95 (E) Any legislative, legal, or technological changes
+96 or emerging risks that increase regulatory responsibilities
+97 or service levels;
+98 (F) The need to maintain appropriate staffing levels
+99 and technical capacity;
+100 (G) Revenue generated from other sources; and
+101 (H) Public interest considerations including, but not
+102 limited to, the potential impact of a fee increase on
+103 individuals subject to the fees in this section.
+104 (i) (1) The commissioner shall conduct a
+105 comprehensive financial review of the division's revenue and
+106 expenditures every four years, beginning in fiscal year
+107 2031. The review shall include an analysis of all sources
+108 of funding and expenditures over the preceding four fiscal
+109 years, a summary of trends in revenues and expenditures of
+110 the preceding four fiscal years, and an identification of
+111 any budget surplus or deficit for each year under review.
+
+SB 474 5
+112 The findings of the review shall be published in a report
+113 and posted to the division's website within ninety days of
+114 completion.
+115 (2) If the commissioner, in conducting the review,
+116 determines a budget surplus exists that is not reasonably
+117 necessary to meet the anticipated costs of operating the
+118 division, the commissioner shall, by order, decrease the
+119 fees in an amount that ensures that fee revenue more closely
+120 aligns with the operational needs of the division.
+121 (3) Except as otherwise limited in subdivision (4) of
+122 this subsection, in addition to a required decrease of fees
+123 after a comprehensive financial review, the commissioner may
+124 decrease the fees by any amount at any time.
+125 (4) In no event shall fees be decreased by an amount
+126 that would result in the fee being less than the amount
+127 established by the general assembly under subsections (a) to
+128 (e) of this section.
+1 409.6-601. (a) This act shall be administered by the
+2 commissioner of securities who shall be appointed by and act
+3 under the direction of the secretary of state, and shall
+4 receive compensation as provided by law.
+5 (b) The attorney general shall appear on behalf of and
+6 represent the commissioner in all proceedings before the
+7 administrative hearing commission, and in the circuit court
+8 of any county of the state or any city not within a county,
+9 or any court of another state in all civil enforcement
+10 actions brought under this act. The attorney general may
+11 appoint attorneys employed by the secretary of state as
+12 special assistant attorneys general to appear on behalf of
+13 and represent the commissioner.
+14 (c) It is unlawful for the secretary of state,
+15 commissioner or an officer, employee, or designee of the
+
+SB 474 6
+16 commissioner to use for personal benefit or the benefit of
+17 others records or other information obtained by or filed
+18 with the commissioner that are not public under section
+19 409.6-607(b). This act does not authorize the secretary of
+20 state, commissioner or an officer, employee, or designee of
+21 the commissioner to disclose the record or information,
+22 except in accordance with section 409.6-602, 409.6-607(c),
+23 or 409.6-608.
+24 (d) This act does not create or diminish a privilege
+25 or exemption that exists at common law, by statute or rule,
+26 or otherwise.
+27 (e) The commissioner may develop and implement
+28 investor education initiatives to inform the public about
+29 investing in securities, with particular emphasis on
+30 educating and informing the public about various methods of
+31 the prevention and detection of securities fraud. In
+32 developing and implementing these initiatives, the
+33 commissioner may collaborate with public and nonprofit
+34 organizations with an interest in investor education. The
+35 commissioner may accept a grant or donation from a person
+36 that is not affiliated with the securities industry or from
+37 a nonprofit organization, regardless of whether the
+38 organization is affiliated with the securities industry, to
+39 develop and implement investor education initiatives. This
+40 subsection does not authorize the commissioner to require
+41 participation or monetary contributions of a registrant in
+42 an investor education program.
+43 (f) (1) The "Investor Education and Protection Fund"
+44 is created to provide funds solely for developing and
+45 implementing investor education initiatives for the
+46 following purposes identified in subsection (e) of this
+47 section:
+
+SB 474 7
+48 (A) Educating and informing the public about investing
+49 in securities; and
+50 (B) Educating and informing the public about various
+51 methods of preventing and detecting securities fraud.
+52 (2) Notwithstanding the provisions of section 33.080,
+53 any funds remaining in the secretary of state's investor
+54 education and protection fund at the end of any biennium
+55 shall not be transferred to the general revenue fund.
+56 (g) (1) There is hereby created in the state treasury
+57 the "Securities Division Fund", which shall consist of the
+58 following:
+59 (A) One hundred percent of moneys collected that are
+60 attributable to a fee adjustment implemented by rule under
+61 subsection (h) or (i) of section 409.4-410;
+62 (B) Moneys collected that are attributable to a
+63 reasonable charge assessed by the commissioner for
+64 conducting an audit or inspection under subsection (d) of
+65 section 409.4-411;
+66 (C) (i) Before January 1, 2047, fifty percent of
+67 moneys collected that are attributable to the payment of
+68 fees required under subsections (b) and (d) of section 409.4-
+69 410 when, on or after the effective date of this section, a
+70 person initially files an application for registration and
+71 when such person files:
+72 i. A renewal of registration; or
+73 ii. A change of registration; and
+74 (ii) Beginning on January 1, 2047, fifty percent of
+75 moneys collected that are attributable to the payment of all
+76 fees required under subsections (b) and (d) of section 409.4-
+77 410; and
+
+SB 474 8
+78 (D) Other moneys that are appropriated by the general
+79 assembly for the purpose of administering and enforcing the
+80 provisions of this chapter.
+81 (2) The fund shall be a dedicated fund and moneys
+82 deposited in the state treasury to the credit of the
+83 securities division fund shall be used solely as follows:
+84 (A) By the securities division for reimbursement of
+85 the reasonable costs of conducting an audit or inspection
+86 under subsection (d) of section 409.4-411;
+87 (B) By the securities division for the reasonable
+88 costs of operating the division;
+89 (C) By the commissioner of the securities division for
+90 the purposes identified in subsection (h) of section 409.4-
+91 410; and
+92 (D) For transfers to the investor education and
+93 protection fund created in this section.
+94 (3) The state treasurer shall be custodian of the
+95 fund. In accordance with sections 30.170 and 30.180, the
+96 state treasurer may approve disbursements.
+97 (4) If the balance of the securities division fund
+98 exceeds two hundred fifty thousand dollars at the end of a
+99 given calendar year, the amount in excess of two hundred
+100 fifty thousand dollars shall be transferred to the investor
+101 education and protection fund created in this section.
+102 (5) The state treasurer shall invest moneys in the
+103 fund in the same manner as other funds are invested. Any
+104 interest and moneys earned on such investments shall be
+105 credited to the fund.
+106 (6) Notwithstanding the provisions of section 33.080
+107 to the contrary, any moneys remaining in the fund at the end
+108 of the biennium shall not revert to the credit of the
+109 general revenue fund.
+
+SB 474 9
+1 409.6-604. (a) If the commissioner determines that a
+2 person has engaged, is engaging, or is about to engage in an
+3 act, practice, or course of business constituting a
+4 violation of this act or a rule adopted or order issued
+5 under this act or that a person has materially aided, is
+6 materially aiding, or is about to materially aid an act,
+7 practice, or course of business constituting a violation of
+8 this act or a rule adopted or order issued under this act,
+9 the commissioner may:
+10 (1) Issue an order directing the person to cease and
+11 desist from engaging in the act, practice, or course of
+12 business or to take other action necessary or appropriate to
+13 comply with this act;
+14 (2) Issue an order denying, suspending, revoking, or
+15 conditioning the exemptions for a broker-dealer under
+16 section 409.4-401(b)(1)(D) or (F) or an investment adviser
+17 under section 409.4-403(b)(1)(C); or
+18 (3) Issue an order under section 409.2-204.
+19 (b) An order under subsection (a) is effective on the
+20 date of issuance. Upon issuance of the order, the
+21 commissioner shall promptly serve each person subject to the
+22 order with a copy of the order and a notice that the order
+23 has been entered. The order must include a statement
+24 whether the commissioner will seek a civil penalty or costs
+25 of the investigation, a statement of the reasons for the
+26 order, and notice that, within fifteen days after receipt of
+27 a request in a record from the person, the matter will be
+28 scheduled for a hearing. If a person subject to the order
+29 does not request a hearing and none is ordered by the
+30 commissioner within thirty days after the date of service of
+31 the order, the order becomes final as to that person by
+32 operation of law. If a hearing is requested or ordered, the
+
+SB 474 10
+33 commissioner, after notice of and opportunity for hearing to
+34 each person subject to the order, may modify or vacate the
+35 order or extend it until final determination.
+36 (c) If a hearing is requested or ordered pursuant to
+37 subsection (b), a hearing before the commissioner must be
+38 provided. A final order may not be issued unless the
+39 commissioner makes findings of fact and conclusions of law
+40 in a record in accordance with the provisions of chapter 536
+41 and procedural rules promulgated by the commissioner. The
+42 final order may make final, vacate, or modify the order
+43 issued under subsection (a).
+44 (d) In a final order under subsection (c), the
+45 commissioner may:
+46 (1) Impose a civil penalty up to twenty-five thousand
+47 dollars for each violation;
+48 (2) Order a person subject to the order to pay
+49 restitution for any loss, including the amount of any actual
+50 damages that may have been caused by the conduct and
+51 interest at the rate of eight percent per year from the date
+52 of the violation causing the loss or disgorge any profits
+53 arising from the violation;
+54 (3) In addition to any civil penalty otherwise
+55 provided by law, impose an additional civil penalty not to
+56 exceed fifteen thousand dollars for each such violation if
+57 the commissioner finds that a person subject to the order
+58 has violated any provision of this act and that such
+59 violation was committed against an elderly or disabled
+60 person. For purposes of this section, the following terms
+61 mean:
+62 (A) "Disabled person", a person with a physical or
+63 mental impairment that substantially limits one or more of
+64 the major life activities of such individual, a record of
+
+SB 474 11
+65 such impairment, or being regarded as having such an
+66 impairment;
+67 (B) "Elderly person", a person sixty years of age or
+68 older.
+69 (e) In a final order, the commissioner may charge the
+70 actual cost of an investigation or proceeding for a
+71 violation of this act or a rule adopted or order issued
+72 under this act. These funds may be paid into the [investor
+73 education and protection] restitution recovery fund created
+74 in this section.
+75 (f) If a petition for judicial review of a final order
+76 is not filed in accordance with section 409.6-609, the
+77 commissioner may file a certified copy of the final order
+78 with the clerk of a court of competent jurisdiction. The
+79 order so filed has the same effect as a judgment of the
+80 court and may be recorded, enforced, or satisfied in the
+81 same manner as a judgment of the court.
+82 (g) If a person does not comply with an order under
+83 this section, the commissioner may petition a court of
+84 competent jurisdiction to enforce the order. The court may
+85 not require the commissioner to post a bond in an action or
+86 proceeding under this section. If the court finds, after
+87 service and opportunity for hearing, that the person was not
+88 in compliance with the order, the court may adjudge the
+89 person in civil contempt of the order. The court may impose
+90 a further civil penalty against the person for contempt in
+91 an amount not less than five thousand dollars but not
+92 greater than one hundred thousand dollars for each violation
+93 and may grant any other relief the court determines is just
+94 and proper in the circumstances.
+
+SB 474 12
+95 (h) The commissioner is authorized to issue
+96 administrative consent orders in the settlement of any
+97 proceeding in the public interest under this act.
+98 (i) (1) Moneys collected from an order entered under
+99 this section shall be deposited in the state treasury to the
+100 credit of the restitution recovery fund created in this
+101 subsection.
+102 (2) (A) There is hereby created in the state treasury
+103 the "Restitution Recovery Fund", which shall consist of the
+104 following:
+105 (i) Moneys collected from an order entered under this
+106 section; and
+107 (ii) Other moneys that are appropriated by the general
+108 assembly for the purpose of administering and enforcing the
+109 provisions of this chapter.
+110 (B) The fund shall be a dedicated fund and shall be
+111 administered by the commissioner of the securities division
+112 for the sole purposes of awarding:
+113 (i) Restitution ordered under this section; and
+114 (ii) Restitution assistance to aggrieved investors who
+115 were awarded restitution in a final order issued under
+116 sections 409.1-101 to 409.7-703 but who did not receive
+117 payment in full of the amount awarded.
+118 (C) The state treasurer shall be custodian of the
+119 fund. In accordance with sections 30.170 and 30.180, the
+120 state treasurer may approve disbursements.
+121 (D) Notwithstanding the provisions of section 33.080
+122 to the contrary, any moneys remaining in the fund at the end
+123 of the biennium shall not revert to the credit of the
+124 general revenue fund.
+125 (E) The state treasurer shall invest moneys in the
+126 fund in the same manner as other funds are invested. Any
+
+SB 474 13
+127 interest and moneys earned on such investments shall be
+128 credited to the fund.
+129 (3) The commissioner of the securities division shall
+130 promulgate rules to administer the restitution recovery fund
+131 and to establish the conditions upon which restitution
+132 assistance shall be awarded from the fund to an aggrieved
+133 investor described in subparagraph (ii) of paragraph (B) of
+134 subdivision (2) of this subsection. Rules establishing the
+135 conditions for such award of restitution assistance to an
+136 aggrieved investor shall include at least the following:
+137 (A) The qualifications that establish an aggrieved
+138 investor's eligibility for restitution from the fund;
+139 (B) A method for determining the number of aggrieved
+140 investors who are eligible for restitution from the fund;
+141 (C) A method for calculating the total amount each
+142 eligible aggrieved investor is eligible to receive;
+143 (D) A method for listing the name and mailing address
+144 of each eligible aggrieved investor;
+145 (E) A calculation for determining whether the amount
+146 remaining in the restitution recovery fund after the award
+147 of all eligible restitution will be below fifty thousand
+148 dollars; and
+149 (F) A method for prorating awards to eligible
+150 aggrieved investors to ensure that the balance of the
+151 restitution recovery fund is not below fifty thousand
+152 dollars after all eligible restitution is awarded to
+153 aggrieved investors.
+154 (4) (A) After determining that the conditions for
+155 awarding restitution from the restitution recovery fund to
+156 aggrieved investors described in subparagraph (ii) of
+157 paragraph (B) of subdivision (2) of this subsection have
+158 been met as described in subdivision (3) of this subsection,
+
+SB 474 14
+159 the commissioner shall notify the state treasurer of such
+160 determination. Such notice shall contain the information
+161 described in subdivision (3) of this subsection and any
+162 other necessary information required by rules promulgated by
+163 the commissioner.
+164 (B) Upon receiving such notification from the
+165 commissioner, the state treasurer shall approve the
+166 disbursal of such determined amount from the restitution
+167 recovery fund to each aggrieved investor identified in the
+168 notice.
+169 (5) Restitution assistance awarded under subparagraph
+170 (ii) of paragraph (B) of subdivision (2) of this subsection
+171 may be awarded in an amount that is the lesser of:
+172 (A) Twenty-five thousand dollars; or
+173 (B) Twenty-five percent of unpaid restitution awarded
+174 in a final order described in subparagraph (ii) of paragraph
+175 (B) of subdivision (2) of this subsection.
+176 (6) If payment of restitution assistance to aggrieved
+177 investors would result in a restitution recovery fund
+178 balance below fifty thousand dollars, the commissioner may
+179 suspend restitution assistance until such time as the
+180 commissioner determines a sufficient balance has been
+181 restored to the fund.
+182 (7) If the balance of the restitution recovery fund
+183 exceeds one million dollars at the end of a given calendar
+184 year, the amount in excess of one million dollars shall be
+185 transferred to the investor education and protection fund
+186 created in section 409.6-601.
+✓

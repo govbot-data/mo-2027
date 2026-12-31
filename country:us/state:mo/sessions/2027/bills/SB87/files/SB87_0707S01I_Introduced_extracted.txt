@@ -1,0 +1,424 @@
+Title: 
+Official Title: 
+Source: versions - 0707S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 87
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MITTEN.
+0707S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 160.400, RSMo, and to enact in lieu thereof one new section relating to charter
+school governing boards.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 160.400, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 160.400,
+3 to read as follows:
+1 160.400. 1. A charter school is an independent public
+2 school.
+3 2. Except as further provided in subsection 4 of this
+4 section, charter schools may be operated only:
+5 (1) In a metropolitan school district;
+6 (2) In an urban school district containing most or all
+7 of a city with a population greater than three hundred fifty
+8 thousand inhabitants;
+9 (3) In a school district that has been classified as
+10 unaccredited by the state board of education;
+11 (4) In a school district that has been classified as
+12 provisionally accredited by the state board of education and
+13 has received scores on its annual performance report
+14 consistent with a classification of provisionally accredited
+15 or unaccredited for three consecutive school years beginning
+16 with the 2012-13 accreditation year under the following
+17 conditions:
+
+SB 87 2
+18 (a) The eligibility for charter schools of any school
+19 district whose provisional accreditation is based in whole
+20 or in part on financial stress as defined in sections
+21 161.520 to 161.529, or on financial hardship as defined by
+22 rule of the state board of education, shall be decided by a
+23 vote of the state board of education during the third
+24 consecutive school year after the designation of provisional
+25 accreditation; and
+26 (b) The sponsor is limited to the local school board
+27 or a sponsor who has met the standards of accountability and
+28 performance as determined by the department based on
+29 sections 160.400 to 160.425 and section 167.349 and properly
+30 promulgated rules of the department;
+31 (5) In a school district located within a county with
+32 more than one hundred fifty thousand but fewer than two
+33 hundred thousand inhabitants, provided that the provisions
+34 of subsections 15 to 18 of section 160.415 shall not apply
+35 to any charter school operated in such county; or
+36 (6) In a school district that has been accredited
+37 without provisions, sponsored only by the local school
+38 board; provided that no board with a current year enrollment
+39 of one thousand five hundred fifty students or greater shall
+40 permit more than thirty-five percent of its student
+41 enrollment to enroll in charter schools sponsored by the
+42 local board under the authority of this subdivision, except
+43 that this restriction shall not apply to any school district
+44 that subsequently becomes eligible under subdivision (3) or
+45 (4) of this subsection or to any district accredited without
+46 provisions that sponsors charter schools prior to having a
+47 current year student enrollment of one thousand five hundred
+48 fifty students or greater.
+
+SB 87 3
+49 3. Except as further provided in subsection 4 of this
+50 section, the following entities are eligible to sponsor
+51 charter schools:
+52 (1) The school board of the district in any district
+53 which is sponsoring a charter school as of August 27, 2012,
+54 as permitted under subdivision (1) or (2) of subsection 2 of
+55 this section, the special administrative board of a
+56 metropolitan school district during any time in which powers
+57 granted to the district's board of education are vested in a
+58 special administrative board, or if the state board of
+59 education appoints a special administrative board to retain
+60 the authority granted to the board of education of an urban
+61 school district containing most or all of a city with a
+62 population greater than three hundred fifty thousand
+63 inhabitants, the special administrative board of such school
+64 district;
+65 (2) A public four-year college or university with an
+66 approved teacher education program that meets regional or
+67 national standards of accreditation;
+68 (3) A community college, the service area of which
+69 encompasses some portion of the district;
+70 (4) Any private four-year college or university with
+71 an enrollment of at least one thousand students, with its
+72 primary campus in Missouri, and with an approved teacher
+73 preparation program;
+74 (5) Any two-year private vocational or technical
+75 school designated as a 501(c)(3) nonprofit organization
+76 under the Internal Revenue Code of 1986, as amended, and
+77 accredited by the Higher Learning Commission, with its
+78 primary campus in Missouri;
+79 (6) The Missouri charter public school commission
+80 created in section 160.425.
+
+SB 87 4
+81 4. Changes in a school district's accreditation status
+82 that affect charter schools shall be addressed as follows,
+83 except for the districts described in subdivisions (1) and
+84 (2) of subsection 2 of this section:
+85 (1) As a district transitions from unaccredited to
+86 provisionally accredited, the district shall continue to
+87 fall under the requirements for an unaccredited district
+88 until it achieves three consecutive full school years of
+89 provisional accreditation;
+90 (2) As a district transitions from provisionally
+91 accredited to full accreditation, the district shall
+92 continue to fall under the requirements for a provisionally
+93 accredited district until it achieves three consecutive full
+94 school years of full accreditation;
+95 (3) In any school district classified as unaccredited
+96 or provisionally accredited where a charter school is
+97 operating and is sponsored by an entity other than the local
+98 school board, when the school district becomes classified as
+99 accredited without provisions, a charter school may continue
+100 to be sponsored by the entity sponsoring it prior to the
+101 classification of accredited without provisions and shall
+102 not be limited to the local school board as a sponsor.
+103 A charter school operating in a school district identified
+104 in subdivision (1), (2), or (5) of subsection 2 of this
+105 section may be sponsored by any of the entities identified
+106 in subsection 3 of this section, irrespective of the
+107 accreditation classification of the district in which it is
+108 located. A charter school in a district described in this
+109 subsection whose charter provides for the addition of grade
+110 levels in subsequent years may continue to add levels until
+111 the planned expansion is complete to the extent of grade
+
+SB 87 5
+112 levels in comparable schools of the district in which the
+113 charter school is operated.
+114 5. The mayor of a city not within a county may request
+115 a sponsor under subdivision (2), (3), (4), (5), or (6) of
+116 subsection 3 of this section to consider sponsoring a
+117 "workplace charter school", which is defined for purposes of
+118 sections 160.400 to 160.425 as a charter school with the
+119 ability to target prospective students whose parent or
+120 parents are employed in a business district, as defined in
+121 the charter, which is located in the city.
+122 6. No sponsor shall receive from an applicant for a
+123 charter school any fee of any type for the consideration of
+124 a charter, nor may a sponsor condition its consideration of
+125 a charter on the promise of future payment of any kind.
+126 7. The charter school shall be organized as a Missouri
+127 nonprofit corporation incorporated pursuant to chapter 355.
+128 The charter provided for herein shall constitute a contract
+129 between the sponsor and the charter school.
+130 8. (1) As a nonprofit corporation incorporated
+131 pursuant to chapter 355, the charter school shall select the
+132 method for election of officers pursuant to section 355.326
+133 based on the class of corporation selected. Notwithstanding
+134 any provision of law to the contrary, each member of a
+135 charter school governing board shall satisfy the following
+136 requirements:
+137 (a) Be a United States citizen;
+138 (b) Be a registered voter who resides in the public
+139 school district in which the charter school is located or,
+140 if the board oversees more than one charter school, be a
+141 registered voter who resides within twenty-five miles of any
+142 charter school overseen by the board on which the member
+143 serves;
+
+SB 87 6
+144 (c) Be at least twenty-four years of age;
+145 (d) Qualify as a candidate for elective public office
+146 pursuant to subsection 1 of section 115.306;
+147 (e) Not be delinquent in the payment of any state
+148 income taxes, personal property taxes, municipal taxes, or
+149 real property taxes on the place of residence, or be a past
+150 or present corporate officer of any fee office that owes any
+151 taxes to the state; and
+152 (f) Sign and submit an affidavit to the Missouri
+153 charter public school commission affirmatively attesting
+154 that such member satisfies paragraph (e) of this
+155 subdivision. The affidavit shall be in substantially the
+156 same form as the affirmation of tax payments and bonding
+157 requirements provided in subdivision (2) of subsection 2 of
+158 section 115.306.
+159 (2) Upon receipt of a complaint alleging a delinquency
+160 of a board member in the filing or payment of tax or fee as
+161 required pursuant to paragraph (e) of subdivision (1) of
+162 this subsection, the department of revenue shall investigate
+163 such member to verify the claim contained in the complaint.
+164 If the department of revenue finds a positive affirmation
+165 provided pursuant to paragraph (f) of subdivision (1) of
+166 this subsection to be false, such department shall,
+167 notwithstanding any provision of section 32.057 to the
+168 contrary, notify the department of elementary and secondary
+169 education and the board member of the outstanding tax owed
+170 and give the member thirty days to remit any such
+171 outstanding taxes owed which are not the subject of dispute
+172 between the department of revenue and the member. If the
+173 member fails to remit such amounts in full within thirty
+174 days of notification, the department of elementary and
+175 secondary education shall withhold from the state aid
+
+SB 87 7
+176 entitlement of such charter school fifty dollars per day the
+177 member continues to serve on the charter school governing
+178 board while such outstanding taxes are owed.
+179 (3) Notwithstanding any provision of law to the
+180 contrary, the full names of all members of the governing
+181 board of a charter school shall be listed in such charter
+182 school's articles of incorporation, and if there are any
+183 changes to the membership of such board, the charter school
+184 shall, within thirty days of such a change, file amended
+185 articles of incorporation with the secretary of state. If
+186 the secretary of state determines that a charter school is
+187 in noncompliance with this subdivision, the secretary of
+188 state shall notify the department of elementary and
+189 secondary education, and such department shall withhold from
+190 the state aid entitlement of such charter school fifty
+191 dollars per day that the charter school continues to be in
+192 noncompliance.
+193 (4) If the state board of education suspects the
+194 sponsor of a charter school has failed to disclose a
+195 violation of subdivision (1), (2), or (3) of this subsection
+196 in charter renewal materials provided to the state board of
+197 education pursuant to the provisions of section 160.405, the
+198 state board of education shall refer the matter to the state
+199 auditor, who shall conduct an investigation. If the state
+200 auditor determines that the sponsor has failed to disclose a
+201 violation of subdivision (1), (2), or (3) of this
+202 subsection, the department of elementary and secondary
+203 education shall withhold from the state aid entitlement of
+204 such charter school five thousand dollars.
+205 (5) The state board of education shall not renew the
+206 charter of any charter school determined to be in
+
+SB 87 8
+207 noncompliance with any provision of subdivisions (1) to (4)
+208 of this subsection.
+209 (6) Meetings of the governing board of the charter
+210 school shall be subject to the provisions of sections
+211 610.010 to 610.030.
+212 9. A sponsor of a charter school, its agents and
+213 employees are not liable for any acts or omissions of a
+214 charter school that it sponsors, including acts or omissions
+215 relating to the charter submitted by the charter school, the
+216 operation of the charter school and the performance of the
+217 charter school.
+218 10. A charter school may affiliate with a four-year
+219 college or university, including a private college or
+220 university, or a community college as otherwise specified in
+221 subsection 3 of this section when its charter is granted by
+222 a sponsor other than such college, university or community
+223 college. Affiliation status recognizes a relationship
+224 between the charter school and the college or university for
+225 purposes of teacher training and staff development,
+226 curriculum and assessment development, use of physical
+227 facilities owned by or rented on behalf of the college or
+228 university, and other similar purposes. A university,
+229 college or community college may not charge or accept a fee
+230 for affiliation status.
+231 11. The expenses associated with sponsorship of
+232 charter schools shall be defrayed by the department of
+233 elementary and secondary education retaining one and five-
+234 tenths percent of the amount of state and local funding
+235 allocated to the charter school under section 160.415, not
+236 to exceed one hundred twenty-five thousand dollars, adjusted
+237 for inflation. The department of elementary and secondary
+238 education shall remit the retained funds for each charter
+
+SB 87 9
+239 school to the school's sponsor, provided the sponsor remains
+240 in good standing by fulfilling its sponsorship obligations
+241 under sections 160.400 to 160.425 and 167.349 with regard to
+242 each charter school it sponsors, including appropriate
+243 demonstration of the following:
+244 (1) Expends no less than ninety percent of its charter
+245 school sponsorship funds in support of its charter school
+246 sponsorship program, or as a direct investment in the
+247 sponsored schools;
+248 (2) Maintains a comprehensive application process that
+249 follows fair procedures and rigorous criteria and grants
+250 charters only to those developers who demonstrate strong
+251 capacity for establishing and operating a quality charter
+252 school;
+253 (3) Negotiates contracts with charter schools that
+254 clearly articulate the rights and responsibilities of each
+255 party regarding school autonomy, expected outcomes, measures
+256 for evaluating success or failure, performance consequences
+257 based on the annual performance report, and other material
+258 terms;
+259 (4) Conducts contract oversight that evaluates
+260 performance, monitors compliance, informs intervention and
+261 renewal decisions, and ensures autonomy provided under
+262 applicable law; and
+263 (5) Designs and implements a transparent and rigorous
+264 process that uses comprehensive data to make merit-based
+265 renewal decisions.
+266 12. Sponsors receiving funds under subsection 11 of
+267 this section shall be required to submit annual reports to
+268 the joint committee on education demonstrating they are in
+269 compliance with subsection 17 of this section.
+
+SB 87 10
+270 13. No university, college or community college shall
+271 grant a charter to a nonprofit corporation if an employee of
+272 the university, college or community college is a member of
+273 the corporation's board of directors.
+274 14. No sponsor shall grant a charter under sections
+275 160.400 to 160.425 and 167.349 without ensuring that a
+276 criminal background check and family care safety registry
+277 check are conducted for all members of the governing board
+278 of the charter schools or the incorporators of the charter
+279 school if initial directors are not named in the articles of
+280 incorporation, nor shall a sponsor renew a charter without
+281 ensuring a criminal background check and family care safety
+282 registry check are conducted for each member of the
+283 governing board of the charter school.
+284 15. No member of the governing board of a charter
+285 school shall hold any office or employment from the board or
+286 the charter school while serving as a member, nor shall the
+287 member have any substantial interest, as defined in section
+288 105.450, in any entity employed by or contracting with the
+289 board. No board member shall be an employee of a company
+290 that provides substantial services to the charter school.
+291 All members of the governing board of the charter school
+292 shall be considered decision-making public servants as
+293 defined in section 105.450 for the purposes of the financial
+294 disclosure requirements contained in sections 105.483,
+295 105.485, 105.487, and 105.489.
+296 16. A sponsor shall develop the policies and
+297 procedures for:
+298 (1) The review of a charter school proposal including
+299 an application that provides sufficient information for
+300 rigorous evaluation of the proposed charter and provides
+301 clear documentation that the education program and academic
+
+SB 87 11
+302 program are aligned with the state standards and grade-level
+303 expectations, and provides clear documentation of effective
+304 governance and management structures, and a sustainable
+305 operational plan;
+306 (2) The granting of a charter;
+307 (3) The performance contract that the sponsor will use
+308 to evaluate the performance of charter schools. Charter
+309 schools shall meet current state academic performance
+310 standards as well as other standards agreed upon by the
+311 sponsor and the charter school in the performance contract;
+312 (4) The sponsor's intervention, renewal, and
+313 revocation policies, including the conditions under which
+314 the charter sponsor may intervene in the operation of the
+315 charter school, along with actions and consequences that may
+316 ensue, and the conditions for renewal of the charter at the
+317 end of the term, consistent with subsections 8 and 9 of
+318 section 160.405;
+319 (5) Additional criteria that the sponsor will use for
+320 ongoing oversight of the charter; and
+321 (6) Procedures to be implemented if a charter school
+322 should close, consistent with the provisions of subdivision
+323 (15) of subsection 1 of section 160.405.
+324 The department shall provide guidance to sponsors in
+325 developing such policies and procedures.
+326 17. (1) A sponsor shall provide timely submission to
+327 the state board of education of all data necessary to
+328 demonstrate that the sponsor is in material compliance with
+329 all requirements of sections 160.400 to 160.425 and section
+330 167.349. The state board of education shall ensure each
+331 sponsor is in compliance with all requirements under
+332 sections 160.400 to 160.425 and 167.349 for each charter
+
+SB 87 12
+333 school sponsored by any sponsor. The state board shall
+334 notify each sponsor of the standards for sponsorship of
+335 charter schools, delineating both what is mandated by
+336 statute and what best practices dictate. The state board
+337 shall evaluate sponsors to determine compliance with these
+338 standards every three years. The evaluation shall include a
+339 sponsor's policies and procedures in the areas of charter
+340 application approval; required charter agreement terms and
+341 content; sponsor performance evaluation and compliance
+342 monitoring; and charter renewal, intervention, and
+343 revocation decisions. Nothing shall preclude the department
+344 from undertaking an evaluation at any time for cause.
+345 (2) If the department determines that a sponsor is in
+346 material noncompliance with its sponsorship duties, the
+347 sponsor shall be notified and given reasonable time for
+348 remediation. If remediation does not address the compliance
+349 issues identified by the department, the commissioner of
+350 education shall conduct a public hearing and thereafter
+351 provide notice to the charter sponsor of corrective action
+352 that will be recommended to the state board of education.
+353 Corrective action by the department may include withholding
+354 the sponsor's funding and suspending the sponsor's authority
+355 to sponsor a school that it currently sponsors or to sponsor
+356 any additional school until the sponsor is reauthorized by
+357 the state board of education under section 160.403.
+358 (3) The charter sponsor may, within thirty days of
+359 receipt of the notice of the commissioner's recommendation,
+360 provide a written statement and other documentation to show
+361 cause as to why that action should not be taken. Final
+362 determination of corrective action shall be determined by
+363 the state board of education based upon a review of the
+
+SB 87 13
+364 documentation submitted to the department and the charter
+365 sponsor.
+366 (4) If the state board removes the authority to
+367 sponsor a currently operating charter school under any
+368 provision of law, the Missouri charter public school
+369 commission shall become the sponsor of the school.
+370 18. If a sponsor notifies a charter school of closure
+371 under subsection 8 of section 160.405, the department of
+372 elementary and secondary education shall exercise its
+373 financial withholding authority under subsection 12 of
+374 section 160.415 to assure all obligations of the charter
+375 school shall be met. The state, charter sponsor, or
+376 resident district shall not be liable for any outstanding
+377 liability or obligations of the charter school.
+✓

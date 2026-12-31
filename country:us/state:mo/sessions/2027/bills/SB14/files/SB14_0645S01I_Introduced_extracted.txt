@@ -1,0 +1,88 @@
+Title: 
+Official Title: 
+Source: versions - 0645S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 14
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+0645S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 173, RSMo, by adding thereto one new section relating to vulnerable students
+at institutions of higher education.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 173, RSMo, is amended by adding thereto
+2 one new section, to be known as section 173.2542, to read as
+3 follows:
+1 173.2542. 1. This section shall be known and may be
+2 cited as the "Success for Homeless and Foster Youth in
+3 Higher Education Act".
+4 2. As used in this section, the following terms mean:
+5 (1) "Foster youth", any individual in the care,
+6 custody, or guardianship of the children's division of the
+7 department of social services in the foster care program for
+8 any six of the seventy-two months immediately prior to such
+9 individual's eighteenth birthday;
+10 (2) "Homeless youth", any individuals who are:
+11 (a) Included within the definition of the term
+12 "homeless children and youths" in 42 U.S.C. Section
+13 11434a(2); or
+14 (b) Included within the definition of the term
+15 "unaccompanied youth" in 42 U.S.C. Section 11434a(6);
+16 (3) "Liaison", a designated staff member of an
+17 institution of higher education who is knowledgeable in the
+
+SB 14 2
+18 issues and laws relating to homeless youth and foster youth
+19 including, but not limited to, the McKinney-Vento Homeless
+20 Assistance Act of 1987, 42 U.S.C. Section 11431, et seq.
+21 3. Each public institution of higher education shall,
+22 and each private institution of higher education may,
+23 designate a homeless and foster student liaison within such
+24 institution's financial aid office. The liaison shall be
+25 responsible for applying the provisions of the federal
+26 Higher Education Act as set forth in 20 U.S.C. Section 1070,
+27 et seq., pertaining to the independent student status and
+28 financial aid eligibility of current and former homeless
+29 youth and foster youth, and shall assist these students,
+30 both current and prospective, in applying for federal and
+31 state financial aid and other assistance for which they may
+32 be eligible.
+33 4. A public or private institution of higher education
+34 may grant resident status to a student who resides in this
+35 state and is under twenty years of age at the time of
+36 enrollment, regardless of how long such student has resided
+37 in this state, if such student is determined to have been
+38 homeless at any time during the two years immediately
+39 preceding such student's enrollment and is not prohibited
+40 from receiving a postsecondary education public benefit
+41 under section 173.1110.
+42 5. In order to ensure that current and former homeless
+43 youth and foster youth have access to stable housing, a
+44 public or private institution of higher education that
+45 offers student housing may develop a plan to assist students
+46 who are homeless youth or foster youth in navigating the
+47 financial aid award package and housing options to maximize
+48 access to housing resources as needed during and between
+49 academic terms. The plan may grant such students first
+
+SB 14 3
+50 priority for housing placement and provide that they be
+51 placed in the institution's housing facility that remains
+52 open for occupation during the most days in a calendar year.
+53 6. The department of higher education and workforce
+54 development shall create and publish a searchable directory
+55 of homeless and foster student liaisons designated by public
+56 institutions of higher education under this section. Such
+57 directory shall be accessible to the public and shall be
+58 updated annually by the department. A private institution
+59 of higher education that designates a homeless and foster
+60 student liaison may provide information to the department
+61 for inclusion in the directory.
+✓
