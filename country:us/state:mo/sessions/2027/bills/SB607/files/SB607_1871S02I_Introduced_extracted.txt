@@ -1,0 +1,40 @@
+Title: 
+Official Title: 
+Source: versions - 1871S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 607
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SCHNELTING.
+1871S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 252, RSMo, by adding thereto one new section relating to certain permits issued
+by the conservation commission.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 252, RSMo, is amended by adding thereto
+2 one new section, to be known as section 252.250, to read as
+3 follows:
+1 252.250. 1. The following individuals shall be
+2 eligible to receive hunting and fishing permits free of
+3 charge for life:
+4 (1) Any veteran, who was discharged or released from
+5 service under conditions other than dishonorable, of any
+6 branch of the Armed Forces of the United States, including
+7 the National Guard or any reserve component of the Armed
+8 Forces;
+9 (2) Any active duty member of the Missouri National
+10 Guard; and
+11 (3) Any active duty member of the Missouri State
+12 Defense Force.
+13 2. The conservation commission shall issue each
+14 hunting and fishing permit upon request, unless the
+15 individual requesting a permit under this section is
+16 otherwise prohibited from possessing a hunting permit or
+17 fishing permit by statute, rule, or regulation.
+✓

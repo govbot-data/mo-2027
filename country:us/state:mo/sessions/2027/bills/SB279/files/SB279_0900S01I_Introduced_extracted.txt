@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - 0900S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 279
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HENDERSON.
+0900S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 227.320, RSMo, and to enact in lieu thereof one new section relating to the
+designation of infrastructure.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 227.320, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 227.320,
+3 to read as follows:
+1 227.320. The portion of the state highway system which
+2 was designated as Highway 47 as of January 1, 2009, within
+3 the limits of the city of Washington and extending five
+4 miles north and five miles south of such limits, shall be
+5 designated and known as "Franklin Street" and shall not be
+6 designated as a numbered state highway.
+✓

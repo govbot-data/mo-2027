@@ -1,0 +1,34 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 478
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE BUSH.
+1834H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 376, RSMo, by adding thereto one new section relating to insurance
+coverage for annual kidney function screenings.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 376, RSMo, is amended by adding thereto one new section, to be
+2 known as section 376.1282, to read as follows:
+376.1282. 1. As used in this section, the following terms shall mean:
+2 (1) "Enrollee", as defined in section 376.1350;
+3 (2) "Health benefit plan", as defined in section 376.1350;
+4 (3) "Health carrier", as defined in section 376.1350.
+5 2. Each health carrier or health benefit plan that offers or issues health benefit
+6 plans that are delivered, issued for delivery, continued, or renewed in this state on or
+7 after August 28, 2027, shall provide enrollees coverage for annual kidney function
+8 screening services designed to identify patients at risk for chronic kidney disease.
+9 Coverage for such screening services shall include, but is not limited to, glomerular
+10 filtration rate testing, basic metabolic panel testing, and urine testing for screening
+11 albumin and creatinine levels.
+�
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

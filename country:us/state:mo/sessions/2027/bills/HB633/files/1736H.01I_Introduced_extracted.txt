@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 633
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PRICE.
+1736H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 167, RSMo, by adding thereto one new section relating to telebehavioral
+health services in schools.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 167, RSMo, is amended by adding thereto one new section, to be
+2 known as section 167.622, to read as follows:
+167.622. 1. As used in this section, "telebehavioral health" means the delivery of
+2 behavioral or mental health care services by means of telehealth, as such term is defined
+3 in section 191.1145.
+4 2. The department of elementary and secondary education shall establish a
+5 telebehavioral health pilot program in the 2028-29 school year for purposes of providing
+6 grants to school districts in areas facing severe shortages of clinicians who provide
+7 behavioral or mental health care services to adolescents. Grant funds shall be used to
+8 help school districts establish confidential telebehavioral health rooms and contract with
+9 licensed virtual behavioral health and mental health networks. The department of
+10 elementary and secondary education shall create a grant application and award criteria
+11 in consultation with the department of mental health and the department of health and
+12 senior services.
+13 3. The department of elementary and secondary education shall report to the
+14 general assembly on the success of the telebehavioral health pilot program no later than
+15 December 1, 2029. The report shall detail the program's effects on behavioral health
+16 and mental health outcomes for students in participating school districts. No personally
+17 identifiable information of any student shall be included in the report.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 633 2
+18 4. The report required under subsection 3 of this section shall include, but shall
+19 not be limited to, information on each of the following:
+20 (1) The number of students served in each participating school district and
+21 various measures of such students' academic performance, such as attendance data,
+22 behavior and disciplinary information, and graduation statistics;
+23 (2) The frequency with which students use the program; and
+24 (3) The cost of the services provided, including the use of support staff.
+25 5. (1) There is hereby created in the state treasury the "Telebehavioral Health
+26 Pilot Program Grant Fund", which shall consist of moneys collected under this section.
+27 The state treasurer shall be custodian of the fund. In accordance with sections 30.170
+28 and 30.180, the state treasurer may approve disbursements. The fund shall be a
+29 dedicated fund and, upon appropriation, moneys in this fund shall be used solely to
+30 provide grants to school districts that participate in the pilot program established under
+31 this section.
+32 (2) Notwithstanding the provisions of section 33.080 to the contrary, any moneys
+33 remaining in the fund at the end of the biennium shall not revert to the credit of the
+34 general revenue fund.
+35 (3) The state treasurer shall invest moneys in the fund in the same manner as
+36 other funds are invested. Any interest and moneys earned on such investments shall be
+37 credited to the fund.
+38 6. The provisions of this section shall expire on December 31, 2029.
+�

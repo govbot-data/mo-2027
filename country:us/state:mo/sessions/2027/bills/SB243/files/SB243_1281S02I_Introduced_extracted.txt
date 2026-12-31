@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - 1281S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 243
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ROOK.
+1281S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 67, RSMo, by adding thereto one new section relating to participation in
+athletics competitions, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 67, RSMo, is amended by adding thereto
+2 one new section, to be known as section 67.5209, to read as
+3 follows:
+1 67.5209. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Athletic competition", any athletic game,
+4 contest, match, tournament, practice session, training
+5 session, or other similar activity organized for the purpose
+6 of athletic participation;
+7 (2) "Athletic facility", any park, field, court,
+8 stadium, gymnasium, recreation center, swimming pool, or
+9 other building, structure, land, or property used for
+10 athletic competition;
+11 (3) "Biological sex", as such term is defined in
+12 section 191.1720;
+13 (4) "Female athletic competition", an athletic
+14 competition designated for participants of the female
+15 biological sex;
+16 (5) "Gender", as such term is defined in section
+17 191.1720;
+
+SB 243 2
+18 (6) "Publicly supported facility", any athletic
+19 facility that is owned, operated, maintained, or funded in
+20 whole or in part by the state or any political subdivision
+21 of this state, or that has received any state or local
+22 grant, appropriation, subsidy, or other public financial
+23 assistance for its acquisition, construction, improvement,
+24 maintenance, or operation.
+25 2. A publicly supported facility shall not be used,
+26 leased, rented, or otherwise made available for an athletic
+27 competition designated for members of the female biological
+28 sex if a participant of the male biological sex is allowed
+29 or permitted to compete in such competition, regardless of
+30 the participant's gender identity or gender expression.
+31 3. A publicly supported facility that knowingly
+32 permits or allows an athletic competition in violation of
+33 subsection 2 of this section shall be in violation of this
+34 section, regardless of whether the athletic competition is
+35 organized, sponsored, or conducted by a public or private
+36 organization.
+37 4. The attorney general shall have authority to
+38 investigate any alleged violation of this section and may
+39 bring a civil action for damages or injunctive relief, or
+40 both, in a court of competent jurisdiction against any
+41 owner, operator, lessee, or other person responsible for the
+42 operation or use of a publicly supported facility that
+43 violates this section. If the court finds that a violation
+44 has occurred, the court shall impose a civil penalty of up
+45 to five thousand dollars per violation against any owner,
+46 operator, lessee, or other person responsible for the
+47 operation or use of a publicly supported facility in
+48 connection with which the violation occurs.
+
+SB 243 3
+49 5. Any person who resides in the county in which a
+50 violation of this section occurs and who is harmed by a
+51 violation of this section may bring a civil action for
+52 damages, injunctive relief, or both against any owner,
+53 operator, lessee, or other person responsible for the
+54 operation or use of a publicly supported facility in
+55 connection with which the violation occurs. Such action
+56 shall be brought in the county where the violation
+57 occurred. In addition to any other civil remedy the court
+58 deems appropriate, the court shall award to a prevailing
+59 plaintiff reasonable attorney's fees and court costs.
+✓

@@ -1,0 +1,451 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 367
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE RUSH.
+0635H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 376.1350, 376.1361, and 376.1364, RSMo, and to enact in lieu thereof four
+new sections relating to the use of artificial intelligence in health insurance utilization
+reviews, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 376.1350, 376.1361, and 376.1364, RSMo, are repealed and four
+2 new sections enacted in lieu thereof, to be known as sections 376.1350, 376.1360, 376.1361,
+3 and 376.1364, to read as follows:
+376.1350. For purposes of sections 376.1350 to [376.1390] 376.1389, the following
+2 terms mean:
+3 (1) "Adverse determination", a determination by a health carrier or a utilization
+4 review entity that an admission, availability of care, continued stay or other health care
+5 service furnished or proposed to be furnished to an enrollee has been reviewed and, based
+6 upon the information provided, does not meet the utilization review entity or health carrier's
+7 requirements for medical necessity, appropriateness, health care setting, level of care or
+8 effectiveness, or are experimental or investigational, and the payment for the requested
+9 service is therefore denied, reduced or terminated;
+10 (2) "Ambulatory review", utilization review of health care services performed or
+11 provided in an outpatient setting;
+12 (3) "Artificial intelligence system", an engineered or machine-based system,
+13 including any algorithm, predictive model, machine learning system, or automated
+14 decision-making software, that processes data to generate predictions, classifications,
+15 recommendations, or decisions;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 367 2
+16 (4) "Case management", a coordinated set of activities conducted for individual
+17 patient management of serious, complicated, protracted or other health conditions;
+18 [(4)] (5) "Certification", a determination by a health carrier or a utilization review
+19 entity that an admission, availability of care, continued stay or other health care service has
+20 been reviewed and, based on the information provided, satisfies the health carrier's
+21 requirements for medical necessity, appropriateness, health care setting, level of care and
+22 effectiveness, and that payment will be made for that health care service provided the patient
+23 is an enrollee of the health benefit plan at the time the service is provided;
+24 [(5)] (6) "Clinical peer", a physician or other health care professional who holds a
+25 nonrestricted license in a state of the United States and in the same or similar specialty as
+26 typically manages the medical condition, procedure or treatment under review;
+27 [(6)] (7) "Clinical review criteria", the written policies, written screening procedures,
+28 drug formularies or lists of covered drugs, determination rules, decision abstracts, clinical
+29 protocols, medical protocols, practice guidelines, and any other criteria or rationale used by
+30 the health carrier or utilization review entity to determine the necessity and appropriateness of
+31 health care services;
+32 [(7)] (8) "Concurrent review", utilization review conducted during a patient's hospital
+33 stay or course of treatment;
+34 [(8)] (9) "Covered benefit" or "benefit", a health care service that an enrollee is
+35 entitled under the terms of a health benefit plan;
+36 [(9)] (10) "Director", the director of the department of commerce and insurance;
+37 [(10)] (11) "Discharge planning", the formal process for determining, prior to
+38 discharge from a facility, the coordination and management of the care that a patient receives
+39 following discharge from a facility;
+40 [(11)] (12) "Drug", any substance prescribed by a licensed health care provider acting
+41 within the scope of the provider's license and that is intended for use in the diagnosis,
+42 mitigation, treatment or prevention of disease. The term includes only those substances that
+43 are approved by the FDA for at least one indication;
+44 [(12)] (13) "Emergency medical condition", the sudden and, at the time, unexpected
+45 onset of a health condition that manifests itself by symptoms of sufficient severity, regardless
+46 of the final diagnosis that is given, that would lead a prudent lay person, possessing an
+47 average knowledge of medicine and health, to believe that immediate medical care is
+48 required, which may include, but shall not be limited to:
+49 (a) Placing the person's health in significant jeopardy;
+50 (b) Serious impairment to a bodily function;
+51 (c) Serious dysfunction of any bodily organ or part;
+52 (d) Inadequately controlled pain; or
+
+HB 367 3
+53 (e) With respect to a pregnant woman who is having contractions:
+54 a. That there is inadequate time to effect a safe transfer to another hospital before
+55 delivery; or
+56 b. That transfer to another hospital may pose a threat to the health or safety of the
+57 woman or unborn child;
+58 [(13)] (14) "Emergency service", a health care item or service furnished or required to
+59 evaluate and treat an emergency medical condition, which may include, but shall not be
+60 limited to, health care services that are provided in a licensed hospital's emergency facility by
+61 an appropriate provider;
+62 [(14)] (15) "Enrollee", a policyholder, subscriber, covered person or other individual
+63 participating in a health benefit plan;
+64 [(15)] (16) "FDA", the federal Food and Drug Administration;
+65 [(16)] (17) "Facility", an institution providing health care services or a health care
+66 setting, including but not limited to hospitals and other licensed inpatient centers, ambulatory
+67 surgical or treatment centers, skilled nursing centers, residential treatment centers, diagnostic,
+68 laboratory and imaging centers, and rehabilitation and other therapeutic health settings;
+69 [(17)] (18) "Grievance", a written complaint submitted by or on behalf of an enrollee
+70 regarding the:
+71 (a) Availability, delivery or quality of health care services, including a complaint
+72 regarding an adverse determination made pursuant to utilization review;
+73 (b) Claims payment, handling or reimbursement for health care services; or
+74 (c) Matters pertaining to the contractual relationship between an enrollee and a health
+75 carrier;
+76 [(18)] (19) "Health benefit plan", a policy, contract, certificate or agreement entered
+77 into, offered or issued by a health carrier to provide, deliver, arrange for, pay for, or reimburse
+78 any of the costs of health care services; except that, health benefit plan shall not include any
+79 coverage pursuant to liability insurance policy, workers' compensation insurance policy, or
+80 medical payments insurance issued as a supplement to a liability policy;
+81 [(19)] (20) "Health care professional", a physician or other health care practitioner
+82 licensed, accredited or certified by the state of Missouri to perform specified health services
+83 consistent with state law;
+84 [(20)] (21) "Health care provider" or "provider", a health care professional or a
+85 facility;
+86 [(21)] (22) "Health care service", a service for the diagnosis, prevention, treatment,
+87 cure or relief of a health condition, illness, injury or disease, including but not limited to the
+88 provision of drugs or durable medical equipment;
+
+HB 367 4
+89 [(22)] (23) "Health carrier", an entity subject to the insurance laws and regulations of
+90 this state that contracts or offers to contract to provide, deliver, arrange for, pay for or
+91 reimburse any of the costs of health care services, including a sickness and accident insurance
+92 company, a health maintenance organization, a nonprofit hospital and health service
+93 corporation, or any other entity providing a plan of health insurance, health benefits or health
+94 services; except that such plan shall not include any coverage pursuant to a liability insurance
+95 policy, workers' compensation insurance policy, or medical payments insurance issued as a
+96 supplement to a liability policy;
+97 [(23)] (24) "Health indemnity plan", a health benefit plan that is not a managed care
+98 plan;
+99 [(24)] (25) "Managed care plan", a health benefit plan that either requires an enrollee
+100 to use, or creates incentives, including financial incentives, for an enrollee to use, health care
+101 providers managed, owned, under contract with or employed by the health carrier;
+102 [(25)] (26) "Participating provider", a provider who, under a contract with the health
+103 carrier or with its contractor or subcontractor, has agreed to provide health care services to
+104 enrollees with an expectation of receiving payment, other than coinsurance, co-payments or
+105 deductibles, directly or indirectly from the health carrier;
+106 [(26)] (27) "Peer-reviewed medical literature", a published scientific study in a
+107 journal or other publication in which original manuscripts have been published only after
+108 having been critically reviewed for scientific accuracy, validity and reliability by unbiased
+109 independent experts, and that has been determined by the International Committee of Medical
+110 Journal Editors to have met the uniform requirements for manuscripts submitted to
+111 biomedical journals or is published in a journal specified by the United States Department of
+112 Health and Human Services pursuant to Section 1861(t)(2)(B) of the Social Security Act (42
+113 U.S.C. Section 1395x), as amended, as acceptable peer-reviewed medical literature. Peer-
+114 reviewed medical literature shall not include publications or supplements to publications that
+115 are sponsored to a significant extent by a pharmaceutical manufacturing company or health
+116 carrier;
+117 [(27)] (28) "Person", an individual, a corporation, a partnership, an association, a joint
+118 venture, a joint stock company, a trust, an unincorporated organization, any similar entity or
+119 any combination of the foregoing;
+120 [(28)] (29) "Prior authorization", a certification made pursuant to a prior authorization
+121 review, or notice as required by a health carrier or utilization review entity prior to the
+122 provision of health care services;
+123 [(29)] (30) "Prior authorization review", utilization review conducted prior to an
+124 admission or a course of treatment, including but not limited to pre-admission review,
+125 pretreatment review, utilization review, and case management;
+
+HB 367 5
+126 [(30)] (31) "Retrospective review", utilization review of medical necessity that is
+127 conducted after services have been provided to a patient, but does not include the review of a
+128 claim that is limited to an evaluation of reimbursement levels, veracity of documentation,
+129 accuracy of coding or adjudication for payment;
+130 [(31)] (32) "Second opinion", an opportunity or requirement to obtain a clinical
+131 evaluation by a provider other than the one originally making a recommendation for a
+132 proposed health service to assess the clinical necessity and appropriateness of the initial
+133 proposed health service;
+134 [(32)] (33) "Stabilize", with respect to an emergency medical condition, that no
+135 material deterioration of the condition is likely to result or occur before an individual may be
+136 transferred;
+137 [(33)] (34) "Standard reference compendia":
+138 (a) The American Hospital Formulary Service-Drug Information; or
+139 (b) The United States Pharmacopoeia-Drug Information;
+140 [(34)] (35) "Utilization review", a set of formal techniques designed to monitor the
+141 use of, or evaluate the clinical necessity, appropriateness, efficacy, or efficiency of, health
+142 care services, procedures, or settings. Techniques may include ambulatory review, prior
+143 authorization review, second opinion, certification, concurrent review, case management,
+144 discharge planning or retrospective review. Utilization review shall not include elective
+145 requests for clarification of coverage;
+146 [(35)] (36) "Utilization review entity", a utilization review agent as defined in section
+147 374.500, or an individual or entity that performs prior authorization reviews for a health
+148 carrier or health care provider. A health carrier or health care provider is a utilization review
+149 entity if it performs prior authorization review.
+376.1360. 1. This section shall be known and may be cited as the "Missouri
+2 Patient Protection from AI-Based Insurance Denials Act".
+3 2. Any health carrier or utilization review entity that uses an artificial
+4 intelligence system for the purpose of utilization review, or that contracts with or
+5 otherwise works through an entity that uses an artificial intelligence system for the
+6 purpose of utilization review, shall:
+7 (1) Ensure that any utilization review decision is not based solely on the output
+8 of the artificial intelligence system;
+9 (2) Conduct ongoing reviews of the performance of the artificial intelligence
+10 system to ensure the system does not create unnecessary delays for medically necessary
+11 treatment;
+
+HB 367 6
+12 (3) Alter the use of the artificial intelligence system in response to any
+13 deficiencies discovered in ongoing reviews conducted under subdivision (2) of this
+14 subsection; and
+15 (4) Develop procedures to ensure that the artificial intelligence system does not
+16 make utilization review decisions under circumstances in which a delay in a decision for
+17 an enrollee could seriously jeopardize the enrollee's health.
+18 3. A health carrier or utilization review entity shall not deny an enrollee a
+19 covered benefit on the basis that the covered benefit is not medically necessary unless a
+20 licensed clinical peer conducts an independent review considering the enrollee's
+21 individual medical history, the treating provider's recommendations, and relevant
+22 clinical documentation. The licensed clinical peer shall not treat any output of an
+23 artificial intelligence system as presumptively valid or defer to such output in lieu of
+24 independent clinical judgment applying generally accepted standards of care.
+25 4. If the output of an artificial intelligence system materially influences a prior
+26 authorization decision, the health carrier shall notify the enrollee and the provider of
+27 the system's role in the decision.
+28 5. A health carrier shall maintain records of adverse utilization review decisions
+29 documenting any use of an artificial intelligence system and the identities and
+30 qualifications of any health care professional involved in the review. The records shall
+31 be maintained for the length of time required by rule.
+32 6. (1) If the director determines that a health carrier has engaged, is engaging,
+33 or has taken a substantial step toward engaging in an act, practice, omission, or course
+34 of business constituting a violation of this section or a rule adopted or order issued in
+35 accordance with this section or that a person has materially aided or is materially aiding
+36 an act, practice, omission, or course of business constituting a violation of this section or
+37 a rule adopted or order issued in accordance with this section, the director may issue
+38 such administrative orders as authorized under section 374.046.
+39 (2) If the director believes that a health carrier has engaged, is engaging, or has
+40 taken a substantial step toward engaging in an act, practice, omission, or course of
+41 business constituting a violation of this section or a rule adopted or order issued in
+42 accordance with this section or that a person has materially aided or is materially aiding
+43 an act, practice, omission, or course of business constituting a violation of this section or
+44 a rule adopted or order issued in accordance with this section, the director may
+45 maintain a civil action for relief authorized under section 374.048.
+46 (3) A violation of this section is a level four violation under section 374.049.
+47 7. The director may promulgate all necessary rules and regulations for the
+48 administration of this section. Any rule or portion of a rule, as that term is defined in
+
+HB 367 7
+49 section 536.010, that is created under the authority delegated in this section shall
+50 become effective only if it complies with and is subject to all of the provisions of chapter
+51 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+52 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+53 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+54 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+55 adopted after August 28, 2027, shall be invalid and void.
+376.1361. 1. A utilization review program shall use documented clinical review
+2 criteria that are based on sound clinical evidence and are evaluated periodically to assure
+3 ongoing efficacy. A health carrier may develop its own clinical review criteria, or it may
+4 purchase or license clinical review criteria from qualified vendors. A health carrier shall
+5 make available its clinical review criteria upon request by either the director of the
+6 department of health and senior services or the director of the department of commerce and
+7 insurance.
+8 2. Any medical director who administers the utilization review program or oversees
+9 the review decisions shall be a qualified health care professional licensed in the state of
+10 Missouri. A licensed clinical peer shall evaluate the clinical appropriateness of adverse
+11 determinations. Any use of an artificial intelligence system in utilization review decisions
+12 shall be subject to the requirements of section 376.1360.
+13 3. A health carrier shall issue utilization review decisions in a timely manner pursuant
+14 to the requirements of sections 376.1363, 376.1365 and 376.1367. A health carrier shall
+15 obtain all information required to make a utilization review decision, including pertinent
+16 clinical information. A health carrier shall have a process to ensure that utilization reviewers
+17 apply clinical review criteria consistently.
+18 4. A health carrier's data systems shall be sufficient to support utilization review
+19 program activities and to generate management reports to enable the health carrier to monitor
+20 and manage health care services effectively.
+21 5. If a health carrier delegates any utilization review activities to a utilization review
+22 organization, the health carrier shall maintain adequate oversight, which shall include:
+23 (1) A written description of the utilization review organization's activities and
+24 responsibilities, including reporting requirements;
+25 (2) Evidence of formal approval of the utilization review organization program by the
+26 health carrier; and
+27 (3) A process by which the health carrier evaluates the performance of the utilization
+28 review organization.
+29 6. The health carrier shall coordinate the utilization review program with other
+30 medical management activities conducted by the carrier, such as quality assurance,
+
+HB 367 8
+31 credentialing, provider contracting, data reporting, grievance procedures, processes for
+32 accessing member satisfaction and risk management.
+33 7. A health carrier shall provide enrollees and participating providers with timely
+34 access to its review staff by a toll-free number.
+35 8. When conducting utilization review, the health carrier shall collect only the
+36 information necessary to certify the admission, procedure or treatment, length of stay,
+37 frequency and duration of services.
+38 9. Compensation to persons providing utilization review services for a health carrier
+39 shall not contain direct or indirect incentives for such persons to make medically
+40 inappropriate review decisions. Compensation to any such persons may not be directly or
+41 indirectly based on the quantity or type of adverse determinations rendered.
+42 10. A health carrier shall permit enrollees or a provider on behalf of an enrollee to
+43 appeal for the coverage of medically necessary pharmaceutical prescriptions and durable
+44 medical equipment as part of the health carriers' utilization review process.
+45 11. (1) This subsection shall apply to:
+46 (a) Any health benefit plan that is issued, amended, delivered or renewed on or after
+47 January 1, 1998, and provides coverage for drugs; or
+48 (b) Any person making a determination regarding payment or reimbursement for a
+49 prescription drug pursuant to such plan.
+50 (2) A health benefit plan that provides coverage for drugs shall provide coverage for
+51 any drug prescribed to treat an indication so long as the drug has been approved by the FDA
+52 for at least one indication, if the drug is recognized for treatment of the covered indication in
+53 one of the standard reference compendia or in substantially accepted peer-reviewed medical
+54 literature and deemed medically appropriate.
+55 (3) This section shall not be construed to require coverage for a drug when the FDA
+56 has determined its use to be contraindicated for treatment of the current indication.
+57 (4) A drug use that is covered pursuant to subsection 1 of this section shall not be
+58 denied coverage based on a "medical necessity" requirement except for a reason that is
+59 unrelated to the legal status of the drug use.
+60 (5) Any drug or service furnished in a research trial, if the sponsor of the research trial
+61 furnishes such drug or service without charge to any participant in the research trial, shall not
+62 be subject to coverage pursuant to subsection 1 of this section.
+63 (6) Nothing in this section shall require payment for nonformulary drugs, except that
+64 the state may exclude or otherwise restrict coverage of a covered outpatient drug from
+65 Medicaid programs as specified in the Social Security Act, Section 1927(d)(1)(B).
+
+HB 367 9
+66 12. A carrier shall issue a confirmation number to an enrollee when the health carrier,
+67 acting through a participating provider or other authorized representative, authorizes the
+68 provision of health care services.
+69 13. If an authorized representative of a health carrier authorizes the provision of
+70 health care services, the health carrier shall not subsequently retract its authorization after the
+71 health care services have been provided, or reduce payment for an item or service furnished in
+72 reliance on approval, unless
+73 (1) Such authorization is based on a material misrepresentation or omission about the
+74 treated person's health condition or the cause of the health condition; or
+75 (2) The health benefit plan terminates before the health care services are provided; or
+76 (3) The covered person's coverage under the health benefit plan terminates before the
+77 health care services are provided.
+376.1364. 1. Any utilization review entity performing prior authorization review
+2 shall provide a unique confirmation number to a provider upon receipt from that provider of a
+3 request for prior authorization. Except as otherwise requested by the provider in writing,
+4 unique confirmation numbers shall be transmitted or otherwise communicated through the
+5 same medium through which the requests for prior authorization were made.
+6 2. (1) No later than January 1, 2021, utilization review entities shall accept and
+7 respond to requests for prior authorization of drug benefits through a secure electronic
+8 transmission using the National Council for Prescription [Drugs] Drug Programs SCRIPT
+9 Standard Version 2017071 or a backwards-compatible successor adopted by the United States
+10 Department of Health and Human Services. For purposes of this subdivision, facsimile,
+11 proprietary payer portals, and electronic forms shall not be considered electronic
+12 transmission.
+13 (2) Beginning July 1, 2028, health carriers shall establish and maintain an online
+14 process that:
+15 (a) Links directly to all e-prescribing systems and electronic health record systems
+16 that utilize the National Council for Prescription Drug Programs SCRIPT standard and the
+17 National Council for Prescription Drug Programs [Real Time] Real-Time Prescription
+18 Benefit Standard;
+19 (b) Can accept electronic prior authorization requests from a health care provider;
+20 (c) Can approve electronic prior authorization requests:
+21 a. For which no additional information is needed by the carrier to process the prior
+22 authorization requests;
+23 b. For which no clinical review is required; and
+24 c. That meet the carrier's criteria for approval;
+
+HB 367 10
+25 (d) Links directly to real time patient out-of-pocket costs for the prescription drug,
+26 considering copayment and deductible; and
+27 (e) Otherwise meets the requirements of this subsection.
+28 (3) No carrier shall:
+29 (a) Impose a fee or charge on any person for accessing the online process as required
+30 by subdivision (2) of this subsection; or
+31 (b) Access, absent provider consent, provider data through the online process other
+32 than for the enrollee.
+33 (4) No later than July 1, 2028, a carrier shall provide contact information of any third-
+34 party vendor or other entity the carrier will use to meet the requirements of subdivision (2) of
+35 this subsection to any provider that requests such information. A carrier that posts such
+36 contact information on its website shall be considered to have met the requirements of this
+37 subdivision.
+38 (5) After July 1, 2028, a carrier that fails to implement and maintain an online process
+39 for prior authorization of prescription drugs in accordance with subdivisions (2) to (4) of this
+40 subsection shall not require providers to obtain prior authorization for prescription drugs,
+41 except as may be specified by the department of commerce and insurance by rule.
+42 3. No later than January 1, 2021, utilization review entities shall accept and respond
+43 to requests for prior authorization of health care services and mental health services
+44 electronically. For purposes of this subsection, facsimile, proprietary payer portals, and
+45 electronic forms shall not be considered electronic transmission.
+46 4. By January 1, 2028, health carriers and utilization review entities shall implement
+47 and maintain a prior authorization application programming interface (API) that conforms
+48 with 45 CFR 156.221(c)(2) through (4), (d), and (e) and the standards in 45 CFR 170.215(a)
+49 (1), (b)(1)(i), and (c)(1) to respond to requests for prior authorization for health care services,
+50 excluding prescription drugs. If a health carrier cannot implement the prior authorization API
+51 by January 1, 2028, the health carrier shall provide written notice to the department
+52 requesting an extension, accompanied by a documented plan to come into compliance.
+53 5. By January 1, 2028, an enrollee's health care provider may use the prior
+54 authorization API, as described in subsection 4 of this section, to submit requests for prior
+55 authorization for health care services, excluding prescription drugs. A health carrier shall
+56 accept prior authorization requests submitted through the prior authorization API.
+57 6. For contracts between health carriers and participating health care providers
+58 entered into or renewed on or after January 1, 2028, a health carrier may include a provision
+59 that requires health care providers to submit prior authorization requests using the application
+60 programming interface described in subsection 4 of this section. If a participating health care
+
+HB 367 11
+61 provider fails to utilize the prior authorization API to submit requests, cost-sharing for which
+62 the enrollee would have otherwise been responsible shall not be affected.
+63 7. For plan years beginning on or after January 1, 2027, a health carrier using prior
+64 authorization shall make statistics available regarding prior authorization approvals and
+65 denials for health care services, excluding drugs, on its website in a readily accessible format.
+66 Health carriers shall submit the uniform resource locator (URL) for the website location
+67 where such statistics are posted to the department, and the department shall publish the
+68 website locations in a central location on the department's website. The statistics shall be
+69 updated each year thereafter, no later than June thirtieth, and shall include all the following
+70 information:
+71 (1) The percentage of standard prior authorization requests that were approved,
+72 aggregated for all health care services;
+73 (2) The percentage of standard prior authorization requests that were denied,
+74 aggregated for all health care services;
+75 (3) The percentage of prior authorization requests that were approved after appeal,
+76 aggregated for all health care services;
+77 (4) The percentage of prior authorization requests for which the time frame for review
+78 was extended, and the request was approved, aggregated for all health care services;
+79 (5) The percentage of expedited prior authorization requests that were approved,
+80 aggregated for all health care services;
+81 (6) The percentage of expedited prior authorization requests that were denied,
+82 aggregated for all health care services;
+83 (7) The average and median time that elapsed between the submission of a request
+84 and a determination by the health carrier for standard prior authorization, aggregated for all
+85 health care services;
+86 (8) The average and median time that elapsed between the submission of a request
+87 and a decision by the health carrier for expedited prior authorizations, aggregated for all
+88 health care services; [and]
+89 (9) The statistics required in subdivisions (1) to (8) of this subsection
+90 disaggregated by whether the prior authorization decision was made with the
+91 assistance of an artificial intelligence system; and
+92 (10) Any other information as the department determines appropriate.
+93 8. Every health carrier in this state offering a health benefit plan with a managed care
+94 component shall report annually to the department, in a manner specified by the department, a
+95 complete list of the health care services, excluding drugs, for which prior authorization is
+96 required, including for services where prior authorization is performed by the health carrier's
+97 utilization review entity.
+
+HB 367 12
+98 9. Health carriers shall reduce the scope of claims subject to prior authorizations. To
+99 promote consistency among carriers, the department shall review the reports submitted under
+100 subsections 8 and 10 of this section and compile an annual report to be published on the
+101 department's website no later than October first of each year.
+102 10. No later than May 31, 2028, and annually thereafter, every health carrier in this
+103 state offering a health benefit plan with a managed care component shall report to the
+104 department, in a manner specified by the department, aggregated data related to the following
+105 practices and experience of the health carrier for the prior plan year for health care services
+106 submitted for payment, excluding drugs:
+107 (1) The number of prior authorization requests;
+108 (2) The number of prior authorization requests approved;
+109 (3) The number of prior authorization requests denied;
+110 (4) The number of prior authorization requests for mental health services, behavioral
+111 health benefits, and substance use disorders;
+112 (5) The number of prior authorization requests for mental health services, behavioral
+113 health benefits, and substance use disorders denied;
+114 (6) The number of prior authorization requests for mental health services, behavioral
+115 health benefits, and substance use disorders approved;
+116 (7) The number of prior authorization appeals received;
+117 (8) The number of adverse determinations reversed on appeal;
+118 (9) The ten health care services or mental health services that were most frequently
+119 denied through prior authorization;
+120 (10) The most frequent, but no fewer than five, reasons prior authorization requests
+121 were denied; and
+122 (11) The number of claims for health care services or mental health services that were
+123 examined through a postservice utilization review process.
+�

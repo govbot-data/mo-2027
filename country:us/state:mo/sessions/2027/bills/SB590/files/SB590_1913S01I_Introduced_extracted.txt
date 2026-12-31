@@ -1,0 +1,495 @@
+Title: 
+Official Title: 
+Source: versions - 1913S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 590
+104TH GENERAL ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+1913S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 67.1360 and 94.900, RSMo, and to enact in lieu thereof two new sections
+relating to local sales taxes.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+Section A. Sections 67.1360 and 94.900, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 67.1360 and 94.900, to read as follows:
+67.1360. 1. The governing body of the following
+2 cities and counties may impose a tax as provided in this
+3 section:
+4 (1) A city with a population of more than seven
+5 thousand and less than seven thousand five hundred;
+6 (2) A county with a population of over nine thousand
+7 six hundred and less than twelve thousand which has a total
+8 assessed valuation of at least sixty-three million dollars,
+9 if the county submits the issue to the voters of such county
+10 prior to January 1, 2003;
+11 (3) A third class city which is the county seat of a
+12 county of the third classification without a township form
+13 of government with a population of at least twenty-five
+14 thousand but not more than thirty thousand inhabitants;
+15 (4) Any fourth class city having, according to the
+16 last federal decennial census, a population of more than one
+17 thousand eight hundred fifty inhabitants but less than one
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 590 2
+18 thousand nine hundred fifty inhabitants in a county of the
+19 first classification with a charter form of government and
+20 having a population of greater than six hundred thousand but
+21 less than nine hundred thousand inhabitants;
+22 (5) Any city having a population of more than three
+23 thousand but less than eight thousand inhabitants in a
+24 county of the fourth classification having a population of
+25 greater than forty-eight thousand inhabitants;
+26 (6) Any city having a population of less than two
+27 hundred fifty inhabitants in a county of the fourth
+28 classification having a population of greater than forty-
+29 eight thousand inhabitants;
+30 (7) Any fourth class city having a population of more
+31 than two thousand five hundred but less than three thousand
+32 inhabitants in a county of the third classification having a
+33 population of more than twenty-five thousand but less than
+34 twenty-seven thousand inhabitants;
+35 (8) Any third class city with a population of more
+36 than three thousand two hundred but less than three thousand
+37 three hundred located in a county of the third
+38 classification having a population of more than thirty-five
+39 thousand but less than thirty-six thousand;
+40 (9) Any county of the second classification without a
+41 township form of government and a population of less than
+42 thirty thousand;
+43 (10) Any city of the fourth class in a county of the
+44 second classification without a township form of government
+45 and a population of less than thirty thousand;
+46 (11) Any county of the third classification with a
+47 township form of government and a population of at least
+48 twenty-eight thousand but not more than thirty thousand;
+
+SB 590 3
+49 (12) Any city of the fourth class with a population of
+50 more than one thousand eight hundred but less than two
+51 thousand in a county of the third classification with a
+52 township form of government and a population of at least
+53 twenty-eight thousand but not more than thirty thousand;
+54 (13) Any city of the third class with a population of
+55 more than seven thousand two hundred but less than seven
+56 thousand five hundred within a county of the third
+57 classification with a population of more than twenty-one
+58 thousand but less than twenty-three thousand;
+59 (14) Any fourth class city having a population of more
+60 than two thousand eight hundred but less than three thousand
+61 one hundred inhabitants in a county of the third
+62 classification with a township form of government having a
+63 population of more than eight thousand four hundred but less
+64 than nine thousand inhabitants;
+65 (15) Any fourth class city with a population of more
+66 than four hundred seventy but less than five hundred twenty
+67 inhabitants located in a county of the third classification
+68 with a population of more than fifteen thousand nine hundred
+69 but less than sixteen thousand inhabitants;
+70 (16) Any third class city with a population of more
+71 than three thousand eight hundred but less than four
+72 thousand inhabitants located in a county of the third
+73 classification with a population of more than fifteen
+74 thousand nine hundred but less than sixteen thousand
+75 inhabitants;
+76 (17) Any fourth class city with a population of more
+77 than four thousand three hundred but less than four thousand
+78 five hundred inhabitants located in a county of the third
+79 classification without a township form of government with a
+
+SB 590 4
+80 population greater than sixteen thousand but less than
+81 sixteen thousand two hundred inhabitants;
+82 (18) Any fourth class city with a population of more
+83 than two thousand four hundred but less than two thousand
+84 six hundred inhabitants located in a county of the first
+85 classification without a charter form of government with a
+86 population of more than fifty-five thousand but less than
+87 sixty thousand inhabitants;
+88 (19) Any fourth class city with a population of more
+89 than two thousand five hundred but less than two thousand
+90 six hundred inhabitants located in a county of the third
+91 classification with a population of more than nineteen
+92 thousand one hundred but less than nineteen thousand two
+93 hundred inhabitants;
+94 (20) Any county of the third classification without a
+95 township form of government with a population greater than
+96 sixteen thousand but less than sixteen thousand two hundred
+97 inhabitants;
+98 (21) Any county of the second classification with a
+99 population of more than forty-four thousand but less than
+100 fifty thousand inhabitants;
+101 (22) Any third class city with a population of more
+102 than nine thousand five hundred but less than nine thousand
+103 seven hundred inhabitants located in a county of the first
+104 classification without a charter form of government and with
+105 a population of more than one hundred ninety-eight thousand
+106 but less than one hundred ninety-eight thousand two hundred
+107 inhabitants;
+108 (23) Any city of the fourth classification with more
+109 than five thousand two hundred but less than five thousand
+110 three hundred inhabitants located in a county of the third
+111 classification without a township form of government and
+
+SB 590 5
+112 with more than twenty-four thousand five hundred but less
+113 than twenty-four thousand six hundred inhabitants;
+114 (24) Any third class city with a population of more
+115 than nineteen thousand nine hundred but less than twenty
+116 thousand in a county of the first classification without a
+117 charter form of government and with a population of more
+118 than one hundred ninety-eight thousand but less than one
+119 hundred ninety-eight thousand two hundred inhabitants;
+120 (25) Any city of the fourth classification with more
+121 than two thousand six hundred but less than two thousand
+122 seven hundred inhabitants located in any county of the third
+123 classification without a township form of government and
+124 with more than fifteen thousand three hundred but less than
+125 fifteen thousand four hundred inhabitants;
+126 (26) Any county of the third classification without a
+127 township form of government and with more than fourteen
+128 thousand nine hundred but less than fifteen thousand
+129 inhabitants;
+130 (27) Any city of the fourth classification with more
+131 than five thousand four hundred but fewer than five thousand
+132 five hundred inhabitants and located in more than one county;
+133 (28) Any city of the fourth classification with more
+134 than six thousand three hundred but fewer than six thousand
+135 five hundred inhabitants and located in more than one county
+136 through the creation of a tourism district which may
+137 include, in addition to the geographic area of such city,
+138 the area encompassed by the portion of the school district,
+139 located within a county of the first classification with
+140 more than ninety-three thousand eight hundred but fewer than
+141 ninety-three thousand nine hundred inhabitants, having an
+142 average daily attendance for school year 2005-06 between one
+143 thousand eight hundred and one thousand nine hundred;
+
+SB 590 6
+144 (29) Any city of the fourth classification with more
+145 than seven thousand seven hundred but less than seven
+146 thousand eight hundred inhabitants located in a county of
+147 the first classification with more than ninety-three
+148 thousand eight hundred but less than ninety-three thousand
+149 nine hundred inhabitants;
+150 (30) Any city of the fourth classification with more
+151 than two thousand nine hundred but less than three thousand
+152 inhabitants located in a county of the first classification
+153 with more than seventy-three thousand seven hundred but less
+154 than seventy-three thousand eight hundred inhabitants;
+155 (31) Any city of the third classification with more
+156 than nine thousand three hundred but less than nine thousand
+157 four hundred inhabitants;
+158 (32) Any city of the fourth classification with more
+159 than three thousand eight hundred but fewer than three
+160 thousand nine hundred inhabitants and located in any county
+161 of the first classification with more than thirty-nine
+162 thousand seven hundred but fewer than thirty-nine thousand
+163 eight hundred inhabitants;
+164 (33) Any city of the fourth classification with more
+165 than one thousand eight hundred but fewer than one thousand
+166 nine hundred inhabitants and located in any county of the
+167 first classification with more than one hundred thirty-five
+168 thousand four hundred but fewer than one hundred thirty-five
+169 thousand five hundred inhabitants;
+170 (34) Any county of the third classification without a
+171 township form of government and with more than twelve
+172 thousand one hundred but fewer than twelve thousand two
+173 hundred inhabitants;
+174 (35) Any city of the fourth classification with more
+175 than three thousand eight hundred but fewer than four
+
+SB 590 7
+176 thousand inhabitants and located in more than one county;
+177 provided, however, that motels owned by not-for-profit
+178 organizations are exempt;
+179 (36) Any city of the fourth classification with more
+180 than five thousand but fewer than five thousand five hundred
+181 inhabitants and located in any county with a charter form of
+182 government and with more than two hundred thousand but fewer
+183 than three hundred fifty thousand inhabitants; [or]
+184 (37) Any city with more than four thousand but fewer
+185 than five thousand five hundred inhabitants and located in
+186 any county of the fourth classification with more than
+187 thirty thousand but fewer than forty-two thousand
+188 inhabitants;
+189 (38) Any city with more than four thousand four
+190 hundred but fewer than four thousand nine hundred
+191 inhabitants and that is the county seat of a county with
+192 more than thirty thousand but fewer than thirty-five
+193 thousand inhabitants;
+194 (39) Any city with more than five thousand six hundred
+195 but fewer than six thousand three hundred inhabitants and
+196 that is the county seat of a county with more than twenty-
+197 two thousand but fewer than twenty-five thousand
+198 inhabitants; or
+199 (40) Any city with more than two thousand one hundred
+200 fifty but fewer than two thousand four hundred inhabitants
+201 and located in a county with more than thirty thousand but
+202 fewer than thirty-five thousand inhabitants and with a
+203 county seat with more than three thousand eight hundred but
+204 fewer than six thousand inhabitants.
+205 2. The governing body of any city or county listed in
+206 subsection 1 of this section may impose a tax on the charges
+207 for all sleeping rooms paid by the transient guests of
+
+SB 590 8
+208 hotels, motels, bed and breakfast inns, and campgrounds and
+209 any docking facility that rents slips to recreational boats
+210 that are used by transients for sleeping, which shall be at
+211 least two percent but not more than five percent per
+212 occupied room per night, except that such tax shall not
+213 become effective unless the governing body of the city or
+214 county submits to the voters of the city or county at a
+215 state general, primary, or special election, a proposal to
+216 authorize the governing body of the city or county to impose
+217 a tax pursuant to the provisions of this section and section
+218 67.1362. The tax authorized by this section and section
+219 67.1362 shall be in addition to any charge paid to the owner
+220 or operator and shall be in addition to any and all taxes
+221 imposed by law and the proceeds of such tax shall be used by
+222 the city or county solely for funding the promotion of
+223 tourism. Such tax shall be stated separately from all other
+224 charges and taxes.
+94.900. 1. (1) The governing body of the following
+2 cities may impose a tax as provided in this section:
+3 (a) Any city of the third classification with more
+4 than ten thousand eight hundred but less than ten thousand
+5 nine hundred inhabitants located at least partly within a
+6 county of the first classification with more than one
+7 hundred eighty-four thousand but less than one hundred
+8 eighty-eight thousand inhabitants;
+9 (b) Any city of the fourth classification with more
+10 than four thousand five hundred but fewer than five thousand
+11 inhabitants;
+12 (c) Any city of the fourth classification with more
+13 than eight thousand nine hundred but fewer than nine
+14 thousand inhabitants;
+
+SB 590 9
+15 (d) Any home rule city with more than forty-eight
+16 thousand but fewer than forty-nine thousand inhabitants;
+17 (e) Any home rule city with more than seventy-three
+18 thousand but fewer than seventy-five thousand inhabitants;
+19 (f) Any city of the fourth classification with more
+20 than thirteen thousand five hundred but fewer than sixteen
+21 thousand inhabitants;
+22 (g) Any city of the fourth classification with more
+23 than seven thousand but fewer than eight thousand
+24 inhabitants;
+25 (h) Any city of the fourth classification with more
+26 than four thousand but fewer than four thousand five hundred
+27 inhabitants and located in any county of the first
+28 classification with more than one hundred fifty thousand but
+29 fewer than two hundred thousand inhabitants;
+30 (i) Any city of the third classification with more
+31 than thirteen thousand but fewer than fifteen thousand
+32 inhabitants and located in any county of the third
+33 classification without a township form of government and
+34 with more than thirty-three thousand but fewer than thirty-
+35 seven thousand inhabitants;
+36 (j) Any city of the fourth classification with more
+37 than three thousand but fewer than three thousand three
+38 hundred inhabitants and located in any county of the third
+39 classification without a township form of government and
+40 with more than eighteen thousand but fewer than twenty
+41 thousand inhabitants and that is not the county seat of such
+42 county;
+43 (k) Any city with more than ten thousand but fewer
+44 than eleven thousand inhabitants and partially located in a
+45 county with more than two hundred thirty thousand but fewer
+46 than two hundred sixty thousand inhabitants;
+
+SB 590 10
+47 (l) Any city with more than four thousand nine hundred
+48 but fewer than five thousand six hundred inhabitants and
+49 located in a county with more than thirty thousand but fewer
+50 than thirty-five thousand inhabitants;
+51 (m) Any city with more than twelve thousand five
+52 hundred but fewer than fourteen thousand inhabitants and
+53 that is the county seat of a county with more than twenty-
+54 two thousand but fewer than twenty-five thousand inhabitants;
+55 (n) Any village with more than four hundred thirty but
+56 fewer than four hundred eighty inhabitants and partially
+57 located in a county with more than forty thousand but fewer
+58 than fifty thousand inhabitants and with a county seat with
+59 more than two thousand but fewer than six thousand
+60 inhabitants;
+61 (o) Any city with more than sixteen thousand but fewer
+62 than eighteen thousand inhabitants and located in more than
+63 one county;
+64 (p) Any city with more than twelve thousand five
+65 hundred but fewer than fourteen thousand inhabitants and
+66 located in a county with more than twenty-two thousand but
+67 fewer than twenty-five thousand inhabitants and with a
+68 county seat with more than nine hundred but fewer than one
+69 thousand four hundred inhabitants;
+70 (q) Any city with more than fifty-one thousand but
+71 fewer than fifty-eight thousand inhabitants and located in
+72 more than one county;
+73 (r) Any city with more than eight thousand but fewer
+74 than nine thousand inhabitants and that is the county seat
+75 of a county with more than nineteen thousand but fewer than
+76 twenty-two thousand inhabitants; [or]
+77 (s) Any city with more than one hundred sixty-five but
+78 fewer than one hundred eighty-five inhabitants and located
+
+SB 590 11
+79 in a county with more than eleven thousand but fewer than
+80 twelve thousand five hundred inhabitants and with a county
+81 seat with more than four thousand but fewer than five
+82 thousand inhabitants; [or]
+83 (t) Any city with more than two thousand one hundred
+84 fifty but fewer than two thousand four hundred inhabitants
+85 and located in a county with more than seven hundred
+86 thousand but fewer than eight hundred thousand inhabitants;
+87 (u) Any city with more than four thousand four hundred
+88 but fewer than four thousand nine hundred inhabitants and
+89 that is the county seat of a county with more than thirty
+90 thousand but fewer than thirty-five thousand inhabitants;
+91 (v) Any city with more than five thousand six hundred
+92 but fewer than six thousand three hundred inhabitants and
+93 that is the county seat of a county with more than twenty-
+94 two thousand but fewer than twenty-five thousand
+95 inhabitants; or
+96 (w) Any city with more than two thousand one hundred
+97 fifty but fewer than two thousand four hundred inhabitants
+98 and located in a county with more than thirty thousand but
+99 fewer than thirty-five thousand inhabitants and with a
+100 county seat with more than three thousand eight hundred but
+101 fewer than six thousand inhabitants.
+102 (2) The governing body of any city listed in
+103 subdivision (1) of this subsection is hereby authorized to
+104 impose, by ordinance or order, a sales tax in the amount of
+105 up to one-half of one percent on all retail sales made in
+106 such city which are subject to taxation under the provisions
+107 of sections 144.010 to 144.525 for the purpose of improving
+108 the public safety for such city, which shall be limited to
+109 expenditures on equipment, salaries and benefits, and
+110 facilities for police, fire and emergency medical providers.
+
+SB 590 12
+111 The tax authorized by this section shall be in addition to
+112 any and all other sales taxes allowed by law, except that no
+113 ordinance or order imposing a sales tax pursuant to the
+114 provisions of this section shall be effective unless the
+115 governing body of the city submits to the voters of the
+116 city, at a county or state general, primary or special
+117 election, a proposal to authorize the governing body of the
+118 city to impose a tax.
+119 2. If the proposal submitted involves only
+120 authorization to impose the tax authorized by this section,
+121 the ballot of submission shall contain, but need not be
+122 limited to, the following language:
+123 Shall the city of _________ (city's name)
+124 impose a citywide sales tax of _________
+125 (insert amount) for the purpose of improving
+126 the public safety of the city?
+127 ☐ YES ☐ NO
+128 If you are in favor of the question, place an
+129 “X” in the box opposite “YES”. If you are
+130 opposed to the question, place an “X” in the
+131 box opposite “NO”.
+132 If a majority of the votes cast on the proposal by the
+133 qualified voters voting thereon are in favor of the proposal
+134 submitted pursuant to this subsection, then the ordinance or
+135 order and any amendments thereto shall be in effect on the
+136 first day of the second calendar quarter after the director
+137 of revenue receives notification of adoption of the local
+138 sales tax. If a proposal receives less than the required
+139 majority, then the governing body of the city shall have no
+140 power to impose the sales tax herein authorized unless and
+141 until the governing body of the city shall again have
+142 submitted another proposal to authorize the governing body
+
+SB 590 13
+143 of the city to impose the sales tax authorized by this
+144 section and such proposal is approved by the required
+145 majority of the qualified voters voting thereon. However,
+146 in no event shall a proposal pursuant to this section be
+147 submitted to the voters sooner than twelve months from the
+148 date of the last proposal pursuant to this section.
+149 3. All revenue received by a city from the tax
+150 authorized under the provisions of this section shall be
+151 deposited in a special trust fund and shall be used solely
+152 for improving the public safety for such city for so long as
+153 the tax shall remain in effect.
+154 4. Once the tax authorized by this section is
+155 abolished or is terminated by any means, all funds remaining
+156 in the special trust fund shall be used solely for improving
+157 the public safety for the city. Any funds in such special
+158 trust fund which are not needed for current expenditures may
+159 be invested by the governing body in accordance with
+160 applicable laws relating to the investment of other city
+161 funds.
+162 5. All sales taxes collected by the director of the
+163 department of revenue under this section on behalf of any
+164 city, less one percent for cost of collection which shall be
+165 deposited in the state's general revenue fund after payment
+166 of premiums for surety bonds as provided in section 32.087,
+167 shall be deposited in a special trust fund, which is hereby
+168 created, to be known as the "City Public Safety Sales Tax
+169 Trust Fund". The moneys in the trust fund shall not be
+170 deemed to be state funds and shall not be commingled with
+171 any funds of the state. The provisions of section 33.080 to
+172 the contrary notwithstanding, money in this fund shall not
+173 be transferred and placed to the credit of the general
+174 revenue fund. The director of the department of revenue
+
+SB 590 14
+175 shall keep accurate records of the amount of money in the
+176 trust and which was collected in each city imposing a sales
+177 tax pursuant to this section, and the records shall be open
+178 to the inspection of officers of the city and the public.
+179 Not later than the tenth day of each month the director of
+180 the department of revenue shall distribute all moneys
+181 deposited in the trust fund during the preceding month to
+182 the city which levied the tax; such funds shall be deposited
+183 with the city treasurer of each such city, and all
+184 expenditures of funds arising from the trust fund shall be
+185 by an appropriation act to be enacted by the governing body
+186 of each such city. Expenditures may be made from the fund
+187 for any functions authorized in the ordinance or order
+188 adopted by the governing body submitting the tax to the
+189 voters.
+190 6. The director of the department of revenue may make
+191 refunds from the amounts in the trust fund and credited to
+192 any city for erroneous payments and overpayments made, and
+193 may redeem dishonored checks and drafts deposited to the
+194 credit of such cities. If any city abolishes the tax, the
+195 city shall notify the director of the department of revenue
+196 of the action at least ninety days prior to the effective
+197 date of the repeal and the director of the department of
+198 revenue may order retention in the trust fund, for a period
+199 of one year, of two percent of the amount collected after
+200 receipt of such notice to cover possible refunds or
+201 overpayment of the tax and to redeem dishonored checks and
+202 drafts deposited to the credit of such accounts. After one
+203 year has elapsed after the effective date of abolition of
+204 the tax in such city, the director of the department of
+205 revenue shall remit the balance in the account to the city
+206 and close the account of that city. The director of the
+
+SB 590 15
+207 department of revenue shall notify each city of each
+208 instance of any amount refunded or any check redeemed from
+209 receipts due the city.
+210 7. Except as modified in this section, all provisions
+211 of sections 32.085 and 32.087 shall apply to the tax imposed
+212 pursuant to this section.
+213 8. If any city in subsection 1 of this section enacts
+214 the tax authorized in this section, the city shall budget an
+215 amount to public safety that is no less than the amount
+216 budgeted in the year immediately preceding the enactment of
+217 the tax. The revenue from the tax shall supplement and not
+218 replace amounts budgeted by the city.
+

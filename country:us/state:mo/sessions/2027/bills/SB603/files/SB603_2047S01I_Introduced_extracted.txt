@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - 2047S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 603
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR VOGEL.
+2047S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 448.4-109, RSMo, and to enact in lieu thereof one new section relating to
+condominium resale certificates.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 448.4-109, RSMo, is repealed and one
+2 new section enacted in lieu thereof, to be known as section
+3 448.4-109, to read as follows:
+1 448.4-109. 1. Except in the case of a sale where
+2 delivery of an original sale certificate is required, or
+3 unless exempt under subsection 2 of section 448.4-101, a
+4 unit owner shall furnish to a purchaser within no more than
+5 ten calendar days of receipt of a request before execution
+6 of any contract for sale of a unit, or otherwise before
+7 conveyance, a resale certificate containing: a copy of the
+8 declaration, other than the plats and plans; the bylaws; and
+9 the rules or regulations of the association. Such resale
+10 certificate shall disclose:
+11 (1) The effect on the proposed disposition of any
+12 right of first refusal or other restraint on the free
+13 alienability of the unit;
+14 (2) The amount of the monthly common expense
+15 assessment and any unpaid common expense or special
+16 assessment currently due and payable from the selling unit
+17 owner;
+
+SB 603 2
+18 (3) Any other fees payable by unit owners;
+19 (4) Any capital expenditures anticipated by the
+20 association for the current and two next succeeding fiscal
+21 years;
+22 (5) The amount of any reserves for capital
+23 expenditures and of any portions of those reserves
+24 designated by the association for any specified projects;
+25 (6) The most recent regularly prepared balance sheet
+26 and income and expense statement, if any, of the association;
+27 (7) The current operating budget of the association;
+28 (8) A statement of any unsatisfied judgments against
+29 the association and the status of any pending suits in which
+30 the association is a defendant;
+31 (9) A statement describing any insurance coverage
+32 provided for the benefit of unit owners;
+33 (10) A statement as to whether the executive board has
+34 knowledge that any alterations or improvements to the unit
+35 or to the limited common elements assigned thereto violate
+36 any provision of the declaration; and
+37 (11) A statement of the remaining term of any
+38 leasehold estate affecting the condominium and the
+39 provisions governing any extension or renewal thereof.
+40 2. The association, within ten days after a request by
+41 a unit owner, shall furnish a certificate containing the
+42 information necessary to enable the unit owner to comply
+43 with this section. A unit owner providing a certificate
+44 pursuant to subsection 1 of this section is not liable to
+45 the purchaser for any erroneous information provided by the
+46 association and included in the certificate.
+47 3. A purchaser is not liable for any unpaid assessment
+48 or fee greater than the amount set forth in the certificate
+49 prepared by the association. A unit owner is not liable to
+
+SB 603 3
+50 a purchaser for the failure or delay of the association to
+51 provide the certificate in a timely manner, but the purchase
+52 contract is voidable by the purchaser until the certificate
+53 has been provided and for five days thereafter or until
+54 conveyance, whichever first occurs.
+✓

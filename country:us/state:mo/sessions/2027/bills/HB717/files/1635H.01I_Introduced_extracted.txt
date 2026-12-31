@@ -1,0 +1,139 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 717
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE SPICER.
+1635H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 290, RSMo, by adding thereto one new section relating to mandatory
+severance pay for certain terminated employees, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 290, RSMo, is amended by adding thereto one new section, to be
+2 known as section 290.112, to read as follows:
+290.112. 1. As used in this section, the following terms mean:
+2 (1) "Director", the director of the department of labor and industrial relations
+3 or his or her authorized representative;
+4 (2) "Employee", any individual employed by an employer;
+5 (3) "Employer", any individual, organization, sole proprietorship, partnership,
+6 association, limited liability company, corporation, or other legal entity which employs
+7 or has employed individuals performing services for the entity within this state, and
+8 such term shall include any person or group of persons acting directly or indirectly in
+9 the interest of an employer in relation to an employee. For the purposes of this section,
+10 the term "employer" shall not include any public employer, as defined in section
+11 285.525;
+12 (4) "Final compensation", payments due or owed to separated employees
+13 including wages, gratuities, salaries, earned commissions, earned bonuses, overtime,
+14 wage supplements, and the monetary equivalent of earned vacation or leave and earned
+15 holidays, and any other compensation owed to the terminated employee by the employer
+16 by reason of the terminated employee's employment, performance of services, or under
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 717 2
+17 an employment contract agreement between the two parties, payable in legal tender of
+18 the United States or checks on banks convertible into cash on demand at full face value;
+19 (5) "Misconduct", conduct or failure to act in a manner that is connected to
+20 work, which shall include:
+21 (a) Failure to act demonstrating knowing disregard to reform and perform on a
+22 formal work performance improvement plan;
+23 (b) Egregious violation of a known policy of the employer;
+24 (c) Negligently or intentionally causing significant damage to the equipment or
+25 property of the employer;
+26 (d) Engaging in a negligent or intentional act that purposefully and dangerously
+27 causing grave bodily injury or harm to others or themselves while otherwise in the
+28 course of employment; or
+29 (e) Engaging in conduct in violation of the employer's sexual harassment policy
+30 or similar prohibited or criminal acts in violation of general law;
+31 (6) "Severance pay", any dismissal or separation payment, by an employer to an
+32 employee, beyond his or her final compensation, due upon termination of the
+33 employment relationship;
+34 (7) "Termination", the involuntary discharge, dismissal, firing, or separation of
+35 an employee from employment by an employer; layoff of an employee due to closure of
+36 or a reduction in the workforce by the employer; or otherwise refusal to further employ
+37 an employee by an employer, except that "termination" shall not mean a voluntary
+38 departure or retirement of an employee, a discharge or suspension of an employee for
+39 misconduct of the employee connected with the employment, or any layoff of a seasonal
+40 employee.
+41 2. Any employee terminated by an employer, in addition to the payment of final
+42 compensation and requirements of section 290.110, shall be further compensated for
+43 such termination with severance pay up to an amount equivalent to three weeks of
+44 regular pay as calculated under this section, subject to the following limits:
+45 (1) Employees employed for six months or greater but less than one year shall be
+46 eligible for one week of severance pay;
+47 (2) Employees employed for one year or greater but less than five years shall be
+48 eligible for two weeks of severance pay; and
+49 (3) Employees employed for five years or greater shall be eligible for three weeks
+50 of severance pay.
+51 3. The rate of severance pay provided by the employer under this section shall be
+52 the average regular rate of compensation received during the employee's last three years
+53 of employment with the employer or the final regular rate of compensation paid to the
+
+HB 717 3
+54 employee, whichever rate is higher. Severance pay shall be paid within five business
+55 days after the employee's last regularly scheduled day of work or shift worked.
+56 4. The provisions of this section shall apply only to employers whose annual
+57 gross profits, sales, or income made or business done is five hundred thousand dollars or
+58 greater and who employ fifteen or more employees.
+59 5. (1) Any employer who violates the provisions of this section is liable to the
+60 employee or employees affected for the amount of the unpaid severance pay. Action to
+61 recover the liability may be maintained against any employer in any court of competent
+62 jurisdiction in this state by any one or more employees for and on behalf of that
+63 employee or those employees and any other employees similarly situated. Any labor
+64 organization may also maintain an action on behalf of its members. The court in such
+65 action shall, in addition to any judgment, back pay, interest, fees, or damages awarded
+66 to the plaintiff or plaintiffs, allow reasonable attorney's fees to be paid by the defendant
+67 and costs of the action.
+68 (2) Any employer who violates the provisions of this section shall be subject to a
+69 fine not to exceed one thousand dollars for each separate violation. Each employee
+70 affected constitutes a separate violation. A fine shall not be imposed under this section if
+71 doing so would prevent the employer from making all payments required under this
+72 section.
+73 (3) The director is authorized to supervise the payment of unpaid severance pay
+74 owed to any employee and the payment and collection of any fines accrued under this
+75 section. The director, the attorney general, or the prosecutor of the county in which the
+76 violation occurred may bring an action in any court of competent jurisdiction in this
+77 state to recover the amount of any unpaid severance pay and fines imposed and enforce
+78 the provisions of this section. The right to bring an action by or on behalf of any
+79 employee under subdivision (1) of this subsection shall terminate upon the filing of a
+80 complaint under this subdivision unless the complaint under this subdivision is
+81 dismissed without prejudice. Any sums recovered on behalf of an employee under this
+82 subdivision shall be held in a special fund and shall be paid, directly to the employee
+83 affected.
+84 6. This section shall not be construed to affect the terms of a valid collective
+85 bargaining agreement or other written agreement between an employer and employee
+86 in force on the effective date of this section.
+87 7. This section provides minimum requirements pertaining to severance pay and
+88 shall not be construed to preempt, limit, or otherwise affect the applicability of any
+89 other law, regulation, requirement, policy, or standard that provides for greater accrual,
+
+HB 717 4
+90 higher calculation, longer duration, or higher rate of severance pay to employees or that
+91 extends other protections to employees.
+92 8. Notwithstanding any other requirements under this chapter, general law, or
+93 federal law, to the extent allowed by the Fair Labor Standards Act of 1938, as amended,
+94 and its accompanying regulations and guidelines, the provisions of this section shall be
+95 in addition to any state or federal protections or requirements relating to final
+96 compensation, severance pay, and employee dismissal rights. If a more stringent
+97 requirement or higher federal rate of severance pay is implemented and is greater than
+98 or hereafter increased beyond the requirements or rates in effect under this section, the
+99 federal requirements shall control so long as such requirements remain more stringent
+100 or higher than the requirements provided under this section.
+101 9. The department of labor and industrial relations may promulgate all
+102 necessary rules and regulations for the administration of this section. Any rule or
+103 portion of a rule, as that term is defined in section 536.010, that is created under the
+104 authority delegated in this section shall become effective only if it complies with and is
+105 subject to all of the provisions of chapter 536 and, if applicable, section 536.028. This
+106 section and chapter 536 are nonseverable and if any of the powers vested with the
+107 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+108 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+109 rulemaking authority and any rule proposed or adopted after August 28, 2027, shall be
+110 invalid and void.
+�

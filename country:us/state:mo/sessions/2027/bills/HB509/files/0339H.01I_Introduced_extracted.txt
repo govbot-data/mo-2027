@@ -1,0 +1,67 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 509
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE PERKINS (40).
+0339H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 143.022, RSMo, and to enact in lieu thereof one new section relating to
+income tax.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 143.022, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 143.022, to read as follows:
+143.022. 1. As used in this section, "business income" means the income greater than
+2 zero arising from transactions in the regular course of all of a taxpayer's trade or business and
+3 shall be limited to the Missouri source net profit from the combination of the following:
+4 (1) The total combined profit as properly reported to the Internal Revenue Service on
+5 each Schedule C, or its successor form, filed;
+6 (2) The total partnership and S corporation income or loss properly reported to the
+7 Internal Revenue Service on Part II of Schedule E, or its successor form;
+8 (3) The total combined profit as properly reported to the Internal Revenue Service on
+9 each Schedule F, or its successor form, filed; and
+10 (4) The total combined profit as properly reported to the Internal Revenue Service on
+11 each Form 4835, or its successor form, filed.
+12 2. In addition to all other modifications allowed by law, there shall be subtracted from
+13 the federal adjusted gross income of an individual taxpayer a percentage of such individual's
+14 business income, to the extent that such amounts are included in federal adjusted gross
+15 income when determining such individual's Missouri adjusted gross income and are not
+16 otherwise subtracted or deducted in determining such individual's Missouri taxable income.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 509 2
+17 3. In the case of an S corporation described in section 143.471 or a partnership
+18 computing the deduction allowed under subsection 2 of this section, taxpayers described in
+19 subdivision (1) or (2) of this subsection shall be allowed such deduction apportioned in
+20 proportion to their share of ownership of the business as reported on the taxpayer's Schedule
+21 K-1, or its successor form, for the tax period for which such deduction is being claimed when
+22 determining the Missouri adjusted gross income of:
+23 (1) The shareholders of an S corporation as described in section 143.471;
+24 (2) The partners in a partnership.
+25 4. The percentage to be subtracted under subsection 2 of this section shall be
+26 increased over a period of years. Each increase in the percentage shall be by five percent and
+27 no more than one increase shall occur in a calendar year. For all tax years ending on or
+28 before December 31, 2027, the maximum percentage that may be subtracted is twenty
+29 percent of business income, and for all tax years beginning on or after January 1, 2028,
+30 the maximum percentage that may be subtracted is fifty percent of business income.
+31 Any increase in the percentage that may be subtracted shall take effect on January first of a
+32 calendar year and such percentage shall continue in effect until the next percentage increase
+33 occurs. An increase shall only apply to tax years that begin on or after the increase takes
+34 effect.
+35 5. An increase in the percentage that may be subtracted under subsection 2 of this
+36 section shall only occur if the amount of net general revenue collected in the previous fiscal
+37 year exceeds the highest amount of net general revenue collected in any of the three fiscal
+38 years prior to such fiscal year by at least one hundred fifty million dollars.
+39 6. The first year that a taxpayer may make the subtraction under subsection 2 of this
+40 section is 2017, provided that the provisions of subsection 5 of this section are met. If the
+41 provisions of subsection 5 of this section are met, the percentage that may be subtracted in
+42 2017 is five percent.
+�

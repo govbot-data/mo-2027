@@ -1,0 +1,475 @@
+Title: 
+Official Title: 
+Source: versions - 1200S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 131
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+1200S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 173.2655 and 173.2660, RSMo, and to enact in lieu thereof two new sections
+relating to higher education tuition awards.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 173.2655 and 173.2660, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 173.2655 and 173.2660, to read as follows:
+1 173.2655. 1. This section and section 173.2660 shall
+2 be known and may be cited as the "Public Safety Recruitment
+3 and Retention Act".
+4 2. For purposes of this section and section 173.2660,
+5 unless the context clearly indicates otherwise, the
+6 following terms mean:
+7 (1) "Advanced emergency medical technician", as such
+8 term is defined in section 190.100;
+9 (2) "Department", the department of higher education
+10 and workforce development;
+11 (3) "Emergency medical technician", as such term is
+12 defined in section 190.100;
+13 (4) "Firefighter", any officer or employee of a fire
+14 department who is employed for the purpose of fighting
+15 fires, excluding volunteer firefighters and anyone employed
+16 in a clerical or other capacity not involving fire-fighting
+17 duties;
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 131 2
+18 (5) "Institution of higher education", a public
+19 community college, state college, or state university
+20 located in Missouri; or an approved private institution, as
+21 such term is defined in section 173.1102, that chooses to
+22 accept any tuition award money pursuant to subdivision (2)
+23 of subsection 7 of this section; or an emergency medical
+24 services training entity accredited or certified by the
+25 Missouri department of health and senior services pursuant
+26 to the provisions of section 190.131;
+27 (6) "Legal dependent", as such term is defined by the
+28 United States Department of Education for purposes of the
+29 Free Application for Federal Student Aid;
+30 (7) "Line of duty", any action that public safety
+31 personnel is authorized or obligated by law, rule, or
+32 regulation to perform, related to or as a condition of
+33 employment or service;
+34 (8) ["Open seat", a vacant position in a class,
+35 course, or program that is available for enrollment, and
+36 which may become available when a student drops out or
+37 transfers, or when a class, course, or program has unused
+38 capacity, allowing new students to register or enroll;
+39 (9)] "Paramedic", as such term is defined in section
+40 190.100;
+41 [(10)] (9) "Police officer", any person who, by virtue
+42 of office or public employment, is vested by law with the
+43 power and duty to make arrests for violation of the laws of
+44 the state of Missouri or ordinances of any municipality
+45 thereof, while acting within the scope of his or her
+46 authority as an employee of a public law enforcement agency,
+47 as such term is defined in section 590.1040, or any federal
+48 law enforcement officer who is employed by the United States
+49 government and is empowered by federal law to make arrests
+
+SB 131 3
+50 for violations of the laws of the United States; provided
+51 that, for purposes of determining eligibility under this
+52 program, prior years of service as a federal law enforcement
+53 officer may be credited toward any applicable length-of-
+54 service requirement if such individual subsequently becomes
+55 a licensed peace officer employed by a Missouri law
+56 enforcement agency. Prior federal law enforcement service
+57 alone shall not confer eligibility under this program;
+58 [(11)] (10) "Public safety personnel", includes any
+59 police officer, firefighter, paramedic, telecommunicator
+60 first responder, emergency medical technician, or advanced
+61 emergency medical technician who is trained and authorized
+62 by law or rule to render emergency medical assistance or
+63 treatment;
+64 [(12)] (11) "Telecommunicator first responder", as
+65 such term is defined in section 650.320;
+66 [(13)] (12) "Tuition", the charges and cost of tuition
+67 as set by the governing body of an institution of higher
+68 education, including fees such as course fees, activity
+69 fees, technology fees, and mandatory fees charged by such
+70 institution to all full-time students as a condition of
+71 enrollment, but excluding the costs of room, board, books,
+72 and any other educational materials, equipment, or supplies.
+73 3. Subject to appropriation, public safety personnel
+74 with at least six years of full-time service shall be
+75 entitled to an award worth up to one hundred percent of the
+76 resident tuition charges of an institution of higher
+77 education if the individual:
+78 (1) Possesses one of the following:
+79 (a) A current, valid license issued by the department
+80 of health and senior services authorizing such person to
+
+SB 131 4
+81 serve as an emergency medical technician, advanced emergency
+82 medical technician, or paramedic;
+83 (b) A current, valid license issued by the peace
+84 officer standards and training commission authorizing such
+85 person to serve as a peace officer pursuant to the
+86 provisions of chapter 590;
+87 (c) A current, valid certificate issued by the
+88 division of fire safety [authorizing such person to serve as
+89 a firefighter]; [or]
+90 (d) A current, valid certificate confirming successful
+91 completion of any ongoing training requirements pursuant to
+92 section 650.340; [and] or
+93 (e) Documentation verifying that the individual is
+94 currently employed by a federal law enforcement agency and
+95 is authorized by federal law to make arrests for violations
+96 of the laws of the United States while acting within the
+97 scope of such individual's official duties; and
+98 (f) For all public safety personnel, a certificate of
+99 verification signed by the individual's supervisor or
+100 employer verifying that such individual is currently
+101 employed full-time as public safety personnel and trained
+102 and authorized by law or rule to render emergency medical
+103 assistance or treatment;
+104 (2) Meets all admission requirements of the
+105 institution of higher education;
+106 (3) Has not already earned a baccalaureate degree;
+107 (4) Pursues studies leading to a license or
+108 certification issued by a training entity accredited or
+109 certified pursuant to the provisions of section 190.131, an
+110 associate degree or baccalaureate degree in one of the
+111 following academic subject areas:
+
+SB 131 5
+112 (a) For police officers, eligible subjects include
+113 forensic science, fisheries and wildlife, political science,
+114 psychology, history, philosophy, sociology, anthropology,
+115 global studies, Spanish, journalism, advertising, public
+116 relations, nutrition and health sciences, communication
+117 sciences and disorders, and criminal justice;
+118 (b) For firefighters, paramedics, emergency medical
+119 technicians, and advanced emergency medical technicians,
+120 eligible subjects include biology, chemistry, biochemistry,
+121 microbiology, nutrition and health sciences, communication
+122 sciences and disorders, Spanish, advertising, public
+123 relations, paramedicine, fire science, fire technology, fire
+124 administration, fire management, communications, homeland
+125 security, emergency management, disaster management, and
+126 crisis management; and
+127 (c) For telecommunicator first responders, eligible
+128 subjects include any subject specified in paragraph (a) or
+129 (b) of this subdivision;
+130 (5) Submits verification of the professional license
+131 or certificate and the certificate of verification required
+132 by subdivision (1) of this subsection to the department, in
+133 a form and manner as prescribed by the department;
+134 (6) Files with the department documentation showing
+135 proof of employment as public safety personnel and proof of
+136 residence in Missouri each year such individual or such
+137 individual's legal dependent applies for and receives the
+138 tuition award;
+139 (7) First applies for all other forms of federal and
+140 state student financial aid before applying for a tuition
+141 award, including, but not limited to, filing the United
+142 States Department of Education Free Application for Federal
+143 Student Aid and, if applicable, applying for financial
+
+SB 131 6
+144 assistance pursuant to the provisions of 38 U.S.C. Section
+145 3301, et seq.; and
+146 (8) Submits a document to the department confirming
+147 that the public safety personnel has satisfied the
+148 provisions of subdivision (7) of this subsection, to be
+149 submitted in a form and manner as prescribed by the
+150 department.
+151 4. Public safety personnel may receive the tuition
+152 award pursuant to subsection 3 of this section for up to
+153 five years if they otherwise continue to be eligible for the
+154 tuition award. The five years of tuition award eligibility
+155 starts once the individual applies for and receives the
+156 tuition award for the first time and is available to such
+157 individual for the next five consecutive years or the
+158 individual's achievement of one hundred twenty credit hours,
+159 whichever occurs first.
+160 5. Subject to appropriation, a legal dependent of
+161 public safety personnel with at least ten years of full-time
+162 service shall be entitled to a tuition award worth up to one
+163 hundred percent of the resident tuition charges of an
+164 institution of higher education for an associate or
+165 baccalaureate degree program if such public safety personnel
+166 satisfies the provisions of subdivisions (1), (5), and (6)
+167 of subsection 3 of this section and the legal dependent:
+168 (1) Executes an agreement with the department in
+169 accordance with the provisions of section 173.2660;
+170 (2) Has not previously earned a baccalaureate degree;
+171 (3) Meets all admission requirements of the
+172 institution of higher education;
+173 (4) First applies for all other forms of federal and
+174 state student financial aid before applying for a tuition
+175 award, including, but not limited to, filing the United
+
+SB 131 7
+176 States Department of Education Free Application for Federal
+177 Student Aid and, if applicable, applying for financial
+178 assistance pursuant to the provisions of 38 U.S.C. Section
+179 3301, et seq.;
+180 (5) Submits a document to the department confirming
+181 that the legal dependent has satisfied subdivision (4) of
+182 this subsection, to be submitted in a form and manner as
+183 prescribed by the department;
+184 (6) Submits the verification required pursuant to
+185 subsection 8 of this section to the department; and
+186 (7) Pursues studies leading to a license or
+187 certification issued by a training entity accredited or
+188 certified pursuant to the provisions of section 190.131, an
+189 associate degree or baccalaureate degree in any one of the
+190 subject areas specified in paragraphs (a) to (c) of
+191 subdivision (4) of subsection 3 of this section.
+192 6. A legal dependent may receive the tuition award for
+193 up to five years if the public safety personnel and the
+194 legal dependent continue to be eligible for such tuition
+195 award. The five years of tuition award eligibility starts
+196 once the legal dependent applies for and receives the
+197 tuition award for the first time and is available to such
+198 legal dependent for the next five consecutive years or the
+199 legal dependent's achievement of one hundred twenty credit
+200 hours, whichever occurs first.
+201 7. The tuition award shall be worth:
+202 (1) Up to one hundred percent of the public safety
+203 personnel's or the legal dependent's tuition remaining due
+204 after subtracting awarded federal financial aid grants and
+205 state scholarships and grants for the eligible public safety
+206 personnel or legal dependent during the time the public
+207 safety personnel or legal dependent is enrolled. To remain
+
+SB 131 8
+208 eligible, the public safety personnel or legal dependent
+209 shall comply with all requirements of the institution for
+210 continued attendance and award of an associate degree or a
+211 baccalaureate degree; or
+212 (2) In the case of tuition at an approved private
+213 institution, up to one hundred percent of the public safety
+214 personnel's or the legal dependent's tuition remaining due
+215 after subtracting awarded federal financial aid grants and
+216 state scholarships and grants for the eligible public safety
+217 personnel or legal dependent during the time the public
+218 safety personnel or legal dependent is enrolled, up to a
+219 maximum amount that is equal to the total cost of tuition
+220 and mandatory fees charged to a Missouri resident at the
+221 public community college, state college, or state university
+222 with the highest combined tuition and mandatory fee cost in
+223 the state at the time a tuition grant is awarded, as
+224 determined by the department. A private institution that
+225 chooses to accept as a tuition payment any tuition award
+226 money pursuant to this subdivision shall not charge the
+227 recipient of the tuition award any tuition that exceeds the
+228 maximum combined tuition and mandatory fee cost as
+229 determined by the department prior to the application of the
+230 tuition award.
+231 8. (1) An application for a tuition award shall
+232 include a verification of the public safety personnel's
+233 satisfaction of the requirements of subdivisions (1), (5),
+234 and (6) of subsection 3 of this section. The public safety
+235 personnel shall include such verification when he or she or
+236 his or her legal dependent is applying to the department for
+237 a tuition waiver.
+238 (2) The death of public safety personnel in the line
+239 of duty which occurs after submission of an application for
+
+SB 131 9
+240 a tuition award shall not disqualify such individual's
+241 otherwise eligible legal dependent from receiving the
+242 tuition award. In such case, in lieu of submitting the
+243 certificate of verification provided for in subdivision (1)
+244 of this subsection, the legal dependent shall submit a
+245 statement attesting that:
+246 (a) At the time of death, such public safety personnel
+247 satisfied the requirements of subdivision (1) of this
+248 subsection; and
+249 (b) Such public safety personnel died in the line of
+250 duty.
+251 9. The department shall provide a tuition award to
+252 public safety personnel and legal dependents who satisfy the
+253 provisions of this section and section 173.2660, if
+254 applicable, and apply for an open seat at an institution of
+255 higher education, but shall not provide a tuition award if
+256 doing so would require the institution to create additional
+257 seats exceeding class, course, or program capacity.
+258 10. All applicants for a tuition award shall submit
+259 their applications to the department no later than [December
+260 fifteenth] February first annually. No later than [March]
+261 May first annually, the department shall send written notice
+262 of the applicant's eligibility or ineligibility for the
+263 tuition award and state whether the application has been
+264 approved or denied. If the applicant is determined not to
+265 be eligible for the tuition award, the notice shall include
+266 the reason or reasons for such determination. If the
+267 application is denied, the notice shall include the reason
+268 or reasons for the denial.
+269 11. The department shall promulgate rules to implement
+270 the provisions of this section and section 173.2660. Any
+271 rule or portion of a rule, as that term is defined in
+
+SB 131 10
+272 section 536.010, that is created under the authority
+273 delegated in this section shall become effective only if it
+274 complies with and is subject to all of the provisions of
+275 chapter 536 and, if applicable, section 536.028. This
+276 section and chapter 536 are nonseverable and if any of the
+277 powers vested with the general assembly pursuant to chapter
+278 536 to review, to delay the effective date, or to disapprove
+279 and annul a rule are subsequently held unconstitutional,
+280 then the grant of rulemaking authority and any rule proposed
+281 or adopted after August 28, 2025, shall be invalid and void.
+282 12. (1) There is hereby created in the state treasury
+283 the "Public Safety Recruitment and Retention Fund", which
+284 shall consist of moneys appropriated by the general assembly
+285 or any gifts, donations, or bequests for the purpose of
+286 implementing the provisions of this section and section
+287 173.2660. The state treasurer shall be custodian of the
+288 fund. In accordance with sections 30.170 and 30.180, the
+289 state treasurer may approve disbursements. The fund shall
+290 be a dedicated fund and money in the fund shall be used
+291 solely by the department of higher education and workforce
+292 development for the purpose of granting tuition awards as
+293 provided in this section and section 173.2660.
+294 (2) Notwithstanding the provisions of section 33.080
+295 to the contrary, any moneys remaining in the fund at the end
+296 of the biennium shall not revert to the credit of the
+297 general revenue fund.
+298 (3) The state treasurer shall invest moneys in the
+299 fund in the same manner as other funds are invested. Any
+300 interest and moneys earned on such investments shall be
+301 credited to the fund.
+302 13. In any year in which moneys in the public safety
+303 recruitment and retention fund are insufficient to fully
+
+SB 131 11
+304 fund tuition awards for all eligible applicants, tuition
+305 awards shall be awarded in the following order of priority[;
+306 provided that, in the event of a tie in eligibility,
+307 available funds shall be distributed on a pro rata basis]:
+308 (1) Priority class one shall include public safety
+309 personnel, in the following order:
+310 (a) Public safety personnel who are defined by the
+311 department as renewal students;
+312 (b) Public safety personnel in departments located
+313 wholly or partially in counties or cities not within a
+314 county with the highest crime rate per capita, as determined
+315 by the most recent uniform crime reporting statistics from
+316 the Federal Bureau of Investigation; and
+317 [(b)] (c) Public safety personnel with the most years
+318 of service; and
+319 (2) Priority class two shall include dependents of
+320 public safety personnel, in the following order:
+321 (a) Dependents of public safety personnel who are
+322 defined by the department as renewal students;
+323 (b) Dependents of public safety personnel in
+324 departments located wholly or partially in counties or
+325 cities not within a county with the highest crime rate per
+326 capita, as determined by the most recent uniform crime
+327 reporting statistics from the Federal Bureau of
+328 Investigation; and
+329 [(b)] (c) Dependents of public safety personnel with
+330 the most years of service.
+331 14. The tuition awards provided for in this section
+332 and section 173.2660 are subject to appropriation. If there
+333 are no moneys in the fund established in subsection 12 of
+334 this section, no tuition awards shall be granted.
+
+SB 131 12
+1 173.2660. 1. Each legal dependent who is a tuition
+2 award recipient pursuant to the provisions of section
+3 173.2655 shall execute an agreement as provided in this
+4 section. Such agreement shall include the following terms,
+5 as appropriate:
+6 (1) The tuition award recipient agrees to reside
+7 within the state of Missouri for a period of five years
+8 following the use of the tuition award;
+9 (2) Each year during the five-year period following
+10 use of the tuition award, the tuition award recipient agrees
+11 to file a state income tax return and provide a copy of such
+12 tax return to the department to document that such recipient
+13 still resides in the state of Missouri;
+14 (3) If the tuition award recipient fails to annually
+15 file a tax return to prove residency in the state of
+16 Missouri for the five-year period following the use of the
+17 tuition award or fails to remain a resident of Missouri for
+18 the five-year period following the use of the tuition award,
+19 the tuition award recipient agrees that the tuition award
+20 shall be treated as a loan to such recipient, subject to the
+21 following conditions:
+22 (a) Interest shall be charged on the unpaid balance of
+23 the amount received from the date the recipient ceases to
+24 reside in Missouri until the amount received is paid back to
+25 the state. The interest rate shall be adjusted annually and
+26 shall be equal to one percentage point over the prevailing
+27 United States prime rate in effect on January first of such
+28 year. The department shall establish the term of repayment,
+29 with a maximum repayment period of ten years. A recipient
+30 may defer principal and interest payments for a period
+31 approved by the department for any of the following reasons,
+
+SB 131 13
+32 to be determined at the department's discretion and in
+33 accordance with rules promulgated by the department:
+34 a. Economic hardship, provided that the department
+35 shall promulgate rules defining economic hardship and shall
+36 establish an objective, rational, and equitable process for
+37 determining economic hardship on a case by case basis;
+38 b. A medical condition limiting the recipient's
+39 ability to continue repayment, including, but not limited
+40 to, illness, disability, or pregnancy, as certified by the
+41 recipient's physician; or
+42 c. Service in any branch of the Armed Forces of the
+43 United States; [and]
+44 (b) The servicer of such loans shall be the higher
+45 education loan authority of the state of Missouri created
+46 pursuant to sections 173.350 to 173.445; [and]
+47 (c) A tuition award recipient may defer conversion of
+48 the tuition award to a loan for a period determined by the
+49 department if such recipient's employment is interrupted for
+50 one of the following reasons:
+51 a. Service of the recipient or the recipient's spouse
+52 in any branch of the Armed Forces of the United States; or
+53 b. A temporary disability resulting from an injury or
+54 illness that renders the recipient unable to be employed.
+55 The recipient's physician shall certify the nature of the
+56 disability, the date the disability began, and the expected
+57 duration of the recovery period, not to exceed twelve months;
+58 (d) A deferred conversion of a tuition award to a loan
+59 under paragraph (c) of this subdivision shall begin on the
+60 date the recipient ceases to be a Missouri resident or the
+61 date the disability begins. The length of the deferment
+62 shall be at the department's discretion based on individual
+63 circumstances. The recipient shall notify the department at
+
+SB 131 14
+64 the beginning and end of the deferment period and provide
+65 any requested supporting documentation. The recipient shall
+66 also return to Missouri residency following the deferment
+67 period; and
+68 (e) A tuition award recipient shall promptly report to
+69 the department any change of mailing address; and
+70 (4) Any residency, filing, or payment obligation
+71 incurred by the tuition award recipient under section
+72 173.2655 is canceled in the event of the tuition award
+73 recipient's total and permanent disability or death.
+74 2. The five-year residency requirement begins once the
+75 legal dependent applies for and receives the tuition award
+76 for the first time and continues until the tuition award
+77 recipient's:
+78 (1) Completion of the five-year tuition award
+79 eligibility period;
+80 (2) Completion of a baccalaureate degree at an
+81 institution of higher education;
+82 (3) Completion of an associate degree at a public
+83 community college and notification to the department that
+84 such recipient does not intend to pursue a baccalaureate
+85 degree or additional associate degree using tuition awards
+86 pursuant to the public safety recruitment and retention act;
+87 or
+88 (4) Notification to the department that such recipient
+89 does not plan to use additional tuition awards pursuant to
+90 the public safety recruitment and retention act.
+✓

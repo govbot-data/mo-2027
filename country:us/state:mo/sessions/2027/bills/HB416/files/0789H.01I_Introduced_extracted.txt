@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 416
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE STEPHENS.
+0789H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 474, RSMo, by adding thereto one new section relating to the effect of
+homicide on benefits received from a decedent.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 474, RSMo, is amended by adding thereto one new section, to be
+2 known as section 474.145, to read as follows:
+474.145. 1. As used in this section, the following terms mean:
+2 (1) "Disposition or appointment of property", includes a transfer of an item of
+3 property or any other benefit to a beneficiary designated in a governing instrument;
+4 (2) "Governing instrument", a governing instrument executed by the decedent;
+5 (3) "Revocable", with respect to a disposition, appointment, provision, or
+6 nomination, one under which the decedent, at the time of or immediately before death,
+7 was alone empowered, by law or under the governing instrument, to cancel the
+8 designation in favor of the killer, regardless of whether the decedent was then
+9 empowered to designate the decedent in place of the killer and regardless of whether the
+10 decedent then had capacity to exercise the power.
+11 2. An individual who feloniously and intentionally kills the decedent forfeits all
+12 benefits with respect to the decedent's estate, including an intestate share, an elective
+13 share, an omitted spouse's or child's share, a homestead allowance, exempt property,
+14 and a family allowance. If the decedent died intestate, the decedent's intestate estate
+15 passes as if the killer disclaimed the intestate share.
+16 3. The felonious and intentional killing of the decedent:
+17 (1) Revokes any revocable:
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 416 2
+18 (a) Disposition or appointment of property made by the decedent to the killer in
+19 a governing instrument;
+20 (b) Provision in a governing instrument conferring a general or nongeneral
+21 power of appointment on the killer; and
+22 (c) Nomination of the killer in a governing instrument, nominating or appointing
+23 the killer to serve in any fiduciary or representative capacity, including a personal
+24 representative, executor, trustee, or agent; and
+25 (2) Severs the interests of the decedent and killer in property held by them at the
+26 time of the killing as joint tenants with the right of survivorship, transforming the
+27 interests of the decedent and killer into equal tenancies in common.
+28 4. A severance under subdivision (2) of subsection 3 of this section does not affect
+29 any third-party interest in property acquired for value and in good faith reliance on an
+30 apparent title by survivorship in the killer unless a writing declaring the severance has
+31 been noted, registered, filed, or recorded in records appropriate to the kind and location
+32 of the property that are relied upon, in the ordinary course of transactions involving
+33 such property, as evidence of ownership.
+34 5. Provisions of a governing instrument are given effect as if the killer disclaimed
+35 all provisions revoked by this section or, in the case of a revoked nomination in a
+36 fiduciary or representative capacity, as if the killer predeceased the decedent.
+37 6. A wrongful acquisition of property or interest by a killer not covered by this
+38 section shall be treated in accordance with the principle that a killer cannot profit from
+39 the killer's wrong.
+40 7. After all rights to appeal have been exhausted, a judgment of conviction
+41 establishing criminal accountability for the felonious and intentional killing of the
+42 decedent conclusively establishes the convicted individual as the decedent's killer for
+43 purposes of this section. In the absence of a conviction, the court, upon the petition of an
+44 interested person, shall determine whether, under the preponderance of evidence
+45 standard, the individual would be found criminally accountable for the felonious and
+46 intentional killing of the decedent. If the court determines that, under that standard,
+47 the individual would be found criminally accountable for the felonious and intentional
+48 killing of the decedent, the determination conclusively establishes that individual as the
+49 decedent's killer for purposes of this section.
+50 8. (1) A payer or other third-party is not liable for having made a payment or
+51 transferred an item of property or any other benefit to a beneficiary designated in a
+52 governing instrument affected by an intentional and felonious killing, or for having
+53 taken any other action in good faith reliance on the validity of the governing instrument,
+54 upon request and satisfactory proof of the decedent's death, before the payer or other
+
+HB 416 3
+55 third-party received written notice of a claimed forfeiture or revocation under this
+56 section. A payer or other third-party is liable for a payment made or other action taken
+57 after the payer or other third-party received written notice of a claimed forfeiture or
+58 revocation under this section.
+59 (2) Written notice of a claimed forfeiture or revocation under subdivision (1) of
+60 this subsection shall be mailed to the payer's or other third-party's main office or home
+61 by registered or certified mail, return receipt requested, or served upon the payer or
+62 other third-party in the same manner as a summons in a civil action. Upon receipt of
+63 written notice of a claimed forfeiture or revocation under this section, a payer or other
+64 third-party may pay any amount owed or transfer or deposit any item of property held
+65 by it to or with the court having jurisdiction of the probate proceedings relating to the
+66 decedent's estate, or if no proceedings have been commenced, to or with the court
+67 having jurisdiction of probate proceedings relating to decedents' estates located in the
+68 county of the decedent's residence. The court shall hold the funds or item of property
+69 and, upon its determination under this section, shall order disbursement in accordance
+70 with the determination. Payments, transfers, or deposits made to or with the court
+71 discharge the payer or other third-party from all claims for the value of amounts paid to
+72 or items of property transferred to or deposited with the court.
+73 9. (1) A person who purchases property for value and without notice, or who
+74 receives a payment or other item of property in partial or full satisfaction of a legally
+75 enforceable obligation, is neither obligated under this section to return the payment,
+76 item of property, or benefit nor is liable under this section for the amount of the
+77 payment or the value of the item of property or benefit. However, a person who, not for
+78 value, receives a payment, item of property, or any other benefit to which the person is
+79 not entitled under this section is obligated to return the payment, item of property, or
+80 benefit, or is personally liable for the amount of the payment or the value of the item of
+81 property or benefit, to the person who is entitled to it under this section.
+82 (2) If this section or any part of this section is preempted by federal law with
+83 respect to a payment, an item of property, or any other benefit covered by this section, a
+84 person who, not for value, receives the payment, item of property, or any other benefit
+85 to which the person is not entitled under this section is obligated to return the payment,
+86 item of property, or benefit, or is personally liable for the amount of the payment or the
+87 value of the item of property or benefit, to the person who would have been entitled to it
+88 were this section or part of this section not preempted.
+�

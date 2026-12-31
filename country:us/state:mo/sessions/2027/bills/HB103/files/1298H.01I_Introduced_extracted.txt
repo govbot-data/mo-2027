@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 103
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE SEITZ.
+1298H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 537, RSMo, by adding thereto one new section relating to abusive
+accessible design litigation.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 537, RSMo, is amended by adding thereto one new section, to be
+2 known as section 537.1255, to read as follows:
+537.1255. 1. (1) This section shall be known and may be cited as the "Act
+2 Against Abusive Accessible Design Litigation".
+3 (2) As used in this section, the following terms mean:
+4 (a) "Access violation", a premises fails to comply with the accessibility
+5 requirements of Titles II and III of the federal Americans with Disabilities Act, 42
+6 U.S.C. Sections 12131 to 12189, including the accessible design standards for state and
+7 local government facilities promulgated thereunder in 28 CFR 35.151 and 36 CFR Part
+8 1191, Appendices B and D, and for public accommodations and commercial facilities
+9 promulgated thereunder in 28 CFR Part 36, Subpart D, and 36 CFR Part 1191,
+10 Appendices B and D or with the building or design accessibility requirements under
+11 state law;
+12 (b) "Premises", real property of a resident of this state that is considered a
+13 public accommodation or a commercial facility, as such terms are defined under 42
+14 U.S.C. Section 12181;
+15 (c) "Resident of this state", any individual residing in Missouri or any entity that
+16 has registered with the Missouri secretary of state's office.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 103 2
+17 2. (1) The attorney general under section 507.070 on behalf of a class of
+18 residents of this state who are subject to litigation that alleges any access violation, or
+19 any resident of this state who is subject to litigation that alleges any access violation,
+20 may file a civil action in any court of competent jurisdiction within this state against the
+21 party, attorney, or law firm that initiated such litigation for a determination as to
+22 whether such litigation alleging an access violation is abusive litigation.
+23 (2) In determining whether any litigation that alleges any access violation
+24 constitutes abusive litigation, the court shall consider the totality of the circumstances to
+25 determine if the primary purpose of the litigation that alleges an access violation is
+26 obtaining a payment from a defendant due to the costs of defending the action in court.
+27 For the purposes of making this determination, the court may assess the following
+28 factors and any other factors the court deems relevant for assessing:
+29 (a) Whether the same plaintiff, attorney, or law firm has filed a high number of
+30 substantially similar lawsuits without meaningful efforts to resolve or improve
+31 accessibility;
+32 (b) Whether the plaintiff provided the defendant with reasonable notice and an
+33 opportunity to correct the alleged barrier prior to filing suit;
+34 (c) Any history of sanctions or findings of bad faith against the plaintiff or
+35 counsel;
+36 (d) The nature of settlement discussions and the reasonableness of settlement
+37 offers and refusals to settle. The application of such settlement information shall be
+38 used only as provided by this section and shall not otherwise alter the rules of evidence
+39 applicable to such court; and
+40 (e) Whether any factors under Missouri supreme court rule 55.03(b) exist in the
+41 litigation and whether sanctions are appropriate under Missouri supreme court rule
+42 55.03(c).
+43 (3) A defendant who receives written notice of an alleged access violation and in
+44 good faith initiates substantial steps to correct it within ninety days shall have a
+45 rebuttable presumption that any subsequent claim for an access violation is abusive.
+46 Nothing in this section shall be construed to prohibit a defendant from filing a motion to
+47 dismiss or from notifying the plaintiff, prior to the expiration of the ninety-day period,
+48 that the alleged access violation has been corrected in good faith. There shall not be a
+49 rebuttable presumption that such litigation is abusive litigation if the alleged access
+50 violation is not corrected, as determined by the court, within ninety days after being
+51 provided written notice or being served a petition or complaint with sufficient detail to
+52 identify and correct the alleged access violation. The trier of fact shall not determine
+53 whether such litigation is abusive litigation until after such ninety-day period expires or
+
+HB 103 3
+54 the alleged access violation is corrected, as determined by the court, whichever occurs
+55 first. This subdivision shall be known and may be cited as the "Safe Harbor Provision".
+56 3. The attorney general may intervene or bring an action on behalf of residents
+57 of this state who are the targets of abusive access violation litigation as described by this
+58 section. The attorney general may also issue guidance or determinations clarifying
+59 when litigation practices are deemed abusive, but such determinations shall not
+60 preclude legitimate accessibility enforcement actions.
+61 4. If the trier of fact determines that an initiator of an action under subsection 2
+62 of this section is a defendant in abusive litigation, the court may award reasonable
+63 attorney's fees and costs in bringing the action under subsection 2 of this section as well
+64 as defending against the abusive litigation to be paid by the party bringing the abusive
+65 litigation. In addition, the court may award punitive damages or sanctions not to exceed
+66 three times the amount of attorney's fees awarded by the court.
+67 5. At the conclusion of the litigation alleging an access violation, the court shall
+68 review any determination that such litigation is abusive and any award of attorney's fees
+69 under the Missouri supreme court rules of professional conduct to determine the
+70 reasonableness of the award before issuing a judgment.
+71 6. This section shall apply to litigation pending on August 28, 2027. The
+72 provisions of subdivision (3) of subsection 2 of this section shall apply to any defendant
+73 in any pending litigation on August 28, 2027, that has complied with the requirements of
+74 subdivision (3) of subsection 2 of this section prior to August 28, 2027, or that is within
+75 the ninety-day correction period after August 28, 2027.
+�

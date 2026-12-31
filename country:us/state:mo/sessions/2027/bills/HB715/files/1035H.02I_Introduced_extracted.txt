@@ -1,0 +1,704 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 715
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE WARWICK.
+1035H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapters 91, 247, 393, and 640, RSMo, by adding thereto five new sections relating
+to water use transparency, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapters 91, 247, 393, and 640, RSMo, are amended by adding thereto
+2 five new sections, to be known as sections 91.015, 247.222, 393.403, 640.138, and 640.640,
+3 to read as follows:
+91.015. 1. A municipally owned utility serving a large industrial water user, as
+2 defined in section 640.640, shall adopt a service schedule or enter into a contract
+3 applicable to such user, unless the utility determines that its existing rates, service
+4 schedule, contract, or other circumstances adequately address service to the large
+5 industrial water user. The determination of whether a separate service schedule or
+6 contract is necessary shall be made by the governing body of the utility in its reasonable
+7 discretion. If the utility adopts a separate service schedule or enters into a contract
+8 under this subsection, the schedule or contract shall reflect the user's reasonable and
+9 proportionate share of the costs incurred to provide service and shall avoid unjust or
+10 unreasonable costs arising from service to the large industrial water user from being
+11 borne by other customer classes. Such costs may include, as applicable, costs associated
+12 with water source development, treatment, pumping, transmission, distribution,
+13 storage, metering, capacity, system upgrades, financing, operations, maintenance, and
+14 directly attributable infrastructure. Nothing in this section authorizes the department
+15 of natural resources to establish, approve, prescribe, modify, or reject any rate, tariff,
+16 service schedule, or contract by a local governing body. A large industrial water user
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 715 2
+17 served by the utility shall pay the reasonable and necessary cost of any rate study
+18 required under section 640.138 for the utility.
+19 2. (1) Within fifteen days of receiving notice from the department of natural
+20 resources that the customer qualified as a large industrial water user under section
+21 640.640, the customer shall send notice to a municipally owned utility that the customer
+22 has qualified.
+23 (2) If a separate service schedule or contract is required under subsection 1 of
+24 this section, the utility shall adopt the service schedule or enter into the contract
+25 required by this section before water service begins or, for an existing customer that
+26 becomes a large industrial water user, no later than one hundred eighty days after the
+27 utility receives notice that the customer qualifies as a large industrial water user.
+28 3. A utility serving a customer that qualifies as a large industrial water user after
+29 August 28, 2027, shall review the customer's existing service schedule and other
+30 applicable service arrangement no later than one hundred twenty days after receiving
+31 notice under subsection 2 of this section. If the utility determines that the customer's
+32 existing rates, contracts, service arrangements, or other circumstances do not
+33 adequately address service to the customer, the utility shall adopt or execute an
+34 applicable service schedule or contract. The determination shall be made by the
+35 governing body of the utility in its reasonable discretion. No revision under this
+36 subsection shall alter amounts lawfully charged before the effective date of the revision.
+247.222. 1. A public water supply district serving a large industrial water user,
+2 as defined in section 640.640, shall adopt a service schedule or enter into a contract
+3 applicable to such user, unless the utility determines that its existing rates, service
+4 schedule, contract, or other circumstances adequately address service to the large
+5 industrial water user. The determination of whether a separate service schedule or
+6 contract is necessary shall be made by the governing body of the utility in its reasonable
+7 discretion. If the utility adopts a separate service schedule or enters into a contract
+8 under this subsection, the schedule or contract shall reflect the user's reasonable and
+9 proportionate share of the costs incurred to provide service and shall avoid unjust or
+10 unreasonable costs arising from service to the large industrial water user from being
+11 borne by other customer classes. Such costs may include, as applicable, costs associated
+12 with water source development, treatment, pumping, transmission, distribution,
+13 storage, metering, capacity, system upgrades, financing, operations, maintenance, and
+14 directly attributable infrastructure. Nothing in this section authorizes the department
+15 of natural resources to establish, approve, prescribe, modify, or reject any rate, tariff,
+16 service schedule, or contract by a local governing body. A large industrial water user
+
+HB 715 3
+17 served by the utility shall pay the reasonable and necessary cost of any rate study
+18 required under section 640.138 for the utility.
+19 2. (1) Within fifteen days of receiving notice from the department of natural
+20 resources that the customer qualified as a large industrial water user under section
+21 640.640, the customer shall send notice to a public water supply district that the
+22 customer has qualified.
+23 (2) If a separate service schedule or contract is required under subsection 1 of
+24 this section, the utility shall adopt the service schedule or enter into the contract
+25 required by this section before water service begins or, for an existing customer that
+26 becomes a large industrial water user, no later than one hundred eighty days after the
+27 utility receives notice that the customer qualifies as a large industrial water user.
+28 3. A utility serving a customer that qualifies as a large industrial water user after
+29 August 28, 2027, shall review the customer's existing service schedule and other
+30 applicable service arrangement no later than one hundred twenty days after receiving
+31 notice under subsection 2 of this section. If the utility determines that the customer's
+32 existing rates, contracts, service arrangements, or other circumstances do not
+33 adequately address service to the customer, the utility shall adopt or execute an
+34 applicable service schedule or contract. The determination shall be made by the
+35 governing body of the utility in its reasonable discretion. No revision under this
+36 subsection shall alter amounts lawfully charged before the effective date of the revision.
+393.403. 1. A water corporation, as defined in section 386.020, serving a large
+2 industrial water user, as defined in section 640.640, shall provide service under a
+3 commission-approved tariff, service schedule, or special contract applicable to such
+4 user. The tariff, service schedule, or special contract shall ensure that the rates charged
+5 to the large industrial water user reflect the user's reasonable and proportionate share
+6 of the costs incurred to provide service and shall prevent the rates of other customer
+7 classes from reflecting unjust or unreasonable costs arising from service to the large
+8 industrial water user. Such costs may include, as applicable, costs associated with water
+9 source development, treatment, pumping, transmission, distribution, storage, metering,
+10 capacity, system upgrades, financing, operations, maintenance, and directly attributable
+11 infrastructure used to provide service to the large industrial water user.
+12 2. (1) Within fifteen days of receiving notice from the department of natural
+13 resources that the customer qualified as a large industrial water user under section
+14 640.640, the customer shall send notice to the water corporation that the customer has
+15 qualified.
+16 (2) The water corporation shall submit any tariff, service schedule, or special
+17 contract required by this section to the public service commission for approval before
+
+HB 715 4
+18 service begins or, for an existing customer that becomes a large industrial water user, no
+19 later than one hundred eighty days after the water corporation receives notice that the
+20 customer qualifies as a large industrial water user, or within such other period approved
+21 by the commission for good cause.
+22 3. A water corporation serving a customer that qualifies as a large industrial
+23 water user after August 28, 2027, shall review the customer's existing tariff, service
+24 schedule, special contract, or other applicable service arrangement no later than one
+25 hundred twenty days after receiving notice under subsection 2 of this section. If the
+26 water corporation determines that a revision is necessary to ensure that the customer
+27 bears a reasonable and proportionate share of the costs incurred to provide service, the
+28 water corporation shall submit a proposed revised tariff, service schedule, or special
+29 contract to the public service commission for approval. No revision shall alter amounts
+30 lawfully charged before the effective date of the revision.
+640.138. 1. For purposes of this section, the following terms mean:
+2 (1) "Community water system", a public water system, as defined in section
+3 640.102, that serves at least fifteen service connections and regularly serves at least
+4 twenty-five residents per year including, but not limited to, water corporations as
+5 defined in section 386.020, public water supply districts organized under chapter 247,
+6 municipally owned water utilities under chapter 91, nonprofit water companies as
+7 described in section 393.900, and joint municipal water commissions created in sections
+8 393.700 to 393.770;
+9 (2) "Customer", the same as defined in section 640.102;
+10 (3) "Department", the Missouri department of natural resources;
+11 (4) "Public water system identification number" or "PWSID", a unique
+12 identification number assigned by the department to a public water system;
+13 (5) "Rate study", a professional analysis evaluating whether current customer
+14 revenues are sufficient to support operation, maintenance, debt obligations, and capital
+15 needs of the community water system;
+16 (6) "Rating period", an annual period established by the department for
+17 evaluating community water systems under this section;
+18 (7) "Treatment technique violation", a violation of a water testing and treatment
+19 requirement established under applicable federal or state drinking water law under the
+20 provisions of this chapter or regulation, including a failure to install, operate, maintain,
+21 monitor, test, or comply with a required treatment process, technology, or operational
+22 practice;
+23 (8) "Unresolved", any unmitigated issue associated with the maintenance or
+24 operation of a community water system for which the applicable correction deadline
+
+HB 715 5
+25 established in the final inspection report, notice of violation, administrative order, or
+26 approved corrective action plan has passed and for which the department has not
+27 verified correction.
+28 2. The department shall assign a score to each community water system
+29 separately based on its unique PWSID, regardless of common ownership, control,
+30 affiliation, or operation with another community water system.
+31 3. The department shall establish a statewide system of accountability for
+32 community water systems. Each community water system shall begin each rating
+33 period with a score of one hundred points. The department shall calculate the final
+34 score by applying the following deductions, except that deductions are limited to twenty
+35 points per subdivision:
+36 (1) With respect to compliance with any federal drinking water law:
+37 (a) Five points for each violation of a maximum contaminant level established
+38 under the federal Safe Drinking Water Act incurred during the rating period;
+39 (b) Five points for each treatment technique violation incurred during the rating
+40 period; and
+41 (c) Ten additional points for failure to comply with a final administrative order
+42 issued by the United States environmental protection agency relating to a maximum
+43 contaminant level violation or treatment technique violation;
+44 (2) With respect to compliance with state drinking water law under sections
+45 640.100 to 640.140:
+46 (a) One point for each violation of state operational, monitoring, reporting, or
+47 sampling requirements incurred during a rating period;
+48 (b) Five points for failure to employ or contract with a certified drinking water
+49 operator as required by the state safe drinking water law for a groundwater system for
+50 more than ninety consecutive days during a rating period; and
+51 (c) Ten points for failure to employ or contract with a certified drinking water
+52 operator as required by the state safe drinking water law for a surface-water system for
+53 more than ninety consecutive days during a rating period;
+54 (3) With respect to compliance with community water system financial
+55 sustainability:
+56 (a) Five points for failure to submit to the department one of the following, as
+57 applicable to the community water system:
+58 a. A financial sustainability assessment;
+59 b. A rate study that, for a municipally owned utility or public water supply
+60 district, was completed during a rating period or within the five calendar years
+61 immediately preceding the first day of the rating period;
+
+HB 715 6
+62 c. An equivalent financial review required by department rule; or
+63 d. For a water corporation, the applicable annual report required under section
+64 393.140;
+65 (b) Five points for failure to maintain a current financial audit when otherwise
+66 required by state law;
+67 (c) Ten points if a receiver, fiscal administrator, emergency manager, or other
+68 state-authorized financial auditor has been appointed for the community water system
+69 during the rating period;
+70 (d) Five points if the department determines, based on objective financial
+71 indicators adopted by rule, that projected revenues are insufficient to support
+72 sustainable operation, maintenance, debt service, and capital replacement. The
+73 determination under this paragraph shall not establish or prescribe a rate and shall not
+74 supersede the authority of the public service commission or a local governing body; and
+75 (e) Five points if a community water system serving a large industrial water user,
+76 as defined in section 640.640, fails to comply with section 91.015 or 247.222 or, if subject
+77 to the requirements of section 393.403, fails to obtain commission approval of a tariff,
+78 service schedule, or special contract required under such section. No deduction shall be
+79 assessed against a municipally owned utility or public water supply district if its
+80 governing body has determined that the existing rates, contracts, service arrangements,
+81 or other circumstances adequately address service to the large industrial water user.
+82 The department shall not review or substitute its judgment for the determination made
+83 by a local governing body.
+84
+85 No deduction shall be assessed under paragraph (a) of this subdivision against a water
+86 corporation that completed a general rate case before the public service commission
+87 during the rating period or within the five calendar years immediately preceding the
+88 first day of the rating period and submitted notice of the rate case to the department. A
+89 water corporation shall be required to submit notice to the department of the rate case.
+90 For purposes of this subdivision, a general rate case is completed on the effective date of
+91 the commission-approved tariffs issued as a result of the general rate case;
+92 (4) With respect to operations and performance history:
+93 (a) Three points for each unresolved significant operational deficiency including,
+94 but not limited to:
+95 a. Failure to maintain records required by applicable federal or state law or
+96 regulation;
+97 b. Failure to maintain a monitoring plan approved under applicable federal or
+98 state law or regulation;
+
+HB 715 7
+99 c. Failure to maintain a cross-connection control program where required;
+100 d. Failure to maintain treatment equipment in proper operating condition as
+101 required by applicable federal or state law or regulation; or
+102 e. Any other operational deficiency identified by applicable federal or state rule.
+103 (5) With respect to unresolved infrastructure deficiencies:
+104 (a) Five points for each unresolved significant infrastructure deficiency
+105 including, but not limited to:
+106 a. Repeated failure to maintain minimum system pressure;
+107 b. Lack of adequate emergency backup power;
+108 c. Failed treatment, pumping, storage, or transmission equipment;
+109 d. Persistent system-wide low-pressure events;
+110 e. Storage facilities, wells, intakes, or source facilities requiring material
+111 rehabilitation;
+112 f. Inadequate emergency redundancy; or
+113 g. Another infrastructure condition determined by rule to materially impair
+114 reliability of service.
+115 (6) With respect to reporting integrity, ten points for each instance in which the
+116 department determines that a community water system knowingly submitted false,
+117 misleading, or materially inaccurate information to the department for purposes of this
+118 section.
+119
+120 No deduction shall be assessed under this subdivision for an inadvertent clerical,
+121 typographical, or calculation error that is timely corrected after a community water
+122 system receives notice from the department. Before assessing a deduction under this
+123 subdivision, the department shall provide written notice identifying the alleged false,
+124 misleading, or materially inaccurate information and shall provide the community
+125 water system an opportunity to respond and correct the information. The department
+126 shall have the burden to establish by clear and convincing evidence that the submission
+127 was knowingly false, misleading, or materially inaccurate and shall issue written
+128 findings supporting any deduction. No deduction under this subdivision shall become
+129 final or be published while the department is reviewing a response or any corrections
+130 submitted by the community water system.
+131 4. For purposes of subsection 3 of this section:
+132 (1) A violation shall be counted only if reflected in a final agency determination
+133 for which the time for administrative appeal has expired, unless the community water
+134 system has admitted the violation or waived further administrative review; and
+
+HB 715 8
+135 (2) When calculating deductions under subsection 3 of this section, a boil water
+136 advisory shall not constitute a violation and shall not result in a point deduction. Only a
+137 boil water order issued by the department may be included in calculating a point
+138 deduction if the circumstances giving rise to the order otherwise satisfy the
+139 requirements of an applicable deduction under subsection 3 of this section.
+140 5. (1) The department shall assign each community water system a rating of one
+141 to five stars, with five stars representing the highest rating and one star representing the
+142 lowest rating. A single underlying event shall not result in duplicate deductions under
+143 more than one category under subsection 3 of this section unless the department
+144 demonstrates independent impacts under each category. Star ratings shall be assigned
+145 as follows:
+146 (a) For ninety points or greater, five stars;
+147 (b) For eighty to eighty-nine points, four stars;
+148 (c) For seventy to seventy-nine points, three stars;
+149 (d) For sixty to sixty-nine points, two stars; and
+150 (e) For fewer than sixty points, one star.
+151 (2) Before publishing a final star rating under subdivision (1) of this subsection,
+152 the department shall provide the community water system with the preliminary star
+153 rating, calculation, and supporting factual findings. The system may appeal the
+154 preliminary determination no later than thirty days after receiving the preliminary
+155 determination. The department shall issue a written final determination no later than
+156 sixty days after receiving an appeal. The department shall not issue a final star rating
+157 until the appeal process is complete. A final star rating determination shall be subject to
+158 judicial review under chapter 536.
+159 (3) The department shall publish each final star rating on its website at least
+160 annually. Each community water system shall receive a separate star rating. A
+161 community water system shall not receive a lower star rating as a result of the star
+162 rating, compliance history, or performance of another community water system
+163 operated by the same owner or operator.
+164 (4) If a community water system changes owners or operators, the department
+165 shall separately identify any deficiencies that originated before the change in ownership
+166 or operator. For sixty months following the change, the community water system may
+167 disclose the change in ownership or operator in its consumer confidence report and
+168 describe any current improvements in compliance or operational activities.
+169 (5) Except for maximum contaminant level violations under paragraph (a) of
+170 subdivision (1) of subsection 3 of this section, the frequency threshold in this subdivision
+171 applies only to repeated operational, monitoring, reporting, or sampling violations and
+
+HB 715 9
+172 repeated operational or infrastructure deficiencies. For a community water system
+173 having fifty thousand or fewer active service connections, each qualifying violation or
+174 deficiency shall constitute one occurrence. For a community water system having more
+175 than fifty thousand active service connections, each five qualifying violations or
+176 deficiencies of the same type shall constitute one occurrence, and any remaining number
+177 fewer than five shall constitute one additional occurrence. For purposes of calculating
+178 deductions under subdivisions (2), (4), and (5) of subsection 3 of this section, the
+179 department shall first determine the number of occurrences under this subdivision and
+180 shall then apply the deduction assigned to each occurrence under the applicable
+181 subdivision. The department may promulgate rules as necessary to clarify the
+182 application of this section, including what constitutes the same type of violation or
+183 deficiency and a single occurrence. For purposes of this subdivision, the number of
+184 active service connections shall be the number reported by the community water system
+185 to the department for the applicable rating period.
+186 6. All reasonable and necessary costs incurred by the department to administer
+187 the community water system star ratings program established under this section shall
+188 be paid from the annual fees authorized under section 640.100. Subject to the
+189 provisions of section 640.100, the fee structure may be increased as necessary to recover
+190 any increase in the department's costs of administering the provisons of this section.
+191 7. Under Article X, Sections 16 to 24 of the Constitution of Missouri, no political
+192 subdivision shall be required to expend local funds to comply with a new requirement
+193 established under this section unless appropriations sufficient to reimburse such costs
+194 are provided by the state or federal funds are available for that purpose.
+195 8. (1) A community water system receiving a one-star rating shall be subject to
+196 enhanced department oversight. A one-star rating alone shall not constitute a violation
+197 or independently authorize an administrative penalty. Nothing in this section limits a
+198 remedy otherwise authorized for an underlying violation of law.
+199 (2) If the department finds that a one-star community water system has failed to
+200 implement an improvement plan to mitigate deficiencies, has misused or presents a
+201 material risk of misusing public funds, is unable to provide service, or fails to meet other
+202 essential operational obligations, the department may:
+203 (a) Issue administrative penalties under section 640.131;
+204 (b) Require oversight of federal or state funding by an auditor approved by the
+205 department who has experience with fiscal management of local government, including
+206 authority specified by court order or applicable funding agreement to review
+207 expenditures;
+
+HB 715 10
+208 (c) Provide notice of any violation of this section to the Missouri safe drinking
+209 water commission, the public service commission, and the attorney general; or
+210 (d) Petition a court of competent jurisdiction for an order prohibiting the
+211 community water system or its governing authority from incurring indebtedness
+212 unrelated to an improvement plan approved by the department.
+213 (3) An owner or operator of a community water system shall not be precluded
+214 from obtaining funding for the improvement and sustainability of the community
+215 drinking water system based solely on its star rating.
+216 (4) The department may promulgate rules as necessary to clarify the application
+217 of this subsection, including standards for funding oversight and indebtedness unrelated
+218 to an approved improvement plan.
+219 9. An owner or operator of a community water system that receives a one-star or
+220 two-star rating shall not transfer or expend operating revenue for any purpose
+221 unrelated to the operation, maintenance, repair, replacement, improvement, financial
+222 obligations, or long-term sustainability of the community water system. Nothing in this
+223 subsection shall prohibit payment of lawful operating expenses, purchased-water costs,
+224 employee compensation, taxes, regulatory expenses, existing contractual obligations, or
+225 principal and interest on lawful indebtedness.
+226 10. (1) If a community water system with a one-star rating violates subsection 9
+227 of this section, the department may petition a court of competent jurisdiction to appoint
+228 a receiver or fiscal administrator.
+229 (2) Upon written findings that continued operation of a community water system
+230 presents a material threat to continued and reliable service and that the purchase of
+231 finished drinking water from another public water system authorized to provide such
+232 water is technically feasible, the department may petition the court to order such
+233 purchase. Any such order shall address duration, payment, necessary approvals, and
+234 the rights and obligations of the affected systems and shall be subject to any approval
+235 otherwise required by law.
+236 (3) The department may promulgate rules as necessary to clarify the application
+237 of this subsection, including the standards and procedures applicable to receivership,
+238 fiscal administration, and court-ordered purchase of finished drinking water.
+239 (4) This subsection shall not be construed to prohibit payment of bonded
+240 indebtedness secured by water system revenue before August 28, 2027.
+241 11. No later than ninety days after the appointment of a receiver under
+242 subsection 10 of this section, the receiver shall develop and submit an improvement plan
+243 to the department for approval. The improvement plan shall evaluate whether rate
+244 adjustments are necessary based on a fair assessment of the community water system
+
+HB 715 11
+245 compared with comparable water systems, consolidation with a neighboring water
+246 system or systems, and any other measure proposed by the receiver or department to
+247 ensure the sustainability of the water system for the benefit of customers. The receiver
+248 shall include any additional measures proposed by the department that are necessary to
+249 bring the community water system into technical and operational compliance and
+250 financial sustainability under this section.
+251 12. The department shall publish the first star ratings issued under this section
+252 no later than January 1, 2029.
+253 13. For purposes of any consumer confidence report, a community water system
+254 shall include a link to the department's star ratings web page with a statement
+255 highlighting the availability of the system's current rating and that updated ratings are
+256 posted on the department's website as they become available. A community water
+257 system may include the following statement: "The rating is based on criteria established
+258 by the department relating to system performance, infrastructure condition, financial
+259 sustainability, operational practices, and regulatory compliance. The rating shall not be
+260 construed as a determination by the department that water supplied by the system poses
+261 a direct risk to public health unless the department has separately issued a drinking
+262 water health advisory, enforcement order, boil order, or other public health notice
+263 relating to the system.".
+264 14. No civil or administrative action, criminal charge, or civil penalty shall be
+265 based on a failure to comply with section 91.015, 247.222, or 393.403. The sole
+266 consequence of such noncompliance shall be the deduction authorized under paragraph
+267 (e) of subdivision (3) of subsection 3 of this section.
+268 15. Information obtained, compiled, submitted, or generated solely for purposes
+269 of the community water system ratings program established under this section,
+270 including a star rating assigned under this section, shall not independently constitute a
+271 basis for initiating or increasing the frequency or scope of an inspection, investigation,
+272 enforcement action, administrative action, or civil penalty. Nothing in this subsection
+273 shall limit the department's authority to conduct an inspection or take enforcement
+274 action based on information obtained independently of the ratings program or on an
+275 underlying violation of state or federal law for which the department otherwise has
+276 authority.
+277 16. Any information or record submitted by a municipal utility or public water
+278 supply district to the department solely for purposes of the community water system
+279 ratings program established under this section shall be considered a closed record under
+280 chapter 610 and shall not be subject to disclosure by the municipal utility, public water
+281 supply district, or the department.
+
+HB 715 12
+282 17. The department may promulgate all necessary rules and regulations for the
+283 administration of this section. Any rule or portion of a rule, as that term is defined in
+284 section 536.010, that is created under the authority delegated in this section shall
+285 become effective only if it complies with and is subject to all of the provisions of chapter
+286 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+287 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+288 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+289 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+290 adopted after August 28, 2027, shall be invalid and void.
+640.640. 1. For purposes of this section, the following terms mean:
+2 (1) "Agricultural operation", the production, processing, cultivation, growing,
+3 harvesting, storage, feeding, breeding, raising, or management of crops, livestock,
+4 poultry, dairy products, aquaculture products, timber, or other agricultural
+5 commodities, including irrigation and activities incidental thereto;
+6 (2) "Beneficial uses", the same as defined in section 640.406;
+7 (3) "Department", the Missouri department of natural resources;
+8 (4) "Director", the director of the department of natural resources;
+9 (5) "Facility", a building, structure, equipment, or integrated system primarily
+10 engaged in manufacturing, processing, refining, assembling, fabricating, mining, data
+11 processing, warehousing, distribution, energy production, or other commercial or
+12 industrial activity. For purposes of this section, a facility's location shall be determined
+13 by the service territory associated with the public water system identification number
+14 (PWSID), as defined in section 640.138, of the public water system in which the facility
+15 is located. Facilities located within the same PWSID service territory shall be treated as
+16 being at the same location, and facilities located within different PWSID service
+17 territories shall be treated as being at different locations, subject to the following:
+18 (a) A facility placed in operation before January 1, 2028, shall not be subject to
+19 the registration requirements of this section based on the facility's preexisting water use,
+20 status, existing demand, committed demand, or capacity effects, except as provided in
+21 paragraph (b) of this subdivision;
+22 (b) An expansion, addition, or modification occurring on or after January 1,
+23 2028, to a facility placed in operation before January 1, 2028, shall be treated as a
+24 facility for purposes of this section only if the expansion, addition, or modification,
+25 considered separately from the preexisting facility and its pre-January 1, 2028, water
+26 demand, results in the use or expected use of more than two million gallons of water per
+27 day on average during any thirty-consecutive-day period within a three-hundred-sixty-
+28 five-day period; and
+
+HB 715 13
+29 (c) Notwithstanding paragraph (b) of subdivision (6) of this subsection, a new
+30 facility placed in operation on or after January 1, 2028, that is under common
+31 ownership or control with a facility placed in operation before January 1, 2028, or is
+32 located within the same PWSID service territory as such preexisting facility, shall be
+33 evaluated separately and shall not be required to register based on the water use, status,
+34 existing demand, committed demand, or capacity effects of the preexisting facility. Such
+35 new facility shall be subject to the registration requirements of this section only if it
+36 independently uses or is expected to use more than two million gallons of water per day
+37 on average during any thirty-consecutive-day period within a three-hundred-sixty-five-
+38 day period as described in paragraph (a) of subdivision (6) of this subsection.
+39 Paragraph (b) of subdivision (6) of this subsection shall not apply to such new facility.
+40
+41 A facility shall not include any building, structure, equipment, or integrated system
+42 primarily engaged in an agricultural operation or supplying water to a public water
+43 system, as defined in section 640.102;
+44 (6) "Large industrial water user", any person, business, corporation, limited
+45 liability company, partnership, governmental entity, or other legal entity operating a
+46 facility that:
+47 (a) Uses or is expected to use more than two million gallons of water per day on
+48 average during any thirty-consecutive-day period within a three-hundred-sixty-five-day
+49 period; or
+50 (b) Causes or is reasonably projected to cause the existing and committed
+51 demand, together with the facility's projected average-day and peak-day demand, to
+52 exceed eighty percent of the most restrictive applicable permitted treatment,
+53 production, withdrawal, transmission, or distribution capacity of the treatment
+54 facility, pressure zone, or hydraulically connected portion of the public water system
+55 that serves or will serve the facility during any thirty-consecutive-day period within a
+56 three-hundred-sixty-five-day period.
+57
+58 The criteria in paragraph (b) of this subdivision relating to eighty percent of system
+59 capacity shall not apply to a facility primarily engaged in the sale of goods or provision
+60 of services directly to the general public, including sales at retail as defined in section
+61 144.010. Such facility shall not be considered a large industrial water user solely because
+62 its projected water demand causes or contributes to a public water system exceeding the
+63 eighty-percent capacity threshold. The water usage of multiple facilities under common
+64 ownership or control that are located within different PWSID service territories shall
+65 not be aggregated for purposes of satisfying the usage criteria in this section. Each
+
+HB 715 14
+66 facility located within a different PWSID service territory shall be evaluated separately.
+67 Facilities located within the same PWSID service territory shall be treated as being at
+68 the same location for purposes of this subdivision;
+69 (7) "Permitted capacity", the treatment, production, or withdrawal of water as
+70 authorized by the department and applicable to the public water system, as determined
+71 under rules promulgated by the department.
+72 2. If, based on information reasonably available to a public water system, the
+73 public water system determines that a facility receiving or proposing to receive water
+74 from the system meets or is expected to meet the criteria in paragraph (a) or (b) of
+75 subdivision (6) of subsection 1 of this section, the public water system shall provide
+76 written notice of the determination to the facility. For an existing facility, notice of a
+77 determination under paragraph (a) of subdivision (6) of subsection 1 of this section may
+78 be included in the facility's regular paper or electronic billing statement and shall be
+79 deemed received in accordance with the public water system's ordinary billing
+80 practices. Nothing in this subsection shall preclude a public water system from
+81 providing notice by another written means. A facility shall not be required to register
+82 under this section based on paragraph (a) or (b) of subdivision (6) of subsection 1 of this
+83 section unless and until it receives the written notice required under this subsection,
+84 provided that the facility has not knowingly provided materially false or incomplete
+85 information concerning its existing or anticipated water demand. The facility shall not
+86 be subject to a penalty or enforcement action under this section for any period
+87 preceding its receipt of the required notice. A notice provided under this subsection
+88 shall not constitute a final agency determination regarding the facility's obligations
+89 under this section. Nothing in this subsection shall require a public water system to
+90 provide notice with respect to water obtained through a direct withdrawal or diversion
+91 that is not supplied by the public water system.
+92 3. (1) A large industrial water user shall file a registration application with the
+93 department:
+94 (a) Sixty days prior to operation of a facility;
+95 (b) Within thirty days after any applicable period when the facility's water use
+96 rendered its operator a large industrial water user; or
+97 (c) At least one hundred eighty days before the expiration date of a currently
+98 effective registration.
+99 (2) A large industrial water user submitting a complete registration under this
+100 section shall not be required to file a separate registration under sections 256.400 to
+101 256.433 for the same facility.
+
+HB 715 15
+102 (3) A registration application under this subsection shall include the following
+103 information:
+104 (a) The name and mailing address of the applicant and the telephone number
+105 and electronic mail address of a designated contact;
+106 (b) The name, type, location, and description of the water source or public water
+107 system that provides or will provide water to the large industrial water user;
+108 (c) For a direct withdrawal or diversion, the point in the water source from
+109 which water is or is proposed to be withdrawn or diverted and the method by which the
+110 withdrawal or diversion is or will be measured;
+111 (d) For water provided by a public water system, as defined in section 640.102,
+112 the service location, contracted capacity, projected average demand, projected peak
+113 demand, and available meter data;
+114 (e) A legal description and acreage of any property used by the large industrial
+115 water user;
+116 (f) The quantity of water, measured in gallons, used or projected to be used on
+117 an average day, projected peak daily use over a twelve-month period, and the number of
+118 days and months during the preceding year in which water was used by the large
+119 industrial water user; and
+120 (g) The total amount of water, measured in gallons, used by the large industrial
+121 water user during the preceding year or, if no such information exists, the projected
+122 amount of water anticipated to be used during a twelve-month period.
+123 4. (1) The department's review of the registration application shall be limited to
+124 confirming that the information included is accurate and complies with the
+125 requirements of this section and any regulations adopted by the department. The
+126 department shall complete the initial review within one hundred twenty days after
+127 receipt of the application. If the department identifies information provided in the
+128 application that is insufficient or inaccurate, the department shall provide written notice
+129 to the large industrial water user of the information that is missing or inaccurate, and
+130 the large industrial water user shall resubmit the registration application within thirty
+131 days of receipt of notice with the information identified by the department. If the
+132 department finds the registration application is complete, the department shall provide
+133 written notice to the large industrial water user that the preliminary registration is
+134 complete.
+135 (2) The department may enter the property of a large industrial water user with
+136 the owner or operator's permission for the purpose of confirming thatinformation
+137 submitted in a registration application is accurate. If permission is not granted, the
+138 department may seek a court order authorizing an inspection to confirm that water
+
+HB 715 16
+139 levels and the quantity of water received, withdrawn, diverted, or consumed are
+140 accurate.
+141 (3) After determining the registration application is complete, the director shall
+142 post notice of the preliminary registration and make the registration available on the
+143 department's website within fifteen days of finding the application is complete. The
+144 director shall accept public comment on the preliminary registration for thirty days,
+145 starting on the date the notice is available on the department's website. Public
+146 comments shall be limited to disputing the completeness of the preliminary registration
+147 or demonstrating that the preliminary registration contains materially inaccurate data
+148 and shall state the factual basis for the comment. The department shall provide the
+149 owner or operator of the large industrial water user copies of public comments and a
+150 reasonable opportunity to respond to the public comments and supplement or correct
+151 information, if necessary. Within ninety days of the close of the public comment period,
+152 the department shall issue a final determination or, if no final determination is issued,
+153 the registration shall be deemed complete.
+154 (4) A major water user, as defined in section 256.400, may submit a written
+155 request that the department review the accuracy of the registration within thirty days
+156 after the department issues its final determination or the registration is deemed
+157 complete. The request shall identify the specific information alleged to be inaccurate,
+158 state the facts supporting the allegation, and certify that the request is submitted in good
+159 faith. The department may dismiss a request that is duplicative, facially unsupported,
+160 or submitted for purposes of harassment. Before issuing findings, the department shall
+161 provide the registrant notice of the request and a reasonable opportunity to respond.
+162 The department shall provide written findings to the registrant and the requesting
+163 major water user within one hundred twenty days, subject to applicable protections for
+164 confidential information.
+165 (5) A large industrial water user registration shall expire five years after the date
+166 on which the registration is deemed complete.
+167 (6) Except as expressly provided in this section, the department shall not
+168 condition, curtail, or prohibit water use or utility service based solely upon information
+169 submitted in a registration or comments received during the public comment period.
+170 5. If the department determines that a large industrial water user has failed to
+171 file a registration under subsection 3 of this section, the department may request that
+172 the attorney general bring an action in the name of the state of Missouri for injunctive
+173 relief requiring the large industrial water user to submit a registration. A person may
+174 continue to receive, use, withdraw, or divert water while such action is pending, unless a
+175 court orders otherwise, after notice and an opportunity to be heard. Any injunction
+
+HB 715 17
+176 based solely on failure to register shall be dissolved when the department determines
+177 that a complete, current registration has been filed.
+178 6. (1) The department may require correction of a material omission or material
+179 inaccuracy of registration information after providing written notice and a reasonable
+180 opportunity to correct the registration.
+181 (2) A registrant shall notify the department in writing of any substantial or
+182 material change in information set forth in the complete registration no less than thirty
+183 days before the proposed change takes effect. The notice shall describe the nature of the
+184 change and include any updated information required under this section.
+185 (3) A registrant shall annually report volumes and withdrawal rates to the
+186 department in the manner and according to the timelines established by the department.
+187 The department shall publish nonconfidential portions of each report on the
+188 department's website. Information protected from disclosure under applicable state
+189 or federal law shall not be published and shall be considered a closed record under the
+190 provisions of chapter 610.
+191 7. The department shall compile the information contained in registrations and
+192 shall periodically analyze such information to assess water use and water needs in this
+193 state.
+194 8. When a state of emergency is declared by the governor in any part of the state
+195 based on drought conditions, the department may reevaluate any existing large
+196 industrial water user registration to ensure information included in the registration
+197 remains accurate. After reevaluation of the registration is complete, the department
+198 may impose additional conditions on the registration if the director determines, based
+199 on written findings, that the registered withdrawal, diversion, receipt, or use of water
+200 materially and adversely affects existing beneficial uses of water.
+201 9. Nothing in this section shall be construed to create, eliminate, impair,
+202 adjudicate, reallocate, or otherwise modify any riparian, groundwater, surface-water, or
+203 other water right recognized under current law. Registration under this section is
+204 informational and shall not constitute approval or denial of a withdrawal, diversion,
+205 water use, or request for utility service. Any reporting, review, or public notice
+206 requirement under this section shall be administered only for purposes of transparency,
+207 planning, and protection of existing beneficial uses and shall not constitute a
+208 determination of ownership or priority of water rights.
+209 10. (1) The department shall establish by rule and collect initial registration and
+210 renewal fees from large industrial water users. The fee schedule may distinguish
+211 between initial registrations and renewals and may establish reasonable tiers based on
+212 registered or projected water use and the department's anticipated administrative costs.
+
+HB 715 18
+213 The total fees collected shall not exceed the reasonable and necessary costs of
+214 administering the large industrial water user program under this section.
+215 (2) There is hereby created in the state treasury the "Large Industrial Water
+216 User Registration Fund". All registration and renewal fees collected under this section
+217 shall be deposited into the fund. Subject to appropriation, moneys in the fund shall be
+218 used solely for the reasonable and necessary costs of administering and enforcing the
+219 large industrial water user program under this section.
+220 (3) The state treasurer shall be custodian of the fund. In accordance with
+221 sections 30.170 and 30.180, the state treasurer may approve disbursements from the
+222 fund. The fund shall be a dedicated fund, and notwithstanding section 33.080 to the
+223 contrary, moneys remaining in the fund at the end of the biennium shall not revert to
+224 the credit of the general revenue fund. Interest earned on moneys in the fund shall be
+225 credited to the fund.
+226 (4) At least annually, the department shall review program revenues,
+227 expenditures, and anticipated costs and shall adjust the fee schedule prospectively as
+228 necessary to avoid a material surplus or deficit. Any collections exceeding the
+229 department's reasonable and necessary program costs shall remain in the fund and
+230 shall be used to reduce future fees or offset future costs under this section. The
+231 department shall publish the fee schedule and an annual accounting of amounts
+232 collected, amounts expended, the fund balance, and the basis for any fee adjustment. A
+233 fee paid for a filed registration or renewal shall not be refundable except in the case of
+234 an erroneous or duplicate payment.
+235 11. The director may promulgate all necessary rules and regulations for the
+236 administration of this section. Any rule or portion of a rule, as that term is defined in
+237 section 536.010, that is created under the authority delegated in this section shall
+238 become effective only if it complies with and is subject to all of the provisions of chapter
+239 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+240 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+241 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+242 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+243 adopted after August 28, 2027, shall be invalid and void.
+Section B. In the event that any section, provision, clause, phrase, or word of this act
+2 or the application thereof is declared invalid under the Constitution of the United States or the
+3 Constitution of the State of Missouri, whether on procedural or substantive grounds, it is the
+4 intent of the general assembly that the remaining sections of this act remain in force and effect
+5 as far as they are capable of being carried into execution as intended by the general assembly.
+6 The general assembly hereby declares that it would have passed each section, provision,
+
+HB 715 19
+7 clause, phrase, or word thereof, irrespective of the fact that any one or more sections,
+8 provisions, clauses, phrases, or words of this act or the application of this act would be
+9 declared unenforceable, unconstitutional, or invalid.
+�

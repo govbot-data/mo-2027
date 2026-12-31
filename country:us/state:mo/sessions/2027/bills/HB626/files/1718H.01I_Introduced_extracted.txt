@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 626
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE DOUGLAS.
+1718H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 166, RSMo, by adding thereto one new section relating to background
+checks at schools participating in the empowerment scholarship accounts program.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 166, RSMo, is amended by adding thereto one new section, to be
+2 known as section 166.711, to read as follows:
+166.711. 1. For purposes of this section, the following terms mean:
+2 (1) "Qualified school", any qualified school that accepts payment from a parent
+3 or qualified student under the program;
+4 (2) "School personnel":
+5 (a) Includes any individual who is either of the following:
+6 a. A paid employee of a qualified school; or
+7 b. An individual who provides services directly to students of a qualified school
+8 and who is all of the following:
+9 (i) Not a paid employee of the qualified school;
+10 (ii) Not a parent of a student who attends the qualified school; and
+11 (iii) Not under the direction or supervision of a paid employee of the qualified
+12 school while providing services to students; and
+13 (b) Does not include an individual who is either:
+14 a. Required as a condition of licensure to be fingerprinted if the license is
+15 required for employment; or
+16 b. Reestablishing employment with a qualified school within one year after
+17 terminating employment with the same qualified school.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 626 2
+18 2. A qualified school shall require all school personnel to:
+19 (1) Undergo a state and federal fingerprint-based criminal history background
+20 check before or within twenty days after beginning work or other service at the
+21 qualified school, at the expense of the qualified school unless the school personnel is
+22 responsible for payment under section 168.133 or other applicable state law; and
+23 (2) Never have possessed a certificate of license to teach in this state that has
+24 been suspended, surrendered, or revoked pursuant to the provisions of section 168.071
+25 or any other provision of law, unless the state board of education has subsequently
+26 reinstated the person's certificate of license to teach.
+27 3. The state auditor shall annually audit qualified schools for compliance with
+28 the requirements of this section. If the state auditor finds that a qualified school has
+29 failed to comply with the requirements of this section, the state auditor shall:
+30 (1) Notify both the qualified school and the state treasurer of the violation; and
+31 (2) Instruct the qualified school how to remedy the violation.
+32 4. If the state treasurer determines that a qualified school has failed to remedy
+33 the violation within sixty days after the state auditor issues a notice pursuant to
+34 subsection 3 of this section, the state treasurer shall notify the qualified school that the
+35 qualified school is not in compliance. A qualified school that is determined to be in
+36 noncompliance shall reimburse the state treasurer for all Missouri empowerment
+37 scholarship account moneys that the qualified school received during the previous
+38 school year.
+�

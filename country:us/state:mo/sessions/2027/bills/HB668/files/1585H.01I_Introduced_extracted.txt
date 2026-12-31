@@ -1,0 +1,76 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 668
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE BUSH.
+1585H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 644, RSMo, by adding thereto one new section relating to foam fire
+suppressants.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 644, RSMo, is amended by adding thereto one new section, to be
+2 known as section 644.800, to read as follows:
+644.800. 1. As used in this section, the following terms mean:
+2 (1) "Department", the department of natural resources;
+3 (2) "Discharge", a release by any means including, but not limited to, spilling,
+4 leaking, pumping, pouring, spraying, emitting, disposing, escaping, emptying, or
+5 dumping, whether intentional or unintentional;
+6 (3) "Perfluoroalkyl and polyfluoroalkyl substances" or "PFAS", any
+7 perfluoroalkyl and polyfluoroalkyl substances that include any member of the class of
+8 fluorinated organic chemicals containing at least one fully fluorinated carbon atom;
+9 (4) "Person", the same as defined under section 644.016;
+10 (5) "Waters of the state", the same as defined under section 644.016.
+11 2. The department shall promulgate rules regulating the manufacture, use,
+12 storage, and remediation of firefighting or fire-suppressing foam to which PFAS have
+13 been intentionally added. Such rules and regulations shall be designed to protect the
+14 environment and ensure safe and clean soil, water, and air for the state of Missouri.
+15 3. Beginning January 1, 2029, a person shall not discharge or cause to be
+16 discharged for testing or training purposes a firefighting or fire-suppressing foam to
+17 which PFAS have been intentionally added unless the foam is entirely collected by the
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 668 2
+18 person for proper disposal in accordance with regulations promulgated by the
+19 department.
+20 4. A person that discharges or causes to be discharged firefighting or fire-
+21 suppressing foam to which PFAS have been intentionally added into or upon any lake,
+22 pond, river, stream, sewer, surface water drainage, groundwater, other waters of the
+23 state, or any public or private water supply or onto land adjacent to, on, or over such
+24 waters shall report the discharge to the department as soon as practicable, but no later
+25 than twenty-four hours after the discharge occurs.
+26 5. Beginning January 1, 2029, a person shall not manufacture, sell, offer for sale,
+27 distribute for sale, or distribute for use in this state a firefighting or fire-suppressing
+28 foam to which PFAS have been intentionally added. Any use of firefighting or fire-
+29 suppressing foam to which PFAS have been intentionally added that is required by
+30 federal law is exempted.
+31 6. A person who manufactures a firefighting or fire-suppressing foam for sale or
+32 distribution in this state shall, upon request by the department, provide the department
+33 with a certificate of compliance certifying that the foam does not contain intentionally
+34 added PFAS.
+35 7. Except as provided in subsection 5 of this section, a person that manufactures
+36 firefighting or fire-suppressing foam to which PFAS have been intentionally added and
+37 sold, offered for sale, or distributed in this state before January 1, 2029, shall:
+38 (1) Provide written notification regarding the prohibition to any person in the
+39 state that received such foam from the manufacturer for sale, distribution, or use; and
+40 (2) Issue a recall of all such foam, which shall include a process by which a
+41 person in the state that received such foam will be reimbursed by the manufacturer for
+42 the recalled foam.
+43 8. The director may promulgate all necessary rules and regulations for the
+44 administration of this section. Any rule or portion of a rule, as that term is defined in
+45 section 536.010, that is created under the authority delegated in this section shall
+46 become effective only if it complies with and is subject to all of the provisions of chapter
+47 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+48 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+49 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+50 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+51 adopted after August 28, 2027, shall be invalid and void.
+�

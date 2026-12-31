@@ -1,0 +1,621 @@
+Title: 
+Official Title: 
+Source: versions - 1063S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 403
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1063S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 324, RSMo, by adding thereto eleven new sections relating to statewide
+professional trade licenses, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 324, RSMo, is amended by adding thereto
+2 eleven new sections, to be known as sections 324.950, 324.953,
+3 324.956, 324.959, 324.962, 324.965, 324.968, 324.971, 324.974,
+4 324.977, and 324.980, to read as follows:
+1 324.950. 1. The provisions of sections 324.950 to
+2 324.980 shall be known and may be cited as the "Missouri
+3 Skilled Workers Opportunity Act".
+4 2. As used in sections 324.950 to 324.980, unless the
+5 context clearly indicates otherwise, the following terms
+6 shall mean:
+7 (1) "Applicable contracting work", mechanical
+8 contracting work when performed under a statewide mechanical
+9 contractor license and plumbing contracting work when
+10 performed under a statewide plumbing contractor license;
+11 (2) "Division", the division of professional
+12 registration within the department of commerce and insurance;
+13 (3) "License holder", a natural person who is granted
+14 a statewide mechanical contractor license or statewide
+15 plumbing contractor license by the division;
+
+SB 403 2
+16 (4) "Local license", a valid license, certificate,
+17 registration, permit, or other business or occupational
+18 credential issued or required by a political subdivision to
+19 authorize a person or business to perform or supervise
+20 mechanical contracting work or plumbing contracting work,
+21 including a contractor, master, journeyman, apprentice,
+22 technician, business, occupation, or other trade license
+23 that assesses proficiency or mastery of the applicable
+24 trade. The term shall not include an ordinary business
+25 license that does not assess trade proficiency, a project-
+26 specific permit, or a project-specific bond or insurance
+27 requirement;
+28 (5) "Mechanical contracting", engaging in the business
+29 of designing, installing, maintaining, constructing,
+30 altering, repairing, servicing, or inspecting any of the
+31 following systems or equipment in accordance with applicable
+32 International Code Council or the National Fire Protection
+33 Association standards:
+34 (a) Heating, ventilation, or air conditioning systems;
+35 (b) Heating, ventilation, or air conditioning duct
+36 systems;
+37 (c) Exhaust, combustion air, or make-up air systems;
+38 (d) Chimneys and vents;
+39 (e) Hydronic piping systems that are part of a
+40 heating, ventilation, or air conditioning system;
+41 (f) Boilers, water heaters, and pressure vessels;
+42 (g) Process piping systems;
+43 (h) Fuel gas distribution piping and fuel oil piping
+44 and storage vessels;
+45 (i) Fuel gas fired and fuel oil fired appliance and
+46 appliance venting systems;
+
+SB 403 3
+47 (j) Equipment and appliances intended to use solar
+48 energy for space heating or cooling, domestic hot water
+49 heating, swimming pool heating, or process heating;
+50 (k) Refrigeration systems, including the equipment and
+51 components thereof;
+52 (l) Backflow preventers;
+53 (m) Medical gas, air, oxygen, and vacuum piping;
+54 (n) Fire suppression systems;
+55 (o) Chillers and cooling towers;
+56 (6) "Mechanical contractor", a person engaged in
+57 mechanical contracting;
+58 (7) "Person", an individual, corporation, partnership,
+59 association, limited liability company, or other legal
+60 entity;
+61 (8) "Plumbing contracting", engaging in the business
+62 of designing, installing, maintaining, constructing,
+63 altering, repairing, servicing, or inspecting any of the
+64 following systems or equipment in accordance with applicable
+65 plumbing codes:
+66 (a) Water supply, water service, or water distribution
+67 piping;
+68 (b) Sanitary drainage, storm drainage, building
+69 drains, building sewers, or venting systems;
+70 (c) Plumbing fixtures, traps, appliances,
+71 appurtenances, and related connections;
+72 (d) Water heaters and domestic hot water systems;
+73 (e) Backflow prevention devices and assemblies;
+74 (f) Medical gas, air, oxygen, and vacuum piping;
+75 (g) Fuel gas distribution piping;
+76 (h) Private sewage disposal systems to the extent such
+77 work is otherwise authorized by law; and
+
+SB 403 4
+78 (i) Other piping, systems, fixtures, equipment, and
+79 appurtenances included within the plumbing code adopted by
+80 the political subdivision in which the work is performed;
+81 (9) "Plumbing contractor", a person or business
+82 engaged in plumbing contracting;
+83 (10) "Political subdivision", any county, city, town,
+84 village, or other political subdivision of this state;
+85 (11) "Represented business", the corporation, firm,
+86 institution, organization, company, or other business entity
+87 represented by a license holder under subsection 5 of
+88 section 324.959;
+89 (12) "Statewide license", a valid statewide mechanical
+90 contractor license or statewide plumbing contractor license
+91 issued or recognized by the division that authorizes the
+92 license holder, represented business, and workforce to
+93 perform the applicable contracting work in any political
+94 subdivision regardless of the local licensing requirements,
+95 subject to section 324.962;
+96 (13) "Workforce", the employees and other individuals
+97 performing applicable contracting work on behalf of a
+98 represented business under the direction and responsibility
+99 of its license holder.
+1 324.953. 1. The division shall adopt, implement,
+2 rescind, amend, and administer such rules as may be
+3 necessary to carry out the provisions of sections 324.950 to
+4 324.980. The division may promulgate necessary rules
+5 compatible with sections 324.950 to 324.980, including rules
+6 relating to professional conduct, continuing competency
+7 requirements for renewal, approval of continuing competency
+8 programs, fees, examinations, verification of experience,
+9 and ethical standards of business practice for persons
+10 holding a statewide license. Any rule or portion of a rule,
+
+SB 403 5
+11 as that term is defined in section 536.010, that is created
+12 under the authority delegated in this section shall become
+13 effective only if it complies with and is subject to all of
+14 the provisions of chapter 536 and, if applicable, section
+15 536.028. This section and chapter 536 are nonseverable and
+16 if any of the powers vested with the general assembly
+17 pursuant to chapter 536 to review, to delay the effective
+18 date, or to disapprove and annul a rule are subsequently
+19 held unconstitutional, then the grant of rulemaking
+20 authority and any rule proposed or adopted after August 28,
+21 2027, shall be invalid and void.
+22 2. For the purposes of sections 324.950 to 324.980,
+23 the division shall:
+24 (1) Employ, within the limits of appropriations for
+25 such purpose, employees as are necessary to carry out the
+26 provisions of sections 324.950 to 324.980;
+27 (2) Exercise all administrative functions;
+28 (3) Establish all applicable fees at amounts that
+29 shall not substantially exceed the cost of administering
+30 sections 324.950 to 324.980. The division may establish
+31 separate fees for each statewide license class to reflect
+32 the reasonable cost of administering that class;
+33 (4) Deposit all fees collected under sections 324.950
+34 to 324.980 by transmitting such funds to the department of
+35 revenue for deposit to the state treasury to the credit of
+36 the Missouri mechanical and plumbing contractor licensing
+37 fund established under section 324.965; and
+38 (5) Approve or disapprove examinations and independent
+39 professional testing agencies for the statewide license
+40 classes.
+41 3. The division may terminate its approval of an
+42 examination or independent professional testing agency
+
+SB 403 6
+43 following a review of the examination, administration
+44 procedures, security, accessibility, or applicable industry
+45 standards.
+1 324.956. 1. Nothing in sections 324.950 to 324.980
+2 shall be construed to create a statewide individual license,
+3 journeyman, apprentice, technician, or other individual
+4 trade license requirement to perform applicable contracting
+5 work in this state.
+6 2. A statewide license shall not authorize a license
+7 holder, represented business, or workforce to perform work
+8 outside the scope of the applicable statewide license.
+9 3. Work expressly included within both mechanical
+10 contracting and plumbing contracting may be performed under
+11 either applicable statewide license and shall not require
+12 the license holder or represented business to obtain both
+13 statewide licenses.
+14 4. Mechanical contracting shall not include the
+15 design, service, maintenance, installation, or inspection of
+16 solid-fuel or gas-fueled hearth appliances, including wood
+17 stoves and fireplaces, manufacturer-specified venting
+18 systems, fireplace chimneys, outdoor cooking appliances with
+19 manufacturer-specified venting systems, outdoor fireplaces,
+20 or outdoor firepits.
+21 5. Nothing in sections 324.950 to 324.980 shall be
+22 construed to supersede or waive:
+23 (1) A certification required by state or federal law
+24 for a particular system, material, or activity, including a
+25 certification required by regulation adopted under
+26 subdivision (2) or (3) of subsection 13 of section 323.025;
+27 (2) A license or authority required to practice as a
+28 professional engineer or architect under chapter 327; or
+
+SB 403 7
+29 (3) A permit, inspection, technical code, or health
+30 and safety requirement preserved under section 324.962.
+1 324.959. 1. An applicant for a statewide mechanical
+2 contractor license or statewide plumbing contractor license
+3 shall satisfy the following requirements:
+4 (1) Provide proof of liability insurance in the amount
+5 of five hundred thousand dollars and post a bond with each
+6 political subdivision in which he or she will perform work,
+7 as required by that political subdivision. The amount of
+8 any bond required by the political subdivision shall not be
+9 different for those doing work pursuant to a statewide
+10 license to those doing work pursuant to a local license. If
+11 a political subdivision requires a license holder to be
+12 named on a bond or other document, the applicable statewide
+13 license holder shall be permitted to be so named;
+14 (2) Pass the examination applicable to the statewide
+15 license class for which the applicant applies, as follows:
+16 (a) For a statewide mechanical contractor license,
+17 either:
+18 a. A standardized mechanical assessment test
+19 nationally offered by the International Code Council,
+20 Prometric, or the International Association of Plumbing and
+21 Mechanical Officials; or
+22 b. A test similar to a test described in subparagraph
+23 a. of this paragraph that is administered by an independent
+24 professional testing agency not affiliated with a political
+25 subdivision or this state and that is approved by the
+26 division; or
+27 (b) For a statewide plumbing contractor license,
+28 either:
+29 a. A standardized master plumber or plumbing
+30 contractor assessment examination that includes fuel-gas
+
+SB 403 8
+31 piping, is based upon a nationally recognized model plumbing
+32 code and applicable fuel-gas code or standard, and is
+33 administered by the International Code Council, the
+34 International Association of Plumbing and Mechanical
+35 Officials, Prometric, or another nationally recognized
+36 independent professional testing agency approved by the
+37 division; or
+38 b. A substantially equivalent examination administered
+39 by an independent professional testing agency not affiliated
+40 with a political subdivision or this state and approved by
+41 the division;
+42 (3) Pay all costs associated with the examination
+43 required under subdivision (2) of this subsection;
+44 (4) Complete the application form provided by the
+45 division and pay any applicable application fee; and
+46 (5) Complete one of the following in the applicable
+47 contracting work:
+48 (a) Eight thousand verifiable practical hours;
+49 (b) Receipt of a journeyman certificate from an
+50 apprenticeship program approved by the United States
+51 Department of Labor in the applicable trade;
+52 (c) Six thousand verifiable practical hours and
+53 receipt of an associate degree from a state-accredited
+54 program in the applicable trade or a directly related
+55 technology; or
+56 (d) Four thousand verifiable practical hours
+57 supervising the applicable contracting work and receipt of a
+58 four-year degree in mechanical or civil engineering from an
+59 accredited college or university.
+60 2. The division may establish by rule the
+61 documentation required to verify practical hours,
+62 apprenticeship completion, degrees, supervisory experience,
+
+SB 403 9
+63 and other qualifications under subsection 1 of this section,
+64 but shall not increase the hours required by subdivision (5)
+65 of subsection 1 of this section.
+66 3. An applicant who holds a current and active local
+67 contractor license or master trade license issued by a
+68 political subdivision shall be eligible for the
+69 corresponding statewide license if the applicant provides:
+70 (1) Evidence of having passed a standardized written
+71 assessment examination applicable to the trade, based upon a
+72 nationally recognized code, and administered by an
+73 independent competent professional testing agency not
+74 affiliated with a political subdivision or this state;
+75 (2) Evidence of eight thousand hours of verifiable
+76 practical experience in the applicable contracting work or
+77 evidence of having been licensed by a political subdivision
+78 that requires the examination specified in subdivision (1)
+79 of this subsection as a contractor or master trade license
+80 holder for six of the previous eight calendar years;
+81 (3) Proof of insurance as required by subdivision (1)
+82 of subsection 1 of this section; and
+83 (4) Proof that the local license was current and
+84 active and not subject to discipline on the date the
+85 applicant applied for a statewide license.
+86 4. Subsection 3 of this section shall apply only to
+87 local licenses issued by a political subdivision with legal
+88 authority to issue such licenses.
+89 5. If a corporation, firm, institution, organization,
+90 or company, or a representative thereof, desires to engage
+91 in mechanical contracting or plumbing contracting under
+92 authority of a statewide license, it shall have in its
+93 employ, at a supervisory level, at least one license holder
+94 who possesses the applicable statewide license. For each
+
+SB 403 10
+95 statewide contractor's license held, a contractor license
+96 holder may represent only one business at a time. A license
+97 holder may represent the business for more than one
+98 statewide license class if the license holder independently
+99 holds each applicable statewide license.
+100 6. A statewide license is issued to the license holder
+101 and shall not be transferred to another person. A person
+102 may apply for and hold both statewide license classes by
+103 independently satisfying the requirements applicable to each
+104 class.
+1 324.962. 1. Political subdivisions shall not be
+2 prohibited from establishing or maintaining their own local
+3 mechanical or plumbing licenses, including contractor,
+4 master, journeyman, apprentice, technician, business,
+5 occupation, or other trade licenses. Notwithstanding such
+6 authority, a political subdivision shall recognize the
+7 applicable statewide license in lieu of any local license
+8 for the purposes of performing applicable contracting work
+9 or obtaining permits to perform such work within the
+10 political subdivision.
+11 2. No political subdivision shall require a license
+12 holder, represented business, or workforce operating under
+13 the authority of an applicable statewide license to obtain a
+14 local license, pass an additional examination, or satisfy
+15 any special requirement that assesses proficiency or mastery
+16 of the applicable trade as a condition of performing the
+17 applicable contracting work or obtaining permits. The
+18 license holder, represented business, and workforce shall be
+19 deemed eligible to perform the applicable contracting work
+20 and obtain permits to perform such work from any political
+21 subdivision within this state.
+
+SB 403 11
+22 3. Nothing in subsections 1 and 2 of this section
+23 shall prohibit a political subdivision from establishing,
+24 maintaining, issuing, or enforcing local contractor, master,
+25 journeyman, apprentice, technician, business, occupation, or
+26 other trade licenses with respect to persons or businesses
+27 that are not performing work under the authority of an
+28 applicable statewide license.
+29 4. If a political subdivision does not recognize an
+30 applicable statewide license in lieu of a local license for
+31 purposes of performing contracting work or obtaining permits
+32 or if a political subdivision violates subsection 6 of this
+33 section, a statewide licensee may file a complaint with the
+34 division. The division shall investigate the complaint and,
+35 if the division finds that the political subdivision failed
+36 to recognize a statewide license in accordance with this
+37 section, shall notify the political subdivision that it has
+38 violated this section and has thirty days to comply. If,
+39 after thirty days, the political subdivision still does not
+40 recognize the statewide license, the division shall notify
+41 the director of the department of revenue, who shall
+42 withhold any moneys the noncompliant political subdivision
+43 would otherwise be entitled to receive from local sales tax,
+44 as defined in section 32.085, until the director receives
+45 notice from the division that the political subdivision is
+46 in compliance with this section. Upon the political
+47 subdivision coming into compliance, the division shall
+48 notify the director of the department of revenue, who shall
+49 disburse all funds held under this subsection. Moneys held
+50 by the director under this subsection shall not be deemed
+51 state funds and shall not be commingled with any funds of
+52 the state.
+
+SB 403 12
+53 5. This section shall not prohibit a political
+54 subdivision from:
+55 (1) Adopting or enforcing a technical code or other
+56 law applicable to mechanical contracting or plumbing
+57 contracting;
+58 (2) Requiring an ordinary business license that does
+59 not require an examination or otherwise assess proficiency
+60 or mastery of the applicable trade;
+61 (3) Issuing permits and charging generally applicable
+62 permit or inspection fees;
+63 (4) Requiring project-specific bonds or proof of
+64 insurance;
+65 (5) Inspecting mechanical contracting work or plumbing
+66 contracting work;
+67 (6) Enforcing health and safety requirements or
+68 issuing a stop-work order for a violation of an applicable
+69 technical code or permit; or
+70 (7) Requiring a license holder or represented business
+71 to provide proof of the applicable statewide license and the
+72 license holder's association with the represented business
+73 for purposes of registration or obtaining a permit, provided
+74 that the political subdivision shall not require an
+75 examination or additional proof of trade proficiency.
+76 6. A political subdivision shall not exercise any
+77 authority preserved under subsection 5 of this section in a
+78 manner that has the purpose or effect of requiring a license
+79 holder, represented business, or workforce operating under
+80 an applicable statewide license to obtain a local license or
+81 satisfy an additional trade-proficiency requirement, or to
+82 treat such license holder, represented business, or
+83 workforce differently than any individuals or businesses
+
+SB 403 13
+84 that obtain local licenses issued by such political
+85 subdivision.
+1 324.965. There is hereby created in the state treasury
+2 the "Missouri Mechanical and Plumbing Contractor Licensing
+3 Fund", which shall consist of moneys collected under
+4 sections 324.950 to 324.980. The state treasurer shall be
+5 custodian of the fund and may approve disbursements from the
+6 fund in accordance with sections 30.170 and 30.180. The
+7 fund shall be a dedicated fund and, upon appropriation,
+8 moneys in this fund shall be used solely for the
+9 administration of sections 324.950 to 324.980.
+10 Notwithstanding the provisions of section 33.080 to the
+11 contrary, moneys in the fund shall not be transferred and
+12 placed to the credit of general revenue until the amount in
+13 the fund at the end of the biennium exceeds three times the
+14 amount of the appropriation from the fund for the preceding
+15 fiscal year. The amount, if any, in the fund that shall
+16 lapse is the amount in the fund that exceeds the appropriate
+17 multiple of the appropriations from the fund for the
+18 preceding fiscal year. The state treasurer shall invest
+19 moneys in the fund in the same manner as other funds are
+20 invested. Any interest and moneys earned on such
+21 investments shall be credited to the fund.
+1 324.968. 1. Statewide licenses shall be renewed once
+2 every three years on a renewal date established by the
+3 division. The division shall mail a renewal notice to the
+4 last known address of each license holder before the renewal
+5 date. Failure to provide the information required for
+6 renewal or to pay the required fee after such notice shall
+7 result in the statewide license being declared inactive.
+8 The license holder shall not practice under the statewide
+9 license until he or she applies for reinstatement and pays
+
+SB 403 14
+10 the required fees. The statewide license shall be restored
+11 if the application for reinstatement is received within two
+12 years of the renewal date.
+13 2. Upon request, the division may grant inactive
+14 status to a license holder if the person:
+15 (1) Does not hold himself or herself out as possessing
+16 a statewide license in this state; and
+17 (2) Does not maintain any continuing competency
+18 requirements established by the division.
+19 3. If a license holder transfers employment from one
+20 represented business to another, all permits associated with
+21 the statewide license shall first be cleared. The license
+22 holder shall notify the division of the intent to transfer
+23 employment and any current active permits associated with
+24 the statewide license. Upon such notification, the division
+25 shall notify all affected political subdivisions by
+26 electronic communication of the license holder's status.
+27 All permits shall be presumed cleared if an affected
+28 political subdivision does not respond within seventy-two
+29 hours after the notification.
+30 4. A license holder who ceases to represent a business
+31 shall notify the division within ten business days. A
+32 business shall not rely upon or operate under the authority
+33 of a statewide license after the license holder ceases to
+34 represent that business. If the represented business no
+35 longer employs, at a supervisory level, any license holder
+36 who possesses the applicable statewide license, the
+37 represented business shall notify the division within ten
+38 business days after the date the last such license holder
+39 ceased to represent the business.
+40 5. Notwithstanding subsection 5 of section 324.959 to
+41 the contrary, a represented business that timely provides
+
+SB 403 15
+42 the notice required under subsection 4 of this section may
+43 continue to perform the applicable contracting work under a
+44 temporary authorization issued by the division for a period
+45 not to exceed six months beginning on the date the last
+46 applicable license holder ceased to represent the business.
+47 The represented business shall remain subject to all
+48 insurance, bond, permit, code, inspection, and other
+49 requirements otherwise applicable under sections 324.950 to
+50 324.980. The six-month period shall not be extended by any
+51 delay in providing notice. A temporary authorization issued
+52 under this subsection shall not constitute a transfer or
+53 continued use of the departed license holder's statewide
+54 license. A political subdivision shall recognize the
+55 temporary authorization for purposes of section 324.962.
+56 6. Before the temporary authorization expires, the
+57 represented business shall employ, at a supervisory level,
+58 and register with the division a replacement license holder
+59 who possesses the applicable statewide license. If the
+60 represented business fails to register a replacement license
+61 holder within the six-month period, the temporary
+62 authorization shall expire and the represented business
+63 shall cease performing applicable contracting work under
+64 sections 324.950 to 324.980.
+1 324.971. 1. Any person operating as a mechanical
+2 contractor or plumbing contractor in a political subdivision
+3 that does not require the contractor to hold a local
+4 license, or in a political subdivision that requires a local
+5 license possessed by that person, shall not be required to
+6 possess a statewide license under sections 324.950 to
+7 324.980 to continue to operate in that political subdivision.
+8 2. Any person operating as a mechanical contractor or
+9 plumbing contractor in an industrial setting shall not be
+
+SB 403 16
+10 required to possess a statewide license under sections
+11 324.950 to 324.980.
+12 3. Nothing in sections 324.950 to 324.980 shall
+13 require a political subdivision to establish a contractor
+14 licensing or permitting program.
+15 4. A person shall not be required to possess a
+16 statewide license except to claim or exercise the statewide
+17 recognition and portability provided under sections 324.950
+18 to 324.980. Nothing in sections 324.950 to 324.980 shall
+19 prohibit a person from lawfully operating under a local
+20 license or in a political subdivision that does not require
+21 a local license.
+1 324.974. Statewide mechanical contractor licenses and
+2 statewide plumbing contractor licenses shall be regulated by
+3 the division of professional registration and not by a state-
+4 appointed licensing board.
+1 324.977. 1. The division may refuse to issue or renew
+2 or may suspend any statewide license for one or any
+3 combination of causes stated in subsection 4 of this
+4 section. The division shall notify the applicant or license
+5 holder in writing of the reasons for the refusal or
+6 suspension and shall advise the applicant or license holder
+7 of his or her right to file a complaint with the
+8 administrative hearing commission as provided by chapter 621.
+9 2. The division shall publish by electronic media and
+10 update at least weekly a list of valid statewide license
+11 holders, a list of current enforcement actions against
+12 license holders, and the procedures for filing grievances
+13 against license holders.
+14 3. The permitting authority of a political subdivision
+15 may suspend a license holder's or represented business's
+16 work in that political subdivision for a period not to
+
+SB 403 17
+17 exceed thirty days while a complaint involving an alleged
+18 violation of an applicable technical code, permit, or health
+19 and safety requirement is forwarded by the permitting
+20 authority to the division for adjudication.
+21 4. The division may cause a complaint to be filed with
+22 the administrative hearing commission as provided by chapter
+23 621 against any license holder or any person who has failed
+24 to renew or has surrendered a statewide license for any one
+25 or any combination of the following causes:
+26 (1) The final adjudication and finding of guilty, or
+27 the entering of a plea of guilty or nolo contendere, in a
+28 criminal prosecution under the laws of any state, the United
+29 States, or any country for any offense directly related to
+30 the duties and responsibilities of the occupation, as set
+31 forth in section 324.012, regardless of whether a sentence
+32 is imposed;
+33 (2) Use of fraud, deception, misrepresentation, or
+34 bribery in securing a statewide license or in obtaining
+35 permission to take an examination given or required under
+36 sections 324.950 to 324.980;
+37 (3) Obtaining or attempting to obtain any fee, charge,
+38 tuition, or other compensation by fraud, deception, or
+39 misrepresentation;
+40 (4) Incompetence, misconduct, gross negligence, fraud,
+41 misrepresentation, or dishonesty in the performance of work
+42 under a statewide license;
+43 (5) Violation of, or assisting or enabling any person
+44 to violate, any provision of sections 324.950 to 324.980 or
+45 any lawful rule adopted thereunder;
+46 (6) Impersonation of a license holder or allowing
+47 another person to use his or her statewide license;
+
+SB 403 18
+48 (7) Final adjudication of a person as incompetent by a
+49 court of competent jurisdiction;
+50 (8) Assisting or enabling any person to represent that
+51 he or she possesses a statewide license when that person is
+52 not licensed and currently eligible to practice under
+53 sections 324.950 to 324.980;
+54 (9) Issuance of a certificate of registration or
+55 authority, permit, or statewide license based upon a
+56 material mistake of fact;
+57 (10) Failure to maintain liability insurance required
+58 under section 324.959; or
+59 (11) Failure to post a bond required by a political
+60 subdivision under section 324.959.
+61 5. After the filing of a complaint, the proceedings
+62 shall be conducted in accordance with chapter 621. Upon a
+63 finding by the administrative hearing commission that
+64 grounds provided in subsection 4 of this section for
+65 disciplinary action are met, the division may, singly or in
+66 combination, censure or place the person named in the
+67 complaint on probation with such terms and conditions as the
+68 division deems appropriate for a period not to exceed five
+69 years, suspend the statewide license for a period not to
+70 exceed three years, or revoke the statewide license.
+71 6. An individual whose statewide license has been
+72 revoked shall wait at least one year from the date of
+73 revocation to apply for relicensure. Relicensure shall be
+74 at the discretion of the division after compliance with all
+75 requirements of sections 324.950 to 324.980 applicable to
+76 the previous licensing of the applicant.
+1 324.980. 1. Any person who knowingly violates any
+2 provision of sections 324.950 to 324.980 is guilty of a
+3 class B misdemeanor.
+
+SB 403 19
+4 2. Any officer or agent of a corporation or member or
+5 agent of a partnership or association who knowingly and
+6 personally participates in or is an accessory to a violation
+7 of sections 324.950 to 324.980 is guilty of a class B
+8 misdemeanor.
+9 3. The division may cause a complaint to be filed for
+10 any violation of sections 324.950 to 324.980 in any court of
+11 competent jurisdiction and perform such other acts as may be
+12 necessary to enforce sections 324.950 to 324.980.
+✓

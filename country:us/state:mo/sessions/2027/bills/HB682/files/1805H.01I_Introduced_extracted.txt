@@ -1,0 +1,206 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 682
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HINMAN.
+1805H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 311.185, RSMo, and to enact in lieu thereof one new section relating to
+wine direct shipping, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 311.185, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 311.185, to read as follows:
+311.185. 1. As used in this section, the following terms mean:
+2 (1) "Alcohol carrier", an entity licensed under this section to transport and
+3 deliver shipments of wine on behalf of a licensed wine direct shipper directly to a
+4 resident of this state who is twenty-one years of age or older;
+5 (2) "Common carrier", an entity that holds itself out to the general public as
+6 engaged in the business of transporting goods for a fee;
+7 (3) "Division", the division of alcohol and tobacco control within the department
+8 of public safety, or its successor agency;
+9 (4) "Shipment", the transportation of wine from a manufacturer to a resident in
+10 this state as provided under this section;
+11 (5) "Supervisor", the supervisor of the division of alcohol and tobacco control
+12 within the department of public safety or the supervisor of its successor agency;
+13 (6) "Wine direct shipper", a wine manufacturer licensed under this section to
+14 ship up to two cases of wine per month directly to a resident of this state who is twenty-
+15 one years of age or older for such resident's personal use and not for resale.
+16 2. Notwithstanding any rule, law, or regulation to the contrary, any person currently
+17 licensed in this state or any other state as a wine manufacturer may apply for and the
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 682 2
+18 supervisor of alcohol and tobacco control may issue a wine direct shipper license, as provided
+19 in this section, which allows a wine manufacturer to ship up to two cases of wine per month
+20 directly to a resident of this state who is [at least] twenty-one years of age or older for such
+21 resident's personal use and not for resale. Before sending any shipment to a resident of this
+22 state, the wine manufacturer shall first obtain a wine direct shipper license as follows:
+23 (1) File an application with the division [of alcohol and tobacco control] on forms
+24 prescribed and furnished by the supervisor; [and]
+25 (2) Pay a license fee, or license renewal fee as provided under subsection 7 of this
+26 section, of five hundred dollars per year to the director of revenue; and
+27 (3) Provide to the division [of alcohol and tobacco control] a true copy of its current
+28 alcoholic beverage license issued in this state or any other state, as well as a copy of the
+29 winery license from the Alcohol and Tobacco Tax and Trade Bureau.
+30 [2.] 3. All wine direct shipper licensees shall:
+31 (1) Not ship more than two cases of wine per month to any person for his or her
+32 personal use and not for resale;
+33 (2) Not use any carrier for shipping of wine that is not licensed under this section;
+34 (3) Only ship wine that is properly registered with the Alcohol and Tobacco Tax and
+35 Trade Bureau;
+36 (4) Only ship wine manufactured on the winery premises;
+37 (5) Ensure that all containers of wine delivered directly to a resident of this state are
+38 conspicuously labeled with the words "CONTAINS ALCOHOL: SIGNATURE OF PERSON
+39 AGE 21 OR OLDER REQUIRED FOR DELIVERY" or are conspicuously labeled with
+40 wording preapproved by the division [of alcohol and tobacco control];
+41 (6) [If the winery is located outside of this state, by January thirty-first, make a report]
+42 On or before the fifteenth day of each calendar month, file with the supervisor, on forms
+43 prescribed and furnished by the supervisor, a written report in duplicate, under oath, [to
+44 the supervisor of alcohol and tobacco control] setting out the total amount of wine shipped
+45 into the state the preceding [year;] month. For each shipment of wine into this state, such
+46 report shall establish the following:
+47 (a) The name, age, and address of the resident who placed the order;
+48 (b) The name and Missouri license number of the alcohol carrier licensee that
+49 shipped the wine;
+50 (c) The date of shipment;
+51 (d) The carrier tracking number;
+52 (e) The weight of the package;
+53 (f) The product class of the contents;
+
+HB 682 3
+54 (g) The registered approved label and Alcohol and Tobacco Tax and Trade
+55 Bureau permit number of the contents; and
+56 (h) The quantity of wine in the shipment;
+57 (7) [If the winery is located outside of this state, pay the division of alcohol and
+58 tobacco control all excise taxes due on the amount to be calculated as if the sale were in this
+59 state at the location where the delivery is made;
+60 (8) If the winery is located within this state, provide the division of alcohol and
+61 tobacco control any additional information deemed necessary beyond that already required
+62 for retail sales from the winery tasting room to ensure compliance with this section;
+63 (9)] Permit the division [of alcohol and tobacco control] to perform an audit of the
+64 wine direct shipper licensees' records upon request; and
+65 [(10)] (8) Be deemed to have consented to the jurisdiction of the division [of alcohol
+66 and tobacco control] or any other state agency and the Missouri courts concerning
+67 enforcement of this section and any related laws, rules, or regulations.
+68 4. (1) Wine direct shippers shall use a reliable online age-verification system or
+69 obtain and examine a copy of the resident's government-issued identification prior to
+70 accepting and fulfilling an order of direct shipment of wine.
+71 (2) A wine direct shipper licensee that violates this subsection is subject to the
+72 following civil penalties:
+73 (a) Two hundred fifty dollars for the first violation;
+74 (b) Five hundred dollars for a second violation that occurs within two years of a
+75 first violation and the suspension of its wine direct shipper license for up to six months;
+76 and
+77 (c) One thousand dollars for each subsequent violation that occurs within two
+78 years of the preceding violation and revocation of the wine direct shipper license.
+79 (3) A commercial entity that performs the age verification required by this
+80 subsection or a third party that performs the age verification shall not retain any
+81 identifying information of the individual after access has been granted to make a
+82 purchase.
+83 (4) A commercial entity that sells alcohol on an internet website or a third party
+84 that performs the age verification required by this subsection that is found to have
+85 knowingly retained identifying information of an individual after access has been
+86 granted to the individual is liable to the individual for damages resulting from retaining
+87 the identifying information, including court costs and reasonable attorney's fees as
+88 ordered by the court.
+
+HB 682 4
+89 5. (1) Wine direct shippers located outside of this state shall remit to the division
+90 all excise taxes due on the amount to be calculated as if the sale were in this state at the
+91 location where delivery is made.
+92 (2) On or before the fifteenth day of each calendar month, wine direct shippers
+93 located outside of this state shall file with the supervisor, on forms prescribed and
+94 furnished by the supervisor, a written report in duplicate, under oath, in such form as is
+95 required by the supervisor to enable him or her to compute, and assure the accuracy of,
+96 the excise taxes due on shipments of wine into the state occurring during the preceding
+97 month, along with a copy of the invoice for each sale and shipment of the same.
+98 (3) If the wine direct shipper located outside of this state made no sales or
+99 shipments of wine to residents in this state during the preceding month, the wine direct
+100 shipper shall file with the supervisor, on forms prescribed and furnished by the
+101 supervisor, a written report in duplicate, under oath, indicating that the wine direct
+102 shipper made no sales or shipments into this state during the preceding month.
+103 6. (1) Wine direct shippers who fail to timely file the reports or remit taxes as
+104 required by this section shall pay a late fee in the amount of one hundred dollars for
+105 each violation.
+106 (2) For the first offense, the supervisor shall suspend wine direct shippers
+107 located outside of this state for failing to timely remit the excise taxes and late fees as
+108 required by this section until all outstanding taxes and fees are paid in full. Upon a
+109 second offense, the supervisor shall revoke the wine direct shipper license.
+110 [3.] 7. The wine direct shipper licensee may annually renew its license with the
+111 division [of alcohol and tobacco control] by providing the division [of alcohol and tobacco
+112 control] all required items provided in subsection [1] 2of this section including the payment
+113 of a license renewal fee of five hundred dollars each year in lieu of the initial license fee
+114 under such subsection.
+115 [4.] 8. Notwithstanding any law, rule, or regulation to the contrary, any carrier may
+116 apply for and the supervisor [of alcohol and tobacco control] may issue an alcohol carrier
+117 license, as provided in this section, which allows the carrier to transport and deliver shipments
+118 of wine directly to a resident of this state who is [at least] twenty-one years of age or older.
+119 Before transporting any shipment of wine to a resident of this state, the carrier shall first
+120 obtain an alcohol carrier license by filing an application with the division [of alcohol and
+121 tobacco control], on forms prescribed and furnished by the supervisor, and paying a
+122 license fee of one hundred dollars per year to the director of revenue.
+123 [5.] 9. All alcohol carrier licensees shall:
+124 (1) Not deliver to any person under twenty-one years of age, or to any intoxicated
+125 person, or any person appearing to be in a state of intoxication;
+
+HB 682 5
+126 (2) Require valid proof of identity and age;
+127 (3) Obtain the signature of an adult as a condition of delivery; and
+128 (4) [Keep records of wine shipped which include the license number and name of the
+129 winery or retailer, quantity of wine shipped, recipient's name and address, and an electronic or
+130 paper form of signature from the recipient of the wine.] Only accept and complete
+131 shipments of wine on behalf of wine manufacturers that appear on the most recent list of
+132 licensed wine direct shippers provided by the division; and
+133 (5) Be deemed to have consented to the jurisdiction of the division or any other
+134 state agency and Missouri courts concerning enforcement of this section and any related
+135 laws, rules, or regulations.
+136 10. On or before the fifteenth day following the end of each calendar quarter, an
+137 alcohol carrier licensee shall file with the supervisor, on forms prescribed and furnished
+138 by the supervisor, a written report in duplicate, for each shipment of wine into this state,
+139 establishing the following:
+140 (1) The name and business address of the company making the report;
+141 (2) The period covered by such report;
+142 (3) The name and Missouri license number of the wine direct shipper licensee
+143 who directed the carrier to make the shipment;
+144 (4) The date of delivery to the resident;
+145 (5) The carrier tracking number;
+146 (6) The weight of the package;
+147 (7) The product class of the contents;
+148 (8) The registered approved label and the Alcohol and Tobacco Tax and Trade
+149 Bureau permit number of the contents;
+150 (9) The quantity of wine in the shipment;
+151 (10) The invoice number of each shipment of wine; and
+152 (11) The quantity of wine shipped on each invoice.
+153 11. The alcohol carrier licensee shall maintain a copy of the signature of the
+154 individual who physically received the shipment for at least three years following the
+155 date of the completion of that shipment, and, upon request, shall provide a copy of that
+156 signature to the division.
+157 12. Any failure by an alcohol carrier licensee to timely file the reports or
+158 maintain copies of a resident's signature or to timely provide a copy to the division shall
+159 result in a fee in the amount of one hundred dollars for each violation. Upon five
+160 violations, the division shall revoke the alcohol carrier license.
+161 13. On or before January thirty-first of every calendar year, the division shall
+162 provide an electronic list of all licensed wine direct shippers to every licensed alcohol
+
+HB 682 6
+163 carrier and an electronic list of all licensed alcohol carriers to every licensed wine direct
+164 shipper for the following calendar year.
+165 [6.] 14. The division [of alcohol and tobacco control] may promulgate rules to
+166 effectuate the provisions of this section. Any rule or portion of a rule, as that term is defined
+167 in section 536.010, that is created under the authority delegated in this section shall become
+168 effective only if it complies with and is subject to all of the provisions of chapter 536 and, if
+169 applicable, section 536.028. This section and chapter 536 are nonseverable and if any of the
+170 powers vested with the general assembly pursuant to chapter 536 to review, to delay the
+171 effective date or to disapprove and annul a rule are subsequently held unconstitutional, then
+172 the grant of rulemaking authority and any rule proposed or adopted after August 28, 2007,
+173 shall be invalid and void.
+�

@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 198
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE BOGGS.
+0159H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to social media
+platforms.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 407, RSMo, is amended by adding thereto one new section, to be
+2 known as section 407.317, to read as follows:
+407.317. 1. As used in this section, the following terms mean:
+2 (1) "Social media platform", an internet website, medium, or application that is
+3 open to the public, allows a user to create an account, and enables users to communicate
+4 with other users for the primary purpose of posting or receiving user-generated content
+5 including, but not limited to, information, news, comments, videos, or images. The term
+6 does not include:
+7 (a) An internet service provider;
+8 (b) Online encyclopedias;
+9 (c) Email;
+10 (d) Electronic dating services;
+11 (e) An online service, application, or website that consists primarily of news,
+12 sports, entertainment, or other information or content that is not user generated but is
+13 selected by the provider;
+14 (f) A platform that functionally has fewer than fifty million distinct, active users
+15 in the United States in a calendar month and fewer than one billion distinct, active users
+16 worldwide in a calendar month; or
+17 (g) Aspects of websites, mediums, or applications that serve primarily as:
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 198 2
+18 a. Peer-to-peer or chat messaging services, such as text messages or applications
+19 providing similar services;
+20 b. Online marketplaces, except for a business user who uses the marketplace in
+21 conjunction with chat messaging as a tool or service to effectively serve the customers of
+22 the business user;
+23 c. Payment services;
+24 d. Platforms for reviewing other services; or
+25 e. Ride-sharing services;
+26 (2) "User", a person who posts, uploads, transmits, shares, or otherwise
+27 publishes or receives content through a social media platform while located in the state
+28 of Missouri. The term "user" includes a person who:
+29 (a) Has a social media platform account that the social media platform has
+30 disabled or locked; or
+31 (b) Uses the social media platform account for business purposes.
+32 2. A social media platform shall publish a use policy in a location that is easily
+33 accessible to a user. Such use policy shall include an appeals procedure described in
+34 subsection 4 of this section.
+35 3. Concurrently with the suspension or disablement of a user's account, a social
+36 media platform shall:
+37 (1) Notify the user of the specific use policy that is the subject of a violation or
+38 violations;
+39 (2) Explain to the user the reason why the user's action or actions resulted in
+40 violations of the specific use policy; and
+41 (3) Allow the user an opportunity to appeal the decision to suspend or disable
+42 the user's account within ten business days.
+43 4. (1) If a user appeals the decision of a social media platform to suspend or
+44 disable the user's account, the social media platform shall review all the information
+45 submitted by the user in support of the user's position for the social media platform to
+46 reconsider the decision. The social media platform shall complete its review within ten
+47 days.
+48 (2) If the social media platform determines there is sufficient basis to support a
+49 reversal of the decision, the social media platform shall notify the user of the same as
+50 soon as practicable, but no later than five business days after the reversal of the
+51 decision.
+52 (3) If the social media platform determines that there is insufficient basis to
+53 support a reversal of the decision to suspend or disable a user's account, the user may
+54 seek the necessary assistance from the attorney general's office, including assistance on
+
+HB 198 3
+55 how to retrieve the information from the social media platform in accordance with state
+56 and federal laws.
+57 5. A social media platform is not required to provide a user with notice or an
+58 opportunity to appeal a decision under this section if the social media platform:
+59 (1) Is unable to contact the user after taking reasonable steps to make contact; or
+60 (2) Knows that the user's potential use-policy violation relates to an ongoing law
+61 enforcement investigation.
+62 6. A social media platform shall include detailed instructions for a user whose
+63 account has been suspended or disabled to retrieve from such account any personally
+64 stored information including, but not limited to, photographs, content, material, data,
+65 and other documentation.
+66 7. A user shall be able to retrieve from the user's account any personally stored
+67 information for a minimum period of sixty days regardless of whether the user receives
+68 a decision from the social media platform under subdivision (2) of subsection 4 of this
+69 section. The sixty-day period starts when the social media platform provides detailed
+70 instructions to the user on how to retrieve any personally stored information.
+71 8. The provisions of this section shall be construed and applied in accordance
+72 with state and federal laws and applicable privacy protections.
+73 9. The attorney general shall have all the powers, rights, and duties provided
+74 under sections 407.010 to 407.145 to investigate and enforce the provisions of this
+75 section.
+�

@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 350
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE FARNAN.
+0445H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 1, RSMo, by adding thereto one new section relating to artificial
+intelligence chatbot disclosures.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 1, RSMo, is amended by adding thereto one new section, to be
+2 known as section 1.1200, to read as follows:
+1.1200. 1. For purposes of this section, the following terms mean:
+2 (1) "Account holder", an individual who has an account or profile, or who opens
+3 an account or profile, to use an artificial intelligence service;
+4 (2) "Artificial intelligence", an engineered or machine-based system that varies
+5 in its level of autonomy and that can, for explicit or implicit objectives, infer from the
+6 input it receives how to generate outputs that can influence physical or virtual
+7 environments;
+8 (3) "Artificial intelligence chatbot" or "AI chatbot", an artificial intelligence
+9 software application, web interface, or computer program that is accessible to the
+10 general public and that primarily simulates human conversation and interaction
+11 through textual, visual, or aural communications. The term "artificial intelligence
+12 chatbot" does not include an application, web interface, or computer program that is:
+13 (a) Primarily designed and marketed for use by developers or researchers;
+14 (b) Primarily designed and marketed for commercial use by business entities;
+15 (c) Designed to provide outputs relating to a narrow and discrete topic;
+16 (d) Used as a speaker and voice command interface or voice-activated virtual
+17 assistant for a consumer electronic device;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 350 2
+18 (e) Used by a business solely for internal purposes; or
+19 (f) Used by a business solely for customer service or strictly to provide users with
+20 information about available commercial services or products provided by the business,
+21 customer service account information, or other information strictly related to the
+22 business's customer service;
+23 (4) "Individual", a natural person;
+24 (5) "Minor", an individual who, based upon the circumstance, the operator has
+25 actual knowledge or reasonable certainty is under eighteen years of age;
+26 (6) "Minor account holder", an account holder who is a minor;
+27 (7) "Operator", a person who makes available an artificial intelligence chatbot
+28 to an individual in the state;
+29 (8) "Person", a natural person or legal entity; and
+30 (9) "Sexually explicit conduct", the same meaning as defined under section
+31 573.010.
+32 2. (1) If a reasonable person interacting with an AI chatbot would be misled to
+33 believe that the person is interacting with a human, an operator shall issue a clear and
+34 conspicuous notification indicating that the AI chatbot is artificial intelligence,
+35 artificially generated, and not human.
+36 (2) The notification described in subdivision (1) of this subsection shall be
+37 provided:
+38 (a) At the beginning of the interaction; and
+39 (b) At least every three hours during continued interaction.
+40 (3) The operator shall implement reasonable measures to prohibit and prevent
+41 AI chatbots from claiming to be human, including when asked by the person interacting
+42 with the chatbot.
+43 3. (1) If the operator knows that the user of an AI chatbot is a minor, or if the AI
+44 chatbot is directed to minors, the operator shall:
+45 (a) Issue a clear and conspicuous notification indicating that the chatbot is
+46 artificially generated and not human; and
+47 (b) Implement reasonable measures to prevent its AI chatbot from generating or
+48 producing sexually explicit content or suggestive dialogue with minors.
+49 (2) The notification described in subdivision (1) of this subsection shall be
+50 provided:
+51 (a) At the beginning of the interaction; and
+52 (b) At least every three hours during continuous interaction.
+53 (3) The operator shall implement reasonable measures to prohibit and prevent
+54 AI chatbots from claiming to be human, including when asked by the person interacting
+
+HB 350 3
+55 with the AI chatbot, and from otherwise generating any output that refutes or conflicts
+56 with the notification described in subdivision (1) of this subsection.
+57 4. The attorney general shall have all powers, rights, and duties as are provided
+58 in sections 407.010 to 407.145 to investigate and enforce the provisions of this section.
+�
