@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - 0291S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 219
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+0291S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 191.900, RSMo, and to enact in lieu thereof one new section relating to health
+care abuse.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 191.900, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 191.900,
+3 to read as follows:
+1 191.900. As used in sections 191.900 to 191.910, the
+2 following terms mean:
+3 (1) "Abuse", the infliction of physical, sexual or
+4 emotional harm or injury. "Abuse" includes the taking,
+5 obtaining, using, transferring, concealing, appropriating or
+6 taking possession of property of another person without such
+7 person's consent. "Abuse" shall also include neglect, as
+8 defined in section 192.2400;
+9 (2) "Claim", any attempt to cause a health care payer
+10 to make a health care payment;
+11 (3) "False", wholly or partially untrue. A false
+12 statement or false representation of a material fact means
+13 the failure to reveal material facts in a manner which is
+14 intended to deceive a health care payer with respect to a
+15 claim;
+16 (4) "Health care", any service, assistance, care,
+17 product, device or thing provided pursuant to a medical
+
+SB 219 2
+18 assistance program, or for which payment is requested or
+19 received, in whole or part, pursuant to a medical assistance
+20 program;
+21 (5) "Health care payer", a medical assistance program,
+22 or any person reviewing, adjusting, approving or otherwise
+23 handling claims for health care on behalf of or in
+24 connection with a medical assistance program;
+25 (6) "Health care payment", a payment made, or the
+26 right under a medical assistance program to have a payment
+27 made, by a health care payer for a health care service;
+28 (7) "Health care provider", any person delivering, or
+29 purporting to deliver, any health care, and including any
+30 employee, agent or other representative of such a person,
+31 and further including any employee, representative, or
+32 subcontractor of the state of Missouri delivering,
+33 purporting to deliver, or arranging for the delivery of any
+34 health care;
+35 (8) "Knowing" and "knowingly", that a person, with
+36 respect to information:
+37 (a) Has actual knowledge of the information;
+38 (b) Acts in deliberate ignorance of the truth or
+39 falsity of the information; or
+40 (c) Acts in reckless disregard of the truth or falsity
+41 of the information.
+42 Use of the terms knowing or knowingly shall be construed to
+43 include the term "intentionally", which means that a person,
+44 with respect to information, intended to act in violation of
+45 the law;
+46 (9) "Medical assistance program", MO HealthNet, or any
+47 program to provide or finance health care to participants
+48 which is established pursuant to title 42 of the United
+
+SB 219 3
+49 States Code, any successor federal health insurance program,
+50 or a waiver granted thereunder. A medical assistance
+51 program may be funded either solely by state funds or by
+52 state and federal funds jointly. The term "medical
+53 assistance program" shall include the medical assistance
+54 program provided by section 208.151, et seq., and any state
+55 agency or agencies administering all or any part of such a
+56 program;
+57 (10) "Person", a natural person, corporation,
+58 partnership, association or any legal entity.
+✓

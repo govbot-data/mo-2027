@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - 0722S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 395
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (15).
+0722S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 568.050, RSMo, and to enact in lieu thereof one new section relating to the
+offense of endangering the welfare of a child, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 568.050, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 568.050,
+3 to read as follows:
+1 568.050. 1. A person commits the offense of
+2 endangering the welfare of a child in the second degree if
+3 he or she:
+4 (1) With criminal negligence acts in a manner that
+5 creates a substantial risk to the life, body or health of a
+6 child less than seventeen years of age; or
+7 (2) Knowingly encourages, aids or causes a child less
+8 than seventeen years of age to engage in any conduct which
+9 causes or tends to cause the child to come within the
+10 provisions of paragraph (d) of subdivision (2) of subsection
+11 1 or subdivision (3) of subsection 1 of section 211.031; or
+12 (3) Being a parent, guardian or other person legally
+13 charged with the care or custody of a child less than
+14 seventeen years of age, recklessly fails or refuses to
+15 exercise reasonable diligence in the care or control of such
+16 child to prevent him or her from coming within the
+17 provisions of paragraph (c) of subdivision (1) of subsection
+
+SB 395 2
+18 1 or paragraph (d) of subdivision (2) of subsection 1 or
+19 subdivision (3) of subsection 1 of section 211.031; or
+20 (4) Knowingly encourages, aids or causes a child less
+21 than seventeen years of age to enter into any room, building
+22 or other structure which is a public nuisance as defined in
+23 section 579.105; or
+24 (5) Being a parent, guardian, or other person legally
+25 charged with the care or custody of a child less than
+26 seventeen years, commits an offense under sections 565.072
+27 to 565.076.
+28 2. Nothing in this section shall be construed to mean
+29 the welfare of a child is endangered for the sole reason
+30 that he or she is being provided nonmedical remedial
+31 treatment recognized and permitted under the laws of this
+32 state.
+33 3. The offense of endangering the welfare of a child
+34 in the second degree is a class A misdemeanor unless the
+35 offense is committed as part of an act or series of acts
+36 performed by two or more persons as part of an established
+37 or prescribed pattern of activity, in which case the offense
+38 is a class E felony.
+✓

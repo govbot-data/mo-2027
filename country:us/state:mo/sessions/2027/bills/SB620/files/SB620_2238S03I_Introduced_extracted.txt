@@ -1,0 +1,31 @@
+Title: 
+Official Title: 
+Source: versions - 2238S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 620
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BECK.
+2238S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 285, RSMo, by adding thereto one new section relating to mental health
+awareness training for apprentices in the building and construction trades.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 285, RSMo, is amended by adding thereto
+2 one new section, to be known as section 285.060, to read as
+3 follows:
+1 285.060. Any person employed as an apprentice as part
+2 of a registered joint labor-management apprenticeship
+3 program that is approved by the federal Department of Labor
+4 and is within a building and construction trade shall
+5 complete a mental health awareness training course within
+6 the first year of the apprenticeship. The content of the
+7 course shall be determined by the employer, provided that it
+8 shall be at least one hour in length.
+✓

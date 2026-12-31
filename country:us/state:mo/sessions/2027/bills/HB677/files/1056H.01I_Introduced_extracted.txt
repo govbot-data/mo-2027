@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 677
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE KELLEY (127).
+1056H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 115.106, RSMo, and to enact in lieu thereof one new section relating to
+simulated youth elections.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 115.106, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 115.106, to read as follows:
+115.106. 1. All local election authorities shall conduct a simulated youth election
+2 for all children under eighteen years of age who accompany a parent or guardian to the
+3 polls on election day or to vote absentee in person during the absentee voting period.
+4 2. The election authority shall select questions that are age-appropriate. Ballots
+5 for the simulated youth election shall be clearly labeled and collected in a box designated
+6 for such purpose.
+7 3. The secretary of state shall provide a simulated youth election template to
+8 local election authorities.
+9 4. Before being permitted to enter the polling place, each person designated by the
+10 election authority to administer a simulated youth election shall take the following oath:
+11 I do solemnly swear that I will make no statement nor give any
+12 information of any kind tending in any way to show the state of the
+13 count prior to the close of the polls on election day.
+14 Sworn and subscribed to before me this ______ day of ______, 20____
+15 __
+16 _______________
+17 Simulated Youth Election Administrator
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 677 2
+18 _______________
+19 Judge of Election
+20 [2.] 5. If any person admitted to the polling place to administer or participate in a
+21 simulated youth election interferes with the orderly process of voting, or is guilty of
+22 misconduct or any law violation, the election judges shall ask the person to leave the polling
+23 place or cease the interference. If the interference continues, the election judges shall notify
+24 the election authority, which shall take such action as it deems necessary. It shall be the duty
+25 of the police, if requested by the election authority or judges of election, to exclude any such
+26 person from the polling place or the place where votes are being counted.
+�

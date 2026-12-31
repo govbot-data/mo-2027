@@ -1,0 +1,127 @@
+Title: 
+Official Title: 
+Source: versions - 0874S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 17
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOSLEY.
+0874S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 590, RSMo, by adding thereto one new section relating to body-worn cameras.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 590, RSMo, is amended by adding thereto
+2 one new section, to be known as section 590.1305, to read as
+3 follows:
+1 590.1305. 1. As used in this section, the following
+2 terms shall mean:
+3 (1) "Body-worn camera", an electronic device worn by a
+4 peace officer that records or transmits audio and video of
+5 the officer's activities;
+6 (2) "Law enforcement encounter", any interaction
+7 between a peace officer and a member of the public while the
+8 officer is performing official duties, including traffic
+9 stops, pedestrian stops, arrests, searches, interrogations,
+10 responses to calls for service, and uses of force;
+11 (3) "Muting", intentionally disabling, silencing,
+12 interrupting, or otherwise preventing the recording of audio
+13 while video recording remains active.
+14 2. Every peace officer equipped with a body-worn
+15 camera shall activate both the audio and video recording
+16 functions before initiating or immediately upon initiating a
+17 law enforcement encounter.
+
+SB 17 2
+18 3. Once activated, the body-worn camera shall
+19 continuously record both audio and video until the encounter
+20 has concluded.
+21 4. An officer shall not intentionally mute, pause,
+22 deactivate, disable, obstruct, cover, or otherwise interfere
+23 with the audio or video recording during a law enforcement
+24 encounter.
+25 5. An officer shall not manipulate camera settings,
+26 equipment, or software for the purpose of preventing the
+27 recording of any portion of a law enforcement encounter.
+28 6. A peace officer shall not use the mute function or
+29 any other feature to silence or interrupt the audio
+30 recording during an encounter with a member of the public.
+31 7. A supervisor shall not direct, authorize, or
+32 encourage an officer to mute or interrupt a recording in
+33 violation of this section.
+34 8. An officer shall not intentionally position a body-
+35 worn camera in a manner designed to obstruct the recording
+36 of an encounter.
+37 9. The requirements of this section shall not prohibit
+38 an officer from temporarily deactivating a body-worn camera
+39 under the following circumstances:
+40 (1) When entering a restroom, locker room, or other
+41 location where the officer has a reasonable expectation of
+42 personal privacy;
+43 (2) When participating in a legally privileged
+44 communication with legal counsel;
+45 (3) When recording would unlawfully disclose
+46 confidential information or violate a legally protected
+47 privacy interest, provided that the officer is not actively
+48 engaged in a law enforcement encounter that must otherwise
+49 be recorded;
+
+SB 17 3
+50 (4) When an immediate threat to the officer's or
+51 another person's safety makes continued recording physically
+52 impossible or creates an immediate safety risk; or
+53 (5) When the recording equipment malfunctions or
+54 becomes inoperable despite reasonable efforts by the officer.
+55 10. Any deactivation under this section shall be
+56 documented, including the reason, time, duration, and
+57 circumstances of the interruption. Recording shall resume
+58 as soon as the circumstances permitting deactivation have
+59 ended.
+60 11. An officer shall not use the exceptions in
+61 subsection 10 of this section as a pretext to avoid
+62 recording an arrest, search, interrogation, use of force, or
+63 other law enforcement encounter.
+64 12. Any interruption, failure to activate, muting, or
+65 deactivation shall be documented in the officer's incident
+66 report.
+67 13. The officer shall provide a written explanation
+68 identifying the reason for the interruption and its duration.
+69 14. Supervisors shall review all reported
+70 interruptions and determine whether the interruption
+71 complied with this section.
+72 15. Recordings associated with an arrest, use of
+73 force, citizen complaint, or alleged violation of this
+74 section shall be preserved until the conclusion of all
+75 related investigations and legal proceedings, subject to
+76 applicable retention requirements.
+77 16. An officer who intentionally violates this section
+78 shall be subject to disciplinary action, which may include
+79 suspension without pay or termination, consistent with
+80 applicable employment and collective bargaining requirements.
+
+SB 17 4
+81 17. An officer who intentionally manipulates, deletes,
+82 alters, conceals, or destroys a recording to prevent its use
+83 in an investigation or legal proceeding shall be referred
+84 for criminal investigation under otherwise applicable law.
+85 18. A law enforcement agency shall not retaliate
+86 against an officer who reports a violation of this section.
+87 19. When an officer intentionally violates this
+88 section and the interruption results in the loss of material
+89 evidence, the court shall consider the violation in
+90 determining the admissibility of evidence and whether an
+91 adverse inference instruction to the jury is appropriate,
+92 consistent with applicable law.
+93 20. Every law enforcement agency operating in this
+94 state shall adopt written policies and procedures necessary
+95 to implement this section. Such policies shall not
+96 authorize conduct prohibited by this section.
+97 21. This section shall apply to all state, county,
+98 municipal, and other local law enforcement agencies that
+99 equip their peace officers with body-worn cameras.
+✓

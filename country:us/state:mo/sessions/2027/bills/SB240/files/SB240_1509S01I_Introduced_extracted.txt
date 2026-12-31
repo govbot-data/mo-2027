@@ -1,0 +1,28 @@
+Title: 
+Official Title: 
+Source: versions - 1509S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 240
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1509S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 67, RSMo, by adding thereto one new section relating to local vacant property
+fees.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 67, RSMo, is amended by adding thereto
+2 one new section, to be known as section 67.415, to read as
+3 follows:
+1 67.415. Notwithstanding any provision of law to the
+2 contrary, no county, municipality, or other political
+3 subdivision shall impose or collect a vacancy tax, license,
+4 or fee on vacant real property unless such property has two
+5 or more violations of the political subdivision's ordinances.
+✓

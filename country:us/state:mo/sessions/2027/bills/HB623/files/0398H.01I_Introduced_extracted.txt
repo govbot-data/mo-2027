@@ -1,0 +1,380 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 623
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE OVERCAST.
+0398H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 42, RSMo, by adding thereto eight new sections relating to supportive
+services for veterans.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 42, RSMo, is amended by adding thereto eight new sections, to be
+2 known as sections 42.500, 42.505, 42.510, 42.520, 42.530, 42.540, 42.550, and 42.560, to
+3 read as follows:
+42.500. 1. Sections 42.500 to 42.560 shall be known and may be cited as the
+2 "Missouri Veterans Justice Identification and Connection Act".
+3 2. For purposes of sections 42.500 to 42.560, the following terms mean:
+4 (1) "Commission", the Missouri veterans' commission established under section
+5 42.007;
+6 (2) "Community supervision", probation, parole, or conditional release
+7 supervised in this state by a state or local public agency or by a person providing
+8 such supervision under a contract with a court or public agency;
+9 (3) "Correctional facility", a state correctional center, county or municipal jail,
+10 regional jail, or facility operated under contract with this state or a political subdivision
+11 of this state that confines persons under criminal process. The term shall not include a
+12 facility used exclusively for proceedings under chapter 211;
+13 (4) "Covered entity", a law enforcement agency, correctional facility, or public
+14 agency or contracted provider responsible for pretrial intake, pretrial supervision, or
+15 community supervision under sections 42.500 to 42.560;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 623 2
+16 (5) "Deflection program", a voluntary program through which a law
+17 enforcement agency connects a person to community treatment or supportive services
+18 before criminal charges are filed;
+19 (6) "Federal verification service", a service operated or approved by the United
+20 States Department of Veterans Affairs or the United States Department of Defense that
+21 permits an authorized user to verify military service, including the Veterans Reentry
+22 Search Service, the Status Query and Response Exchange System, or a successor
+23 service;
+24 (7) "Law enforcement agency", a state, county, or municipal agency authorized
+25 to enforce the criminal laws of this state;
+26 (8) "Service provider", the commission, an accredited veterans service officer, a
+27 veterans justice outreach specialist or health care for reentry veterans specialist
+28 employed by the United States Department of Veterans Affairs, or a qualified
+29 community organization participating under a written agreement with the
+30 commission or a covered entity;
+31 (9) "Veteran", solely for identification and referral under sections 42.500 to
+32 42.560, a person who serves or has served in a branch of the Armed Forces of the United
+33 States, including the National Guard or a reserve component, regardless of length of
+34 service, duty status, or characterization of discharge.
+35 3. Identification under sections 42.500 to 42.560 shall not establish eligibility for
+36 any federal or state benefit, treatment court, diversion program, or sentencing
+37 disposition, and shall not alter a definition of veteran used for any other purpose.
+38 No diagnosis or disclosure of a medical condition shall be required to identify a person's
+39 military service.
+40 4. The provisions of sections 42.500 to 42.560 shall supplement the provisions of
+41 section 42.051. A state agency may combine the inquiries on one form but shall retain
+42 the inquiries, consent requirements, and referral obligations required under section
+43 42.051.
+42.505. 1. A covered entity conducting an inquiry under sections 42.510 to
+2 42.530 shall ask, in substantially the following form: "Are you currently serving, or have
+3 you ever served, in the United States military, including the National Guard or
+4 Reserves?" The response shall be recorded as affirmative, negative, declined, or unable
+5 to respond.
+6 2. Before collecting information under this section, the covered entity shall
+7 inform the person that an answer is voluntary, that military service may be verified
+8 using identifying information lawfully held by the entity, and that accepting a referral is
+9 voluntary. A refusal to answer or accept a referral shall not result in an adverse
+
+HB 623 3
+10 inference or additional criminal justice restriction. This subsection shall not excuse
+11 compliance with a treatment or supervision condition otherwise lawfully imposed.
+12 3. Verification required under sections 42.510 to 42.530 shall be initiated through
+13 a federal verification service available to the covered entity and authorized for the
+14 particular population and purpose. Verification may be performed by an authorized
+15 service provider under a written agreement. The agreement shall not relieve the
+16 covered entity of its duties under sections 42.500 to 42.560 and shall not confer federal
+17 access privileges.
+18 4. When federal verification is unavailable, prohibited for the proposed use, or
+19 inconclusive, the covered entity shall document the reason and seek verification through
+20 military service records voluntarily supplied by the person or assistance from an
+21 authorized service provider. Only identifying information reasonably necessary and
+22 lawfully available for the verification shall be transmitted. Consent shall be obtained
+23 whenever required by federal law or the terms governing the service.
+24 5. The covered entity shall distinguish self-reported service, verified service,
+25 pending verification, and an unresolved result. A response that no matching record was
+26 found shall not, by itself, establish that the person has no military service. The person
+27 shall be given a reasonable opportunity to correct identifying information and supply
+28 additional service records. Verification results shall be recorded within three business
+29 days after receipt.
+30 6. A deadline to initiate verification shall require submission within the
+31 timeframes specified under sections 42.510, 42.520, 42.530, and 42.560 or a documented
+32 attempt using an authorized alternative. A federal agency shall not be required to
+33 respond within such timeframes. If a temporary outage prevents submission, the
+34 covered entity shall submit the query within three business days after access is restored.
+35 A prior reliable verification may be used after confirming that it concerns the same
+36 person, unless there is a reasonable basis to question its accuracy.
+37 7. Identification or verification shall not delay emergency care, a required court
+38 appearance, release or discharge from supervision, or extend a stop or detention beyond
+39 its lawful duration. A covered entity shall offer appropriate information and voluntary
+40 referral while verification is pending.
+42.510. 1. A law enforcement agency shall conduct the inquiry required by
+2 section 42.505 during custodial arrest processing, as soon as practicable and no later
+3 than twenty-four hours after arrest. The arresting agency may satisfy this duty through
+4 a receiving correctional facility if the agency confirms that the inquiry was completed
+5 within that period. If the person cannot safely or meaningfully respond, the agency
+6 shall record the reason and arrange for the inquiry when the person is able to respond.
+
+HB 623 4
+7 2. If an arrested person is released without admission to a correctional facility
+8 and reports military service or the agency has reliable information indicating military
+9 service, the agency shall initiate verification within seven business days after arrest and
+10 offer a referral under section 42.540. If the agency first receives notice of qualifying
+11 military service after the original seven-business-day period has expired, the agency
+12 shall have seven business days from the time of receipt of such notice to initiate
+13 verification and offer a referral under section 42.540. The agency shall not retain the
+14 person in custody to complete these duties.
+15 3. During a contact involving a request for behavioral health assistance or
+16 consideration for a deflection program, an officer shall, when safe and practicable, offer
+17 the inquiry and resource information. Further verification or disclosure to a
+18 community partner arising solely from a noncustodial contact shall require the
+19 person's informed consent and a use authorized by the applicable federal service.
+20 4. This section shall not require verification of persons solely because they report
+21 a crime, witness an event, receive assistance unrelated to a deflection or behavioral
+22 health referral, or have a routine noncustodial contact with law enforcement. No officer
+23 shall request a social security number solely to conduct verification during such a
+24 contact.
+25 5. Each law enforcement agency shall designate an existing employee or
+26 participating regional partner to coordinate compliance. No agency shall be required to
+27 create a deflection program or a new position.
+42.520. 1. The administrator of each correctional facility shall ensure that the
+2 inquiry required by section 42.505 is completed at admission or, if not practicable,
+3 within twenty-four hours after admission. An inability to respond shall be documented
+4 and the inquiry offered again when the person is able to respond.
+5 2. Within seven business days after initial admission, the administrator shall
+6 initiate verification of military service for each person admitted, including a person who
+7 does not report military service, using identifying information lawfully maintained for
+8 custodial purposes and subject to section 42.505. If the person is released sooner, the
+9 administrator shall offer resource information before release and initiate any remaining
+10 authorized verification within the original seven-business-day period. A transfer
+11 between facilities shall not restart the period.
+12 3. Upon transfer, the sending facility shall securely transmit the service status,
+13 verification source and date, pending request information, and any effective referral
+14 authorization to the receiving facility to the extent permitted by law and federal service
+15 terms. The receiving facility shall assume responsibility for any outstanding duty. A
+16 facility shall not require a new federal query solely because of a transfer.
+
+HB 623 5
+17 4. A person who reports or is identified as having military service shall receive
+18 the information and access described in section 42.540. The facility shall incorporate
+19 accepted referrals into release planning and, with the person's consent, notify the
+20 appropriate service provider of an anticipated release as soon as reasonably practicable.
+21 5. When the administrator knows that a person identified as a veteran receives
+22 United States Department of Veterans Affairs disability compensation or pension and is
+23 confined following conviction, the administrator shall provide the factual notice needed
+24 for federal benefit administration as follows:
+25 (1) Notice concerning disability compensation shall be based on incarceration for
+26 conviction of a felony for the period specified in 38 CFR 3.665, or its successor
+27 regulation;
+28 (2) Notice concerning pension shall be based on imprisonment following
+29 conviction of a felony or misdemeanor for the period specified in 38 CFR 3.666, or its
+30 successor regulation;
+31 (3) Notice shall be transmitted securely by the sixty-first day of qualifying
+32 incarceration or within seven business days after the administrator first learns that the
+33 applicable conditions have been met, whichever is later. The notice shall state the
+34 known dates of admission, conviction, and sentence, the offense classification, and any
+35 relevant transfer dates. Federal law shall govern the calculation of the qualifying period
+36 and any exception; and
+37 (4) An arrest or pending charge alone shall not be treated as a conviction or as
+38 establishing the benefit-adjustment conditions in this subsection. A military-service
+39 verification query shall not substitute for notice to the federal office responsible for
+40 administering the benefit.
+41 6. Within seven business days after learning of a release, a change in custody
+42 status material to the applicable federal benefit, or the reversal or vacation of a
+43 conviction previously reported under subsection 5 of this section, the administrator shall
+44 securely notify the appropriate federal benefits office and give the person a copy or
+45 confirmation of the notice. Federal authorities shall determine the effect on benefits. A
+46 transfer to another correctional facility shall not be reported as a release into the
+47 community.
+42.530. 1. An agency or contracted provider responsible for community
+2 supervision shall conduct the inquiry required by section 42.505 at the first intake
+3 interview and initiate verification of military service for each person within twenty-one
+4 business days after supervision begins or an interstate transfer is accepted. If the
+5 person has not appeared for intake, the provider shall document that circumstance and
+6 perform verification to the extent authorized using information lawfully available.
+
+HB 623 6
+7 2. An agency or contracted provider responsible for pretrial intake or
+8 supervision shall conduct the inquiry at the first intake interview and initiate
+9 verification within seven business days after intake if the person reports military
+10 service or reliable information indicates such service. The provider shall offer the
+11 information and referrals described in section 42.540 without awaiting verification.
+12 3. A verification result lawfully received from a correctional facility or another
+13 covered entity may satisfy the verification requirement in accordance with section
+14 42.505. A transfer between providers shall include a secure transfer of outstanding
+15 verification and accepted referral information to the extent permitted by law.
+16 4. A probation and parole officer preparing a presentence or preparole
+17 investigation under section 217.760 shall inquire about military service if that
+18 information is not already available and shall identify any known, available veteran-
+19 related treatment or community resource relevant to the investigation. Unverified
+20 information shall be identified as such. Medical information shall be obtained and
+21 included only as permitted by applicable law.
+22 5. No additional supervision fee shall be charged for an inquiry, verification,
+23 referral, or communication required by sections 42.500 to 42.560. Contracts for pretrial
+24 or community supervision entered into or renewed after August 28, 2027, shall allocate
+25 responsibility and payment for compliance. Public contracting entities shall ensure
+26 continuity of these duties while an existing contract remains in effect.
+42.540. 1. A covered entity shall provide a person who reports or is identified as
+2 having military service with current contact information for the commission and
+3 appropriate federal outreach personnel and information on available benefits
+4 assistance, housing and behavioral health resources, treatment court divisions under
+5 sections 478.001 to 478.009, and other lawfully available diversion programs.
+6 Information shall be provided as soon as practicable and, when practicable, before
+7 release from custody.
+8 2. With the person's informed consent, the covered entity shall transmit a
+9 referral to the commission or an appropriate service provider within three business days
+10 after the person requests assistance. The referral shall contain only information
+11 reasonably necessary to contact and assist the person. An existing referral under section
+12 42.051 may satisfy this requirement if it is timely and includes the assistance requested.
+13 Consent to a referral shall not constitute consent to release treatment records or to
+14 participate in a treatment program.
+15 3. Each correctional facility shall provide reasonable opportunities for in-
+16 person, telephone, or video communication with a service provider for benefits
+17 assistance and release planning without charge to the confined person. Reasonable
+
+HB 623 7
+18 security procedures may be used but shall not be applied to categorically deny such
+19 access. A temporary restriction shall be documented and a reasonable alternative or
+20 rescheduled opportunity provided. The facility shall provide reasonable access to
+21 application materials and necessary mailing or electronic transmission of benefits
+22 correspondence without charge to the person.
+23 4. A community supervision or pretrial provider shall permit reasonable
+24 scheduling and communication arrangements for accepted referrals, consistent with
+25 lawful court orders, and shall provide reasonable assistance transmitting benefits
+26 applications without charge. Assistance with preparation, presentation, or prosecution
+27 of a federal benefits claim shall be furnished only by a person authorized under federal
+28 law when such authorization is required.
+29 5. Benefits assistance shall include, as applicable, information about
+30 incarceration-related benefit changes, possible payments to eligible dependents,
+31 restoration of benefits after release, and review of discharge characterization or
+32 eligibility by the appropriate authority. A service provider shall consider available
+33 community resources when the person is not eligible for a particular federal or state
+34 program.
+35 6. Nothing in sections 42.500 to 42.560 shall require a federal employee or
+36 private service provider to accept a referral, require admission to a treatment court or
+37 diversion program, authorize a new sentencing disposition, or relieve a correctional
+38 facility of its responsibility to provide necessary medical care.
+42.550. 1. Military-service inquiry responses, verification records, referral
+2 authorizations, and person-specific reports created under sections 42.500 to 42.560 shall
+3 be closed records under chapter 610 and shall be maintained separately from publicly
+4 accessible criminal history information. This section shall not close an independently
+5 created arrest record, incident report, charging document, or judgment otherwise open
+6 under law.
+7 2. Subject to federal law and federal service terms, a covered entity may disclose
+8 the minimum information necessary to an employee or contractor performing duties
+9 under sections 42.500 to 42.560, an authorized federal verification service, a receiving
+10 covered entity, the person concerned or the person's attorney, or a service provider
+11 acting on an authorized referral. Notice required by subsections 5 and 6 of section
+12 42.520 may be made without referral consent to the extent permitted by federal law. No
+13 provision of sections 42.500 to 42.560 shall authorize access to information that federal
+14 law or federal service terms prohibit the recipient from receiving.
+15 3. Within three business days after receipt of a positive verification result, a
+16 covered entity shall notify the person and, if known, the person's attorney of record. If
+
+HB 623 8
+17 the person requests consideration of veteran-related treatment, diversion, or mitigation
+18 in a pending case, the entity shall provide a limited service-status notice, as permitted by
+19 law and court rule, to the prosecuting or circuit attorney, the person's attorney or the
+20 person if unrepresented, and the appropriate court or treatment court coordinator. Any
+21 communication to the court shall be made through an authorized nonpublic procedure
+22 with notice to the parties. The notice shall not contain a social security number,
+23 diagnosis, treatment record, or benefits determination.
+24 4. A covered entity shall not distribute a weekly roster of identified persons to
+25 judges, prosecutors, public defenders, or service providers without a lawful, person-
+26 specific basis for disclosure. A person's information shall not be sent to a public
+27 defender solely because that person has been identified as a veteran if the public
+28 defender does not represent the person.
+29 5. Sections 42.500 to 42.560 shall not diminish protections under sections 217.075
+30 and 478.005, applicable medical-record confidentiality laws, the Health Insurance
+31 Portability and Accountability Act of 1996, 42 CFR Part 2, or federal laws governing
+32 veterans' records. A general referral consent shall not authorize a disclosure or use of
+33 protected treatment information in a legal proceeding for which a separate consent or
+34 qualifying court order is required.
+35 6. Access shall be limited to authorized persons with an official need, and
+36 disclosures shall be logged. Records shall be retained and securely disposed of under
+37 applicable state records-retention schedules, court rules, and federal requirements. The
+38 person may request correction of an inaccurate identification or referral record.
+39 Corrections shall be communicated to known recipients to the extent permitted by law.
+40 Information shall not be sold or used for commercial solicitation or political purposes.
+41 7. Each covered entity shall submit quarterly aggregate counts to the
+42 commission of inquiries, verifications initiated, verified service, unresolved results,
+43 referrals offered and accepted, and identified barriers to compliance. By December
+44 thirty-first of each year beginning in 2028, the commission shall publish an aggregate
+45 report on implementation, expenditures, and service access. Public reports shall
+46 exclude names and personally identifying information and shall suppress small counts
+47 or combinations of data reasonably likely to identify a person. Counts from different
+48 entities shall not be represented as unduplicated persons unless a lawful method
+49 supports that representation.
+42.560. 1. The commission shall administer sections 42.500 to 42.560 in
+2 consultation with the departments of public safety, corrections, and mental health; the
+3 office of state courts administrator; representatives of local law enforcement and
+
+HB 623 9
+4 correctional facilities; prosecuting attorneys; criminal defense counsel; veterans
+5 organizations; and federal veterans justice personnel willing to participate.
+6 2. The commission shall develop uniform inquiry and consent forms, a regional
+7 service directory, secure referral procedures, and training for covered entities. The
+8 commission shall assist eligible entities in seeking federal access and may coordinate
+9 shared verification and referral services subject to federal authorization. A political
+10 subdivision shall not be required to establish a county veterans service office. The
+11 commission shall provide a referral route for areas without a participating local service
+12 provider.
+13 3. The commission shall offer the office of state courts administrator a proposed
+14 military-service inquiry form and procedures for identifying defendants who were not
+15 booked into a correctional facility, for use at an initial appearance or arraignment as
+16 authorized by the supreme court. Court administration, eligibility decisions, and court-
+17 record procedures shall remain subject to applicable statutes and supreme court rules.
+18 The commission shall not prescribe court procedure by administrative rule.
+19 4. The commission may receive grants and appropriated moneys for
+20 implementation and may enter into agreements with covered entities and service
+21 providers. Subject to appropriation, the commission shall provide advance payments
+22 and reconciliation payments sufficient to pay the increased costs necessarily incurred by
+23 political subdivisions in carrying out new duties under sections 42.500 to 42.560. Such
+24 costs may include personnel time, training, information technology changes, secure
+25 communications, postage, and contracted services.
+26 5. No political subdivision shall be required to perform a new or increased
+27 activity or service under sections 42.500 to 42.560 unless a state appropriation is made
+28 and disbursed to pay its increased costs as required by Article X, Section 21 of the
+29 Constitution of Missouri. A political subdivision may elect to participate voluntarily
+30 before such funding is provided. This subsection shall not limit an obligation existing
+31 independently of sections 42.500 to 42.560. The commission shall identify any resulting
+32 gaps in local participation in its annual report.
+33 6. The commission shall establish the administrative procedures and training
+34 needed for implementation by July 1, 2028. The operational duties under sections
+35 42.505 to 42.550 shall begin July 1, 2028, subject to subsection 5 of this section. For
+36 persons then confined or under supervision, the inquiry shall be offered and verification
+37 shall be initiated within ninety calendar days after the duties become applicable to the
+38 covered entity, unless a prior inquiry and reliable verification satisfy those duties. The
+39 commission shall report implementation readiness and estimated remaining costs to the
+40 general assembly by January 15, 2028.
+
+HB 623 10
+41 7. A covered entity shall designate a compliance contact, maintain written
+42 procedures, and correct documented deficiencies. The commission may review
+43 compliance through aggregate reporting and de-identified samples and require a
+44 written corrective action plan from a covered entity subject to the applicable duty. An
+45 agency's failure to comply shall not, by itself, invalidate an arrest, conviction, sentence,
+46 or supervision order. This subsection shall not limit an otherwise available remedy for
+47 unlawful detention, disclosure, or other violation of law.
+48 8. The commission shall promulgate rules necessary to implement sections
+49 42.500 to 42.560 which shall include, but not be limited to:
+50 (1) Rules establishing clear timeframes and access standards prior to
+51 implementation that harmonize with the specific timeframes specified under sections
+52 42.500 to 42.560 which shall address correction opportunities, release notifications, and
+53 arrangements for communicating with service providers while accounting for
+54 documented incapacity, temporary security restrictions, and unexpected releases;
+55 such rules shall preserve the requirement that verification and referral activities not
+56 delay a person's lawful release; and
+57 (2) Rules governing reimbursement and confidentiality, but such provisions shall
+58 not expand the persons subject to compulsory screening or the purposes for which
+59 information may be disclosed.
+60
+61 Any rule or portion of a rule, as that term is defined in section 536.010, that is created
+62 under the authority delegated in this section shall become effective only if it complies
+63 with and is subject to all of the provisions of chapter 536 and, if applicable, section
+64 536.028. This section and chapter 536 are nonseverable and if any of the powers vested
+65 with the general assembly pursuant to chapter 536 to review, to delay the effective date,
+66 or to disapprove and annul a rule are subsequently held unconstitutional, then the grant
+67 of rulemaking authority and any rule proposed or adopted after August 28, 2027, shall
+68 be invalid and void.
+�

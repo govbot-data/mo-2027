@@ -1,0 +1,105 @@
+Title: 
+Official Title: 
+Source: versions - 1678S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 618
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1678S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 407.100 and 407.110, RSMo, and to enact in lieu thereof two new sections
+relating to the enforcement of the Missouri merchandising practices act, with penalty
+provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 407.100 and 407.110, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 407.100 and 407.110, to read as follows:
+1 407.100. 1. Whenever it appears to the attorney
+2 general that a person has engaged in, is engaging in, or is
+3 about to engage in any method, act, use, practice or
+4 solicitation, or any combination thereof, declared to be
+5 unlawful by this chapter, the attorney general may seek and
+6 obtain, in an action in a circuit court, an injunction
+7 prohibiting such person from continuing such methods, acts,
+8 uses, practices, or solicitations, or any combination
+9 thereof, or engaging therein, or doing anything in
+10 furtherance thereof.
+11 2. In any action under subsection 1 of this section,
+12 and pursuant to the provisions of the Missouri Rules of
+13 Civil Procedure, the attorney general may seek and obtain
+14 temporary restraining orders, preliminary injunctions,
+15 temporary receivers, and the sequestering of any funds or
+16 accounts if the court finds that funds or property may be
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 618 2
+17 hidden or removed from the state or that such orders or
+18 injunctions are otherwise necessary.
+19 3. If the court finds that the person has engaged in,
+20 is engaging in, or is about to engage in any method, act,
+21 use, practice or solicitation, or any combination thereof,
+22 declared to be unlawful by this chapter, it may make such
+23 orders or judgments as may be necessary to prevent such
+24 person from employing or continuing to employ, or to prevent
+25 the recurrence of, any prohibited methods, acts, uses,
+26 practices or solicitations, or any combination thereof,
+27 declared to be unlawful by this chapter.
+28 4. The court, in its discretion, may enter an order of
+29 restitution, payable to the state, as may be necessary to
+30 restore to any person who has suffered any ascertainable
+31 loss, including, but not limited to, any moneys or property,
+32 real or personal, which may have been acquired by means of
+33 any method, act, use, practice or solicitation, or any
+34 combination thereof, declared to be unlawful by this
+35 chapter. It shall be the duty of the attorney general to
+36 distribute such funds to those persons injured. Such funds
+37 may or may not be interest-bearing accounts, but any
+38 interest which accrues to any such account shall be sent at
+39 least annually by the attorney general to the director of
+40 revenue to be deposited in the state treasury to the credit
+41 of the state general revenue fund.
+42 5. The court, in its discretion, may appoint a
+43 receiver to ensure the conformance to any orders issued
+44 under subsection 3 of this section or to ensure the payment
+45 of any damages ordered under subsection 4 of this section.
+46 6. The court may award to the state a civil penalty of
+47 not more than [one] five thousand dollars per violation;
+48 except that, if the person who would be liable for such
+
+SB 618 3
+49 penalty shows, by a preponderance of the evidence, that a
+50 violation resulted from a bona fide error notwithstanding
+51 the maintenance of procedures reasonably adopted to avoid
+52 the error, no civil penalties shall be imposed.
+53 7. Any action under this section may be brought in the
+54 county in which the defendant resides, in which the
+55 violation alleged to have been committed occurred, or in
+56 which the defendant has his principal place of business.
+57 8. The attorney general is authorized to enter into
+58 consent judgments or consent injunctions with or without
+59 admissions of violations of this chapter. Violation of any
+60 such consent judgment or consent injunction shall be treated
+61 as a violation under section 407.110.
+62 9. The attorney general shall be entitled to a jury
+63 trial for any action brought under this section.
+64 10. The court may award punitive damages, as the court
+65 deems necessary.
+1 407.110. Any person who violates the terms of an
+2 injunction, an order to make restitution, or any other
+3 judgment or order issued under section 407.100 shall forfeit
+4 and pay to the state a civil penalty of not more than [five]
+5 ten thousand dollars per violation. For the purposes of
+6 this section, the circuit court of a county issuing an
+7 injunction or restitutionary order shall retain
+8 jurisdiction, and the cause shall be continued, and in such
+9 cases the attorney general acting in the name of the state
+10 may petition for recovery of civil penalties.
+✓

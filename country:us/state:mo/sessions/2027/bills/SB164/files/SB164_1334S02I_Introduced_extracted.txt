@@ -1,0 +1,288 @@
+Title: 
+Official Title: 
+Source: versions - 1334S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 164
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ROOK.
+1334S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 198.022, 198.036, 198.525, and 198.526, RSMo, and to enact in lieu thereof
+five new sections relating to the regulation of long-term care facilities, with penalty
+provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 198.022, 198.036, 198.525, and
+2 198.526, RSMo, are repealed and five new sections enacted in
+3 lieu thereof, to be known as sections 198.019, 198.022, 198.036,
+4 198.525, and 198.526, to read as follows:
+1 198.019. 1. As used in this section, the term "long-
+2 term care facility" means any facility licensed under this
+3 chapter.
+4 2. Each long-term care facility shall maintain
+5 liability insurance coverage in a minimum amount of one
+6 million dollars to insure against losses resulting from the
+7 negligent or criminal acts of the facility that constitute
+8 abuse, neglect, or wrongful death of any resident.
+9 3. The insurance coverage required under this section
+10 shall be in addition to, not in lieu of, any other type of
+11 liability insurance maintained by the facility or its
+12 employees, including, but not limited to, professional
+13 liability coverage.
+14 4. Each long-term care facility shall provide proof of
+15 coverage in the amounts required under this section to the
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 164 2
+16 department annually in a manner, form, and time prescribed
+17 by the department. A facility shall notify the department
+18 immediately upon lapse or cancellation of coverage.
+1 198.022. 1. Upon receipt of an application for a
+2 license to operate a facility, the department shall review
+3 the application, investigate the applicant and the
+4 statements sworn to in the application for license and
+5 conduct any necessary inspections. A license shall be
+6 issued if the following requirements are met:
+7 (1) The statements in the application are true and
+8 correct;
+9 (2) The facility and the operator are in substantial
+10 compliance with the provisions of sections 198.003 to
+11 198.096 and the standards established thereunder;
+12 (3) The applicant has the financial capacity to
+13 operate the facility;
+14 (4) The administrator of an assisted living facility,
+15 a skilled nursing facility, or an intermediate care facility
+16 is currently licensed under the provisions of chapter 344;
+17 (5) Neither the operator nor any principals in the
+18 operation of the facility have ever been convicted of a
+19 felony offense concerning the operation of a long-term
+20 health care facility or other health care facility or ever
+21 knowingly acted or knowingly failed to perform any duty
+22 which materially and adversely affected the health, safety,
+23 welfare or property of a resident, while acting in a
+24 management capacity. The operator of the facility or any
+25 principal in the operation of the facility shall not be
+26 under exclusion from participation in the Title XVIII
+27 (Medicare) or Title XIX (Medicaid) program of any state or
+28 territory;
+
+SB 164 3
+29 (6) Neither the operator nor any principals involved
+30 in the operation of the facility have ever been convicted of
+31 a felony in any state or federal court arising out of
+32 conduct involving either management of a long-term care
+33 facility or the provision or receipt of health care; and
+34 (7) All fees due to the state have been paid.
+35 2. Upon denial of any application for a license, the
+36 department shall so notify the applicant in writing, setting
+37 forth therein the reasons and grounds for denial.
+38 3. The department may inspect any facility and any
+39 records and may make copies of records, at the facility, at
+40 the department's own expense, required to be maintained by
+41 sections 198.003 to 198.096 or by the rules and regulations
+42 promulgated thereunder at any time if a license has been
+43 issued to or an application for a license has been filed by
+44 the operator of such facility. Copies of any records
+45 requested by the department shall be prepared by the staff
+46 of such facility within two business days or as determined
+47 by the department. The department shall not remove or
+48 disassemble any medical record during any inspection of the
+49 facility, but may observe the photocopying or may make its
+50 own copies if the facility does not have the technology to
+51 make the copies. In accordance with the provisions of
+52 section 198.525, the department shall make at least [one
+53 inspection] two inspections per year, at least one of which
+54 shall be unannounced to the operator. The department may
+55 make such other inspections, announced or unannounced, as it
+56 deems necessary to carry out the provisions of sections
+57 198.003 to 198.136.
+58 4. Whenever the department has reasonable grounds to
+59 believe that a facility required to be licensed under
+60 sections 198.003 to 198.096 is operating without a license,
+
+SB 164 4
+61 and the department is not permitted access to inspect the
+62 facility, or when a licensed operator refuses to permit
+63 access to the department to inspect the facility, the
+64 department shall apply to the circuit court of the county in
+65 which the premises is located for an order authorizing entry
+66 for such inspection, and the court shall issue the order if
+67 it finds reasonable grounds for inspection or if it finds
+68 that a licensed operator has refused to permit the
+69 department access to inspect the facility.
+70 5. Whenever the department is inspecting a facility in
+71 response to an application from an operator located outside
+72 of Missouri not previously licensed by the department, the
+73 department may request from the applicant the past five
+74 years of compliance history of all facilities owned by the
+75 applicant located outside of this state.
+76 [6. (1) In lieu of any inspection required by
+77 sections 198.003 to 198.186 or sections 198.525 to 198.528
+78 for residential care facilities and assisted living
+79 facilities, the department may accept, in whole or in part,
+80 written reports of the survey of any state or federal
+81 agency, or of any professional accrediting agency, if such
+82 survey is:
+83 (a) Comparable in scope and method to the department's
+84 surveys; and
+85 (b) Conducted in accordance with Title XVIII of the
+86 Social Security Act.
+87 (2) Failure by a residential care facility or assisted
+88 living facility to maintain an accredited status by a
+89 recognized accrediting entity shall result in the assisted
+90 living facility or residential care facility being subject
+91 to an inspection pursuant to section 198.525.
+
+SB 164 5
+92 (3) The residential care facility or the assisted
+93 living facility shall provide to the department the
+94 accreditation report verifying accreditation status to be
+95 published on the department's website and made publicly
+96 available pursuant to section 198.030.
+97 (4) The residential care facility or the assisted
+98 living facility shall immediately forward any complaint or
+99 report of suspected abuse or neglect that is reported to the
+100 accrediting entity to the department in the same manner as
+101 provided under section 198.070.
+102 (5) If a facility that is exempted from an annual
+103 inspection under this subsection has one or more violations
+104 of a class I standard, as described in section 198.085, such
+105 facility shall be subject to a full survey by the state
+106 under this section.]
+1 198.036. 1. The department may revoke a license in
+2 any case in which it finds that:
+3 (1) The operator failed or refused to comply with
+4 class I or II standards, as established by the department
+5 pursuant to section 198.085; or failed or refused to comply
+6 with class III standards as established by the department
+7 pursuant to section 198.085, where the aggregate effect of
+8 such noncompliances presents either an imminent danger to
+9 the health, safety or welfare of any resident or a
+10 substantial probability that death or serious physical harm
+11 would result;
+12 (2) The operator refused to allow representatives of
+13 the department to inspect the facility for compliance with
+14 standards or denied representatives of the department access
+15 to residents and employees necessary to carry out the duties
+16 set forth in this chapter and rules promulgated thereunder,
+
+SB 164 6
+17 except where employees of the facility are in the process of
+18 rendering immediate care to a resident of such facility;
+19 (3) The operator knowingly acted or knowingly omitted
+20 any duty in a manner which would materially and adversely
+21 affect the health, safety, welfare or property of a resident;
+22 (4) The operator demonstrated financial incapacity to
+23 operate and conduct the facility in accordance with the
+24 provisions of sections 198.003 to 198.096;
+25 (5) The operator or any principals in the operation of
+26 the facility have ever been convicted of, or pled guilty or
+27 nolo contendere to a felony offense concerning the operation
+28 of a long-term health care facility or other health care
+29 facility, or ever knowingly acted or knowingly failed to
+30 perform any duty which materially and adversely affected the
+31 health, safety, welfare, or property of a resident while
+32 acting in a management capacity. The operator of the
+33 facility or any principal in the operation of the facility
+34 shall not be under exclusion from participation in the Title
+35 XVIII (Medicare) or Title XIX (Medicaid) program of any
+36 state or territory; [or]
+37 (6) The operator or any principals involved in the
+38 operation of the facility have ever been convicted of or
+39 pled guilty or nolo contendere to a felony in any state or
+40 federal court arising out of conduct involving either
+41 management of a long-term care facility or the provision or
+42 receipt of health care; or
+43 (7) The operator failed to maintain liability
+44 insurance coverage as required under section 198.019.
+45 2. Nothing in subdivision (2) of subsection 1 of this
+46 section shall be construed as allowing the department access
+47 to information not necessary to carry out the duties set
+48 forth in sections 198.006 to 198.186.
+
+SB 164 7
+49 3. Upon revocation of a license, the director of the
+50 department shall so notify the operator in writing, setting
+51 forth the reason and grounds for the revocation. Notice of
+52 such revocation shall be sent by a delivery service that
+53 provides a dated receipt of delivery to the operator and
+54 administrator, or served personally upon the operator and
+55 administrator. The department shall provide the operator
+56 notice of such revocation at least ten days prior to its
+57 effective date.
+1 198.525. 1. In order to comply with sections 198.012
+2 and 198.022, the department of health and senior services
+3 shall inspect residential care facilities, assisted living
+4 facilities, intermediate care facilities, and skilled
+5 nursing facilities, including those facilities attached to
+6 acute care hospitals, at least [once] twice a year.
+7 2. The department shall not assign an individual to
+8 inspect or survey a long-term care facility licensed under
+9 this chapter, for any purpose, in which the inspector or
+10 surveyor was an employee of such facility within the
+11 preceding two years.
+12 3. For any inspection or survey of a facility licensed
+13 under this chapter, regardless of the purpose, the
+14 department shall require every newly hired inspector or
+15 surveyor at the time of hiring or, with respect to any
+16 currently employed inspector or surveyor as of August 28,
+17 2009, to disclose:
+18 (1) The name of every Missouri licensed long-term care
+19 facility in which he or she has been employed; and
+20 (2) The name of any member of his or her immediate
+21 family who has been employed or is currently employed at a
+22 Missouri licensed long-term care facility.
+
+SB 164 8
+23 The disclosures under this subsection shall be disclosed to
+24 the department whenever the event giving rise to disclosure
+25 first occurs.
+26 4. For purposes of this section, the phrase "immediate
+27 family member" shall mean husband, wife, natural or adoptive
+28 parent, child, sibling, stepparent, stepchild, stepbrother,
+29 stepsister, father-in-law, mother-in-law, son-in-law,
+30 daughter-in-law, brother-in-law, sister-in-law, grandparent
+31 or grandchild.
+32 5. The information called for in this section shall be
+33 a public record under the provisions of subdivision (6) of
+34 section 610.010.
+35 6. Any person may notify the department if facts exist
+36 that would lead a reasonable person to conclude that any
+37 inspector or surveyor has any personal or business
+38 affiliation that would result in a conflict of interest in
+39 conducting an inspection or survey for a facility. Upon
+40 receiving that notice, the department, when assigning an
+41 inspector or surveyor to inspect or survey a facility, for
+42 any purpose, shall take steps to verify the information and,
+43 if the department has probable cause to believe that it is
+44 correct, shall not assign the inspector or surveyor to the
+45 facility or any facility within its organization so as to
+46 avoid an appearance of prejudice or favor to the facility or
+47 bias on the part of the inspector or surveyor.
+1 198.526. 1. The department of health and senior
+2 services shall inspect all facilities licensed by the
+3 department at least [once] twice each year. Such
+4 inspections shall be conducted:
+5 (1) Without the prior notification of the facility; and
+
+SB 164 9
+6 (2) At times of the day, on dates and at intervals
+7 which do not permit facilities to anticipate such
+8 inspections.
+9 2. The department shall annually reevaluate the
+10 inspection process to ensure the requirements of subsection
+11 1 of this section are met.
+12 3. Information regarding unannounced inspections shall
+13 be disclosed to employees of the department on a need-to-
+14 know basis only. Any employee of the department who
+15 knowingly discloses the time of an unannounced inspection in
+16 violation of this section is guilty of a class A misdemeanor
+17 and shall have his or her employment immediately terminated.
+✓

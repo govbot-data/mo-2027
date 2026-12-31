@@ -1,0 +1,296 @@
+Title: 
+Official Title: 
+Source: versions - 0076S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 254
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOON.
+0076S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 143.441, RSMo, and to enact in lieu thereof two new sections relating to the
+340B drug pricing program.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 143.441, RSMo, is repealed and two new
+2 sections enacted in lieu thereof, to be known as sections
+3 143.441 and 191.1067, to read as follows:
+1 143.441. 1. The term "corporation" means every
+2 corporation, association, joint stock company and joint
+3 stock association organized, authorized or existing under
+4 the laws of this state and includes:
+5 (1) Every corporation, association, joint stock
+6 company, and joint stock association organized, authorized,
+7 or existing under the laws of this state, and every
+8 corporation, association, joint stock company, and joint
+9 stock association, licensed to do business in this state, or
+10 doing business in this state, and not organized, authorized,
+11 or existing under the laws of this state, or by any receiver
+12 in charge of the property of any such corporation,
+13 association, joint stock company or joint stock association;
+14 (2) Every railroad corporation or receiver in charge
+15 of the property thereof which operates over rails owned or
+16 leased by it and every corporation operating any buslines,
+17 trucklines, airlines, or other forms of transportation,
+
+SB 254 2
+18 including qualified air freight forwarders, operating over
+19 fixed routes owned, leased, or used by it extending from
+20 this state to another state or states. For purposes of this
+21 subdivision, "qualified air freight forwarder" means a
+22 taxpayer who meets all of the following requirements:
+23 (a) The taxpayer is primarily engaged in the
+24 facilitation of the transportation of property by air;
+25 (b) The taxpayer does not itself operate the aircraft;
+26 and
+27 (c) The taxpayer is in the same affiliated group as an
+28 airline;
+29 (3) Every corporation, or receiver in charge of the
+30 property thereof, which owns or operates a bridge between
+31 this and any other state; and
+32 (4) Every corporation, or receiver in charge of the
+33 property thereof, which operates a telephone line or lines
+34 extending from this state to another state or states or a
+35 telegraph line or lines extending from this state to another
+36 state or states.
+37 2. The tax on corporations provided in subsection 1 of
+38 section 143.431 and section 143.071 shall not apply to:
+39 (1) A corporation which by reason of its purposes and
+40 activities is exempt from federal income tax. The preceding
+41 sentence shall not apply to unrelated business taxable
+42 income and other income on which chapter 1 of the Internal
+43 Revenue Code imposes the federal income tax or any other tax
+44 measured by income. Notwithstanding the provisions of this
+45 subdivision, a corporation for which the department of
+46 revenue has received notice from the attorney general or the
+47 department of health and senior services under section
+48 191.1067 shall not be exempt from the tax on corporations
+49 provided in subsection 1 of section 143.431 and section
+
+SB 254 3
+50 143.071 beginning any tax year in which the department has
+51 received notice;
+52 (2) An express company which pays an annual tax on its
+53 gross receipts in this state;
+54 (3) An insurance company which is subject to an annual
+55 tax on its gross premium receipts in this state;
+56 (4) A Missouri mutual or an extended Missouri mutual
+57 insurance company organized under chapter 380; and
+58 (5) Any other corporation that is exempt from Missouri
+59 income taxation under the laws of Missouri or the laws of
+60 the United States.
+1 191.1067. 1. As used in this section, the following
+2 terms mean:
+3 (1) "340B covered hospital", an entity described in
+4 42 U.S.C. Section 256b(a)(4)(L) to 42 U.S.C. Section
+5 256b(a)(4)(O) that:
+6 (a) Is authorized to participate in the federal 340B
+7 Drug Pricing Program under Section 340B of the federal
+8 Public Health Service Act, 42 U.S.C. Section 256b(a)(4), and
+9 has a service address in this state as of January first of
+10 the reporting year; or
+11 (b) Any offsite outpatient facility affiliated under
+12 the 340B program with an entity described in this
+13 subdivision;
+14 (2) "340B program" or "340B drug pricing program", the
+15 federal 340B Drug Pricing Program established under 42
+16 U.S.C. Section 256b;
+17 (3) "Charity care", the unreimbursed cost incurred by
+18 a 340B covered hospital in providing medically necessary
+19 inpatient or outpatient health care services free of charge
+20 or at a reduced charge to a patient who qualifies for
+21 financial assistance under the 340B covered hospital's
+
+SB 254 4
+22 financial assistance policy based on financial need.
+23 "Charity care" does not include bad debt, Medicaid or other
+24 government program payment shortfalls, or other community
+25 benefit expenditures;
+26 (4) "Financially indigent", an uninsured or
+27 underinsured person who is accepted for care with no
+28 obligation or a discounted obligation to pay for the
+29 services rendered based on the hospital's financial criteria
+30 and procedures used to determine if a patient is eligible
+31 for charity care, provided that the criteria and procedures
+32 include income levels and means testing indexed to the
+33 federal poverty guidelines. A hospital may determine that a
+34 person is financially or medically indigent under the
+35 hospital's eligibility system after health care services are
+36 provided;
+37 (5) "Medically indigent", a person whose medical or
+38 hospital bills after payment by third-party payers exceed a
+39 specified percentage of the patient's annual gross income as
+40 determined in accordance with the hospital's eligibility
+41 system, and who is financially unable to pay the remaining
+42 bill.
+43 2. Before April first of each year, a 340B covered
+44 hospital shall report to the department of health and senior
+45 services the following information and transactions
+46 concerning the 340B covered hospital's participation in, or
+47 participation on behalf of the 340B covered hospital in, the
+48 federal 340B program for the previous calendar year:
+49 (1) The 340B covered hospital's:
+50 (a) Name;
+51 (b) Service address;
+52 (c) 340B program identification number; and
+
+SB 254 5
+53 (d) Designation of entity type as specified in 42
+54 U.S.C. Section 256b(a)(4);
+55 (2) The aggregate acquisition cost for all
+56 prescription drugs obtained under the 340B program and
+57 dispensed or administered to patients;
+58 (3) The aggregate payment amount received for all
+59 drugs obtained under the 340B program and dispensed or
+60 administered to patients;
+61 (4) The aggregate payment made to pharmacies under
+62 contract to dispense drugs obtained under the 340B program;
+63 (5) The number of claims for prescription drugs
+64 described in subdivision (3) of this subsection;
+65 (6) The aggregate number of patient encounters that
+66 resulted in prescriptions dispensed or administered under
+67 the 340B program, distinguished by service method delivery,
+68 such as telehealth, in-person, referral, emergency room,
+69 discharge, and counseling. This data shall include the
+70 length of time between the encounter resulting in the
+71 prescription and the date on which the prescription was
+72 actually dispensed or administered;
+73 (7) How the 340B covered hospital uses any savings
+74 from participating in the 340B program, including the amount
+75 of savings used for the provision of charity care, including
+76 uncompensated care and direct payment assistance; community
+77 benefits; or a similar program of providing unreimbursed or
+78 subsidized health care;
+79 (8) The aggregate payments made to any other entity
+80 that is not a 340B covered hospital and is not a contract
+81 pharmacy, as described in subdivision (4) of this
+82 subsection, for managing any aspect of the 340B covered
+83 hospital's utilization of the 340B program, including
+84 categorization by payments or fees to pharmacy benefit
+
+SB 254 6
+85 managers, third party administrators, and other similar
+86 entities;
+87 (9) The aggregate payment made for any other
+88 administering expense for the 340B program, including the
+89 entities receiving such payments by category;
+90 (10) The aggregate number of prescription drugs
+91 dispensed or administered to patients for which a payment
+92 was reported under subdivision (3) of this subsection;
+93 (11) The percentage of the 340B covered hospital's
+94 claims that were for prescription drugs obtained under the
+95 340B program;
+96 (12) The number and percentage of financially or
+97 medically indigent patients of the 340B covered hospital
+98 that were served by a sliding fee scale for a prescription
+99 drug dispensed or administered under the 340B program;
+100 (13) The 340B covered hospital's total operating costs;
+101 (14) The 340B covered hospital's total costs for
+102 charity care; and
+103 (15) A copy of the 340B covered hospital's financial
+104 assistance policy for the reporting year.
+105 3. The information required to be reported under
+106 subdivisions (2) to (5) and (9) of subsection 2 of this
+107 section shall, to the extent feasible, be reported by payer
+108 type, including the following:
+109 (1) Commercial;
+110 (2) Medicaid or MO HealthNet;
+111 (3) Medicare; and
+112 (4) Uninsured.
+113 4. The information required to be reported under this
+114 section shall not contain any individually identifiable
+115 patient information.
+
+SB 254 7
+116 5. Before November fifteenth of each year, the
+117 department of health and senior services shall prepare a
+118 report that aggregates the data submitted under subsections
+119 2 and 3 of this section, shall provide the report to the
+120 general assembly in electronic format, and shall publish the
+121 report on the department's publicly accessible website. The
+122 report shall include, but not be limited to, categorization
+123 of hospital by designated entity type under 42 U.S.C.
+124 Section 256b(a)(4), as well as by 340B covered hospital and
+125 each offsite outpatient facility, clinic, or department
+126 where prescription drugs were dispensed or administered
+127 under the 340B program.
+128 6. The department of health and senior services shall
+129 provide notice to the 340B covered hospital of any
+130 incomplete or missing information required under subsections
+131 2 or 3 of this section and an opportunity for the 340B
+132 hospital to correct and resubmit the report within ten
+133 business days of receipt of the notice.
+134 7. The department of health and senior services shall
+135 notify the department of revenue of any 340B covered
+136 hospital that fails to submit a report as required under
+137 subsections 2 or 3 of this section or to resubmit a
+138 corrected report as required under subsection 6 of this
+139 section.
+140 8. (1) The attorney general shall have the authority
+141 to investigate alleged or suspected fraudulent or materially
+142 inaccurate statements or information provided to the
+143 department of health and senior services under subsections 2
+144 or 3 of this section and shall have all powers provided by
+145 sections 407.040 to 407.090 in connection with any such
+146 investigation under this subsection. The attorney general
+147 and his or her authorized investigators may administer oaths
+
+SB 254 8
+148 and affirmations, subpoena witnesses, compel their
+149 attendance, take testimony, require answers to written
+150 interrogatories, and require production of any books,
+151 papers, correspondence, memoranda, agreements, or other
+152 documents or records that the attorney general deems
+153 relevant and material to the inquiry.
+154 (2) The attorney general shall provide written notice
+155 to the 340B covered hospital upon the conclusion of the
+156 investigation and shall include a statement as to whether or
+157 not the attorney general has found that the 340B covered
+158 hospital made or provided fraudulent or materially
+159 inaccurate statements to the department of health and senior
+160 services under subsections 2 or 3 of this section. If the
+161 attorney general finds that fraudulent or materially
+162 inaccurate statements were made, then the written notice
+163 shall include a statement that the attorney general shall
+164 refer the matter to the department of revenue for further
+165 action.
+166 (3) The attorney general shall notify the department
+167 of revenue of any finding that a 340B covered hospital has
+168 made or provided fraudulent or materially inaccurate
+169 statements to the department of health and senior services
+170 under subsections 2 or 3 of this section.
+171 9. Any 340B covered hospital that has been referred to
+172 the department of revenue by the attorney general or the
+173 department of health and senior services under this section
+174 shall not qualify for an exemption under subdivision (1) of
+175 subsection 2 of section 143.441.
+176 10. The department shall promulgate such rules and
+177 regulations as are necessary to implement the provisions of
+178 this section, including, but not limited to, the development
+179 of reporting forms and submission standards. The department
+
+SB 254 9
+180 shall also provide uniform guidance to 340B covered
+181 hospitals as to the definitions of types of reported
+182 services, places of services, direct patient benefits,
+183 community benefits, hospital savings from participation in
+184 the 340B program, and other terms as needed to ensure
+185 uniform, accurate, and transparent reporting under this
+186 section. Any rule or portion of a rule, as that term is
+187 defined in section 536.010, that is created under the
+188 authority delegated in this section shall become effective
+189 only if it complies with and is subject to all of the
+190 provisions of chapter 536 and, if applicable, section
+191 536.028. This section and chapter 536 are nonseverable and
+192 if any of the powers vested with the general assembly
+193 pursuant to chapter 536 to review, to delay the effective
+194 date, or to disapprove and annul a rule are subsequently
+195 held unconstitutional, then the grant of rulemaking
+196 authority and any rule proposed or adopted after August 28,
+197 2027, shall be invalid and void.
+✓

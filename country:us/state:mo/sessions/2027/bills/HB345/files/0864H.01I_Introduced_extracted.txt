@@ -1,0 +1,572 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 345
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE WORSHAM.
+0864H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 571.030, 571.107, and 571.215, RSMo, and to enact in lieu thereof three
+new sections relating to unlawful use of weapons.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 571.030, 571.107, and 571.215, RSMo, are repealed and three
+2 new sections enacted in lieu thereof, to be known as sections 571.030, 571.107, and 571.215,
+3 to read as follows:
+571.030. 1. A person commits the offense of unlawful use of weapons, except as
+2 otherwise provided by sections 571.101 to 571.121 and sections 571.205 to 571.230, if he or
+3 she knowingly:
+4 (1) Carries concealed upon or about his or her person a knife, a firearm, a blackjack
+5 or any other weapon readily capable of lethal use into any area where firearms are restricted
+6 under section 571.107; or
+7 (2) Sets a spring gun; or
+8 (3) Discharges or shoots a firearm into a dwelling house, a railroad train, boat,
+9 aircraft, or motor vehicle as defined in section 302.010, or any building or structure used for
+10 the assembling of people; or
+11 (4) Exhibits, in the presence of one or more persons, any weapon readily capable of
+12 lethal use in an angry or threatening manner; or
+13 (5) Has a firearm or projectile weapon readily capable of lethal use on his or her
+14 person, while he or she is intoxicated, and handles or otherwise uses such firearm or projectile
+15 weapon in either a negligent or unlawful manner or discharges such firearm or projectile
+16 weapon unless acting in self-defense; or
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 345 2
+17 (6) Discharges a firearm within one hundred yards of any occupied schoolhouse,
+18 courthouse, or church building; or
+19 (7) Discharges or shoots a firearm at a mark, at any object, or at random, on, along or
+20 across a public highway or discharges or shoots a firearm into any outbuilding; or
+21 (8) Carries a firearm or any other weapon readily capable of lethal use into any
+22 church or place where people have assembled for worship, or into any election precinct on
+23 any election day, or into any building owned or occupied by any agency of the federal
+24 government, state government, or political subdivision thereof; or
+25 (9) Discharges or shoots a firearm at or from a motor vehicle, as defined in section
+26 301.010, discharges or shoots a firearm at any person, or at any other motor vehicle, or at any
+27 building or habitable structure, unless the person was lawfully acting in self-defense; or
+28 (10) Carries a firearm, whether loaded or unloaded, or any other weapon readily
+29 capable of lethal use into any school, onto any school bus, or onto the premises of any
+30 function or activity sponsored or sanctioned by school officials or the district school board; or
+31 (11) Possesses a firearm while also knowingly in possession of a controlled substance
+32 that is sufficient for a felony violation of section 579.015.
+33 2. Subdivisions (1), (8), and (10) of subsection 1 of this section shall not apply to the
+34 persons described in this subsection, regardless of whether such uses are reasonably
+35 associated with or are necessary to the fulfillment of such person's official duties except as
+36 otherwise provided in this subsection. Subdivisions (3), (4), (6), (7), and (9) of subsection 1
+37 of this section shall not apply to or affect any of the following persons, when such uses are
+38 reasonably associated with or are necessary to the fulfillment of such person's official duties,
+39 except as otherwise provided in this subsection:
+40 (1) All state, county and municipal peace officers who have completed the training
+41 required by the police officer standards and training commission pursuant to sections 590.030
+42 to 590.050 and who possess the duty and power of arrest for violation of the general criminal
+43 laws of the state or for violation of ordinances of counties or municipalities of the state,
+44 whether such officers are on or off duty, and whether such officers are within or outside of the
+45 law enforcement agency's jurisdiction, or all qualified retired peace officers, as defined in
+46 subsection 12 of this section, and who carry the identification defined in subsection 13 of this
+47 section, or any person summoned by such officers to assist in making arrests or preserving the
+48 peace while actually engaged in assisting such officer;
+49 (2) Wardens, superintendents and keepers of prisons, penitentiaries, jails and other
+50 institutions for the detention of persons accused or convicted of crime;
+51 (3) Members of the Armed Forces or National Guard while performing their official
+52 duty;
+
+HB 345 3
+53 (4) Those persons who are or have previously beenvested by Article V, Section 1 of
+54 the Constitution of Missouri with the judicial power of the state [and], subject to subsection
+55 14 of this section;
+56 (5) Those persons vested by Article III of the Constitution of the United States with
+57 the judicial power of the United States, the members of the federal judiciary;
+58 [(5)] (6) Current and former members of the general assembly in which
+59 legislative power is vested under Article III, Section 1 of the Constitution of Missouri,
+60 subject to subsection 14 of this section;
+61 (7) Any person whose bona fide duty is to execute process, civil or criminal;
+62 [(6)] (8) Any federal probation officer or federal flight deck officer as defined under
+63 the federal flight deck officer program, 49 U.S.C. Section 44921, regardless of whether such
+64 officers are on duty, or within the law enforcement agency's jurisdiction;
+65 [(7)] (9) Any state probation or parole officer, including supervisors and members of
+66 the parole board;
+67 [(8)] (10) Any corporate security advisor meeting the definition and fulfilling the
+68 requirements of the regulations established by the department of public safety under section
+69 590.750;
+70 [(9)] (11) Any coroner, deputy coroner, medical examiner, or assistant medical
+71 examiner;
+72 [(10)] (12) Any municipal or county prosecuting attorney or assistant prosecuting
+73 attorney; any circuit attorney or assistant circuit attorney; any person who is serving or has
+74 previously served as a municipal, associate, or circuit judge, subject to subsection 14 of
+75 this section; the attorney general and any assistant attorney general; or any person appointed
+76 by a court to be a special prosecutor who has completed the firearms safety training course
+77 required under subsection 2 of section 571.111;
+78 [(11)] (13) Any member of a fire department or fire protection district who is
+79 employed on a full-time basis as a fire investigator and who has a valid concealed carry
+80 endorsement issued prior to August 28, 2013, or a valid concealed carry permit under section
+81 571.111 when such uses are reasonably associated with or are necessary to the fulfillment of
+82 such person's official duties; and
+83 [(12)] (14) Upon the written approval of the governing body of a fire department or
+84 fire protection district, any paid fire department or fire protection district member who is
+85 employed on a full-time basis and who has a valid concealed carry endorsement issued prior
+86 to August 28, 2013, or a valid concealed carry permit, when such uses are reasonably
+87 associated with or are necessary to the fulfillment of such person's official duties.
+88 3. Subdivisions (1), (5), (8), and (10) of subsection 1 of this section do not apply
+89 when the actor is transporting such weapons in a nonfunctioning state or in an unloaded state
+
+HB 345 4
+90 when ammunition is not readily accessible or when such weapons are not readily accessible.
+91 Subdivision (1) of subsection 1 of this section does not apply to any person nineteen years of
+92 age or older or eighteen years of age or older and a member of the United States Armed
+93 Forces, or honorably discharged from the United States Armed Forces, transporting a
+94 concealable firearm in the passenger compartment of a motor vehicle, so long as such
+95 concealable firearm is otherwise lawfully possessed, nor when the actor is also in possession
+96 of an exposed firearm or projectile weapon for the lawful pursuit of game, or is in his or her
+97 dwelling unit or upon premises over which the actor has possession, authority or control, or is
+98 traveling in a continuous journey peaceably through this state. Subdivision (10) of subsection
+99 1 of this section does not apply if the firearm is otherwise lawfully possessed by a person
+100 while traversing school premises for the purposes of transporting a student to or from school,
+101 or possessed by an adult for the purposes of facilitation of a school-sanctioned firearm-related
+102 event or club event.
+103 4. Subdivisions (1), (8), and (10) of subsection 1 of this section shall not apply to any
+104 person who has a valid concealed carry permit issued pursuant to sections 571.101 to 571.121
+105 or sections 571.205 to 571.230, a valid concealed carry endorsement issued before August 28,
+106 2013, or a valid permit or endorsement to carry concealed firearms issued by another state or
+107 political subdivision of another state.
+108 5. Subdivisions (3), (4), (5), (6), (7), (8), (9), and (10) of subsection 1 of this section
+109 shall not apply to persons who are engaged in a lawful act of defense pursuant to section
+110 563.031.
+111 6. Notwithstanding any provision of this section to the contrary, the state shall not
+112 prohibit any state employee from having a firearm in the employee's vehicle on the state's
+113 property provided that the vehicle is locked and the firearm is not visible. This subsection
+114 shall only apply to the state as an employer when the state employee's vehicle is on property
+115 owned or leased by the state and the state employee is conducting activities within the scope
+116 of his or her employment. For the purposes of this subsection, "state employee" means an
+117 employee of the executive, legislative, or judicial branch of the government of the state of
+118 Missouri.
+119 7. (1) Subdivision (10) of subsection 1 of this section shall not apply to a person who
+120 is a school officer commissioned by the district school board under section 162.215 or who is
+121 a school protection officer, as described under section 160.665.
+122 (2) Nothing in this section shall make it unlawful for a student to actually participate
+123 in school-sanctioned gun safety courses, student military or ROTC courses, or other school-
+124 sponsored or club-sponsored firearm-related events, provided the student does not carry a
+125 firearm or other weapon readily capable of lethal use into any school, onto any school bus, or
+
+HB 345 5
+126 onto the premises of any other function or activity sponsored or sanctioned by school officials
+127 or the district school board.
+128 8. A person who commits the crime of unlawful use of weapons under:
+129 (1) Subdivision (2), (3), (4), or (11) of subsection 1 of this section shall be guilty of a
+130 class E felony;
+131 (2) Subdivision (1), (6), (7), or (8) of subsection 1 of this section shall be guilty of a
+132 class B misdemeanor, except when a concealed weapon is carried onto any private property
+133 whose owner has posted the premises as being off-limits to concealed firearms by means of
+134 one or more signs displayed in a conspicuous place of a minimum size of eleven inches by
+135 fourteen inches with the writing thereon in letters of not less than one inch, in which case the
+136 penalties of subsection 2 of section 571.107 shall apply;
+137 (3) Subdivision (5) or (10) of subsection 1 of this section shall be guilty of a class A
+138 misdemeanor if the firearm is unloaded and a class E felony if the firearm is loaded;
+139 (4) Subdivision (9) of subsection 1 of this section shall be guilty of a class B felony,
+140 except that if the violation of subdivision (9) of subsection 1 of this section results in injury or
+141 death to another person, it is a class A felony.
+142 9. Violations of subdivision (9) of subsection 1 of this section shall be punished as
+143 follows:
+144 (1) For the first violation a person shall be sentenced to the maximum authorized term
+145 of imprisonment for a class B felony;
+146 (2) For any violation by a prior offender as defined in section 558.016, a person shall
+147 be sentenced to the maximum authorized term of imprisonment for a class B felony without
+148 the possibility of parole, probation or conditional release for a term of ten years;
+149 (3) For any violation by a persistent offender as defined in section 558.016, a person
+150 shall be sentenced to the maximum authorized term of imprisonment for a class B felony
+151 without the possibility of parole, probation, or conditional release;
+152 (4) For any violation which results in injury or death to another person, a person shall
+153 be sentenced to an authorized disposition for a class A felony.
+154 10. Any person knowingly aiding or abetting any other person in the violation of
+155 subdivision (9) of subsection 1 of this section shall be subject to the same penalty as that
+156 prescribed by this section for violations by other persons.
+157 11. Notwithstanding any other provision of law, no person who pleads guilty to or is
+158 found guilty of a felony violation of subsection 1 of this section shall receive a suspended
+159 imposition of sentence if such person has previously received a suspended imposition of
+160 sentence for any other firearms- or weapons-related felony offense.
+161 12. As used in this section "qualified retired peace officer" means an individual who:
+
+HB 345 6
+162 (1) Retired in good standing from service with a public agency as a peace officer,
+163 other than for reasons of mental instability;
+164 (2) Before such retirement, was authorized by law to engage in or supervise the
+165 prevention, detection, investigation, or prosecution of, or the incarceration of any person for,
+166 any violation of law, and had statutory powers of arrest;
+167 (3) Before such retirement, was regularly employed as a peace officer for an
+168 aggregate of fifteen years or more, or retired from service with such agency, after completing
+169 any applicable probationary period of such service, due to a service-connected disability, as
+170 determined by such agency;
+171 (4) Has a nonforfeitable right to benefits under the retirement plan of the agency if
+172 such a plan is available;
+173 (5) During the most recent twelve-month period, has met, at the expense of the
+174 individual, the standards for training and qualification for active peace officers to carry
+175 firearms;
+176 (6) Is not under the influence of alcohol or another intoxicating or hallucinatory drug
+177 or substance; and
+178 (7) Is not prohibited by federal law from receiving a firearm.
+179 13. The identification required by subdivision (1) of subsection 2 of this section is:
+180 (1) A photographic identification issued by the agency from which the individual
+181 retired from service as a peace officer that indicates that the individual has, not less recently
+182 than one year before the date the individual is carrying the concealed firearm, been tested or
+183 otherwise found by the agency to meet the standards established by the agency for training
+184 and qualification for active peace officers to carry a firearm of the same type as the concealed
+185 firearm; or
+186 (2) A photographic identification issued by the agency from which the individual
+187 retired from service as a peace officer; and
+188 (3) A certification issued by the state in which the individual resides that indicates
+189 that the individual has, not less recently than one year before the date the individual is
+190 carrying the concealed firearm, been tested or otherwise found by the state to meet the
+191 standards established by the state for training and qualification for active peace officers to
+192 carry a firearm of the same type as the concealed firearm.
+193 14. (1) The exemption provided for current and former state and local judges
+194 and current and former members of the general assembly under subdivisions (4), (6),
+195 and (12) of subsection 2 of this section shall apply immediately upon taking the oath of
+196 office as such a judge or member and shall continue for the judge's or member's lifetime
+197 regardless of retirement or any other form of termination of the duties of the office,
+198 subject to subdivisions (2) and (3) of this subsection.
+
+HB 345 7
+199 (2) Any person who is a current or former state or local judge or who is a
+200 current or former member of the general assembly shall not be required to obtain any
+201 concealed carry permit or endorsement or undergo any firearms safety training to
+202 qualify for the exemption described in this subsection, but such person shall forfeit the
+203 exemption upon any occurrence for which a Missouri lifetime concealed carry permit
+204 issued under sections 571.205 to 571.230 is required to be suspended or revoked under
+205 section 571.210. If forfeited due to an occurrence for which a Missouri lifetime
+206 concealed carry permit issued under sections 571.205 to 571.230 is required to be
+207 suspended under section 571.210, the forfeiture of the exemption shall last only for the
+208 period in which such suspension would be applicable, and such person's exemption shall
+209 be restored immediately upon any occurrence for which the concealed carry permit
+210 would be returned to good standing. If forfeited due to an occurrence for which a
+211 Missouri lifetime concealed carry permit issued under sections 571.205 to 571.230 is
+212 required to be revoked under section 571.210, the forfeiture of the exemption shall last
+213 only for the period in which such revocation would prevent issuance of any new
+214 concealed carry permit in this state, and such person's exemption shall be restored
+215 immediately upon any occurrence that would allow a person whose Missouri lifetime
+216 concealed carry permit has been revoked to qualify for the issuance of a new concealed
+217 carry permit in this state. A change in residence either inside or outside this state shall
+218 not affect the exemption.
+219 (3) Nothing in this subsection authorizes a person to possess a firearm who is
+220 prohibited from possessing a firearm under section 571.070 or under federal law.
+571.107. 1. A concealed carry permit issued pursuant to sections 571.101 to 571.121,
+2 a valid concealed carry endorsement issued prior to August 28, 2013, or a concealed carry
+3 endorsement or permit issued by another state or political subdivision of another state shall
+4 authorize the person in whose name the permit or endorsement is issued to carry concealed
+5 firearms on or about his or her person or vehicle throughout the state. No concealed carry
+6 permit issued pursuant to sections 571.101 to 571.121, valid concealed carry endorsement
+7 issued prior to August 28, 2013, or a concealed carry endorsement or permit issued by another
+8 state or political subdivision of another state shall authorize any person to carry concealed
+9 firearms into:
+10 (1) Any police, sheriff, or highway patrol office or station without the consent of the
+11 chief law enforcement officer in charge of that office or station. Possession of a firearm in a
+12 vehicle on the premises of the office or station shall not be a criminal offense so long as the
+13 firearm is not removed from the vehicle or brandished while the vehicle is on the premises;
+14 (2) Within twenty-five feet of any polling place on any election day. Possession of a
+15 firearm in a vehicle on the premises of the polling place shall not be a criminal offense so
+
+HB 345 8
+16 long as the firearm is not removed from the vehicle or brandished while the vehicle is on the
+17 premises;
+18 (3) The facility of any adult or juvenile detention or correctional institution, prison or
+19 jail. Possession of a firearm in a vehicle on the premises of any adult, juvenile detention, or
+20 correctional institution, prison or jail shall not be a criminal offense so long as the firearm is
+21 not removed from the vehicle or brandished while the vehicle is on the premises;
+22 (4) Any courthouse solely occupied by the circuit, appellate or supreme court, or any
+23 courtrooms, administrative offices, libraries or other rooms of any such court whether or not
+24 such court solely occupies the building in question. This subdivision shall also include, but
+25 not be limited to, any juvenile, family, drug, or other court offices, any room or office wherein
+26 any of the courts or offices listed in this subdivision are temporarily conducting any business
+27 within the jurisdiction of such courts or offices, and such other locations in such manner as
+28 may be specified by supreme court rule pursuant to subdivision (6) of this subsection.
+29 Nothing in this subdivision shall preclude those persons listed in subdivision (1) of subsection
+30 2 of section 571.030 while within their jurisdiction and on duty, those persons listed in
+31 subdivisions (2), (4), (5), (6), (7), and [(10)] (12) of subsection 2 of section 571.030, or such
+32 other persons who serve in a law enforcement capacity for a court as may be specified by
+33 supreme court rule pursuant to subdivision (6) of this subsection from carrying a concealed
+34 firearm within any of the areas described in this subdivision. Possession of a firearm in a
+35 vehicle on the premises of any of the areas listed in this subdivision shall not be a criminal
+36 offense so long as the firearm is not removed from the vehicle or brandished while the vehicle
+37 is on the premises;
+38 (5) Any meeting of the governing body of a unit of local government; or any meeting
+39 of the general assembly or a committee of the general assembly, except that nothing in this
+40 subdivision shall preclude a member of the body holding a valid concealed carry permit or
+41 endorsement from carrying a concealed firearm at a meeting of the body which he or she is a
+42 member. Possession of a firearm in a vehicle on the premises shall not be a criminal offense
+43 so long as the firearm is not removed from the vehicle or brandished while the vehicle is on
+44 the premises. Nothing in this subdivision shall preclude [a member of the general assembly,]
+45 a full-time employee of the general assembly employed under Section 17, Article III,
+46 Constitution of Missouri, legislative employees of the general assembly as determined under
+47 section 21.155, or statewide elected officials and their employees, holding a valid concealed
+48 carry permit or endorsement, or a current or former member of the general assembly with
+49 an active exemption as described in subsection 14 of section 571.030, regardless of
+50 whether the current or former member holds a valid concealed carry permit or
+51 endorsement, from carrying a concealed firearm in the state capitol building or at a meeting
+
+HB 345 9
+52 whether of the full body of a house of the general assembly or a committee thereof, that is
+53 held in the state capitol building;
+54 (6) The general assembly, supreme court, county or municipality may by rule,
+55 administrative regulation, or ordinance prohibit or limit the carrying of concealed firearms by
+56 permit or endorsement holders in that portion of a building owned, leased or controlled by
+57 that unit of government. Any portion of a building in which the carrying of concealed
+58 firearms is prohibited or limited shall be clearly identified by signs posted at the entrance to
+59 the restricted area. The statute, rule or ordinance shall exempt any building used for public
+60 housing by private persons, highways or rest areas, firing ranges, and private dwellings
+61 owned, leased, or controlled by that unit of government from any restriction on the carrying
+62 or possession of a firearm. The statute, rule or ordinance shall not specify any criminal
+63 penalty for its violation but may specify that persons violating the statute, rule or ordinance
+64 may be denied entrance to the building, ordered to leave the building and if employees of the
+65 unit of government, be subjected to disciplinary measures for violation of the provisions of
+66 the statute, rule or ordinance. The provisions of this subdivision shall not apply to any other
+67 unit of government;
+68 (7) Any establishment licensed to dispense intoxicating liquor for consumption on the
+69 premises, which portion is primarily devoted to that purpose, without the consent of the
+70 owner or manager. The provisions of this subdivision shall not apply to the licensee of said
+71 establishment. The provisions of this subdivision shall not apply to any bona fide restaurant
+72 open to the general public having dining facilities for not less than fifty persons and that
+73 receives at least fifty-one percent of its gross annual income from the dining facilities by the
+74 sale of food. This subdivision does not prohibit the possession of a firearm in a vehicle on the
+75 premises of the establishment and shall not be a criminal offense so long as the firearm is not
+76 removed from the vehicle or brandished while the vehicle is on the premises. Nothing in this
+77 subdivision authorizes any individual who has been issued a concealed carry permit or
+78 endorsement to possess any firearm while intoxicated;
+79 (8) Any area of an airport to which access is controlled by the inspection of persons
+80 and property. Possession of a firearm in a vehicle on the premises of the airport shall not be a
+81 criminal offense so long as the firearm is not removed from the vehicle or brandished while
+82 the vehicle is on the premises;
+83 (9) Any place where the carrying of a firearm is prohibited by federal law;
+84 (10) Any higher education institution or elementary or secondary school facility
+85 without the consent of the governing body of the higher education institution or a school
+86 official or the district school board, unless the person with the concealed carry endorsement or
+87 permit is a teacher or administrator of an elementary or secondary school who has been
+88 designated by his or her school district as a school protection officer and is carrying a firearm
+
+HB 345 10
+89 in a school within that district, in which case no consent is required. Possession of a firearm
+90 in a vehicle on the premises of any higher education institution or elementary or secondary
+91 school facility shall not be a criminal offense so long as the firearm is not removed from the
+92 vehicle or brandished while the vehicle is on the premises;
+93 (11) Any portion of a building used as a child care facility without the consent of the
+94 manager. Nothing in this subdivision shall prevent the operator of a child care facility in a
+95 family home from owning or possessing a firearm or a concealed carry permit or
+96 endorsement;
+97 (12) Any riverboat gambling operation accessible by the public without the consent
+98 of the owner or manager pursuant to rules promulgated by the gaming commission.
+99 Possession of a firearm in a vehicle on the premises of a riverboat gambling operation shall
+100 not be a criminal offense so long as the firearm is not removed from the vehicle or brandished
+101 while the vehicle is on the premises;
+102 (13) Any gated area of an amusement park. Possession of a firearm in a vehicle on
+103 the premises of the amusement park shall not be a criminal offense so long as the firearm is
+104 not removed from the vehicle or brandished while the vehicle is on the premises;
+105 (14) Any church or other place of religious worship without the consent of the
+106 minister or person or persons representing the religious organization that exercises control
+107 over the place of religious worship. Possession of a firearm in a vehicle on the premises shall
+108 not be a criminal offense so long as the firearm is not removed from the vehicle or brandished
+109 while the vehicle is on the premises;
+110 (15) Any private property whose owner has posted the premises as being off-limits to
+111 concealed firearms by means of one or more signs displayed in a conspicuous place of a
+112 minimum size of eleven inches by fourteen inches with the writing thereon in letters of not
+113 less than one inch. The owner, business or commercial lessee, manager of a private business
+114 enterprise, or any other organization, entity, or person may prohibit persons holding a
+115 concealed carry permit or endorsement from carrying concealed firearms on the premises and
+116 may prohibit employees, not authorized by the employer, holding a concealed carry permit or
+117 endorsement from carrying concealed firearms on the property of the employer. If the
+118 building or the premises are open to the public, the employer of the business enterprise shall
+119 post signs on or about the premises if carrying a concealed firearm is prohibited. Possession
+120 of a firearm in a vehicle on the premises shall not be a criminal offense so long as the firearm
+121 is not removed from the vehicle or brandished while the vehicle is on the premises. An
+122 employer may prohibit employees or other persons holding a concealed carry permit or
+123 endorsement from carrying a concealed firearm in vehicles owned by the employer;
+124 (16) Any sports arena or stadium with a seating capacity of five thousand or more.
+125 Possession of a firearm in a vehicle on the premises shall not be a criminal offense so long as
+
+HB 345 11
+126 the firearm is not removed from the vehicle or brandished while the vehicle is on the
+127 premises;
+128 (17) Any hospital accessible by the public. Possession of a firearm in a vehicle on the
+129 premises of a hospital shall not be a criminal offense so long as the firearm is not removed
+130 from the vehicle or brandished while the vehicle is on the premises.
+131 2. Carrying of a concealed firearm in a location specified in subdivisions (1) to (17)
+132 of subsection 1 of this section by any individual who holds a concealed carry permit issued
+133 pursuant to sections 571.101 to 571.121, or a concealed carry endorsement issued prior to
+134 August 28, 2013, shall not be a criminal act but may subject the person to denial to the
+135 premises or removal from the premises. If such person refuses to leave the premises and a
+136 peace officer is summoned, such person may be issued a citation for an amount not to exceed
+137 one hundred dollars for the first offense. If a second citation for a similar violation occurs
+138 within a six-month period, such person shall be fined an amount not to exceed two hundred
+139 dollars and his or her permit, and, if applicable, endorsement to carry concealed firearms shall
+140 be suspended for a period of one year. If a third citation for a similar violation is issued
+141 within one year of the first citation, such person shall be fined an amount not to exceed five
+142 hundred dollars and shall have his or her concealed carry permit, and, if applicable,
+143 endorsement revoked and such person shall not be eligible for a concealed carry permit for a
+144 period of three years. Upon conviction of charges arising from a citation issued pursuant to
+145 this subsection, the court shall notify the sheriff of the county which issued the concealed
+146 carry permit, or, if the person is a holder of a concealed carry endorsement issued prior to
+147 August 28, 2013, the court shall notify the sheriff of the county which issued the certificate of
+148 qualification for a concealed carry endorsement and the department of revenue. The sheriff
+149 shall suspend or revoke the concealed carry permit or, if applicable, the certificate of
+150 qualification for a concealed carry endorsement. If the person holds an endorsement, the
+151 department of revenue shall issue a notice of such suspension or revocation of the concealed
+152 carry endorsement and take action to remove the concealed carry endorsement from the
+153 individual's driving record. The director of revenue shall notify the licensee that he or she
+154 must apply for a new license pursuant to chapter 302 which does not contain such
+155 endorsement. The notice issued by the department of revenue shall be mailed to the last
+156 known address shown on the individual's driving record. The notice is deemed received three
+157 days after mailing.
+571.215. 1. A Missouri lifetime or extended concealed carry permit issued under
+2 sections 571.205 to 571.230 shall authorize the person in whose name the permit is issued to
+3 carry concealed firearms on or about his or her person or vehicle throughout the state. No
+4 Missouri lifetime or extended concealed carry permit shall authorize any person to carry
+5 concealed firearms into:
+
+HB 345 12
+6 (1) Any police, sheriff, or highway patrol office or station without the consent of the
+7 chief law enforcement officer in charge of that office or station. Possession of a firearm in a
+8 vehicle on the premises of the office or station shall not be a criminal offense so long as the
+9 firearm is not removed from the vehicle or brandished while the vehicle is on the premises;
+10 (2) Within twenty-five feet of any polling place on any election day. Possession of a
+11 firearm in a vehicle on the premises of the polling place shall not be a criminal offense so
+12 long as the firearm is not removed from the vehicle or brandished while the vehicle is on the
+13 premises;
+14 (3) The facility of any adult or juvenile detention or correctional institution, prison or
+15 jail. Possession of a firearm in a vehicle on the premises of any adult, juvenile detention, or
+16 correctional institution, prison or jail shall not be a criminal offense so long as the firearm is
+17 not removed from the vehicle or brandished while the vehicle is on the premises;
+18 (4) Any courthouse solely occupied by the circuit, appellate or supreme court, or any
+19 courtrooms, administrative offices, libraries, or other rooms of any such court whether or not
+20 such court solely occupies the building in question. This subdivision shall also include, but
+21 not be limited to, any juvenile, family, drug, or other court offices, any room or office wherein
+22 any of the courts or offices listed in this subdivision are temporarily conducting any business
+23 within the jurisdiction of such courts or offices, and such other locations in such manner as
+24 may be specified by supreme court rule under subdivision (6) of this subsection. Nothing in
+25 this subdivision shall preclude those persons listed in subdivision (1) of subsection 2 of
+26 section 571.030 while within their jurisdiction and on duty, those persons listed in
+27 subdivisions (2), (4), (5), (6), (7), and [(10)] (12) of subsection 2 of section 571.030, or such
+28 other persons who serve in a law enforcement capacity for a court as may be specified by
+29 supreme court rule under subdivision (6) of this subsection from carrying a concealed firearm
+30 within any of the areas described in this subdivision. Possession of a firearm in a vehicle on
+31 the premises of any of the areas listed in this subdivision shall not be a criminal offense so
+32 long as the firearm is not removed from the vehicle or brandished while the vehicle is on the
+33 premises;
+34 (5) Any meeting of the governing body of a unit of local government, or any meeting
+35 of the general assembly or a committee of the general assembly, except that nothing in this
+36 subdivision shall preclude a member of the body holding a valid Missouri lifetime or
+37 extended concealed carry permit from carrying a concealed firearm at a meeting of the body
+38 which he or she is a member. Possession of a firearm in a vehicle on the premises shall not be
+39 a criminal offense so long as the firearm is not removed from the vehicle or brandished while
+40 the vehicle is on the premises. Nothing in this subdivision shall preclude [a member of the
+41 general assembly,] a full-time employee of the general assembly employed under Section 17,
+42 Article III, Constitution of Missouri, legislative employees of the general assembly as
+
+HB 345 13
+43 determined under section 21.155, or statewide elected officials and their employees, holding a
+44 valid Missouri lifetime or extended concealed carry permit, or a current or former member
+45 of the general assembly with an active exemption as described in subsection 14 of section
+46 571.030, regardless of whether the current or former member holds a valid Missouri
+47 lifetime or extended concealed carry permit, from carrying a concealed firearm in the state
+48 capitol building or at a meeting whether of the full body of a house of the general assembly or
+49 a committee thereof, that is held in the state capitol building;
+50 (6) The general assembly, supreme court, county, or municipality may by rule,
+51 administrative regulation, or ordinance prohibit or limit the carrying of concealed firearms by
+52 permit holders in that portion of a building owned, leased, or controlled by that unit of
+53 government. Any portion of a building in which the carrying of concealed firearms is
+54 prohibited or limited shall be clearly identified by signs posted at the entrance to the restricted
+55 area. The statute, rule, or ordinance shall exempt any building used for public housing by
+56 private persons, highways or rest areas, firing ranges, and private dwellings owned, leased, or
+57 controlled by that unit of government from any restriction on the carrying or possession of a
+58 firearm. The statute, rule, or ordinance shall not specify any criminal penalty for its violation
+59 but may specify that persons violating the statute, rule, or ordinance may be denied entrance
+60 to the building, ordered to leave the building and if employees of the unit of government, be
+61 subjected to disciplinary measures for violation of the provisions of the statute, rule, or
+62 ordinance. The provisions of this subdivision shall not apply to any other unit of government;
+63 (7) Any establishment licensed to dispense intoxicating liquor for consumption on the
+64 premises, which portion is primarily devoted to that purpose, without the consent of the
+65 owner or manager. The provisions of this subdivision shall not apply to the licensee of said
+66 establishment. The provisions of this subdivision shall not apply to any bona fide restaurant
+67 open to the general public having dining facilities for not less than fifty persons and that
+68 receives at least fifty-one percent of its gross annual income from the dining facilities by the
+69 sale of food. This subdivision does not prohibit the possession of a firearm in a vehicle on the
+70 premises of the establishment and shall not be a criminal offense so long as the firearm is not
+71 removed from the vehicle or brandished while the vehicle is on the premises. Nothing in this
+72 subdivision authorizes any individual who has been issued a Missouri lifetime or extended
+73 concealed carry permit to possess any firearm while intoxicated;
+74 (8) Any area of an airport to which access is controlled by the inspection of persons
+75 and property. Possession of a firearm in a vehicle on the premises of the airport shall not be a
+76 criminal offense so long as the firearm is not removed from the vehicle or brandished while
+77 the vehicle is on the premises;
+78 (9) Any place where the carrying of a firearm is prohibited by federal law;
+
+HB 345 14
+79 (10) Any higher education institution or elementary or secondary school facility
+80 without the consent of the governing body of the higher education institution or a school
+81 official or the district school board, unless the person with the Missouri lifetime or extended
+82 concealed carry permit is a teacher or administrator of an elementary or secondary school
+83 who has been designated by his or her school district as a school protection officer and is
+84 carrying a firearm in a school within that district, in which case no consent is required.
+85 Possession of a firearm in a vehicle on the premises of any higher education institution or
+86 elementary or secondary school facility shall not be a criminal offense so long as the firearm
+87 is not removed from the vehicle or brandished while the vehicle is on the premises;
+88 (11) Any portion of a building used as a child care facility without the consent of the
+89 manager. Nothing in this subdivision shall prevent the operator of a child care facility in a
+90 family home from owning or possessing a firearm or a Missouri lifetime or extended
+91 concealed carry permit;
+92 (12) Any riverboat gambling operation accessible by the public without the consent
+93 of the owner or manager under rules promulgated by the gaming commission. Possession of
+94 a firearm in a vehicle on the premises of a riverboat gambling operation shall not be a
+95 criminal offense so long as the firearm is not removed from the vehicle or brandished while
+96 the vehicle is on the premises;
+97 (13) Any gated area of an amusement park. Possession of a firearm in a vehicle on
+98 the premises of the amusement park shall not be a criminal offense so long as the firearm is
+99 not removed from the vehicle or brandished while the vehicle is on the premises;
+100 (14) Any church or other place of religious worship without the consent of the
+101 minister or person or persons representing the religious organization that exercises control
+102 over the place of religious worship. Possession of a firearm in a vehicle on the premises shall
+103 not be a criminal offense so long as the firearm is not removed from the vehicle or brandished
+104 while the vehicle is on the premises;
+105 (15) Any private property whose owner has posted the premises as being off-limits to
+106 concealed firearms by means of one or more signs displayed in a conspicuous place of a
+107 minimum size of eleven inches by fourteen inches with the writing thereon in letters of not
+108 less than one inch. The owner, business or commercial lessee, manager of a private business
+109 enterprise, or any other organization, entity, or person may prohibit persons holding a
+110 Missouri lifetime or extended concealed carry permit from carrying concealed firearms on the
+111 premises and may prohibit employees, not authorized by the employer, holding a Missouri
+112 lifetime or extended concealed carry permit from carrying concealed firearms on the property
+113 of the employer. If the building or the premises are open to the public, the employer of the
+114 business enterprise shall post signs on or about the premises if carrying a concealed firearm is
+115 prohibited. Possession of a firearm in a vehicle on the premises shall not be a criminal
+
+HB 345 15
+116 offense so long as the firearm is not removed from the vehicle or brandished while the vehicle
+117 is on the premises. An employer may prohibit employees or other persons holding a Missouri
+118 lifetime or extended concealed carry permit from carrying a concealed firearm in vehicles
+119 owned by the employer;
+120 (16) Any sports arena or stadium with a seating capacity of five thousand or more.
+121 Possession of a firearm in a vehicle on the premises shall not be a criminal offense so long as
+122 the firearm is not removed from the vehicle or brandished while the vehicle is on the
+123 premises;
+124 (17) Any hospital accessible by the public. Possession of a firearm in a vehicle on the
+125 premises of a hospital shall not be a criminal offense so long as the firearm is not removed
+126 from the vehicle or brandished while the vehicle is on the premises.
+127 2. Carrying of a concealed firearm in a location specified in subdivisions (1) to (17)
+128 of subsection 1 of this section by any individual who holds a Missouri lifetime or extended
+129 concealed carry permit shall not be a criminal act but may subject the person to denial to the
+130 premises or removal from the premises. If such person refuses to leave the premises and a
+131 peace officer is summoned, such person may be issued a citation for an amount not to exceed
+132 one hundred dollars for the first offense. If a second citation for a similar violation occurs
+133 within a six-month period, such person shall be fined an amount not to exceed two hundred
+134 dollars and his or her permit to carry concealed firearms shall be suspended for a period of
+135 one year. If a third citation for a similar violation is issued within one year of the first
+136 citation, such person shall be fined an amount not to exceed five hundred dollars and shall
+137 have his or her Missouri lifetime or extended concealed carry permit revoked and such person
+138 shall not be eligible for a Missouri lifetime or extended concealed carry permit or a concealed
+139 carry permit issued under sections 571.101 to 571.121 for a period of three years. Upon
+140 conviction of charges arising from a citation issued under this subsection, the court shall
+141 notify the sheriff of the county which issued the Missouri lifetime or extended concealed
+142 carry permit. The sheriff shall suspend or revoke the Missouri lifetime or extended concealed
+143 carry permit.
+�

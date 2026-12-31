@@ -1,0 +1,38 @@
+Title: 
+Official Title: 
+Source: versions - 1173S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 309
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1173S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 67, RSMo, by adding thereto one new section relating to the expiration of ballot
+measures.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 67, RSMo, is amended by adding thereto
+2 one new section, to be known as section 67.5150, to read as
+3 follows:
+1 67.5150. 1. As used in this section, "question" means
+2 any ballot measure submitted to the qualified voters of a
+3 county or city not within a county by a petition of the
+4 qualified voters, which if adopted would authorize, but not
+5 require, the governing body of the county or city not within
+6 a county, to enact a particular law or ordinance.
+7 2. In any county or city not within a county in which
+8 a question has been submitted to the qualified voters of
+9 such county, if the question is approved by the minimum
+10 number of votes required by the law authorizing the petition
+11 but is not thereafter enacted by ordinance of the governing
+12 body of the county or city not within a county within thirty
+13 days of the day on which the results of the election at
+14 which the question was certified, then such question shall
+15 expire and not be eligible to become an ordinance.
+✓

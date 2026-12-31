@@ -1,0 +1,689 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 174
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE LOY.
+0259H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 161.097, 161.241, 167.227, 167.268, 167.340, 167.346, 167.645, and
+170.014, RSMo, and to enact in lieu thereof eight new sections relating to literacy of
+elementary school students.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 161.097, 161.241, 167.227, 167.268, 167.340, 167.346, 167.645,
+2 and 170.014, RSMo, are repealed and eight new sections enacted in lieu thereof, to be known
+3 as sections 161.097, 161.241, 167.227, 167.268, 167.340, 167.346, 167.645, and 170.014, to
+4 read as follows:
+161.097. 1. The state board of education shall establish standards and procedures by
+2 which it will evaluate all teacher training institutions in this state for the approval of teacher
+3 education programs. The state board of education shall not require teacher training
+4 institutions to meet national or regional accreditation as a part of its standards and procedures
+5 in making those evaluations, but it may accept such accreditations in lieu of such approval if
+6 standards and procedures set thereby are at least as stringent as those set by the board. The
+7 state board of education's standards and procedures for evaluating teacher training institutions
+8 shall equal or exceed those of national or regional accrediting associations.
+9 2. There is hereby established within the department of elementary and secondary
+10 education the "Missouri Advisory Board for Educator Preparation", hereinafter referred to as
+11 "MABEP". The MABEP shall advise the state board of education and the coordinating board
+12 for higher education regarding matters of mutual interest in the area of quality educator
+13 preparation programs in Missouri. The advisory board shall include at least three active
+14 elementary or secondary classroom teachers and at least three faculty members within
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 174 2
+15 approved educator preparation programs. The classroom teacher members shall be selected
+16 to represent various regions of the state and districts of different sizes. The faculty
+17 representatives shall represent institutions from various regions of the state and sizes of
+18 programs. The advisory board shall hold regular meetings that allow members to share needs
+19 and concerns and plan strategies to enhance teacher preparation.
+20 3. Upon approval by the state board of education of the teacher education program at
+21 a particular teacher training institution, any person who graduates from that program, and
+22 who meets other requirements which the state board of education shall prescribe by rule,
+23 regulation and statute shall be granted a certificate or license to teach in the public schools of
+24 this state. However, no such rule or regulation shall require that the program from which the
+25 person graduates be accredited by any national or regional accreditation association.
+26 4. The state board of education shall, in consultation with MABEP, align literacy and
+27 reading instruction coursework for teacher education programs, educator preparation
+28 programs, and alternative certification or preparation pathways approved by the state
+29 board of education in early childhood, kindergarten to fifth grade elementary teacher
+30 certification, middle school communication arts, high school communication arts, and all
+31 reading and special education certificates to include the following:
+32 (1) Teacher candidates shall receive classroom and clinical training in:
+33 (a) The core components of reading, including phonemic awareness, phonics, fluency,
+34 comprehension, morphology, syntax, and vocabulary;
+35 (b) Oral and written language development; and
+36 (c) Identification of reading deficiencies, dyslexia, and other language difficulties;
+37 (2) Teacher candidates shall also have training on:
+38 (a) The selection and use of high-quality reading curricula and instructional
+39 materials that do not include the three-cueing system as defined in section 170.014 as an
+40 instructional strategy for decoding or word reading;
+41 (b) The administration and interpretation of assessments;
+42 (c) How to translate assessment results into effective practice in the classroom
+43 specific to the needs of students; and
+44 (d) Additional best practices in the field of literacy instruction as recommended by
+45 the literacy advisory council pursuant to section 186.080.
+46
+47 Educator preparation programs shall not include instruction in, or endorsement of, the
+48 three-cueing system as defined in section 170.014 as an instructional strategy for
+49 decoding or word reading.
+50 5. Beginning July 1, 2028, the department of elementary and secondary
+51 education shall annually review and publicly report on whether the educator
+
+HB 174 3
+52 preparation programs and alternative certifications on preparation pathways are in
+53 compliance with subsection 4 of this section. The review shall include an evaluation of
+54 whether instruction is grounded in the components of evidence-based reading
+55 instruction, such as phonological awareness, phonics, fluency, vocabulary,
+56 comprehension, morphology, syntax, and semantics. The review shall also include an
+57 evaluation of whether prohibited practices, including three-cueing as defined in section
+58 170.014, are excluded from coursework. Educator preparation programs not in
+59 compliance with subsection 4 of this section shall not be approved to certify new
+60 teachers.
+61 6. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+62 created under the authority delegated in this section shall become effective only if it complies
+63 with and is subject to all of the provisions of chapter 536 and, if applicable, section 536.028.
+64 This section and chapter 536 are nonseverable and if any of the powers vested with the
+65 general assembly pursuant to chapter 536 to review, to delay the effective date, or to
+66 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+67 rulemaking authority and any rule proposed or adopted after August 28, 2014, shall be invalid
+68 and void.
+161.241. 1. The state board of education, in collaboration with the coordinating
+2 board for higher education and the commissioner's advisory council under section 186.080,
+3 shall develop a plan to establish a comprehensive system of services for reading instruction
+4 and reading intervention.
+5 2. The state board of education shall establish and periodically update a statewide
+6 literacy plan that supports high quality, evidence-based reading instruction and reading
+7 intervention for all students.
+8 3. The state board of education shall create an office of literacy. The commissioner of
+9 education shall coordinate staff with roles relating to literacy and align staff work around
+10 supporting best practices in reading instruction and reading intervention.
+11 4. The state board of education shall align literacy and reading instruction coursework
+12 for teacher education programs as required under subsection 4 of section 161.097.
+13 5. Subject to appropriation, the department of elementary and secondary education
+14 shall recruit and employ quality teacher trainers with expertise in reading instruction and
+15 provide opportunities for evidence-based professional development in reading instruction and
+16 reading intervention available for all active teachers.
+17 6. The department shall maintain and publish data on reading outcomes, provided that
+18 the report shall not include individually identifiable student data.
+19 7. (1) The department shall publish criteria and examples to help districts and schools
+20 select and use evidence-based reading curricula [and], instructional materials, and
+
+HB 174 4
+21 intervention programs. Additionally, the department shall publish a list of curricula and
+22 instructional materials that ensure instruction is explicit, systematic, diagnostic, and based
+23 on phonological awareness, phonics, fluency, vocabulary, comprehension, morphology,
+24 syntax, and semantics. This shall be a resource to districts and charter schools.
+25 (2) The criteria, examples, and list published under this section shall be
+26 consistent with section 170.014 and shall include guidance on selecting and using
+27 reading curricula, instructional materials, and intervention programs that do not rely
+28 primarily on the three-cueing system or visual memory as strategies for teaching word
+29 reading, decoding, or encoding.
+30 8. The department shall provide online tools and training for active teachers on
+31 evidence-based reading instruction and reading intervention.
+32 9. The department shall develop and publish guidance to assist school districts
+33 and charter schools in implementing sections 167.268, 167.645, and 170.014. Such
+34 guidance may include, but shall not be limited to:
+35 (1) Criteria for identifying reading deficiencies based on state-approved reading
+36 assessments;
+37 (2) Guidance for developing, implementing, and updating reading success plans;
+38 (3) Guidance on selecting and implementing reading interventions and supports
+39 aligned with evidence-based reading instruction;
+40 (4) Guidance on progress monitoring and determining when a reading deficiency
+41 has been remedied;
+42 (5) Guidance on parent and guardian notification and communication;
+43 (6) Guidance on summer reading intervention under sections 167.227 and
+44 167.645;
+45 (7) Guidance on retest opportunities or alternative reading assessments
+46 approved by the department for purposes of section 167.645;
+47 (8) Guidance on implementation of good cause exemptions under section
+48 167.645;
+49 (9) Guidance on professional development and training aligned with evidence-
+50 based reading instruction and reading intervention; and
+51 (10) Guidance on communicating the requirements of section 167.645 to parents,
+52 guardians, educators, and the public as an early identification and intervention
+53 framework.
+54 10. There is hereby created in the state treasury the "Evidence-based Reading
+55 Instruction Program Fund". The fund shall be administered by the department and used to
+56 reimburse school districts and charter schools for efforts to improve student literacy,
+57 including, but not limited to: initiatives that provide optional training and materials to
+
+HB 174 5
+58 teachers regarding best practices in reading pedagogies and evidence-based reading
+59 instruction and intervention; resources for parents and guardians to assist them in teaching
+60 their children to read; funding for reading tutoring programs outside of regular school hours;
+61 funding for reading interventions and supports provided through reading success plans
+62 under section 167.645; funding for state-approved reading assessments, diagnostic
+63 assessments, or progress-monitoring tools; stipends for teachers who undergo additional
+64 training in reading instruction or reading intervention, which may also count toward
+65 professional development requirements; and funding for summer reading programs or
+66 summer reading intervention under sections 167.227 and 167.645. The fund shall consist
+67 of moneys appropriated annually by the general assembly from general revenue to such fund,
+68 any moneys paid into the state treasury and required by law to be credited to such fund, and
+69 any gifts, bequests, or donations to such fund. The fund shall be kept separate and apart from
+70 all other moneys in the state treasury and shall be paid out by the state treasurer pursuant to
+71 chapter 33. Notwithstanding the provisions of section 33.080 to the contrary, moneys in the
+72 fund at the end of the biennium shall not be transferred to the credit of the general revenue
+73 fund. All interest and moneys earned on the fund shall be credited to the fund.
+167.227. 1. A pupil may attend a summer school program in a public school district
+2 other than his or her district of residence if accepted by the district offering the program.
+3 Such summer programs may be advanced, academic or remedial programs, including
+4 summer reading intervention provided under section 167.645, but shall not include those
+5 programs funded wholly by federal moneys. No pupil shall attend summer school classes in
+6 more than one district during any one summer, except as otherwise provided by the
+7 department of elementary and secondary education for purposes of summer reading
+8 intervention provided under section 167.645.
+9 2. For purposes of funding summer school programs, each district shall either
+10 consider all nonresident students residents for purposes of receiving state aid or consider all
+11 nonresident students nonresidents for purposes of collecting tuition. Any pupil attending a
+12 summer school program in a public school district other than his or her district of residence
+13 shall for purposes of state aid for the summer term be considered a resident of the district in
+14 which he or she is attending.
+15 3. Any public school district may cooperate with other public school districts or
+16 charter schools to make optimum use of faculty and resources in providing summer school
+17 options for pupils in all districts. Nothing in this section shall prohibit schools from
+18 establishing contractual services for certain summer school students, including summer
+19 reading intervention provided under section 167.645.
+
+HB 174 6
+20 4. A school district or charter school may provide summer reading intervention
+21 under section 167.645 directly or through cooperation with one or more public school
+22 districts or charter schools.
+23 5. Summer reading intervention provided under section 167.645 shall be
+24 designed primarily to remediate a student's identified area or areas of reading
+25 deficiency and shall be distinct from general summer school. Such intervention may be
+26 offered in conjunction with an existing summer school program if the reading
+27 intervention component satisfies the requirements of this section and section 167.645.
+28 6. Summer reading intervention provided under section 167.645 shall include, at
+29 a minimum:
+30 (1) At least sixty hours of evidence-based reading instruction and reading
+31 intervention unless the department approves an alternative duration based on a
+32 student's reading success plan or the structure of the approved program;
+33 (2) Direct, explicit, systematic, and diagnostic instruction designed to remediate
+34 the student's identified area or areas of reading deficiency;
+35 (3) A targeted small group or an individual reading intervention based on
+36 student need;
+37 (4) Instruction and intervention in phonemic awareness, phonics, fluency,
+38 vocabulary, comprehension, morphology, syntax, oral language, or other reading skills
+39 identified through assessment or progress monitoring, as applicable;
+40 (5) Administration of a state-approved reading assessment or progress-
+41 monitoring tool at the beginning and end of the summer reading intervention to
+42 measure student progress;
+43 (6) Personnel trained in evidence-based reading instruction, which may include
+44 a teacher, reading specialist, interventionist, tutor, or other personnel meeting criteria
+45 established by the department;
+46 (7) Progress monitoring during the summer reading intervention and
+47 adjustment of instruction based on student response; and
+48 (8) Compliance with section 170.014.
+49 7. The department shall establish guidance for summer reading interventions
+50 under this section, including minimum expectations for instructional content, personnel
+51 qualifications, provider approval, assessment administration, progress monitoring,
+52 retest administration, and documentation of student participation and progress.
+167.268. 1. (1) Each school district and charter school shall have on file a policy for
+2 reading success plans. Each school district and charter school shall provide all parents and
+3 guardians of students, including parents of students who are identified as having a
+
+HB 174 7
+4 [substantial] reading deficiency [in reading] under subsection 1 of section 167.645, with
+5 suggestions for regular parent-guided home reading.
+6 (2) Each policy for reading success plans shall be consistent with section 167.645
+7 and shall describe how the school district or charter school identifies students with
+8 reading deficiencies, develops and implements reading success plans, provides reading
+9 interventions and supports, monitors student progress, communicates with parents and
+10 guardians, and determines when a reading deficiency has been remedied.
+11 2. The department of elementary and secondary education shall develop guidelines to
+12 assist districts and charter schools in formulating policies for reading success plans. Such
+13 guidelines may include, but are not limited to, measures of reading proficiency, strategies for
+14 addressing reading deficiencies, timelines for measuring pupil improvement in reading, [and]
+15 information on screening of dyslexia, guidance on reading interventions and supports,
+16 progress monitoring, parent and guardian communication, dyslexia-specific instruction,
+17 and alignment with the requirements of sections 167.645 and 170.014. Such guidelines
+18 may also identify performance levels for pupils identified as handicapped or severely
+19 handicapped and conditions under which such pupils may be exempt from the provisions of
+20 this section and section 167.645.
+21 3. Each school district and charter school shall provide [intensive reading instruction]
+22 reading interventions and supports to students as provided in section 167.645.
+167.340. 1. The provisions of sections 167.340 to 167.346 shall be known and may
+2 be cited as the "Read to be Ready Program".
+3 2. Beginning July 1, 2000, if a school district provides reading improvement
+4 instruction for students in kindergarten through third grade who do not meet the district's
+5 objectives for reading as demonstrated by performance on the district's chosen methods of
+6 reading assessment or who are identified as having a reading deficiency under section
+7 167.645, such students who receive reading improvement instruction pursuant to this
+8 subsection may be counted for additional average daily attendance for state school aid during
+9 their reading improvement instruction time if such time falls outside normal school hours.
+10 3. Reading improvement instruction may take the form of summer [school] reading
+11 intervention under section 167.227, provided that the summer [school instruction] reading
+12 intervention addresses the reading deficiency, additional hours of instruction or such other
+13 methods as the district may select including, but not limited to, smaller class sizes, additional
+14 resources including computers, reading specialists, teacher and administrator training,
+15 tutoring, phonics instruction, evidence-based reading instruction and intervention aligned
+16 with section 170.014, and use of parents and volunteers.
+167.346. 1. The state board of education shall develop and periodically updatea list
+2 of recommended reading assessments for kindergarten through grade three pupils [by July 1,
+
+HB 174 8
+3 2000]. Such assessments shall have a demonstrated effectiveness based on research. The list
+4 shall incorporate a variety of methods and may also include reading improvement programs
+5 and progress-monitoring tools. The list shall serve as a guideline for districts choosing
+6 reading improvement assessment and instructional methods pursuant to the grant program
+7 established in section 167.343 and for school districts and charter schools selecting state-
+8 approved reading assessments under section 167.645. Districts are not required to use a
+9 reading assessment from the list developed pursuant to this section unless otherise required
+10 under section 167.645. The department shall review the results of the grants, reading
+11 assessment data, and other implementation data reported under section 167.645 and
+12 determine which reading instruction programs, reading interventions, assessments, and
+13 progress-monitoring tools have been particularly effective and use this information to
+14 update its initial list.
+15 2. The state board of education shall develop guidelines to apply reading assessment
+16 results to instructional programs, reading success plans, reading interventions, progress
+17 monitoring, and the training of teachers and administrators in assisting pupils identified as
+18 reading below grade level or as having a reading deficiency under section 167.645.
+19 3. The department of elementary and secondary education shall adopt rules to
+20 implement the provisions of sections 167.340 to 167.346 and may adopt rules or guidance
+21 necessary to align the reading assessments, reading improvement instruction, and
+22 reading interventions under sections 167.340 to 167.346 with the requirements of
+23 sections 167.268, 167.645, and 170.014.
+24 4. Any rule or portion of a rule, as that term is defined in section 536.010, that is
+25 created under the authority delegated in this section shall become effective only if it complies
+26 with and is subject to all of the provisions of chapter 536 and, if applicable, section 536.028.
+27 This section and chapter 536 are nonseverable and if any of the powers vested with the
+28 general assembly pursuant to chapter 536 to review, to delay the effective date or to
+29 disapprove and annul a rule are subsequently held unconstitutional, then the grant of
+30 rulemaking authority and any rule proposed or adopted after August 28, 1999, shall be invalid
+31 and void.
+167.645. 1. (1) Each school district and charter school shall assess all students
+2 enrolled in kindergarten through grade three [at the beginning and end of each school year]
+3 during three annual administration windows established by the department of
+4 elementary and secondary education for their level of reading or reading readiness on
+5 state-approved reading assessments. Additionally, all school districts and charter schools
+6 shall assess any newly enrolled student in grades one through five for their level of reading or
+7 reading readiness on a reading assessment from the state-approved list. [At the beginning of
+8 the school year,] Each school district and charter school shall provide a reading success plan
+
+HB 174 9
+9 to any student who is identified through an assessment administered under this
+10 subsection or through teacher observation as a student who:
+11 [(1)] (a) Exhibits a [substantial deficiency in] reading deficiency which creates a
+12 barrier to the child's progress learning to read. The identification of such deficiency may be
+13 based upon the most recent assessments or teacher observation; or
+14 [(2)] (b) Has been identified as being at risk of dyslexia in the statewide dyslexia
+15 screening or has a formal diagnosis of dyslexia.
+16 2. (1) The assessments required under subsection 1 of this section shall be used
+17 for the purposes of identifying students with a reading deficiency, notifying parents and
+18 guardians, informing instruction and intervention, monitoring student progress, and
+19 determining whether a student continues to need a reading success plan.
+20 (2) For the purposes of this section, [a substantial reading deficiency shall refer to a
+21 student who is one or more grade level or levels behind in reading or reading readiness] a
+22 reading deficiency shall refer to a student's performance on a state-approved reading
+23 assessment administered under subsection 1 of this section that is below the level
+24 established by the department of elementary and secondary education for grade-level
+25 reading expectations; provided that nothing in this section shall be interpreted to prevent a
+26 school district or charter school from offering a reading success plan to any student based on
+27 an assessment completed [at the start and end of the school year] during the three
+28 administration windows established under subsection 1 of this section or based on
+29 teacher observation.
+30 (3) For any student entering the school district or charter school after the start of the
+31 school year, such student shall be assessed within thirty school days after enrollment and
+32 shall beprovided a reading success plan in the event the student has been identified as having
+33 a [substantial] reading deficiency based on the student's most recent assessment or otherwise
+34 being identified through teacher observation. The student's reading proficiency shall be
+35 reassessed by reading assessments on the state-approved list. The student shall continue to be
+36 provided with intensive reading instruction under a reading success plan until the reading
+37 deficiency is remedied.
+38 (4) A reading success plan required under this subsection shall be developed or
+39 updated and reading interventions shall begin as soon as practicable but no later than
+40 fifteen school days after the student is identified as having a reading deficiency or as
+41 being at risk of dyslexia.
+42 [2.] 3. (1) The district or charter school shall notify the parent or guardian of any
+43 student in kindergarten through grade three who exhibits a [substantial deficiency in] reading
+44 deficiency, as described in subsection [1] 2 of this section, [at least annually] in writing and
+45 within fifteen days after assessment results are available to the district or charter school,
+
+HB 174 10
+46 and in an appropriate, alternative manner for the parent or other guardian if necessary, of the
+47 following:
+48 [(1)] (a) That the child has been identified as having a [substantial deficiency in]
+49 reading deficiency;
+50 [(2)] (b) A description of the services currently provided to the child;
+51 [(3)] (c) A description of the proposed supplemental instructional services and
+52 supports that the school district or charter school will provide to the child that are designed
+53 to remediate the identified area of reading deficiency. For students identified as being at risk
+54 of dyslexia or those that have a diagnosis of dyslexia the district or charter school shall
+55 provide an explanation that the instruction that will be used to teach the child reading shall be
+56 explicit, systematic, and diagnostic and based on phonological awareness, phonics, fluency,
+57 vocabulary, comprehension, morphology, syntax, and semantics;
+58 [(4)] (d) Strategies for parents and guardians to use in helping the child succeed in
+59 reading proficiency, including but not limited to the promotion of parent-guided home
+60 reading; and
+61 (e) An explanation of the reading success plan, the intervention strategies that
+62 will be used, and how the student's progress will be monitored.
+63 (2) Each school district and charter school shall provide the parent or guardian
+64 of each student in kindergarten through grade three with a plain language notice of the
+65 student's reading assessment results at least two times each school year. Such notice
+66 shall identify whether the student is meeting grade-level reading expectations based on
+67 the assessments administered under subsection 1 of this section and shall be provided in
+68 a form and manner consistent with a template developed by the department of
+69 elementary and secondary education.
+70 (3) For any student who is identified as having a reading deficiency, the notice
+71 required under this subsection shall include a plain language statement that if the
+72 student's reading deficiency is not remedied before the end of grade three the student
+73 may be at risk of not meeting the reading level required for promotion to grade four
+74 under subsection 5 of this section.
+75 (4) Notice under this subsection may be provided by mail, email, text message,
+76 parent portal, in-person meeting, or other documented method of communication used
+77 by the school district or charter school.
+78 (5) In addition to any notice previously provided under subdivision (3) of this
+79 subsection, a school district or charter school shall offer the parent or guardian an
+80 opportunity to meet with school staff to discuss the student's reading assessment results,
+81 reading success plan, and intervention strategies. The provision of reading intervention
+
+HB 174 11
+82 shall not be delayed because a parent or guardian does not attend a meeting or sign
+83 documentation acknowledging receipt of the notice.
+84 [3.] 4. (1) If the school district or charter school provides a summer reading program
+85 under this section, the district or charter school shall notify the parent or guardian of each
+86 student who exhibits a [substantial deficiency in] reading deficiency of the opportunity to
+87 attend the summer reading program.
+88 (2) A school district or charter school may provide summer reading intervention
+89 under section 167.227 to a student who exhibits a reading deficiency, including a student
+90 identified for retention under subsection 5 of this section. Summer reading intervention
+91 may be offered through an existing summer school program or through cooperation
+92 with one or more school districts or charter schools as provided in section 167.227.
+93 Nothing in this subdivision shall require a school district or charter school to operate a
+94 summer school program or summer reading intervention.
+95 (3) If a school district or charter school provides summer reading intervention
+96 under this subsection, such intervention shall be designed to remediate the student's
+97 identified area or areas of reading deficiency and shall comply with sections 167.227 and
+98 170.014. A student identified for retention under subsection 5 of this section may be
+99 promoted to grade four if the student demonstrates that the reading deficiency has been
+100 remedied on a retest opportunity or alternative reading assessment approved by the
+101 department of elementary and secondary education.
+102 [4.] 5. (1) Beginning in the 2029-30 school year and continuing in all subsequent
+103 school years, if a student has a [substantial] reading deficiency at the end of third grade, [the
+104 student's parent or guardian and appropriate school staff shall discuss whether the student
+105 should be retained in grade level, based on a consideration of all relevant factors, including
+106 the reading deficiency, the student's progress in other subject areas, and the student's overall
+107 intellectual, physical, emotional, and social development. A decision to promote or retain a
+108 student with a substantial reading deficiency at the end of grade three shall be made only after
+109 direct personal consultation with the student's parent or guardian and after the formulation of
+110 a specific plan of action to remedy the student's reading deficiency] as assessed by the
+111 reading portion of the statewide English language arts assessment for grade three or
+112 another state-approved reading assessment designated by the department of elementary
+113 and secondary education for purposes of this subsection, the student shall not be
+114 promoted to grade four unless:
+115 (a) The student demonstrates reading proficiency by achieving a score at or
+116 above a minimum cut score established by the department of elementary and secondary
+117 education and approved by the state board of education on the applicable assessment
+118 described in this subdivision;
+
+HB 174 12
+119 (b) The student demonstrates that the reading deficiency has been remedied
+120 through a retest opportunity or alternative reading assessment approved by the
+121 department under subdivision (2) of this subsection; or
+122 (c) The student qualifies for a good cause exemption under subsection 6 of this
+123 section.
+124 (2) A student identified for retention under subdivision (1) of this subsection
+125 may be promoted to grade four if the student demonstrates that the reading deficiency
+126 has been remedied on an alternative reading assessment or retest opportunity approved
+127 by the department and administered after the student has had access to summer reading
+128 intervention under subsection 4 of this section. For purposes of this subsection, a "retest
+129 opportunity" or "alternative reading assessment" shall mean a department-approved
+130 assessment or assessment opportunity that measures grade three reading skills, is
+131 aligned to the state’s reading standards, and is administered in a manner and time
+132 frame established by the department. The department shall identify or approve such
+133 retest opportunities or alternative reading assessments and shall establish guidance for
+134 their administration.
+135 (3) A school district or charter school shall provide written notice to the parent
+136 or guardian of any student identified for retention under this subsection. Such notice
+137 shall include:
+138 (a) That the student has not demonstrated the reading level required for
+139 promotion to grade four;
+140 (b) The assessment results on which the retention determination is based;
+141 (c) The retest opportunity available to the student;
+142 (d) The good cause exemptions available under subsection 6 of this section; and
+143 (e) The reading interventions and supports that shall be provided to the student
+144 before a final promotion or retention decision is made.
+145 (4) Nothing in this subsection shall delay or limit the provision of reading
+146 intervention required under this section.
+147 6. A student may be promoted to grade four despite being identified for
+148 retention under subsection 5 of this section if the student qualifies for a good cause
+149 exemption. Good cause exemptions shall be limited to the following:
+150 (1) Students with disabilities who have an approved individualized education
+151 plan developed under the federal Individuals with Disabilities Education Act (IDEA), 20
+152 U.S.C. Section 1401, et seq., as amended, that indicates participation in the statewide
+153 assessment program is not appropriate, consistent with state and federal law;
+154 (2) Students with disabilities who participate in the statewide summative English
+155 language arts assessment and who have either of the following plans reflecting that the
+
+HB 174 13
+156 student has received intensive reading intervention for more than two years but still has
+157 a reading deficiency:
+158 (a) An approved individualized education plan developed under the federal
+159 Individuals with Disabilities Education Act (IDEA), 20 U.S.C. Section 1401, et seq., as
+160 amended; or
+161 (b) A 504 plan created under Section 504 of the federal Rehabilitation Act of
+162 1973, 29 U.S.C. Section 794, as amended;
+163 (3) Students identified as English language learners who have had fewer than
+164 two years of instruction in an English language learner program; and
+165 (4) Students who have already been retained at least once in kindergarten
+166 through grade three.
+167 7. Requests for a good cause exemption shall be made in accordance with the
+168 following requirements:
+169 (1) Documentation shall be submitted from the student's teacher to the school
+170 principal indicating that promotion of the student is appropriate. Such documentation
+171 shall consist only of the good cause exemption being requested and the existing reading
+172 success plan or individualized education plan, as applicable;
+173 (2) The school principal shall review and discuss the recommendation with the
+174 student's teacher and parent or guardian and make the determination as to whether the
+175 student qualifies for one of the good cause exemptions described in subsection 6 of this
+176 section;
+177 (3) If the school principal determines that the student is eligible for one of the
+178 good cause exemptions based on the documentation provided, the school principal shall
+179 make such recommendation in writing to the superintendent of the school district or the
+180 chief administrative officer of the charter school; and
+181 (4) The superintendent of the school district or chief administrative officer of the
+182 charter school shall accept or reject the recommendation in writing.
+183 [5.] 8. Each school district or charter school shall do all of the following:
+184 (1) Provide students who are identified as having a [substantial deficiency in] reading
+185 deficiency under subsection 1 of this section, have been identified as being at risk of dyslexia
+186 in the statewide dyslexia screening, or have a formal diagnosis of dyslexia with [intensive
+187 instructional services] reading interventions and supports specified in a reading success
+188 plan, as appropriate according to student need, free of charge, to remediate the identified areas
+189 of reading deficiency, including additional scientific, evidence-based reading instruction and
+190 other strategies prescribed by the school district or charter school which may include but are
+191 not limited to the following:
+192 (a) Small group or individual instruction;
+
+HB 174 14
+193 (b) Reduced teacher-student ratios;
+194 (c) More frequent progress monitoring;
+195 (d) Tutoring or mentoring;
+196 (e) Extended school day, week, or year; [and]
+197 (f) Summer reading programs;
+198 (g) Summer reading intervention or other intensive reading intervention
+199 opportunities for students identified for retention under subsection 5 of this section; and
+200 (h) Other evidence-based reading interventions approved or recommended by
+201 the department.
+202
+203 The reading interventions and supports provided under this subdivision shall be aligned
+204 with the student's reading success plan, shall be based on the student's identified
+205 reading skill needs, shall include progress monitoring, and shall comply with section
+206 170.014.
+207 (2) For any student with a formal diagnosis of dyslexia or for a student who was
+208 found to be at risk of dyslexia in the statewide dyslexia screening, the school district or
+209 charter school shall provide evidence-based reading instruction that addresses phonology,
+210 sound-symbol association, syllable instruction, morphology, syntax, and semantics provided
+211 through systematic, cumulative, explicit, and diagnostic methods;
+212 (3) At regular intervals, but no less than four times per year in a manner that reflects
+213 progress through each school term, notify the parent or guardian of academic and other
+214 progress being made by the student and give the parent or guardian other useful information;
+215 (4) In addition to required reading enhancement and acceleration strategies, provide
+216 all parents of students, including parents of students who are identified as having a
+217 [substantial deficiency in] reading deficiency under subsection 1 of this section, with a plan
+218 that includes suggestions for regular parent-guided home reading.
+219 [6.] 9. Each school district and charter school shall ensure that [intensive reading
+220 instruction through a reading development initiative shall be] reading interventions are
+221 provided to each student in kindergarten through grade five [student] who is assessed as
+222 exhibiting a [substantial deficiency in] reading deficiency. [In addition to the requirements
+223 otherwise provided, such instruction shall also comply with all of the following criteria] Such
+224 reading interventions shall be provided through the student's reading success plan and
+225 shall:
+226 (1) Be [provided to all kindergarten through grade five students who exhibit a
+227 substantial deficiency in reading under this section. The assessments shall measure phonemic
+228 awareness, phonics, fluency, vocabulary, and comprehension] designed to remediate the
+229 student's identified area or areas of reading deficiency;
+
+HB 174 15
+230 (2) Be provided during regular school hours, except that additional reading
+231 interventions may also be provided before or after school, during the summer, or during
+232 other times outside the regular school day;
+233 (3) [Provide a reading curriculum that meets the requirements of section 170.014,
+234 and at a minimum has the following specifications:
+235 (a) Assists students assessed as exhibiting a substantial deficiency in reading to
+236 develop the skills to read at grade level;
+237 (b) Provides skill development in phonemic awareness, phonics, fluency, vocabulary,
+238 and comprehension;
+239 (c) Includes] Use evidence-based reading instructions and comply with section
+240 170.014;
+241 (6) Provide instruction and support in the reading skills identified as a deficient,
+242 which may include phonemic awareness, phonics, fluency, vocabulary, comprehension,
+243 morphology, syntax, oral language, or other reading skills identified through assessment
+244 of progress monitoring;
+245 (7) Include a scientifically based and reliable assessment or progress-monitoring
+246 tool;
+247 [(d) Provides] (8) Provide initial and ongoing analysis of each student's reading
+248 progress; [and
+249 (e) Provides a curriculum in core academic subjects to assist the student in
+250 maintaining or meeting proficiency levels for the appropriate grade in all academic subjects]
+251 (9) Be adjusted as necessary based on the student's progress and response to
+252 intervention; and
+253 (10) Be implemented in a manner that allows the student to maintain access to
+254 instruction in core academic subjects.
+255 10. Any student retained in grade three under this section shall continue to
+256 receive reading interventions and supports through a reading success plan during the
+257 retained year. Such reading interventions and supports shall be designed to remediate
+258 the student's identified area or areas of reading deficiency and shall include, as
+259 appropriate:
+260 (1) Evidence-based reading instruction that complies with section 170.014;
+261 (2) Explicit, systematic, and diagnostic instruction in the student's identified
+262 area or areas of reading deficiency;
+263 (3) Small group or individual reading intervention;
+264 (4) More frequent progress monitoring;
+265 (5) Adjustment of instruction based on the student's progress and response to
+266 intervention; and
+
+HB 174 16
+267 (6) Regular communication with the student's parent or guardian regarding the
+268 student's progress.
+269
+270 Any student promoted to grade four through a good cause exemption under subsection
+271 6 of this section or through a retest opportunity or alternative reading assessment
+272 approved by the department shall continue to receive reading interventions and
+273 supports through a reading success plan until the student's reading deficiency is
+274 remedied.
+275 [7. School districts and charter schools shall report to the department the specific
+276 intensive reading interventions and supports implemented by the school district or charter
+277 school pursuant to this section as well as the reading assessment data collected for grades
+278 kindergarten through five. The department shall annually prescribe the components of
+279 required or requested reports] 11. (1) Each school district and charter school shall
+280 annually report to the department of elementary and secondary education, in a form
+281 and manner determined by the department, information regarding implementation of
+282 the state’s early literacy, reading intervention, and retention requirements.
+283 (2) The report shall include, at a minimum, the following information for the
+284 prior school year, disaggregated by grade level for kindergarten through grade three
+285 and by any student groups required by the department:
+286 (a) The number and percentage of students screened or assessed for reading
+287 proficiency;
+288 (b) The number and percentage of students identified as having a reading
+289 deficiency;
+290 (c) The number and percentage of students provided a reading success plan;
+291 (d) The number and percentage of students receiving reading intervention,
+292 including the type and intensity of intervention provided;
+293 (e) The number and percentage of students in grade three identified as subject to
+294 retention based on the applicable statewide reading measure;
+295 (f) The number and percentage of grade three students who participated in
+296 summer reading intervention before a final promotion or retention decision;
+297 (g) The number and percentage of grade three students who demonstrated
+298 sufficient reading skills through a retest or other approved measure after summer
+299 intervention;
+300 (h) The number and percentage of grade three students promoted to grade four
+301 through a good cause exemption, reported by exemption category;
+302 (i) The number and percentage of grade three students retained in grade three;
+
+HB 174 17
+303 (j) The number and percentage of retained students who received required
+304 reading intervention during the retained year; and
+305 (k) The number and percentage of previously retained students who were later
+306 promoted based on demonstrated reading proficiency.
+307 (3) The department shall annually compile the information submitted under this
+308 section, publish a statewide summary on its website, and present such summary to the
+309 state board of education. The summary shall include statewide totals and district-level
+310 data, subject to applicable student privacy requirements.
+311 (4) The department may require additional information necessary to evaluate
+312 implementation of reading intervention, summer reading intervention, retesting, good
+313 cause exemptions, retention, and promotion decisions.
+314 (5) The department shall provide a uniform reporting template to school
+315 districts and charter schools no later than ninety days before the annual reporting
+316 deadline.
+317 (6) Nothing in this section shall authorize the public disclosure of personally
+318 identifiable student information.
+319 [8.] 12. (1) Each school district and charter school shall address reading proficiency
+320 as part of its comprehensive school improvement plan, drawing upon information about
+321 children from assessments conducted pursuant to subsection 1 of this section and the
+322 prevalence of deficiencies identified by classroom, elementary school, and other student
+323 characteristics. As part of its comprehensive school improvement plan or contract, each
+324 school district or charter school shall review chronic early elementary absenteeism for its
+325 impact on literacy development. If more than fifteen percent of an attendance center's
+326 students are not at grade level in reading by the end of third grade, the comprehensive school
+327 improvement plan or contract shall include strategies to reduce that percentage, including
+328 school and community strategies to raise the percentage of students who are proficient in
+329 reading.
+330 (2) Each school district and charter school shall provide professional development
+331 services to enhance the skills of elementary teachers in responding to children's unique
+332 reading issues and needs and to increase the use of evidence-based strategies, including
+333 evidence-based reading instruction and reading intervention aligned with section
+334 170.014.
+170.014. 1. This section shall be known as the "Reading Instruction Act" and is
+2 enacted to ensure that all public schools including charter schools establish reading programs
+3 in kindergarten through grade five based in scientific research. "Evidence-based reading
+4 instruction" includes practices that have been proven effective through evaluation of the
+5 outcomes for large numbers of students and are highly likely to be effective in improving
+
+HB 174 18
+6 reading if implemented with fidelity. Such programs shall include the essential components
+7 of phonemic awareness, phonics, fluency, vocabulary, and comprehension, and all new
+8 teachers who teach reading in kindergarten through grade three shall receive adequate training
+9 in these areas.
+10 2. (1) For purposes of this subsection, "three-cueing system" means any model of
+11 teaching students to [read] decode based on meaning, structure and syntax, and visual cues,
+12 which may also be known as "MSV".
+13 (2) (a) A public school district or charter school shall provide reading instruction and
+14 reading intervention in accordance with the following requirements:
+15 [(a)] a. Phonics instruction for decoding and encoding shall be the primary
+16 instructional strategy for teaching word reading;
+17 [(b)] b. Instruction [in], intervention, or instructional strategies used to teachword
+18 reading shall not rely primarily on strategies based on the three-cueing system model of
+19 reading or visual memory; and
+20 [(c)] c. Reading instruction and reading intervention may include visual
+21 information and strategies that improve background and experiential knowledge, add
+22 context, and increase oral language and vocabulary to support comprehension, but such visual
+23 information and strategies shall not be used to teach word reading.
+24 (b) Any reading curriculum, instructional material, instructional strategy, or
+25 intervention program used to satisfy a requirement under section 167.645 shall comply
+26 with this subsection.
+27 (c) The department of elementary and secondary education shall provide
+28 guidance under section 161.241 to assist school districts and charter schools in
+29 implementing this section, including guidance on evidence-based reading instruction
+30 and the selection of curricula, instructional materials, and interventions that do not rely
+31 primarily on the three-cueing system or visual memory for teaching word reading.
+32 3. Every public school in the state shall offer a reading program as described in
+33 subsection 1 of this section for kindergarten through grade five.
+�

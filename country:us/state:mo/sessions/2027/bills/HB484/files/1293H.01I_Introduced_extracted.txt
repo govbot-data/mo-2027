@@ -1,0 +1,151 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 484
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HALEY.
+1293H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 168, RSMo, by adding thereto one new section relating to teaching
+certificates.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 168, RSMo, is amended by adding thereto one new section, to be
+2 known as section 168.038, to read as follows:
+168.038. 1. In addition to granting certificates of license to teach in public
+2 schools of the state under section 168.021, the state board of education shall grant
+3 associate teacher certificates, as provided in this section, to any individual seeking to
+4 teach in elementary education in grades one through six in any public school in this
+5 state.
+6 2. (1) The state board of education shall not grant an associate teacher
+7 certificate under this section to any individual who has not completed a background
+8 check as required under section 168.133.
+9 (2) The state board of education may refuse to issue, renew, suspend, or revoke
+10 any certificate sought or issued under this section in the same manner and for the same
+11 reasons as under section 168.071.
+12 3. (1) The state board of education shall grant a tier I associate teacher
+13 certificate under this section to any individual who has submitted an application to the
+14 state board of education after having completed a teacher preparation program
+15 approved by the state board of education consisting of no fewer than sixty semester
+16 hours.
+17 (2) The teacher preparation program shall:
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 484 2
+18 (a) Include literacy and reading instruction coursework as outlined in subsection
+19 4 of section 161.097;
+20 (b) Be offered by an institution accredited by the state board of education in the
+21 same manner that existing teacher preparation providers are accredited; and
+22 (c) Include a capstone project as a component, that may include passage of a
+23 general education assessment or a similar institution-created measure to assess the
+24 individual's proficiency in the fundamentals of instruction.
+25 (3) A tier I associate teacher certificate issued by the state board of education
+26 under this subsection shall certify the holder to be employed by a school district or
+27 charter school as a teacher of record. Such certificate shall not be renewed and shall
+28 expire four years after issuance.
+29 (4) A holder of a tier I associate teacher certificate shall:
+30 (a) Participate in a mentoring program approved and provided by the school
+31 district or charter school for a minimum of two years; and
+32 (b) Participate in school district or charter school professional development,
+33 which shall consist of thirty hours annually, and the approved beginning teacher
+34 assistance program.
+35 4. (1) In order to qualify for a tier II associate teacher certificate, an individual
+36 who holds a tier I associate teacher certificate shall:
+37 (a) Complete two years of service in a Missouri public school district or charter
+38 school as a teacher of record as reported in the core data system and the Missouri
+39 student information system;
+40 (b) Successfully achieve an acceptable score on a state-approved teacher
+41 evaluation system from:
+42 a. Seven walk-through evaluations;
+43 b. Two formative evaluations; and
+44 c. One summative evaluation for each of the two probationary years such
+45 individual held a tier I associate teacher certificate;
+46 (c) Demonstrate proficiency in the teaching of reading by passing the state board
+47 of education-approved elementary reading exam; and
+48 (d) Be offered a third contract by a public school of the state.
+49 (2) For an applicant who has a change in job status because of a reduction in the
+50 workforce or a change in life circumstances, the years of service and score required
+51 under this subsection may be achieved in any school district or charter school during the
+52 four-year nonrenewable tier I associate teacher certificate period.
+53 (3) A tier II associate teacher certificate issued by the state board of education
+54 under this subsection shall certify the holder to be employed by a school district or
+
+HB 484 3
+55 charter school for three years. Such certificate shall not be renewed and shall expire
+56 five years after issuance.
+57 5. (1) A career continuous professional certificate may be issued to an individual
+58 who holds a tier II associate teacher certificate if such individual has:
+59 (a) Completed three years of service;
+60 (b) Completed sixty contact hours of professional development, which may
+61 include hours spent in an appropriate college curriculum; and
+62 (c) Passed the state-approved teacher exit exam as required for other elementary
+63 teacher candidates.
+64 (2) Career continuous professional certificates shall expire after ninety-nine
+65 years after issuance.
+66 6. (1) Holders of a tier I or tier II associate teacher certificate are not eligible for
+67 additional certifications under subdivision (7) of subsection 1 of section 168.021.
+68 (2) School districts and charter schools shall be required to compensate tier I
+69 and tier II associate teacher certificate holders at a minimum of thirty-five thousand
+70 dollars annually and may provide a separate salary schedule for associate teacher
+71 certificate holders.
+72 7. (1) A holder of a tier I or tier II associate teacher certificate shall be
+73 considered a teacher for the purposes of sections 169.010 and 169.410.
+74 (2) The holder of a tier I or tier II associate teacher certificate shall contribute to
+75 the retirement system for the district or school in which the holder is employed.
+76 8. (1) A holder of a career continuous professional certificate shall be eligible for
+77 additional certifications under subdivision (7) of subsection 1 of section 168.021. Such
+78 additional certification shall be determined by the department of elementary and
+79 secondary education, shall only include certifications for early childhood and at the
+80 middle school level, and shall not include certification for special education or at the
+81 high school level.
+82 (2) A holder of a career continuous professional certificate who is employed by a
+83 school district or charter school shall be required to be compensated in accordance with
+84 the minimum salary level established under section 163.172.
+85 9. (1) The beginning teacher assistance program and the professional
+86 development requirements for tier I and tier II associate teacher certificate holders
+87 that are aligned with higher education teacher preparation programs may be applied as
+88 credit toward a bachelor of arts or bachelor of science in education at a participating
+89 institution of higher education.
+
+HB 484 4
+90 (2) Institutions of higher education may offer such credit at a reduced rate, and
+91 up to eighteen hours of such professional development may be applied toward a
+92 bachelor of arts or bachelor of science in education degree.
+93 (3) Tier I and tier II associate teacher certificate holders may receive additional
+94 compensation in the form of tuition reimbursement from the school district or charter
+95 school for professional development used for courses taken in pursuit of a bachelor of
+96 arts or bachelor of science in education or an education-related field.
+97 (4) The department of elementary and secondary education shall allow tier I and
+98 tier II associate teacher certificate holders who have been employed for at least two
+99 years as a teacher of record to utilize such experience to bypass the practice teaching
+100 evaluation and observation process required under section 168.400 for professional
+101 teacher exit requirements from approved teacher education programs.
+102 10. Mentors for tier I associate teacher certificate holders shall meet the
+103 standards established under section 161.375 and shall be provided with additional
+104 compensation as determined by the school district or charter school for performing
+105 mentor duties, which shall include sufficient time for mentors to observe beginning
+106 teachers and for the beginning teachers to observe master teachers, structured to
+107 provide multiple opportunities over time and to minimize the need to require substitute
+108 teachers to facilitate observation.
+109 11. Beginning ten years after the effective date of this section, the department of
+110 elementary and secondary education shall biennially provide to the joint committee on
+111 education, or any successor committee, a report on the effectiveness of the associate
+112 teacher certification process and make recommendations for legislative changes.
+113 12. The state board of education may exercise the board's authority under
+114 chapter 161 to promulgate all necessary rules and regulations for the administration of
+115 this section. Any rule or portion of a rule, as that term is defined in section 536.010, that
+116 is created under the authority delegated in this section shall become effective only if it
+117 complies with and is subject to all of the provisions of chapter 536 and, if applicable,
+118 section 536.028. This section and chapter 536 are nonseverable and if any of the powers
+119 vested with the general assembly pursuant to chapter 536 to review, to delay the
+120 effective date, or to disapprove and annul a rule are subsequently held unconstitutional,
+121 then the grant of rulemaking authority and any rule proposed or adopted after the
+122 effective date of this act shall be invalid and void.
+�

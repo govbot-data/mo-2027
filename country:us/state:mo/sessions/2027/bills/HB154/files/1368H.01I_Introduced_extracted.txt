@@ -1,0 +1,156 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 154
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE COSTLOW.
+1368H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend supreme court rule 33.01, relating to conditions of release from custody in criminal
+proceedings, with a delayed effective date.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Supreme court rule 33.01 is amended, to read as follows:
+33.01. Misdemeanors or Felonies - Right to Release -
+2 Conditions
+3 (a) A defendant charged with a bailable offense shall be entitled to be released from
+4 custody pending trial or other stage of the criminal proceedings.
+5 (b) The defendant's release shall be upon the conditions that:
+6 (1) The defendant will appear in the court in which the case is prosecuted or appealed,
+7 from time to time as required to answer the criminal charge;
+8 (2) The defendant will submit to the orders, judgment and sentence, and process of the
+9 court having jurisdiction over the defendant;
+10 (3) The defendant shall not commit any new offenses and shall not tamper with any
+11 victim or witness in the case, nor have any person do so on the defendant's behalf; and
+12 (4) The defendant will comply fully with any and all conditions imposed by the court in
+13 granting release.
+14
+15 (c) The court shall release the defendant on the defendant's own recognizance subject
+16 only to the conditions under subsection (b) with no additional conditions of release unless the
+17 court determines such release will not secure the appearance of the defendant at trial, or at any
+18 other stage of the criminal proceedings, or the safety of the community or other person, including
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is intended
+to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 154 2
+19 but not limited to the crime victims and witnesses. If the court so determines, it shall set and
+20 impose additional conditions of release pursuant to this subsection.
+21 The court shall set and impose the least restrictive condition or combination of conditions
+22 of release, and the court shall not set or impose any condition or combination of conditions of
+23 release greater than necessary to secure the appearance of the defendant at trial, or at any other
+24 stage of the criminal proceedings, or the safety of the community or other person, including but
+25 not limited to the crime victims and witnesses.
+26 [When considering the least restrictive condition or combination of conditions of release
+27 to set and impose, the court shall first consider non-monetary conditions. Should the court
+28 determine non-monetary conditions alone will not secure the appearance of the defendant at trial,
+29 or at any other stage of the criminal proceedings, or the safety of the community or other person,
+30 including but not limited to the crime victims and witnesses, then the court may consider
+31 monetary conditions or a combination of non-monetary and monetary conditions to satisfy the
+32 foregoing. After considering the defendant's ability to pay, a monetary condition fixed at more
+33 than is necessary to secure the appearance of the defendant at trial, or at any other stage of the
+34 criminal proceedings, or the safety of the community or other person, including but not limited
+35 to the crime victims and witnesses, is impermissible.] The court shall have discretion to
+36 impose monetary or non-monetary conditions of release as the court determines
+37 appropriate under the individual circumstances of the defendant and the case. However,
+38 in making this determination, the court shall give substantial weight to:
+39 (1) The defendant's prior criminal convictions or history of criminal activity;
+40 (2) Any prior failures to appear in court by the defendant;
+41 (3) The nature and seriousness of the current criminal charge; and
+42 (4) Any known risk to the safety of the community or other person.
+43 The court shall not be required to exhaust non-monetary conditions before setting
+44 monetary conditions if the court determines that such monetary conditions are necessary
+45 to reasonably assure the appearance of the defendant and protect the safety of the public
+46 or other persons. The discretion exhausted by the court under this rule shall be presumed
+47 to be valid and shall not be disturbed upon review absent a clear abuse of discretion.
+48 (d) If the court determines additional conditions of release are required pursuant to [this]
+49 subsection (c), it shall set and impose one or more of the following conditions of release:
+50 (1) Place the defendant in the custody of a designated person or organization agreeing to
+51 supervise the defendant;
+52 (2) Place restrictions on the travel, association, or place of abode of the defendant during
+53 the period of release, including the holding by the court of the defendant's passport;
+
+HB 154 3
+54 (3) Require the defendant to report regularly to some officer of the court or peace officer,
+55 in such manner as the court directs;
+56 (4) Require the use of electronic monitoring of defendant's location, the testing of
+57 defendant for drug or alcohol use, or the installation and use of ignition interlock devices. The
+58 court may order the eligible defendant to pay all or a portion of the costs of such conditions, but
+59 the court shall consider how best to minimize the costs to the defendant and waive the costs for
+60 an eligible defendant who is indigent and who has demonstrated to the court an inability to pay
+61 all or a portion of the costs;
+62 (5) Require the defendant to seek employment, to maintain employment, or to maintain
+63 or commence an educational program;
+64 (6) Require the defendant to comply with a specified curfew;
+65 (7) Require the defendant to refrain from possessing a firearm or other deadly weapon;
+66 (8) Require the defendant to abstain from possession or use of alcohol or any controlled
+67 substance without a physician's prescription;
+68 (9) Require the defendant to undergo available medical, psychological or psychiatric
+69 treatment, including treatment for drug or alcohol dependency and remain in a specified
+70 institution if required for that purpose;
+71 (10) Require the defendant to return to custody for specified hours following release for
+72 employment, school, treatment, or other limited purpose;
+73 (11) Require the defendant to be placed on home supervision with or without the use of
+74 an electronic monitoring device. The court may order the eligible defendant to pay all or a
+75 portion of the costs of the electronic monitoring, but the court shall consider how best to
+76 minimize the costs of such condition to the defendant and waive the costs for an eligible
+77 defendant who is indigent and who has demonstrated to the court an inability to pay all or a
+78 portion of the costs;
+79 (12) Require the defendant to execute a monetary bond in a stated amount wherein the
+80 defendant promises to pay to the court the stated amount should the defendant fail to appear or
+81 abide by the conditions of release;
+82 (13) Require the execution of a monetary bond in a stated amount with sufficient sureties,
+83 or the deposit in the registry of the court of a sum in cash or negotiable bonds of the United
+84 States or the State of Missouri or any political subdivision;
+85 (14) Require the execution of a monetary bond in a stated amount and the deposit in the
+86 registry of the court of 10 percent, or such lesser sum as the court directs, of such sum in cash
+87 or negotiable bonds of the United States or the State of Missouri or any political subdivision;
+88 (15) Require the deposit of a property bond of sufficient value as approved and directed
+89 by the court;
+
+HB 154 4
+90 (16) Impose other conditions necessary to secure the appearance of the defendant at trial,
+91 or at any other stage of the criminal proceedings, or the safety of the community or other person,
+92 including but not limited to the crime victims and witnesses.
+93 [(d)] (e) Should the court determine upon clear and convincing evidence that no
+94 combination of non-monetary conditions and monetary conditions will secure the safety of the
+95 community or other person, including but not limited to the crime victims and witnesses, then
+96 the court shall order the defendant detained pending trial or any other stage of the criminal
+97 proceedings. A defendant so detained shall, upon written request filed after arraignment, be
+98 entitled to a trial which begins within 120 days of the defendant's request or within 120 days of
+99 an order granting a change of venue, whichever occurs later. Any request by the defendant to
+100 continue the trial beyond the 120 days shall be considered a waiver by the defendant of the right
+101 to have the trial conducted within 120 days.
+102 [(e)] (f) In determining whether to detain the defendant pursuant to subsection [(d)] (e)
+103 or release the defendant with a condition or combination of conditions of release, if any, pursuant
+104 to subsection (c), the court shall base its determination on the individual circumstances of the
+105 defendant and the case. Based on available information, the court shall take into account: the
+106 nature and circumstances of the offense charged; the weight of the evidence against the
+107 defendant; the defendant's family ties, employment, financial resources, including ability to pay,
+108 character, and mental condition; the length of the defendant's residence in the community; the
+109 defendant's record of convictions; the defendant's record of appearance at court proceedings or
+110 flight to avoid prosecution or failure to appear at court proceedings; whether the defendant was
+111 on probation, parole or release pending trial or appeal at the time the offense for which the court
+112 is considering detention or release was committed; and any validated evidentiary-based risk
+113 assessment tool approved by the Supreme Court of Missouri.
+114 [(f)] (g) A court detaining or releasing the defendant under this Rule shall enter an order
+115 stating the condition or combination of conditions of release, if any, set and imposed by the
+116 court. If the defendant is detained and unable to comply with any condition of release, the
+117 defendant shall have the right to a release hearing pursuant to Rule 33.05. At any hearing
+118 conducted under Rule 33, the court shall permit but not require either party to make a record on
+119 the defendant's financial status and ability to pay any monetary condition or other relevant issue.
+120 At such hearing, the court shall also make written or oral findings on the record supporting the
+121 reasons for detention or conditions set and imposed. The court shall inform the defendant of the
+122 conditions set and imposed, if any, and that the conditions of release may be revoked and the
+123 defendant detained until trial or other stage of the criminal proceedings for violation of any of
+124 the conditions of release and that a warrant for the defendant's arrest may be issued immediately
+125 upon notification to the court of any such violation.
+
+HB 154 5
+Section B. Section A of this act shall become effective on January 1, 2028.
+(cid:84)

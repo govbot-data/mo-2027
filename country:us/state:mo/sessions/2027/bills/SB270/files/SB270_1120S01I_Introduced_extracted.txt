@@ -1,0 +1,401 @@
+Title: 
+Official Title: 
+Source: versions - 1120S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 270
+104TH GENERAL ASSEMBLY
+INTRODUCED BY SENATOR CARTER.
+1120S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 137, RSMo, by adding thereto one new section relating to a property tax credit
+for certain disabled veterans.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+Section A. Chapter 137, RSMo, is amended by adding thereto
+2 one new section, to be known as section 137.1060, to read as
+3 follows:
+137.1060. 1. This section shall be known and may be
+2 cited as the "Missouri Service-Connected Veterans Homestead
+3 Assessment Reduction Act".
+4 2. As used in this section, the following terms shall
+5 mean:
+6 (1) "Eligible veteran", a Missouri resident who served
+7 in the Armed Forces of the United States, including
+8 qualifying National Guard or reserve service, who was
+9 discharged or released under conditions other than
+10 dishonorable, and who has an official combined service-
+11 connected disability rating of seventy percent or greater
+12 from the United States Department of Veterans Affairs;
+13 (2) "Homestead", residential real property owned and
+14 occupied by an eligible veteran as the veteran's principal
+15 residence, together with associated land not exceeding five
+16 acres;
+
+SB 270 2
+17 (3) "Residential assessed valuation", the portion of
+18 real property assessed and classified as residential under
+19 Missouri law;
+20 (4) "Qualifying residential assessed valuation", the
+21 residential assessed valuation attributable to the eligible
+22 veteran's principal residence and not more than five acres
+23 of associated land, as determined by the county assessor;
+24 (5) "Assessment reduction", the amount by which the
+25 taxable residential assessed valuation of a qualifying
+26 homestead is reduced pursuant to this section;
+27 (6) "County", a county of this state and any city not
+28 within a county;
+29 (7) "Governing body", the county commission, county
+30 council, or other governing authority authorized to exercise
+31 legislative powers for a county.
+32 3. (1) Every county in this state shall provide for
+33 consideration of the assessment reduction established under
+34 this section. A county may authorize the assessment
+35 reduction by ordinance, order, or other legally authorized
+36 action of its governing body. If the governing body has not
+37 adopted the assessment reduction before the applicable
+38 election certification deadline, the county shall submit the
+39 question to the qualified voters at the first legally
+40 available countywide election following the effective date
+41 of this section for which all applicable election notice and
+42 certification requirements can be satisfied.
+43 (2) (a) A petition signed by registered voters of the
+44 county numbering at least five percent of the number of
+45 voters who voted in the county at the most recent
+46 gubernatorial election may require submission of the
+47 question to the voters, provided the assessment reduction
+48 has not already been authorized.
+
+SB 270 3
+49 (b) A ballot submitted pursuant to this section shall
+50 be in substantially the following form:
+51 Shall the County of __________ authorize a
+52 homestead property tax assessment reduction for
+53 qualifying veterans with a United States Department
+54 of Veterans Affairs combined service-connected
+55 disability rating of at least seventy percent,
+56 providing a one hundred percent reduction of the
+57 first $15,000 of residential assessed valuation of
+58 the veteran's principal residence and up to five
+59 acres of associated land, with any residential
+60 assessed valuation exceeding $15,000 and all
+61 nonresidential assessed valuation remaining fully
+62 taxable, subject to a minimum one-calendar-year
+63 implementation period?
+64 ☐ YES ☐ NO
+65 (3) (a) If adopted by the governing body, the
+66 assessment reduction shall be authorized, subject to the
+67 minimum implementation period established under subsection
+68 12 of this section.
+69 (b) If approved by a majority of the qualified voters
+70 voting on the question, the assessment reduction shall be
+71 authorized, subject to the minimum implementation period
+72 established under subsection 12 of this section.
+73 (4) If rejected by the voters, the county shall not be
+74 required to resubmit the question unless subsequently
+75 authorized by the governing body or required by a qualifying
+76 petition.
+77 (5) A county adopting the assessment reduction shall
+78 not modify the eligibility requirements, minimum disability
+79 rating, maximum qualifying residential assessed valuation,
+
+SB 270 4
+80 acreage limitation, or amount of reduction established under
+81 this section.
+82 4. (1) In any county authorizing the assessment
+83 reduction pursuant to subsection 3 of this section, an
+84 eligible veteran shall receive a reduction of one hundred
+85 percent of the first fifteen thousand dollars of qualifying
+86 residential assessed valuation of the veteran's homestead.
+87 (2) The assessment reduction shall equal the lesser of:
+88 (a) The actual qualifying residential assessed
+89 valuation of the homestead; or
+90 (b) Fifteen thousand dollars.
+91 (3) The remaining taxable residential assessed
+92 valuation shall equal the full residential assessed
+93 valuation of the qualifying property less the authorized
+94 assessment reduction.
+95 (4) Any residential assessed valuation exceeding
+96 fifteen thousand dollars shall remain fully taxable.
+97 (5) The amount of the reduction shall be the same for
+98 all eligible veterans with a combined service-connected
+99 disability rating of seventy percent or greater. No
+100 additional reduction shall be authorized solely because a
+101 veteran has a rating exceeding seventy percent.
+102 (6) No assessment reduction shall reduce taxable
+103 residential assessed valuation below zero.
+104 (7) The county assessor shall determine the full fair
+105 market value, property classification, and assessed
+106 valuation in accordance with Missouri law before applying
+107 the reduction.
+108 5. (1) An eligible veteran shall own and occupy the
+109 homestead as the veteran's principal residence for more than
+110 one-half of the applicable calendar year.
+
+SB 270 5
+111 (2) Temporary absence due to hospitalization, medical
+112 treatment, rehabilitation, military obligations, or
+113 circumstances beyond the veteran's control shall not
+114 automatically disqualify the veteran, provided the property
+115 remains the veteran's principal residence.
+116 (3) The reduction shall apply exclusively to the
+117 residentially assessed portion of the dwelling and not more
+118 than five acres of associated land.
+119 (4) Any acreage exceeding five acres, agricultural
+120 assessed valuation, commercial assessed valuation, or other
+121 nonqualifying real property shall remain fully taxable.
+122 (5) An eligible veteran may claim the reduction on
+123 only one homestead in Missouri during any tax year.
+124 (6) Joint ownership with a spouse shall not disqualify
+125 an otherwise eligible veteran.
+126 (7) Ownership through a qualifying trust may be
+127 recognized where the veteran retains a beneficial ownership
+128 interest and occupies the property as the principal
+129 residence.
+130 6. (1) An eligible veteran seeking an assessment
+131 reduction pursuant to this section shall submit an
+132 application to the county office designated by the county
+133 governing body no later than the last business day of
+134 January of the applicable tax year.
+135 (2) The application shall require only:
+136 (a) The veteran's name and identification of the
+137 qualifying homestead;
+138 (b) An official disability rating letter issued by the
+139 United States Department of Veterans Affairs establishing
+140 that the veteran has a combined service-connected disability
+141 rating of seventy percent or greater; and
+
+SB 270 6
+142 (c) A signed certification that the veteran owns and
+143 occupies the property as the veteran's principal residence
+144 and otherwise meets the eligibility requirements of this
+145 section.
+146 (3) (a) The county shall not require an applicant to
+147 submit medical records, medical diagnoses, treatment
+148 records, or other medical information beyond the official VA
+149 disability rating letter necessary to establish eligibility.
+150 (b) The county may verify ownership, residency, and
+151 property classification through existing county records and
+152 other lawfully available information without requiring the
+153 applicant to provide documentation already available to the
+154 county.
+155 (c) The county may request additional documentation
+156 only when reasonably necessary to resolve a question
+157 concerning ownership, residency, authenticity of the VA
+158 disability rating letter, or other nonmedical eligibility
+159 requirements.
+160 (4) (a) An eligible veteran shall submit an
+161 application annually unless the county governing body adopts
+162 alternative verification measures sufficient to establish
+163 continued eligibility.
+164 (b) The county governing body may, by ordinance,
+165 order, or other authorized action, establish alternative
+166 methods of obtaining or verifying information necessary to
+167 determine continued eligibility, including electronic
+168 verification, information-sharing agreements, existing
+169 county records, or other legally authorized sources.
+170 (c) If the county governing body determines that its
+171 alternative verification procedures provide sufficient
+172 information to establish continued eligibility, it may waive
+173 the annual application requirement for previously approved
+
+SB 270 7
+174 participants. A waiver of the annual application
+175 requirement shall not waive any substantive eligibility
+176 requirement.
+177 (d) An eligible veteran shall notify the designated
+178 county office of any material change affecting eligibility,
+179 including a change in ownership, principal residency, or
+180 combined service-connected disability rating.
+181 (5) (a) The county governing body shall designate the
+182 county office or offices responsible for receiving
+183 applications, verifying eligibility, maintaining records,
+184 and preparing applications or continued eligibility
+185 certifications for approval.
+186 (b) The county governing body shall review and approve
+187 or deny applications and continued eligibility
+188 certifications.
+189 (c) The county governing body shall transmit all
+190 approved assessment reductions, including approved annual
+191 applications and participants verified through an authorized
+192 alternative process, to the county assessor's office no
+193 later than the last business day of March of the applicable
+194 tax year.
+195 (d) The certification transmitted to the county
+196 assessor shall identify the qualifying homestead and confirm
+197 eligibility without including medical records, medical
+198 diagnoses, treatment information, or the veteran's specific
+199 disability rating percentage.
+200 (6) VA disability rating letters and related
+201 eligibility documentation shall be maintained securely, with
+202 access limited to county personnel whose official duties
+203 require such information, and shall not be disclosed except
+204 as required or authorized by applicable law.
+
+SB 270 8
+205 (7) The county governing body may establish reasonable
+206 procedures for applications, verification, record retention,
+207 corrections, appeals, and electronic submission consistent
+208 with this section.
+209 (8) No application fee shall be imposed upon an
+210 eligible veteran.
+211 7. (1) The assessor shall certify the full assessed
+212 valuation, residential assessed valuation, assessment
+213 reduction, and remaining taxable assessed valuation to the
+214 county clerk and county collector as required for tax
+215 calculation and collection.
+216 (2) The county clerk shall extend applicable lawful
+217 tax levies against the remaining taxable assessed valuation
+218 after application of the reduction, subject to any levy or
+219 tax constitutionally or statutorily excluded from the
+220 reduction.
+221 (3) Full assessed valuation and property
+222 classifications shall remain part of the official assessment
+223 records.
+224 (4) The reduction shall be separately maintained in
+225 county assessment and tax records as necessary for proper
+226 administration.
+227 8. (1) For property receiving an assessment reduction
+228 pursuant to this section, the tax statement shall reflect
+229 the taxable assessed valuation after application of the
+230 authorized reduction and the resulting real property tax
+231 liability. The county collector shall not be required to
+232 separately identify or itemize the assessment reduction
+233 authorized under this section on the annual real property
+234 tax statement, and shall not be required to calculate or
+235 display the monetary value of the property tax savings
+236 resulting from the assessment reduction.
+
+SB 270 9
+237 (2) Nothing in this subsection shall prohibit a county
+238 collector from voluntarily providing additional information
+239 concerning the assessment reduction or resulting tax savings.
+240 (3) The veteran's service-connected disability rating
+241 or percentage shall not be required to appear on the annual
+242 real property tax statement.
+243 9. (1) All reasonable and necessary costs associated
+244 with the implementation, administration, maintenance, and
+245 operation of the program shall be paid from the general
+246 revenue fund of the county adopting the program.
+247 (2) The county governing body shall provide sufficient
+248 funding from county general revenue to each county office
+249 responsible for carrying out duties under this section,
+250 including the county assessor, county clerk, county
+251 collector, and any other designated office.
+252 (3) No county office shall be required to use
+253 dedicated, restricted, or special-purpose funds for program
+254 implementation unless otherwise expressly authorized by law.
+255 (4) The county governing body shall appropriate and
+256 make available the funds reasonably necessary for timely
+257 implementation and continued operation.
+258 10. (1) (a) No taxpayer shall receive an assessment
+259 reduction under this section and a property tax credit under
+260 section 137.1050 or section 137.1055 for the same homestead
+261 during the same tax year.
+262 (b) A taxpayer qualifying for more than one program
+263 may submit applications or eligibility documentation for
+264 each applicable program for purposes of determining which
+265 benefit provides the greatest property tax relief. The
+266 county shall calculate the benefit otherwise available under
+267 each program independently.
+
+SB 270 10
+268 (c) The taxpayer shall receive only the program
+269 providing the greatest reduction in real property tax
+270 liability for the applicable tax year. If the assessment
+271 reduction under this section provides the greatest tax
+272 relief, the taxpayer shall not receive an additional credit
+273 under section 137.1050 or section 137.1055 for that tax year.
+274 (d) If a credit under section 137.1050 or section
+275 137.1055 provides greater tax relief, that credit shall
+276 apply in lieu of the assessment reduction under this section.
+277 (2) Selection or application of one benefit shall not
+278 permanently disqualify the taxpayer from another program in
+279 a subsequent tax year.
+280 (3) The county shall preserve the calculations and
+281 baseline records necessary to determine future eligibility
+282 and credit amounts under sections 137.1050 and 137.1055.
+283 The veterans' assessment reduction shall not, by itself,
+284 cause a decrease in underlying property tax liability to be
+285 used for resetting an initial credit year under either
+286 section.
+287 (4) Nothing in this section shall prohibit an
+288 otherwise eligible taxpayer from applying for a tax credit
+289 authorized under sections 135.010 to 135.035.
+290 11. (1) A county implementing an assessment reduction
+291 pursuant to this section shall notify each affected
+292 political subdivision of the total residential assessed
+293 valuation reduction attributable to such political
+294 subdivision for the applicable tax year. Such notification
+295 shall be provided no later than the last business day of
+296 November of the applicable tax year. The notification shall
+297 include:
+298 (a) The aggregate residential assessed valuation
+299 reduction attributable to the political subdivision;
+
+SB 270 11
+300 (b) The aggregate reduction in real property tax
+301 revenue resulting from the assessment reduction, calculated
+302 using the applicable lawful tax levies; and
+303 (c) Such additional information as may be reasonably
+304 necessary for the political subdivision to reconcile its tax
+305 revenues.
+306 (2) For purposes of calculating property tax levies
+307 pursuant to section 137.073, the full assessed valuation of
+308 property receiving a reduction under this section shall be
+309 used without regard to such reduction.
+310 (3) The assessment reduction authorized under this
+311 section shall not be considered a decrease in assessed
+312 valuation for purposes of calculating tax levy rollbacks,
+313 adjustments, or other levy limitations imposed by section
+314 137.073.
+315 (4) The amount of real property tax revenue reduced by
+316 operation of this section shall be treated as tax revenue
+317 received solely for purposes of calculating and establishing
+318 tax levies under section 137.073, to the extent necessary
+319 and legally appropriate, without duplicative counting of
+320 full assessed valuation or authorization of an otherwise
+321 unlawful levy increase.
+322 (5) The assessment reduction shall not authorize an
+323 increase in any political subdivision's tax levy beyond the
+324 amount otherwise permitted by law.
+325 (6) Nothing in this section shall authorize the
+326 governing body of a county to alter the lawful tax levy of a
+327 school district, municipality, township, special district,
+328 or other political subdivision.
+329 (7) The county assessor, county clerk, and county
+330 collector shall coordinate the certification, application,
+
+SB 270 12
+331 and reporting of assessment reductions as necessary to
+332 comply with this section.
+333 12. (1) A county authorizing the assessment reduction
+334 shall be provided a minimum implementation period of one
+335 full calendar year following the date of authorization
+336 before the assessment reduction is required to be applied.
+337 (2) The assessment reduction shall first apply to the
+338 first tax year beginning after the expiration of the one-
+339 calendar-year implementation period, unless the county
+340 governing body establishes a later implementation date.
+341 (3) During the implementation period, the county
+342 governing body shall establish application procedures,
+343 designate responsible county offices, appropriate necessary
+344 funds, and coordinate required modifications to assessment,
+345 tax extension, collection, billing, and recordkeeping
+346 systems.
+347 (4) The county governing body shall establish an
+348 initial application period consistent with the January
+349 application deadline and the March certification deadline
+350 established under subsection 6 of this section.
+351 (5) No county shall be required to apply an assessment
+352 reduction to a tax year beginning before the expiration of
+353 the implementation period.
+354 (6) Nothing in this subsection shall prohibit a county
+355 from completing administrative preparations before the
+356 expiration of the implementation period.
+✓

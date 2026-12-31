@@ -1,0 +1,92 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 202
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GALLICK.
+1118H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 537, RSMo, by adding thereto one new section relating to a cause of action
+for producing obscene or child sexual abuse material.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 537, RSMo, is amended by adding thereto one new section, to be
+2 known as section 537.1700, to read as follows:
+537.1700. 1. As used in this section, the following terms mean:
+2 (1) "Child sexual abuse material", the same meaning as such term is defined in
+3 section 573.010;
+4 (2) "Commercial entity", the same meaning as such term is defined in section
+5 407.3405;
+6 (3) "Distribute", to issue, sell, give, provide, deliver, transfer, transmit, circulate,
+7 or disseminate by any means;
+8 (4) "Internet", the international computer network of both federal and
+9 nonfederal interoperable packet-switched data networks;
+10 (5) "Obscene material", the same meaning as such term is defined in section
+11 573.010;
+12 (6) "Publish", to communicate or make information available to another person
+13 or entity on a publicly available internet website.
+14 2. (1) Any commercial entity that knowingly and intentionally publishes or
+15 distributes obscene material, or material that depicts, describes, or promotes child
+16 sexual abuse material on the internet, and any person who creates or develops such
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 202 2
+17 material in whole or in part may be held liable to any person harmed by the acts
+18 described in this subdivision.
+19 (2) Persons harmed include, without limitation, a person depicted in or exposed
+20 to such material, or whose image was used, directly or indirectly and in whole or in part,
+21 to generate such material; provided, however, that an adult who knowingly and
+22 intentionally exposes himself or herself to child sexual abuse material shall not be
+23 allowed to recover damages under this section.
+24 (3) Persons harmed by a violation of this section may recover nominal damages,
+25 actual damages, court costs, costs of litigation, including expert witnesses and court
+26 reporter fees, and reasonable attorney's fees as ordered by the court.
+27 3. An internet or wireless service provider, or its affiliates or subsidiaries, a
+28 search engine, or a cloud service provider shall not be in violation of this section for
+29 providing access or connection to or from a website or other information or content on
+30 the internet or a facility, system, or network not under that provider's control, including
+31 transmitting, downloading, storing, or providing access to the extent that the provider
+32 or search engine is not responsible for the creation or development of the content that
+33 constitutes obscene material or child sexual abuse material.
+34 4. The attorney general may seek injunctive and other equitable relief against a
+35 commercial entity that fails to comply with the provisions of this section. The attorney
+36 general is authorized and directed to develop and publish, consistent with the provisions
+37 of this section, guidance or regulations, as appropriate, to assist commercial entities to
+38 comply with this section.
+39 5. (1) An individual may assert a violation of this section as a claim in any
+40 judicial or administrative proceeding without regard to whether the proceeding is
+41 brought by or in the name of the government, any private person, or any other party.
+42 (2) An action for a violation of this section may be commenced, and relief may be
+43 granted, in a court of this state without regard to whether the individual commencing
+44 the action has sought or exhausted available administrative remedies.
+45 (3) Sovereign immunity shall not be an affirmative defense in any action under
+46 this section.
+47 (4) Individual claims that satisfy the generally applicable standards for joinder
+48 or class action elsewhere provided by law or rules of the court, as applicable, may be
+49 combined in a single action.
+50 (5) A commercial entity that has violated this section in a manner that satisfies
+51 the standards for imposition of punitive damages elsewhere provided by law may be
+52 held liable for punitive damages.
+
+HB 202 3
+53 (6) The remedies available under this section may be awarded without regard to
+54 whether the conduct giving rise to the remedy resulted in a criminal conviction.
+55 (7) In an action under this section, the doctrine of contributory negligence shall
+56 not apply. No claimant shall be allocated fault or have recoverable damages reduced for
+57 accessing the matter prohibited under this section. Any defendant found to have
+58 violated this section is jointly and severally liable with other defendants for the entire
+59 judgment.
+60 (8) A judge, agent, or employee of a court, or an attorney or agent or employee
+61 of an attorney, who views obscene material or material that depicts, describes, or
+62 promotes child sexual abuse material shall not be criminally responsible or civilly liable
+63 when viewing or possessing such material in good faith during the course of a judicial
+64 process or the representation of a client or potential client and while acting within the
+65 scope of such judicial process, representation, employment, or agency relationship.
+�

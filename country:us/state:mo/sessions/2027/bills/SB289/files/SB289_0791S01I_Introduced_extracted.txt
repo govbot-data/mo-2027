@@ -1,0 +1,326 @@
+Title: 
+Official Title: 
+Source: versions - 0791S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 289
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SCHNELTING.
+0791S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 135.600 and 135.630, RSMo, and to enact in lieu thereof two new sections
+relating to benevolent tax credits.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 135.600 and 135.630, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 135.600 and 135.630, to read as follows:
+1 135.600. 1. As used in this section, the following
+2 terms shall mean:
+3 (1) "Contribution", a donation of cash, stock, bonds
+4 or other marketable securities, or real property;
+5 (2) "Maternity home", a residential facility located
+6 in this state:
+7 (a) Established for the purpose of providing housing
+8 and assistance to pregnant women who are carrying their
+9 pregnancies to term;
+10 (b) That does not perform, induce, or refer for
+11 abortions and that does not hold itself out as performing,
+12 inducing, or referring for abortions;
+13 (c) That provides services at no cost to clients; and
+14 (d) That is exempt from income taxation under the
+15 United States Internal Revenue Code;
+16 (3) "State tax liability", in the case of a business
+17 taxpayer, any liability incurred by such taxpayer pursuant
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 289 2
+18 to the provisions of chapter 143, chapter 147, chapter 148,
+19 and chapter 153, exclusive of the provisions relating to the
+20 withholding of tax as provided for in sections 143.191 to
+21 143.265, and related provisions, and in the case of an
+22 individual taxpayer, any liability incurred by such taxpayer
+23 pursuant to the provisions of chapter 143;
+24 (4) "Taxpayer", a person, firm, a partner in a firm,
+25 corporation or a shareholder in an S corporation doing
+26 business in the state of Missouri and subject to the state
+27 income tax imposed by the provisions of chapter 143,
+28 including any organization which is exempt from federal
+29 income tax and whose Missouri unrelated business taxable
+30 income, if any, would be subject to the state income tax
+31 imposed under chapter 143, or a corporation subject to the
+32 annual corporation franchise tax imposed by the provisions
+33 of chapter 147, or an insurance company paying an annual tax
+34 on its gross premium receipts in this state, or other
+35 financial institution paying taxes to the state of Missouri
+36 or any political subdivision of this state pursuant to the
+37 provisions of chapter 148, or an express company which pays
+38 an annual tax on its gross receipts in this state pursuant
+39 to chapter 153, or an individual subject to the state income
+40 tax imposed by the provisions of chapter 143.
+41 2. A taxpayer shall be allowed to claim a tax credit
+42 against the taxpayer's state tax liability[,] in an amount
+43 equal to fifty percent of the amount such taxpayer
+44 contributed to a maternity home for all fiscal years ending
+45 on or before June 30, 2022, [and] seventy percent of the
+46 amount such taxpayer contributed to a maternity home for all
+47 fiscal years beginning on or after July 1, 2022, and ending
+48 on or before June 30, 2027, and one hundred percent of the
+
+SB 289 3
+49 amount such taxpayer contributed to a maternity home for all
+50 fiscal years beginning on or after July 1, 2027.
+51 3. The amount of the tax credit claimed shall not
+52 exceed the amount of the taxpayer's state tax liability for
+53 the tax year that the credit is claimed, and such taxpayer
+54 shall not be allowed to claim a tax credit in excess of one
+55 hundred thousand dollars per tax year. However, any tax
+56 credit that cannot be claimed in the tax year the
+57 contribution was made may be carried over only to the next
+58 succeeding tax year. No tax credit issued under this
+59 section shall be assigned, transferred, or sold.
+60 4. Except for any excess credit which is carried over
+61 pursuant to subsection 3 of this section, a taxpayer shall
+62 not be allowed to claim a tax credit unless the total amount
+63 of such taxpayer's contribution or contributions to a
+64 maternity home or homes in such taxpayer's tax year has a
+65 value of at least one hundred dollars.
+66 5. The director of the department of social services
+67 shall determine, at least annually, which facilities in this
+68 state may be classified as maternity homes. The director of
+69 the department of social services may require of a facility
+70 seeking to be classified as a maternity home whatever
+71 information is reasonably necessary to make such a
+72 determination. The director of the department of social
+73 services shall classify a facility as a maternity home if
+74 such facility meets the definition set forth in subsection 1
+75 of this section.
+76 6. The director of the department of social services
+77 shall establish a procedure by which a taxpayer can
+78 determine if a facility has been classified as a maternity
+79 home, and by which such taxpayer can then contribute to such
+80 maternity home and claim a tax credit. Maternity homes
+
+SB 289 4
+81 shall be permitted to decline a contribution from a
+82 taxpayer. The cumulative amount of tax credits which may be
+83 claimed by all the taxpayers contributing to maternity homes
+84 in any one fiscal year shall not exceed two million dollars
+85 for all fiscal years ending on or before June 30, 2014, and
+86 two million five hundred thousand dollars for all fiscal
+87 years beginning on or after July 1, 2014, and ending on or
+88 before June 30, 2019, and three million five hundred
+89 thousand dollars for all fiscal years beginning on or after
+90 July 1, 2019, and ending on or before June 30, 2022. For
+91 all fiscal years beginning on or after July 1, 2022, there
+92 shall be no limit imposed on the cumulative amount of tax
+93 credits that may be claimed by all taxpayers contributing to
+94 maternity homes under the provisions of this section. Tax
+95 credits shall be issued in the order contributions are
+96 received. If the amount of tax credits redeemed in a fiscal
+97 year is less than the cumulative amount authorized under
+98 this subsection, the difference shall be carried over to a
+99 subsequent fiscal year or years and shall be added to the
+100 cumulative amount of tax credits that may be authorized in
+101 that fiscal year or years.
+102 7. For all fiscal years ending on or before June 30,
+103 2022, the director of the department of social services
+104 shall establish a procedure by which, from the beginning of
+105 the fiscal year until some point in time later in the fiscal
+106 year to be determined by the director of the department of
+107 social services, the cumulative amount of tax credits are
+108 equally apportioned among all facilities classified as
+109 maternity homes. If a maternity home fails to use all, or
+110 some percentage to be determined by the director of the
+111 department of social services, of its apportioned tax
+112 credits during this predetermined period of time, the
+
+SB 289 5
+113 director of the department of social services may
+114 reapportion these unused tax credits to those maternity
+115 homes that have used all, or some percentage to be
+116 determined by the director of the department of social
+117 services, of their apportioned tax credits during this
+118 predetermined period of time. The director of the
+119 department of social services may establish more than one
+120 period of time and reapportion more than once during each
+121 fiscal year. To the maximum extent possible, the director
+122 of the department of social services shall establish the
+123 procedure described in this subsection in such a manner as
+124 to ensure that taxpayers can claim all the tax credits
+125 possible up to the cumulative amount of tax credits
+126 available for the fiscal year.
+127 8. This section shall become effective January 1,
+128 2000, and shall apply to all tax years after December 31,
+129 1999.
+1 135.630. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Contribution", a donation of cash, stock, bonds,
+4 or other marketable securities, or real property;
+5 (2) "Director", the director of the department of
+6 social services;
+7 (3) "Pregnancy resource center", a nonresidential
+8 facility located in this state:
+9 (a) Established and operating primarily to provide
+10 assistance to women and families with crisis pregnancies or
+11 unplanned pregnancies by offering pregnancy testing,
+12 counseling, emotional and material support, and other
+13 similar services or by offering services as described under
+14 subsection 2 of section 188.325, to encourage and assist
+
+SB 289 6
+15 such women and families in carrying their pregnancies to
+16 term; and
+17 (b) Where childbirths are not performed; and
+18 (c) Which does not perform, induce, or refer for
+19 abortions and which does not hold itself out as performing,
+20 inducing, or referring for abortions; and
+21 (d) Which provides direct client services at the
+22 facility, as opposed to merely providing counseling or
+23 referral services by telephone; and
+24 (e) Which provides its services at no cost to its
+25 clients; and
+26 (f) When providing medical services, such medical
+27 services must be performed in accordance with Missouri
+28 statute; and
+29 (g) Which is exempt from income taxation pursuant to
+30 the Internal Revenue Code of 1986, as amended;
+31 (4) "State tax liability", in the case of a business
+32 taxpayer, any liability incurred by such taxpayer pursuant
+33 to the provisions of chapters 143, 147, 148, and 153,
+34 excluding sections 143.191 to 143.265 and related
+35 provisions, and in the case of an individual taxpayer, any
+36 liability incurred by such taxpayer pursuant to the
+37 provisions of chapter 143, excluding sections 143.191 to
+38 143.265 and related provisions;
+39 (5) "Taxpayer", a person, firm, a partner in a firm,
+40 corporation, or a shareholder in an S corporation doing
+41 business in the state of Missouri and subject to the state
+42 income tax imposed by the provisions of chapter 143, or a
+43 corporation subject to the annual corporation franchise tax
+44 imposed by the provisions of chapter 147, or an insurance
+45 company paying an annual tax on its gross premium receipts
+46 in this state, or other financial institution paying taxes
+
+SB 289 7
+47 to the state of Missouri or any political subdivision of
+48 this state pursuant to the provisions of chapter 148, or an
+49 express company which pays an annual tax on its gross
+50 receipts in this state pursuant to chapter 153, or an
+51 individual subject to the state income tax imposed by the
+52 provisions of chapter 143, or any charitable organization
+53 which is exempt from federal income tax and whose Missouri
+54 unrelated business taxable income, if any, would be subject
+55 to the state income tax imposed under chapter 143.
+56 2. (1) Beginning on March 29, 2013, any contribution
+57 to a pregnancy resource center made on or after January 1,
+58 2013, shall be eligible for tax credits as provided by this
+59 section.
+60 (2) For all tax years beginning on or after January 1,
+61 2007, and ending on or before December 31, 2020, a taxpayer
+62 shall be allowed to claim a tax credit against the
+63 taxpayer's state tax liability in an amount equal to fifty
+64 percent of the amount such taxpayer contributed to a
+65 pregnancy resource center. For all tax years beginning on
+66 or after January 1, 2021, and ending on or before December
+67 31, 2027, a taxpayer shall be allowed to claim a tax credit
+68 against the taxpayer's state tax liability in an amount
+69 equal to seventy percent of the amount such taxpayer
+70 contributed to a pregnancy resource center. For all tax
+71 years beginning on or after January 1, 2028, a taxpayer
+72 shall be allowed to claim a tax credit against the
+73 taxpayer's state tax liability in an amount equal to one
+74 hundred percent of the amount such taxpayer contributed to a
+75 pregnancy resource center.
+76 3. The amount of the tax credit claimed shall not
+77 exceed the amount of the taxpayer's state tax liability for
+78 the tax year for which the credit is claimed, and such
+
+SB 289 8
+79 taxpayer shall not be allowed to claim a tax credit in
+80 excess of fifty thousand dollars per tax year. However, any
+81 tax credit that cannot be claimed in the tax year the
+82 contribution was made may be carried over only to the next
+83 succeeding tax year. No tax credit issued under this
+84 section shall be assigned, transferred, or sold.
+85 4. Except for any excess credit which is carried over
+86 pursuant to subsection 3 of this section, a taxpayer shall
+87 not be allowed to claim a tax credit unless the total amount
+88 of such taxpayer's contribution or contributions to a
+89 pregnancy resource center or centers in such taxpayer's tax
+90 year has a value of at least one hundred dollars.
+91 5. The director shall determine, at least annually,
+92 which facilities in this state may be classified as
+93 pregnancy resource centers. The director may require of a
+94 facility seeking to be classified as a pregnancy resource
+95 center whatever information which is reasonably necessary to
+96 make such a determination. The director shall classify a
+97 facility as a pregnancy resource center if such facility
+98 meets the definition set forth in subsection 1 of this
+99 section.
+100 6. The director shall establish a procedure by which a
+101 taxpayer can determine if a facility has been classified as
+102 a pregnancy resource center. Pregnancy resource centers
+103 shall be permitted to decline a contribution from a
+104 taxpayer. The cumulative amount of tax credits which may be
+105 claimed by all the taxpayers contributing to pregnancy
+106 resource centers in any one fiscal year shall not exceed two
+107 million dollars for all fiscal years ending on or before
+108 June 30, 2014, and two million five hundred thousand dollars
+109 for all fiscal years beginning on or after July 1, 2014, and
+110 ending on or before June 30, 2019, and three million five
+
+SB 289 9
+111 hundred thousand dollars for all fiscal years beginning on
+112 or after July 1, 2019, and ending on or before June 30,
+113 2021. For all fiscal years beginning on or after July 1,
+114 2021, there shall be no limit imposed on the cumulative
+115 amount of tax credits that may be claimed by all taxpayers
+116 contributing to pregnancy resource centers under the
+117 provisions of this section. Tax credits shall be issued in
+118 the order contributions are received. If the amount of tax
+119 credits redeemed in a fiscal year is less than the
+120 cumulative amount authorized under this subsection, the
+121 difference shall be carried over to a subsequent fiscal year
+122 or years and shall be added to the cumulative amount of tax
+123 credits that may be authorized in that fiscal year or years.
+124 7. For all fiscal years ending on or before June 30,
+125 2021, the director shall establish a procedure by which,
+126 from the beginning of the fiscal year until some point in
+127 time later in the fiscal year to be determined by the
+128 director, the cumulative amount of tax credits are equally
+129 apportioned among all facilities classified as pregnancy
+130 resource centers. If a pregnancy resource center fails to
+131 use all, or some percentage to be determined by the
+132 director, of its apportioned tax credits during this
+133 predetermined period of time, the director may reapportion
+134 these unused tax credits to those pregnancy resource centers
+135 that have used all, or some percentage to be determined by
+136 the director, of their apportioned tax credits during this
+137 predetermined period of time. The director may establish
+138 more than one period of time and reapportion more than once
+139 during each fiscal year. To the maximum extent possible,
+140 the director shall establish the procedure described in this
+141 subsection in such a manner as to ensure that taxpayers can
+
+SB 289 10
+142 claim all the tax credits possible up to the cumulative
+143 amount of tax credits available for the fiscal year.
+144 8. Each pregnancy resource center shall provide
+145 information to the director concerning the identity of each
+146 taxpayer making a contribution to the pregnancy resource
+147 center who is claiming a tax credit pursuant to this section
+148 and the amount of the contribution. The director shall
+149 provide the information to the director of revenue. The
+150 director shall be subject to the confidentiality and penalty
+151 provisions of section 32.057 relating to the disclosure of
+152 tax information.
+153 9. The provisions of section 23.253 shall not apply to
+154 this section.
+✓

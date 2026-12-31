@@ -1,0 +1,123 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 139
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE LOY.
+0387H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 1, RSMo, by adding thereto two new sections relating to parental rights.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 1, RSMo, is amended by adding thereto two new sections, to be
+2 known as sections 1.390 and 1.391, to read as follows:
+1.390. 1. A parent has a fundamental liberty and fundamental interest in the
+2 care, custody, and control of such parent's child, including the right to direct the
+3 upbringing, education, health care, and mental health of the child free from government
+4 interference.
+5 2. A governmental authority shall not interfere with the fundamental right of a
+6 parent to direct the upbringing, education, health care, and mental health of that
+7 parent's child, unless the governmental authority demonstrates that the interference
+8 furthers a compelling governmental interest as applied to the parent and the child, and
+9 is the least restrictive means of furthering that compelling governmental interest. Any
+10 such interference shall be subject to judicial review by a court of competent jurisdiction,
+11 which shall determine if the governmental authority has satisfied the burden of proof set
+12 forth in this subsection.
+13 3. As used in this section and section 1.391, "parent" shall have the same
+14 meaning as such term is defined in subdivision (5) of section 211.021.
+15 4. As used in this section and section 1.391, "child" means any unemancipated
+16 person who is under eighteen years of age and who has not been adjudicated as an adult
+17 in a criminal proceeding and subsequently been committed to the custody of the
+18 department of corrections.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 139 2
+19 5. This section applies to all state and local laws, resolutions, and ordinances and
+20 to the implementation of such laws, resolutions, and ordinances, whether statutory or
+21 otherwise, and whether adopted before or after August 28, 2027.
+22 6. Nothing in this section or section 1.391 shall be construed as allowing any
+23 person to cause physical injury to another person, to possess a weapon otherwise
+24 prohibited by law, to fail to provide monetary support for a child, or to fail to provide
+25 health care for a child suffering from a life-threatening condition.
+1.391. 1. All parental rights are exclusively reserved to a parent of a child
+2 without obstruction by or interference from this state, any political subdivision of this
+3 state, any other governmental entity, or any other institution, including without
+4 limitation, the following rights and responsibilities:
+5 (1) To direct the education of the child, including the right to choose a public
+6 school, private school, parochial school, parish school, home school, or family paced
+7 education school, and the right to make reasonable choices within public schools for the
+8 education of the child;
+9 (2) To access and review all written and electronic educational records relating
+10 to the child that are controlled by or in the possession of a school;
+11 (3) To direct the upbringing of the child;
+12 (4) To direct the moral or religious training of the child;
+13 (5) To make and consent in writing to all physical and mental health care
+14 decisions for the child;
+15 (6) To access and review all health and medical records of the child;
+16 (7) To consent in writing before a biometric scan of the child is made, shared, or
+17 stored, except where such collection is required under chapter 43 or chapter 589;
+18 (8) To consent in writing before any record of the child's blood or
+19 deoxyribonucleic acid (DNA) is created, stored, or shared, unless authorized pursuant
+20 to a court order or required under chapter 43 or chapter 589;
+21 (9) To consent in writing before any governmental authority makes a video or
+22 voice recording of the child, unless, without abrogating rights secured under the Fourth
+23 Amendment to the Constitution of the United States, the video or voice recording is
+24 made during or as a part of:
+25 (a) A court proceeding;
+26 (b) A law enforcement investigation;
+27 (c) A forensic interview in a criminal or department of social services
+28 investigation;
+29 (d) The security or surveillance of buildings or grounds; or
+30 (e) A photo identification card;
+
+HB 139 3
+31 (10) To be notified promptly if any governmental authority suspects that abuse,
+32 neglect, or any criminal offense has been committed against the child, unless the
+33 governmental authority reasonably believes that notifying the parent is likely to
+34 endanger the life or physical safety of the child;
+35 (11) To opt the child out of any personal analysis, evaluation, survey, or data
+36 collection by a school district that would capture data for inclusion in the statewide
+37 longitudinal student data system except what is necessary and essential for establishing
+38 a student's educational record for a student of the school district;
+39 (12) To have the child excused from school attendance for religious purposes;
+40 (13) To participate in parent-teacher organizations and other school
+41 organizations that are sanctioned by the board of education of a school district;
+42 (14) To receive, upon first contact with a representative of the department of
+43 social services, an accurate written itemization containing all details of any reports or
+44 allegations concerning abuse or neglect of the parent's child which the department of
+45 social services has received, excluding only the name of the person who provided the
+46 reports or made the allegations;
+47 (15) To view a publicly available, readily identifiable, and easily accessible
+48 accounting of all financial transactions conducted with school district funds without
+49 being required to submit a formal request or otherwise make direct contact with the
+50 school district in which the parent's child is enrolled;
+51 (16) To fully review, upon request, and make copies of the curricula, books, and
+52 other educational materials used by the school attended by the child. This right shall be
+53 understood to:
+54 (a) Include a right to affirmative disclosure of class syllabi and reading lists to
+55 the parent of the child by the school attended by the child; and
+56 (b) Prohibit a requirement that the parent sign a nondisclosure agreement as a
+57 condition of viewing curricular materials; and
+58 (17) To raise his or her child according to the gender on the child's birth
+59 certificate without risk of being accused of or charged with the offense of child abuse for
+60 exercising such right.
+61 2. Except for law enforcement personnel, a governmental authority shall not
+62 encourage or coerce a child to withhold information from the child's parent; nor shall a
+63 governmental authority withhold from a child's parent information that is relevant to
+64 the physical, emotional, or mental health of the child.
+65 3. A parent who believes his or her rights under this section or section 1.390 have
+66 been violated may assert that violation as a claim or defense in a judicial or
+67 administrative proceeding, regardless of whether the government is a party to the
+
+HB 139 4
+68 proceeding, and obtain appropriate relief against the government, including declaratory
+69 relief, injunctive relief, compensatory damages, and reasonable attorney's fees and
+70 costs.
+�

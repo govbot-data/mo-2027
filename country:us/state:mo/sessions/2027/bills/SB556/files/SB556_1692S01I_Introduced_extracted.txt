@@ -1,0 +1,157 @@
+Title: 
+Official Title: 
+Source: versions - 1692S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 556
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BRATTIN.
+1692S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 105.464, 105.483, 105.489, 476.180, and 476.560, RSMo, and to enact in lieu
+thereof five new sections relating to judicial ethics, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 105.464, 105.483, 105.489, 476.180,
+2 and 476.560, RSMo, are repealed and five new sections enacted
+3 in lieu thereof, to be known as sections 105.464, 105.483,
+4 105.489, 476.180, and 476.560, to read as follows:
+1 105.464. 1. No person serving in a judicial or quasi-
+2 judicial capacity shall participate in such capacity in any
+3 proceeding in which the person knows that a party is any of
+4 the following: the person or the person's great-grandparent,
+5 grandparent, parent, stepparent, guardian, foster parent,
+6 spouse, former spouse, child, stepchild, foster child, ward,
+7 niece, nephew, brother, sister, uncle, aunt, or cousin, or a
+8 person who gave a gift of any tangible or intangible item,
+9 service, or thing of value to the person serving in a
+10 judicial or quasi-judicial capacity, either directly or
+11 indirectly.
+12 2. No provision in the section shall be construed to
+13 prohibit him or her from entering an order disqualifying
+14 himself or herself or transferring the matter to another
+15 court, body, or person for further proceedings.
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 556 2
+1 105.483. Each of the following persons shall be
+2 required to file a financial interest statement:
+3 (1) Associate circuit judges, circuit court judges,
+4 judges of the courts of appeals and of the supreme court,
+5 and candidates for any such office;
+6 (2) Persons holding an elective office of the state,
+7 whether by election or appointment, and candidates for such
+8 elective office, except those running for or serving as
+9 county committee members for a political party pursuant to
+10 section 115.609 or section 115.611;
+11 (3) The principal administrative or deputy officers or
+12 assistants serving the governor, lieutenant governor,
+13 secretary of state, state treasurer, state auditor and
+14 attorney general, which officers shall be designated by the
+15 respective elected state official;
+16 (4) The members of each board or commission and the
+17 chief executive officer of each public entity created
+18 pursuant to the constitution or interstate compact or
+19 agreement and the members of each board of regents or
+20 curators and the chancellor or president of each state
+21 institution of higher education;
+22 (5) The director and each assistant deputy director
+23 and the general counsel and the chief purchasing officer of
+24 each department, division and agency of state government;
+25 (6) Any official or employee of the state authorized
+26 by law to promulgate rules and regulations or authorized by
+27 law to vote on the adoption of rules and regulations;
+28 (7) Any member of a board or commission created by
+29 interstate compact or agreement, including the executive
+30 director and any Missouri resident who is a member of the bi-
+31 state development agency created pursuant to sections 70.370
+32 to [70.440] 70.441;
+
+SB 556 3
+33 (8) Any board member of a metropolitan sewer district
+34 authorized under [Section 30(a) of] Article VI, Section
+35 30(a) of the [State] Constitution of Missouri;
+36 (9) Any member of a commission appointed or operating
+37 pursuant to sections 64.650 to 64.950, sections 67.650 to
+38 67.658, or sections 70.840 to 70.859;
+39 (10) The members, the chief executive officer and the
+40 chief purchasing officer of each board or commission which
+41 enters into or approves contracts for the expenditure of
+42 state funds;
+43 (11) Each elected official, candidate for elective
+44 office, the chief administrative officer, the chief
+45 purchasing officer and the general counsel, if employed full
+46 time, of each political subdivision with an annual operating
+47 budget in excess of one million dollars, and each official
+48 or employee of a political subdivision who is authorized by
+49 the governing body of the political subdivision to
+50 promulgate rules and regulations with the force of law or to
+51 vote on the adoption of rules and regulations with the force
+52 of law; unless the political subdivision adopts an
+53 ordinance, order or resolution pursuant to subsection 4 of
+54 section 105.485;
+55 (12) Any person who is designated as a decision-making
+56 public servant by any of the officials or entities listed in
+57 subdivision (6) of section 105.450;
+58 (13) Any person selected by the state auditor as an
+59 applicant to be considered by the majority leader and
+60 minority leader of the senate for the post of nonpartisan
+61 state demographer pursuant to Article III, Section 3 of the
+62 [Missouri] Constitution of Missouri;
+
+SB 556 4
+63 (14) Any member of a commission appointed or operating
+64 under Article V, Section 25(d) of the Constitution of
+65 Missouri.
+1 105.489. The financial interest statements required to
+2 be filed pursuant to the provisions of sections 105.483 to
+3 105.492, other than pursuant to subsection 4 of section
+4 105.485, shall be filed with the [appropriate filing officer
+5 or officers. For the purpose of sections 105.483 to
+6 105.492, the term "filing officer" is defined as:
+7 (1) In the case of state elected officials and
+8 candidates for such office, and all other state officials
+9 and employees, the filing officer is the commission;
+10 (2) In the case of judges of courts of law, the filing
+11 officer shall be the clerk of the supreme court. Financial
+12 interest statements filed by judges shall be made available
+13 for public inspection unless otherwise provided by supreme
+14 court rule;
+15 (3) In the case of persons holding elective office in
+16 any political subdivision and candidates for such offices,
+17 and in the case of all other officers or employees of a
+18 political subdivision, the filing officer shall be the]
+19 commission.
+1 476.180. 1. No judge of any court of record[,] who is
+2 interested in any suit or related to either party, or who
+3 shall have been of counsel in any suit or proceeding pending
+4 before [him] the judge, shall, without the express consent
+5 of the parties thereto, sit on the trial or determination
+6 thereof.
+7 2. No judge of any court of record shall sit on any
+8 proceeding before the court where the judge has accepted
+9 directly or indirectly any gift or any tangible or
+10 intangible item, service, or thing of value from any paid
+
+SB 556 5
+11 lobbyist or lobbyist principal. Nothing in this section
+12 shall be construed to prevent a judge from accepting
+13 campaign contributions consistent with Article V of the
+14 Constitution of Missouri and all other provisions of law.
+15 Nothing in this section shall prevent a judge from receiving
+16 gifts, family support, or anything of value from those
+17 related to the judge within the fourth degree of
+18 consanguinity or affinity.
+1 476.560. Except as provided in section 476.540, the
+2 benefits under sections 476.515 to 476.570 shall not apply
+3 to any judge who violates the provisions of section 476.180
+4 or has been convicted of a felony in any court or who has
+5 been removed from office by impeachment or for misconduct or
+6 disbarred from the practice of law.
+✓

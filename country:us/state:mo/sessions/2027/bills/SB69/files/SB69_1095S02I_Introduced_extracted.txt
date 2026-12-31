@@ -1,0 +1,136 @@
+Title: 
+Official Title: 
+Source: versions - 1095S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 69
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR AVERY.
+1095S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 137.076 and 138.380, RSMo, and to enact in lieu thereof two new sections
+relating to property taxes.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 137.076 and 138.380, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 137.076 and 138.380, to read as follows:
+1 137.076. 1. In establishing the value of a parcel of
+2 real property the county assessor shall consider current
+3 market conditions and previous decisions of the county board
+4 of equalization, the state tax commission or a court of
+5 competent jurisdiction that affected the value of such
+6 parcel. For purposes of this section, the term "current
+7 market conditions", shall include the impact upon the
+8 housing market of foreclosures and bank sales.
+9 2. [In establishing the value of a parcel of real
+10 property, the county assessor shall use an income-based
+11 approach for assessment of parcels of real property with
+12 federal or state imposed restrictions in regard to rent
+13 limitations, operations requirements, or any other
+14 restrictions imposed upon the property in connection with:
+15 (1) The property being eligible for any income tax
+16 credits under Section 42 of the Internal Revenue Code of
+17 1986, as amended;
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 69 2
+18 (2) Property constructed with the use of the United
+19 States Department of Housing and Urban Development HOME
+20 investment partnerships program;
+21 (3) Property constructed with the use of incentives
+22 provided by the United States Department of Agriculture
+23 Rural Development; or
+24 (4) Property receiving any other state or federal
+25 subsidies provided with respect to use of the property for
+26 housing purposes.
+27 For the purposes of this subsection, the term "income-based
+28 approach" shall include the use of direct capitalization
+29 methodology and computed by dividing the net operating
+30 income of the parcel of property by an appropriate
+31 capitalization rate not to exceed the average of the current
+32 market data available in the county of said parcel of
+33 property. Federal and state tax credits or other subsidies
+34 shall not be used when calculating the capitalization rate.
+35 Upon expiration of a land use restriction agreement, such
+36 parcel of property shall no longer be subject to this
+37 subsection.] (1) Notwithstanding any provision of law to
+38 the contrary, an assessor shall not use any computer program
+39 to make a final determination of the true value in money of
+40 any real or personal property.
+41 (2) For the purposes of this subsection, the term
+42 "computer program" shall mean any computer, computer-
+43 assisted mass appraisal system, or any other program that
+44 utilizes mathematical techniques or artificial intelligence
+45 to estimate property values.
+1 138.380. 1. It shall be the duty of the state tax
+2 commission, and the commissioners shall have authority, to
+
+SB 69 3
+3 perform [all] only those duties enumerated in this section
+4 [and such other duties as may be provided by law]:
+5 (1) To [raise or lower the assessed valuation of any
+6 real or tangible personal property, including the power to
+7 raise or lower the assessed valuation of the real or
+8 tangible personal property of any individual, copartnership,
+9 company, association or corporation; provided, that before
+10 any such assessment is so raised, notice of the intention of
+11 the commission to raise such assessed valuation and of the
+12 time and place at which a hearing thereon will be held,
+13 shall be given to such individual, copartnership, company,
+14 association or corporation as provided in sections 138.460
+15 and 138.470] correct real property assessments that have
+16 been appealed from local boards of equalization. The state
+17 tax commission and the commissioners shall have no authority
+18 to raise or lower the valuation of tangible personal
+19 property;
+20 (2) To require from any officer in this state, on
+21 reasonable and nonburdensome forms prescribed by the
+22 commission, such annual or other reports as shall enable
+23 said commission to ascertain the assessed and equalized
+24 value of all real and tangible property listed for taxation,
+25 the amount of taxes assessed, collected and returned, and
+26 such other matter as the commission may require, to the end
+27 that it may have complete information concerning the entire
+28 subject of revenue and taxation and all matters and things
+29 incidental thereto;
+30 (3) To cause to be placed upon the assessment rolls at
+31 any time during the year omitted property which may be
+32 discovered to have, for any reason, escaped assessment and
+33 taxation, and to correct any errors that may be found on the
+
+SB 69 4
+34 assessment rolls and to cause the proper entry to be made
+35 thereon;
+36 (4) To investigate the tax laws of other states [and
+37 countries], to formulate and submit to the legislature such
+38 recommendations as the commission may deem expedient to
+39 prevent evasions of the assessment and taxing laws, whether
+40 the tax is specific or general, to secure just, equal and
+41 uniform taxes, and improve the system of assessment and
+42 taxation in this state; and
+43 (5) To prescribe the form of all blanks and books that
+44 are used in the assessment and collection of the general
+45 property tax, except as otherwise provided by law[; and
+46 (6) To develop, or enter into contracts with entities
+47 for the development of, computer software programs
+48 sufficient to produce the projected tax liability notices
+49 required under subsections 2 and 3 of section 137.180,
+50 subsection 2 of section 137.355, and subsection 2 of section
+51 137.490. Upon receiving a request, before December 31,
+52 2009, filed by a collector of any county or any city not
+53 within the county, the commission shall provide the
+54 collector with such computer software programs].
+55 2. Notwithstanding any provision of law to the
+56 contrary, the commission shall not utilize the standards
+57 promulgated by the International Association of Assessing
+58 Officers (IAAO) or any other international or domestic
+59 organization to carry out any powers and duties prescribed
+60 in this chapter.
+✓

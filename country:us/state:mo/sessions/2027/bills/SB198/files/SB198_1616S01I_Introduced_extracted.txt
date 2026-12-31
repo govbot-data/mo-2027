@@ -1,0 +1,181 @@
+Title: 
+Official Title: 
+Source: versions - 1616S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 198
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR CARTER.
+1616S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 211.021, RSMo, and to enact in lieu thereof three new sections relating to the
+protection of children.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 211.021, RSMo, is repealed and three
+2 new sections enacted in lieu thereof, to be known as sections
+3 210.011, 210.012, and 211.021, to read as follows:
+1 210.011. 1. The paramount purposes of this chapter
+2 are to protect children and promote the welfare of children
+3 and their families, acknowledging the relationship between
+4 parents and children and the rights of parents and children.
+5 2. This chapter shall be liberally construed to
+6 promote the health, safety, and welfare of children.
+1 210.012. As used in this chapter and chapter 211,
+2 unless the context clearly requires otherwise, the following
+3 terms mean:
+4 (1) "Caregiver", an adult, parent, or guardian in the
+5 household who provides care and supervision to a child,
+6 including any adult who functions as a parent;
+7 (2) "Child", unless otherwise specified in statute, a
+8 person under eighteen years of age;
+9 (3) "Child vulnerabilities", "child's
+10 vulnerabilities", or "vulnerabilities of a child", the
+11 child's relative dependence upon others for protection when
+
+SB 198 2
+12 considering the child's age, maturity, physical and mental
+13 development, health, and unique circumstances;
+14 (4) "Home", the place where the child's household
+15 cohabitates without regard to duration;
+16 (5) "Household", the social and economic unit
+17 consisting of one or more people who live together in the
+18 same home and all persons who have significant in-home
+19 contact with the child, including those who have a familial
+20 or intimate relationship with any person in the home;
+21 (6) "Protective capacity" or "protective capacities",
+22 the knowledge, willingness, and ability to protect the
+23 child, including characteristics demonstrably protective of
+24 the child, such as behavioral, cognitive, emotional, and
+25 psychological traits;
+26 (7) "Safe child", a determination regarding the child
+27 that safety threats are absent or sufficient protective
+28 capacities can manage or mitigate safety threats to the
+29 child;
+30 (8) "Safety framework", the sequential decision-making
+31 process for the recognition and articulation of a safety
+32 threat to a child, assessments of a child's vulnerabilities
+33 and the protective capacities that can manage or mitigate
+34 identified safety threats, and the assessment and
+35 determination regarding the most appropriate services and
+36 interventions, such as the provision or use of community-
+37 based services and intensive in-home services, safety plans,
+38 family-centered services, temporary alternative placement
+39 agreements, court-ordered services, reasonable efforts, and
+40 permanency reviews;
+41 (9) "Safety network", the individuals willing and able
+42 to support a child and the child's caregivers in preventing,
+
+SB 198 3
+43 managing, or mitigating safety threats to the child and
+44 increasing protective capacity;
+45 (10) "Safety plan", a written agreement between the
+46 children's division and a child's caregiver to immediately
+47 manage or mitigate a safety threat and increase protective
+48 capacities through specified actions and services to prevent
+49 or eliminate the need for the child to be removed from the
+50 child's home or to return the child to the home after a
+51 removal has occurred. A safety plan is a time-limited
+52 agreement voluntarily entered into between the children's
+53 division and the child's caregiver, which may be joined by
+54 providers of services and other members of the safety
+55 network;
+56 (11) "Safety threat", a specific, articulable
+57 situation, behavior, motive, emotion, capacity, or lack
+58 thereof, in a child's home or household that poses a present
+59 or imminent danger to the child's health or well-being and
+60 that requires immediate action to prevent severe harm to the
+61 child or avoid further harm to the child. A safety threat
+62 is:
+63 (a) Present if the danger to the child is obvious or
+64 easily detectable, causes or should cause imminent concern,
+65 and requires immediate action to ensure the safety of the
+66 child; or
+67 (b) Imminent if the danger is likely to become active
+68 soon or there is a substantial probability of occurrence
+69 within the immediate or near future that could cause severe
+70 harm to the child. Imminent safety threats may be less
+71 apparent, more challenging to identify, and require
+72 collecting more information to determine whether a safety
+73 threat exists;
+
+SB 198 4
+74 (12) "Severe harm", in the context of analyzing
+75 whether a child is a safe child or an unsafe child,
+76 includes, but is not limited to, significant pain, serious
+77 injury, disablement, grave or debilitating physical health
+78 or physical conditions, significant emotional or
+79 psychological trauma, terror, impairment, death, child sex
+80 trafficking or severe forms of trafficking, grooming, or
+81 sexual abuse, as defined in this chapter or 13 CFR 35-31, or
+82 a successor regulation;
+83 (13) "Unsafe child", a determination that a child is
+84 vulnerable to a present or imminent safety threat and no
+85 caregiver within the child's household or home is managing
+86 or stopping such present or imminent danger to the child.
+1 211.021. As used in this chapter, unless the context
+2 clearly requires otherwise, the terms defined in section
+3 210.012 shall apply to this chapter. In addition, the
+4 following terms shall mean:
+5 (1) "Adult", a person eighteen years of age or older;
+6 (2) "Child", any person under eighteen years of age;
+7 (3) "Juvenile court", the juvenile division or
+8 divisions of the circuit court of the county, or judges
+9 while hearing juvenile cases assigned to them;
+10 (4) "Juvenile detention facility", a place for the
+11 temporary care of a juvenile in judicial custody in a
+12 proceeding under subdivision (2) or (3) of subsection 1 of
+13 section 211.031 and includes a place that is physically
+14 confining, but does not include a jail or other adult
+15 detention facility unless the juvenile is eighteen years of
+16 age or older or unless the juvenile detention facility is
+17 operated, administered, and staffed separately and
+18 independently of a jail or other adult detention facility
+19 and used exclusively for the lawful custody and treatment of
+
+SB 198 5
+20 juveniles. A juvenile detention facility may be located in
+21 the same building or grounds as a jail or other adult
+22 detention facility if there is spatial separation between
+23 the facilities which prevents haphazard or accidental
+24 contact between juvenile and adult detainees; there is
+25 separation between juvenile and adult program activities;
+26 and there are separate juvenile and adult staff other than
+27 specialized support staff who have infrequent contact with
+28 detainees. The facility may be owned or operated by public
+29 or private agencies;
+30 (5) "Legal custody", the right to the care, custody
+31 and control of a child and the duty to provide food,
+32 clothing, shelter, ordinary medical care, education,
+33 treatment and discipline of a child. Legal custody may be
+34 taken from a parent only by court action and if the legal
+35 custody is taken from a parent without termination of
+36 parental rights, the parent's duty to provide support
+37 continues even though the person having legal custody may
+38 provide the necessities of daily living;
+39 (6) "Parent", either a natural parent or a parent by
+40 adoption and if the child is illegitimate, "parent" means
+41 the mother;
+42 (7) "Shelter care", the temporary care of juveniles in
+43 physically unrestricting facilities pending final court
+44 disposition. These facilities may include:
+45 (a) "Foster home", the private home of foster parents
+46 providing twenty-four-hour care to one to three children
+47 unrelated to the foster parents by blood, marriage or
+48 adoption;
+49 (b) "Group foster home", the private home of foster
+50 parents providing twenty-four-hour care to no more than six
+
+SB 198 6
+51 children unrelated to the foster parents by blood, marriage
+52 or adoption;
+53 (c) "Group home", a child care facility which
+54 approximates a family setting, provides access to community
+55 activities and resources, and provides care to no more than
+56 twelve children.
+✓

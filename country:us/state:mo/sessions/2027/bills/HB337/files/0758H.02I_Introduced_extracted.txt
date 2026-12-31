@@ -1,0 +1,198 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 337
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HRUZA.
+0758H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapters 208 and 376, RSMo, by adding thereto two new sections relating to
+insurance coverage of biomarker testing.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapters 208 and 376, RSMo, are amended by adding thereto two new
+2 sections, to be known as sections 208.1450 and 376.1194, to read as follows:
+208.1450. 1. As used in this section, the following terms mean:
+2 (1) "Biomarker", a characteristic that is objectively measured and evaluated as
+3 an indicator of normal biological processes, pathogenic processes, or pharmacologic
+4 responses to a specific therapeutic intervention, including known gene-drug interactions
+5 for medications being considered for use or already being administered. Biomarkers
+6 include, but are not limited to, gene mutations, characteristics of genes, or protein
+7 expression;
+8 (2) "Biomarker testing", the analysis of a patient's tissue, blood, or other
+9 biospecimen for the presence of a biomarker. Biomarker testing includes, but is not
+10 limited to, single-analyte tests; multiplex panel tests; protein expression; whole exome,
+11 whole genome, and whole transcriptome sequencing; and other genomic or molecular
+12 sequencing;
+13 (3) "Consensus statement", a statement developed by an independent,
+14 multidisciplinary panel of experts utilizing a transparent methodology and reporting
+15 structure and with a conflict-of-interest policy. A consensus statement is aimed at
+16 specific clinical circumstances, and the statement is based on the best available evidence
+17 for the purpose of optimizing the outcomes of clinical care;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 337 2
+18 (4) "Health care provider", the same meaning given to the term in section
+19 376.1350;
+20 (5) "Nationally recognized clinical practice guideline", an evidence-based
+21 clinical practice guideline developed by independent organizations or medical
+22 professional societies utilizing a transparent methodology and reporting structure and
+23 with a conflict-of-interest policy. A clinical practice guideline establishes standards of
+24 care informed by a systematic review of evidence and an assessment of the benefits and
+25 risks of alternative care options and includes recommendations intended to optimize
+26 patient care;
+27 (6) "Treating health care professional", a physician or other health care
+28 practitioner licensed in any state who has examined, evaluated, or treated the
+29 participant for the condition for which biomarker testing is requested and who has
+30 knowledge of the participant's medical condition;
+31 (7) "Urgent request", a request for prior authorization of biomarker testing for
+32 which application of the time frame for a nonurgent request could, as indicated by the
+33 participant's treating health care professional or as determined by the MO HealthNet
+34 program or a MO HealthNet managed care organization, seriously jeopardize the
+35 participant's life or health or the participant's ability to attain, maintain, or regain
+36 maximum function.
+37 2. For services provided on or after January 1, 2028, the MO HealthNet
+38 program shall cover biomarker testing for the purposes of diagnosis, treatment,
+39 appropriate management, or ongoing monitoring of a participant's disease or condition
+40 when use of the test is supported by medical and scientific evidence, including at least
+41 one of the following:
+42 (1) Labeled indications for a test approved or cleared by the U.S. Food and Drug
+43 Administration (FDA);
+44 (2) Indicated tests for a drug approved by the FDA;
+45 (3) Warnings and precautions on FDA-approved drug labels;
+46 (4) Centers for Medicare and Medicaid Services (CMS) national coverage
+47 determinations or any Medicare administrative contractor (MAC) local coverage
+48 determinations and associated local coverage articles, regardless of jurisdiction; or
+49 (5) Testing recommendations or considerations from:
+50 (a) A nationally recognized clinical practice guideline; or
+51 (b) A consensus statement.
+52 3. MO HealthNet and MO HealthNet managed care organizations contracted to
+53 deliver services to participants shall ensure coverage required under this section is
+
+HB 337 3
+54 provided in a manner that limits disruptions in care, including the need for multiple
+55 biopsies or biospecimen samples.
+56 4. MO HealthNet managed care organizations contracted to deliver services to
+57 participants shall provide biomarker testing at the same scope, duration, and frequency
+58 as MO HealthNet otherwise provides to participants.
+59 5. The MO HealthNet program and MO HealthNet managed care organizations
+60 contracted to deliver services to participants shall update and make publicly available
+61 their medical policies and coverage guidelines no later than the date on which coverage
+62 begins under subsection 2 of this section. Any subsequent update or change to a medical
+63 policy that affects coverage of biomarker testing shall be made publicly available at least
+64 thirty days in advance of the effective date of the updated policy.
+65 6. If the MO HealthNet program or a MO HealthNet managed care organization
+66 denies a claim or prior authorization request for biomarker testing that is supported by
+67 any evidence described in subsection 2 of this section, the program or organization shall
+68 provide specific written justification to the requesting entity. The justification shall
+69 explain in detail why coverage was denied as it applies to the participant for whom the
+70 test was ordered.
+71 7. If utilization review is required, the MO HealthNet program or MO
+72 HealthNet managed care organization shall approve or deny a prior authorization
+73 request and notify the participant, the participant's health care provider, and any entity
+74 requesting authorization of the service within seventy-two hours after receipt of a
+75 nonurgent request and within twenty-four hours after receipt of an urgent request. A
+76 request that the participant's treating health care professional indicates is urgent shall
+77 be treated as an urgent request.
+78 8. The participant and treating health care professional shall have access to a
+79 clear, readily accessible, and convenient process to request an exception to a coverage
+80 policy of MO HealthNet or of MO HealthNet managed care organizations contracted to
+81 the MO HealthNet program. The process shall be made readily available to all treating
+82 health care professionals and participants online.
+83 9. The director of the MO HealthNet division may conduct periodic audits and
+84 reviews to ensure compliance with this section.
+376.1194. 1. As used in this section, the following terms mean:
+2 (1) "Biomarker", a characteristic that is objectively measured and evaluated as
+3 an indicator of normal biological processes, pathogenic processes, or pharmacologic
+4 responses to a specific therapeutic intervention, including known gene-drug interactions
+5 for medications being considered for use or already being administered. Biomarkers
+
+HB 337 4
+6 include, but are not limited to, gene mutations, characteristics of genes, or protein
+7 expression;
+8 (2) "Biomarker testing", the analysis of a patient's tissue, blood, or other
+9 biospecimen for the presence of a biomarker. Biomarker testing includes, but is not
+10 limited to, single-analyte tests; multiplex panel tests; protein expression; whole exome,
+11 whole genome, and whole transcriptome sequencing; and other genomic or molecular
+12 sequencing;
+13 (3) "Consensus statement", a statement developed by an independent,
+14 multidisciplinary panel of experts utilizing a transparent methodology and reporting
+15 structure and with a conflict-of-interest policy. A consensus statement is aimed at
+16 specific clinical circumstances, and the statement is based on the best available evidence
+17 for the purpose of optimizing the outcomes of clinical care;
+18 (4) "Health care provider", the same meaning given to the term in section
+19 376.1350;
+20 (5) "Health carrier", the same meaning given to the term in section 376.1350.
+21 The term "health carrier" shall also include the Missouri consolidated health care plan
+22 established under chapter 103;
+23 (6) "Nationally recognized clinical practice guideline", an evidence-based
+24 clinical practice guideline developed by independent organizations or medical
+25 professional societies utilizing a transparent methodology and reporting structure and
+26 with a conflict-of-interest policy. A clinical practice guideline establishes standards of
+27 care informed by a systematic review of evidence and an assessment of the benefits and
+28 risks of alternative care options and includes recommendations intended to optimize
+29 patient care;
+30 (7) "Treating health care professional", a physician or other health care
+31 practitioner licensed in any state who has examined, evaluated, or treated the enrollee
+32 for the condition for which biomarker testing is requested and who has knowledge of the
+33 enrollee's medical condition;
+34 (8) "Urgent request", a request for prior authorization of biomarker testing for
+35 which application of the time frame for a nonurgent request could, as indicated by the
+36 enrollee's treating health care professional or as determined by the health carrier,
+37 seriously jeopardize the enrollee's life or health or the enrollee's ability to attain,
+38 maintain, or regain maximum function.
+39 2. Health carriers issuing, amending, delivering, or renewing a health insurance
+40 contract on or after January 1, 2028, shall include coverage for biomarker testing for
+41 the purposes of diagnosis, treatment, appropriate management, or ongoing monitoring
+
+HB 337 5
+42 of an enrollee's disease or condition when use of the test is supported by medical and
+43 scientific evidence, including at least one of the following:
+44 (1) Labeled indications for a test approved or cleared by the U.S. Food and Drug
+45 Administration (FDA);
+46 (2) Indicated tests for a drug approved by the FDA;
+47 (3) Warnings and precautions on FDA-approved drug labels;
+48 (4) Centers for Medicare and Medicaid Services (CMS) national coverage
+49 determinations or any Medicare administrative contractor (MAC) local coverage
+50 determinations and associated local coverage articles, regardless of jurisdiction; or
+51 (5) Testing recommendations or considerations from:
+52 (a) A nationally recognized clinical practice guideline; or
+53 (b) A consensus statement.
+54 3. Health carriers shall ensure coverage required under this section is provided
+55 in a manner that limits disruptions in care, including the need for multiple biopsies or
+56 biospecimen samples.
+57 4. Health carriers shall update and make publicly available their medical
+58 policies and coverage guidelines no later than the date on which coverage begins under
+59 subsection 2 of this section. Any subsequent update or change to a medical policy that
+60 affects coverage of biomarker testing shall be made publicly available at least thirty
+61 days in advance of the effective date of the updated policy.
+62 5. If a health carrier denies a claim or prior authorization request for biomarker
+63 testing that is supported by any evidence described in subsection 2 of this section, the
+64 health carrier shall provide specific written justification to the requesting entity. The
+65 justification shall explain in detail why coverage was denied as it applies to the enrollee
+66 for whom the test was ordered.
+67 6. If utilization review is required, the health carrier shall approve or deny a
+68 prior authorization request and notify the enrollee, the enrollee's health care provider,
+69 and any entity requesting authorization of the service within thirty-six hours after
+70 receipt of a nonurgent request and within twenty-four hours after receipt of an urgent
+71 request. A request that the enrollee's treating health care professional indicates is
+72 urgent shall be treated as an urgent request. The provisions of section 376.1363, except
+73 those provisions in conflict with this section, shall apply to utilization review decisions
+74 on the coverage required under this section. If any provision of this section is found to
+75 conflict with section 376.1363, the requirements of this section shall govern.
+76 7. The enrollee and treating health care professional shall have access to a clear,
+77 readily accessible, and convenient process to request an exception to a coverage policy
+
+HB 337 6
+78 or an adverse utilization review determination of a health carrier. The process shall be
+79 made readily accessible on the health carrier's website.
+80 8. The director of the department of commerce and insurance may conduct
+81 periodic audits and reviews to ensure health carrier compliance with this section.
+�

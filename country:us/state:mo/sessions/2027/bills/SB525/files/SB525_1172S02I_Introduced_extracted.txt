@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - 1172S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 525
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+1172S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 9, RSMo, by adding thereto one new section relating to Samuel U. Rodgers Day.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 9, RSMo, is amended by adding thereto
+2 one new section, to be known as section 9.133, to read as
+3 follows:
+1 9.133. August tenth each year is hereby designated as
+2 "Samuel U. Rodgers Day" in Missouri. The citizens of this
+3 state are encouraged to participate in appropriate events
+4 and activities to celebrate the life and legacy of Samuel U.
+5 Rodgers, a pioneer in the community health movement,
+6 including establishing the first federally qualified health
+7 center in Missouri.
+✓
