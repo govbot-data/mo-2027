@@ -1,0 +1,351 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 513
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE VAN SCHOIACK.
+1806H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 301.020, 301.055, 302.020, 304.032, and 304.033, RSMo, and to enact in
+lieu thereof six new sections relating to vehicle registration and licensing, with penalty
+provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 301.020, 301.055, 302.020, 304.032, and 304.033, RSMo, are
+2 repealed and six new sections enacted in lieu thereof, to be known as sections 301.020,
+3 301.023, 301.055, 302.020, 304.032, and 304.033, to read as follows:
+301.020. 1. Every owner of a motor vehicle or trailer, which shall be operated or
+2 driven upon the highways of this state, except as herein otherwise expressly provided, shall
+3 annually file, by mail or otherwise, in the office of the director of revenue, an application for
+4 registration on a blank to be furnished by the director of revenue for that purpose containing:
+5 (1) A brief description of the motor vehicle or trailer to be registered, including the
+6 name of the manufacturer, the vehicle identification number, the amount of motive power of
+7 the motor vehicle, stated in figures of horsepower and whether the motor vehicle is to be
+8 registered as a motor vehicle primarily for business use as defined in section 301.010;
+9 (2) The name, the applicant's identification number and address of the owner of such
+10 motor vehicle or trailer;
+11 (3) The gross weight of the vehicle and the desired load in pounds if the vehicle is a
+12 commercial motor vehicle or trailer.
+13 2. If the vehicle is a motor vehicle primarily for business use as defined in section
+14 301.010 and if such vehicle is ten years of age or less and has less than one hundred fifty
+15 thousand miles on the odometer, the director of revenue shall retain the odometer information
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 513 2
+16 provided in the vehicle inspection report, and provide for prompt access to such information,
+17 together with the vehicle identification number for the motor vehicle to which such
+18 information pertains, for a period of ten years after the receipt of such information. This
+19 section shall not apply unless:
+20 (1) The application for the vehicle's certificate of ownership was submitted after July
+21 1, 1989; and
+22 (2) The certificate was issued pursuant to a manufacturer's statement of origin.
+23 3. If the vehicle is any motor vehicle other than a motor vehicle primarily for business
+24 use, a recreational motor vehicle, motorcycle, motortricycle, autocycle, bus, or any
+25 commercial motor vehicle licensed for over twelve thousand pounds and if such motor
+26 vehicle is ten years of age or less and has less than one hundred fifty thousand miles on the
+27 odometer, the director of revenue shall retain the odometer information provided in the
+28 vehicle inspection report, and provide for prompt access to such information, together with
+29 the vehicle identification number for the motor vehicle to which such information pertains,
+30 for a period of ten years after the receipt of such information. This subsection shall not apply
+31 unless:
+32 (1) The application for the vehicle's certificate of ownership was submitted after July
+33 1, 1990; and
+34 (2) The certificate was issued pursuant to a manufacturer's statement of origin.
+35 4. If the vehicle qualifies as a reconstructed motor vehicle, motor change vehicle,
+36 specially constructed motor vehicle, non-USA-std motor vehicle, as defined in section
+37 301.010, or prior salvage as referenced in section 301.573, the owner or lienholder shall
+38 surrender the certificate of ownership. The owner shall make an application for a new
+39 certificate of ownership, pay the required title fee, and obtain the vehicle examination
+40 certificate required pursuant to subsection 9 of section 301.190. If an insurance company
+41 pays a claim on a salvage vehicle as defined in section 301.010 and the owner retains the
+42 vehicle, as prior salvage, the vehicle shall only be required to meet the examination
+43 requirements under subsection 10 of section 301.190. Notarized bills of sale along with a
+44 copy of the front and back of the certificate of ownership for all major component parts
+45 installed on the vehicle and invoices for all essential parts which are not defined as major
+46 component parts shall accompany the application for a new certificate of ownership. If the
+47 vehicle is a specially constructed motor vehicle, as defined in section 301.010, two pictures of
+48 the vehicle shall be submitted with the application. If the vehicle is a kit vehicle, the
+49 applicant shall submit the invoice and the manufacturer's statement of origin on the kit. If the
+50 vehicle requires the issuance of a special number by the director of revenue or a replacement
+51 vehicle identification number, the applicant shall submit the required application and
+52 application fee. All applications required under this subsection shall be submitted with any
+
+HB 513 3
+53 applicable taxes which may be due on the purchase of the vehicle or parts. The director of
+54 revenue shall appropriately designate "Reconstructed Motor Vehicle", "Motor Change
+55 Vehicle", "Non-USA-Std Motor Vehicle", or "Specially Constructed Motor Vehicle" on the
+56 current and all subsequent issues of the certificate of ownership of such vehicle.
+57 5. Every insurance company that pays a claim for repair of a motor vehicle which as
+58 the result of such repairs becomes a reconstructed motor vehicle as defined in section 301.010
+59 or that pays a claim on a salvage vehicle as defined in section 301.010 and the owner is
+60 retaining the vehicle shall in writing notify the owner of the vehicle, and in a first party claim,
+61 the lienholder if a lien is in effect, that he is required to surrender the certificate of ownership,
+62 and the documents and fees required pursuant to subsection 4 of this section to obtain a prior
+63 salvage motor vehicle certificate of ownership or documents and fees as otherwise required
+64 by law to obtain a salvage certificate of ownership, from the director of revenue. The
+65 insurance company shall within thirty days of the payment of such claims report to the
+66 director of revenue the name and address of such owner, the year, make, model, vehicle
+67 identification number, and license plate number of the vehicle, and the date of loss and
+68 payment.
+69 6. Except as otherwise provided in subsection 10 of section 301.023, anyone who
+70 fails to comply with the requirements of this section shall be guilty of a class B misdemeanor.
+71 7. An applicant for registration may make a donation of one dollar to promote a
+72 blindness education, screening and treatment program. The director of revenue shall collect
+73 the donations and deposit all such donations in the state treasury to the credit of the blindness
+74 education, screening and treatment program fund established in section 209.015. Moneys in
+75 the blindness education, screening and treatment program fund shall be used solely for the
+76 purposes established in section 209.015; except that the department of revenue shall retain no
+77 more than one percent for its administrative costs. The donation prescribed in this subsection
+78 is voluntary and may be refused by the applicant for registration at the time of issuance or
+79 renewal. The director shall inquire of each applicant at the time the applicant presents the
+80 completed application to the director whether the applicant is interested in making the one
+81 dollar donation prescribed in this subsection.
+82 8. An applicant for registration may make a donation of an amount not less than one
+83 dollar to promote an organ donor program. The director of revenue shall collect the donations
+84 and deposit all such donations in the state treasury to the credit of the organ donor program
+85 fund as established in sections 194.297 to 194.304. Moneys in the organ donor fund shall be
+86 used solely for the purposes established in sections 194.297 to 194.304, except that the
+87 department of revenue shall retain no more than one percent for its administrative costs. The
+88 donation prescribed in this subsection is voluntary and may be refused by the applicant for
+89 registration at the time of issuance or renewal. The director shall inquire of each applicant at
+
+HB 513 4
+90 the time the applicant presents the completed application to the director whether the applicant
+91 is interested in making a contribution not less than one dollar as prescribed in this subsection.
+92 9. An applicant for registration may make a donation of one dollar to the Missouri
+93 medal of honor recipients fund. The director of revenue shall collect the donations and
+94 deposit all such donations in the state treasury to the credit of the Missouri medal of honor
+95 recipients fund as established in section 226.925. Moneys in the medal of honor recipients
+96 fund shall be used solely for the purposes established in section 226.925, except that the
+97 department of revenue shall retain no more than one percent for its administrative costs. The
+98 donation prescribed in this subsection is voluntary and may be refused by the applicant for
+99 registration at the time of issuance or renewal. The director shall inquire of each applicant at
+100 the time the applicant presents the completed application to the director whether the applicant
+101 is interested in making the one dollar donation prescribed in this subsection.
+301.023. 1. Beginning January 1, 2029, any owner of a utility vehicle or a
+2 recreational off-highway vehicle that meets the requirements of this section may register
+3 such vehicle with the department of revenue in the same manner as a motor vehicle is
+4 registered under section 301.020.
+5 2. When registering a utility vehicle or recreational off-highway vehicle under
+6 this section, the owner shall certify on his or her application that the vehicle is equipped
+7 with the following:
+8 (1) At least one head lamp;
+9 (2) At least one tail lamp;
+10 (3) At least one brake light;
+11 (4) Turn signals;
+12 (5) A red reflector or a slow-moving-vehicle emblem;
+13 (6) Operational brakes; and
+14 (7) Safety belts on both front and rear seats.
+15 3. The department of revenue shall issue either a license plate or a decal that
+16 designates the utility vehicle or recreational off-highway vehicle as registered in this
+17 state. The department shall not require a certificate of title for a utility vehicle or
+18 recreational off-highway vehicle to be registered under this section.
+19 4. Any utility vehicle or recreational off-highway vehicle registered under this
+20 section may operate upon a street or highway of this state, except that such vehicle shall
+21 not be operated at any time on a federal interstate.
+22 5. Any county, city, town, or village ordinance, rule, or regulation that conflicts
+23 with this section shall be void.
+24 6. Except as provided in subsection 5 of this section, the operator of a utility
+25 vehicle or recreational off-highway vehicle operated as provided under this section shall
+
+HB 513 5
+26 observe all traffic laws and local ordinances regarding the rules of the road. Such
+27 vehicles shall be operated on the far right side of the roadway.
+28 7. The operator of a utility vehicle or recreational off-highway vehicle operated
+29 as provided under this section shall maintain financial responsibility on the vehicle as
+30 required under chapter 303. The operator shall carry proof of financial responsibility
+31 in the vehicle.
+32 8. The operator of a utility vehicle or recreational off-highway vehicle operated
+33 as provided under this section shall possess a valid driver's license issued under chapter
+34 302.
+35 9. A utility vehicle or recreational off-highway vehicle operated under this
+36 section shall be exempt from the requirements of sections 307.350 to 307.402 for
+37 purposes of registration.
+38 10. Any person who commits any of the following offenses while operating a
+39 utility vehicle or recreational off-highway vehicle upon a street or highway of this state
+40 shall be guilty of an infraction:
+41 (1) Failure to keep to the far right side of the road;
+42 (2) Failure to register the vehicle;
+43 (3) Driving without a license;
+44 (4) Driving on an interstate; or
+45 (5) Operating without the safe and functional equipment listed under subsection
+46 2 of this section.
+47 11. The director of the department of revenue may promulgate all necessary
+48 rules and regulations for the administration of this section. Any rule or portion of a
+49 rule, as that term is defined in section 536.010, that is created under the authority
+50 delegated in this section shall become effective only if it complies with and is subject to
+51 all of the provisions of chapter 536 and, if applicable, section 536.028. This section and
+52 chapter 536 are nonseverable and if any of the powers vested with the general assembly
+53 pursuant to chapter 536 to review, to delay the effective date, or to disapprove and annul
+54 a rule are subsequently held unconstitutional, then the grant of rulemaking authority
+55 and any rule proposed or adopted after August 28, 2027, shall be invalid and void.
+301.055. 1. The annual registration fee for motor vehicles other than commercial
+2 motor vehicles is:
+3 Less than 12 horsepower $18.00
+4 12 horsepower and less than 24 horsepower 21.00
+5 24 horsepower and less than 36 horsepower 24.00
+6 36 horsepower and less than 48 horsepower 33.00
+
+HB 513 6
+7 48 horsepower and less than 60 horsepower 39.00
+8 60 horsepower and less than 72 horsepower 45.00
+9 72 horsepower and more 51.00
+10 Motorcycles 8.50
+11 Motortricycles 10.00
+12 Autocycles 10.00
+13 Utility vehicles 25.00
+14 Utility vehicles primarily for farm use 10.00
+15 Recreational off-highway vehicles 25.00
+16 Recreational off-highway vehicles primarily for
+17 farm use 10.00
+18 2. Notwithstanding any other provision of law, the registration of any autocycle
+19 registered as a motorcycle or motortricycle prior to August 28, 2018, shall remain in effect
+20 until the expiration of the registration period for such vehicle at which time the owner shall be
+21 required to renew the motor vehicle's registration under the autocycle classification and pay
+22 the appropriate registration fee.
+302.020. 1. Unless otherwise provided for by law, it shall be unlawful for any person,
+2 except those expressly exempted by section 302.080, to:
+3 (1) Operate any vehicle upon any highway in this state unless the person has a valid
+4 license;
+5 (2) Operate a motorcycle or motortricycle upon any highway of this state unless such
+6 person has a valid license that shows the person has successfully passed an examination for
+7 the operation of a motorcycle or motortricycle as prescribed by the director. The director may
+8 indicate such upon a valid license issued to such person, or shall issue a license restricting the
+9 applicant to the operation of a motorcycle or motortricycle if the actual demonstration,
+10 required by section 302.173, is conducted on such vehicle;
+11 (3) Authorize or knowingly permit a motorcycle or motortricycle owned by such
+12 person or under such person's control to be driven upon any highway by any person whose
+13 license does not indicate that the person has passed the examination for the operation of a
+14 motorcycle or motortricycle or has been issued an instruction permit therefor;
+15 (4) Operate a motor vehicle with an instruction permit or license issued to another
+16 person.
+17 2. Every person under twenty-six years of age who is operating or riding as a
+18 passenger on any motorcycle or motortricycle, as defined in section 301.010, upon any
+19 highway of this state shall wear protective headgear at all times the vehicle is in motion;
+20 except that, any person twenty-six years of age or older operating any motorcycle or
+
+HB 513 7
+21 motortricycle who has been issued an instruction permit shall wear protective headgear at all
+22 times the vehicle is in motion. The protective headgear shall meet reasonable standards and
+23 specifications established by the director. No political subdivision of this state shall impose a
+24 protective headgear requirement on the operator or passenger of a motorcycle or
+25 motortricycle. No person shall be stopped, inspected, or detained solely to determine
+26 compliance with this subsection.
+27 3. Notwithstanding the provisions of section 302.340 any person convicted of
+28 violating subdivision (1) or (2) of subsection 1 of this section is guilty of a misdemeanor. A
+29 first violation of subdivision (1) or (2) of subsection 1 of this section shall be punishable as a
+30 class D misdemeanor. A second violation of subdivision (1) or (2) of subsection 1 of this
+31 section shall be punishable as a class A misdemeanor. Any person convicted a third or
+32 subsequent time of violating subdivision (1) or (2) of subsection 1 of this section is guilty of a
+33 class E felony. Notwithstanding the provisions of section 302.340, violation of subdivisions
+34 (3) and (4) of subsection 1 of this section is a misdemeanor, the first violation punishable as a
+35 class D misdemeanor, a second or subsequent violation of this section punishable as a class C
+36 misdemeanor, and the penalty for failure to wear protective headgear as required by
+37 subsection 2 of this section is an infraction for which a fine not to exceed twenty-five dollars
+38 may be imposed. Notwithstanding all other provisions of law and court rules to the contrary,
+39 no court costs shall be imposed upon any person due to such violation. No points shall be
+40 assessed pursuant to section 302.302 for a failure to wear such protective headgear. Prior
+41 pleas of guilty and prior findings of guilty shall be pleaded and proven in the same manner as
+42 required by section 558.021.
+43 4. The provisions of subsection 3 of this section shall not apply to any person
+44 operating a utility vehicle or recreational off-highway vehicle registered under section
+45 301.023.
+304.032. 1. No person shall operate a utility vehicle, as defined in section 301.010,
+2 upon the highways of this state, except as follows:
+3 (1) Utility vehicles registered under section 301.023;
+4 (2) Utility vehicles owned and operated by a governmental entity for official use;
+5 [(2)] (3) Utility vehicles operated for agricultural purposes or industrial on-premises
+6 purposes between the official sunrise and sunset on the day of operation, unless equipped with
+7 proper lighting;
+8 [(3)] (4) Utility vehicles operated by handicapped persons for short distances
+9 occasionally only on the state's secondary roads when operated between the hours of sunrise
+10 and sunset;
+
+HB 513 8
+11 [(4)] (5) Governing bodies of cities may issue special permits for utility vehicles to be
+12 used on highways within the city limits by licensed drivers. Fees of fifteen dollars may be
+13 collected and retained by cities for such permits;
+14 [(5)] (6) Governing bodies of counties may issue special permits for utility vehicles to
+15 be used on county roads within the county by licensed drivers. Fees of fifteen dollars may be
+16 collected and retained by the counties for such permits;
+17 [(6)] (7) Municipalities may by resolution or ordinance allow utility vehicle operation
+18 on streets or highways under the governing body's jurisdiction. Any person operating a utility
+19 vehicle pursuant to a municipal resolution or ordinance shall maintain proof of financial
+20 responsibility in accordance with section 303.160 or maintain any other insurance policy
+21 providing equivalent liability coverage for a utility vehicle.
+22 2. No person shall operate a utility vehicle within any stream or river in this state,
+23 except that utility vehicles may be operated within waterways which flow within the
+24 boundaries of land which a utility vehicle operator owns, or for agricultural purposes within
+25 the boundaries of land which a utility vehicle operator owns or has permission to be upon, or
+26 for the purpose of fording such stream or river of this state at such road crossings as are
+27 customary or part of the highway system. All law enforcement officials or peace officers of
+28 this state and its political subdivisions or department of conservation agents or department of
+29 natural resources park rangers shall enforce the provisions of this subsection within the
+30 geographic area of their jurisdiction.
+31 3. A person operating a utility vehicle on a highway pursuant to an exception covered
+32 in this section shall have a valid operator's or chauffeur's license, except that a handicapped
+33 person operating such vehicle under subdivision [(3)] (4) of subsection 1 of this section, but
+34 shall not be required to have passed an examination for the operation of a motorcycle, and the
+35 vehicle shall be operated at speeds of less than forty-five miles per hour.
+36 4. No persons shall operate a utility vehicle:
+37 (1) In any careless way so as to endanger the person or property of another; or
+38 (2) While under the influence of alcohol or any controlled substance.
+39 5. No operator of a utility vehicle shall carry a passenger, except for agricultural
+40 purposes. The provisions of this subsection shall not apply to any utility vehicle in which the
+41 seat of such vehicle is designed to carry more than one person.
+42 6. A violation of this section shall be a class C misdemeanor. In addition to other
+43 legal remedies, the attorney general or county prosecuting attorney may institute a civil action
+44 in a court of competent jurisdiction for injunctive relief to prevent such violation or future
+45 violations and for the assessment of a civil penalty not to exceed one thousand dollars per day
+46 of violation.
+
+HB 513 9
+304.033. 1. No person shall operate a recreational off-highway vehicle, as defined in
+2 section 301.010, upon the highways of this state, except as follows:
+3 (1) Recreational off-highway vehicles registered under section 301.023;
+4 (2) Recreational off-highway vehicles owned and operated by a governmental entity
+5 for official use;
+6 [(2)] (3) Recreational off-highway vehicles operated for agricultural purposes or
+7 industrial on-premises purposes;
+8 [(3)] (4) Recreational off-highway vehicles operated within three miles of the
+9 operator's primary residence. The provisions of this subdivision shall not authorize the
+10 operation of a recreational off-highway vehicle in a municipality unless such operation is
+11 authorized by such municipality as provided for in subdivision [(5)] (6) of this subsection;
+12 [(4)] (5) Recreational off-highway vehicles operated by handicapped persons for
+13 short distances occasionally only on the state's secondary roads;
+14 [(5)] (6) Governing bodies of cities may issue special permits to licensed drivers for
+15 special uses of recreational off-highway vehicles on highways within the city limits. Fees of
+16 fifteen dollars may be collected and retained by cities for such permits;
+17 [(6)] (7) Governing bodies of counties may issue special permits to licensed drivers
+18 for special uses of recreational off-highway vehicles on county roads within the county. Fees
+19 of fifteen dollars may be collected and retained by the counties for such permits.
+20 2. No person shall operate a recreational off-highway vehicle within any stream or
+21 river in this state, except that recreational off-highway vehicles may be operated within
+22 waterways which flow within the boundaries of land which a recreational off-highway vehicle
+23 operator owns, or for agricultural purposes within the boundaries of land which a recreational
+24 off-highway vehicle operator owns or has permission to be upon, or for the purpose of fording
+25 such stream or river of this state at such road crossings as are customary or part of the
+26 highway system. All law enforcement officials or peace officers of this state and its political
+27 subdivisions or department of conservation agents or department of natural resources park
+28 rangers shall enforce the provisions of this subsection within the geographic area of their
+29 jurisdiction.
+30 3. A person operating a recreational off-highway vehicle on a highway pursuant to an
+31 exception covered in this section shall have a valid operator's or chauffeur's license, except
+32 that a handicapped person operating such vehicle pursuant to subdivision [(4)] (5) of
+33 subsection 1 of this section, but shall not be required to have passed an examination for the
+34 operation of a motorcycle. An individual shall not operate a recreational off-highway vehicle
+35 upon a highway in this state without displaying a lighted headlamp and a lighted tail lamp. A
+36 person may not operate a recreational off-highway vehicle upon a highway of this state unless
+37 such person wears a seat belt. When operated on a highway, a recreational off-highway
+
+HB 513 10
+38 vehicle shall be equipped with a roll bar or roll cage construction to reduce the risk of injury
+39 to an occupant of the vehicle in case of the vehicle's rollover.
+�

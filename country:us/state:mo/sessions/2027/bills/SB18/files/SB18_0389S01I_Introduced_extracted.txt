@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - 0389S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 18
+104TH GENERAL ASSEMBLY
+INTRODUCED BY SENATOR MOSLEY.
+0389S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 115.284, RSMo, and to enact in lieu thereof one new section relating to
+absentee voting for permanently disabled persons.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+Section A. Section 115.284, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 115.284,
+3 to read as follows:
+115.284. 1. There is hereby established an absentee
+2 voting process to assist persons with permanent disabilities
+3 in the exercise of their voting rights.
+4 2. The local election authority shall send an
+5 application to participate in the absentee voting process
+6 set out in this section to any registered voter residing
+7 within the election authority's jurisdiction upon request.
+8 3. Upon receipt of a properly completed application,
+9 the election authority shall enter the voter's name on a
+10 list of voters qualified to participate as absentee voters
+11 pursuant to this section.
+12 4. The application to participate in the absentee
+13 voting process shall be in substantially the following form:
+14 State of _________
+15 County (City) of _________
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 18 2
+16 I, _________ (print applicant's name), declare that
+17 I am a resident and registered voter of _________
+18 County, Missouri, and am permanently disabled. I
+19 hereby request that my name be placed on the
+20 election authority's list of voters qualified to
+21 participate as absentee voters pursuant to section
+22 115.284, and that I be delivered an absentee ballot
+23 [application] for each election in which I am
+24 eligible to vote.
+25 _____________________
+26 Signature of Voter
+27 _____________________
+28 _____________________
+29 Voter's Address
+30 5. [Not earlier than ten weeks before an election but
+31 prior to the fourth Tuesday prior to an election, the
+32 election authority shall deliver to each voter qualified to
+33 participate as absentee voters pursuant to this section an
+34 absentee ballot application if the voter is eligible to vote
+35 in that election. If the voter returns the absentee request
+36 application to the election authority not later than 5:00
+37 p.m. on the second Wednesday before an election and] If the
+38 voter has retained the necessary qualifications to vote, the
+39 election authority shall [provide] deliver to the voter
+40 [with] an absentee ballot, ballot envelope, and such
+41 instructions as are necessary to vote pursuant to this
+42 chapter within five days after absentee ballots become
+43 available.
+44 6. The election authority shall remove from the list
+45 of voters qualified to participate as absentee voters
+46 pursuant to this section any voter who:
+47 (1) Asks to be removed from the list;
+
+SB 18 3
+48 (2) Dies;
+49 (3) Becomes disqualified from voting pursuant to this
+50 chapter; or
+51 (4) No longer resides at the address of his or her
+52 voter registration.
+53 7. All lists of applications under this section shall
+54 be kept confidential. Such lists of applications shall not
+55 be posted or displayed in an area open to the general
+56 public, nor shall such lists of applications be shown to any
+57 unauthorized person.
+✓

@@ -1,0 +1,96 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 399
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HAUSMAN.
+1094H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to fair pricing
+protection, with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 407, RSMo, is amended by adding thereto one new section, to be
+2 known as section 407.1390, to read as follows:
+407.1390. 1. This section shall be known and may be cited as "The Missouri
+2 Consumer Fair Pricing Protection Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Algorithmic pricing", a price for consumer goods or services generated, in
+5 whole or in part, using an automated decision system, machine-learning model, or data-
+6 driven algorithm;
+7 (2) "Consumer", an individual who is a resident of this state and is acting
+8 primarily for personal, family, or household purposes;
+9 (3) "Person", any natural person, partnership, firm, for-profit or not-for-profit
+10 corporation, whether domestic or foreign, company, foundation, trust, business entity or
+11 association, and any agent, employee, salesman, partner, officer, director, member,
+12 stockholder, or associate;
+13 (4) "Personal data", information linked or reasonably linkable to a specific
+14 consumer including, but not limited to, browsing history, search queries, geolocation
+15 data, prior purchases, financial circumstances, digital identifiers, or demographic
+16 profile data;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 399 2
+17 (5) "Personalized price", a price for consumer goods or services that is set for a
+18 specific consumer based on the consumer's data;
+19 (6) "Surveillance pricing", algorithmic pricing data that uses a consumer's
+20 personal data to generate a personalized price.
+21 3. It shall be an unlawful practice under this section and section 407.020 for any
+22 person who offers goods or services in this state to charge different prices to different
+23 consumers for the same or a substantially similar product or service using surveillance
+24 pricing.
+25 4. This section does not apply to price changes that are the result of:
+26 (1) Fluctuations in the cost of acquiring, producing, transporting, or distributing
+27 inventory including, but not limited to, changes in wholesale prices,
+28 manufacturing costs, labor, insurance, or other input costs associated with providing
+29 goods or services to different consumers;
+30 (2) Objective cost differences directly related to the provision, supply, or sale of
+31 goods or services to consumers in different geographic areas, market regions, or
+32 delivery locations including, but not limited to, reasonable variations reflecting the costs
+33 or conditions associated with serving particular areas or responding to differing levels of
+34 supply or demand;
+35 (3) Time-limited sales, promotions, or discounts that are offered in good faith
+36 and in the usual course of the seller's business, including introductory pricing, seasonal
+37 or clearance sales, and advertised promotional events;
+38 (4) Application of any discounts, coupons, promotional offers, rebates, limited-
+39 time sales, loyalty or club member pricing, price comparison tools, competition price
+40 matching, or other reductions or incentives offered to the consumer, including
+41 differentiated pricing based on participation in the programs or accumulation or
+42 redemption of rewards;
+43 (5) Special discount programs, including differentiated pricing offered to
+44 individuals who meet publicly disclosed eligibility criteria, such as teachers, employees,
+45 active-duty or retired military personnel, senior citizens, and students; or
+46 (6) Any other bona fide price change that is reasonably attributable to legitimate
+47 business considerations, including changes in market demand, competitive conditions,
+48 or the seller's cost structure.
+49 5. (1) The attorney general shall have all powers, rights, and duties regarding
+50 any violation under this section as are provided under sections 407.010 to 407.135,
+51 except that the attorney general shall not file criminal charges or assess criminal
+52 penalties against a person for violation of any provision under this section.
+
+HB 399 3
+53 (2) For bringing a civil action under this section, the attorney general shall
+54 establish through a preponderance of evidence that a person's offer of goods or services
+55 to a consumer was based upon surveillance pricing.
+56 6. This section does not create a cause of action for any consumer who suffers an
+57 ascertainable loss based upon a method, act, or practice declared unlawful under this
+58 section.
+59 7. Nothing in this section shall be construed to supersede any federal or state
+60 law.
+61 8. The attorney general may promulgate all necessary rules and regulations for
+62 the administration of this section. Any rule or portion of a rule, as that term is defined
+63 in section 536.010, that is created under the authority delegated in this section shall
+64 become effective only if it complies with and is subject to all of the provisions of chapter
+65 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+66 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+67 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+68 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+69 adopted after August 28, 2027, shall be invalid and void.
+�

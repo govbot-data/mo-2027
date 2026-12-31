@@ -1,0 +1,625 @@
+Title: 
+Official Title: 
+Source: versions - 1499S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 349
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+1499S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 620.3505, 620.3510, 620.3515, and 620.3530, RSMo, and to enact in lieu
+thereof four new sections relating to tax credits for certain capital investments.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 620.3505, 620.3510, 620.3515, and
+2 620.3530, RSMo, are repealed and four new sections enacted in
+3 lieu thereof, to be known as sections 620.3505, 620.3510,
+4 620.3515, and 620.3530, to read as follows:
+1 620.3505. As used in sections 620.3500 to 620.3530,
+2 the following terms shall mean:
+3 (1) "Affiliate", an entity that directly, or
+4 indirectly through one or more intermediaries, controls, or
+5 is controlled by, or is under common control with another
+6 entity. An entity is controlled by another entity if the
+7 controlling entity holds, directly or indirectly, the
+8 majority voting or ownership interest in the controlled
+9 entity or has control over day-to-day operations of the
+10 controlled entity by contract or by law;
+11 (2) "Affiliate capital", capital raised by the rural
+12 investor directly or indirectly from sources, including
+13 leverage sources, directors, members, employees, officers,
+14 and affiliates of the rural investor, other than the amount
+15 invested by the allocatee claiming the tax credits in
+16 exchange for such allocation of tax credits;
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 349 2
+17 (3) "Agribusiness", a business that produces or
+18 provides any goods or services produced in this state
+19 normally used by farmers, ranchers, or producers and
+20 harvesters of aquatic products in their business operations,
+21 or to improve the welfare or livelihood of such persons, or
+22 is involved in the processing and marketing of agricultural
+23 products, farm supplies, and input suppliers, or is engaged
+24 in agribusiness as defined by the United States Department
+25 of Agriculture, or if not engaged in such industries, the
+26 department determines that such investment will be
+27 beneficial to the rural area and the economic growth of the
+28 state;
+29 (4) "Applicable percentage", zero percent for the
+30 initial credit allowance date and the second credit
+31 allowance date, and fifteen percent for the next four credit
+32 allowance dates;
+33 (5) "Base employment", the total number of qualified
+34 employees receiving taxable wages from the eligible business
+35 in the tax year preceding the date of the initial capital
+36 investment;
+37 (6) "Base payroll", the total amount of taxable wages
+38 paid by the eligible business to qualified employees in the
+39 tax year preceding the date of the initial capital
+40 investment;
+41 (7) "Base revenue", the total net revenue earned by
+42 the eligible business in the tax year preceding the date of
+43 the initial capital investment;
+44 (8) "Base taxable sales", the taxable sales of the
+45 eligible business in the tax year preceding the date of the
+46 initial investment;
+47 (9) "Capital investment", any equity investment in a
+48 rural fund by a rural investor which:
+
+SB 349 3
+49 (a) Is acquired after August 28, 2024, or, for a
+50 capital investment in the second round, after August 28,
+51 2027, at its original issuance solely in exchange for cash;
+52 (b) Has one hundred percent of its cash purchase price
+53 used by the rural fund to make qualified investments in
+54 eligible businesses located in this state by the third
+55 credit allowance date; and
+56 (c) Is designated by the rural fund as a capital
+57 investment under sections 620.3500 to 620.3530 and is
+58 certified by the department under the provisions of section
+59 620.3510. This shall include any capital investment that
+60 does not meet the provisions of subdivision (1) of
+61 subsection 1 of section 620.3510 if such investment was a
+62 capital investment in the hands of a prior holder;
+63 (10) "Credit allowance date", the anniversary of the
+64 initial credit allowance date;
+65 (11) "Department", the Missouri department of economic
+66 development;
+67 (12) "Eligible business", a business that, at the time
+68 of the initial qualified investment in the business:
+69 (a) Has fewer than two hundred fifty employees;
+70 (b) Has its principal business operations in this
+71 state;
+72 (c) Is not an alien, foreign entity or foreign-owned
+73 entity, or a foreign government; and
+74 (d) Is engaged in North American Industry
+75 Classification System (NAICS) Sectors 11, 21, 22, 31-33, 48-
+76 49, 62, or 811, or, if not engaged in such industries, the
+77 department determines that such investment will be
+78 beneficial to the rural area and economic growth of the
+79 state.
+
+SB 349 4
+80 Any business which is classified as an eligible business at
+81 the time of the initial investment in such business by a
+82 rural fund shall remain classified as an eligible business
+83 and may receive follow-on investments from any rural fund,
+84 and such follow-on investments shall be qualified
+85 investments even though such business may not meet paragraph
+86 (a) of this subdivision at the time of such investments;
+87 (13) "Full-time employee", an employee of an eligible
+88 business who is scheduled to work an average of at least
+89 thirty-five hours per week for a twelve-month period;
+90 (14) "Fund manager", the person or entity with primary
+91 responsibility for managing a rural fund's investments, as
+92 determined by the department from the rural fund's
+93 application, governing documents, and program records;
+94 (15) "Initial credit allowance date", the date on
+95 which the department certifies a rural fund's capital
+96 investment;
+97 (16) "Initial round", capital investment authority
+98 certified under section 620.3510 before August 28, 2027, and
+99 the capital investments, qualified investments, and tax
+100 credits attributable to such authority;
+101 [(15)] (17) "Leverage source", third-party capital
+102 raised as debt from a depository institution;
+103 [(16)] (18) "Maintained job", the number of qualified
+104 employees at the eligible business at or below base
+105 employment;
+106 [(17)] (19) "Maintained payroll", the total taxable
+107 wages paid by the eligible business to qualified employees
+108 at or below base payroll;
+109 [(18)] (20) "Maintained revenue", the total revenue
+110 earned by the eligible business at or below base revenue;
+
+SB 349 5
+111 [(19)] (21) "Maintained taxable sales", the total
+112 taxable sales of the eligible business at or below base
+113 taxable sales;
+114 [(20)] (22) "New jobs", the number of qualified
+115 employees at the eligible business less the eligible
+116 business' base employment;
+117 [(21)] (23) "New payroll", the amount of taxable wages
+118 paid to qualified employees at the eligible business less
+119 the eligible business' base payroll;
+120 [(22)] (24) "New revenue", the total revenue earned by
+121 the eligible business less the eligible business' base
+122 revenue;
+123 [(23)] (25) "New taxable sales", the total taxable
+124 sales of the eligible business less the eligible business'
+125 base taxable sales;
+126 [(24)] (26) "Principal business operations", the
+127 location where at least sixty percent of a business's
+128 employees work or where employees who are paid at least
+129 sixty percent of such business's payroll work. A business
+130 that has agreed to relocate employees using the proceeds of
+131 a qualified investment to establish its principal business
+132 operations in a new location shall be deemed to have its
+133 principal business operations in such new location if it
+134 satisfied the requirements of this subdivision no later than
+135 one hundred eighty days after receiving a qualified
+136 investment;
+137 [(25)] (27) "Purchase price", the amount paid to the
+138 rural fund that issues a capital investment which shall not
+139 exceed the amount of capital investment authority certified
+140 under the provisions of section 620.3510;
+141 [(26)] (28) "Qualified employee", an employee of an
+142 eligible business who is scheduled to work an average of at
+
+SB 349 6
+143 least thirty-five hours per week for a twelve-month period
+144 or meets the customary practices accepted by that industry
+145 as full time;
+146 [(27)] (29) "Qualified investment", any investment in
+147 an eligible business or any loan to an eligible business
+148 with a stated maturity date of at least one year after the
+149 date of issuance, excluding revolving lines of credit and
+150 senior secured debt unless the chief executive or similar
+151 officer of the eligible business certifies that the eligible
+152 business sought and was denied similar financing from a
+153 depository institution, by a rural fund; provided that, with
+154 respect to any one eligible business, the maximum amount of
+155 investments made in such business by one or more rural
+156 funds, on a collective basis with all of the business's
+157 affiliates, with the proceeds of capital investments shall
+158 be the greater of twenty percent of the rural fund's capital
+159 investment authority or six million five hundred thousand
+160 dollars, exclusive of investments made with repaid or
+161 redeemed investments or interest or profits realized
+162 thereon. For a qualified investment made with the proceeds
+163 of a capital investment in the second round, such limitation
+164 shall be applied by taking into account investments in the
+165 eligible business and its affiliates made with the proceeds
+166 of capital investments in either round;
+167 [(28)] (30) "Rural area", any area of this state that
+168 is set out in the United States Department of Agriculture
+169 census places map as published by the United States
+170 Department of Agriculture with a census place population of
+171 less than fifty thousand inhabitants;
+172 [(29)] (31) "Rural fund", an entity certified by the
+173 department under the provisions of section 620.3510;
+
+SB 349 7
+174 [(30)] (32) "Rural investor", an entity that makes a
+175 capital investment in a rural fund, provided that such
+176 entity is not an alien, foreign entity or foreign-owned
+177 entity, or a foreign government;
+178 (33) "Second round", capital investment authority
+179 certified under subsection 5 of section 620.3510, and the
+180 capital investments, qualified investments, and tax credits
+181 attributable to such authority;
+182 [(31)] (34) "Senior secured debt", any loan that is
+183 secured by a first mortgage on real estate with a loan-to-
+184 value ratio of less than eighty percent;
+185 [(32)] (35) "State sharing ratio", the ratio
+186 determined by taking the sum of the actual and projected
+187 direct and indirect state and local tax revenue projected
+188 over a period of at least ten subsequent years, as shown on
+189 the most recent revenue impact assessment submitted by the
+190 rural fund as required in subdivision (5) of subsection 1 of
+191 section 620.3530, divided by the amount of tax credit equity
+192 contributed by the investors of the rural investor in
+193 exchange for the tax credits authorized pursuant to sections
+194 620.3500 to 620.3530;
+195 [(33)] (36) "State tax liability", any liability
+196 incurred by any entity subject to the state income tax
+197 imposed under chapter 143, excluding withholding tax imposed
+198 under sections 143.191 to 143.265, or an insurance company
+199 paying an annual tax on its gross premium receipts,
+200 including retaliatory tax, or other financial institution
+201 paying taxes to the state or any political subdivision of
+202 the state under the provisions of chapter 148, or an express
+203 company which pays an annual tax on its gross receipts in
+204 this state;
+
+SB 349 8
+205 [(34)] (37) "Taxable sales", taxable sales as reported
+206 to the Missouri department of revenue, calculated as set
+207 forth in sections 144.010 to 144.525;
+208 [(35)] (38) "Third-party capital", the difference
+209 between the rural fund's capital investment and the sum of
+210 the amount invested by the allocatee claiming the tax
+211 credits and the affiliate capital.
+1 620.3510. 1. A rural fund that seeks to have an
+2 equity investment certified as a capital investment eligible
+3 for credits authorized under the provisions of sections
+4 620.3500 to 620.3530 shall apply to the department. The
+5 department shall begin accepting applications within ninety
+6 days of August 28, 2024. The application shall include:
+7 (1) The amount of capital investment requested;
+8 (2) A copy of the applicant's or an affiliate of the
+9 applicant's license as a rural business investment company
+10 under 7 U.S.C. Section 2009cc or as a small business
+11 investment company under 15 U.S.C. Section 681 and a
+12 certificate executed by an executive officer of the
+13 applicant attesting that such license remains in effect and
+14 has not been revoked;
+15 (3) Evidence that, as of the date the application is
+16 submitted, the applicant or affiliates of the applicant have
+17 invested:
+18 (a) At least one hundred million dollars in nonpublic
+19 companies located in counties within the United States with
+20 a population of less than fifty thousand according to the
+21 2020 decennial census of the United States; and
+22 (b) At least thirty million dollars in nonpublic
+23 companies located in Missouri;
+24 (4) A business plan that includes a revenue impact
+25 assessment projecting state and local tax revenue to be
+
+SB 349 9
+26 generated by the applicant's proposed qualified investments,
+27 prepared by a nationally recognized, third-party,
+28 independent economic forecasting firm engaged by the
+29 applicant using a dynamic economic forecasting model that
+30 analyzes the applicant's business plan in yearly increments
+31 over the ten years following the date the application is
+32 submitted to the department. Such plan shall include an
+33 estimate of the new and maintained jobs, new and maintained
+34 payroll, new and maintained revenue, and new and maintained
+35 taxable sales in this state as a result of the applicant's
+36 qualified investments; and
+37 (5) A nonrefundable application fee of five thousand
+38 dollars payable to the department.
+39 2. Within sixty days after the receipt of a completed
+40 application, the department shall grant or deny the
+41 application in full or in part. The department shall deny
+42 the application if:
+43 (1) The applicant does not satisfy all of the criteria
+44 provided under subsection 1 of this section;
+45 (2) The revenue impact assessment submitted with the
+46 application does not demonstrate that the applicant's
+47 business plan will result in a positive fiscal impact on
+48 this state over a ten-year period that exceeds the
+49 cumulative amount of tax credits that would be issued to the
+50 applicant if the application were approved; or
+51 (3) The department has already approved the maximum
+52 amount of capital investment authority under section
+53 620.3515.
+54 3. If the department denies any part of the
+55 application, it shall inform the applicant of the grounds
+56 for such denial. If the applicant provides any additional
+57 information required by the department or otherwise
+
+SB 349 10
+58 completes its application within fifteen days of the notice
+59 of denial, the application shall be considered complete as
+60 of the original date of resubmission. If the applicant
+61 fails to provide the information or fails to complete its
+62 application within the fifteen-day period, the application
+63 shall remain denied and shall be resubmitted in full with a
+64 new submission date and a new application fee.
+65 4. Upon approval of an application, the department
+66 shall certify the proposed equity investment as a capital
+67 investment eligible for credits under sections 620.3500 to
+68 620.3530, subject to the limitations contained in section
+69 620.3515. The department shall provide written notice of
+70 the certification to the applicant, which shall include the
+71 amount of the applicant's capital investment authority. The
+72 department shall certify capital investments in the order
+73 that the applications are received by the department.
+74 Applications received on the same day shall be deemed to
+75 have been received simultaneously. For applications that
+76 are complete and received on the same day, the department
+77 shall certify applications in proportionate percentages
+78 based upon the ratio of the amount of capital investment
+79 authority requested in an application to the total amount of
+80 capital investment authority requested in all applications.
+81 5. (1) Notwithstanding subsections 1 and 2 of this
+82 section to the contrary, the department shall accept
+83 applications for second-round capital investment authority
+84 during a single application period of thirty consecutive
+85 calendar days. The application period shall begin no
+86 earlier than October 2, 2027, and no later than November 26,
+87 2027. The department shall publish the beginning and ending
+88 dates of the application period at least thirty days before
+89 the period begins. An application for second-round capital
+
+SB 349 11
+90 investment authority shall be separate from any application
+91 relating to the initial round.
+92 (2) Except as otherwise provided in this subsection,
+93 applications for second-round capital investment authority
+94 shall be subject to the requirements of this section,
+95 including the application fee, fiscal impact review, grounds
+96 for denial, and cure provisions. The department shall
+97 approve or deny each such application, in whole or in part,
+98 within sixty days after the close of the application period.
+99 (3) Subject to the limitations of subsection 4 of
+100 section 620.3515, the department shall certify second-round
+101 capital investment authority in the following order:
+102 (a) Applications from rural funds holding a
+103 reservation under subdivision (4) of this subsection. If
+104 the amounts requested by such applicants exceed the second-
+105 round capital investment authority available, the department
+106 shall certify such authority among them in proportion to the
+107 amounts requested; and
+108 (b) All other applications, in the order received as
+109 provided in subsection 4 of this section and subject to
+110 subdivision (5) of this subsection. If complete
+111 applications received on the same day exceed the number of
+112 fund manager positions remaining under subdivision (5) of
+113 this subsection, the department shall select among such
+114 applicants by lot and shall certify authority among the
+115 selected applicants in proportion to the amounts requested.
+116 (4) A rural fund in the initial round that, on August
+117 28, 2027, holds capital investment authority that was timely
+118 funded under subsection 1 of section 620.3515 and has not
+119 been approved to exit under subsection 3 of section 620.3530
+120 may file a written declaration of intent to apply for second-
+121 round capital investment authority with the department on or
+
+SB 349 12
+122 before October 1, 2027. The department shall acknowledge
+123 each timely declaration in writing. Only one declaration
+124 shall be effective for each fund manager. A timely
+125 declaration entitles one rural fund managed by the fund
+126 manager to certification under paragraph (a) of subdivision
+127 (3) of this subsection, if such rural fund applies during
+128 the application period and meets the requirements of this
+129 section. A declaration does not constitute certification
+130 and does not reserve any amount of capital investment
+131 authority. A declaration expires upon withdrawal, failure
+132 to file a complete application within the application period
+133 or applicable cure period, or final denial of the
+134 application in full.
+135 (5) The number of fund managers holding second-round
+136 capital investment authority shall not exceed the number of
+137 fund managers of rural funds in the initial round whose
+138 capital investment authority was timely funded under
+139 subsection 1 of section 620.3515. No fund manager shall
+140 hold second-round capital investment authority through more
+141 than one rural fund. The department shall identify the fund
+142 manager on each second-round certification. A change in the
+143 fund manager of a rural fund holding second-round capital
+144 investment authority requires the prior approval of the
+145 department, which shall not approve a change that would
+146 cause the limits of this subdivision to be exceeded.
+147 (6) An application that meets the requirements of this
+148 section but is not certified solely because no second-round
+149 capital investment authority or fund manager position is
+150 available shall be retained by the department in the order
+151 received and shall be eligible for reissued authority under
+152 subdivision (3) of subsection 4 of section 620.3515.
+
+SB 349 13
+1 620.3515. 1. The department shall certify capital
+2 investment authority under the provisions of sections
+3 620.3500 to 620.3530 in amounts that would authorize not
+4 more than sixteen million dollars in state tax credits to be
+5 claimed against state tax liability in any calendar year,
+6 excluding any credit amounts carried forward as provided
+7 under subsection 1 of section 620.3520. This limitation
+8 shall apply only to the initial round. The department shall
+9 not certify capital investment authority in the initial
+10 round after August 28, 2030. Within ninety days of the
+11 applicant receiving notice of certification, the rural fund
+12 shall issue the capital investment to, and receive cash in
+13 the amount of the certified amount from, a rural investor.
+14 At least ten percent of the rural investor's capital
+15 investment shall be composed of affiliate capital. The
+16 rural fund shall provide the department with evidence of the
+17 receipt of the cash investment within ninety-five days of
+18 the applicant receiving notice of certification. Such
+19 evidence shall include details of the third-party capital
+20 raised, including from any leverage source.
+21 2. If the rural fund does not receive the cash
+22 investment and issue the capital investment within such time
+23 period following receipt of the certification notice, the
+24 certification shall lapse and the rural fund shall not issue
+25 the capital investment without reapplying to the department
+26 for certification. Lapsed certifications shall revert to
+27 the department and shall be reissued pro rata to applicants
+28 whose capital investment allocations were reduced during the
+29 immediately preceding application cycle in accordance with
+30 the application process provided under subsection 4 of
+31 section 620.3510. Any lapsed certification not reissued
+
+SB 349 14
+32 within the same calendar year as the lapsed certification
+33 was issued shall not be reissued.
+34 3. A rural fund, before making a qualified investment,
+35 may request from the department a written opinion as to
+36 whether the business in which it proposes to invest is an
+37 eligible business. Such request shall be on a form
+38 developed by the department to be completed by the eligible
+39 business and the rural fund. If the department fails to
+40 notify the rural fund of its determination by the twentieth
+41 business day following its receipt of the completed form and
+42 all information necessary to form its opinion, the business
+43 in which the rural fund proposes to invest shall be deemed
+44 an eligible business.
+45 4. (1) The department shall certify not more than one
+46 hundred million dollars of second-round capital investment
+47 authority, which shall authorize not more than sixty million
+48 dollars in tax credits and no more than sixteen million
+49 dollars in state tax credits shall be claimed in any given
+50 year, excluding amounts carried forward under subsection 1
+51 of section 620.3520, and shall be first allowable in any
+52 calendar year. The limitations of this subdivision are
+53 separate from, and in addition to, the limitation in
+54 subsection 1 of this section. Capital investment authority
+55 that is unused, lapses, or is recaptured in one round shall
+56 not increase the authority available in the other round.
+57 The amount of a second-round certification that lapses
+58 before any tax credit attributable to it has been earned
+59 shall not count against the limitations of this subdivision.
+60 (2) The funding and evidence requirements and
+61 deadlines of subsection 1 of this section shall apply to
+62 second-round capital investment authority. A second-round
+63 capital investment shall be issued only under a second-round
+
+SB 349 15
+64 certification and shall be funded by a separate cash
+65 investment.
+66 (3) In lieu of the reissuance provisions of subsection
+67 2 of this section, lapsed second-round capital investment
+68 authority shall revert to the department. The department
+69 shall reissue such authority first pro rata to second-round
+70 applicants that received less than the amount requested, up
+71 to the amount each requested and did not receive, and then
+72 to applications retained under subdivision (6) of subsection
+73 5 of section 620.3510, in the order received. Reissuance
+74 shall occur within one hundred eighty days after the lapse
+75 and before the program authorized under sections 620.3500 to
+76 620.3530 is sunset.
+77 (4) The department shall identify the applicable round
+78 on each certification and tax credit and shall track
+79 certifications, credit allowance dates, tax credits,
+80 qualified investments, reports, recapture, and exit
+81 separately for each round. A rural fund holding capital
+82 investment authority in both rounds shall maintain separate
+83 records and file separate reports for each certification.
+84 No cash used to fund a capital investment and no qualified
+85 investment shall be counted toward the requirements of both
+86 rounds.
+1 620.3530. 1. Rural funds shall submit a report to the
+2 department within the first fifteen business days after the
+3 second and third credit allowance date. The report
+4 following the second credit allowance date shall provide
+5 documentation as to the investment of sixty percent of the
+6 purchase price of such capital investment in qualified
+7 investments. The report following the third credit
+8 allowance date shall provide documentation as to the
+9 investment of one hundred percent of the purchase price of
+
+SB 349 16
+10 such capital investment in qualified investments. For all
+11 subsequent years, rural funds shall submit an annual report
+12 to the department within ninety days of the beginning of the
+13 calendar year during the compliance period. Unless
+14 previously reported pursuant to this subsection, such
+15 reports shall also include:
+16 (1) The name and location of each eligible business
+17 receiving a qualified investment;
+18 (2) Bank statements of such rural fund evidencing each
+19 qualified investment;
+20 (3) A copy of the written opinion of the department,
+21 as provided in subsection 3 of section 620.3515, or evidence
+22 that such business was an eligible business at the time of
+23 such qualified investment, as applicable;
+24 (4) The total number of new jobs, maintained jobs, new
+25 payroll, maintained payroll, new revenue, and maintained
+26 revenue by each eligible business receiving a qualified
+27 investment from a rural fund;
+28 (5) A revenue impact assessment projecting state and
+29 local tax revenue actually generated and projected to be
+30 generated from a rural fund's qualified investments,
+31 prepared by a nationally recognized, third-party,
+32 independent firm engaged by the rural fund, in agreement
+33 with the department, that uses a dynamic forecasting model
+34 that projects the direct and indirect state and local tax
+35 revenue for a period of not less than ten years; and
+36 (6) Such other information as required by the
+37 department.
+38 2. The program authorized pursuant to sections
+39 620.3500 to 620.3530 shall be considered a business
+40 recruitment tax credit under subdivision (3) of subsection 2
+41 of section 135.800, and any rural fund approved under this
+
+SB 349 17
+42 program shall be subject to the provisions of sections
+43 135.800 to 135.830.
+44 3. On or after the sixth anniversary of the initial
+45 credit allowance date, a rural fund may apply to the
+46 department to exit the program and no longer be subject to
+47 regulation under the provisions of sections 620.3500 to
+48 620.3530. Such request shall be on a form developed by the
+49 department to be completed by the rural fund. The
+50 department shall respond to the exit application within
+51 thirty days of receipt of the completed form. In evaluating
+52 the exit application, the fact that no credits have been
+53 recaptured and that the rural fund has not received a notice
+54 of recapture that has not been cured pursuant to subsection
+55 4 of section 620.3520 shall be sufficient evidence to prove
+56 that the rural fund is eligible for exit. The department
+57 shall not unreasonably deny, delay, or withhold its
+58 determination of an exit application submitted under this
+59 subsection. If the exit application is denied, the notice
+60 shall include the reasons for such determination.
+61 4. Upon exit from the program in accordance with
+62 subsection 3 of this section, in the event the state sharing
+63 ratio is less than one, the state shall receive a share of
+64 distributions made with respect to the capital investment
+65 raised by the rural fund equal to one minus the state
+66 sharing ratio multiplied by the amount of tax credit equity
+67 contributed by the investors of the rural investor in
+68 exchange for the tax credits authorized pursuant to sections
+69 620.3500 to 620.3530, provided the rural fund may make
+70 distributions to make payments on the leverage source in an
+71 amount not to exceed principal and interest owed on the
+72 leverage source.
+
+SB 349 18
+73 5. Pursuant to section 23.253 of the Missouri sunset
+74 act:
+75 (1) The program authorized under sections 620.3500 to
+76 620.3530 shall [expire] automatically sunset six years after
+77 August 28, [2024] 2027, unless reauthorized by an act of the
+78 general assembly; and
+79 (2) Sections 620.3500 to 620.3530 shall terminate on
+80 September first of the calendar year immediately following
+81 the calendar year in which the program authorized under
+82 sections 620.3500 to 620.3530 is sunset; and
+83 (3) [If such program is reauthorized, the program
+84 authorized under sections 620.3500 to 620.3530 shall
+85 automatically sunset six years after the effective date of
+86 the reauthorization of sections 620.3500 to 620.3530; and
+87 (4)] Nothing in this subsection shall preclude a rural
+88 fund that has received certified capital investment
+89 authority from the department [prior to the expiration of
+90 sections 620.3500 to 620.3530 from issuing the capital
+91 investment pursuant to that authority in accordance with
+92 sections 620.3500 to 620.3530] before the program is sunset
+93 from issuing the capital investment pursuant to that
+94 authority, or preclude a rural investor from earning,
+95 claiming, or carrying forward tax credits attributable to
+96 such capital investment. Sections 620.3500 to 620.3530
+97 shall continue to apply to such authority, capital
+98 investments, and tax credits for purposes of reporting,
+99 recapture, exit, and state sharing.
+100 6. The department may adopt such rules, statements of
+101 policy, procedures, forms, and guidelines as may be
+102 necessary to carry out the provisions of sections 620.3500
+103 to 620.3530. Any rule or portion of a rule, as that term is
+104 defined in section 536.010, that is created under the
+
+SB 349 19
+105 authority delegated in this section shall become effective
+106 only if it complies with and is subject to all of the
+107 provisions of chapter 536 and, if applicable, section
+108 536.028. This section and chapter 536 are nonseverable and
+109 if any of the powers vested with the general assembly
+110 pursuant to chapter 536 to review, to delay the effective
+111 date, or to disapprove and annul a rule are subsequently
+112 held unconstitutional, then the grant of rulemaking
+113 authority and any rule proposed or adopted after August 28,
+114 2024, shall be invalid and void.
+✓

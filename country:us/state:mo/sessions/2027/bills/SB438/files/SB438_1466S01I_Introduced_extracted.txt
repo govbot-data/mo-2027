@@ -1,0 +1,192 @@
+Title: 
+Official Title: 
+Source: versions - 1466S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 438
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1466S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 393 and 610, RSMo, by adding thereto five new sections relating to tax
+incentives for data centers, with an emergency clause and a severability clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 393 and 610, RSMo, are amended by
+2 adding thereto five new sections, to be known as sections
+3 393.3063, 393.3066, 393.3069, 393.3072, and 610.037, to read as
+4 follows:
+1 393.3063. Sections 393.3063 to 393.3072 shall be known
+2 and may be cited as the "Data Center Taxpayer Accountability
+3 Act".
+1 393.3066. As used in sections 393.3063 to 393.3072,
+2 the following terms mean:
+3 (1) "Affiliate", an entity that directly or indirectly
+4 controls, is controlled by, or is under common control with
+5 another entity;
+6 (2) "Covered facility", a data center or integrated
+7 campus of data centers with aggregate reasonably projected
+8 peak electric demand of twenty-five megawatts or more.
+9 Facilities on adjacent or contiguous parcels, under common
+10 control, developed under a unified plan, or sharing an
+11 interconnection shall be aggregated without regard to the
+12 number of operators, leases, permits, meters, or development
+13 phases;
+
+SB 438 2
+14 (3) "Data center", a facility or portion of a facility
+15 primarily used to house information technology equipment for
+16 processing, storage, management, or transmission of digital
+17 data;
+18 (4) "Department", the Missouri department of economic
+19 development;
+20 (5) "Operator", the owner, developer, applicant, or
+21 entity with operational control of a covered facility.
+1 393.3069. 1. Notwithstanding section 144.810 or any
+2 other provision of law to the contrary, a certificate of
+3 exemption first approved on or after the effective date of
+4 this section shall not exempt purchases of electricity,
+5 natural gas, water, or other utility service for use by a
+6 covered facility from state or local sales or use tax
+7 otherwise lawfully imposed. A valid certificate issued
+8 before the effective date of this section shall retain its
+9 authorized terms, subject to existing recapture provisions.
+10 This subsection does not impose a tax on any transaction not
+11 otherwise taxable.
+12 2. Before applying for, receiving, or materially
+13 amending a discretionary state or local tax incentive, tax
+14 abatement, payment in lieu of taxes, or other public
+15 financial benefit for a covered facility, the operator shall
+16 file with the department a statement identifying each
+17 proposed benefit, granting entity, estimated present value,
+18 duration, anticipated jobs, and project performance
+19 commitments. An operator shall update the statement upon a
+20 material change and annually during the incentive term. The
+21 department shall make the nonconfidential statement publicly
+22 accessible and may request information directly from the
+23 operator. No political subdivision shall be required by
+24 this section to calculate, verify, publish, certify, or
+
+SB 438 3
+25 report incentive information or conduct an election or
+26 hearing.
+27 3. An operator accepting a discretionary state
+28 incentive shall execute a performance and recapture
+29 agreement with the state agency administering the
+30 incentive. The agreement shall specify measurable
+31 investment, employment, operating commitments, the method of
+32 proportionate recovery of unearned state benefits after
+33 written notice and an opportunity for hearing, and successor
+34 assumption of obligations. Local incentives remain subject
+35 to applicable law and any independently negotiated voluntary
+36 agreements. This subsection imposes no new duty on a local
+37 granting entity.
+38 4. Nothing in this section requires a political
+39 subdivision to establish or administer a new incentive
+40 program or prohibits its governing body from exercising
+41 authority or imposing conditions under otherwise applicable
+42 law.
+1 393.3072. The department may promulgate rules to
+2 administer the state disclosures and state incentive
+3 agreements required under section 393.3069. No rule shall
+4 impose new duties on any political subdivision, rural
+5 electric cooperative, or municipally owned electric
+6 utility. Any rule or portion of a rule, as that term is
+7 defined in section 536.010, that is created under the
+8 authority delegated in this section shall become effective
+9 only if it complies with and is subject to all of the
+10 provisions of chapter 536 and, if applicable, section
+11 536.028. This section and chapter 536 are nonseverable and
+12 if any of the powers vested with the general assembly
+13 pursuant to chapter 536 to review, to delay the effective
+14 date, or to disapprove and annul a rule are subsequently
+
+SB 438 4
+15 held unconstitutional, then the grant of rulemaking
+16 authority and any rule proposed or adopted after the
+17 effective date of this section, shall be invalid and void.
+1 610.037. 1. This section shall be known and may be
+2 cited as the "Data Center Transparency Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Covered facility", the same as defined in section
+5 393.3003;
+6 (2) "Data center", the same as defined in section
+7 393.3003;
+8 (3) "Public governmental body", the same as defined in
+9 section 610.010;
+10 (4) "Public incentive", an incentive that includes a
+11 tax credit, exemption, abatement, payment in lieu of taxes,
+12 bond, loan, grant, or other public financial benefit
+13 associated with a covered facility.
+14 3. An operator seeking a public incentive, public land
+15 transaction, or public infrastructure agreement for a
+16 covered facility shall not demand or offer a contractual
+17 provision purporting to expand a governmental body's
+18 authority to close a record or meeting beyond the exceptions
+19 permitted by chapter 610. Such provision shall be null and
+20 void. Nothing in this section shall prohibit confidential
+21 information from public disclosure and to be kept a closed
+22 record under this chapter.
+23 4. The operator shall submit to the department of
+24 economic development a nonconfidential public project
+25 disclosure containing the facility's proposed location,
+26 operator's contact information, known end user, requested
+27 public incentives, and reasonably estimated public financial
+28 commitments. The operator shall update the disclosure when
+29 material terms change. The department of economic
+
+SB 438 5
+30 development shall publish the disclosure on its website.
+31 Confidential information shall not be disclosed in the
+32 record and shall be kept a closed record pursuant to this
+33 chapter.
+34 5. This section shall not impose any new record
+35 production, redaction, public notice, website posting,
+36 hearing, review, investigation, or reporting requirement on
+37 any political subdivision. Existing rights and obligations
+38 under chapter 610, including sections 610.021 and 610.027,
+39 remain in force. The operator's filing obligations under
+40 this section shall not modify the separate statutory duties
+41 of a public governmental body under existing law.
+42 6. The attorney general may bring a civil action in a
+43 court of competent jurisdiction to enforce the filing and
+44 contractual restrictions in this section. The court may
+45 award declaratory or injunctive relief and costs to the
+46 extent authorized by law. Nothing in this section limits
+47 remedies otherwise available under this chapter.
+48 7. This section shall apply to new agreements and
+49 materially amended, extended, or renewed agreements on or
+50 after the effective date of this section. Existing
+51 contracts shall remain subject to public records law as
+52 otherwise applicable.
+1 Section B. Because of the immediate need for
+2 transparency and protection of taxpayer resources in public
+3 financial arrangements for large-load data centers, section
+4 A of this act is deemed necessary for the immediate
+5 preservation of the public health, welfare, peace, and
+6 safety, and is hereby declared to be an emergency act within
+7 the meaning of the constitution, and section A of this act
+8 shall be in full force and effect upon its passage and
+9 approval.
+
+SB 438 6
+1 Section C. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+✓
