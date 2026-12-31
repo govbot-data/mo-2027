@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - 1148S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 481
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1148S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 334, RSMo, by adding thereto one new section relating to titles reserved for
+licensed physicians.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 334, RSMo, is amended by adding thereto
+2 one new section, to be known as section 334.071, to read as
+3 follows:
+1 334.071. 1. At a health care facility, as the term
+2 "facility" is defined in section 354.600, or in a telehealth
+3 setting, as described in section 191.1145, only physicians
+4 licensed under this chapter shall use the following medical
+5 titles or specialty designations:
+6 (1) "Physician", except that individuals licensed
+7 under chapter 331 may use the term "chiropractic physician",
+8 individuals licensed under section 334.036 may use the term
+9 "assistant physician", and individuals licensed under
+10 sections 334.735 and 334.749 may use the term "physician
+11 assistant";
+12 (2) "Doctor of medicine";
+13 (3) "Medical doctor";
+14 (4) "MD";
+15 (5) "Doctor of osteopathic medicine";
+16 (6) "Doctor of osteopathy";
+17 (7) "DO";
+
+SB 481 2
+18 (8) "Osteopath";
+19 (9) "Osteopathic physician";
+20 (10) "Osteopathic surgeon";
+21 (11) "Surgeon";
+22 (12) "Allergist";
+23 (13) "Anesthesiologist";
+24 (14) "Cardiologist";
+25 (15) "Dermatologist";
+26 (16) "Endocrinologist";
+27 (17) "Emergency physician";
+28 (18) "Family practice physician";
+29 (19) "Gastroenterologist";
+30 (20) "Gynecologist";
+31 (21) "Hematologist";
+32 (22) "Internist";
+33 (23) "Laryngologist";
+34 (24) "Nephrologist";
+35 (25) "Neurologist";
+36 (26) "Neurosurgeon";
+37 (27) "Obstetrician";
+38 (28) "Oncologist";
+39 (29) "Ophthalmologist";
+40 (30) "Orthopedic surgeon";
+41 (31) "Orthopedist";
+42 (32) "Otologist";
+43 (33) "Otolaryngologist";
+44 (34) "Otorhinolaryngologist";
+45 (35) "Pathologist", except that individuals licensed
+46 under section 345.020 in speech-language pathology may use
+47 the term "speech-language pathologist" or "speech
+48 pathologist" in accordance with section 345.020;
+49 (36) "Pediatrician";
+
+SB 481 3
+50 (37) "Physiatrist";
+51 (38) "Primary care physician";
+52 (39) "Proctologist";
+53 (40) "Psychiatrist";
+54 (41) "Radiologist";
+55 (42) "Rheumatologist";
+56 (43) "Rhinologist"; and
+57 (44) "Urologist".
+58 2. In addition to any other remedy provided by state
+59 law, any patient who receives health care services from a
+60 nonphysician health care provider who uses a medical title
+61 or specialty designation reserved for licensed physicians in
+62 violation of this section shall have a cause of action
+63 against the nonphysician health care provider. The patient
+64 may seek:
+65 (1) Actual damages sustained as a result of the
+66 violation;
+67 (2) Injunctive relief to prevent future violations;
+68 (3) Punitive damages if the violation was willful and
+69 reckless; and
+70 (4) Reasonable attorney's fees and court costs.
+71 3. Any individual licensed by a board or committee
+72 within the division of professional registration of the
+73 department of commerce and insurance who violates this
+74 section may be subject to discipline by the relevant
+75 licensing board or committee.
+✓

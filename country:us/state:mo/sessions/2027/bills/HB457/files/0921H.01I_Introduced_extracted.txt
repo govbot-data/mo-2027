@@ -1,0 +1,143 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 457
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE WILLIAMS.
+0921H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 319.015, RSMo, and to enact in lieu thereof one new section relating to
+underground facility safety and damage prevention.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 319.015, RSMo, is repealed and one new section enacted in lieu
+2 thereof, to be known as section 319.015, to read as follows:
+319.015. For the purposes of sections 319.010 to 319.050, the following terms mean:
+2 (1) "Approximate location", a strip of land not wider than the width of the
+3 underground facility plus two feet on either side thereof. In situations where reinforced
+4 concrete, multiplicity of adjacent facilities or other unusual specified conditions interfere with
+5 location attempts, the owner or operator shall designate to the best of his, her, or its ability an
+6 approximate location of greater width;
+7 (2) "Best practices", the damage prevention recommended standard for protecting
+8 vital underground facilities issued by the Common Ground Alliance, sponsored by the
+9 Department of Transportation as described in 49 U.S.C. Section 6105(a), as amended. The
+10 Common Ground Alliance Best Practices shall be read in conjunction with Missouri law; in
+11 any instance in which such best practices conflict with state law, state law shall control;
+12 (3) "Careful and prudent", conducting excavation using best practices;
+13 (4) "Design request", a request from any person for facility location information for
+14 design purposes only;
+15 (5) "Detectible underground location device", any device that is installed
+16 underground and that is capable of being detected from above ground with an electronic
+17 locating device, including a locator strip or locator wire;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 457 2
+18 (6) "Electronic white lining", the process in which an excavator identifies where a
+19 proposed excavation will occur by drawing a polygon shape on a GIS map, transmitted in a
+20 manner that may then be delivered by the notification center to its member operator;
+21 (7) "Emergency", a sudden, unexpected occurrence, presenting a clear and imminent
+22 danger demanding immediate action to prevent or mitigate loss or damage to life, health,
+23 property, or essential public services. "Unexpected occurrence" includes, but is not limited to,
+24 thunderstorms, high winds, ice or snow storms, fires, floods, earthquakes, or other soil or
+25 geologic movements, riots, accidents, water or wastewater pipe breaks, vandalism, or
+26 sabotage;
+27 (8) "Excavation", any operation in which earth, rock or other material in or on the
+28 ground is moved, removed or otherwise displaced by means of any tools, equipment or
+29 explosives and includes, without limitation, backfilling, grading, trenching, digging, ditching,
+30 pulling material from a ditch not in conjunction with routine road maintenance, drilling, well-
+31 drilling, augering, boring, tunneling, scraping, cable or pipe plowing, plowing-in, pulling-in,
+32 ripping, driving, and demolition of structures. Exemptions to this definition include: routine
+33 road maintenance, the use of mechanized tools and equipment to break and remove pavement
+34 and masonry down only to the depth of such pavement or masonry on roads dedicated to the
+35 public use for vehicular traffic, the tilling of soil for agricultural purposes when such
+36 excavation does not exceed sixteen inches in depth, hand digging by a telecommunications
+37 service, community antenna television service, or broadband service provider at depths
+38 of no more than twelve inches for the purpose of connecting a customer to the service
+39 provider's own network, the installation of marking flags and stakes, and the use of
+40 pressurized air to disintegrate and the suction to remove earth, rock, or other materials for the
+41 location of underground facilities. Backfilling or moving earth on the ground in connection
+42 with other excavation operations at the same site shall not be deemed separate instances of
+43 excavation. For railroads regulated by the Federal Railroad Administration, excavation shall
+44 not include any excavating done by a railroad when such excavating is done entirely on land
+45 that the railroad owns or on which the railroad operates, or in the event of an emergency,
+46 excavating done by a railroad on adjacent land;
+47 (9) "Excavator", any person making one or more excavations who is required to make
+48 notices of excavation under the requirements of sections 319.010 to 319.050;
+49 (10) "Locate status", the underground facility owner's designation of the status of the
+50 locate request to the notification center which then makes that information available to the
+51 person making the locate request through electronic or other means;
+52 (11) "Locator strip", a type of detectible underground location device that consists of
+53 a plastic or other durable material ribbon containing a material capable of being detected from
+
+HB 457 3
+54 above ground with an electronic locating device and color coded by type of underground
+55 facility;
+56 (12) "Locator wire", a type of detectible underground location device that consists of
+57 a copper wire or metallic, conductive, noncorrosive trace wire capable of being detected from
+58 above ground with an electronic locating device;
+59 (13) "Marking", the use of paint, flags, stakes, or other clearly identifiable materials
+60 to show the field location of underground facilities, or the area of proposed excavation, in
+61 accordance with the marking standards for underground facilities as designated by the
+62 Common Ground Alliance Best Practices except that "approximate location" shall comply
+63 with the requirements as set forth in subdivision (1) of this section;
+64 (14) "Notification center", a statewide organization operating twenty-four hours a
+65 day, three hundred sixty-five days a year on a not-for-profit basis, supported by a majority of
+66 the underground facility owners in the state of Missouri;
+67 (15) "Notification center participant", an underground facility owner who is a
+68 member and participant in the notification center;
+69 (16) "Permitted project", a project for which a permit for the work to be performed is
+70 required to be issued by a local, state or federal agency and, as a prerequisite to receiving such
+71 permit, the applicant is required to notify all underground facility owners in the area of the
+72 work for purposes of identifying the location of existing underground facilities;
+73 (17) "Person", any individual, firm, joint venture, partnership, corporation,
+74 association, cooperative, municipality, political subdivision, governmental unit, department
+75 or agency and shall include a notification center and any trustee, receiver, assignee or
+76 personal representative thereof;
+77 (18) "Pipeline facility" includes all parts of a facility through which a hazardous
+78 liquid or gas moves in transportation including, but not limited to, pipe, valves and other
+79 appurtenances connected to pipe, pumping units, fabricated assemblies associated with
+80 pumping units, metering and delivery stations and fabricated assemblies therein, and breakout
+81 tanks;
+82 (19) "Reasonable care", includes compliance with Common Ground Alliance Best
+83 Practices;
+84 (20) "Start date of work", the date provided by the excavator on the notice of intent to
+85 excavate that identifies the date of intention to begin excavation;
+86 (21) "State plane coordinates", a system of locating a point on a flat plane developed
+87 by the National Oceanic and Atmospheric Administration and utilized by state agencies, local
+88 governments, and other persons to designate the site of a construction project;
+
+HB 457 4
+89 (22) "Trenchless excavation", horizontal excavation parallel to the surface of the earth
+90 which does not use trenching or vertical digging as the primary means of excavation,
+91 including but not limited to directional boring, tunneling, or augering;
+92 (23) "Underground facility", any item of personal property which shall be buried or
+93 placed below ground for use in connection with the storage or conveyance of water, storm
+94 drainage, sewage, telecommunications service, broadband service, cable television service,
+95 electricity, oil, gas, hazardous liquids or other substances, and shall include but not be limited
+96 to pipes, sewers, conduits, cables, valves, vaults, fiber optic or other lines, wires, manholes,
+97 attachments, or appurtenances, and those portions of pylons or other supports below ground
+98 that are within any public or private street, road or alley, right-of-way dedicated to the public
+99 use or utility easement of record, or prescriptive easement. If gas distribution lines or electric
+100 lines, telecommunications or broadband facilities, cable television facilities, water service
+101 lines, water system, storm drainage or sewer system lines, other than those used for vehicular
+102 traffic control, lighting of streets and highways and communications for emergency response,
+103 are located on private property and are owned solely by the owner or owners of such private
+104 property, such lines or facilities receiving service shall not be considered underground
+105 facilities for purposes of this chapter, except at locations where they cross or lie within an
+106 easement or right-of-way dedicated to public use or owned by a person other than the owner
+107 of the private property. Water and sanitary sewer lines providing service to private property
+108 that are owned solely by the owner of such property shall not be considered underground
+109 facilities at any location. A structure that transports only storm water drainage under
+110 roadways, driveways, or railways shall not be considered an underground facility;
+111 (24) "Underground facility owner", any person who owns or operates underground
+112 facilities;
+113 (25) "Working day", every day, except Saturday, Sunday or a legally declared state or
+114 federal holiday.
+�

@@ -1,0 +1,371 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 644
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE HEWKIN.
+2064H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 361.070, 361.120, 362.020, 362.230, 362.231, 362.235, 362.245, 362.250,
+362.265, 362.270, 362.520, and 408.145, RSMo, and to enact in lieu thereof eleven
+new sections relating to the division of finance.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 361.070, 361.120, 362.020, 362.230, 362.231, 362.235, 362.245,
+2 362.250, 362.265, 362.270, 362.520, and 408.145, RSMo, are repealed and eleven new
+3 sections enacted in lieu thereof, to be known as sections 361.070, 361.120, 362.020, 362.230,
+4 362.231, 362.235, 362.245, 362.265, 362.270, 362.520, and 408.145, to read as follows:
+361.070. 1. The director of finance and all employees of the division of finance,
+2 which term shall, for purposes of this section and section 361.080, include special agents,
+3 shall, before entering upon the discharge of their duties, take the oath of office prescribed by
+4 the constitution, and, in addition, take an oath that they will not reveal the conditions or
+5 affairs of any financial institution or any facts pertaining to the same, that may come to their
+6 knowledge by virtue of their official positions, unless required by law to do so in the
+7 discharge of the duties of their offices or when testifying in any court proceeding. For
+8 purposes of this section and section 361.080, "financial institution" shall mean any entity
+9 subject to chartering, licensing, or regulation by the division of finance.
+10 2. The director of finance and all employees of the division of finance shall further
+11 execute to the state of Missouri good and sufficient bonds with corporate surety, to be
+12 approved by the governor and attorney general, conditioned that they will faithfully and
+13 impartially discharge the duties of their offices, and pay over to the persons entitled by law to
+14 receive it, all money coming into their hands by virtue of their offices. The principal amount
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 644 2
+15 of bond applicable to each employee shall be determined by the state banking and savings and
+16 loan board. The bond, after approval by the governor and attorney general, shall be filed with
+17 the secretary of state for safekeeping. The bond premiums, not to exceed one percent on the
+18 amount thereof, shall be paid out of the state treasury in the same manner as other expenses of
+19 the division.
+20 3. Neither the director of finance nor any employees of the division of finance who
+21 participate in the examination of any bank or trust company, or who may be called upon to
+22 make any official decision or determination affecting the operation of any bank or trust
+23 company, other than the members of the state banking and savings and loan board who are
+24 required to have experience managing a bank or association as defined in chapter 369, shall
+25 be an officer, director, attorney, owner, or holder of stock in any bank or trust company or any
+26 bank holding company as that term is defined in section 362.910, nor shall they receive,
+27 directly or indirectly, any payment or gratuity from any such organization, nor engage in the
+28 negotiation of loans for others with any state bank or trust company[, nor be indebted to any
+29 state bank or trust company].
+30 4. The director of the division of finance shall establish an internal policy to ensure
+31 the professional conduct of employees of the division of finance who participate in the
+32 examination of any person or entity under the jurisdiction of the director of the division of
+33 finance, or who may be called upon to make any official decision or determination affecting
+34 the operation of any person or entity under the jurisdiction of the director of the division of
+35 finance. The policy shall address such matters deemed appropriate by the director of the
+36 division of finance, including, but not limited to, employee indebtedness to regulated
+37 entities, procedures to address and mitigate the conflict of interest presented by offers of
+38 employment or negotiations regarding employment between an employee of the division and
+39 any person or entity under the jurisdiction of the director of the division of finance.
+40 5. The director of finance, in connection with any examination or investigation of any
+41 person, company, or event, shall have the authority to compel the production of documents, in
+42 whatever form they may exist, and shall have the authority to compel the attendance of and
+43 administer oaths to any person having knowledge of any issue involved with the examination
+44 or investigation. The director may seek judicial enforcement of an administrative subpoena
+45 by application to the appropriate court. An administrative subpoena shall be subject to the
+46 same defenses or subject to a protective order or conditions as provided and deemed
+47 appropriate by the court in accordance with the Missouri supreme court rules.
+361.120. [1.] The director of finance [shall preserve all records, reports and papers of
+2 every kind pertaining to the division of finance for a period of ten years, and] shall
+3 permanently preserve all records, reports and papers of a permanent value, including articles
+4 of association and all amendments thereto, and all articles of merger or consolidation and
+
+HB 644 3
+5 amendments thereto. [The director of finance shall make a written report to the governor
+6 whenever required by the governor.
+7 2. After having kept any records, reports, or papers referred to in this section for a
+8 period of ten years, the director may destroy or otherwise dispose of said records in the
+9 manner provided by law.]
+362.020. 1. The articles of agreement mentioned in this chapter shall set out:
+2 (1) The corporate name of the proposed corporation. The corporate name shall not be
+3 a name, or an imitation of a name, used within the preceding [fifty] ten years as a corporate
+4 title of a bank or trust company incorporated in this state;
+5 (2) The name of the city or town and county in this state in which the corporation is to
+6 be located;
+7 (3) The amount of the capital stock of the corporation, the number of shares into
+8 which it is divided, and the par value thereof; that the same has been subscribed in good faith
+9 and all thereof actually paid up in lawful money of the United States and is in the custody of
+10 the persons named as the first board of directors or managers;
+11 (4) The names and places of residences of the several shareholders and number of
+12 shares subscribed by each;
+13 (5) The number and the names of the first directors;
+14 (6) The purposes for which the corporation is formed;
+15 (7) Any provisions relating to the preemptive rights of a shareholder as provided in
+16 section 351.305.
+17
+18 The articles of agreement may provide for the issuance of additional shares of capital stock or
+19 other classes of stock pursuant to the same procedures and conditions as provided under
+20 section 351.180, provided that such terms and procedures are acceptable to the director of
+21 finance and, provided that any notice or other approval required to be given or obtained from
+22 the state of Missouri shall be given or obtained from the director of the division of finance.
+23 2. The articles of agreement may designate the number of directors necessary to
+24 constitute a quorum, and may provide for the number of years the corporation is to continue,
+25 or may provide that the existence of the corporation shall continue until the corporation shall
+26 be dissolved by consent of the stockholders or by proceedings instituted by the state under
+27 any statute now in force or hereafter enacted.
+362.230. Whenever the reserve of a bank or trust company shall fall below the
+2 amount herein required of it and shall remain so for a period of one week, then the bank or
+3 trust company shall not make any new loans, discounts or acceptances, except the discount or
+4 purchase of bills of exchange, payable at sight, until it shall have restored its required reserve
+5 [; provided, however, that if the averages of the daily reserves maintained for any calendar
+
+HB 644 4
+6 week beginning on Thursday are not less than the averages of the daily reserves required by
+7 sections 362.210, 362.213 and 362.215 to be maintained for the week, the bank or trust
+8 company shall be deemed to have complied with the requirements of the sections for each day
+9 of the week].
+362.231. Whenever federal reserve regulations establish the level of reserves to be
+2 maintained by state banks, which are not member banks of the federal reserve, the laws and
+3 regulations relating to reserves in sections [362.210, 362.213, 362.215, 362.217,] 362.225[,]
+4 and 362.230 shall not apply to such banks.
+362.235. 1. Any national banking association incorporated under the laws of the
+2 United States having [its] a place of business in this state may be converted into a bank or
+3 trust company under the laws of the state of Missouri and to be located in the city or town in
+4 which the converting national banking association is located, or alone, or with one or more
+5 other national banking associations, may be consolidated or merged with one or more banks
+6 or trust companies incorporated under the laws of this state under the charter of a bank or trust
+7 company incorporated under the laws of this state, upon compliance with the laws of the
+8 United States in such cases made and provided and upon obtaining the approval of the
+9 director of finance of the state of Missouri. The name of the resulting bank or trust company
+10 in the case of conversion may be the name of the converting national banking association, and
+11 in the case of consolidation or merger may be the name of any one of the parties to the
+12 consolidation or merger, provided that in no case shall the name contain the word "national"
+13 or be the same as or deceptively similar to the name of any bank or trust company
+14 incorporated under the laws of this state which is engaged in business at the time of the
+15 particular conversion, consolidation or merger and is not a party thereto.
+16 2. Upon a majority of the board of directors of the national banking association
+17 certifying to the director of finance that the laws of the United States relating to the approval
+18 of stockholders (and to the approval of the Comptroller of the Currency whenever his or her
+19 approval is required) have been complied with, the majority of the board shall have full power
+20 and authority to complete the conversion, consolidation or merger on the part of the national
+21 banking association, provided that the rights of the dissenting shareholders of the national
+22 banking association shall be determined pursuant to the laws of the United States.
+23 3. (1) In the case of conversion the majority of the board of directors of the national
+24 banking association shall proceed as is provided by law for other individuals in incorporating
+25 a bank or trust company under the laws of this state except that the articles of agreement:
+26 (a) May provide that instead of the capital stock having actually been paid up in
+27 money it is to be paid up in assets of the converting national banking association, the net
+28 value of which is equal to at least the full amount of the capital stock of the proposed resulting
+29 bank or trust company which capital stock shall not be less than that required by law for a
+
+HB 644 5
+30 bank or trust company, as the case may be, to be located in the particular city or town in
+31 which the converting national banking association is located;
+32 (b) Shall provide that the proposed resulting bank or trust company is and shall be
+33 considered the same business and corporate entity as, and a continuation of the corporate
+34 entity and identity of, the converting national banking association although as to rights,
+35 powers and duties the proposed resulting institution is a bank or trust company incorporated
+36 under the laws of the state of Missouri; and
+37 (c) Shall set out the names and addresses of all persons who are to be officers of the
+38 proposed bank or trust company.
+39 (2) If the director of finance, as the result of an examination and investigation made
+40 by him or her, his or her deputies or his or her examiners, is satisfied that such assets are of
+41 such value and that the character, responsibility and general fitness of the persons named in
+42 the articles of agreement are such as to command confidence and warrant belief that the
+43 business of the proposed corporation will be honestly and efficiently conducted in accordance
+44 with the purpose and intent of the laws of this state relative to banks or trust companies, as the
+45 case may be, he or she shall grant the charter. If he or she is not satisfied as to either or both
+46 matters, he or she shall forthwith give notice thereof to the majority of the board of directors
+47 of the converting national banking association who shall have the same right of appeal as is
+48 provided by the laws of this state in the case of the proposed incorporators of a new bank or
+49 trust company.
+50 (3) Upon the approval of the particular conversion being granted the director of
+51 finance shall execute and deliver to the majority of the board of directors of the converting
+52 national banking association his or her certificate setting forth that the bank or trust company
+53 therein named has been duly organized and is the institution resulting from the conversion of
+54 the national banking association into the resulting bank or trust company, and that the
+55 resulting bank or trust company is and shall be considered the same business and corporate
+56 entity as, and a continuation of the corporate entity and identity of, the converting national
+57 banking association. One certified copy of the certificate shall be filed in the public records
+58 of the division of finance and the certificate so filed, or certified copies thereof, shall be taken
+59 in all the courts of this state as evidence of the conversion of the national banking association
+60 into the resulting bank or trust company and that the resulting bank or trust company is the
+61 same business and corporate entity as, and a continuation of the corporate entity and identity
+62 of, the converting national banking association.
+63 (4) When the director of finance has given his or her certificate as aforesaid:
+64 (a) The resulting bank or trust company and all its stockholders, directors, officers,
+65 and employees shall have the same powers and privileges and be subject to the same duties
+
+HB 644 6
+66 and liabilities in all respects as in the case of such an institution had it originally organized as
+67 a bank or trust company under the laws of this state;
+68 (b) All the rights, franchises, and interests of the converting national banking
+69 association in and to every species of property, real, personal and mixed, and choses in action
+70 thereto belonging shall be deemed to be transferred to and vest in the resulting bank or trust
+71 company without any deed or other transfer; and
+72 (c) The resulting bank or trust company by virtue of the conversion and without any
+73 order of any court or otherwise shall hold and enjoy the same and all rights of property and
+74 interests including, but not by way of limitation, appointments, designations and nominations
+75 and all other rights and interests, as trustee, personal representative, conservator, receiver,
+76 registrar, assignee and every other fiduciary capacity in the same manner and to the same
+77 extent as these rights and interests were held or enjoyed by the converting national banking
+78 association at the time of its conversion into the resulting bank or trust company.
+79 4. In the case of consolidation or merger the same shall be consummated by each
+80 national banking association complying with the laws of the United States thereto relating,
+81 and also by each national banking association and each bank or trust company complying
+82 with the provisions of the laws of this state relating to the consolidation or merger of trust
+83 companies, except that it shall not be necessary for a national banking association to obtain
+84 the consent of its shareholders in the manner provided by the law of this state, and except that
+85 where the resulting institution is a bank rather than a trust company the number and
+86 qualifications of directors and any requirement that directors shall or may be divided into
+87 classes shall be determined as provided by law for banks. The rights of dissenting
+88 shareholders of each national banking association shall be determined pursuant to the laws of
+89 the United States and the rights of the dissenting shareholders of each bank or trust company
+90 shall be determined as provided by the laws of this state in the case of consolidation or merger
+91 of trust companies. In the case of the consolidation or merger the resulting bank or trust
+92 company shall be and shall be considered the same business and corporate entity as, and a
+93 continuation of the corporate entity and identity of, each national banking association and
+94 each bank or trust company which is a party to the consolidation or merger, and all and
+95 singular the provisions of sections 362.610 to 362.810 shall apply in the case of any such
+96 consolidation or merger even though one or more of the parties is a national banking
+97 association or a bank as compared with a trust company and as though each party to the
+98 consolidation or merger were a trust company incorporated under the laws of the state of
+99 Missouri.
+362.245. 1. The affairs and business of the corporation shall be managed by a board
+2 of directors, consisting of not less than five nor more than thirty-five stockholders who shall
+3 be elected annually; except, that trust companies in existence on October 13, 1967, may
+
+HB 644 7
+4 continue to divide the directors into three classes of equal number, as near as may be, and to
+5 elect one class each year for three-year terms. Notwithstanding any provision of this chapter
+6 to the contrary, a director who is not a stockholder shall have all the rights, privileges, and
+7 duties of a director who is a stockholder.
+8 2. Each director shall be a citizen and residentof the United States[, and except for a
+9 private trust company as described under section 361.160, at least a majority of the directors
+10 must be residents of this state at the time of their election and during their continuance in
+11 office; provided, however, that if a director actually resides within a radius of one hundred
+12 miles of the banking house of said bank or trust company, even though his or her residence be
+13 in another state adjoining and contiguous to the state of Missouri, he or she shall for the
+14 purposes of this section be considered as a resident of this state and in the event such director
+15 shall be a nonresident of the state of Missouri he or she shall upon his or her election as a
+16 director file with the president of the banking house or such other chief executive officer as
+17 otherwise permitted by this chapter written consent to service of legal process upon him in his
+18 or her capacity as a director by service of the legal process upon the president as though the
+19 same were personally served upon the director in Missouri]. Upon election, any director
+20 residing outside of Missouri may be served with legal process by serving the bank's
+21 president, chief executive officer, or any other officer.
+22 3. [If at a time when not more than a majority of the directors are residents of this
+23 state, except for a private trust company as described under section 361.160, any director
+24 shall cease to be a resident of this state or adjoining state as described in subsection 2 of this
+25 section, he or she shall forthwith cease to be a director of the bank or trust company and his or
+26 her office shall be vacant.
+27 4.] No person shall be a director in any bank or trust company against whom such
+28 bank or trust company shall hold a judgment.
+29 [5.] 4. Cumulative voting shall only be permitted at any meeting of the members or
+30 stockholders in electing directors when it is provided for in the articles of incorporation or
+31 bylaws.
+362.265. 1. The stockholders at any annual or special meeting, provided notice of the
+2 proposed change be given in the notice of the meeting, may, by a majority of all the votes of
+3 the stockholders of the bank or trust company, change by resolution the number of its
+4 directors to such number, not less than five nor more than thirty-five, as they may decide.
+5 2. The directors at any regular or special meeting of directors, by a two-thirds
+6 majority vote of the total number thereof, may increase the number of directors by adding not
+7 more than two additional directors during any one year unless the added directors would
+8 increase the total number of directors to more than thirty-five. The increase shall be effective
+
+HB 644 8
+9 only until the next regular stockholders' meeting, at which time the stockholders shall approve
+10 or reject such increase.
+11 [3. A copy of every stockholders' or directors' resolution changing the number of
+12 directors shall be immediately filed in the office of the director of finance.]
+362.270. Within thirty days after the date on which the annual meeting of the
+2 stockholders is held the directors elected at such meeting shall[, after subscribing the oath
+3 required in section 362.250,] hold a meeting at which they shall elect a chief executive officer
+4 which the board may designate as president or another appropriate title, from their own
+5 number, one or more vice presidents, and such other officers as are provided for by the
+6 bylaws to be elected annually, except as otherwise provided by law.
+362.520. 1. Any bank or depository trust company organized under the laws of the
+2 state of Missouri or any national bank doing business in Missouri may remain closed on any
+3 Sunday or public holiday, as defined in section 9.010, and, in addition, on any day of the week
+4 fixed at least [fifteen days] twenty-four hours in advance [by the adoption of a resolution to
+5 such effect by a majority vote of the board of directors thereof,] and notice thereof posted in
+6 the bank or depository trust company for the same time.
+7 2. Any bank or depository trust company may be closed or remain closed whenever
+8 in the judgment of the directors, the president or other officer in charge, the lives or safety of
+9 the institution's employees or the institution itself would be endangered or placed in jeopardy
+10 by an emergency arising from fire, flood, storm, snow, power failure, shortage of fuel,
+11 robbery, riot or threat of riot, or similar emergency. The bank or depositorytrust company so
+12 closed [shall notify the director of finance of its action and the reasons therefor within twelve
+13 hours thereafter and such bank or trust company] shall reopen within [twenty-four] forty-
+14 eight hours after such closing unless permission shall be granted by the director of finance to
+15 remain closed for a longer period of time. [On all closings under this section a full report in
+16 writing shall be furnished the director of finance.]
+17 3. Any day on which a bank or depositorytrust company organized under the laws of
+18 the state of Missouri or national bank doing business in Missouri pursuant to this section
+19 remains closed shall, with respect to the bank or depository trust company or national bank,
+20 be deemed a holiday for the purposes of chapter 400 and amendments thereto, and the bank or
+21 depository trust company or national bank shall not be required to permit access to its safe-
+22 deposit vaults while it is so closed.
+23 4. Where a contract by its terms requires the payment of money or the performance of
+24 a condition on any such day by or at such bank or depository trust company or national bank
+25 the payment may be made or condition performed on the next business day succeeding the
+26 day when the bank, depository trust company or national bank shall so remain or be closed,
+
+HB 644 9
+27 with the same force and effect as if made or performed in accordance with the terms of the
+28 contract.
+29 5. A branch of any bank or depository trust company may be closed as provided in
+30 subsection 2 of this section, whether or not the main banking house is so closed, but the day
+31 shall not be a bank holiday as provided in subsections 3 and 4 of this section unless the main
+32 banking house is closed.
+33 6. A branch office of any bank or depositorytrust company organized under the laws
+34 of the state of Missouri may be temporarily closed for any reasonable period of time for
+35 repairs, remodeling, or other purposes decided upon by the board of directors provided that
+36 notice [of the board's resolution] concerning such is both posted in the lobby and on the
+37 entrances of the affected location [and supplied to the director of finance] at least thirty days
+38 prior to the temporary closing.
+408.145. 1. To encourage competitive equality, lenders issuing credit cards in this
+2 state pursuant to the authority of section 408.100 or 408.200, may issue such credit cards
+3 under such terms and conditions which any lender in any contiguous state is permitted to
+4 utilize for credit cards issued in such contiguous state by such state's statutes. State-chartered
+5 lenders issuing credit cards in reliance on this subsection shall file a copy of the pertinent
+6 statutes of one contiguous state authorizing credit card terms and conditions with the director
+7 of finance or such lender's principal state regulator. The director of finance or other principal
+8 state regulator shall, within thirty days after receipt of the filing, approve or disapprove of
+9 such terms and conditions on the sole basis of whether the statutes of such contiguous state
+10 permit such terms and conditions, and without regard to the restrictions placed upon credit
+11 cards by subsection 2 of this section. When the lender is chartered by the federal government,
+12 or any agency thereunder, or is unregulated, such lender shall file with and be approved by the
+13 Missouri attorney general under the same provision as provided a state-chartered lender.
+14 2. "Credit card" as used in this section shall mean a credit device defined as such in
+15 the federal Consumer Credit Protection Act and regulations thereunder, except:
+16 (1) The term shall be limited to credit devices which permit the holder to purchase
+17 goods and service upon presentation to third parties whether or not the credit card also
+18 permits the holder to obtain loans of any other type; and
+19 (2) Such credit device shall only provide credit which is not secured by real [or
+20 personal] property.
+21 3. "Lender" as used in this section shall mean any category of depository or
+22 nondepository creditor. Notwithstanding the provisions of sections 408.100 to 408.190 to the
+23 contrary, the lender shall declare on each credit card contract whether the credit card is issued
+24 pursuant to this section.
+
+HB 644 10
+[362.250. 1. Every person elected director of a bank or trust company
+2 shall, within thirty days after election, qualify himself or herself as director by
+3 filing with the officers of the bank or trust company an oath that he or she will,
+4 so far as the duty devolves on him or her, diligently and honestly administer
+5 the affairs of the bank or trust company, and will not knowingly violate, or
+6 willingly permit to be violated, any of the provisions of law applicable to the
+7 bank or trust company.
+8 2. The oath shall be subscribed by the director making it, and certified
+9 by an officer authorized by law to administer oaths, and the fact of the oath
+10 having been made and filed with the officers of the bank or trust company
+11 shall be noted on the records of the acts of the directors.
+12 3. The oath, subscribed by the director making it and certified by the
+13 officer before whom it is taken, shall be retained with the official records of
+14 the board of directors.
+15 4. Failure to comply with this provision within the time specified shall
+16 work a forfeiture of the position; provided, however, that the director of
+17 finance may, for cause deemed sufficient by him or her, extend the time; and
+18 when any vacancy occurs by this failure the board of directors shall, at the next
+19 regular meeting thereafter, enter the fact of the vacancy upon their records and
+20 promptly proceed to elect some competent person to fill the vacancy for the
+21 unexpired term.]
+�

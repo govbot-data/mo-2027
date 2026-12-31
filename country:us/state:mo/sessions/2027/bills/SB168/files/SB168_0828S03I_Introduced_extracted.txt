@@ -1,0 +1,322 @@
+Title: 
+Official Title: 
+Source: versions - 0828S.03I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 168
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR DEERING.
+0828S.03I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 135.326, 135.327, and 135.333, RSMo, and to enact in lieu thereof three new
+sections relating to a tax credit for adoption expenses.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 135.326, 135.327, and 135.333, RSMo,
+2 are repealed and three new sections enacted in lieu thereof, to
+3 be known as sections 135.326, 135.327, and 135.333, to read as
+4 follows:
+1 135.326. As used in sections 135.325 to 135.339, the
+2 following terms shall mean:
+3 (1) "Business entity", person, firm, a partner in a
+4 firm, corporation or a shareholder in an S corporation doing
+5 business in the state of Missouri and subject to the state
+6 income tax imposed by the provisions of chapter 143, or a
+7 corporation subject to the annual corporation franchise tax
+8 imposed by the provisions of chapter 147, or an insurance
+9 company paying an annual tax on its gross premium receipts
+10 in this state, or other financial institution paying taxes
+11 to the state of Missouri or any political subdivision of
+12 this state under the provisions of chapter 148, or an
+13 express company which pays an annual tax on its gross
+14 receipts in this state pursuant to chapter 153;
+15 (2) "Child", any individual who:
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 168 2
+16 (a) Has not attained an age of at least eighteen
+17 years; or
+18 (b) Is eighteen years of age or older but is
+19 physically or mentally incapable of caring for himself or
+20 herself;
+21 (3) "Disability", a mental, physical, or emotional
+22 impairment that substantially limits one or more major life
+23 activities, whether the impairment is congenital or acquired
+24 by accident, injury or disease, and where the impairment is
+25 verified by medical findings;
+26 (4) "Good-faith adoption effort", an attempt by a
+27 person residing in this state to adopt a child in which the
+28 person:
+29 (a) Has entered into a written agreement for adoption
+30 services with the children's division, a licensed child-
+31 placing agency, or an attorney licensed in this state, or
+32 has filed a petition for adoption or for transfer of custody
+33 under chapter 453;
+34 (b) Has initiated or completed an adoption assessment
+35 under section 453.070, or an equivalent assessment required
+36 by the jurisdiction in which the adoption is pursued;
+37 (c) Has incurred nonrecurring adoption expenses in
+38 connection with the adoption of a child, whether or not a
+39 specific child has been identified; and
+40 (d) Has not knowingly made a material
+41 misrepresentation or omission to the court, the children's
+42 division, the child-placing agency, or the birth parents in
+43 connection with the adoption;
+44 (5) "Nonrecurring adoption expenses", reasonable and
+45 necessary adoption fees, court costs, attorney fees, and
+46 other expenses which are directly related to the legal
+47 adoption of a child which are not otherwise reimbursed, and
+
+SB 168 3
+48 which are not incurred in violation of federal, state, or
+49 local law;
+50 [(5)] (6) "Special needs child", a child for whom it
+51 has been determined by the children's division, or by a
+52 child-placing agency licensed by the state, or by a court of
+53 competent jurisdiction to be a child:
+54 (a) That cannot or should not be returned to the home
+55 of his or her parents; and
+56 (b) Who has a specific factor or condition such as
+57 age, membership in a sibling group, medical condition or
+58 diagnosis, or disability because of which it is reasonable
+59 to conclude that such child cannot be easily placed with
+60 adoptive parents;
+61 [(6)] (7) "State tax liability", any liability
+62 incurred by a taxpayer under the provisions of chapter 143,
+63 chapter 147, chapter 148, and chapter 153, exclusive of the
+64 provisions relating to the withholding of tax as provided
+65 for in sections 143.191 to 143.265 and related provisions;
+66 (8) "Unsuccessful adoption effort", a good-faith
+67 adoption effort that does not result in a final decree of
+68 adoption of the identified child because:
+69 (a) A birth parent or other person whose consent is
+70 required under section 453.030 refuses to consent, withdraws
+71 consent, or has consent set aside;
+72 (b) A court of competent jurisdiction denies the
+73 petition for adoption or orders the child removed from the
+74 person's custody;
+75 (c) The child dies before the adoption is final;
+76 (d) The children's division or the child-placing
+77 agency terminates the placement for reasons not caused by
+78 the misconduct of the person; or
+
+SB 168 4
+79 (e) The person withdraws from the adoption for good
+80 cause, as determined by the department of social services by
+81 rule.
+1 135.327. 1. [Any person residing in this state who
+2 legally adopts a special needs child on or after January 1,
+3 1988, and before January 1, 2000, shall be eligible to
+4 receive a tax credit of up to ten thousand dollars for
+5 nonrecurring adoption expenses for each child adopted that
+6 may be applied to taxes due under chapter 143. Any business
+7 entity providing funds to an employee to enable that
+8 employee to legally adopt a special needs child shall be
+9 eligible to receive a tax credit of up to ten thousand
+10 dollars for nonrecurring adoption expenses for each child
+11 adopted that may be applied to taxes due under such business
+12 entity's state tax liability, except that only one ten
+13 thousand dollar credit is available for each special needs
+14 child that is adopted.
+15 2.] Any person residing in this state who proceeds in
+16 good faith with the adoption of a special needs child on or
+17 after January 1, 2000, and before January 1, 2022, shall be
+18 eligible to receive a tax credit of up to ten thousand
+19 dollars for nonrecurring adoption expenses for each child
+20 that may be applied to taxes due under chapter 143;
+21 provided, however, that beginning on March 29, 2013, the tax
+22 credits shall only be allocated for the adoption of special
+23 needs children who are residents or wards of residents of
+24 this state at the time the adoption is initiated. Any
+25 business entity providing funds to an employee to enable
+26 that employee to proceed in good faith with the adoption of
+27 a special needs child shall be eligible to receive a tax
+28 credit of up to ten thousand dollars for nonrecurring
+29 adoption expenses for each child that may be applied to
+
+SB 168 5
+30 taxes due under such business entity's state tax liability,
+31 except that only one ten thousand dollar credit is available
+32 for each special needs child that is adopted.
+33 [3.] 2. Any person residing in this state who proceeds
+34 in good faith with the adoption of a child on or after
+35 January 1, 2022, regardless of whether such child is a
+36 special needs child, shall be eligible to receive a tax
+37 credit of up to ten thousand dollars for nonrecurring
+38 adoption expenses for each child that may be applied to
+39 taxes due under chapter 143. The tax credit shall be
+40 allowed regardless of whether the child adopted is a
+41 resident or ward of a resident of this state at the time the
+42 adoption is initiated; however, for all fiscal years ending
+43 on or before June 30, 2024, priority shall be given to
+44 applications to claim the tax credit for special needs
+45 children who are residents or wards of residents of this
+46 state at the time the adoption is initiated. Any business
+47 entity providing funds to an employee to enable that
+48 employee to proceed in good faith with the adoption of a
+49 child shall be eligible to receive a tax credit of up to ten
+50 thousand dollars for nonrecurring adoption expenses for each
+51 child that may be applied to taxes due under such business
+52 entity's state tax liability; except that, only one credit,
+53 up to ten thousand dollars, shall be available for each
+54 child who is adopted.
+55 [4.] 3. Individuals and business entities may claim a
+56 tax credit for their total nonrecurring adoption expenses in
+57 each year that the expenses are incurred.
+58 4. A claim for fifty percent of the credit shall be
+59 allowed when the child is placed in the home. A claim for
+60 the remaining fifty percent shall be allowed when the
+61 adoption is final.
+
+SB 168 6
+62 5. (1) In lieu of the procedure provided under
+63 subsection 4 of this section, for all tax years beginning on
+64 or after January 1, 2028, an individual or business entity
+65 may elect to claim a portion of the tax credit for
+66 documented nonrecurring adoption expenses actually paid
+67 prior to placement of the child. Multiple claims may be
+68 taken pursuant to this subsection, provided that the total
+69 of such claims shall not exceed forty percent of the maximum
+70 amount allowable per child or the amount of nonrecurring
+71 adoption expenses actually paid and not otherwise
+72 reimbursed, whichever is less.
+73 (2) Any amount of the tax credit claimed prior to
+74 placement of the child shall reduce the amount otherwise
+75 allowable upon placement and finalization of the adoption.
+76 Fifty percent of any remaining amounts not claimed pursuant
+77 to this subsection shall be allowed when the child is placed
+78 in the home, and the remaining amount shall be allowed when
+79 the adoption is final. In no event shall the amount claimed
+80 exceed the maximum amount allowable per child as provided in
+81 subsection 6 of this section.
+82 (3) An individual or business entity electing to claim
+83 a portion of the tax credit pursuant to this subsection
+84 shall submit documentation to the director of revenue
+85 indicating the amount of nonrecurring adoption expenses
+86 incurred, evidence of a good-faith adoption effort, and any
+87 other information reasonably required by the director of
+88 revenue. An individual or business entity shall not be
+89 required to obtain the consent of an expectant or biological
+90 parent to qualify for claiming a tax credit pursuant to this
+91 subsection.
+92 (4) An unsuccessful adoption effort shall not, by
+93 itself, require repayment of a credit properly claimed
+
+SB 168 7
+94 pursuant to this subsection, provided that the individual or
+95 business entity shall not claim any reimbursed nonrecurring
+96 adoption expenses for any future adoption. The department
+97 of revenue may recapture tax credits claimed through fraud,
+98 duplicate claims, or material misrepresentation.
+99 (5) The provisions of this subsection shall not be
+100 construed to modify adoption consent requirements, parental
+101 notice or counsel rights, termination of parental rights
+102 standards, or the judicial best-interest determination. No
+103 tax credit authorized by this subsection shall constitute
+104 consideration for consent to adoption or relinquishment of
+105 parental rights.
+106 6. The total amount of [these] tax credits shall not
+107 exceed the maximum limit of ten thousand dollars per child.
+108 For all tax years beginning on or after January 1, 2024, the
+109 total amount of [these] tax credits allowed per child shall
+110 be adjusted annually for increases in cost-of-living, if
+111 any, as of the preceding July over the level of July of the
+112 immediately preceding year of the Consumer Price Index for
+113 All Urban Consumers. [The cumulative amount of tax credits
+114 which may be claimed by taxpayers claiming the credit for
+115 nonrecurring adoption expenses in any one fiscal year prior
+116 to July 1, 2004, shall not exceed two million dollars. The
+117 cumulative amount of tax credits that may be claimed by
+118 taxpayers claiming the credit for nonrecurring adoption
+119 expenses shall not be more than two million dollars but may
+120 be increased by appropriation in any fiscal year beginning
+121 on or after July 1, 2004, and ending on or before June 30,
+122 2021.] The cumulative amount of tax credits that may be
+123 claimed by taxpayers claiming the credit for nonrecurring
+124 adoption expenses shall not exceed six million dollars in
+125 any fiscal year beginning on or after July 1, 2021, and
+
+SB 168 8
+126 ending on or before June 30, 2024. For all fiscal years
+127 beginning on or after July 1, 2024, there shall be no limit
+128 imposed on the cumulative amount of tax credits that may be
+129 claimed by taxpayers claiming the credit for nonrecurring
+130 adoption expenses. For all fiscal years beginning on or
+131 after July 1, 2006, applications to claim the adoption tax
+132 credit shall be filed between July first and April fifteenth
+133 of each fiscal year.
+134 [5.] 7. Notwithstanding any provision of law to the
+135 contrary, any individual or business entity may assign,
+136 transfer or sell tax credits allowed in this section. Any
+137 sale of tax credits claimed pursuant to this section shall
+138 be [at a discount rate of] for a price not less than seventy-
+139 five percent [or greater of the amount] of the face value of
+140 the credits sold.
+141 8. (1) For purposes of this subsection, the following
+142 terms mean:
+143 (a) "Military relocation", the relocation of a service
+144 member, and of the service member's spouse and dependents,
+145 under permanent change of station orders;
+146 (b) "Service member", a member of the Armed Forces of
+147 the United States, as defined in 10 U.S.C. Section
+148 101(a)(4), including a member of a reserve component, or a
+149 member of the Missouri National Guard on active duty.
+150 (2) Notwithstanding any other provision of sections
+151 135.325 to 135.339 to the contrary, a person who resided in
+152 this state when the person began a good-faith adoption
+153 effort and who ceases to reside in this state before the
+154 adoption is final because of the military relocation of the
+155 person or the person's spouse shall remain eligible for the
+156 full amount of the tax credit allowed under this section,
+
+SB 168 9
+157 including the portion allowed when the adoption is final, as
+158 if the person had continued to reside in this state, if:
+159 (a) The person submits a copy of the permanent change
+160 of station orders to the department of revenue with the
+161 person's claim for the tax credit; and
+162 (b) The adoption becomes final, or the good-faith
+163 adoption effort becomes an unsuccessful adoption effort,
+164 within two years after the military relocation.
+165 (3) For purposes of sections 135.325 to 135.339, a
+166 service member whose domicile is in this state, and the
+167 service member's spouse, shall be deemed to reside in this
+168 state, regardless of where the service member is stationed.
+169 (4) A person, other than a person described in
+170 subdivision (2) of this subsection, who ceases to reside in
+171 this state before the adoption is final shall remain
+172 eligible for the portion of the tax credit allowed when the
+173 adoption is final only if:
+174 (a) The person resided in this state when the good-
+175 faith adoption effort began and when the child was placed in
+176 the person's home; and
+177 (b) The adoption is finalized by a court of this
+178 state, or the child was placed by the children's division or
+179 by a child-placing agency licensed in this state.
+1 135.333. 1. (1) For tax years beginning on or before
+2 December 31, 2023, any amount of tax credit which exceeds
+3 the tax due or which is applied for and otherwise eligible
+4 for issuance but not issued shall not be refunded but may be
+5 carried over to any subsequent tax year, not to exceed a
+6 total of five years for which a tax credit may be taken for
+7 each child adopted.
+8 (2) For all tax years beginning on or after January 1,
+9 2024, any amount of tax credit that is issued and which
+
+SB 168 10
+10 exceeds the tax due, including amounts claimed pursuant to
+11 subsection 5 of section 135.327, shall be refunded to the
+12 taxpayer; however, any tax credits carried forward from tax
+13 years beginning on or before December 31, 2023, shall not be
+14 refundable.
+15 2. Tax credits that are assigned, transferred or sold
+16 as allowed in section 135.327 may be assigned, transferred
+17 or sold in their entirety notwithstanding the taxpayer's tax
+18 due.
+✓

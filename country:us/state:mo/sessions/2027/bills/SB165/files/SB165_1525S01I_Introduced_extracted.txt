@@ -1,0 +1,1827 @@
+Title: 
+Official Title: 
+Source: versions - 1525S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 165
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR ALEXANDER.
+1525S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 340.200, 340.208, 340.210, 340.212, 340.216, 340.218, 340.220, 340.222,
+340.226, 340.228, 340.230, 340.232, 340.234, 340.238, 340.258, 340.264, 340.296,
+340.298, 340.300, 340.302, 340.304, 340.306, 340.310, 340.312, 340.314, 340.318,
+340.320, 340.322, 340.326, 340.328, 340.330, 340.337, 340.341, 340.343, 340.347,
+340.390, and 340.393, RSMo, and to enact in lieu thereof thirty-nine new sections
+relating to the licensing of certain veterinary professionals.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 340.200, 340.208, 340.210, 340.212,
+2 340.216, 340.218, 340.220, 340.222, 340.226, 340.228, 340.230,
+3 340.232, 340.234, 340.238, 340.258, 340.264, 340.296, 340.298,
+4 340.300, 340.302, 340.304, 340.306, 340.310, 340.312, 340.314,
+5 340.318, 340.320, 340.322, 340.326, 340.328, 340.330, 340.337,
+6 340.341, 340.343, 340.347, 340.390, and 340.393, RSMo, are
+7 repealed and thirty-nine new sections enacted in lieu thereof,
+8 to be known as sections 340.200, 340.208, 340.210, 340.212,
+9 340.216, 340.218, 340.220, 340.222, 340.226, 340.228, 340.230,
+10 340.232, 340.234, 340.238, 340.249, 340.251, 340.258, 340.264,
+11 340.296, 340.298, 340.300, 340.302, 340.304, 340.306, 340.310,
+12 340.312, 340.314, 340.318, 340.320, 340.322, 340.326, 340.328,
+13 340.330, 340.337, 340.341, 340.343, 340.347, 340.390, and
+14 340.393, to read as follows:
+1 340.200. When used in sections 340.200 to 340.330, the
+2 following terms mean:
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 165 2
+3 (1) "AAVSB", the American Association of Veterinary
+4 State Boards;
+5 (2) "Accredited school of veterinary medicine", any
+6 veterinary college or division of a university or college
+7 that offers the degree of doctor of veterinary medicine or
+8 its equivalent and is accredited by the [American Veterinary
+9 Medical Association (AVMA)] Council on Education of the AVMA
+10 or an equivalent accrediting body recognized by the United
+11 States Department of Education as approved by board rules;
+12 (3) "Accredited program in veterinary technology", any
+13 postsecondary educational program that offers a degree in
+14 veterinary technology or its equivalent and is accredited by
+15 the Committee on Veterinary Technician Education and
+16 Activities of the AVMA;
+17 (4) "Allied professionals", health care professionals
+18 who hold licenses issued by a Missouri state regulatory
+19 board in areas of traditional human medicine. Allied
+20 professionals support, enhance, or extend the services
+21 provided by veterinary care providers. Allied professionals
+22 work under the immediate supervision of a licensed
+23 veterinarian, unless otherwise determined by board rule, or
+24 excluded by subdivision (10) of subsection 1 of section
+25 340.216;
+26 [(2)] (5) "Animal", any wild, exotic or domestic,
+27 living or dead animal or mammal other than man, including
+28 birds, fish and reptiles;
+29 [(3)] (6) "Animal chiropractic", the examination and
+30 treatment of an animal through vertebral subluxation complex
+31 or spinal, joint, or musculoskeletal manipulation by an
+32 animal chiropractic practitioner. The term "animal
+33 chiropractic" shall not be construed to require supervision
+34 by a licensed veterinarian to practice or to allow the
+
+SB 165 3
+35 diagnosing of an animal; the performing of surgery; the
+36 dispensing, prescribing, or administering of medications,
+37 drugs, or biologics; or the performance of any other type of
+38 veterinary medicine when performed by an individual licensed
+39 by the state board of chiropractic examiners;
+40 [(4)] (7) "Animal chiropractic practitioner":
+41 (a) A licensed veterinarian; or
+42 (b) An individual who is licensed by the state board
+43 of chiropractic examiners to engage in the practice of
+44 chiropractic, as defined in section 331.010; who is
+45 certified by the AVCA, IVCA, or other equivalent certifying
+46 body; who has graduated from a certification course in
+47 animal chiropractic with not less than two hundred ten hours
+48 of instruction; and whose practice of animal chiropractic
+49 shall be regulated by the state board of chiropractic
+50 examiners under chapter 331;
+51 [(5)] (8) "Applicant", an individual who files an
+52 application to be licensed to practice veterinary medicine
+53 or to be registered as a veterinary technician;
+54 [(6)] (9) "Appointed member of the board", regularly
+55 appointed members of the Missouri veterinary medical board,
+56 not including the state veterinarian who serves on the board
+57 ex officio;
+58 [(7)] (10) "AVCA", the American Veterinary
+59 Chiropractic Association or its successor organization;
+60 (11) "AVMA", the American Veterinary Medical
+61 Association;
+62 [(8)] (12) "Board", the Missouri veterinary medical
+63 board;
+64 (13) "Certified veterinary assistant", an unregistered
+65 assistant who completed additional training with the
+
+SB 165 4
+66 Certified Veterinary Assistant Program of the Missouri
+67 Veterinary Medical Association;
+68 [(9)] (14) "Consulting veterinarian", a veterinarian
+69 licensed in another state, country or territory who gives
+70 advice or demonstrates techniques to a licensed Missouri
+71 veterinarian or group of licensed Missouri veterinarians.
+72 The licensed veterinarian receiving the consultation
+73 maintains the veterinarian-client-patient relationship;
+74 [(10)] (15) "ECFVG certificate", a certificate issued
+75 by the American Veterinary Medical Association Educational
+76 Commission for Foreign Veterinary Graduates or its
+77 successor. The certificate [must] shall indicate that the
+78 holder of the certificate has demonstrated knowledge and
+79 skill equivalent to that possessed by a graduate of an
+80 accredited school of veterinary medicine with a doctor of
+81 veterinary medicine degree or its equivalent;
+82 [(11)] (16) "Emergency", when an animal has been
+83 placed in a life-threatening condition and immediate
+84 treatment is necessary to sustain life or where death is
+85 imminent and action is necessary to relieve pain or
+86 suffering;
+87 [(12)] (17) "Faculty member", full professors,
+88 assistant professors, associate professors, clinical
+89 instructors and residents but does not include interns or
+90 adjunct appointments;
+91 [(13)] (18) "Foreign veterinary graduate", any person,
+92 including foreign nationals and American citizens, who has
+93 received a professional veterinary medical degree from an
+94 AVMA listed veterinary college located outside the
+95 boundaries of the United States, its territories or Canada,
+96 that is not accredited by the AVMA or an equivalent
+
+SB 165 5
+97 accrediting body recognized by the United States Department
+98 of Education as approved by board rules;
+99 [(14)] (19) "IVCA", the International Veterinary
+100 Chiropractic Association or its successor organization;
+101 [(15)] (20) "License", any permit, approval,
+102 registration or certificate issued or renewed by the board;
+103 [(16)] (21) "Licensed veterinarian", an individual who
+104 is validly and currently licensed to practice veterinary
+105 medicine in Missouri as determined by the board in
+106 accordance with the requirements and provisions of sections
+107 340.200 to 340.330;
+108 (22) "Locum tenens", a licensed veterinarian who
+109 provides professional services at one of this state's
+110 institutions of higher learning on a temporary basis as
+111 provided by section 340.249;
+112 [(17)] (23) "Minimum standards", standards as set by
+113 board rule and which establish the minimum requirements for
+114 the practice of veterinary medicine in the state of Missouri
+115 as are consistent with the intent and purpose of sections
+116 340.200 to 340.330;
+117 (24) "PAVE certificate", a certificate issued by the
+118 Program for the Assessment of Veterinary Education
+119 Equivalence operated by the AAVSB documenting that a
+120 graduate of an international nonaccredited veterinary
+121 program has demonstrated knowledge and skill equivalent to
+122 that possessed by a graduate of a college of veterinary
+123 medicine accredited by the Council on Education of the AVMA
+124 with a doctor of veterinary medicine degree or its
+125 equivalent and that qualifies a graduate of an international
+126 nonaccredited veterinary program to take the North American
+127 Veterinary Licensing Examination and to be eligible to apply
+128 for licensure;
+
+SB 165 6
+129 [(18)] (25) "Person", any individual, firm,
+130 partnership, association, joint venture, cooperative or
+131 corporation or any other group or combination acting in
+132 concert; whether or not acting as principal, trustee,
+133 fiduciary, receiver, or as any kind of legal or personal
+134 representative or as the successor in interest, assigning
+135 agent, factor, servant, employee, director, officer or any
+136 other representative of such person;
+137 [(19)] (26) "Practice of veterinary medicine", to
+138 represent directly, indirectly, publicly or privately an
+139 ability and willingness to do any act described in
+140 subdivision [(32)] (41) of this section;
+141 [(20)] (27) "Provisional license", a license issued to
+142 a person while that person is engaged in a veterinary
+143 candidacy program;
+144 [(21)] (28) "Registered veterinary technician or
+145 technologist", a person who is formally trained for the
+146 specific purpose of assisting a licensed veterinarian with
+147 technical services under the appropriate level of
+148 supervision as is consistent with the particular delegated
+149 animal health care task;
+150 [(22)] (29) "Supervision":
+151 (a) ["Immediate supervision", the licensed
+152 veterinarian is in the immediate area and within audible and
+153 visual range of the animal patient and the person treating
+154 the patient;
+155 (b)] "Direct supervision", the licensed veterinarian
+156 is on the premises where the animal is being treated and is
+157 quickly and easily available and the animal has been
+158 examined by a licensed veterinarian at such times as
+159 acceptable veterinary medical practice requires consistent
+160 with the particular delegated animal health care task;
+
+SB 165 7
+161 (b) "Immediate supervision", the licensed veterinarian
+162 is in the immediate area and within audible and visual range
+163 of the animal patient and the person treating the patient;
+164 (c) "Indirect supervision", the licensed veterinarian
+165 need not be on the premises but has given either written or
+166 oral instructions for the treatment of the animal patient or
+167 treatment protocol has been established and the animal has
+168 been examined by a licensed veterinarian at such times as
+169 acceptable veterinary medical practice requires consistent
+170 with the particular delegated health care task; provided
+171 that the patient is not in a surgical plane of anesthesia
+172 and the licensed veterinarian is available for consultation
+173 on at least a daily basis;
+174 [(23)] (30) "Supervisor", a Missouri licensed
+175 veterinarian employing or utilizing the services of a
+176 registered veterinary technician or technologist, veterinary
+177 intern, veterinary resident, temporary provisional licensee,
+178 veterinary medical student, unregistered assistant or any
+179 other individual working under that veterinarian's
+180 supervision;
+181 (31) "Teleadvice", providing remote health
+182 information, opinion, or guidance that is not specific to a
+183 patient's health, illness, or injury. This general advice
+184 is not intended to diagnose, prognose, or treat a patient's
+185 physical or mental illness or injury. A veterinarian-client-
+186 patient relationship is not required;
+187 (32) "Telehealth", all uses of technology to deliver
+188 health information, education, guidance, or care remotely;
+189 [(24)] (33) "Temporary license", any temporary
+190 permission to practice veterinary medicine issued by the
+191 board pursuant to section 340.248;
+
+SB 165 8
+192 [(25)] (34) "Unregistered assistant", any individual
+193 who is not a registered veterinary technician or
+194 technologist or licensed veterinarian and is employed by a
+195 licensed veterinarian. The term "unregistered assistant"
+196 shall include, but shall not be limited to, a certified
+197 veterinary assistant;
+198 [(26)] (35) "Veterinarian", "doctor of veterinary
+199 medicine", "DVM", "VMD", or equivalent title, a person who
+200 has received a [doctor's] doctorate degree in veterinary
+201 medicine from an accredited school of veterinary medicine or
+202 holds [a] an ECFVG certificate issued by the AVMA or holds a
+203 PAVE certificate issued by the AAVSB;
+204 [(27)] (36) "Veterinarian-client-patient
+205 relationship", is established when the veterinarian has
+206 assumed the responsibility for making medical judgments
+207 regarding the health of the animal and the need for medical
+208 treatment, and the client, owner or owner's agent has agreed
+209 to follow the instructions of the veterinarian. There is
+210 sufficient knowledge of the animal by the veterinarian to
+211 initiate at least a general or preliminary diagnosis of the
+212 medical condition of the animal. Veterinarian-client-
+213 patient relationship means that the veterinarian [has
+214 recently seen and] is personally acquainted with the keeping
+215 and care of the animal by virtue of an inpatient examination
+216 or by medically appropriate and timely visits to the
+217 premises where the animal is kept[. The practicing
+218 veterinarian is readily available for follow-up care in case
+219 of adverse reactions or failure of the prescribed course of
+220 therapy] and has provided an emergency care plan. The
+221 veterinarian-client-patient relationship may be extended or
+222 is transferable to a veterinarian practicing under the same
+223 Missouri facility permit after the veterinarian reviews the
+
+SB 165 9
+224 patient's medical history and assumes responsibility for any
+225 medical treatment decisions;
+226 [(28)] (37) "Veterinary candidacy program", a program
+227 by which a person who has received a doctor of veterinary
+228 medicine or equivalent degree from an accredited school of
+229 veterinary medicine can obtain the practical experience
+230 required for licensing in Missouri pursuant to sections
+231 340.200 to 340.330;
+232 (38) "Veterinary candidate", a person who has received
+233 a doctor of veterinary medicine or equivalent degree from an
+234 accredited school or college of veterinary medicine and who
+235 is working under the supervision of a board-approved
+236 licensed veterinarian;
+237 [(29)] (39) "Veterinary facility", any place or unit
+238 from which the practice of veterinary medicine is conducted,
+239 including but not limited to the following:
+240 (a) ["Veterinary or animal hospital or clinic", a
+241 facility that meets or exceeds all physical requirements and
+242 minimum standards as established by board rule for
+243 veterinary facilities; provides quality examination,
+244 diagnostic and health maintenance services for medical and
+245 surgical treatment of animals and is equipped to provide
+246 housing and nursing care for animals during illness or
+247 convalescence;
+248 (b) "Specialty practice or clinic", a facility that
+249 provides complete specialty service by a licensed
+250 veterinarian who has advanced training in a specialty and is
+251 a diplomate of an approved specialty board. A specialty
+252 practice or clinic shall meet all minimum standards which
+253 are applicable to a specialty as established by board rule;
+254 (c)] "Central hospital", a facility that meets all
+255 requirements of a veterinary or animal hospital or clinic as
+
+SB 165 10
+256 defined in paragraph [(a)] (g) of this subdivision and other
+257 requirements as established by board rule, and which
+258 provides specialized care, including but not limited to
+259 twenty-four-hour nursing care and specialty consultation on
+260 permanent or on-call basis. A central hospital shall be
+261 utilized primarily on referral from area veterinary
+262 hospitals or clinics;
+263 [(d) "Satellite, outpatient or mobile small animal
+264 clinic", a supportive facility owned by or associated with
+265 and has ready access to a full-service veterinary hospital
+266 or clinic or a central hospital providing all mandatory
+267 services and meeting all physical requirements and minimum
+268 standards as established by sections 340.200 to 340.330 or
+269 by board rule;
+270 (e) "Large animal mobile clinic", a facility that
+271 provides examination, diagnostic and preventive medicine and
+272 minor surgical services for large animals not requiring
+273 confinement or hospitalization;
+274 (f)] (b) "Emergency clinic", a facility established to
+275 receive patients and to treat illnesses and injuries of an
+276 emergency nature;
+277 [(30) "Veterinary candidate", a person who has
+278 received a doctor of veterinary medicine or equivalent
+279 degree from an accredited school or college of veterinary
+280 medicine and who is working under the supervision of a board-
+281 approved licensed veterinarian;]
+282 (c) "Large animal mobile clinic", a facility that
+283 provides examination, diagnostic and preventive medicine,
+284 and minor surgical services for large animals not requiring
+285 confinement or hospitalization;
+286 (d) "Limited practice", a practice limited to a
+287 specific service or services within veterinary medicine.
+
+SB 165 11
+288 The board will determine the required standards appropriate
+289 for each limited practice;
+290 (e) "Satellite, outpatient or mobile small animal
+291 clinic", a supportive facility owned by or associated with
+292 and has ready access to a full-service veterinary hospital
+293 or clinic or a central hospital providing all mandatory
+294 services and meeting all physical requirements and minimum
+295 standards as established by sections 340.200 to 340.330 or
+296 by board rule;
+297 (f) "Specialty practice or clinic", a facility that
+298 provides complete specialty service by a licensed
+299 veterinarian who has advanced training in a specialty and is
+300 a diplomate of an approved specialty board. A specialty
+301 practice or clinic shall meet all minimum standards which
+302 are applicable to a specialty as established by board rule;
+303 (g) "Veterinary or animal hospital or clinic", a
+304 facility that meets or exceeds all physical requirements and
+305 minimum standards as established by board rule for
+306 veterinary facilities; provides quality examination,
+307 diagnostic, and health maintenance services for medical and
+308 surgical treatment of animals; and is equipped to provide
+309 housing and nursing care for animals during illness or
+310 convalescence;
+311 [(31)] (40) "Veterinary intern" or "veterinary
+312 resident", a person who has received a doctor of veterinary
+313 medicine or equivalent degree from an accredited school or
+314 college of veterinary medicine and who is participating in
+315 additional clinical training in veterinary medicine to
+316 prepare for AVMA-recognized certification or specialization;
+317 [(32)] (41) "Veterinary medicine", the science of
+318 diagnosing, treating, changing, alleviating, rectifying,
+319 curing or preventing any animal disease, deformity, defect,
+
+SB 165 12
+320 injury or other physical or mental condition, including, but
+321 not limited to, the prescription or administration of any
+322 drug, medicine, biologic, apparatus, application, anesthesia
+323 or other therapeutic or diagnostic substance or technique on
+324 any animal, including, but not limited to, acupuncture,
+325 dentistry, animal psychology, animal chiropractic,
+326 theriogenology, surgery, both general and cosmetic surgery,
+327 any manual, mechanical, biological or chemical procedure for
+328 testing for pregnancy or for correcting sterility or
+329 infertility or to render service or recommendations with
+330 regard to any of the procedures in this subdivision;
+331 [(33)] (42) "Veterinary student preceptee", a person
+332 who is pursuing a veterinary degree in an accredited school
+333 of veterinary medicine which has a preceptor program and who
+334 has completed the academic requirements of such program;
+335 (43) "Veterinary technician", a person who has
+336 completed a formal process of education, training
+337 experience, and testing through a specialty academy approved
+338 by the Committee on Veterinary Technician Specialties of the
+339 National Association of Veterinary Technicians in America;
+340 (44) "Veterinary technologist", a graduate of an
+341 accredited program in veterinary technology that grants a
+342 baccalaureate degree;
+343 (45) "Veterinary telemedicine", the practice of
+344 veterinary medicine through the use of telecommunications
+345 technology that allows a Missouri licensed veterinarian with
+346 a properly established veterinarian-client-patient
+347 relationship to evaluate, diagnose, and treat a specific
+348 patient or group of patients virtually.
+1 340.208. Each member of the board shall receive as
+2 compensation an amount set by the board not to exceed
+3 [fifty] one hundred dollars for each day devoted to the
+
+SB 165 13
+4 affairs of the board and shall be entitled to reimbursement
+5 of expenses necessarily incurred in the discharge of
+6 official duties.
+1 340.210. 1. The board shall adopt and have a common
+2 seal bearing the name "Missouri Veterinary Medical Board".
+3 2. The powers of the board are granted to enable the
+4 board to effectively supervise the practice of veterinary
+5 medicine and to carry out the intent and provisions of
+6 sections 340.200 to 340.330, and, therefore, are to be
+7 construed liberally in order to accomplish such objectives.
+8 3. Including, but not limited to, the board shall have
+9 the power to:
+10 (1) Examine and determine the qualifications and
+11 fitness of applicants for a license to practice veterinary
+12 medicine in this state;
+13 (2) Issue, renew, deny, suspend, revoke, or place on
+14 probation any license, certificate, authority or permit to
+15 practice or assist in the practice of veterinary medicine in
+16 this state, or to otherwise discipline or assess civil
+17 monetary penalties or order restitution, or other actions
+18 consistent with the provisions of sections 340.200 to
+19 340.330 and the rules adopted thereunder;
+20 (3) Conduct investigations of complaints or other
+21 investigations as deemed necessary by the board for the
+22 purpose of discovering violations of sections 340.200 to
+23 340.330 or grounds for disciplining any person licensed or
+24 regulated under sections 340.200 to 340.330 or any person
+25 engaging in the unlicensed practice of veterinary medicine,
+26 and to contract for or appoint persons or committees to
+27 assist in such investigations;
+28 (4) Hold hearings, issue subpoenas and take testimony
+29 bearing on the records of applicants for licensing or
+
+SB 165 14
+30 licensees who may be under consideration by the board for
+31 discipline and to issue final orders of the board on such
+32 matters that come before the board;
+33 (5) Issue permits to and, upon complaint by any
+34 person, inspect any veterinary facility utilized by any
+35 practicing veterinarian or from which the practice of
+36 veterinary medicine is conducted. [Such inspection shall
+37 not include any vehicle used in the practice of veterinary
+38 medicine, unless the board has received a complaint
+39 regarding such vehicle, then the board may inspect the
+40 vehicle.] Such inspection shall be made by the board, a
+41 board member or other authorized representatives as
+42 appointed by the board. The results of the inspection shall
+43 be reported to the board, on forms prescribed by the board,
+44 the purpose of which shall be to ensure compliance with the
+45 provisions of sections 340.200 to 340.330 or board rules
+46 promulgated thereunder for such facilities or for seeking
+47 disciplinary action in all instances where the board has
+48 reason to believe there are or may be violations of such
+49 provisions or rules;
+50 (6) Provide registration for veterinary technicians or
+51 veterinary technologists, temporary licensees and
+52 provisional licensees and to adopt rules concerning the
+53 training, supervision and service limits, and continuing
+54 education of such persons while employed or acting under the
+55 supervision of licensed veterinarians and to have exclusive
+56 jurisdiction in determining the eligibility and
+57 qualification requirements and in granting or refusing to
+58 grant any registration, certificate or license for any such
+59 person or to discipline any person so registered or licensed
+60 under the provisions of sections 340.200 to 340.330 or by
+61 board rule;
+
+SB 165 15
+62 (7) Fix by board rule minimum standards for, but not
+63 limited to, the practice of veterinary medicine, medical
+64 records, emergency services, radiological services,
+65 dispensed drug labeling, nursing care, veterinary
+66 facilities, sanitation and sterilization, veterinarian-
+67 client-patient relationships, and continuing education;
+68 (8) Employ full- or part-time personnel, including an
+69 executive director, professional, clerical or special
+70 personnel as necessary to effectuate the provisions of
+71 sections 340.200 to 340.330 and to rent or purchase any
+72 necessary space, equipment and supplies within available
+73 appropriations;
+74 (9) Establish fees necessary to administer the
+75 provisions of sections 340.200 to 340.330;
+76 (10) Authorize the chairman or vice chairman to sign
+77 complaints or referrals for proceedings before the
+78 administrative hearing commission or in a court of competent
+79 jurisdiction as necessary for the enforcement of sections
+80 340.200 to 340.330;
+81 (11) Appoint from its own membership one or more
+82 members to act as representatives of the board at any
+83 meeting within or without the state when such representation
+84 is deemed desirable;
+85 (12) Establish standing or ad hoc committees from its
+86 membership or other licensees under chapter 340 to
+87 facilitate its work effectively, fulfill its duties and to
+88 exercise its powers. Such committees [must] shall consist
+89 of at least two board members to transact business. Any
+90 business or action of the committee shall have no effect
+91 until and unless the business or action is ratified by a
+92 majority vote of the full board;
+
+SB 165 16
+93 (13) Adopt, amend or repeal all rules necessary to
+94 carry into effect the provisions of sections 340.200 to
+95 340.330, including, but not limited to, the establishment
+96 and publication of rules of professional conduct for the
+97 practice of veterinary medicine and such rules as it deems
+98 necessary to supervise the practice of veterinary medicine.
+99 Such rules [must] shall be published and made available upon
+100 request to persons licensed or registered under sections
+101 340.200 to 340.330 at no cost and distributed at no cost to
+102 all applicants for licensing or registration under sections
+103 340.200 to 340.330. Any proposed rulemaking, revision or
+104 amendment thereto, shall be accomplished in accordance with
+105 the requirements and provisions of chapter 536;
+106 (14) Assist the attorney general and any state and
+107 local law enforcement in any proper action to oust from
+108 practice unlawful practitioners or remove from practice
+109 licensed or registered persons in violation of any provision
+110 of sections 340.200 to 340.330 or board rule and assist with
+111 any prosecution for criminal violations of sections 340.200
+112 to 340.330; and
+113 (15) Enter into contracts with any entity, public or
+114 private, for the purpose of having examinations prepared,
+115 graded, evaluated, proctored, or for any other examination
+116 service deemed desirable or necessary by the board.
+117 4. No rule or portion of a rule promulgated under the
+118 authority of this chapter shall become effective unless it
+119 has been promulgated pursuant to the provisions of chapter
+120 536.
+1 340.212. 1. The board shall cause the executive
+2 director to prepare and maintain a written record of all
+3 board proceedings whether or not such proceedings are
+4 formal, informal, open or closed to the public. All records
+
+SB 165 17
+5 so prepared and maintained and other documents or reports
+6 incorporated therein shall be open to the public except
+7 where specifically required or allowed to be closed to the
+8 public pursuant to chapter 610.
+9 2. Other provisions of section 324.001 to the contrary
+10 notwithstanding, the board shall publish a list of the names
+11 and addresses of all persons who hold licenses under the
+12 provisions of sections 340.200 to 340.330, and shall publish
+13 a list of all persons whose licenses have been suspended,
+14 revoked, surrendered, restricted, denied, withheld, or
+15 otherwise disciplined, whether voluntarily or not. The
+16 board shall [mail] provide a copy of such list to any
+17 person, agency or professional association upon request
+18 [and] with payment of a fee as necessary for photocopying
+19 and postage as established by board rule. The board may
+20 forward such lists at no charge and upon its own motion for
+21 the purpose of voluntary interstate exchange of information
+22 or to other administrative or law enforcement agencies
+23 acting within the scope of their statutory authority,
+24 whether the same be interstate or intrastate.
+25 3. Other provisions of section 324.001 to the contrary
+26 notwithstanding, the board shall prepare and make available
+27 to the public a report upon the final disciplinary actions
+28 taken by the board or denial of licensure. Such report
+29 shall set forth findings of fact, grounds for such denial or
+30 discipline, names of board members who were present, and any
+31 resulting order or directive of the board; the same to apply
+32 whether or not discipline or denial is voluntarily agreed to
+33 by the licensee or applicant. Whenever a person possessing
+34 a license voluntarily enters chemical or alcohol treatment
+35 and monitoring programs for purposes of rehabilitation by
+36 informal agreement with the board, the action shall not be
+
+SB 165 18
+37 reported with any other actions taken or agreed to between
+38 the board and the licensee or applicant.
+39 4. Where the board does not recommend disciplinary
+40 action, a report stating that no action is recommended shall
+41 be prepared and forwarded to the complaining party and the
+42 licensee or applicant.
+43 5. Members of the board or employees of the board
+44 shall be immune from any suit predicated on the publication
+45 of information, reports or lists required by this section.
+1 340.216. 1. It is unlawful for any person not
+2 licensed as a veterinarian under the provisions of sections
+3 340.200 to 340.330 to practice veterinary medicine or to do
+4 any act which requires knowledge of veterinary medicine for
+5 valuable consideration, or for any person not so licensed to
+6 hold himself or herself out to the public as a practitioner
+7 of veterinary medicine by advertisement, the use of any
+8 title or abbreviation with the person's name, or otherwise;
+9 except that nothing in sections 340.200 to 340.330 shall be
+10 construed as prohibiting:
+11 (1) Any person from gratuitously providing emergency
+12 treatment, aid or assistance to animals where a licensed
+13 veterinarian is not available within a reasonable length of
+14 time if the person does not represent himself or herself to
+15 be a veterinarian or use any title or degree appertaining to
+16 the practice thereof;
+17 (2) Acts of a person who is a student in good standing
+18 in a school or college of veterinary medicine or while
+19 working as a student preceptee, in performing duties or
+20 functions assigned by the student's instructors, or while
+21 working under the appropriate level of supervision of a
+22 licensed veterinarian as is consistent with the particular
+23 delegated animal health care task as established by board
+
+SB 165 19
+24 rule, and acts performed by a student in a school or college
+25 of veterinary medicine recognized by the board and performed
+26 as part of the education and training curriculum of the
+27 school under the supervision of the faculty. The
+28 unsupervised or unauthorized practice of veterinary
+29 medicine, even though on the premises of a school or college
+30 of veterinary medicine, is prohibited;
+31 (3) Personnel employed by the United States Department
+32 of Agriculture or the Missouri department of agriculture
+33 from engaging in animal disease, parasite control or
+34 eradication programs, or other functions specifically
+35 required and authorized to be performed by unlicensed
+36 federal or state officials under any lawful act or statute,
+37 except that this exemption shall not apply to such persons
+38 not actively engaged in performing or fulfilling their
+39 official duties and responsibilities;
+40 (4) Any merchant or manufacturer from selling drugs,
+41 medicine, appliances or other products used in the
+42 prevention or treatment of animal diseases if such drug,
+43 medicine, appliance or other product is not marked by the
+44 appropriate federal label. Such merchants or manufacturers
+45 shall not, either directly or indirectly, attempt to
+46 diagnose a symptom or disease in order to advise treatment,
+47 use of drugs, medicine, appliances or other products;
+48 (5) The owner of any animal or animals and the owner's
+49 full-time employees from caring for and treating any animals
+50 belonging to such owner, with or without the advice and
+51 consultation of a licensed veterinarian, provided that the
+52 ownership of the animal or animals is not transferred, or
+53 employment changed, to avoid the provisions of sections
+54 340.200 to 340.330; however, only a licensed veterinarian
+55 may immunize or treat an animal for diseases which are
+
+SB 165 20
+56 communicable to humans and which are of public health
+57 significance, except as otherwise provided for by board rule;
+58 (6) Any graduate of any accredited school of
+59 veterinary medicine while engaged in a veterinary candidacy
+60 program or foreign graduate from a nonaccredited school or
+61 college of veterinary medicine while engaged in a veterinary
+62 candidacy program or clinical evaluation program, and while
+63 under the appropriate level of supervision of a licensed
+64 veterinarian performing acts which are consistent with the
+65 particular delegated animal health care task;
+66 (7) State agencies, accredited schools, institutions,
+67 foundations, business corporations or associations,
+68 physicians licensed to practice medicine and surgery in all
+69 its branches, graduate doctors of veterinary medicine, or
+70 persons under the direct supervision thereof from conducting
+71 experiments and scientific research on animals in the
+72 development of pharmaceuticals, biologicals, serums, or
+73 methods of treatment, or techniques for the diagnosis or
+74 treatment of human ailments, or when engaged in the study
+75 and development of methods and techniques directly or
+76 indirectly applicable to the problems of the practice of
+77 veterinary medicine;
+78 (8) Any veterinary technician or technologist, duly
+79 registered by, and in good standing with, the board from
+80 administering medication, appliances or other products for
+81 the treatment of animals while under the appropriate level
+82 of supervision as is consistent with the delegated animal
+83 health care task;
+84 (9) A consulting veterinarian while working in a
+85 consulting capacity in Missouri while under the immediate
+86 supervision of a veterinarian licensed and in good standing
+87 under sections 340.200 to 340.330; [and]
+
+SB 165 21
+88 (10) Any animal chiropractic practitioner from
+89 engaging in the practice of animal chiropractic if the
+90 animal chiropractic practitioner has received a referral of
+91 the animal from a licensed veterinarian with a current
+92 veterinarian-client-patient relationship, as defined in
+93 section 340.200. The referring veterinarian may limit the
+94 number of visits or length of treatment at the time of
+95 referral or after consultation with the animal chiropractic
+96 practitioner; and
+97 (11) A person from lecturing or giving instructions or
+98 demonstrations at a school of veterinary medicine or in
+99 connection with a continuing education course or seminar for
+100 veterinarians, veterinary student preceptees, or registered
+101 veterinary technicians or technologists.
+102 2. Nothing in sections 340.200 to 340.330 shall be
+103 construed as limiting the board's authority to provide other
+104 exemptions or exceptions to the requirements of licensing as
+105 the board may find necessary or appropriate under its
+106 rulemaking authority.
+1 340.218. The use of any title, words, abbreviations,
+2 letters or symbol in a manner or under circumstances which
+3 induce the reasonable belief that the person using them is
+4 qualified to do any act described in subdivision [(32)] (41)
+5 of section 340.200 is prima facie evidence of the intention
+6 to represent such person as engaged in the practice of
+7 veterinary medicine under sections 340.200 to 340.330.
+1 340.220. 1. It is considered the practice of
+2 veterinary medicine to use any invasive or surgical
+3 procedure to remove any embryo or oocyte from an animal for
+4 the purpose of transplanting such resultant embryo into
+5 another female animal or for the purpose of cryopreserving
+6 such embryo, or to implant such embryo into an animal.
+
+SB 165 22
+7 2. It is not considered the practice of veterinary
+8 medicine for a person or that person's full-time employees
+9 to remove an embryo from the person's own animal for the
+10 purpose of transplanting or cryopreserving such embryo or to
+11 implant an embryo into the person's own animal; however,
+12 ownership of the animal shall not be transferred or the
+13 employment of any person changed for the purpose of
+14 circumventing sections 340.200 to 340.330.
+15 3. Nothing in this section shall be construed to imply
+16 that bovine artificial insemination is exclusively
+17 veterinary medicine that requires a veterinarian or anyone
+18 under a veterinarian's supervision to perform.
+19 4. Nothing in this section shall prohibit an
+20 embryologist who possesses a doctor of philosophy degree
+21 with an emphasis in reproductive physiology and who is
+22 certified by the American Embryo Transfer Association
+23 working with bovine females from performing nonsurgical
+24 embryo retrieval or implantation into recipient females
+25 under the appropriate level of supervision of a licensed
+26 veterinarian who has established a valid veterinarian-client-
+27 patient relationship while performing acts which are
+28 consistent with the particular delegated task.
+1 340.222. 1. A supervisor, as defined in subdivision
+2 [(23)] (30) of section 340.200, is individually and
+3 separately responsible and liable for the performance of the
+4 acts delegated to and the omissions of the registered
+5 veterinary technician or technologist, certified veterinary
+6 assistant, veterinary medical candidate, temporary licensee,
+7 veterinary medical preceptee, unregistered assistant or any
+8 other individual working under his or her supervision.
+9 2. Nothing in this section shall be construed to
+10 relieve registered veterinary technicians or technologists,
+
+SB 165 23
+11 certified veterinary assistant, veterinary medical
+12 candidates, provisional licensees, temporary licensees,
+13 veterinary medical preceptees or unregistered assistants of
+14 any responsibility or liability for any of their own acts or
+15 omissions.
+1 340.226. 1. A licensed veterinarian may practice
+2 veterinary medicine as an employee of a corporation,
+3 partnership or other business organization only so long as
+4 the articles of incorporation, partnership agreement or
+5 business organization documents clearly state that the
+6 licensed veterinarian is not subject to the direction of
+7 anyone not licensed to practice veterinary medicine in
+8 Missouri in making veterinary medical decisions or
+9 judgments. Notwithstanding any other provision of law to
+10 the contrary, the methods and practice of veterinary
+11 medicine may not be compelled or restricted by a governing
+12 body of a political subdivision not specified in sections
+13 340.200 to 340.330.
+14 2. The provisions of subsection 1 of this section do
+15 not apply to:
+16 (1) A veterinarian treating his or her employer's
+17 animals;
+18 (2) A veterinarian employed by an agency of the
+19 federal or state government or any political subdivision
+20 thereof; or
+21 (3) A veterinarian employed by a licensed research
+22 facility.
+23 3. The provisions of subsection 1 of this section do
+24 not apply to any partnership, employee or owner if such
+25 partnership, employment or ownership is in existence and has
+26 been in existence for a period of six months prior to August
+27 28, 1992. Such partnership, employee or owner shall be
+
+SB 165 24
+28 recognized by the board and continue existing operations if
+29 such partnership, employee or owner complies with all other
+30 provisions of sections 340.200 to 340.330.
+31 4. The provisions of subsection 1 shall apply when any
+32 partnership of record on August 28, 1992, changes because of
+33 death, dissolution, removal, admittance of new partners or
+34 by any other means or when employment or ownership is
+35 changed in any manner.
+1 340.228. 1. Any person desiring a license to practice
+2 veterinary medicine in the state of Missouri shall make [a
+3 written] an application to the board on forms to be provided
+4 by the board. The board shall provide such forms without
+5 charge upon the applicant's request.
+6 2. Each application shall contain a statement that is
+7 made under oath or affirmation that representations made
+8 therein are true, correct and contain no material omissions
+9 of fact to the best knowledge and belief of the person
+10 making the application and whose signature shall be
+11 subscribed thereto. Any person who knowingly submits false
+12 information, information intended to mislead the board, or
+13 omits a material fact on the application shall be subject to
+14 penalties provided for by the laws of this state for giving
+15 a false statement under oath or affirmation, in addition to
+16 any actions which the board may take pursuant to the
+17 provisions of sections 340.200 to 340.330.
+18 3. To qualify for licensure under sections 340.200 to
+19 340.330, the application [must] shall show that the
+20 applicant:
+21 (1) Is a person of good moral character;
+22 (2) Is a graduate of an accredited school of
+23 veterinary medicine or as otherwise provided in section
+24 340.230;
+
+SB 165 25
+25 (3) Has completed a veterinary candidacy program after
+26 graduation under the supervision of a veterinarian licensed
+27 and in good standing in any state, territory or district of
+28 the United States. The supervising veterinarian shall
+29 submit an affidavit to the board stating that the applicant
+30 has satisfactorily completed the veterinary candidacy
+31 program. If the applicant submits satisfactory proof that
+32 he or she has completed a student preceptor program
+33 recognized and approved by the board before graduation, the
+34 board may waive the veterinary candidacy requirement; and
+35 (4) Has passed an examination or examinations as
+36 prescribed by board rule. The examination or examinations
+37 shall be designed to test the examinee's knowledge of, and
+38 proficiency in, subjects and techniques commonly taught in
+39 schools of veterinary medicine, the requirements of sections
+40 340.200 to 340.330, other related statutes and
+41 administrative rules and other material as determined by the
+42 board. An examinee [must] shall demonstrate scientific,
+43 practical and legal knowledge sufficient to establish for
+44 the board that the examinee is competent to practice
+45 veterinary medicine. The examination or examinations will
+46 only be given in the English language. Applications for
+47 examination shall be in writing, on a form furnished by the
+48 board and shall include evidence satisfactory to the board
+49 that the applicant possesses the qualifications set forth in
+50 this section.
+51 4. The board may require such other information and
+52 proof of a person's fitness as it deems necessary.
+1 340.230. Graduates of nonaccredited colleges of
+2 veterinary medicine located outside the United States, its
+3 territories and Canada to qualify for licensure shall
+
+SB 165 26
+4 furnish proof which is satisfactory to the board that the
+5 applicant has:
+6 (1) Earned and currently holds an [Educational
+7 Commission of Foreign Veterinarian Graduate (ECFVG)] ECFVG
+8 certificate [provided] issued by the AVMA or holds a PAVE
+9 certificate issued by the AAVSB;
+10 (2) Completed a veterinary candidacy program; and
+11 (3) Passed the national certifying examination or
+12 examinations with a score at least equal to the passing
+13 score required for licensure in Missouri.
+1 340.232. 1. The application shall be accompanied by
+2 registration and examination fees as established by board
+3 rule pursuant to section 340.210. The registration fee
+4 shall not be returned if the applicant is admitted to the
+5 practice of veterinary medicine but shall be deemed to
+6 include payment of the registration fee for the remainder of
+7 the licensing period in which the applicant is admitted.
+8 2. The examination fee shall be returned to the
+9 applicant if the board determines that the applicant is not
+10 qualified to sit for the examination. However, the
+11 examination fee shall not be returned if the board denied
+12 the application because the applicant provided false
+13 information.
+14 3. If an applicant fails an examination, the applicant
+15 shall:
+16 (1) Pay examination fees for each subsequent
+17 application; and
+18 (2) Wait for some period of time as prescribed by
+19 board rule from the date of the failed examination to take
+20 the next examination[; and
+21 (3) Prior to the fourth and final attempt at passage,
+22 present to the board a plan for passage and evidence of
+
+SB 165 27
+23 completion of at least thirty hours of board-approved
+24 continuing education since last sitting for the examination
+25 or in the calendar year preceding the final application].
+1 340.234. 1. If the board determines that the
+2 applicant possesses the proper qualifications as set forth
+3 in subsection 3 of section 340.228, it shall admit the
+4 applicant to the next scheduled examination.
+5 2. Applicants shall submit an application and the
+6 registration and examination fees as required by rule of the
+7 board.
+8 3. The board shall establish the requirements for a
+9 passing score on the examination. In order for a previous
+10 examination score to be transferred for a current licensing
+11 period, the score must have been received within five years
+12 prior to the application. [If that passing score was not
+13 received within three attempts, the board may require the
+14 applicant to appear before the board or submit evidence that
+15 the applicant has completed at least thirty hours of board-
+16 approved continuing education. The board shall have sole
+17 discretion on whether to accept for transfer a score from
+18 another state's licensing authority.]
+19 4. If all the other requirements of sections 340.200
+20 to 340.330 have been met, the board shall issue licenses to
+21 the persons who successfully completed the examination. The
+22 executive director shall record the new licenses.
+23 5. If the board determines that the applicant is
+24 eligible for licensure without examination through the
+25 reciprocity provision of section 340.238, the board may
+26 grant the applicant a license without examination.
+1 340.238. 1. The board may issue a license to practice
+2 veterinary medicine to an applicant, without examination, if
+
+SB 165 28
+3 the applicant submits proof satisfactory to the board of the
+4 following requirements for licensure by reciprocity:
+5 (1) The applicant has been actively engaged in the
+6 profession in another state, territory, district or province
+7 of the United States or Canada for a period of at least
+8 [five consecutive years] one year, pursuant to section
+9 324.009, immediately prior to making application in Missouri
+10 and provides the board with a complete listing of all
+11 locations of all previous places of practice and licensure
+12 in chronological order; and
+13 (2) A certificate from the proper licensing authority
+14 of the other state, territory, district or province of the
+15 United States or Canada certifying that the applicant is
+16 duly licensed, that the applicant's license has never been
+17 suspended, revoked, surrendered, or placed on probation,
+18 whether voluntarily or not, and that, insofar as the records
+19 of that authority are concerned, the applicant is entitled
+20 to its endorsement[;
+21 (3) The standards for admission to practice veterinary
+22 medicine of the state, territory, district or province of
+23 the United States or Canada in which the applicant is
+24 currently licensed were equal to or more stringent than the
+25 requirements for initial registration in Missouri at the
+26 time of the applicant's initial registration].
+27 2. Even if the applicant has submitted proof of the
+28 qualifications in subsection 1 of this section, the board
+29 may by rule require any applicant under this section to take
+30 any examination, oral or written, or practical examination
+31 if such examination is required for an applicant seeking
+32 licensure by examination pursuant to the provisions of
+33 sections 340.200 to 340.330.
+
+SB 165 29
+34 3. [The board may negotiate reciprocal compacts with
+35 licensing boards of other states, territories, districts or
+36 provinces of the United States or Canada for admission to
+37 the practice of veterinary medicine.
+38 4. To determine the admission standards of other
+39 states, territories, districts or provinces of the United
+40 States or Canada, the executive director shall gather
+41 information as directed by the board pertaining to such
+42 standards. The board may contract with persons to assist
+43 the board in obtaining and evaluating such information and
+44 material.
+45 5.] The board may issue a license upon payment of a
+46 fee for licensure by reciprocity, if the applicant meets the
+47 requirements of this section and other provisions of
+48 sections 340.200 to 340.330.
+49 [6.] 4. If the board determines that an applicant is
+50 not qualified to be licensed under this section, the
+51 executive director shall immediately notify the applicant in
+52 writing. The notification shall include specific findings
+53 of the board as to the applicant's failure to qualify under
+54 this section, that the applicant may request a hearing
+55 before the board on the question of the applicant's
+56 qualifications, that the applicant may otherwise be
+57 considered for licensure after examination as provided in
+58 section 340.240 and of the applicant's right pursuant to
+59 section 621.120 to file a complaint with the administrative
+60 hearing commission.
+1 340.249. A veterinarian licensed by a state and in
+2 good standing is eligible to apply to the board for a
+3 temporary locum tenens license. The locum tenens licensee
+4 shall be remunerated for the practice aspects of his or her
+5 services solely from state, federal, or institutional funds
+
+SB 165 30
+6 and not from the patient-owner beneficiary of his or her
+7 practice efforts. The locum tenens licensee shall practice
+8 solely at the institution of higher learning, or in an
+9 educational or research program outside the institution but
+10 which is associated with the institution, for no more than
+11 six weeks per temporary locum tenens license period.
+1 340.251. 1. A veterinarian or veterinary technician
+2 who is currently licensed in good standing in another state,
+3 during a state of emergency or natural disaster declared by
+4 the governor or a duly designated state official, may apply
+5 for a temporary emergency license to practice in Missouri if:
+6 (1) The veterinary services, including services
+7 provided by veterinarians and veterinary technicians, are
+8 requested through the incident command structure and under
+9 the supervision of the incident commander or his or her
+10 designee;
+11 (2) The applicant has completed an application for
+12 temporary emergency license with the board;
+13 (3) The applicant is currently licensed in good
+14 standing in one of the other states in the United States to
+15 be eligible; and
+16 (4) The applicant has not been subject to any
+17 disciplinary action by his or her state's veterinary medical
+18 board within the preceding five years. This requirement
+19 does not exclude a veterinarian or veterinary technician who
+20 has been licensed for less than five years from eligibility.
+21 2. There shall be no application fee for a temporary
+22 emergency license.
+23 3. A temporary emergency license shall be valid for
+24 sixty days, or until the state of emergency is lifted,
+25 whichever occurs first. If the state of emergency extends
+26 beyond sixty days, the applicant may request renewal.
+
+SB 165 31
+27 4. The holder of a temporary emergency license shall
+28 be subject to all the same rules and regulations as a fully
+29 licensed veterinarian or veterinary technician.
+30 5. All services provided by a holder of a temporary
+31 emergency license shall be only those necessary to protect
+32 the health and welfare of the animals being sheltered, as
+33 determined by the incident command.
+34 6. All services provided by a holder of a temporary
+35 emergency license shall be on a volunteer basis only. The
+36 license holder, or anyone affiliated with the license
+37 holder, shall be prohibited from collecting any fees or
+38 monetary compensation from animal owners for care given.
+1 340.258. 1. Every license issued under the provisions
+2 of sections 340.200 to 340.330 shall expire annually or as
+3 otherwise established by board rule but may be renewed by
+4 the licensee upon application to the board for renewal and
+5 payment of renewal fees, subject to the provisions of this
+6 section or by board rule. The board shall not renew any
+7 license unless the licensee provides satisfactory evidence
+8 that he or she has complied with the board's minimum
+9 requirements for continuing education.
+10 2. At least thirty days prior to the expiration date,
+11 the executive director shall send a notice of renewal and an
+12 application for renewal to each licensee of record. [The
+13 notice and application shall be mailed to the licensee's
+14 last known business address. Neither the failure to mail
+15 nor the failure to receive the notice and application shall
+16 relieve any licensee of the duty to make application for
+17 renewal or to pay the necessary renewal fee. The failure to
+18 mail or to receive the notice and application will not
+19 exempt the licensee from the penalties provided by sections
+
+SB 165 32
+20 340.200 to 340.330 for failure to promptly renew such
+21 license.]
+22 3. The applicant shall disclose on the application for
+23 renewal:
+24 (1) Applicant's full name;
+25 (2) Applicant's business and residence addresses;
+26 (3) Date and number of applicant's license;
+27 (4) Any disciplinary actions taken against the
+28 applicant by any state, territory or district of the United
+29 States, or federal agency;
+30 (5) Any felony criminal convictions;
+31 (6) [Any] Continuing [educational] education credits
+32 in compliance with board rule; and
+33 (7) Any other information deemed necessary by the
+34 board to assess the applicant's fitness for license renewal.
+35 4. The application shall be made under oath or
+36 affirmation and subject to penalties provided for making a
+37 false statement under oath or affirmation. Such penalties
+38 are in addition to and not in lieu of any penalty or other
+39 discipline provided for in sections 340.200 to 340.330.
+40 5. If a licensee fails to submit an application and
+41 fees within thirty days of expiration of his or her license,
+42 the executive director shall notify the licensee that the
+43 application and fees have not been received and that the
+44 licensee's failure to respond within ten days will result in
+45 his or her license being declared noncurrent. The
+46 notification required by this subsection shall be by
+47 certified mail, return receipt requested, to the licensee's
+48 last known business and residence addresses. If the
+49 application and fees are not received within ten days after
+50 the return receipt is received, the licensee's license shall
+51 be declared noncurrent. The executive director shall give
+
+SB 165 33
+52 notice to the licensee by certified mail, return receipt
+53 requested, at the licensee's last known business and
+54 residence addresses that his or her license has been
+55 declared noncurrent and that the licensee shall not practice
+56 veterinary medicine until he or she applies for
+57 reinstatement and pays the required fees.
+1 340.264. 1. The board may refuse to issue or renew
+2 any certificate of registration or authority, permit or
+3 license required pursuant to sections 340.200 to 340.330 for
+4 one or any combination of causes stated in subsection 2 of
+5 this section. The board shall notify the applicant in
+6 writing of the reasons for the refusal and shall advise the
+7 applicant of his or her right to file a complaint with the
+8 administrative hearing commission as provided by chapter 621.
+9 2. The board may file a complaint with the
+10 administrative hearing commission as provided by chapter 621
+11 against any holder of any certificate of registration or
+12 authority, permit or license required by sections 340.200 to
+13 340.330 or any person who has failed to renew or has
+14 surrendered his or her certificate of registration or
+15 authority, permit or license for any one or combination of
+16 the following causes:
+17 (1) Use of any controlled substance, as defined in
+18 chapter 195, [or] alcoholic beverage, or any other substance
+19 to an extent that such use impairs a person's ability to
+20 perform the work of any profession licensed or regulated by
+21 sections 340.200 to 340.330;
+22 (2) The person has been finally adjudicated and found
+23 guilty, or entered a plea of guilty or nolo contendere, in a
+24 criminal prosecution under the laws of any state, territory,
+25 district of the United States, or the United States, for any
+26 offense reasonably related to the qualifications, functions
+
+SB 165 34
+27 or duties of any profession licensed or regulated under
+28 sections 340.200 to 340.330 or for any offense for which an
+29 essential element is fraud, dishonesty or an act of
+30 violence, or for any offense involving moral turpitude,
+31 whether or not sentence is imposed;
+32 (3) Use of fraud, deception, misrepresentation or
+33 bribery in securing any certificate of registration or
+34 authority, permit or license issued pursuant to sections
+35 340.200 to 340.330 or in obtaining permission to take any
+36 examination given or required pursuant to sections 340.200
+37 to 340.330;
+38 (4) Misconduct, fraud, misrepresentation, dishonesty,
+39 unethical conduct or unprofessional conduct in the
+40 performance of the functions or duties of any profession
+41 licensed or regulated by sections 340.200 to 340.330,
+42 including, but not limited to:
+43 (a) Obtaining or attempting to obtain any fee, charge,
+44 tuition or other compensation by fraud, deception or
+45 misrepresentation;
+46 (b) Willfully and continually [overcharging for
+47 services or overtreating patients or] charging for services
+48 which did not occur unless the services were contracted for
+49 in advance, or for services which were not rendered or
+50 documented in the patient's records, or charging for
+51 services [which were not consented to by] without implied or
+52 documented consent of the owner of the patient or the
+53 owner's agent;
+54 (c) Willfully or continually performing inappropriate
+55 or unnecessary treatment, diagnostic tests or medical or
+56 surgical services;
+57 (d) Attempting, directly or indirectly, by
+58 intimidation, coercion or deception to obtain or retain a
+
+SB 165 35
+59 patient or discourage the owner from seeking a second
+60 opinion or consultation;
+61 (e) Delegating professional responsibilities to a
+62 person who is not qualified by training, skill, competency,
+63 age, experience, registration or licensure to perform such
+64 responsibilities;
+65 (f) Misrepresenting that any disease or ailment can be
+66 cured by a method, procedure, treatment, medicine or device;
+67 (g) Performing or prescribing medical services which
+68 have been declared by board rule to be of no medical value;
+69 (h) Final disciplinary action by any professional
+70 veterinary medical association or society or licensed
+71 hospital or clinic or medical staff of such hospital or
+72 clinic in this state or any other state or territory,
+73 whether agreed to voluntarily or not, and including, but not
+74 limited to, any removal, suspension, limitation, surrender,
+75 or restriction of a license or staff or hospital or clinic
+76 privileges, failure to renew such privileges or license for
+77 cause, or other final disciplinary action, if the action was
+78 related to unprofessional conduct, professional
+79 incompetence, malpractice or any other violation of sections
+80 340.200 to 340.330;
+81 (i) Dispensing, prescribing, administering or
+82 otherwise distributing any drug, controlled substance or
+83 other treatment without sufficient examination or
+84 establishment of a veterinarian-client-patient relationship,
+85 or for other medically accepted therapeutic or experimental
+86 or investigative purposes, or not in the course of
+87 professional practice, or not in good faith to relieve pain
+88 and suffering, or not to cure an ailment, physical infirmity
+89 or disease; or the dispensing, prescribing, administering or
+90 distribution of any drug, controlled substance or other
+
+SB 165 36
+91 treatment by anyone other than a properly licensed
+92 veterinarian, unless such person is a properly registered
+93 veterinary technician or technologist, unregistered
+94 assistant, or the patient's owner and then to be limited to
+95 administration of drugs or other treatment under the
+96 supervision, control or explicit instructions of a licensed
+97 veterinarian;
+98 (j) Terminating the medical care of a patient without
+99 adequate notice to the owner or without [making]
+100 recommending other arrangements for the continued care of
+101 the patient;
+102 (k) Failing to furnish details of a patient's medical
+103 records to another treating veterinarian, hospital, clinic,
+104 owner, or owner's agent upon proper request or waiver by the
+105 owner or owner's agent, or failing to comply with any other
+106 law relating to medical records; except, radiographs
+107 prepared by the licensed veterinarian shall remain the
+108 property of the veterinarian and shall be returned upon
+109 request or as otherwise agreed between the veterinarian and
+110 client;
+111 (l) Failure of any applicant or licensee to cooperate
+112 with the board during any investigation, if such
+113 investigation does not concern the applicant or licensee;
+114 (m) Failure to comply with any subpoena or subpoena
+115 duces tecum from the board or an order of the board;
+116 (n) Failure to timely pay license or registration
+117 renewal fees as specified in sections 340.200 to 340.330;
+118 (o) Violating a probation agreement with the board or
+119 any other licensing authority of this state, another state
+120 or territory of the United States, or a federal agency;
+121 (p) Violating any informal consent agreement for
+122 discipline entered into by an applicant or licensee with the
+
+SB 165 37
+123 board or any other licensing authority of this state,
+124 another state or territory of the United States, or a
+125 federal agency;
+126 (q) Failing to inform the board of any change in
+127 business or residential address as required by sections
+128 340.200 to 340.330 or administrative rule;
+129 (r) Advertising by an applicant or licensee which is
+130 false or misleading, or which violates any rules of the
+131 board, or which claims without substantiation the positive
+132 cure of any disease, or professional superiority to or
+133 greater skill than that possessed by any other veterinarian;
+134 (5) Any conduct or practice which is or might be
+135 harmful or dangerous to the health of a patient;
+136 (6) Incompetency, gross negligence or repeated
+137 negligence in the performance of the functions or duties of
+138 any profession licensed or regulated by sections 340.200 to
+139 340.330. For purposes of this subdivision, "repeated
+140 negligence" means the failure, on more than one occasion, to
+141 use that degree of skill and learning ordinarily used under
+142 the same or similar circumstances by members of the
+143 profession;
+144 (7) Violation of, or attempting to violate, directly
+145 or indirectly, or assisting, or enabling any person to
+146 violate, any provisions of sections 340.200 to 340.330, or
+147 any lawful rule or regulation adopted pursuant to sections
+148 340.200 to 340.330;
+149 (8) Impersonation of any person holding a certificate
+150 of registration or authority, permit or license or allowing
+151 any person to use his certificate of registration or
+152 authority, permit, license or diploma from any school;
+153 (9) Revocation, suspension, restriction, modification,
+154 limitation, reprimand, warning, censure, probation or other
+
+SB 165 38
+155 final disciplinary action against the holder of, or
+156 applicant for, a license or registration or other right to
+157 practice any profession regulated by sections 340.200 to
+158 340.330 or by another state, territory, federal agency or
+159 country, whether or not voluntarily agreed to by the
+160 licensee or applicant, including, but not limited to:
+161 (a) Denial of licensure or registration;
+162 (b) Surrender of the license or registration;
+163 (c) Allowing the license or registration to expire or
+164 lapse; or
+165 (d) Discontinuing or limiting the practice of
+166 veterinary medicine while subject to an investigation or
+167 while actually under investigation by any licensing
+168 authority, medical facility, insurance company, court,
+169 agency of the state or federal government, or employer;
+170 (10) Being adjudged incapacitated or disabled by a
+171 court of competent jurisdiction;
+172 (11) Assisting or enabling any person to practice or
+173 offer to practice any profession licensed or regulated by
+174 sections 340.200 to 340.330 who is not licensed or
+175 registered and currently eligible to practice under sections
+176 340.200 to 340.330, or knowingly performing any act which
+177 aids, assists, procures, advises, or encourages any person
+178 to practice veterinary medicine who is not licensed or
+179 registered and currently eligible to practice under sections
+180 340.200 to 340.330;
+181 (12) Issuance of a certificate of registration or
+182 authority, permit or license based upon a material mistake
+183 of fact;
+184 (13) Failure to obtain, renew or display a valid
+185 certificate, license, permit or notice if required;
+
+SB 165 39
+186 (14) Violation of the drug laws or rules and
+187 regulations of this state, any other state, territory, or
+188 the federal government;
+189 (15) Knowingly or recklessly making or causing to be
+190 made, or aiding or abetting in the making of a false
+191 statement or documentation in connection with the birth,
+192 death, or health of any animal, executed in connection with
+193 the practice of his or her profession or failure to file
+194 such statements or documents with the proper officials of
+195 the federal or state government as provided by law or any
+196 rule promulgated under sections 340.200 to 340.330;
+197 (16) Soliciting patronage in person or by agents,
+198 under his or her own name or under the name of another,
+199 actual or pretended, in such a manner as to confuse, deceive
+200 or mislead the public as to the need or appropriateness of
+201 animal health care or services or the qualifications of an
+202 individual person or persons to diagnose, render, or perform
+203 such animal health care services;
+204 (17) Failure or refusal to properly guard against
+205 contagious, infectious or communicable diseases or the
+206 spread thereof;
+207 (18) Maintaining an unsanitary office or facility, or
+208 performing professional services under unsanitary conditions
+209 with due consideration given to the place where the services
+210 are rendered;
+211 (19) Practicing or offering to practice any profession
+212 or service regulated by sections 340.200 to 340.330
+213 independent of the supervision and direction of a person
+214 licensed under sections 340.200 to 340.330 as a veterinarian
+215 in good standing by any candidate for registration or person
+216 registered to practice as a veterinary technician or engaged
+217 as an unregistered assistant to a veterinarian;
+
+SB 165 40
+218 (20) Treating or attempting to treat ailments or
+219 health conditions of animals other than as authorized under
+220 sections 340.200 to 340.330 or board rule by any candidate
+221 for registration or person registered to practice as a
+222 veterinary technician or engaged as an unregistered
+223 assistant to a licensed veterinarian;
+224 (21) A pattern of personal use or consumption of any
+225 controlled substance unless it is prescribed, dispensed or
+226 administered by a licensed physician;
+227 (22) Any revocation, suspension, surrender, limitation
+228 or restriction of any controlled substance authority,
+229 whether agreed to voluntarily or not;
+230 (23) Being unable to practice as a veterinarian or
+231 veterinary technician with reasonable skill and safety to
+232 patients because of illness, drunkenness, excessive use of
+233 drugs, narcotics, chemicals, or as a result of any mental or
+234 physical condition;
+235 (24) Violation of any professional trust or confidence;
+236 (25) Failing to obtain or renew any facility permit or
+237 to maintain mandatory requirements or minimum standards for
+238 any such facility as required by sections 340.200 to 340.330
+239 or board rule.
+240 3. If the board files a complaint pursuant to
+241 subsection 2 of this section, the proceedings shall be
+242 conducted in accordance with the provisions of chapter 621.
+243 If the administrative hearing commission finds that grounds
+244 provided in this section are met, the board may either
+245 singly or in combination:
+246 (1) Warn, censure or place the person named in the
+247 complaint on probation on such terms and conditions as the
+248 board deems appropriate for a period not to exceed ten years;
+
+SB 165 41
+249 (2) Suspend such license, certificate or permit for a
+250 period not to exceed three years;
+251 (3) Restrict or limit the license, certificate or
+252 permit for an indefinite period of time;
+253 (4) Revoke such license, certificate or permit;
+254 (5) Administer a public or private reprimand;
+255 (6) Deny the application for a license;
+256 (7) Permanently withhold issuance of a license or
+257 certificate;
+258 (8) Require the applicant or licensee to submit to the
+259 care, counseling or treatment of physicians designated by
+260 the board at the expense of the person to be examined;
+261 (9) Require the person to attend such continuing
+262 educational courses and pass such examinations as the board
+263 may direct.
+1 340.296. The Missouri veterinary medical board shall
+2 be responsible for registering any person who wishes to
+3 practice as a registered veterinary technician or
+4 technologist in this state and shall limit, restrict,
+5 supervise and define such practice by board rule as the
+6 board deems appropriate and necessary for the protection of
+7 the public health, safety and general welfare.
+1 340.298. All provisions of sections 340.200 to 340.296
+2 shall be applicable to licensed veterinarians and registered
+3 veterinary technicians or technologists, except as otherwise
+4 specifically provided for in sections 340.298 to 340.330.
+5 Whenever the term ["veterinarian" or] "veterinary practice"
+6 is used in sections 340.200 to 340.300, it shall [mean]
+7 include registered veterinary technician or technologist or
+8 the practice of a registered veterinary technician or
+9 technologist.
+
+SB 165 42
+1 340.300. 1. Any person desiring to be registered as a
+2 veterinary technician or technologist in the state of
+3 Missouri shall submit a written application to the board.
+4 Such application shall be on forms furnished by the board
+5 without charge.
+6 2. Each application shall contain a statement that is
+7 made under oath or affirmation that representations made
+8 therein are true, correct and contain no material omissions
+9 of fact to the best knowledge and belief of the person
+10 making the application and whose signature shall be
+11 subscribed thereto. Any person who knowingly submits false
+12 information, information intended to mislead the board, or
+13 omits a material fact on the application shall be subject to
+14 penalties provided for by the laws of this state for giving
+15 a false statement under oath or affirmation; such penalty is
+16 in addition to and not in lieu of any action which the board
+17 takes pursuant to the provisions of sections 340.200 to
+18 340.330.
+19 3. To qualify to be registered as a veterinary
+20 technician or technologist pursuant to this section, the
+21 application [must] shall show that the applicant:
+22 (1) Is at least eighteen years of age;
+23 (2) Is of good moral character;
+24 (3) Has successfully completed a college level course
+25 of study in veterinary technology in a school having a
+26 curriculum approved by the board or a college level course
+27 in the care and treatment of animals which is accredited by
+28 the AVMA; and
+29 (4) Has passed an examination or examinations as
+30 prescribed by board rule. The examination or examinations
+31 shall be designed to test the examinee's knowledge of,
+32 proficiency in, subjects and techniques commonly taught in
+
+SB 165 43
+33 schools providing a curriculum in veterinary technology,
+34 familiarity with the requirements of sections 340.200 to
+35 340.330, related statutes and board rules, and other
+36 material as determined by the board. An examinee [must]
+37 shall demonstrate scientific, practical and legal knowledge
+38 sufficient to establish to the board that the applicant is
+39 competent to practice as a registered veterinary technician
+40 or technologist. Applications for examination shall be in
+41 writing, on a form furnished by the board and shall include
+42 evidence satisfactory to the board that the applicant
+43 possesses the qualifications set forth in subdivisions (1),
+44 (2) and (3) of this subsection.
+45 4. The board may require additional information and
+46 proof of a person's fitness and qualifications by board rule.
+1 340.302. 1. The applicant for registration as a
+2 veterinary technician or technologist shall submit with the
+3 application the registration and examination fees as
+4 established by board rule pursuant to section 340.210. The
+5 registration fee shall not be returned if the applicant is
+6 registered as a veterinary technician or technologist but
+7 shall be deemed to include payment of the registration fee
+8 for the remainder of the registration period in which the
+9 applicant is admitted.
+10 2. If the applicant has complied with the requirements
+11 of subsection 2 of section 340.312, the examination fee
+12 shall be returned to the applicant if the board determines
+13 that the applicant is not qualified to sit for the
+14 examination. The examination fee shall not be returned if
+15 the board denied the application because the applicant
+16 provided false information in the application.
+17 3. If an applicant fails an examination, the applicant
+18 shall:
+
+SB 165 44
+19 (1) Pay examination fees for each subsequent
+20 application; and
+21 (2) Wait [for some period of time] as prescribed by
+22 board rule from the date of the failed examination to take
+23 the next examination[; and
+24 (3) Prior to the fourth and final attempt at passage,
+25 present to the board, for approval, a plan for passage and
+26 evidence of completion of at least ten hours of board-
+27 approved continuing education taken since the last
+28 examination since last sitting for the examination or in the
+29 calendar year preceding the final application].
+1 340.304. 1. If the board determines that the
+2 applicant possesses the proper qualifications, it shall
+3 admit the applicant to the next scheduled examination.
+4 2. If the board determines that an applicant is not
+5 qualified to sit for the examination, the executive director
+6 shall notify the applicant [in writing]. The notification
+7 shall include specific findings of the board as to the
+8 applicant's failure to qualify, inform the applicant that he
+9 or she may request a hearing before the board on the
+10 question of the applicant's qualifications and inform the
+11 applicant of his or her right, pursuant to section 621.120,
+12 to file a complaint with the administrative hearing
+13 commission.
+14 3. No person shall be refused registration as a
+15 veterinary technician or technologist in the state of
+16 Missouri because of race, creed, sex, color or national
+17 origin.
+1 340.306. 1. The board may issue a certificate of
+2 registration to an applicant, without examination, if the
+3 applicant submits proof, satisfactory to the board, that the
+4 applicant:
+
+SB 165 45
+5 (1) Is currently registered in another state,
+6 territory, district or province of the United States or
+7 Canada [having standards for admission substantially the
+8 same as the standards in Missouri, and that the standards
+9 were in effect at the time the applicant was first admitted
+10 to practice in the other state, territory, district or
+11 province of the United States or Canada]; and
+12 (2) Has been employed and supervised by a licensed
+13 veterinarian for a period of at least [five consecutive
+14 years] one year, pursuant to section 324.009, immediately
+15 preceding the applicant's application to practice as a
+16 registered veterinary technician or technologist in Missouri.
+17 2. If the applicant has not been licensed in another
+18 state, territory, district, or province of the United States
+19 or Canada for [five consecutive years] the preceding twelve
+20 months, the board may determine that the applicant is
+21 eligible for licensure by grade score transfer. For a
+22 previous examination score to be transferred for a current
+23 licensing period, the score [must] shall be received within
+24 the five-year period immediately preceding the application.
+25 [If such passing score is not received within three
+26 attempts, the board may require the applicant to appear
+27 before the board and/or submit evidence that the applicant
+28 has completed continuing education.]
+1 340.310. The board shall [send a letter, signed by the
+2 board chairperson or vice chairperson, to] notify all
+3 successful examinees for registration as a veterinary
+4 technician or technologist; however, the board shall not
+5 send a certificate of registration until the applicant has
+6 submitted proof of employment and supervision by a licensed
+7 veterinarian. Upon receipt of such proof, the executive
+8 director shall issue the certificate of registration.
+
+SB 165 46
+1 340.312. 1. If the registered technician or
+2 technologist leaves the employment or supervision of the
+3 licensed veterinarian and is not employed by or supervised
+4 by another licensed veterinarian within [thirty] ninety days
+5 of the termination of his or her employment, the registered
+6 technician's or technologist's certificate shall be placed
+7 on inactive status. It is the responsibility of the
+8 registered technician or technologist to inform the
+9 executive director within [thirty] ninety days of
+10 termination of his or her employment. It is grounds for
+11 revocation of the registered technician's or technologist's
+12 certificate or license if he or she fails to notify the
+13 executive director of such termination or engages in the
+14 clinical practice of veterinary medicine.
+15 2. Any registered veterinary technician or
+16 technologist in the state of Missouri whose certificate has
+17 been on inactive status will be required to complete the
+18 required continuing education credits in accordance with
+19 rules of the board, pay all fees and meet all other
+20 requirements of sections 340.200 to 340.330 and board rules
+21 for registration as a veterinary technician or technologist.
+1 340.314. 1. The certificates issued to registered
+2 veterinary technicians or technologists pursuant to sections
+3 340.300 to 340.330 shall expire as established by board rule
+4 but may be renewed upon application to the board for renewal
+5 and payment of renewal fees.
+6 2. At least sixty days prior to the expiration date,
+7 the executive director shall send a notice of renewal and an
+8 application for renewal to each certificate holder of
+9 record. The notice of renewal and the renewal application
+10 shall be [mailed] sent to the certificate holder's last
+11 known [business or residence address] record of contact, in
+
+SB 165 47
+12 accordance with board rules. Failure to [mail or to]
+13 receive the notice and application does not relieve any
+14 certificate holder of the duty to apply for renewal or to
+15 pay the necessary renewal fee, nor will it exempt the
+16 certificate holder from the penalties provided by sections
+17 340.200 to 340.330 for failure to promptly renew the
+18 certificate.
+1 340.318. If a certificate holder fails to submit an
+2 application and fees within thirty days of expiration of the
+3 certificate, the executive director shall notify the
+4 certificate holder that the application and fees have not
+5 been received and that the certificate holder's failure to
+6 respond within ten days will result in his or her
+7 certificate being declared noncurrent. The notification
+8 shall be sent by certified mail, return receipt requested,
+9 to the certificate holder's last known business and
+10 residence addresses. If the application and fee is not
+11 received within ten days after the return receipt is
+12 received, the certificate shall be declared noncurrent and
+13 the executive director shall notify the certificate holder
+14 of such declaration by certified mail, return receipt
+15 requested, at the certificate holder's last known business
+16 and residence addresses that his or her certification has
+17 been declared noncurrent and that the certificate holder
+18 shall not practice as a registered veterinary technician or
+19 technologist until he or she applies for reinstatement and
+20 pays the required fees.
+1 340.320. 1. Any person who practices as a registered
+2 veterinary technician or technologist after his or her
+3 certificate has been revoked pursuant to section 340.318 is
+4 in violation of sections 340.200 to 340.330 and subject to
+5 criminal prosecution as provided for under sections 340.200
+
+SB 165 48
+6 to 340.330. Such criminal penalty shall be in addition to
+7 and not in lieu of any penalty or other discipline provided
+8 for under sections 340.200 to 340.330.
+9 2. If a person is otherwise eligible to renew his or
+10 her certificate, such person may renew an expired
+11 certificate within two years of the date of expiration by
+12 submitting an application for renewal, payment of the
+13 renewal fee, payment of delinquent renewal fees and payment
+14 of a penalty fee as established by the board. A certificate
+15 may not be renewed if two years have lapsed since the date
+16 the certificate expired. Such holder of an expired
+17 certificate [must] shall make application for a new
+18 certificate.
+1 340.322. If the registered veterinary technician or
+2 technologist is not employed and supervised by a licensed
+3 veterinarian at the time for renewal, the certificate will
+4 be placed on inactive status until the registered technician
+5 or technologist finds proper employment. If the registered
+6 technician or technologist submits satisfactory proof that
+7 he or she has obtained employment under the supervision of a
+8 licensed veterinarian, the board shall issue a new
+9 certificate to the registered technician or technologist if
+10 the registered technician or technologist meets all other
+11 requirements and qualifications for renewal.
+1 340.326. Any person registered as a veterinary
+2 technician or technologist and while practicing as a
+3 registered veterinary technician or technologist in this
+4 state [must] shall at all times be under the supervision of
+5 a licensed veterinarian or a veterinarian exempt from
+6 licensing under sections 340.200 to 340.330. The level of
+7 supervision shall be consistent with the delegated animal
+8 health care task. The board shall by rule establish, in
+
+SB 165 49
+9 general or specific terms as it deems necessary, the animal
+10 health care tasks that registered veterinary technicians or
+11 technologists may provide and the level of supervision that
+12 is required by the licensed veterinarian for any delegated
+13 health care task.
+1 340.328. Any veterinary technician or technologist
+2 duly registered pursuant to sections 340.200 to 340.330 who
+3 gratuitously and in good faith gives emergency treatment to
+4 a sick or injured animal at the scene of an accident or
+5 emergency shall not be in violation of sections 340.200 to
+6 340.330 and shall not be liable in any civil action for
+7 damages to the owner of such animal. This section is not
+8 intended to provide immunity for acts which constitute gross
+9 negligence.
+1 340.330. The provisions and causes of actions as set
+2 forth under section 340.264 are applicable to registered
+3 veterinary technicians or technologists in all respects.
+4 The board may, also, take disciplinary action against a
+5 registered veterinary technician or technologist if the
+6 registered veterinary technician or technologist:
+7 (1) Solicits patients from any licensed veterinarian;
+8 (2) Solicits [or receives any form of] compensation
+9 from any person for patient care services rendered under
+10 their scope of practice as a registered veterinary
+11 technician or technologist other than from the veterinarian
+12 under whom the registered veterinary technician or
+13 technologist is employed;
+14 (3) Willfully or negligently divulges a professional
+15 confidence or discusses a veterinarian's diagnosis or
+16 treatment without the express permission of the
+17 veterinarian; or
+
+SB 165 50
+18 (4) Demonstrates a manifest incapability or
+19 incompetence to perform as a registered veterinary
+20 technician or technologist.
+1 340.337. As used in sections 340.335 to 340.405, the
+2 following terms shall mean:
+3 (1) "Areas of defined need", areas designated by the
+4 department pursuant to section 340.339, when services of a
+5 large animal veterinarian are needed to improve the
+6 veterinarian-patient ratio in the area, or to contribute
+7 professional veterinary services to an area of economic
+8 impact;
+9 (2) "College", the college of veterinary medicine at
+10 the University of Missouri-Columbia;
+11 (3) "Department", the Missouri department of
+12 agriculture;
+13 (4) "Director", director of the Missouri department of
+14 agriculture;
+15 (5) "Eligible student", a resident who has been
+16 accepted as, or is, a full-time student at the University of
+17 Missouri-Columbia enrolled in the doctor of veterinary
+18 medicine degree program at the college of veterinary
+19 medicine;
+20 (6) "Large animal", an animal which is raised, bred,
+21 or maintained for its parts or products having a commercial
+22 value including, but not limited to, its muscle tissue,
+23 organs, fat, blood, manure, bones, milk, wool, hide, pelt,
+24 feathers, eggs, semen, or embryos;
+25 (7) "Large animal veterinarian", veterinarians
+26 licensed pursuant to this chapter, engaged in general or
+27 large animal practice as their primary focus of practice,
+28 and who have a substantial portion of their practice devoted
+29 to large animal veterinary medicine;
+
+SB 165 51
+30 (8) "Qualified applicant", an eligible student
+31 approved by the department for participation in the large
+32 animal veterinary student loan program established by
+33 sections 340.381 to 340.396;
+34 (9) "Qualified employment", employment as a large
+35 animal veterinarian and where a substantial portion of
+36 business involves the treatment of large animals on a full-
+37 time basis in Missouri located in an area of need as
+38 determined by the department of agriculture. Qualified
+39 employment shall not include employment with a large-scale
+40 agribusiness enterprise, corporation, or entity. Any
+41 forgiveness of such principal and interest for any qualified
+42 applicant engaged in qualified employment on a less than
+43 full-time basis may be prorated to reflect the amounts
+44 provided in this section;
+45 (10) "Resident", any person who has lived in this
+46 state for one or more years [for any purpose other than the
+47 attending of an educational institution located within] and
+48 has been determined or is considered to be a Missouri
+49 resident by an accredited university in this state.
+1 340.341. 1. The department shall adopt and promulgate
+2 rules establishing standards for determining eligible
+3 students for loan repayment pursuant to sections 340.335 to
+4 340.350. Such standards shall include, but are not limited
+5 to the following:
+6 (1) Citizenship or lawful permanent residency in the
+7 United States;
+8 (2) Residence in the state of Missouri;
+9 (3) Enrollment as a full-time veterinary medical
+10 student [in the final year of a course of study offered by]
+11 at an approved educational institution in Missouri;
+12 (4) Application for loan repayment.
+
+SB 165 52
+13 2. The department shall not grant repayment for more
+14 than twelve veterinarians each year.
+1 340.343. 1. The department shall enter into a
+2 contract with each individual qualifying for repayment of
+3 educational loans. The written contract between the
+4 department and an individual shall contain, but not be
+5 limited to, the following:
+6 (1) An agreement that the state agrees to pay on
+7 behalf of the individual, loans in accordance with section
+8 340.345 and the individual agrees to serve for a required
+9 time period [equal to four years, or such longer period as
+10 the individual may agree to,] in an area of defined need,
+11 such service period to begin within one year of graduation
+12 by the individual with a degree of doctor of veterinary
+13 medicine;
+14 (2) A provision that any financial obligations arising
+15 out of a contract entered into and any obligation of the
+16 individual which is conditioned thereon is contingent upon
+17 funds being appropriated for loan repayments;
+18 (3) The area of defined need where the person will
+19 practice;
+20 (4) A statement of the damages to which the state is
+21 entitled for the individual's breach of the contract;
+22 (5) Such other statements of the rights and
+23 liabilities of the department and of the individual not
+24 inconsistent with sections 340.335 to 340.350.
+25 2. The department [may stipulate] shall approve
+26 specific practice sites contingent upon department-generated
+27 large animal veterinarian need priorities where applicants
+28 shall agree to practice for the duration of their
+29 participation in the program.
+
+SB 165 53
+1 340.347. 1. An individual who has entered into a
+2 written contract with the department or an individual who is
+3 enrolled at the college and fails to maintain an acceptable
+4 level of academic standing or voluntarily terminates such
+5 enrollment or is dismissed before completion of such course
+6 of study or fails to become licensed pursuant to this
+7 chapter within one year after graduation shall be liable to
+8 the state for the amount which has been paid on such
+9 individual's behalf pursuant to the contract.
+10 2. If an individual breaches the written contract of
+11 the individual by failing either to begin such individual's
+12 service obligation or to complete such service obligation,
+13 the state shall be entitled to recover from the individual
+14 an amount equal to the sum of:
+15 (1) The total of the amounts paid by the state on
+16 behalf of the individual, including interest; and
+17 (2) An amount equal to the unserved obligation
+18 penalty, which is the total number [of months] of obligated
+19 months of service which were not completed by an individual,
+20 multiplied by five hundred dollars, unless the department,
+21 in consultation with the advisory panel, determines that the
+22 individual has acted in good faith and the breach is due to
+23 circumstances beyond the individual's control in which case
+24 it may be determined that no penalty shall be assessed.
+25 3. The department may act on behalf of a qualified
+26 community to recover from an individual described in
+27 subsections 1 and 2 of this section the portion of a loan
+28 repayment paid by such community for such individual.
+1 340.390. 1. A recipient of financial assistance under
+2 sections 340.381 to 340.396 who does not meet the qualified
+3 employment obligations agreed upon by contract under section
+4 340.387 shall begin repayment of the loan principal and
+
+SB 165 54
+5 interest in accordance with the contract within six months
+6 of the first day on which the recipient did not meet the
+7 qualified employment obligations. If a qualified applicant
+8 ceases his or her study prior to successful completion of a
+9 degree or graduation from the college, interest at the rate
+10 specified in section 340.387 shall be charged on the amount
+11 of financial assistance received from the state under the
+12 provisions of sections 340.381 to 340.396, and repayment, in
+13 accordance with the contract, shall begin within ninety days
+14 of the date the financial aid recipient ceased to be an
+15 eligible student. All funds repaid by recipients of
+16 financial assistance to the department shall be deposited in
+17 the veterinary student loan payment fund for use pursuant to
+18 sections 340.381 to 340.396.
+19 2. The department [shall], in consultation with the
+20 advisory panel, may grant a deferral of interest and
+21 principal payments to a recipient of financial assistance
+22 under sections 340.381 to 340.396 who is pursuing a post-
+23 degree training program, is on active duty in any branch of
+24 the Armed Forces of the United States, or upon special
+25 conditions established by the department. The deferral
+26 shall not exceed four years. The status of each deferral
+27 shall be reviewed annually by the department to ensure
+28 compliance with the intent of this section.
+1 340.393. When necessary to protect the interest of the
+2 state in any financial assistance transaction under sections
+3 340.381 to 340.396, the department may institute any legal
+4 action to recover any amount due.
+✓

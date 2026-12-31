@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - 0680S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 424
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+0680S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 173, RSMo, by adding thereto one new section relating to absentee ballot
+notorization at public institutions of higher education.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 173, RSMo, is amended by adding thereto
+2 one new section, to be known as section 173.2010, to read as
+3 follows:
+1 173.2010. 1. For purposes of this section, the
+2 following terms mean:
+3 (1) "Designated absentee voting period", the period
+4 during which registered voters may request, receive,
+5 complete, and return absentee ballots for an applicable
+6 election pursuant to the provisions of chapter 115;
+7 (2) "Election", any primary, general, or special
+8 election held to nominate or elect an individual to public
+9 office, to retain or recall an elected officeholder, or to
+10 submit a ballot measure to the voters.
+11 2. Each public institution of higher education in this
+12 state shall make at least one full-time employee who is
+13 commissioned as a notary public available to provide
+14 absentee ballot notarization services to students during
+15 designated absentee voting periods preceding each election.
+16 The employee shall be available during normal business
+17 hours, and such employee's availability to notarize ballots
+
+SB 424 2
+18 shall be widely advertised to the campus community no fewer
+19 than ten calendar days before each designated absentee
+20 voting period begins.
+✓

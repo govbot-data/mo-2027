@@ -1,0 +1,1478 @@
+Title: 
+Official Title: 
+Source: versions - 1362S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 53
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1362S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapters 393 and 610, RSMo, by adding thereto fifteen new sections relating to large
+load data centers, with penalty provisions, a severability clause, and an emergency
+clause.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapters 393 and 610, RSMo, are amended by
+2 adding thereto fifteen new sections, to be known as sections
+3 393.3000, 393.3003, 393.3006, 393.3009, 393.3012, 393.3015,
+4 393.3018, 393.3021, 393.3024, 393.3027, 393.3030, 393.3033,
+5 393.3036, 393.3039, and 610.037, to read as follows:
+1 393.3000. Sections 393.3000 to 393.3039 shall be known
+2 and may be cited as the "Large Load Data Centers Act".
+1 393.3003. As used in sections 393.3000 to 393.3039,
+2 the following terms mean:
+3 (1) "Affiliate", a person or entity that directly or
+4 indirectly controls, is controlled by, or is under common
+5 control with another person or entity. "Control" means
+6 possession of the power to direct management or policies,
+7 including ownership of more than ten percent of voting
+8 interests when accompanied by contractual or managerial
+9 control;
+10 (2) "Commercial operation", the date on which a
+11 facility first regularly uses its information technology
+12 equipment for its intended processing, storage, management,
+
+SB 53 2
+13 or transmission of digital data, whether using purchased or
+14 on-site generated electricity, excluding commissioning and
+15 testing;
+16 (3) "Commission", the public service commission;
+17 (4) "Community protection agreement", a voluntary
+18 agreement between an owner or operator of a covered facility
+19 and a political subdivision entered into under subsection 1
+20 of section 393.3030;
+21 (5) "Community protection plan", the plan and impact
+22 assessment submitted by an owner or operator to the
+23 department under section 393.3030, as amended, which shall
+24 be an enforceable obligation of the owner or operator and
+25 shall not include a community protection agreement;
+26 (6) "Covered facility", a data center or integrated
+27 campus of data centers with aggregate reasonably projected
+28 peak electric demand of twenty-five megawatts or more.
+29 Facilities on adjacent or contiguous parcels or under common
+30 control, or developed under a unified plan or sharing an
+31 interconnection, shall be aggregated regardless of the
+32 number of operators, leases, permits, meters, or development
+33 phases. An operator shall disclose the planned phases and
+34 affiliates to the department;
+35 (7) "Data center", a facility or portion of a facility
+36 primarily used to house information technology equipment for
+37 processing, storage, management, or transmission of digital
+38 data;
+39 (8) "Dedicated cost", an incremental capital,
+40 operating, financing, or stranded cost reasonably and
+41 prudently incurred to serve a covered facility that would
+42 not have been incurred but for such service, net of verified
+43 benefits or recoveries attributable to other uses;
+44 (9) "Department", the department of natural resources;
+
+SB 53 3
+45 (10) "Electric utility", an electrical corporation
+46 under the jurisdiction of the commission serving or
+47 proposing to serve a covered facility. The term shall not
+48 include a rural electric cooperative or municipally owned
+49 electric utility;
+50 (11) "Host jurisdiction", the municipality in which
+51 the covered facility is located or proposed to be located
+52 or, if the site is in an unincorporated area, the county;
+53 (12) "Operator", the owner or entity with operational
+54 control of a covered facility, provided that an owner,
+55 developer, affiliate, or successor expressly assuming an
+56 obligation imposed by sections 393.3000 to 393.3039 shall
+57 remain liable for that obligation in accordance with
+58 sections 393.3000 to 393.3039;
+59 (13) "Qualified hydrogeologist", a professional
+60 geologist registered in this state, or a qualified
+61 professional acting under the supervision of such geologist,
+62 with documented groundwater investigation experience;
+63 (14) "Water-supply well", a domestic, livestock,
+64 irrigation, or public water-supply well or a spring
+65 reasonably used as a water supply.
+1 393.3006. 1. Except as provided in subsections 3 and
+2 4 of this section, sections 393.3000 to 393.3039 shall apply
+3 prospectively to covered facilities that are not existing
+4 facilities.
+5 2. An "existing facility" is a facility that, before
+6 the effective date of sections 393.3000 to 393.3039, either:
+7 (1) Commenced commercial operation; or
+8 (2) Commenced substantial physical construction of
+9 permanent structures and incurred documented expenditures
+10 totaling at least five percent of the independently
+11 estimated total construction costs, provided that the
+
+SB 53 4
+12 operator continues substantial construction with reasonable
+13 diligence and, within twenty-four months after the effective
+14 date of this section, submits evidence of such progress to
+15 the department. A facility shall cease to qualify under
+16 this subdivision if substantial construction is suspended
+17 for more than twelve consecutive months without good cause
+18 documented to the department, subject to notice and an
+19 opportunity for a hearing under chapter 536. Land
+20 acquisition, preliminary grading, site fencing, financing,
+21 and applications or approvals for permits, standing alone,
+22 shall not constitute substantial construction.
+23 3. An expansion of an existing facility that adds ten
+24 megawatts or more of reasonably projected peak demand, or
+25 increases its peak demand by twenty-five percent or more,
+26 shall comply with sections 393.3000 to 393.3039 to the
+27 extent attributable to the expansion. Existing portions of
+28 a facility shall not be required to undergo structural
+29 retrofits solely because of such expansion, except where
+30 needed to prevent a demonstrated new harm caused by the
+31 expansion.
+32 4. An existing facility shall comply with the annual
+33 reporting requirement of subsection 1 of section 393.3021.
+34 Transfer of ownership or operation shall not be grounds to
+35 terminate an existing facility but shall not extinguish
+36 accrued liability or duties attached to a qualifying
+37 expansion.
+1 393.3009. 1. The department shall administer a
+2 covered facility compliance certification process. An
+3 operator shall submit a complete application identifying the
+4 operator, affiliates, proposed full electric demand,
+5 proposed water sources and withdrawals, and documents
+
+SB 53 5
+6 required by this subsection. The department shall issue a
+7 certificate upon written verification that:
+8 (1) The operator has filed with the department the
+9 community protection plan and independent impact assessment
+10 required under section 393.3030;
+11 (2) The operator has filed a decommissioning plan and
+12 posted financial assurance under section 393.3027;
+13 (3) An owner or operator has identified in its
+14 application the entity that will furnish electric service to
+15 the covered facility and, if that entity is an electrical
+16 corporation subject to the jurisdiction of the commission,
+17 the commission has issued the written determination required
+18 under section 393.3012. No determination, filing, approval,
+19 or other action by a rural electric cooperative or
+20 municipally owned electric utility shall be required under
+21 this subdivision;
+22 (4) The operator has funded and offered baseline well
+23 testing as required by section 393.3018;
+24 (5) The operator has obtained and filed the written
+25 fire-safety review and certification required under
+26 subsection 8 of section 393.3030, including a certificate
+27 issued by the division of fire safety when applicable; and
+28 (6) The operator has identified all reasonably
+29 anticipated development phases and disclosed the approved
+30 maximum electric demand, daily water withdrawal and
+31 consumption, on-site generation and backup generation
+32 capacity, and site acreage.
+33 2. Within fifteen business days after receipt of an
+34 application under this section, the department shall notify
+35 the applicant in writing whether the application is complete
+36 and identify with reasonable specificity any missing
+37 information, if any. Upon receipt of any supplemental
+
+SB 53 6
+38 information, the department shall make a new completeness
+39 determination within ten business days. Within thirty days
+40 after determining an application is complete, the department
+41 shall issue the certificate or deny it in writing,
+42 identifying each unmet requirement. The thirty-day period
+43 shall begin only when the operator has filed all completed
+44 assessments, required certifications, and approvals
+45 otherwise required by applicable state or federal law. No
+46 new approval or activity by a political subdivision is
+47 required solely by this section. Failure by the department
+48 to act by a deadline herein shall not constitute approval.
+49 An operator may request an administrative hearing under
+50 chapter 536 following a denial, suspension, or revocation of
+51 the certificate.
+52 3. Beginning one hundred eighty days after the
+53 effective date of this section, no operator shall begin or
+54 continue construction of a covered facility unless the
+55 department has issued the certificate required by this
+56 section. Within one hundred and eighty days after the
+57 effective date of this section, an operator may begin or
+58 continue construction without such certificate if the
+59 activity is otherwise lawful and all permits and approvals
+60 otherwise required by law have been obtained. An operator
+61 that begins construction during such period shall obtain the
+62 certificate before continuing any construction after one
+63 hundred eighty days after the effective date of this
+64 section. Construction lawfully performed before such time
+65 period shall not constitute a violation solely because the
+66 certificate was not then required, but commencement during
+67 such time period shall not create existing facility status
+68 under section 393.3006 or excuse any subsequent
+69 noncompliance. After one hundred eighty days after the
+
+SB 53 7
+70 effective date of this section, the department shall not
+71 issue a land disturbance permit for a covered facility
+72 without the proof of the certificate. The operator shall
+73 furnish proof of the certificate when applying for any
+74 building permit for a covered facility on or after one
+75 hundred eighty days after the effective date of this
+76 section. This section imposes no new permit-processing or
+77 enforcement duty upon a political subdivision. A
+78 certificate is not a substitute for any environmental,
+79 zoning, building, utility, or other permit required under
+80 law.
+81 4. The department shall post public notice of
+82 issuance, denial, suspension, or revocation of the
+83 certificate and transmit informational copies to the host
+84 jurisdiction and the commission. The department shall not
+85 review the substantive merits of an electric rate
+86 determination or local zoning decision. An operator shall
+87 obtain an amended certificate before implementing a material
+88 expansion as defined in subsection 6 of this section. The
+89 department shall verify applicable approvals otherwise
+90 required by law and the fire-safety certification required
+91 under subsection 8 of section 393.3030. No additional local
+92 approval duty is imposed by this subsection beyond the
+93 funded duties expressly provided in section 393.3030.
+94 5. The department may suspend a certificate after
+95 notice and an opportunity to cure under section 393.3036.
+96 If an imminent or substantial threat to public health or
+97 drinking water exists, the department may issue an emergency
+98 order effective immediately.
+99 6. For purposes of this section, "material expansion"
+100 means any increase of ten percent or more over the approved
+101 maximum peak electric demand, maximum daily water withdrawal
+
+SB 53 8
+102 or consumption, on-site generation or backup generation
+103 nameplate capacity, or developed site acreage, any expansion
+104 beyond an applicable permit or utility capacity limit, or
+105 any smaller change reasonably demonstrated by the
+106 responsible permitting authority to create a new substantial
+107 impact on utility reliability, drinking water, public
+108 safety, or neighboring properties. Changes shall be
+109 measured cumulatively from the original approved baseline,
+110 or a subsequently approved revised baseline following full
+111 supplemental review. Dividing work into phases shall not
+112 avoid review. The addition of a previously unapproved
+113 category of on-site generation, stationary battery energy
+114 storage, or hazardous-material storage shall require review
+115 when it triggers a new fire, air, environmental, or other
+116 legally required permit or creates a documented material new
+117 safety impact, whether or not the prior baseline was zero.
+118 Before a material expansion, the operator shall submit
+119 updated assessments and plans under section 393.3030, obtain
+120 amendments to electric and water service arrangements when
+121 otherwise required by applicable law, and obtain an amended
+122 certificate. The department shall provide a written
+123 determination of the scope of supplemental review. The
+124 operator may contest the determination under chapter 536.
+125 An amendment shall not be required solely for routine
+126 maintenance or any equipment replacement that does not
+127 increase approved impacts.
+128 7. A certificate shall expire if substantial
+129 construction of permanent covered facility improvements has
+130 not begun within twenty-four months after issuance of the
+131 certificate or commercial operation has not commenced within
+132 sixty months after issuance. The department may grant
+133 extensions in increments not exceeding twelve months, not
+
+SB 53 9
+134 exceeding thirty-six months in total absent a renewed
+135 community impact assessment and any updated approvals
+136 independently required by law, upon a written application
+137 submitted before expiration demonstrating diligent progress
+138 and delay from causes not reasonably within the operator's
+139 control, including judicial review, governmental permitting
+140 delay, force majeure, or utility interconnection delays.
+141 The department shall publish notice of a requested extension
+142 for at least thirty days and furnish the host jurisdiction
+143 an informational copy without requiring local action. The
+144 department shall issue written findings identifying the
+145 duration and grounds for any extension. No extension shall
+146 enlarge an approved electric demand, water withdrawal, area,
+147 or community protection agreement. Any material expansion
+148 remains subject to subsection 6 of this section. The
+149 expiration of a certificate shall not by itself extinguish
+150 an independently vested property right or other valid
+151 permit, but no covered facility construction or operation
+152 subject to this section may proceed without a current
+153 certificate.
+154 8. An operator shall notify the department, host
+155 jurisdiction, the entity providing electric service to the
+156 covered facility, and any affected public water or sewer
+157 provider at least sixty days before a proposed transfer of
+158 operational control, conveyance of the facility, or
+159 transaction resulting in a change of controlling ownership
+160 of the operator. A mere transfer of publicly traded
+161 securities that does not result in a change of control is
+162 not subject to this subsection. Except for a temporary
+163 emergency management arrangement approved in writing by the
+164 department solely to preserve health, safety, and site
+165 security, no successor shall assume operational control
+
+SB 53 10
+166 before the department acknowledges compliance with this
+167 subsection. Before the successor assumes operation, the
+168 successor shall execute an instrument assuming all
+169 prospective duties and any independently executed, voluntary
+170 community protection agreement to which the successor is
+171 bound, provide identifying information for responsible
+172 persons and affiliates, and deliver qualifying replacement
+173 financial assurance and insurance. The department shall
+174 acknowledge satisfaction of these requirements in writing
+175 within thirty days after a complete submission and may deny
+176 acknowledgment only for stated noncompliance, subject to an
+177 administrative hearing under chapter 536. The original
+178 obligor remains liable for accrued obligations and claims
+179 arising from its conduct and shall not be released from
+180 prospective guaranteed obligations unless each beneficiary
+181 accepts adequate replacement security in writing. A
+182 transfer shall not restart deadlines or extinguish a
+183 violation. The commission retains its existing authority
+184 over assignments of contracts for service by electrical
+185 corporations subject to its jurisdiction. Receipt of notice
+186 under this subsection imposes no new response, approval,
+187 acknowledgment, investigation, or other duty upon a rural
+188 electric cooperative or municipally owned electric utility.
+189 9. Before issuance of a certificate and throughout
+190 construction, operation, and required postclosure periods,
+191 the operator shall maintain financial security for the
+192 environmental remediation, property restoration, and public
+193 infrastructure obligations in an independently negotiated
+194 community protection agreement, to the extent such
+195 obligations are not already fully secured under section
+196 393.3018 or 393.3027, or under section 393.3012, as
+197 applicable. The department shall establish documented cost-
+
+SB 53 11
+198 based amounts for duties of the operator, review them at
+199 least annually, and require replenishment or replacement of
+200 the security within thirty days after a written
+201 determination of deficiency. Security supporting an
+202 independently negotiated voluntary local agreement shall be
+203 administered under that agreement and not under a new
+204 statutory local duty. Acceptable security shall consist of
+205 cash escrow, an irrevocable standby letter of credit, an
+206 approved surety bond, or an unconditional guaranty of a
+207 parent or affiliate with demonstrated creditworthiness and
+208 an enforceable obligation under current law, if any. Such
+209 parent guaranty alone shall not be accepted if a material
+210 deterioration in guarantor credit makes collection
+211 reasonably doubtful, replacement security shall then be
+212 required within thirty days. No security shall be counted
+213 twice against separate obligations or released while a
+214 timely claim or final remediation order remains unresolved.
+215 A party charged with providing security shall have notice
+216 and an opportunity for administrative review of the amount
+217 and form required. Filing a request for review shall not
+218 suspend the obligation to maintain undisputed existing
+219 security. The reviewing authority may stay payment of a
+220 disputed additional amount only upon written findings that
+221 existing security adequately protects identified
+222 beneficiaries during review.
+223 10. Before issuance of a certificate, an operator
+224 shall furnish certificates of insurance and policy
+225 endorsements showing commercial general liability and
+226 pollution legal liability insurance, together with other
+227 coverage reasonably warranted by an independent assessment
+228 of site-specific risks, including hazardous materials, fuel
+229 storage, battery systems, and construction activities.
+
+SB 53 12
+230 Coverage limits, deductibles, exclusions, and insurer
+231 qualifications shall be specified in the community
+232 protection plan and approved by the department on the basis
+233 of documented exposure, available insurance markets, and
+234 reasonable costs. No fixed minimum limit shall be
+235 established by this subsection. The operator shall maintain
+236 required coverage during construction and operation, notify
+237 the department of cancellation or material reduction in
+238 coverage within ten business days after receiving notice,
+239 and provide evidence of renewal before expiration.
+240 Insurance shall not substitute for any financial assurance
+241 required under this section or limit liability otherwise
+242 imposed by law. An operator may propose equivalent self-
+243 insurance backed by segregated, readily available financial
+244 security, subject to written approval and annual review by
+245 the department.
+1 393.3012. 1. Provisions of this section shall not be
+2 construed to supersede the provisions of subsection 7 of
+3 section 393.130 and applicable tariffs approved pursuant
+4 thereto. The twenty-five-megawatt load requirement of a
+5 covered facility in section 393.3003 establishes the
+6 applicability of the additional data center protections in
+7 this section and does not amend the customer-demand
+8 thresholds governing tariff filings under subsection 7 of
+9 section 393.130. Every duty, tariff condition, service-
+10 contract requirement, audit, determination, reporting
+11 obligation, and financial assurance requirement imposed
+12 under this section applies only to electrical corporations
+13 under the jurisdiction of the commission and to covered
+14 facility operators receiving service from such electrical
+15 corporations. No provision of this section imposes any duty
+16 upon, or requires any action, study, audit, proceeding,
+
+SB 53 13
+17 report, tariff, service contract term, or financial
+18 assurance from a rural electric cooperative or municipally
+19 owned electric utility. Nothing in this section modifies
+20 the authority or obligations of such utilities under
+21 otherwise applicable law. Except as provided in this
+22 section, sections 393.3000 to 393.3039 shall apply to every
+23 covered facility regardless of the identity of the entity
+24 furnishing electric service to the facility.
+25 2. Before approving electric service to a covered
+26 facility, the commission shall make a written determination,
+27 which shall be posted on the commission's website, supported
+28 by a load forecast, engineering analysis, cost-of-service
+29 study, and credit review, that the proposed agreement for
+30 such electric service between an electrical corporation and
+31 a covered facility:
+32 (1) Assigns to the operator all prudently incurred
+33 dedicated costs of generation, transmission, distribution,
+34 capacity, interconnection, and related facilities needed to
+35 provide service to the covered facility, including
+36 obligations incurred if service is reduced or terminated;
+37 (2) Requires the operator, before construction of
+38 dedicated infrastructure, to provide advance contributions
+39 or adequate security against the unrecovered dedicated
+40 costs, adjusted annually as costs and obligations change;
+41 (3) Prevents shifting dedicated costs, including
+42 construction work in progress, to residential, small
+43 commercial, or other customer classes, except to the extent
+44 such customers receive demonstrable corresponding benefits
+45 appropriately credited to them;
+46 (4) Does not materially impair reliability for
+47 existing customers under the utility's approved reliability
+48 criteria; and
+
+SB 53 14
+49 (5) Is supported by an independent engineering
+50 assessment, which shall be required and reviewed by the
+51 commission and paid for by the operator, verifying available
+52 capacity under normal and reasonably foreseeable peak and
+53 contingency conditions, identifying necessary generation,
+54 transmission, distribution, and interconnection
+55 improvements, and identifying the party responsible for each
+56 improvement. The assessment may incorporate independent
+57 studies by a regional transmission organization or
+58 transmission provider to avoid duplicative work.
+59 3. A covered facility served by an electrical
+60 corporation subject to the jurisdiction of the commission
+61 may interconnect at the appropriate distribution or
+62 transmission voltage within that corporation's authorized
+63 service arrangements, subject to applicable federal
+64 transmission rules, regional transmission organization
+65 requirements, and all required permits. Generation located
+66 at or near the facility is subject to applicable laws and
+67 environmental permits. The operator shall be responsible
+68 for dedicated costs regardless of whether infrastructure is
+69 physically located in the host jurisdiction.
+70 4. An agreement for electric service between an
+71 electrical corporation subject to the jurisdiction of the
+72 commission and a covered facility shall include:
+73 (1) A minimum twelve-year contractual service
+74 commitment and, if authorized, a ramp-up period of no more
+75 than five years, with clearly defined start and milestone
+76 dates;
+77 (2) Creditworthiness and liquidity requirements and
+78 collateral of not less than twenty-four months of the
+79 applicable minimum monthly bills, increased when necessary
+80 to secure outstanding dedicated costs. Collateral shall be
+
+SB 53 15
+81 cash, an irrevocable letter of credit, or a guaranty of a
+82 creditworthy parent or affiliate. If guarantor credit falls
+83 below investment grade, qualifying replacement support shall
+84 be posted within thirty days;
+85 (3) At least twenty-four months advance notice of
+86 voluntary early termination, payment of unrecovered
+87 dedicated costs net of independently verified reuse or
+88 resale credits, and an additional charge reasonably
+89 reflecting harm from shorter notice;
+90 (4) A minimum monthly billing demand of not less than
+91 eighty percent of contracted billing demand, charged at the
+92 applicable approved demand rate or the equivalent approved
+93 rate design;
+94 (5) Enforceable ramp-up milestones, together with
+95 specified rights to reduce unused reserved capacity or draw
+96 security when milestones are missed; and
+97 (6) Assignment only with advanced written consent of
+98 the utility and equivalent replacement credit support, with
+99 the original obligor remaining liable for accrued
+100 obligations unless expressly released after adequate
+101 replacement security is received.
+102 5. The commission shall establish operating
+103 arrangements consistent with applicable federal and state
+104 reliability requirements. Emergency curtailment of covered
+105 facilities shall be prioritized when technically feasible
+106 and consistent with grid safety, emergency response, and
+107 applicable nondiscriminatory tariffs. An operator receiving
+108 service from an electrical corporation subject to the
+109 jurisdiction of the commission shall maintain a documented
+110 continuity of service plan. Backup generation shall be
+111 required under this section only to the extent identified by
+112 the commission as necessary and permissible under applicable
+
+SB 53 16
+113 air conservation laws under chapter 643 and public safety
+114 laws under chapter 320.
+115 6. The commission shall require an independent cost-
+116 allocation audit to be performed for each covered facility
+117 served by an electrical corporation under its jurisdiction
+118 at least once every three years, with reasonable audit costs
+119 assessed to the operator in a manner authorized by law. The
+120 office of the public counsel may petition the commission for
+121 an additional audit. The audit shall disclose
+122 nonconfidential methodology, compare actual allocated costs,
+123 and identify amounts improperly charged to other customers.
+124 Within ninety days after a final finding, the commission
+125 shall order a corrective allocation and customer credits or
+126 refunds, together with recovery from the operator under its
+127 agreement, subject to notice and opportunity for hearing.
+128 No double recovery shall be permitted.
+129 7. At least annually, and before a material increase
+130 in reserved or actual electric demand, an electrical
+131 corporation subject to the jurisdiction of the commission
+132 shall independently reassess remaining dedicated costs,
+133 reasonably foreseeable power-purchase or capacity
+134 obligations, expected cost recovery, reuse potential, and
+135 the financial strength of the operator and each guarantor.
+136 The operator shall maintain readily drawable financial
+137 assurance sufficient to secure the greater of twenty-four
+138 months of applicable minimum monthly bills or the
+139 independently documented unrecovered dedicated costs and
+140 committed obligations reasonably expected to remain
+141 following early termination, reduced load, insolvency, or
+142 abandonment, net of demonstrated recoveries. The service
+143 agreement shall authorize additional deposits or replacement
+144 security within thirty days after notice of a documented
+
+SB 53 17
+145 shortfall, subject to a reasonable opportunity to contest
+146 the calculation without suspending undisputed security
+147 obligations.
+148 8. A service agreement subject to this section between
+149 an electrical corporation under commission jurisdiction and
+150 a covered facility operator shall expressly require the
+151 operator to pay unrecovered dedicated costs, lawful
+152 termination charges, and reasonably allocated costs of
+153 reserved but unused capacity arising from a material load
+154 reduction, default, abandonment, or early closure. The
+155 electrical corporation shall pursue available collateral,
+156 guaranties, and other contractual remedies and shall credit
+157 demonstrable cost savings and revenues from reasonable reuse
+158 or resale. Dedicated costs attributable solely to the
+159 covered facility shall not be reassigned to other customer
+160 classes. Shared infrastructure costs may be allocated to
+161 other customers only to the extent the commission finds,
+162 after notice and an opportunity for hearing, that such
+163 customers receive documented and proportionate benefits
+164 independent of the covered facility, with credits for any
+165 financial contributions made by the operator. The
+166 commission shall not treat the operator's bankruptcy,
+167 failure to pay, load reduction, or closure alone as a basis
+168 for reallocating dedicated costs. This subsection shall be
+169 implemented consistently with applicable federal law and the
+170 commission's lawful ratemaking authority. No provision of
+171 this subsection applies to service by a rural electric
+172 cooperative or municipally owned electric utility. An
+173 obligation under this section shall be implemented through
+174 an applicable lawful commission-approved tariff or service
+175 agreement.
+
+SB 53 18
+176 9. An operator of a covered facility receiving service
+177 from an electrical corporation shall submit an annual report
+178 to the commission by March first of each year for the
+179 preceding calendar year, stating energy consumption, peak
+180 demand, significant infrastructure changes, and aggregate
+181 generation resource information. Public reports may redact
+182 protected cybersecurity information, trade secrets, and
+183 customer-specific records lawfully closed under section
+184 610.021. Such redaction shall not conceal the total amount
+185 of public assistance or the existence of the facility.
+186 10. For a covered facility with reasonably projected
+187 peak electric demand of twenty-five megawatts or more that
+188 is served or proposed to be served by an electrical
+189 corporation, the commission shall implement a commission-
+190 approved tariff, tariff amendment, special contract
+191 authorized by law, or other lawful commission order. If a
+192 tariff approved pursuant to subsection 7 of section 393.130
+193 already applies to the covered facility, the commission
+194 shall determine in writing whether its enforceable
+195 provisions satisfy the requirements of this section and
+196 shall require only the additional provisions necessary for
+197 compliance. If the facility is below the tariff-filing
+198 threshold otherwise applicable to the electrical corporation
+199 providing electricity under subsection 7 of section 393.130,
+200 the commission shall require a lawful tariff or service
+201 arrangement sufficient to implement this section for that
+202 covered facility without requiring a second, duplicative
+203 tariff for the same service. Nothing in this section
+204 reduces the scope of tariff filings otherwise required by
+205 subsection 7 of section 393.130, authorizes duplicate
+206 recovery of any cost, changes a tariff applicable to another
+207 customer solely by reason of this section, or extends
+
+SB 53 19
+208 commission jurisdiction to a rural electric cooperative or
+209 municipally owned electric utility.
+1 393.3015. 1. A covered facility shall not use once-
+2 through cooling, open-loop consumptive cooling, or an
+3 evaporative cooling tower for its information technology
+4 equipment. This restriction shall not apply to domestic
+5 water uses or required fire or life-safety systems. "Once-
+6 through cooling" means cooling in which withdrawn water
+7 passes through the cooling process once before discharge,
+8 without recirculation.
+9 2. A covered facility shall not use groundwater for
+10 open-air evaporative cooling or for a cooling system that
+11 withdraws and consumes groundwater without recirculation.
+12 Nothing in this subsection authorizes a withdrawal otherwise
+13 prohibited by law.
+14 3. By March first of each year, the operator shall
+15 report to the department, for the prior calendar year, total
+16 withdrawals, estimated consumption, water sources, peak-day
+17 use, permitted discharges, and regulated chemicals used in
+18 water treatment or wastewater management. The department
+19 shall post on its website a public version of the report.
+20 Proprietary information may be protected and kept a closed
+21 record pursuant to chapter 610.
+22 4. Before operation of a covered facility, the
+23 operator shall submit to the department a drought
+24 curtailment plan stating measurable reductions tied to
+25 applicable state or local drought stages. The department
+26 shall review compliance with relevant water protection laws
+27 under chapter 644 and coordinate with a public water source
+28 which will provide service to the covered facility.
+29 Reclaimed or nonpotable water shall be used when technically
+30 feasible, lawful, and reasonably available.
+
+SB 53 20
+31 5. The operator shall pay the dedicated incremental
+32 costs of water infrastructure necessary to serve the covered
+33 facility and remediation of well interference caused by the
+34 facility. A utility may collect such amounts through an
+35 enforceable service agreement or lawful charge. Costs shall
+36 not be shifted to other customer classes in a general rate
+37 proceeding without a documented corresponding benefit.
+1 393.3018. 1. Before any construction begins, the
+2 operator shall pay for baseline testing for each groundwater
+3 well within one mile of the property boundary or the larger
+4 modeled radius of influence for expected withdrawals. The
+5 radius and groundwater model shall be prepared by an
+6 independent qualified hydrogeologist using reasonably
+7 available local hydrogeologic data and approved by the
+8 department. The department may expand the testing area upon
+9 documented evidence of a wider potential impact.
+10 2. The department shall select an independent
+11 qualified hydrogeologist through a documented conflict-of-
+12 interest review. The operator shall pay the
+13 hydrogeologist's reasonable testing and reporting costs
+14 without controlling the findings. The results shall be
+15 provided to the well-owner and the department. Public
+16 reporting shall use aggregate results to the extent
+17 permitted by law.
+18 3. Baseline and follow-up protocols shall record well
+19 construction and pump characteristics, static and pumping
+20 levels, yield, seasonal conditions, and laboratory testing
+21 for nitrate, bacteria, relevant metals, pH levels, and
+22 perfluoroalkyl and polyfluoroalkyl substances (PFAS) where
+23 reasonably related to site activities or local background
+24 conditions. An accredited laboratory and documented chain
+25 of custody shall be used for analytical samples.
+
+SB 53 21
+26 4. Testing shall occur at the initiation of a
+27 facility's groundwater pumping, one year after the
+28 commencement of commercial operation, every two years
+29 thereafter, upon a material change in withdrawal volumes,
+30 and when the facility ceases operation. A groundwater well
+31 owner may decline testing without waiving any claim. Owners
+32 of subsequently constructed wells may request testing at the
+33 operator's expense if within the affected area.
+34 5. An owner may file a well-impact claim with the
+35 department at any time during operation or within ten years
+36 after cessation of facility groundwater withdrawals or other
+37 documented activity affecting the well. The department
+38 shall appoint an independent qualified hydrogeologist to
+39 assess the claim, considering baseline data, local
+40 precipitation and seasonal variation, surrounding pumping,
+41 well condition, and the facility's withdrawal, construction,
+42 and discharge records. A claim shall not be denied solely
+43 for lack of baseline testing when the owner declined it or
+44 the well was constructed later.
+45 6. A rebuttable presumption of causation applies when
+46 the department's independent assessment finds:
+47 (1) A material reduction in water quantity or a
+48 material deterioration in water quality;
+49 (2) A plausible hydrologic or contamination pathway
+50 connecting facility activities to the well; and
+51 (3) Temporal and comparative data inconsistent with
+52 ordinary seasonal variation in water usage. The operator
+53 may rebut the presumption by a preponderance of the
+54 evidence. The department shall provide written findings
+55 identifying the evidence relied upon.
+56 7. If a well owner reports conditions presenting a
+57 credible immediate threat to potable water, the department
+
+SB 53 22
+58 shall promptly assess the report using available testing,
+59 public health information, and evidence of a plausible
+60 connection to facility activities. Upon the department's
+61 written determination that an unsafe water condition and a
+62 plausible facility connection exist, the operator shall
+63 provide emergency potable water within seventy-two hours
+64 after receipt of the determination, without prejudice to
+65 final causation findings. The department may make an
+66 immediate oral emergency directive followed by written
+67 findings within two business days when needed to protect
+68 public health or safety. Any disputed allocation of costs
+69 shall be addressed in the final determination, and the
+70 operator may seek prompt review without automatically
+71 suspending emergency service. After a final determination
+72 of responsibility, the operator shall, within ninety days or
+73 another written deadline for good cause approved by the
+74 department:
+75 (1) Restore water quantity and quality to preimpact or
+76 applicable safe-water standards, whichever is more
+77 protective;
+78 (2) Repair, deepen, or replace a well or obtain water
+79 from another lawful water source; and
+80 (3) Reimburse reasonable documented additional
+81 pumping, testing, and maintenance costs. Interim safe water
+82 shall continue until permanent relief is completed.
+83 8. The department shall make an initial written
+84 determination within ninety days after a substantially
+85 complete claim, with one extension of no more than sixty
+86 days upon written findings of technical necessity. An
+87 operator or claimant may request a contested case hearing
+88 under chapter 536 within thirty days following the
+
+SB 53 23
+89 determination. Emergency water duties remain in force
+90 pending appeal unless modified by a competent tribunal.
+91 9. The operator shall maintain dedicated financial
+92 assurance for well-impact claims in an amount set and
+93 periodically adjusted by the department based on modeled
+94 exposure, replacement water costs, and unresolved claims.
+95 Assurance shall continue through operation and for ten years
+96 following cessation of relevant withdrawals or until all
+97 timely filed claims and final orders are satisfied,
+98 whichever is later. The department shall release any
+99 remaining assurance only following published notice and a
+100 documented finding that no covered liability remains.
+101 10. The remedies in this section are cumulative and do
+102 not waive otherwise available private causes of action. No
+103 claimant shall receive duplicative recovery for the same
+104 harm.
+1 393.3021. 1. By March first of each year, each
+2 operator, including an operator of an existing facility to
+3 the extent data is reasonably available, shall publish on
+4 its website and file with the department a report for the
+5 previous calendar year stating electric energy and peak
+6 demand, total water withdrawals and consumption, backup-
+7 generator fuel and reportable emissions, measured property-
+8 line noise, electronic waste handling, on-site employment,
+9 and itemized public tax incentives, abatements, and payments
+10 in lieu of taxes. The department shall maintain a public
+11 repository of reports with appropriate redaction of
+12 information subject to closure under section 610.021.
+13 2. Within eighteen months after the effective date of
+14 this section, the department, in consultation with the
+15 commission, the department of health and senior services,
+16 the department of economic development, and the regional
+
+SB 53 24
+17 transmission organizations serving this state, shall prepare
+18 a statewide environmental impact report on data center
+19 development. The report shall address:
+20 (1) Number, acreage, average and peak electrical load,
+21 location, and reasonably projected growth;
+22 (2) Electricity consumption, sources of generation,
+23 and public subsidies;
+24 (3) Water withdrawals, consumption, discharges,
+25 thermal effects, and impacts on water systems and rates;
+26 (4) Land use and impacts on farmland and previously
+27 developed sites;
+28 (5) Air emissions, greenhouse gases, water pollution,
+29 public health, and noise measured at the property line and
+30 in the surrounding area;
+31 (6) Electronic waste disposal and recycling;
+32 (7) Impacts on adjacent communities;
+33 (8) Applicable statutes and administrative rules; and
+34 (9) Public funds, abatements, and incentives provided.
+35 3. The department shall publish a draft report for at
+36 least one hundred and twenty days of public comment and hold
+37 public comment hearings for thirty days in at least four
+38 geographic regions before issuing a final report. The
+39 report shall recommend measures to protect air, water, soil,
+40 health, neighboring properties, and ratepayers without
+41 duplicating existing permits.
+1 393.3024. 1. Notwithstanding section 144.810 or any
+2 other provision of law to the contrary, a certificate of
+3 exemption first approved on or after the effective date of
+4 this section, shall not exempt purchases of electricity,
+5 natural gas, water, or other utility service for use by a
+6 covered facility from state or local sales or use tax
+7 otherwise lawfully imposed. A valid certificate issued
+
+SB 53 25
+8 before the effective date of this section, shall retain its
+9 authorized terms, subject to existing recapture provisions.
+10 This subsection does not impose a tax on any transaction not
+11 otherwise taxable.
+12 2. Before applying for, receiving, or materially
+13 amending a discretionary state or local tax incentive, tax
+14 abatement, payment in lieu of taxes, or other public
+15 financial benefit for a covered facility, the operator shall
+16 file with the department of economic development a statement
+17 identifying each proposed benefit, granting entity,
+18 estimated present value, duration, anticipated jobs, and
+19 project performance commitments of each covered facility.
+20 An operator shall update the statement upon a material
+21 change and annually during the incentive term. The
+22 department of economic development shall make the
+23 nonconfidential statement publicly accessible and may
+24 request information directly from the applicant. No
+25 political subdivision shall be required by this section to
+26 calculate, verify, publish, certify, or report incentive
+27 information or conduct an election or hearing.
+28 3. An operator accepting a discretionary tax incentive
+29 shall execute a performance and recapture agreement with the
+30 state agency administering the incentive. The agreement
+31 shall specify measurable investment, employment, and
+32 operating commitments, the method of proportionate recovery
+33 of unearned state benefits after written notice and an
+34 opportunity for hearing, and successor assumption of
+35 obligations. Local incentives remain subject to applicable
+36 law and any independently negotiated voluntary agreements.
+37 This subsection shall not impose any new duty on a local
+38 granting entity.
+
+SB 53 26
+39 4. Nothing in this section shall require a political
+40 subdivision to establish or administer a new incentive
+41 program under chapter 100 or prohibit its governing body
+42 from exercising authority or imposing conditions under
+43 otherwise applicable law.
+1 393.3027. 1. At least eighteen months prior to
+2 cessation of operation, an operator proposing permanent
+3 cessation of operation shall provide written advance notice
+4 to the department, the host jurisdiction, and the entity
+5 providing electric service to the covered facility, or the
+6 longer contractual service notice if applicable. Receipt of
+7 such notice imposes no new response, approval,
+8 acknowledgment, investigation, or other duty upon a rural
+9 electric cooperative or municipally owned electric utility.
+10 If an unexpected emergency or insolvency makes advance
+11 notice impossible, the operator shall give notice as
+12 promptly as practicable and remain responsible for all
+13 accrued obligations.
+14 2. Before the department issues the certificate under
+15 section 393.3009, the operator shall file a decommissioning
+16 plan and financial assurance equal to one hundred twenty-
+17 five percent of the independently estimated cost of
+18 decommissioning, without deduction for estimated salvage
+19 costs. The estimate shall be prepared by an engineer
+20 licensed in the state and reviewed by the department,
+21 updated at least every three years and whenever capacity
+22 increases materially, and adjusted for inflation and site-
+23 specific hazards.
+24 3. The estimate shall address demolition, equipment
+25 and hazardous material removal, diesel, batteries,
+26 refrigerants, coolants, stormwater management, electronic
+
+SB 53 27
+27 waste, contaminated soil if attributable to operations, and
+28 site restoration.
+29 4. The assurance shall be a cash deposit held by a
+30 corporate trustee, an irrevocable letter of credit from a
+31 financial institution with an investment-grade rating, or a
+32 surety bond issued by a surety licensed in this state with a
+33 rating of at least A- from AM Best. The assurance shall
+34 remain in place until the department certifies completion of
+35 decommissioning.
+36 5. The trustee shall hold the assurance for the
+37 benefit of the department. This subsection imposes no duty
+38 on the host jurisdiction. Following written notice to the
+39 operator and an opportunity for prompt review, the
+40 department may direct an assurance draw following a final
+41 determination that the facility has been abandoned, the
+42 operator is insolvent, a required bond or letter of credit
+43 is not replaced at least sixty days before expiration, or
+44 the operator fails to carry out a final decommissioning
+45 order.
+46 6. Financial assurance shall be increased before
+47 construction of each added phase and shall not be released
+48 until the department makes a written completion
+49 determination following reasonable inspection. Assurance
+50 under this section is separate from the well-impact
+51 assurance required by section 393.3018 and may not be used
+52 to satisfy both obligations.
+53 7. A transfer of ownership does not release the
+54 original operator from accrued decommissioning obligations
+55 until the department accepts replacement security and
+56 confirms successor assumption in writing.
+57 8. This section shall not apply to existing facilities
+58 except qualifying expansions under section 393.3006.
+
+SB 53 28
+59 9. For purposes of this section, the following terms
+60 mean:
+61 (1) "Abandonment", cessation of commercial operation
+62 for twelve consecutive months together with a material
+63 failure, after written notice and a reasonable opportunity
+64 to cure, to maintain any two of the activities listed in
+65 subdivision (3) of this subsection or a final adjudication
+66 of abandonment under applicable law. Seasonal maintenance,
+67 commissioning interruptions, a declared disaster, or a
+68 documented retrofit with continued protective compliance
+69 shall not alone constitute abandonment;
+70 (2) "Permanent closure", an operator's declared and
+71 implemented cessation of commercial operation without a
+72 documented plan for timely resumption;
+73 (3) "Temporary inactivity", a suspension of production
+74 operations during which the operator continues to maintain
+75 required financial assurance, insurance, site security,
+76 environmental controls, utility obligations, emergency-
+77 response arrangements, and property maintenance.
+78 10. An operator whose covered facility has been
+79 inactive for ninety consecutive days shall provide written
+80 notice to the department and host jurisdiction stating the
+81 cause, expected duration, responsible contact, and plan for
+82 continuing site security, environmental controls, insurance,
+83 and required financial assurance. The operator shall
+84 provide status reports every ninety days until operation
+85 resumes or closure is declared. Upon abandonment, or upon a
+86 final finding that continued inactivity presents a material
+87 threat to public health or safety or the environment, the
+88 department may order protective maintenance, remediation,
+89 and implementation of the decommissioning plan. Any use of
+90 decommissioning security shall remain subject to subsection
+
+SB 53 29
+91 5 of this section. Nothing in this subsection shall
+92 supersede the provisions of subsection 4 of this section.
+1 393.3030. 1. Before construction of a covered
+2 facility, the operator shall submit to the department an
+3 independently prepared community protection plan and impact
+4 assessment. The plan shall be an enforceable obligation of
+5 the operator and shall not require execution, approval,
+6 administration, inspection, or enforcement by a host
+7 jurisdiction. A political subdivision may enter into a
+8 separate voluntary community protection agreement with the
+9 operator. A decision not to do so shall not prevent the
+10 department from administering the provisions of sections
+11 393.3000 to 393.3039.
+12 2. The operator shall hold at least two public
+13 informational meetings reasonably near the proposed site and
+14 provide at least thirty days notice by first-class mail to
+15 owners of real property within one mile of the proposed
+16 boundary, using publicly available assessment records. The
+17 operator shall also publish notice in a newspaper of general
+18 circulation or other lawful publication medium. The
+19 operator shall file meeting materials and the
+20 nonconfidential proposed plan and impact assessment with the
+21 department for publication at least thirty days before the
+22 certificate issuance. No political subdivision is required
+23 to send notices, host or staff meetings, or maintain a
+24 special project website under this subsection.
+25 3. The operator's plan for the informational meeting
+26 shall include:
+27 (1) The purpose, function, location, and development
+28 phases;
+
+SB 53 30
+29 (2) Electricity, water, wastewater, noise, lighting,
+30 setbacks, landscaping, drainage, traffic, and relevant
+31 permits;
+32 (3) Site-specific mitigation, responsible persons,
+33 costs, and objective compliance measures;
+34 (4) Identification of public incentives and public
+35 infrastructure commitments disclosed by the operator;
+36 (5) Nonconfidential generation, interconnection, and
+37 transmission planning information;
+38 (6) Water sources, cooling, withdrawals, discharges,
+39 and regulated chemicals;
+40 (7) Decommissioning, incident notification, and
+41 complaint procedures;
+42 (8) An independent impact assessment satisfying
+43 subsection 7 of this section;
+44 (9) An emergency response plan and written fire-safety
+45 certification satisfying subsection 8 of this section;
+46 (10) Agricultural protections satisfying subsection 11
+47 of this section; and
+48 (11) An operator compliance certification and review
+49 process under subsection 12 of this section.
+50 4. A covered facility shall not be located within two
+51 miles of the property boundary of a military installation
+52 unless the responsible military installation commander or
+53 federal agency provides written confirmation that the
+54 location does not interfere with its mission, to the extent
+55 such confirmation may lawfully be given. "Military
+56 installation" means an active installation owned or operated
+57 by the Armed Forces of the United States or Missouri
+58 National Guard, excluding recruiting offices.
+59 5. No covered facility shall be located within one
+60 mile of a public school or within one-half mile of a
+
+SB 53 31
+61 residential neighborhood. For purposes of this subsection,
+62 "residential neighborhood" means a recorded residential
+63 subdivision containing occupied dwellings, measured to the
+64 exterior boundary of the recorded subdivision, or a
+65 contiguous cluster of at least twenty occupied dwellings
+66 linked by successive distances of no more than one hundred
+67 feet between the exterior walls of neighboring dwellings.
+68 For an unplatted parcel, the protected boundary shall be the
+69 outer perimeter of the parcels containing the qualifying
+70 dwellings, as shown on the host jurisdiction's most recently
+71 adopted parcel map on the date a complete application is
+72 filed. Parcels not containing a qualifying dwelling shall
+73 not be included solely to connect separate clusters. The
+74 setbacks required by subsection 4 of this section and this
+75 subsection shall be measured by the shortest horizontal
+76 distance between the nearest boundary of the property on
+77 which the covered facility is proposed and the nearest
+78 boundary of the military installation, public school, or
+79 residential neighborhood, as applicable. Nothing in this
+80 subsection shall prohibit a political subdivision from
+81 imposing a greater setback under otherwise applicable law.
+82 6. The obligations in the community protection plan
+83 are enforceable by the department under section 393.3036.
+84 An affected landowner may seek relief for a material
+85 violation causing injury as permitted by subsection 5 of
+86 section 393.3036. A political subdivision retains its
+87 powers under otherwise applicable law but is not required to
+88 enforce this plan. The operator shall file a material plan
+89 amendment with the department. Nothing in this section
+90 grants the department municipal zoning authority or
+91 authority to set electric rates.
+
+SB 53 32
+92 7. The operator shall submit an independent, operator-
+93 funded community impact assessment prepared by qualified
+94 professionals without a financial interest in the approval
+95 decision. The assessment shall evaluate construction,
+96 operation, and closure, including:
+97 (1) Electric demand and reliability;
+98 (2) Water sources, withdrawals, and nearby supplies;
+99 (3) Wastewater volume and treatment requirements;
+100 (4) Existing and projected noise and vibration;
+101 (5) Air quality, emissions, and fuel storage;
+102 (6) Construction and operating traffic and road
+103 impacts;
+104 (7) Foreseeable fire, hazardous-material, and
+105 emergency response needs; and
+106 (8) Drainage, lighting, agricultural operations, and
+107 neighboring property.
+108 The operator shall include nonconfidential assumptions,
+109 alternatives reasonably considered, measurable mitigation
+110 commitments, costs, and responsible parties. The department
+111 shall review the assessment for completeness within its
+112 certification process and may request existing technical
+113 information from public agencies without requiring any
+114 political subdivision to prepare a new report, provide
+115 comments, or make findings.
+116 8. (1) Before the department issues a certificate
+117 under section 393.3009, the operator shall submit a site-
+118 specific emergency response plan for review by the
+119 appropriate fire protection authority. The plan shall
+120 address battery fires and thermal runaway, diesel and other
+121 fuel storage, generators, chemical releases and contaminated
+122 firewater, electrical isolation, firefighting water supply
+
+SB 53 33
+123 and access, evacuation and public notification, emergency
+124 contacts, responder training and equipment, and coordination
+125 with mutual-aid responders. The operator shall provide the
+126 reviewing authority all reasonably necessary nonconfidential
+127 technical information and, under lawful safeguards, security-
+128 sensitive information needed to determine compliance with
+129 applicable adopted fire codes and the plan's adequacy for
+130 the facility's reasonably foreseeable site-specific hazards.
+131 (2) The appropriate fire protection authority shall
+132 conduct a technical review and issue a written certification
+133 identifying whether the plan complies with applicable
+134 adopted fire and emergency response requirements, including
+135 any written conditions necessary for compliance.
+136 Certification shall not substitute for any inspection,
+137 permit, or approval otherwise required under law. No
+138 certification shall be issued while a material deficiency
+139 under applicable adopted requirements remains unresolved.
+140 The authority shall transmit its written determination to
+141 the operator and the department within forty-five days after
+142 receiving a complete submission and may request specified
+143 additional information, with the review period suspended
+144 until that information is received. A denial shall identify
+145 deficiencies and a procedure for resubmission. The operator
+146 shall obtain a revised review and certification before a
+147 material expansion or material change in fire or hazardous-
+148 material risks, and at least once every three years during
+149 commercial operation. The operator shall also arrange and
+150 pay for reasonable documented site inspections needed to
+151 verify the certified plan and correction of deficiencies.
+152 (3) The operator shall pay the full reasonable and
+153 documented incremental costs of reviews, inspections,
+154 certification, specialized technical assistance, and
+
+SB 53 34
+155 necessary administrative activities performed under this
+156 subsection. Before any assessment, the operator shall
+157 deposit an amount established by the division of fire safety
+158 based on documented anticipated costs into the large load
+159 data center fire review fund created under subsection 13 of
+160 this section. The division shall obtain the local
+161 authority's itemized prospective cost estimate, adjust an
+162 unreasonable estimate by written findings after consultation
+163 with the authority, and reconcile actual allowable costs
+164 after completion. Amounts attributable to a political
+165 subdivision shall be paid to that subdivision only pursuant
+166 to a state appropriation made and disbursed for the full
+167 increased costs as required by Article X, Section 21 of the
+168 Constitution of Missouri. No local authority shall be
+169 required to begin a new review, inspection, certification,
+170 or related service until the required state funding has been
+171 appropriated and disbursed to it. No such local duty is
+172 required when sufficient disbursement is unavailable.
+173 (4) When the local authority cannot be required to
+174 perform the review because sufficient state funding has not
+175 been made and disbursed, the division of fire safety within
+176 the department of public safety shall perform the technical
+177 review and issue or deny the state fire-safety certification
+178 using qualified state personnel or independent qualified
+179 reviewers paid from the fund as permitted by appropriation.
+180 The division may consult the local authority voluntarily but
+181 shall not require an uncompensated local inspection, report,
+182 meeting, or certification. The state certification shall
+183 apply technical criteria established by rule for the
+184 facility's site-specific hazards and applicable adopted fire-
+185 code requirements. It shall not alter a local government's
+186 existing authority or replace otherwise required permits.
+
+SB 53 35
+187 The operator shall not begin construction or operation for
+188 which certification is required until either the funded
+189 local certification or the division's state certification
+190 has been filed with the department. Failure to issue a
+191 certification within the review period shall not constitute
+192 approval.
+193 (5) The operator shall maintain an emergency contact
+194 reachable at all times, review, and update the plan at least
+195 annually, promptly notify the reviewing authority and
+196 department of material hazard changes, and fund a
+197 coordinated emergency exercise at least once every two
+198 years. Local responder participation in an exercise is
+199 voluntary unless the resulting new local activity is fully
+200 funded through the state appropriation and disbursement
+201 process established in this section. The operator shall pay
+202 the costs of required training, necessary specialized
+203 equipment, and additional response readiness expressly
+204 identified as conditions of certification to the extent
+205 authorized by law, without transferring an unfunded
+206 obligation to a political subdivision. Protected security-
+207 sensitive information may be kept a closed record under
+208 chapter 610. A nonconfidential certification summary shall
+209 be made public by the department.
+210 9. The operator shall file with the department a
+211 nonconfidential disclosure of any proposed public
+212 infrastructure contributions, development reimbursements,
+213 tax benefits, or ongoing public operations and maintenance
+214 responsibilities before the operator signs a material public
+215 agreement relating to the facility. This section does not
+216 authorize public expenditure, compel a public entity to
+217 negotiate or approve an agreement, require it to calculate
+218 or publish new estimates, or alter otherwise applicable open
+
+SB 53 36
+219 meetings and public records law. The department shall
+220 publish the operator's filing and any amendment.
+221 10. Before a material expansion under subsection 6 of
+222 section 393.3009, the operator shall submit revised
+223 community impact and emergency response materials to the
+224 department and obtain an amended certificate. The operator
+225 shall give notice to the host jurisdiction for information
+226 only. No new local review, hearing, decision, or agreement
+227 is required by this section. Approvals required
+228 independently under existing law remain applicable.
+229 11. The impact assessment and plan shall address field
+230 and farm equipment access, agricultural drainage and
+231 irrigation infrastructure, livestock water supply, and
+232 foreseeable physical injury to agricultural property.
+233 Before entry onto neighboring agricultural property, the
+234 operator shall obtain the owner's consent or other lawful
+235 authority. The operator shall document conditions where the
+236 owner consents and shall repair, restore, or compensate for
+237 actual documented damage caused by the facility's
+238 construction or operation. Claims may be resolved by
+239 agreement or adjudication under applicable law. This
+240 subsection shall not prohibit lawful conversion of land
+241 solely because of its former agricultural use.
+242 12. At least once every three years after commercial
+243 operation, and upon a material expansion, the operator shall
+244 file with the department a sworn or affirmed compliance
+245 certification addressing mitigation commitments,
+246 infrastructure payments, emergency preparedness, financial
+247 assurance, insurance, material complaints, and corrective
+248 actions. The department shall make the nonconfidential
+249 filing public and may enforce violations under section
+250 393.3036. The host jurisdiction may review the filing
+
+SB 53 37
+251 voluntarily and has no review, publication, meeting, or
+252 written-findings duty under this act.
+253 13. (1) There is hereby created in the state treasury
+254 the "Large Load Data Center Fire Review Fund". The fund
+255 shall consist of operator deposits and fees assessed under
+256 subsection 8 of this section, gifts, grants, and other
+257 moneys lawfully credited to it. In accordance with sections
+258 30.170 and 30.180, the state treasurer may approve
+259 disbursements. The fund shall be a dedicated fund and, upon
+260 appropriation, moneys in this fund shall be used solely as
+261 provided in this section. Notwithstanding the provisions of
+262 section 33.080 to the contrary, any moneys remaining in the
+263 fund at the end of the biennium shall not revert to the
+264 credit of the general revenue fund. The state treasurer
+265 shall invest moneys in the fund in the same manner as other
+266 funds are invested. Any interest and moneys earned on such
+267 investments shall be credited to the fund.
+268 (2) The Missouri division of fire safety shall
+269 establish by rule a uniform method for determining eligible
+270 incremental costs, documentation, payment schedules, audits,
+271 reconciliation, and refunds for any emergency response
+272 plan. No rule may compel a political subdivision to
+273 undertake an unfunded new or increased activity. A
+274 political subdivision shall not be required to expend local
+275 funds in anticipation of reimbursement. Any dispute
+276 regarding eligible amounts shall be resolved by the division
+277 in a written decision subject to review as provided by
+278 chapter 536. The operator may contest the amount of an
+279 assessment, but a contest shall not permit construction or
+280 operation without the certification required by subsection 8
+281 of this section. This subsection does not require any rural
+282 electric cooperative or municipally owned electric utility
+
+SB 53 38
+283 to perform an activity. Any rule or portion of a rule, as
+284 that term is defined in section 536.010, that is created
+285 under the authority delegated in this section shall become
+286 effective only if it complies with and is subject to all of
+287 the provisions of chapter 536 and, if applicable, section
+288 536.028. This section and chapter 536 are nonseverable and
+289 if any of the powers vested with the general assembly
+290 pursuant to chapter 536 to review, to delay the effective
+291 date, or to disapprove and annul a rule are subsequently
+292 held unconstitutional, then the grant of rulemaking
+293 authority and any rule proposed or adopted after the
+294 effective date of this section, shall be invalid and void.
+1 393.3033. 1. During commercial operation, a covered
+2 facility shall maintain at least twenty full-time on-site
+3 employees. For purposes of this section, a "full-time on-
+4 site employee" means an employee of the operator or an
+5 affiliate under common control who regularly works at least
+6 thirty-five hours per week at the covered facility. The
+7 term shall not apply to temporary staffing personnel and
+8 independent contractors.
+9 2. The average annual wage of full-time on-site
+10 employees shall equal or exceed one hundred fifty percent of
+11 the arithmetic mean of the three most recent complete
+12 calendar-year county average annual wages published by the
+13 United States Bureau of Labor Statistics Quarterly Census of
+14 Employment and Wages or its successor as of January first of
+15 the previous reporting year. For a facility occupying
+16 multiple counties, the comparison shall use the county
+17 containing the largest portion of the facility by developed
+18 acreage. Benefits shall not be counted as wages.
+19 3. The operator shall certify compliance to the
+20 department annually by March first for the preceding
+
+SB 53 39
+21 calendar year. Following written notice of deficiency, the
+22 operator shall have one hundred eighty days to cure. No
+23 daily penalty under section 393.3036 for a good-faith
+24 remediable staffing shortfall shall accrue during that cure
+25 period. Intentional false certification is not subject to
+26 that protection. Any recapture of incentives shall follow
+27 the procedures and performance terms of section 393.3024.
+1 393.3036. 1. The department shall investigate alleged
+2 violations and may refer suspected violations to the
+3 attorney general. Matters concerning an electrical
+4 corporation's rates or tariffs shall be investigated and
+5 determined by the commission under chapters 386 and 393.
+6 Tax-incentive recapture shall be administered by the
+7 granting body or department of economic development, as
+8 applicable. Nothing in this section shall impose a duty on,
+9 or authorizes enforcement against, a rural electric
+10 cooperative or municipally owned electric utility. This
+11 section applies to the operator of a covered facility
+12 regardless of the entity furnishing electric service to the
+13 facility.
+14 2. Except as otherwise specified, the department shall
+15 provide written notice to the operator identifying the
+16 violation, the factual basis, and a reasonable correction
+17 period not exceeding sixty days. A violation presenting
+18 imminent substantial danger to drinking water quality or
+19 public health or safety may be subject to immediate
+20 protective action and prompt postaction review. The cure
+21 period in subsection 3 of section 393.3033 shall control
+22 employment violations.
+23 3. The department may issue written notice of
+24 violation and a proposed determination. A final order by
+25 the department shall identify the violation, applicable
+
+SB 53 40
+26 category, number of days, and amount imposed on the
+27 administrative penalty. The department shall ask the
+28 attorney general to commence a civil action for any
+29 violation or unpaid administrative penalties. The attorney
+30 general may bring a civil action in a court of competent
+31 jurisdiction to collect an unpaid final administrative
+32 penalty, or to seek a civil penalty. An operator violating
+33 a material requirement is subject to a civil penalty of up
+34 to ten thousand dollars per day of violation or unpaid
+35 administrative penalties, up to fifty thousand dollars per
+36 day for failure to maintain required financial assurance or
+37 comply with a final order by the department, and up to one
+38 hundred thousand dollars per day for a willful or repeated
+39 violation causing a material threat to drinking water,
+40 public health or safety, or property. Each separate
+41 continuing obligation may constitute one violation per day,
+42 but the same conduct shall not be counted twice under
+43 overlapping provisions. In setting a penalty, the decision
+44 maker shall consider gravity, duration, economic benefit,
+45 prior violations, remediation, and ability to pay.
+46 4. Civil penalties collected under this section shall
+47 be deposited as provided by applicable Missouri
+48 constitutional and statutory requirements. Restitution and
+49 compensatory payments to identifiable injured parties shall
+50 be separately ordered. The attorney general may seek
+51 injunctive relief and recovery of state enforcement costs
+52 where authorized by law.
+53 5. An affected landowner who suffers an actual injury
+54 to property, water supply, or other legally protected
+55 interest as a result of a violation may commence a private
+56 civil action in a court of competent jurisdiction for actual
+57 damages, injunctive relief, and reasonable attorney's fees
+
+SB 53 41
+58 if prevailing on a material claim. This provision shall not
+59 eliminate existing causes of action or allow duplicate
+60 recovery.
+61 6. The department may suspend or revoke a certificate
+62 issued under section 393.3009 for uncured material
+63 violations after notice is given. The department may seek
+64 suspension of a permit that it issued, but may not revoke a
+65 permit issued by another governmental authority. An
+66 aggrieved person may obtain judicial review as provided by
+67 chapter 536. Rights and remedies under this section are
+68 cumulative unless expressly inconsistent. No agreement may
+69 waive any duty by the department to enforce these provisions.
+1 393.3039. The department may promulgate rules
+2 necessary to administer certifications, water monitoring,
+3 well claims, financial assurance, and reporting under
+4 sections 393.3000 to 393.3039. The department of economic
+5 development may promulgate rules governing valuation and
+6 disclosure of incentives under section 393.3024. The
+7 commission may promulgate rules and approve tariffs for
+8 electrical corporations within its jurisdiction to implement
+9 section 393.3012. The division of fire safety within the
+10 department of public safety may promulgate rules necessary
+11 to administer fire-safety reviews, certifications, and the
+12 fund under subsections 8 and 13 of section 393.3030. No
+13 such rule shall enlarge an agency's jurisdiction over
+14 municipal utilities or rural electric cooperatives. Any
+15 rule or portion of a rule, as that term is defined in
+16 section 536.010, that is created under the authority
+17 delegated in this section shall become effective only if it
+18 complies with and is subject to all of the provisions of
+19 chapter 536 and, if applicable, section 536.028. This
+20 section and chapter 536 are nonseverable and if any of the
+
+SB 53 42
+21 powers vested with the general assembly pursuant to chapter
+22 536 to review, to delay the effective date, or to disapprove
+23 and annul a rule are subsequently held unconstitutional,
+24 then the grant of rulemaking authority and any rule proposed
+25 or adopted after the effective date of this section, shall
+26 be invalid and void.
+1 610.037. 1. This section shall be known and may be
+2 cited as the "Data Center Transparency Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Covered facility", the same as defined as in
+5 section 393.3003;
+6 (2) "Data center", the same as defined as in section
+7 393.3003;
+8 (3) "Public governmental body", the same as defined in
+9 section 610.010;
+10 (4) "Public incentive", an incentive that includes a
+11 tax credit, exemption, abatement, payment in lieu of taxes,
+12 bond, loan, grant, or other public financial benefit
+13 associated with a covered facility.
+14 3. An operator seeking a public incentive, public land
+15 transaction, or public infrastructure agreement for a
+16 covered facility shall not demand or offer a contractual
+17 provision purporting to expand a governmental body's
+18 authority to close a record or meeting beyond the exceptions
+19 permitted by chapter 610. Such provision shall be null and
+20 void. Nothing in this section shall prohibit confidential
+21 information from public disclosure and to be kept a closed
+22 record under this chapter.
+23 4. The operator shall submit to the department of
+24 economic development a nonconfidential public project
+25 disclosure containing the facility's proposed location,
+26 operator's contact information, known end user, requested
+
+SB 53 43
+27 public incentives, and reasonably estimated public financial
+28 commitments. The operator shall update the disclosure when
+29 material terms change. The department of economic
+30 development shall publish the disclosure on its website.
+31 Confidential information shall not be disclosed in the
+32 record and shall be kept a closed record pursuant to this
+33 chapter.
+34 5. This section shall not impose any new record
+35 production, redaction, public notice, website posting,
+36 hearing, review, investigation, or reporting requirement on
+37 any political subdivision. Existing rights and obligations
+38 under chapter 610, including sections 610.021 and 610.027,
+39 remain in force. The operator's filing obligations under
+40 this section shall not modify the separate statutory duties
+41 of a public governmental body under existing law.
+42 6. The attorney general may bring a civil action in a
+43 court of competent jurisdiction to enforce the filing and
+44 contractual restrictions in this section. The court may
+45 award declaratory or injunctive relief and costs to the
+46 extent authorized by law. Nothing in this section limits
+47 remedies otherwise available under this chapter.
+48 7. This section shall apply to new agreements and
+49 materially amended, extended, or renewed agreements on or
+50 after the effective date of this section. Existing
+51 contracts shall remain subject to public records law as
+52 otherwise applicable.
+1 Section B. In the event that any section, provision,
+2 clause, phrase, or word of this act or the application
+3 thereof is declared invalid under the Constitution of the
+4 United States or the Constitution of the State of Missouri,
+5 whether on procedural or substantive grounds, it is the
+6 intent of the general assembly that the remaining sections
+
+SB 53 44
+7 of this act remain in force and effect as far as they are
+8 capable of being carried into execution as intended by the
+9 general assembly. The general assembly hereby declares that
+10 it would have passed each section, provision, clause,
+11 phrase, or word thereof, irrespective of the fact that any
+12 one or more sections, provisions, clauses, phrases, or words
+13 of this act or the application of this act would be declared
+14 unenforceable, unconstitutional, or invalid.
+1 Section C. Because of the immediate need to protect
+2 Missouri ratepayers, drinking water supplies, and
+3 communities from the effects of rapidly developing large-
+4 load data centers, section A of this act is deemed necessary
+5 for the immediate preservation of the public health,
+6 welfare, peace, and safety, and is hereby declared to be an
+7 emergency act within the meaning of the constitution, and
+8 section A of this act shall be in full force and effect upon
+9 its passage and approval.
+✓

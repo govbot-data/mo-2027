@@ -1,0 +1,338 @@
+Title: 
+Official Title: 
+Source: versions - 1495S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 311
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1495S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 379.930, RSMo, and to enact in lieu thereof one new section relating to the small
+employer health insurance availability act.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 379.930, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 379.930,
+3 to read as follows:
+1 379.930. 1. Sections 379.930 to 379.952 shall be
+2 known and may be cited as the "Small Employer Health
+3 Insurance Availability Act".
+4 2. For the purposes of sections 379.930 to 379.952,
+5 the following terms shall mean:
+6 (1) "Actuarial certification", a written statement by
+7 a member of the American Academy of Actuaries or other
+8 individual acceptable to the director that a small employer
+9 carrier is in compliance with the provisions of section
+10 379.936, based upon the person's examination, including a
+11 review of the appropriate records and of the actuarial
+12 assumptions and methods used by the small employer carrier
+13 in establishing premium rates for applicable health benefit
+14 plans;
+15 (2) "Affiliate" or "affiliated", any entity or person
+16 who directly or indirectly through one or more
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 311 2
+17 intermediaries, controls or is controlled by, or is under
+18 common control with, a specified entity or person;
+19 (3) "Base premium rate", for each class of business as
+20 to a rating period, the lowest premium rate charged or that
+21 could have been charged under the rating system for that
+22 class of business, by the small employer carrier to small
+23 employers with similar case characteristics for health
+24 benefit plans with the same or similar coverage;
+25 (4) "Board" means the board of directors of the
+26 program established pursuant to sections 379.942 and 379.943;
+27 (5) "Bona fide association", an association which:
+28 (a) Has been actively in existence for at least five
+29 years;
+30 (b) Has been formed and maintained in good faith for
+31 purposes other than obtaining insurance;
+32 (c) Does not condition membership in the association
+33 on any health status-related factor relating to an
+34 individual (including an employee of an employer or a
+35 dependent of an employee);
+36 (d) Makes health insurance coverage offered through
+37 the association available to all members regardless of any
+38 health status-related factor relating to such members (or
+39 individuals eligible for coverage through a member);
+40 (e) Does not make health insurance coverage offered
+41 through the association available other than in connection
+42 with a member of the association; and
+43 (f) Meets all other requirements for an association
+44 set forth in subdivision (5) of subsection 1 of section
+45 376.421 that are not inconsistent with this subdivision;
+46 (6) "Carrier" or "health insurance issuer", any entity
+47 that provides health insurance or health benefits in this
+48 state. For the purposes of sections 379.930 to 379.952,
+
+SB 311 3
+49 carrier includes an insurance company, health services
+50 corporation, fraternal benefit society, health maintenance
+51 organization, multiple employer welfare arrangement
+52 specifically authorized to operate in the state of Missouri,
+53 or any other entity providing a plan of health insurance or
+54 health benefits subject to state insurance regulation;
+55 (7) "Case characteristics", demographic or other
+56 objective characteristics of a small employer that are
+57 considered by the small employer carrier in the
+58 determination of premium rates for the small employer,
+59 provided that claim experience, health status and duration
+60 of coverage since issue shall not be case characteristics
+61 for the purposes of sections 379.930 to 379.952;
+62 (8) "Church plan", the meaning given such term in
+63 Section 3(33) of the Employee Retirement Income Security Act
+64 of 1974;
+65 (9) "Class of business", all or a separate grouping of
+66 small employers established pursuant to section 379.934;
+67 (10) "Committee", the health benefit plan committee
+68 created pursuant to section 379.944;
+69 (11) "Control" shall be defined in manner consistent
+70 with chapter 382;
+71 (12) "Creditable coverage", with respect to an
+72 individual:
+73 (a) Coverage of the individual under any of the
+74 following:
+75 a. A group health plan;
+76 b. Health insurance coverage;
+77 c. Part A or Part B of Title XVIII of the Social
+78 Security Act;
+
+SB 311 4
+79 d. Title XIX of the Social Security Act, other than
+80 coverage consisting solely of benefits under Section 1928 of
+81 such act;
+82 e. Chapter 55 of Title 10, United States Code;
+83 f. A medical care program of the Indian Health Service
+84 or of a tribal organization;
+85 g. A state health benefits risk pool;
+86 h. A health plan offered under Chapter 89 of Title 5,
+87 United States Code;
+88 i. A public health plan, as defined in federal
+89 regulations authorized by Section 2701(c)(1)(I) of the
+90 Public Health Services Act, as amended by Public Law 104-
+91 191; and
+92 j. A health benefit plan under Section 5(e) of the
+93 Peace Corps Act (22 U.S.C. 2504(e));
+94 (b) Creditable coverage shall not include coverage
+95 consisting solely of excepted benefits;
+96 (13) "Dependent", a spouse or an unmarried child under
+97 the age of nineteen years; an unmarried child who is a full-
+98 time student under the age of twenty-three years and who is
+99 financially dependent upon the parent; or an unmarried child
+100 of any age who is medically certified as disabled and
+101 dependent upon the parent;
+102 (14) "Director", the director of the department of
+103 commerce and insurance of this state;
+104 (15) "Eligible employee", an employee who works on a
+105 full-time basis and has a normal work week of thirty or more
+106 hours. The term includes a sole proprietor, a partner of a
+107 partnership, and an independent contractor, if the sole
+108 proprietor, partner or independent contractor is included as
+109 an employee under a health benefit plan of a small employer,
+110 but does not include an employee who works on a part-time,
+
+SB 311 5
+111 temporary or substitute basis[. For purposes of sections
+112 379.930 to 379.952, a person, his spouse and his minor
+113 children shall constitute only one eligible employee when
+114 they are employed by the same small employer];
+115 (16) "Established geographic service area", a
+116 geographical area, as approved by the director and based on
+117 the carrier's certificate of authority to transact insurance
+118 in this state, within which the carrier is authorized to
+119 provide coverage;
+120 (17) "Excepted benefits":
+121 (a) Coverage only for accident (including accidental
+122 death and dismemberment) insurance;
+123 (b) Coverage only for disability income insurance;
+124 (c) Coverage issued as a supplement to liability
+125 insurance;
+126 (d) Liability insurance, including general liability
+127 insurance and automobile liability insurance;
+128 (e) Workers' compensation or similar insurance;
+129 (f) Automobile medical payment insurance;
+130 (g) Credit-only insurance;
+131 (h) Coverage for on-site medical clinics;
+132 (i) Other similar insurance coverage, as approved by
+133 the director, under which benefits for medical care are
+134 secondary or incidental to other insurance benefits;
+135 (j) If provided under a separate policy, certificate
+136 or contract of insurance, any of the following:
+137 a. Limited scope dental or vision benefits;
+138 b. Benefits for long-term care, nursing home care,
+139 home health care, community-based care, or any combination
+140 thereof;
+141 c. Other similar, limited benefits as specified by the
+142 director.
+
+SB 311 6
+143 (k) If provided under a separate policy, certificate
+144 or contract of insurance, any of the following:
+145 a. Coverage only for a specified disease or illness;
+146 b. Hospital indemnity or other fixed indemnity
+147 insurance.
+148 (l) If offered as a separate policy, certificate or
+149 contract of insurance, any of the following:
+150 a. Medicare supplemental coverage (as defined under
+151 Section 1882(g)(1) of the Social Security Act);
+152 b. Coverage supplemental to the coverage provided
+153 under Chapter 55 of Title 10, United States Code;
+154 c. Similar supplemental coverage provided to coverage
+155 under a group health plan;
+156 (18) "Governmental plan", the meaning given such term
+157 under Section 3(32) of the Employee Retirement Income
+158 Security Act of 1974 or any federal government plan;
+159 (19) "Group health plan", an employee welfare benefit
+160 plan as defined in Section 3(1) of the Employee Retirement
+161 Income Security Act of 1974 and Public Law 104-191 to the
+162 extent that the plan provides medical care, as defined in
+163 this section, and including any item or service paid for as
+164 medical care to an employee or the employee's dependent, as
+165 defined under the terms of the plan, directly or through
+166 insurance, reimbursement or otherwise, but not including
+167 excepted benefits;
+168 (20) "Health benefit plan" or "health insurance
+169 coverage", benefits consisting of medical care, including
+170 items and services paid for as medical care, that are
+171 provided directly, through insurance, reimbursement, or
+172 otherwise, under a policy, certificate, membership contract,
+173 or health services agreement offered by a health insurance
+
+SB 311 7
+174 issuer, but not including excepted benefits or a policy that
+175 is individually underwritten;
+176 (21) "Health status-related factor", any of the
+177 following:
+178 (a) Health status;
+179 (b) Medical condition, including both physical and
+180 mental illnesses;
+181 (c) Claims experience;
+182 (d) Receipt of health care;
+183 (e) Medical history;
+184 (f) Genetic information;
+185 (g) Evidence of insurability, including a condition
+186 arising out of an act of domestic violence;
+187 (h) Disability;
+188 (22) "Index rate", for each class of business as to a
+189 rating period for small employers with similar case
+190 characteristics, the arithmetic mean of the applicable base
+191 premium rate and the corresponding highest premium rate;
+192 (23) "Late enrollee", an eligible employee or
+193 dependent who requests enrollment in a health benefit plan
+194 of a small employer following the initial enrollment period
+195 for which such individual is entitled to enroll under the
+196 terms of the health benefit plan, provided that such initial
+197 enrollment period is a period of at least thirty days.
+198 However, an eligible employee or dependent shall not be
+199 considered a late enrollee if:
+200 (a) The individual meets each of the following:
+201 a. The individual was covered under creditable
+202 coverage at the time of the initial enrollment;
+203 b. The individual lost coverage under creditable
+204 coverage as a result of cessation of employer contribution,
+205 termination of employment or eligibility, reduction in the
+
+SB 311 8
+206 number of hours of employment, the involuntary termination
+207 of the creditable coverage, death of a spouse, dissolution
+208 or legal separation;
+209 c. The individual requests enrollment within thirty
+210 days after termination of the creditable coverage;
+211 (b) The individual is employed by an employer that
+212 offers multiple health benefit plans and the individual
+213 elects a different plan during an open enrollment period; or
+214 (c) A court has ordered coverage be provided for a
+215 spouse or minor or dependent child under a covered
+216 employee's health benefit plan and request for enrollment is
+217 made within thirty days after issuance of the court order;
+218 (24) "Medical care", an amount paid for:
+219 (a) The diagnosis, care, mitigation, treatment or
+220 prevention of disease, or for the purpose of affecting any
+221 structure or function of the body;
+222 (b) Transportation primarily for and essential to
+223 medical care referred to in paragraph (a) of this
+224 subdivision; or
+225 (c) Insurance covering medical care referred to in
+226 paragraphs (a) and (b) of this subdivision;
+227 (25) "Network plan", health insurance coverage offered
+228 by a health insurance issuer under which the financing and
+229 delivery of medical care, including items and services paid
+230 for as medical care, are provided, in whole or in part,
+231 through a defined set of providers under contract with the
+232 issuer;
+233 (26) "New business premium rate", for each class of
+234 business as to a rating period, the lowest premium rate
+235 charged or offered, or which could have been charged or
+236 offered, by the small employer carrier to small employers
+
+SB 311 9
+237 with similar case characteristics for newly issued health
+238 benefit plans with the same or similar coverage;
+239 (27) "Plan of operation", the plan of operation of the
+240 program established pursuant to sections 379.942 and 379.943;
+241 (28) "Plan sponsor", the meaning given such term under
+242 Section 3(16)(B) of the Employee Retirement Income Security
+243 Act of 1974;
+244 (29) "Premium", all moneys paid by a small employer
+245 and eligible employees as a condition of receiving coverage
+246 from a small employer carrier, including any fees or other
+247 contributions associated with the health benefit plan;
+248 (30) "Producer", the meaning given such term in
+249 section 375.012 and includes an insurance agent or broker;
+250 (31) "Program", the Missouri small employer health
+251 reinsurance program created pursuant to sections 379.942 and
+252 379.943;
+253 (32) "Rating period", the calendar period for which
+254 premium rates established by a small employer carrier are
+255 assumed to be in effect;
+256 (33) "Restricted network provision", any provision of
+257 a health benefit plan that conditions the payment of
+258 benefits, in whole or in part, on the use of health care
+259 providers that have entered into a contractual arrangement
+260 with the carrier pursuant to section 354.400, et seq. to
+261 provide health care services to covered individuals;
+262 (34) "Small employer", in connection with a group
+263 health plan with respect to a calendar year and a plan year,
+264 any person, firm, corporation, partnership, association, or
+265 political subdivision that is actively engaged in business
+266 that employed [an average of at least two] at least one but
+267 no more than fifty eligible employees on business days
+268 during the preceding calendar year and that employs at least
+
+SB 311 10
+269 [two employees] one employee on the first day of the plan
+270 year. All persons treated as a single employer under
+271 subsection (b), (c), (m) or (o) of Section 414 of the
+272 Internal Revenue Code of 1986 shall be treated as one
+273 employer. Subsequent to the issuance of a health plan to a
+274 small employer and for the purpose of determining continued
+275 eligibility, the size of a small employer shall be
+276 determined annually. Except as otherwise specifically
+277 provided, the provisions of sections 379.930 to 379.952 that
+278 apply to a small employer shall continue to apply at least
+279 until the plan anniversary following the date the small
+280 employer no longer meets the requirements of this
+281 definition. In the case of an employer which was not in
+282 existence throughout the preceding calendar year, the
+283 determination of whether the employer is a small or large
+284 employer shall be based on the average number of employees
+285 that it is reasonably expected that the employer will employ
+286 on business days in the current calendar year. Any
+287 reference in sections 379.930 to 379.952 to an employer
+288 shall include a reference to any predecessor of such
+289 employer;
+290 (35) "Small employer carrier", a carrier that offers
+291 health benefit plans covering eligible employees of one or
+292 more small employers in this state.
+293 3. Other terms used in sections 379.930 to 379.952 not
+294 set forth in subsection 2 of this section shall have the
+295 same meaning as defined in section 376.450.
+✓

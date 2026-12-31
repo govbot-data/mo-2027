@@ -1,0 +1,106 @@
+Title: 
+Official Title: 
+Source: versions - 1217S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 261
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+1217S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 191, RSMo, by adding thereto one new section relating to perinatal mental
+health screenings.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 191, RSMo, is amended by adding thereto
+2 one new section, to be known as section 191.942, to read as
+3 follows:
+1 191.942. 1. This section shall be known and may be
+2 cited as the "Maternal and Perinatal Mental Health Care Act".
+3 2. As used in this section, the following terms mean:
+4 (1) "Department", the department of health and senior
+5 services;
+6 (2) "Health care provider", a physician licensed under
+7 chapter 334, an advanced practice registered nurse or
+8 certified nurse midwife licensed under chapter 335, or a
+9 licensed professional clinical staff member acting within
+10 their authorized scope of practice who provides prenatal,
+11 intrapartum, postpartum, or pediatric primary care;
+12 (3) "Perinatal mental health condition", a wide range
+13 of emotional, psychological, and behavioral health disorders
+14 occurring during pregnancy or within the first twelve months
+15 following childbirth, including, but not limited to,
+16 perinatal depression, anxiety disorders, obsessive-
+
+SB 261 2
+17 compulsive disorder, postpartum depression, and substance
+18 use disorders;
+19 (4) "Validated screening instrument", an evidence-
+20 based clinical screening tool recognized by the American
+21 College of Obstetricians, the American Academy of
+22 Pediatrics, or the department, including, but not limited
+23 to, the Edinburgh Postnatal Depression Scale or the Patient
+24 Health Questionnaire-9.
+25 3. (1) A health care provider providing prenatal care
+26 to a pregnant patient shall:
+27 (a) Provide education regarding perinatal mental
+28 health conditions, symptoms, and available community and
+29 clinical resources to the patient during the first prenatal
+30 visit or as early in gestation as medically feasible; and
+31 (b) Offer each patient a validated screening
+32 instrument to assess for perinatal mental health conditions
+33 at least once during the prenatal period, in accordance with
+34 standard clinical guidelines.
+35 (2) All licensed hospitals, birthing centers, and
+36 health care facilities providing labor and delivery services
+37 in this state shall:
+38 (a) Provide comprehensive written or electronic
+39 informational materials regarding perinatal mental health
+40 disorders, early warning signs, coping strategies, and
+41 crisis referral contacts to the patient prior to discharge
+42 following childbirth; and
+43 (b) Offer a validated screening instrument to the
+44 patient prior to hospital discharge, unless clinical
+45 circumstances make such screening medically contraindicated.
+46 (3) A health care provider providing postnatal or
+47 postpartum care to a patient shall offer a validated
+48 screening instrument to assess for perinatal mental health
+
+SB 261 3
+49 conditions during the routine postpartum visit and during
+50 any subsequent postpartum clinical visits occurring within
+51 the first twelve months following delivery.
+52 (4) Pediatric health care providers may offer a
+53 maternal depression screening instrument to a birth parent
+54 during well-child examinations conducted during the first
+55 year of the infant's life, in accordance with
+56 recommendations established by the American Academy of
+57 Pediatrics.
+58 4. (1) If a patient screens positive for a perinatal
+59 mental health condition, or if a health care provider
+60 identifies acute behavioral health symptoms, the provider
+61 shall:
+62 (a) Provide appropriate medical intervention or
+63 facilitate a clinical referral to a qualified behavioral
+64 health professional, community behavioral health center, or
+65 outpatient psychiatric program; or
+66 (b) Connect the patient with state-supported
+67 consultation resources, including perinatal health care
+68 access programs and suicide and crisis hotlines.
+69 (2) If a patient presents an immediate, acute danger
+70 to herself or others, the provider shall take necessary
+71 emergency intervention steps in accordance with established
+72 clinical standards.
+73 5. All screenings administered under this section
+74 shall be voluntary. A patient shall have the right to
+75 decline screening at any time without penalty or denial of
+76 other standard medical care.
+77 6. All records, screening scores, and clinical notes
+78 collected under this section shall be considered
+79 confidential health information.
+✓

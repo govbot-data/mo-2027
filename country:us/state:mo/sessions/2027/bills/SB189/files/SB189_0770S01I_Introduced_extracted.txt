@@ -1,0 +1,127 @@
+Title: 
+Official Title: 
+Source: versions - 0770S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 189
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR WASHINGTON.
+0770S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 441.520 and 535.185, RSMo, and to enact in lieu thereof two new sections
+relating to agents of landlords.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Sections 441.520 and 535.185, RSMo, are
+2 repealed and two new sections enacted in lieu thereof, to be
+3 known as sections 441.520 and 535.185, to read as follows:
+1 441.520. 1. The action to appoint a receiver
+2 authorized by section 441.510 shall be commenced by the
+3 filing of a verified petition by the county, municipality,
+4 local housing corporation or neighborhood association.
+5 2. There shall be named as defendants:
+6 (1) The last owner of record of the dwelling as of the
+7 date of the filing of the petition; and
+8 (2) The last holder of record of any mortgage, deed of
+9 trust, or other lien of record against the building as of
+10 the date of the filing of the petition.
+11 3. Any owner of the dwelling who is not a party
+12 defendant may be permitted by the court to join as a party
+13 defendant.
+14 4. (1) Any owner, whether or not a citizen or
+15 resident of this state, who in person or through agent,
+16 owns, uses, or is possessed of any real estate situated in
+17 this state thereby subjects himself or itself to the
+
+SB 189 2
+18 jurisdiction of the courts of this state as to any cause of
+19 action arising pursuant to the provisions of sections
+20 441.500 to 441.643. Personal service of process shall be
+21 made in accordance with the rules of civil procedure;
+22 provided that, if such service cannot with due diligence be
+23 made, service of process may be made by personally serving
+24 process upon the defendant outside this state, or by service
+25 in accordance with the rules of civil procedure as in all
+26 cases affecting a res within the jurisdiction of the court.
+27 (2) If a landlord of residential property is not a
+28 resident of this state or is a corporation, the landlord
+29 shall designate an agent upon whom service of process may be
+30 made in this state. The agent shall be a resident of this
+31 state or a corporation authorized to transact business in
+32 this state. The designation shall be in writing and include
+33 the address and the name of the registered agent and shall
+34 be filed in the office of the secretary of state and
+35 provided to the tenant in accordance with section 535.185.
+36 If no designation is made and filed or if process cannot be
+37 served in this state upon the designated agent, process may
+38 be served upon the secretary of state, but service upon him
+39 or her is not effective unless the petitioner forthwith
+40 mails a copy of the process and pleading by certified mail
+41 to the defendant or respondent at the address stated on the
+42 assessor's records for the subject property. An affidavit
+43 of compliance with this section shall be filed with the
+44 clerk of the court.
+45 5. Any action brought pursuant to the provisions of
+46 sections 441.500 to 441.643 shall be expedited by the court
+47 and may be given precedence over other suits.
+1 535.185. 1. The landlord of residential property or
+2 any person authorized to enter into a rental agreement on
+
+SB 189 3
+3 such landlord's behalf shall disclose to the tenant in
+4 writing at or before the commencement of the tenancy the
+5 name and address of:
+6 (1) The person authorized to manage the premises; and
+7 (2) An owner of the premises or a person authorized to
+8 act for and on behalf of the owner for the purpose of
+9 service of process and for the purpose of receiving and
+10 receipting for notices and demands, and if applicable, the
+11 agent for a landlord that is not a resident of this state or
+12 is a corporation as designated in accordance with subsection
+13 4 of this section and subdivision (2) of subsection 4 of
+14 section 441.520. If such owner or authorized person, and if
+15 applicable, the agent, has an address which is a post office
+16 box, service of process and any notice or demand may be made
+17 by mailing a copy of the summons, petition, notice, or
+18 demand by first-class mail, postage prepaid, together with
+19 two copies of such summons, petition, notice, or demand
+20 pursuant to section 506.150.
+21 2. The information required to be furnished by this
+22 section shall be kept current and this section extends to
+23 and is enforceable against any successor landlord, owner, or
+24 manager.
+25 3. A person who fails to comply with subsection 1 of
+26 this section becomes an agent of each person who is a
+27 landlord for the purpose of:
+28 (1) Service of process and receiving and receipting
+29 for notices and demands; and
+30 (2) Performing the obligations of the landlord
+31 pursuant to chapter 441 or this chapter, or any other
+32 obligations under the rental agreement and expending or
+33 making himself available for the purposes of collecting all
+34 rent due from the premises.
+
+SB 189 4
+35 4. A landlord who is not a resident of this state
+36 shall appoint a local agent in charge for residential
+37 property located within this state. The local agent in
+38 charge, on behalf of the landlord for the residential
+39 property of which the local agent in charge is appointed,
+40 may receive citations, notices, and demands and for service
+41 of process. The landlord, or the local agent in charge, of
+42 residential property located within this state shall notify
+43 the tenant of such residential property, in writing, of a
+44 change to the appointment of a local agent in charge, or in
+45 the address, telephone number, or email address of the local
+46 agent in charge, within seven days of such change. A local
+47 agent in charge shall be a natural person who is of sound
+48 mind, is at least eighteen years of age, is a resident of
+49 this state, and lives within fifty miles of the residential
+50 property for which he or she is appointed by the landlord of
+51 the residential property as the local agent in charge.
+✓

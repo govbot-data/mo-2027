@@ -1,0 +1,58 @@
+Title: 
+Official Title: 
+Source: versions - 0618S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 62
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR LEWIS.
+0618S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to artificial intelligence
+in mental health, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 one new section, to be known as section 407.3008, to read as
+3 follows:
+1 407.3008. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Artificial intelligence" or "AI", a machine-based
+4 system that can, for a given set of human-defined
+5 objectives, make predictions, recommendations, or decisions
+6 influencing real or virtual environments;
+7 (2) "Mental health professional", the same as defined
+8 in section 632.005 and any profession licensed under chapter
+9 337.
+10 2. Any person or entity who develops or deploys
+11 artificial intelligence in the state shall not advertise or
+12 represent to the public that the AI is or is able to act as
+13 a mental health professional or is capable of providing
+14 therapy services, psychotherapy services, assessments,
+15 including psychometric-based assessments, or a mental health
+16 diagnosis.
+
+SB 62 2
+17 3. Any violation of this section shall be considered
+18 an unlawful practice under the Missouri merchandising
+19 practices act under this chapter.
+20 4. The attorney general shall enforce the provisions
+21 of this section. Any individual may report violations of
+22 this section to the attorney general. If the attorney
+23 general finds that a violation occurred, the attorney
+24 general shall commence a civil action in a court of
+25 competent jurisdiction. If the court finds that a violation
+26 occurred, the court may grant damages, civil penalties,
+27 injunctive relief, attorney fees, and any such other relief
+28 the court finds appropriate. Notwithstanding the provisions
+29 of section 407.100 to the contrary, civil penalties shall be
+30 as follows:
+31 (1) Ten thousand dollars for the first violation; or
+32 (2) Twenty thousand dollars for any subsequent
+33 violation.
+✓

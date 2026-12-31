@@ -1,0 +1,430 @@
+Title: 
+Official Title: 
+Source: versions - 1240S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 317
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOON.
+1240S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 163.011, RSMo, and to enact in lieu thereof one new section relating to defined
+terms in the school funding formula.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 163.011, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 163.011,
+3 to read as follows:
+1 163.011. As used in this chapter unless the context
+2 requires otherwise:
+3 (1) "Adjusted operating levy", the sum of tax rates
+4 for the current year for teachers' and incidental funds for
+5 a school district as reported to the proper officer of each
+6 county pursuant to section 164.011;
+7 (2) "Average daily attendance", the quotient or the
+8 sum of the quotients obtained by dividing the total number
+9 of hours attended in a term by resident pupils between the
+10 ages of five and twenty-one by the actual number of hours
+11 school was in session in that term. To the average daily
+12 attendance of the following school term shall be added the
+13 full-time equivalent average daily attendance of summer
+14 school students. "Full-time equivalent average daily
+15 attendance of summer school students" shall be computed by
+16 dividing the total number of hours, except for physical
+17 education hours that do not count as credit toward
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 317 2
+18 graduation for students in grades nine, ten, eleven, and
+19 twelve, attended by all summer school pupils by the number
+20 of hours required in section 160.011 in the school term.
+21 For purposes of determining average daily attendance under
+22 this subdivision, the term "resident pupil" shall include
+23 all children between the ages of five and twenty-one who are
+24 residents of the school district and who are attending
+25 kindergarten through grade twelve in such district. If a
+26 child is attending school in a district other than the
+27 district of residence and the child's parent is teaching in
+28 the school district or is a regular employee of the school
+29 district which the child is attending, then such child shall
+30 be considered a resident pupil of the school district which
+31 the child is attending for such period of time when the
+32 district of residence is not otherwise liable for tuition.
+33 Average daily attendance for students below the age of five
+34 years for which a school district may receive state aid
+35 based on such attendance shall be computed as regular school
+36 term attendance unless otherwise provided by law;
+37 (3) "Current operating expenditures":
+38 (a) For the fiscal year 2007 calculation, current
+39 operating expenditures shall be calculated using data from
+40 fiscal year 2004 and shall be calculated as all expenditures
+41 for instruction and support services except capital outlay
+42 and debt service expenditures minus the revenue from federal
+43 categorical sources; food service; student activities;
+44 categorical payments for transportation costs pursuant to
+45 section 163.161; state reimbursements for early childhood
+46 special education; the career ladder entitlement for the
+47 district, as provided for in sections 168.500 to 168.515;
+48 the vocational education entitlement for the district, as
+
+SB 317 3
+49 provided for in section 167.332; and payments from other
+50 districts;
+51 (b) In every fiscal year subsequent to fiscal year
+52 2007, current operating expenditures shall be the amount in
+53 paragraph (a) of this subdivision plus any increases in
+54 state funding pursuant to sections 163.031 and 163.043
+55 subsequent to fiscal year 2005, not to exceed five percent,
+56 per recalculation, of the state revenue received by a
+57 district in the 2004-05 school year from the foundation
+58 formula, line 14, gifted, remedial reading, exceptional
+59 pupil aid, fair share, and free textbook payments for any
+60 district from the first preceding calculation of the state
+61 adequacy target;
+62 (4) "District's tax rate ceiling", the highest tax
+63 rate ceiling in effect subsequent to the 1980 tax year or
+64 any subsequent year. Such tax rate ceiling shall not
+65 contain any tax levy for debt service;
+66 (5) "Dollar-value modifier", an index of the relative
+67 purchasing power of a dollar, calculated as one plus fifteen
+68 percent of the difference of the regional wage ratio minus
+69 one, provided that the dollar value modifier shall not be
+70 applied at a rate less than 1.0:
+71 (a) "County wage per job", the total county wage and
+72 salary disbursements divided by the total county wage and
+73 salary employment for each county and the City of St. Louis
+74 as reported by the Bureau of Economic Analysis of the United
+75 States Department of Commerce for the fourth year preceding
+76 the payment year;
+77 (b) "Regional wage per job":
+78 a. The total Missouri wage and salary disbursements of
+79 the metropolitan area as defined by the Office of Management
+80 and Budget divided by the total Missouri metropolitan wage
+
+SB 317 4
+81 and salary employment for the metropolitan area for the
+82 county signified in the school district number or the City
+83 of St. Louis, as reported by the Bureau of Economic Analysis
+84 of the United States Department of Commerce for the fourth
+85 year preceding the payment year and recalculated upon every
+86 decennial census to incorporate counties that are newly
+87 added to the description of metropolitan areas; or if no
+88 such metropolitan area is established, then:
+89 b. The total Missouri wage and salary disbursements of
+90 the micropolitan area as defined by the Office of Management
+91 and Budget divided by the total Missouri micropolitan wage
+92 and salary employment for the micropolitan area for the
+93 county signified in the school district number, as reported
+94 by the Bureau of Economic Analysis of the United States
+95 Department of Commerce for the fourth year preceding the
+96 payment year, if a micropolitan area for such county has
+97 been established and recalculated upon every decennial
+98 census to incorporate counties that are newly added to the
+99 description of micropolitan areas; or
+100 c. If a county is not part of a metropolitan or
+101 micropolitan area as established by the Office of Management
+102 and Budget, then the county wage per job, as defined in
+103 paragraph (a) of this subdivision, shall be used for the
+104 school district, as signified by the school district number;
+105 (c) "Regional wage ratio", the ratio of the regional
+106 wage per job divided by the state median wage per job;
+107 (d) "State median wage per job", the fifty-eighth
+108 highest county wage per job;
+109 (6) "Free and reduced price lunch pupil count", for
+110 school districts not eligible for and those that do not
+111 choose the USDA Community Eligibility Option, the number of
+112 pupils eligible for free and reduced price lunch on the last
+
+SB 317 5
+113 Wednesday in January for the preceding school year who were
+114 enrolled as students of the district, as approved by the
+115 department in accordance with applicable federal
+116 regulations. For eligible school districts that choose the
+117 USDA Community Eligibility Option, the free and reduced
+118 price lunch pupil count shall be the percentage of free and
+119 reduced price lunch students calculated as eligible on the
+120 last Wednesday in January of the most recent school year
+121 that included household applications to determine free and
+122 reduced price lunch count multiplied by the district's
+123 average daily attendance figure;
+124 (7) "Free and reduced price lunch threshold" shall be
+125 calculated by dividing the total free and reduced price
+126 lunch pupil count of every performance district that falls
+127 entirely above the bottom five percent and entirely below
+128 the top five percent of average daily attendance, when such
+129 districts are rank-ordered based on their current operating
+130 expenditures per average daily attendance, by the total
+131 average daily attendance of all included performance
+132 districts;
+133 (8) "Limited English proficiency pupil count", the
+134 number in the preceding school year of pupils aged three
+135 through twenty-one enrolled or preparing to enroll in an
+136 elementary school or secondary school who were not born in
+137 the United States or whose native language is a language
+138 other than English or are Native American or Alaskan native,
+139 or a native resident of the outlying areas, and come from an
+140 environment where a language other than English has had a
+141 significant impact on such individuals' level of English
+142 language proficiency, or are migratory, whose native
+143 language is a language other than English, and who come from
+144 an environment where a language other than English is
+
+SB 317 6
+145 dominant; and have difficulties in speaking, reading,
+146 writing, or understanding the English language sufficient to
+147 deny such individuals the ability to meet the state's
+148 proficient level of achievement on state assessments
+149 described in Public Law 107-10, the ability to achieve
+150 successfully in classrooms where the language of instruction
+151 is English, or the opportunity to participate fully in
+152 society;
+153 (9) "Limited English proficiency threshold" shall be
+154 calculated by dividing the total limited English proficiency
+155 pupil count of every performance district that falls
+156 entirely above the bottom five percent and entirely below
+157 the top five percent of average daily attendance, when such
+158 districts are rank-ordered based on their current operating
+159 expenditures per average daily attendance, by the total
+160 average daily attendance of all included performance
+161 districts;
+162 (10) "Local effort":
+163 (a) For the fiscal year 2007 calculation, local effort
+164 shall be computed as the equalized assessed valuation of the
+165 property of a school district in calendar year 2004 divided
+166 by one hundred and multiplied by the performance levy less
+167 the percentage retained by the county assessor and collector
+168 plus one hundred percent of the amount received in fiscal
+169 year 2005 for school purposes from intangible taxes, fines,
+170 escheats, payments in lieu of taxes and receipts from state-
+171 assessed railroad and utility tax, one hundred percent of
+172 the amount received for school purposes pursuant to the
+173 merchants' and manufacturers' taxes under sections 150.010
+174 to 150.370, one hundred percent of the amounts received for
+175 school purposes from federal properties under sections
+176 12.070 and 12.080 except when such amounts are used in the
+
+SB 317 7
+177 calculation of federal impact aid pursuant to P.L. 81-874,
+178 fifty percent of Proposition C revenues received for school
+179 purposes from the school district trust fund under section
+180 163.087, and one hundred percent of any local earnings or
+181 income taxes received by the district for school purposes.
+182 Under this paragraph, for a special district established
+183 under sections 162.815 to 162.940 in a county with a charter
+184 form of government and with more than one million
+185 inhabitants, a tax levy of zero shall be utilized in lieu of
+186 the performance levy for the special school district;
+187 (b) In every year subsequent to fiscal year 2007,
+188 local effort shall be the amount calculated under paragraph
+189 (a) of this subdivision plus any increase in the amount
+190 received for school purposes from fines. If a district's
+191 assessed valuation has decreased subsequent to the
+192 calculation outlined in paragraph (a) of this subdivision,
+193 the district's local effort shall be calculated using the
+194 district's current assessed valuation in lieu of the
+195 assessed valuation utilized in the calculation outlined in
+196 paragraph (a) of this subdivision. When a change in a
+197 school district's boundary lines occurs because of a
+198 boundary line change, annexation, attachment, consolidation,
+199 reorganization, or dissolution under section 162.071,
+200 162.081, sections 162.171 to 162.201, section 162.221,
+201 162.223, 162.431, 162.441, or 162.451, or in the event that
+202 a school district assumes any territory from a district that
+203 ceases to exist for any reason, the department of elementary
+204 and secondary education shall make a proper adjustment to
+205 each affected district's local effort, so that each
+206 district's local effort figure conforms to the new boundary
+207 lines of the district. The department shall compute the
+208 local effort figure by applying the calendar year 2004
+
+SB 317 8
+209 assessed valuation data to the new land areas resulting from
+210 the boundary line change, annexation, attachment,
+211 consolidation, reorganization, or dissolution and otherwise
+212 follow the procedures described in this subdivision;
+213 (11) "Membership" shall be the average of:
+214 (a) The number of resident full-time students and the
+215 full-time equivalent number of part-time students who were
+216 enrolled in the public schools of the district on the last
+217 Wednesday in September of the previous year and who were in
+218 attendance one day or more during the preceding ten school
+219 days; and
+220 (b) The number of resident full-time students and the
+221 full-time equivalent number of part-time students who were
+222 enrolled in the public schools of the district on the last
+223 Wednesday in January of the previous year and who were in
+224 attendance one day or more during the preceding ten school
+225 days, plus the full-time equivalent number of summer school
+226 pupils. "Full-time equivalent number of part-time students"
+227 is determined by dividing the total number of hours for
+228 which all part-time students are enrolled by the number of
+229 hours in the school term. "Full-time equivalent number of
+230 summer school pupils" is determined by dividing the total
+231 number of hours for which all summer school pupils were
+232 enrolled by the number of hours required pursuant to section
+233 160.011 in the school term. Only students eligible to be
+234 counted for average daily attendance shall be counted for
+235 membership;
+236 (12) "Operating levy for school purposes", the sum of
+237 tax rates levied for teachers' and incidental funds plus the
+238 operating levy or sales tax equivalent pursuant to section
+239 162.1100 of any transitional school district containing the
+240 school district, in the payment year, not including any
+
+SB 317 9
+241 equalized operating levy for school purposes levied by a
+242 special school district in which the district is located;
+243 (13) "Performance district", any district that [has
+244 met performance standards and indicators as established by
+245 the department of elementary and secondary education for
+246 purposes of accreditation under section 161.092 and as
+247 reported on the final annual performance report for that
+248 district each year; for calculations to be utilized for
+249 payments in fiscal years subsequent to fiscal year 2018, the
+250 number of performance districts shall not exceed twenty-five
+251 percent of all public school districts] ranks in the top
+252 twenty-five percent of student achievement scores on state
+253 approved annual assessments in English language arts,
+254 mathematics, science, history and geography, and government
+255 and civics in grades three through eight;
+256 (14) "Performance levy", three dollars and forty-three
+257 cents;
+258 (15) "School purposes" pertains to teachers' and
+259 incidental funds;
+260 (16) "Special education pupil count", the number of
+261 public school students with a current individualized
+262 education program or services plan and receiving services
+263 from the resident district as of December first of the
+264 preceding school year, except for special education services
+265 provided through a school district established under
+266 sections 162.815 to 162.940 in a county with a charter form
+267 of government and with more than one million inhabitants, in
+268 which case the sum of the students in each district within
+269 the county exceeding the special education threshold of each
+270 respective district within the county shall be counted
+271 within the special district and not in the district of
+
+SB 317 10
+272 residence for purposes of distributing the state aid derived
+273 from the special education pupil count;
+274 (17) "Special education threshold" shall be calculated
+275 by dividing the total special education pupil count of every
+276 performance district that falls entirely above the bottom
+277 five percent and entirely below the top five percent of
+278 average daily attendance, when such districts are rank-
+279 ordered based on their current operating expenditures per
+280 average daily attendance, by the total average daily
+281 attendance of all included performance districts;
+282 (18) "State adequacy target", the sum of the current
+283 operating expenditures of every performance district that
+284 falls entirely above the bottom five percent and entirely
+285 below the top five percent of average daily attendance, when
+286 such districts are rank-ordered based on their current
+287 operating expenditures per average daily attendance, divided
+288 by the total average daily attendance of all included
+289 performance districts. The department of elementary and
+290 secondary education shall first calculate the state adequacy
+291 target for fiscal year 2007 and recalculate the state
+292 adequacy target every two years using the most current
+293 available data. The recalculation shall never result in a
+294 decrease from the state adequacy target as calculated for
+295 fiscal years 2017 and 2018 and any state adequacy target
+296 figure calculated subsequent to fiscal year 2018. Should a
+297 recalculation result in an increase in the state adequacy
+298 target amount, fifty percent of that increase shall be
+299 included in the state adequacy target amount in the year of
+300 recalculation, and fifty percent of that increase shall be
+301 included in the state adequacy target amount in the
+302 subsequent year. The state adequacy target may be adjusted
+
+SB 317 11
+303 to accommodate available appropriations as provided in
+304 subsection 7 of section 163.031;
+305 (19) "Teacher", any teacher, teacher-secretary,
+306 substitute teacher, supervisor, principal, supervising
+307 principal, superintendent or assistant superintendent,
+308 school nurse, social worker, counselor or librarian who
+309 shall, regularly, teach or be employed for no higher than
+310 grade twelve more than one-half time in the public schools
+311 and who is certified under the laws governing the
+312 certification of teachers in Missouri;
+313 (20) "Weighted average daily attendance":
+314 (a) For fiscal years prior to the 2026 fiscal year,
+315 paragraph (g) of this subdivision;
+316 (b) For the 2026 fiscal year, the sum of nine-tenths
+317 multiplied by paragraph (g) of this subdivision plus one-
+318 tenth multiplied by the weighted membership;
+319 (c) For the 2027 fiscal year, the sum of eight-tenths
+320 multiplied by paragraph (g) of this subdivision plus two-
+321 tenths multiplied by the weighted membership;
+322 (d) For the 2028 fiscal year, the sum of seven-tenths
+323 multiplied by paragraph (g) of this subdivision plus three-
+324 tenths multiplied by the weighted membership;
+325 (e) For the 2029 fiscal year, the sum of six-tenths
+326 multiplied by paragraph (g) of this subdivision plus four-
+327 tenths multiplied by the weighted membership;
+328 (f) For the 2030 fiscal year and all subsequent fiscal
+329 years, the sum of five-tenths multiplied by paragraph (g) of
+330 this subdivision plus five-tenths multiplied by the weighted
+331 membership;
+332 (g) The average daily attendance plus the product of
+333 twenty-five hundredths multiplied by the free and reduced
+334 price lunch pupil count that exceeds the free and reduced
+
+SB 317 12
+335 price lunch threshold, plus the product of seventy-five
+336 hundredths multiplied by the number of special education
+337 pupil count that exceeds the special education threshold,
+338 plus the product of six-tenths multiplied by the number of
+339 limited English proficiency pupil count that exceeds the
+340 limited English proficiency threshold. For special
+341 districts established under sections 162.815 to 162.940 in a
+342 county with a charter form of government and with more than
+343 one million inhabitants, weighted average daily attendance
+344 shall be the average daily attendance plus the product of
+345 twenty-five hundredths multiplied by the free and reduced
+346 price lunch pupil count that exceeds the free and reduced
+347 price lunch threshold, plus the product of seventy-five
+348 hundredths multiplied by the sum of the special education
+349 pupil count that exceeds the threshold for each county
+350 district, plus the product of six-tenths multiplied by the
+351 limited English proficiency pupil count that exceeds the
+352 limited English proficiency threshold. None of the
+353 districts comprising a special district established under
+354 sections 162.815 to 162.940 in a county with a charter form
+355 of government and with more than one million inhabitants,
+356 shall use any special education pupil count in calculating
+357 their weighted average daily attendance;
+358 (21) "Weighted membership", the membership plus the
+359 product of twenty-five hundredths multiplied by the free and
+360 reduced price lunch pupil count that exceeds the free and
+361 reduced price lunch threshold, plus the product of seventy-
+362 five hundredths multiplied by the number of special
+363 education pupil count that exceeds the special education
+364 threshold, plus the product of six-tenths multiplied by the
+365 number of limited English proficiency pupil count that
+366 exceeds the limited English proficiency threshold. For
+
+SB 317 13
+367 special districts established under sections 162.815 to
+368 162.940 in a county with more than one million inhabitants,
+369 weighted membership shall be the membership plus the product
+370 of twenty-five hundredths multiplied by the free and reduced
+371 price lunch pupil count that exceeds the free and reduced
+372 price lunch threshold, plus the product of seventy-five
+373 hundredths multiplied by the sum of the special education
+374 pupil count that exceeds the threshold for each county
+375 district, plus the product of six-tenths multiplied by the
+376 limited English proficiency pupil count that exceeds the
+377 limited English proficiency threshold. None of the
+378 districts comprising a special district established under
+379 sections 162.815 to 162.940 in a county with more than one
+380 million inhabitants shall use any special education pupil
+381 count in calculating their weighted membership.
+✓

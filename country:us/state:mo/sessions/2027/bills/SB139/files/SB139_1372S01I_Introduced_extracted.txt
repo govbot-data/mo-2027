@@ -1,0 +1,139 @@
+Title: 
+Official Title: 
+Source: versions - 1372S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 139
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR GREGORY (21).
+1372S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 198, RSMo, by adding thereto one new section relating to referrals to facilities
+that offer care or services to residents, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 198, RSMo, is amended by adding thereto
+2 one new section, to be known as section 198.700, to read as
+3 follows:
+1 198.700. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Facility", an independent living facility or a
+4 long-term care facility;
+5 (2) "Independent living facility", a communal living
+6 structure in which at least fifty percent of the residents
+7 are fifty-five years of age or older that provides its
+8 residents with on-site access to dining, transportation,
+9 medical care, and basic housekeeping and laundry services
+10 and that is not licensed by the state;
+11 (3) "Long-term care facility", any facility licensed
+12 under this chapter;
+13 (4) "Referral agency", an individual or entity that
+14 provides referrals to a facility for a fee that is collected
+15 from the facility or for a fee that is collected from a
+16 prospective resident or the legal representative of a
+17 prospective resident. The term "referral agency" shall not
+
+SB 139 2
+18 include a facility or its employees, a family member of a
+19 resident of a facility, or a resident of a facility
+20 regardless of whether the resident who refers a prospective
+21 resident to a facility receives a discount or other
+22 remuneration from the facility.
+23 2. A referral agency shall provide to a prospective
+24 resident or the legal representative of the prospective
+25 resident referred to a facility:
+26 (1) Written or electronic documentation of any
+27 agreement, including any agreement to terms and conditions,
+28 or acknowledgment or consent for services between the
+29 referral agency and the prospective resident or legal
+30 representative of the prospective resident; and
+31 (2) Written or electronic disclosure of the following:
+32 (a) Any existing relationship between the referral
+33 agency and the facility, including common ownership or
+34 control of the facility and financial, business, management,
+35 or familial relationships between the referral agency and
+36 the facility;
+37 (b) A statement that the referral agency receives a
+38 fee from the facility for the referral and a detailed
+39 description of the services provided by the referral agency
+40 in exchange for the fee paid by the facility;
+41 (c) A statement that the long term-care facility to
+42 which the referral agency refers the prospective resident or
+43 their legal representative may not include all options that
+44 meet the prospective resident's stated preferences and needs;
+45 (d) The right of the prospective resident or legal
+46 representative of the prospective resident to terminate the
+47 referral agency's services for any reason at any time
+48 without a fee or other penalty for such termination and with
+49 notice of the termination provided by the referral agency to
+
+SB 139 3
+50 all facilities to which the prospective resident has been
+51 referred;
+52 (e) The right of the prospective resident or legal
+53 representative of the prospective resident to request not to
+54 be contacted in the future by the referral agency or any
+55 entity to which the referral agency has distributed the
+56 prospective resident's information;
+57 (f) The right of the prospective resident or legal
+58 representative of the prospective resident to receive the
+59 referral agency's privacy policy upon request to the
+60 referral agency; and
+61 (g) The referral agency's possible distribution of the
+62 prospective resident's information to other entities that
+63 may call and solicit the prospective resident to purchase
+64 goods and services.
+65 3. The referral agency and the prospective resident or
+66 legal representative of the prospective resident shall sign
+67 and date, in writing or electronically, the disclosure
+68 required in subdivision (2) of subsection 2 of this
+69 section. The referral agency shall provide a written or
+70 electronic copy of the signed disclosure to the facility on
+71 or before the date the resident becomes an occupant of or is
+72 admitted to the facility.
+73 4. The facility shall:
+74 (1) Not pay the referral agency a fee until such
+75 facility receives the written or electronic disclosure
+76 required in subdivision (2) of subsection 2 of this section
+77 and the resident becomes an occupant of or is admitted to
+78 the facility;
+79 (2) Pay the referral agency any fee deemed earned when
+80 the referral agency has performed the services required by
+
+SB 139 4
+81 its agreement with the facility; provided, that a fee shall
+82 not be deemed earned if:
+83 (a) The prospective resident or the prospective
+84 resident's legal representative terminates the agreement
+85 with the referral agency before the referral of the
+86 prospective resident to a facility;
+87 (b) The prospective resident or the prospective
+88 resident's legal representative contacted the facility
+89 regarding admission prior to the referral by the referral
+90 agency;
+91 (c) Any subsequent admission, readmission, or return
+92 to the facility by the prospective resident, if the
+93 prospective resident was admitted to the facility, leaves
+94 the facility and later returns to the facility; or
+95 (d) More than twelve months have elapsed between the
+96 date the referral was made and the date the resident moves
+97 into the facility; and
+98 (3) Not sell or transfer the prospective resident's or
+99 prospective resident's legal representative's contact
+100 information to a third party without the written consent of
+101 the prospective resident or legal representative of the
+102 prospective resident.
+103 5. A referral agency that violates this section is
+104 subject to a civil penalty of up to five hundred dollars per
+105 violation.
+106 6. The attorney general or a circuit or prosecuting
+107 attorney may bring a civil action on behalf of the state to
+108 seek the imposition of a civil penalty for a violation of
+109 this section or to enjoin the continuance of the violation
+110 by the referral agency.
+✓

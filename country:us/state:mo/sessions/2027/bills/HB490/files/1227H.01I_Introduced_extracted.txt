@@ -1,0 +1,65 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 490
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GATEWOOD.
+1227H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To amend chapter 590, RSMo, by adding thereto one new section relating to peace officer
+credibility.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 590, RSMo, is amended by adding thereto one new section, to be
+2 known as section 590.503, to read as follows:
+590.503. 1. Any peace officer placed on a potential impeachment disclosure list
+2 by a prosecuting attorney or prosecuting agency on or after August 28, 2027, shall have
+3 the right to petition the circuit court of the county where the prosecuting agency is
+4 located for a de novo review of the prosecuting attorney's or prosecuting agency's
+5 decision to place the peace officer on such list.
+6 2. Upon written request of a peace officer who has been placed on a potential
+7 impeachment disclosure list, the prosecuting attorney or prosecuting agency responsible
+8 for such placement shall provide the peace officer with a written statement setting forth
+9 the specific reasons and factual basis for the officer's inclusion on such list. Such
+10 statement shall identify the conduct, incident, allegation, or evidence relied upon in
+11 making the determination. The prosecuting attorney or prosecuting agency shall
+12 provide such written statement within fifteen business days of receiving the peace
+13 officer's request. Any information required to be withheld under federal law or by
+14 court order may be redacted, provided that the prosecuting attorney or prosecuting
+15 agency identifies the legal basis for such redaction. A prosecuting attorney's or
+16 prosecuting agency's failure to provide the written statement required under this
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 490 2
+17 subsection shall not prohibit the peace officer from seeking judicial review under this
+18 section.
+19 3. The circuit court shall have jurisdiction to review petitions filed under
+20 subsection 1 of this section. The court shall conduct an in-camera review of the evidence
+21 and may hold a closed hearing at the request of the peace officer or the prosecuting
+22 agency or upon the court's own motion.
+23 4. Upon review, the circuit court may affirm, modify, or reverse the decision of
+24 the prosecuting attorney or prosecuting agency and may issue relief as justice requires,
+25 including ordering the removal of the peace officer from a potential impeachment
+26 disclosure list.
+27 5. Any evidence submitted to the circuit court under this section shall be a closed
+28 record and exempt from disclosure under chapter 610 unless otherwise required to be
+29 disclosed under federal law or ordered by the court.
+30 6. If the court rules in favor of the peace officer, the court shall award to the
+31 peace officer equitable relief, reasonable attorney's fees, litigation expenses, and court
+32 costs. Any such award shall be paid by the political subdivision that employs or is
+33 otherwise responsible for the prosecuting agency involved.
+34 7. For purposes of this section, the term "potential impeachment disclosure list"
+35 means any list, database, record, designation, or other formal or informal system
+36 maintained or utilized by a prosecuting attorney or prosecuting agency that identifies
+37 peace officers whose credibility, honesty, integrity, conduct, or potential impeachment
+38 information may be subject to disclosure in a criminal proceeding pursuant to Brady v.
+39 Maryland, Giglio v. United States, or any related constitutional or legal disclosure
+40 obligation, regardless of the name or designation assigned to such list or system.
+�

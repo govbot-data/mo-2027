@@ -1,0 +1,286 @@
+Title: 
+Official Title: 
+Source: versions - 0327S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 462
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NURRENBERN.
+0327S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 135.714, RSMo, and to enact in lieu thereof one new section relating to duties of
+educational assistance organizations participating in the empowerment scholarship
+accounts program.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 135.714, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 135.714,
+3 to read as follows:
+1 135.714. 1. Each educational assistance organization
+2 shall:
+3 (1) Notify the state treasurer of such organization's
+4 intent to provide scholarship accounts to qualified students;
+5 (2) Demonstrate to the state treasurer that such
+6 organization is exempt from federal income tax under Section
+7 501(c)(3) of the Internal Revenue Code of 1986, as amended;
+8 (3) Provide a state treasurer-approved receipt to
+9 taxpayers for contributions made to the organization;
+10 (4) Ensure that grants are distributed to scholarship
+11 accounts of qualified students in the following order:
+12 (a) Qualified students who received a scholarship
+13 grant in the previous school year;
+14 (b) Qualified students who are siblings of qualified
+15 students who will receive a scholarship grant in the current
+16 school year;
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 462 2
+17 (c) Qualified students that have an approved
+18 "individualized education plan" (IEP) developed under the
+19 federal Individuals with Disabilities Education Act (IDEA),
+20 20 U.S.C. Section 1400, et seq., as amended, or who have
+21 been diagnosed with dyslexia, as the term "dyslexia" is
+22 defined in section 633.420;
+23 (d) Qualified students who are eligible for free lunch
+24 as approved by the department of elementary and secondary
+25 education in accordance with federal regulations and who
+26 reside in an unaccredited or provisionally accredited school
+27 district;
+28 (e) Qualified students who are eligible for reduced
+29 price lunch as approved by the department of elementary and
+30 secondary education in accordance with federal regulations
+31 and who reside in an unaccredited or provisionally
+32 accredited school district;
+33 (f) Qualified students who are eligible for free lunch
+34 as approved by the department of elementary and secondary
+35 education in accordance with federal regulations;
+36 (g) Qualified students who are eligible for reduced
+37 price lunch as approved by the department of elementary and
+38 secondary education in accordance with federal regulations;
+39 (h) Qualified students who are active duty military
+40 dependents who have relocated to Missouri and are enrolling
+41 in a school in the state for the first time; and
+42 (i) All other qualified students;
+43 (5) Ensure that:
+44 (a) One hundred percent of such organization's
+45 revenues from interest or investments is spent on
+46 scholarship accounts;
+
+SB 462 3
+47 (b) At least ninety percent of such organization's
+48 revenues from qualifying contributions is spent on
+49 scholarship accounts; and
+50 (c) Marketing and administrative expenses do not
+51 exceed the following limits of such organization's remaining
+52 revenue from contributions:
+53 a. Ten percent for the first two hundred fifty
+54 thousand dollars;
+55 b. Eight percent for the next five hundred thousand
+56 dollars; and
+57 c. Three percent thereafter;
+58 (6) (a) Distribute scholarship account payments
+59 either four times per year or in a single lump sum at the
+60 beginning of the year as requested by the parent of a
+61 qualified student, based on the state adequacy target as
+62 defined in section 163.011 and calculated by the department
+63 of elementary and secondary education, subject to the
+64 following total grant amount limits:
+65 a. For a qualified student who meets the criteria to
+66 be included in a school district's limited English
+67 proficiency pupil count as set forth in subdivision (8) of
+68 section 163.011, not more than one hundred sixty percent of
+69 the state adequacy target;
+70 b. For a qualified student who is eligible for free or
+71 reduced price lunch as approved by the department of
+72 elementary and secondary education in accordance with
+73 federal regulations, not more than one hundred twenty-five
+74 percent of the state adequacy target;
+75 c. For a qualified student who has an approved
+76 individualized education plan developed under the federal
+77 Individuals with Disabilities Education Act (IDEA), 20
+78 U.S.C. Section 1400, et seq., as amended, not more than one
+
+SB 462 4
+79 hundred seventy-five percent of the state adequacy target;
+80 and
+81 d. For all other qualified students, not more than the
+82 state adequacy target;
+83 (b) Scholarship account payments distributed under
+84 this subdivision shall be in the form of a deposit into the
+85 scholarship account of the qualified student;
+86 (7) Provide the state treasurer, upon request, with
+87 criminal background checks on all such organization's
+88 employees and board members and exclude from employment or
+89 governance any individual who might reasonably pose a risk
+90 to the appropriate use of contributed funds;
+91 (8) Provide the state treasurer, by August first of
+92 each year, with criminal background checks on all employees
+93 and volunteers of each private school that has established a
+94 relationship with such educational assistance organization
+95 for purposes of participating in the program, and further
+96 ensure that, as a condition of program participation, each
+97 such private school excludes from employment or volunteer
+98 service any individual who might reasonably pose a risk to
+99 children;
+100 (9) Demonstrate such organization's financial
+101 accountability by:
+102 (a) Submitting to the state treasurer annual audit
+103 financial statements by a certified public accountant within
+104 six months of the end of the educational assistance
+105 organization's fiscal year; and
+106 (b) Having an auditor certify that the report is free
+107 of material misstatements; and
+108 [(9)] (10) Ensure that participating students take the
+109 state achievement tests or nationally norm-referenced tests
+110 that measure learning gains in math and English language
+
+SB 462 5
+111 arts, and provide for value-added assessment, in grades that
+112 require testing under the statewide assessment system set
+113 forth in section 160.518;
+114 [(10)] (11) Allow costs of the testing requirements to
+115 be covered by the scholarships distributed by the
+116 educational assistance organization;
+117 [(11)] (12) Provide the parents of each student who
+118 was tested with a copy of the results of the tests on an
+119 annual basis, beginning with the first year of testing;
+120 [(12)] (13) Provide the test results to the state
+121 treasurer, the department of elementary and secondary
+122 education, and the board established in section 135.715 on
+123 an annual basis, beginning with the first year of testing;
+124 [(13)] (14) Report student information that would
+125 allow the state treasurer, the department of elementary and
+126 secondary education, and the board established in section
+127 135.715 to aggregate data by grade level, gender, family
+128 income level, and race;
+129 [(14)] (15) Provide rates of high school graduation,
+130 college attendance, and college graduation for participating
+131 students to the state treasurer, the department of
+132 elementary and secondary education, and the board
+133 established in section 135.715 in a manner consistent with
+134 nationally recognized standards;
+135 [(15)] (16) Provide to the state treasurer, the
+136 department of elementary and secondary education, and the
+137 board established in section 135.715 the results from an
+138 annual parental satisfaction survey, including information
+139 about the number of years that the parent's child has
+140 participated in the scholarship program. The annual
+141 satisfaction survey shall ask parents of scholarship
+142 students to express:
+
+SB 462 6
+143 (a) Their level of satisfaction with the child's
+144 academic achievement, including academic achievement at the
+145 schools the child attends through the scholarship program
+146 versus academic achievement at the school previously
+147 attended;
+148 (b) Their level of satisfaction with school safety at
+149 the schools the child attends through the scholarship
+150 program versus safety at the schools previously attended;
+151 [(16)] (17) Demonstrate such organization's financial
+152 viability, if such organization is to receive donations of
+153 fifty thousand dollars or more during the school year, by
+154 filing with the state treasurer before the start of the
+155 school year a surety bond payable to the state in an amount
+156 equal to the aggregate amount of contributions expected to
+157 be received during the school year or other financial
+158 information that demonstrates the financial viability of the
+159 educational assistance organization.
+160 2. The annual audit required under this section shall
+161 include:
+162 (1) The name and address of the educational assistance
+163 organization;
+164 (2) The name and address of each qualified student for
+165 whom a parent opened a scholarship account with the
+166 organization;
+167 (3) The total number and total dollar amount of
+168 contributions received during the previous calendar year; and
+169 (4) The total number and total dollar amount of
+170 scholarship accounts opened during the previous calendar
+171 year.
+172 3. The state treasurer shall:
+173 (1) Ensure compliance with all student privacy laws
+174 for data in the state treasurer's possession;
+
+SB 462 7
+175 (2) Collect all test results;
+176 (3) Provide the test results and associated learning
+177 gains to the public via a state website after the third year
+178 of test and test-related data collection. The findings
+179 shall be aggregated by the students' grade level, gender,
+180 family income level, number of years of participation in the
+181 scholarship program, and race; and
+182 (4) Provide graduation rates to the public via a state
+183 website after the third year of test and test-related data
+184 collection.
+185 4. The state treasurer shall cause the following
+186 information to be posted on the state treasurer's website
+187 annually, provided that no personally identifiable
+188 information of any student is released:
+189 (1) The number of students who have been awarded a
+190 scholarship to date and the number of students who have been
+191 awarded a scholarship in the current school year;
+192 (2) The number of scholarship recipients enrolled in
+193 each qualified school, along with the number of recipients
+194 who qualify for free and reduced price lunch and the number
+195 of recipients who receive special education services and the
+196 type of special education services received. Such
+197 information shall be broken down by school year and the
+198 total to date;
+199 (3) The total number of scholarship recipients who are
+200 eligible for free and reduced price lunch as approved by the
+201 department of elementary and secondary education in
+202 accordance with federal guidelines, broken down by school
+203 year and the total to date;
+204 (4) The total number of scholarship recipients who
+205 have an individualized education plan (IEP) developed under
+206 the federal Individuals with Disabilities Education Act, 20
+
+SB 462 8
+207 U.S.C. Section 1400, et seq., as amended, broken down by
+208 school year and the total to date;
+209 (5) The number of scholarship recipients who have
+210 received a grant from each educational assistance
+211 organization, broken down by school year and the total to
+212 date;
+213 (6) The student test scores required to be posted
+214 online pursuant to subdivision (3) of subsection 3 of this
+215 section;
+216 (7) The results of the parent satisfaction survey
+217 required annually pursuant to subdivision (15) of subsection
+218 1 of this section;
+219 (8) The average dollar amount of a scholarship grant
+220 for all students who participate in the program;
+221 (9) The average dollar amount of a scholarship grant
+222 for all students who participate in the program and who have
+223 an IEP;
+224 (10) The average duration of a student's participation
+225 in the program;
+226 (11) The number of students who are in their first
+227 year of participation in the program;
+228 (12) A list of the educational assistance
+229 organizations that make contributions to the empowerment
+230 scholarship accounts of students enrolled in each qualified
+231 school; and
+232 (13) The total amount of money that has been remitted
+233 from qualified students' empowerment scholarship accounts to
+234 each qualified school, broken down by school year and the
+235 total aggregate amount.
+236 5. An educational assistance organization may contract
+237 with private financial management firms to manage
+238 scholarship accounts with the supervision of the state
+
+SB 462 9
+239 treasurer, provided that all laws and regulations that apply
+240 to employees of such educational assistance organization
+241 shall also apply to the actions of any employees of the
+242 management firm while they are conducting work relating to
+243 the direct decision-making of the operation of such
+244 educational assistance organization.
+✓

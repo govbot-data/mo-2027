@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 357
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE FARNAN.
+0841H.02I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 272.020 and 272.210, RSMo, and to enact in lieu thereof four new sections
+relating to virtual fencing for cattle.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 272.020 and 272.210, RSMo, are repealed and four new sections
+2 enacted in lieu thereof, to be known as sections 272.020, 272.145, 272.210, and 272.390, to
+3 read as follows:
+272.020. 1. (1) Any fence consisting of posts and wire or boards at least four feet
+2 high which is mutually agreed upon by adjoining landowners or decided upon by the
+3 associate circuit court of the county is a lawful fence.
+4 [2.] (2) All posts shall be set firmly in the ground not more than twelve feet apart with
+5 wire or boards securely fastened to such posts and placed at proper distances apart to resist
+6 horses, cattle and other similar livestock.
+7 2. Any virtual stock fence is a lawful fence, except as provided in subsection 4 of
+8 section 272.145 and subsection 4 of section 272.390. As used in sections 272.010 to
+9 272.145, the term "virtual stock fence" means a device that consists of GPS-enabled
+10 sensors and collars capable of delivering electric pulses or audio cues or similar
+11 technology to cattle that is used for the purpose of confining, tracking, and monitoring
+12 cattle. A virtual stock fence is a lawful fence only while its collars and boundary signals
+13 are operating.
+272.145. 1. Any person using a virtual stock fence shall additionally construct or
+2 maintain a physical lawful fence that meets the requirements of subsection 1 of section
+3 272.020 between his or her cattle and any public roadway or road right-of-way.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 357 2
+4 2. Any person using a virtual stock fence shall equip all cattle, including calves,
+5 confined by the virtual stock fence with a GPS-enabled collar.
+6 3. The provisions of chapter 270 shall apply to any cattle confined by a virtual
+7 stock fence.
+8 4. A virtual stock fence does not entitle its owner to recover damages for
+9 livestock that enter his or her land from an adjoining property.
+272.210. As used in sections 272.210 to [272.370] 272.390 the following words and
+2 terms have the following meanings:
+3 (1) "Lawful fence"[,]:
+4 (a) A fence with not less than four boards per four feet of height; said boards to be
+5 spaced no farther apart than twice the width of the boards used fastened in or to substantial
+6 posts not more than twelve feet apart with one stay, or a fence of four barbed wires supported
+7 by posts not more than fifteen feet apart with one stay or twelve feet apart with no stays, or
+8 any fence which is at least equivalent to the types of fences described herein; or
+9 (b) A virtual stock fence. A virtual stock fence is a lawful fence only while its
+10 collars and boundary signals are operating;
+11 (2) "Stay", a vertical member attached to each board or wire comprising the
+12 horizontal members of the fence;
+13 (3) "Virtual stock fence", a device that consists of GPS-enabled sensors and
+14 collars capable of delivering electric pulses or audio cues or similar technology to cattle
+15 and that is used for the purposes of confining, tracking, and monitoring cattle.
+272.390. 1. Any person using a virtual stock fence shall additionally construct or
+2 maintain a physical lawful fence that meets the requirements of paragraph (a) of
+3 subdivision (1) of section 272.210 between his or her cattle and any public roadway or
+4 road right-of-way.
+5 2. Any person using a virtual stock fence shall equip all cattle, including calves,
+6 confined by the virtual stock fence with a GPS-enabled collar.
+7 3. The provisions of chapter 270 shall apply to any cattle confined by a virtual
+8 stock fence.
+9 4. Notwithstanding the provisions of section 272.020 and section 272.210, a
+10 virtual stock fence does not entitle its owner to recover damages for livestock that enter
+11 his or her land from an adjoining property.
+�

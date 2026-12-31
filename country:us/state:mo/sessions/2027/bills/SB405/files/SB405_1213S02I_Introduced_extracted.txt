@@ -1,0 +1,79 @@
+Title: 
+Official Title: 
+Source: versions - 1213S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 405
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR NICOLA.
+1213S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 407, RSMo, by adding thereto one new section relating to artificial intelligence
+in health care, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 407, RSMo, is amended by adding thereto
+2 one new section, to be known as section 407.4000, to read as
+3 follows:
+1 407.4000. 1. As used in this section, the following
+2 terms mean:
+3 (1) "Artificial intelligence" or "AI", a machine-based
+4 system that, for an explicit or implicit objective, infers
+5 from the input it receives how to generate outputs such as
+6 content, predictions, recommendations, or decisions
+7 influencing real or virtual environments;
+8 (2) "Clinical decision-making", diagnosing a disease,
+9 injury, or mental health condition, determining a treatment
+10 plan, prescribing medication, providing therapy and
+11 psychotherapy services, or performing surgical and medical
+12 interventions;
+13 (3) "Health care professional" or "health care
+14 provider", the same as defined in section 376.1350.
+15 2. It shall be unlawful for a health care
+16 professional, health care provider, or developer of
+17 artificial intelligence to deploy, utilize, or rely on
+
+SB 405 2
+18 artificial intelligence to independently engage in clinical
+19 decision-making for a patient without direct oversight and
+20 review by the health care professional or health care
+21 provider acting within his or her scope of practice.
+22 3. It shall be unlawful for any person or entity to
+23 sell, advertise, or represent any AI software or system as a
+24 substitute for a pharmacist subject to chapter 338, or any
+25 other health care professional or health care provider.
+26 4. Nothing in this section shall prohibit a health
+27 care professional or health care provider from using
+28 artificial intelligence as a support tool to be used for
+29 such tasks as administrative tasks, scheduling, billing, or
+30 recordkeeping.
+31 5. Any violation of this section shall be considered
+32 an unlawful practice under the Missouri merchandising
+33 practices act, as provided in section 407.020.
+34 6. The attorney general shall have the exclusive
+35 authority to enforce the provisions of this section. Any
+36 individual may report violations of this section to the
+37 attorney general. If the attorney general finds that a
+38 violation occurred, the attorney general shall commence a
+39 civil action in a court of competent jurisdiction. If the
+40 court finds that a violation occurred, the court may grant
+41 damages, civil penalties, injunctive relief, attorney fees,
+42 and any such other relief the court finds appropriate.
+43 Notwithstanding the provisions of section 407.100 to the
+44 contrary, civil penalties shall be as follows:
+45 (1) Ten thousand dollars for the first violation; or
+46 (2) Twenty thousand dollars for any subsequent
+47 violation.
+48 7. If any subsequent provision of law is enacted after
+49 August 28, 2027, relating to the utilization of artificial
+
+SB 405 3
+50 intelligence, then the subsequent provision of law shall be
+51 applicable to the extent that this section is inconsistent
+52 with such subsequent provision of law.
+✓

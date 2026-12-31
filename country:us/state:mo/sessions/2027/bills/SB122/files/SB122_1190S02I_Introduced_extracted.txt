@@ -1,0 +1,94 @@
+Title: 
+Official Title: 
+Source: versions - 1190S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 122
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR BROWN.
+1190S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 536, RSMo, by adding thereto two new sections relating to administrative rules.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 536, RSMo, is amended by adding thereto
+2 two new sections, to be known as sections 536.180 and 536.185,
+3 to read as follows:
+1 536.180. 1. Any state agency filing a notice of
+2 proposed rulemaking, as required by section 536.021, wherein
+3 the adoption, amendment, or rescission of the rule would, as
+4 determined by the fiscal note required under this chapter,
+5 require or result in an expenditure of public funds by that
+6 agency, any other state agency, or any political subdivision
+7 of the state in excess of two hundred fifty thousand dollars
+8 per year, or would require or result in an expenditure of
+9 money by or a reduction in income for individuals or
+10 businesses in excess of two hundred fifty thousand dollars
+11 per year shall, in addition to the requirements of section
+12 536.200, file notification with the joint committee on
+13 administrative rules of such proposed rule. The committee
+14 may hold hearings on any proposed rule or portion thereof at
+15 any time. A final order of rulemaking shall not be filed
+16 with the secretary of state until at least thirty days after
+17 such final order of rulemaking has been received by the
+18 committee.
+
+SB 122 2
+19 2. Notwithstanding the provisions of section 536.021
+20 to the contrary, any proposed rule subject to the provisions
+21 of this section shall not become effective until the
+22 provisions of this section have been satisfied.
+23 3. A proposed rule subject to the provisions of this
+24 section shall not become effective unless and until the
+25 general assembly adopts a concurrent resolution in
+26 accordance with the provisions of Article IV, Section 8 of
+27 the Constitution of Missouri to approve such proposed rule.
+28 4. Notwithstanding the provision of subsection 3 of
+29 this section, if the general assembly is not in session
+30 during such time that a final order of rulemaking for a
+31 proposed rule subject to the provisions of this section is
+32 filed with the secretary of state, the proposed rule may
+33 become effective in accordance with the provisions of
+34 section 536.021 only if the rule was previously adopted as
+35 an emergency rule in accordance section 536.025. Such rule
+36 shall remain in effect unless and until the general assembly
+37 adopts a concurrent resolution in accordance with the
+38 provisions of Article IV, Section 8 of the Constitution of
+39 Missouri, to approve or disapprove the rule. The general
+40 assembly shall hold a vote on such concurrent resolution
+41 within thirty days after the beginning of the next
+42 legislative session after the rule has taken effect.
+43 5. Upon adoption of such concurrent resolution as
+44 provided in subsection 3 or 4 of this section, the secretary
+45 of state shall not publish the order of rulemaking until the
+46 expiration of time necessary for such resolution to be
+47 signed by the governor or vetoed and subsequently acted upon
+48 by the general assembly as provided in Article III, Section
+49 32 of the Constitution of Missouri. If such concurrent
+50 resolution is adopted and signed by the governor or
+
+SB 122 3
+51 otherwise reconsidered under Article III, Section 32 of the
+52 Constitution of Missouri, the secretary of state shall
+53 publish in the Missouri register, as soon as practicable,
+54 the order of rulemaking along with notice of the proposed
+55 rules or portions thereof that were approved by the general
+56 assembly.
+57 6. Except for rules adopted pursuant to section
+58 536.025 or required to be adopted to conform with federal
+59 law or for federal funding, any proposed rule shall be null,
+60 void, and unenforceable unless made in accordance with the
+61 provisions of this section.
+1 536.185. 1. The adoption or amendment of any rule by
+2 a state agency shall be subject to the approval of the
+3 governor.
+4 2. A state agency shall not file any notice of a
+5 proposed rulemaking with the secretary of state without
+6 first receiving from and including a copy of written
+7 approval by the governor.
+✓

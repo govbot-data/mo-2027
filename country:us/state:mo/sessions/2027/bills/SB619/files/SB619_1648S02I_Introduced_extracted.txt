@@ -1,0 +1,286 @@
+Title: 
+Official Title: 
+Source: versions - 1648S.02I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 619
+104TH GENERAL ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1648S.02I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal sections 160.3300, 302.302, and 304.070, RSMo, and to enact in lieu thereof three new
+sections relating to school bus safety, with penalty provisions.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+Section A. Sections 160.3300, 302.302, and 304.070, RSMo,
+2 are repealed and three new sections enacted in lieu thereof, to
+3 be known as sections 160.3300, 302.302, and 304.070, to read as
+4 follows:
+160.3300. 1. For purposes of this section, the
+2 following terms shall mean:
+3 (1) "Political subdivision", the same meaning given to
+4 the term in section 70.815;
+5 (2) "School bus safety camera", a device that is
+6 affixed to a school bus that records photographs,
+7 microphotographs, or electronic images of the front or rear
+8 of a vehicle at the time the vehicle is detected for an
+9 infraction identified in section 304.050.
+10 2. School districts may install and operate school bus
+11 safety cameras on school buses to be used for the detection
+12 of violations of section 304.050, provided that such use is
+13 approved by a vote of the school district board of
+14 directors. Any image or video recorded by a school bus
+15 safety camera that is not used for the purpose of enforcing
+16 violations of section 304.050 shall be permanently deleted
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 619 2
+17 no later than one hundred eighty days from the date of
+18 capture. [For purposes of this section, "school bus safety
+19 camera" means a device that is affixed to a school bus that
+20 records photographs, microphotographs, or electronic images
+21 of the front or rear of a vehicle at the time the vehicle is
+22 detected for an infraction identified in section 304.050.
+23 2.] 3. No image or video captured by a school bus
+24 safety camera authorized under this section shall be used by
+25 a political subdivision for violation detection or
+26 enforcement as part of any automated camera system designed
+27 to detect traffic violations and issue citations.
+28 4. Nothing in this section shall prohibit a prosecutor
+29 from introducing any image or video captured by a school bus
+30 safety camera as evidence in a judicial proceeding.
+302.302. 1. The director of revenue shall put into
+2 effect a point system for the suspension and revocation of
+3 licenses. Points shall be assessed only after a conviction
+4 or forfeiture of collateral. The initial point value is as
+5 follows:
+6 (1) Any moving violation of a state law 2 points
+7 or county or municipal or federal
+8 traffic ordinance or regulation not
+9 listed in this section, other than a
+10 violation of vehicle equipment
+11 provisions or a court-ordered
+12 supervision as provided in section
+13 302.303
+14 (except any violation of municipal 1 point)
+15 stop sign ordinance where no
+16 accident is involved
+17 (2) Speeding
+18 In violation of a state law 3 points
+19 In violation of a county or 2 points
+20 municipal ordinance
+
+SB 619 3
+21 (3) Leaving the scene of an accident in 12
+22 violation of section 577.060 points
+23 In violation of any county or 6 points
+24 municipal ordinance
+25 (4) Careless and imprudent driving in 4 points
+26 violation of subsection 4 of section
+27 304.016
+28 In violation of a county or 2 points
+29 municipal ordinance
+30 (5) Operating without a valid license in
+31 violation of subdivision (1) or (2)
+32 of subsection 1 of section 302.020:
+33 (a) For the first conviction 2 points
+34 (b) For the second conviction 4 points
+35 (c) For the third conviction 6 points
+36 (6) Operating with a suspended or 12
+37 revoked license prior to restoration points
+38 of operating privileges
+39 (7) Obtaining a license by 12
+40 misrepresentation points
+41 (8) For the first conviction of driving 8 points
+42 while in an intoxicated condition or
+43 under the influence of controlled
+44 substances or drugs
+45 (9) For the second or subsequent 12
+46 conviction of any of the following points
+47 offenses however combined: driving
+48 while in an intoxicated condition,
+49 driving under the influence of
+50 controlled substances or drugs or
+51 driving with a blood alcohol content
+52 of eight-hundredths of one percent
+53 or more by weight
+54 (10) For the first conviction for driving
+55 with blood alcohol content eight-
+56 hundredths of one percent or more by
+57 weight
+
+SB 619 4
+58 In violation of state law 8 points
+59 In violation of a county or 8 points
+60 municipal ordinance or federal law
+61 or regulation
+62 (11) Any felony involving the use of a 12
+63 motor vehicle points
+64 (12) Knowingly permitting unlicensed 4 points
+65 operator to operate a motor vehicle
+66 (13) For a conviction for failure to 4 points
+67 maintain financial responsibility
+68 pursuant to county or municipal
+69 ordinance or pursuant to section
+70 303.025
+71 (14) Endangerment of a highway worker in 4 points
+72 violation of section 304.585
+73 (15) Aggravated endangerment of a highway 12
+74 worker in violation of section points
+75 304.585
+76 (16) For a conviction of violating a 4 points
+77 municipal ordinance that prohibits
+78 tow truck operators from stopping at
+79 or proceeding to the scene of an
+80 accident unless they have been
+81 requested to stop or proceed to such
+82 scene by a party involved in such
+83 accident or by an officer of a
+84 public safety agency
+85 (17) Endangerment of an emergency 4 points
+86 responder in violation of section
+87 304.894
+88 (18) Aggravated endangerment of an 12
+89 emergency responder in violation of points
+90 section 304.894
+91 (19) Failure to stop for a school bus 5 points
+92 that is receiving or discharging
+93 students, in violation of subsection
+94 1 of section 304.050
+
+SB 619 5
+95 2. The director shall, as provided in subdivision (5)
+96 of subsection 1 of this section, assess an operator points
+97 for a conviction pursuant to subdivision (1) or (2) of
+98 subsection 1 of section 302.020, when the director issues
+99 such operator a license or permit pursuant to the provisions
+100 of sections 302.010 to 302.340.
+101 3. An additional two points shall be assessed when
+102 personal injury or property damage results from any
+103 violation listed in subdivisions (1) to (13) of subsection 1
+104 of this section and if found to be warranted and certified
+105 by the reporting court.
+106 4. When any of the acts listed in subdivision (2),
+107 (3), (4) or (8) of subsection 1 of this section constitutes
+108 both a violation of a state law and a violation of a county
+109 or municipal ordinance, points may be assessed for either
+110 violation but not for both. Notwithstanding that an offense
+111 arising out of the same occurrence could be construed to be
+112 a violation of subdivisions (8), (9) and (10) of subsection
+113 1 of this section, no person shall be tried or convicted for
+114 more than one offense pursuant to subdivisions (8), (9) and
+115 (10) of subsection 1 of this section for offenses arising
+116 out of the same occurrence.
+117 5. The director of revenue shall put into effect a
+118 system for staying the assessment of points against an
+119 operator. The system shall provide that the satisfactory
+120 completion of a driver-improvement program or, in the case
+121 of violations committed while operating a motorcycle, a
+122 motorcycle-rider training course approved by the state
+123 highways and transportation commission, by an operator, when
+124 so ordered and verified by any court having jurisdiction
+125 over any law of this state or county or municipal ordinance,
+126 regulating motor vehicles, other than a violation committed
+
+SB 619 6
+127 in a commercial motor vehicle as defined in section 302.700
+128 or a violation committed by an individual who has been
+129 issued a commercial driver's license or is required to
+130 obtain a commercial driver's license in this state or any
+131 other state, shall be accepted by the director in lieu of
+132 the assessment of points for a violation pursuant to
+133 subdivision (1), (2) or (4) of subsection 1 of this section
+134 or [pursuant to] under subsection 3 of this section. The
+135 operator shall be given the option to complete the driver-
+136 improvement program through an online or in-person course.
+137 A court using a centralized violation bureau established
+138 under section 476.385 may elect to have the bureau order and
+139 verify completion of a driver-improvement program or
+140 motorcycle-rider training course as prescribed by order of
+141 the court. For the purposes of this subsection, the driver-
+142 improvement program shall meet or exceed the standards of
+143 the National Safety Council's eight-hour "Defensive Driving
+144 Course" or, in the case of a violation which occurred during
+145 the operation of a motorcycle, the program shall meet the
+146 standards established by the state highways and
+147 transportation commission [pursuant to] under sections
+148 302.133 to 302.137. The completion of a driver-improvement
+149 program or a motorcycle-rider training course shall not be
+150 accepted in lieu of points more than one time in any thirty-
+151 six-month period and shall be completed within sixty days of
+152 the date of conviction in order to be accepted in lieu of
+153 the assessment of points. Every court having jurisdiction
+154 pursuant to the provisions of this subsection shall, within
+155 fifteen days after completion of the driver-improvement
+156 program or motorcycle-rider training course by an operator,
+157 forward a record of the completion to the director, all
+158 other provisions of the law to the contrary notwithstanding.
+
+SB 619 7
+159 The director shall establish procedures for record keeping
+160 and the administration of this subsection.
+304.070. 1. Any person who violates any of the
+2 provisions of subsections 1, 3, and 7 of section 304.050 is
+3 guilty of a class A misdemeanor. Any person who violates
+4 subsection 1 of section 304.050 where such violation results
+5 in the physical injury of any child shall be guilty of a
+6 class E felony. Any person who violates subsection 1 of
+7 section 304.050 where such violation causes the serious
+8 physical injury or death of any child shall be guilty of a
+9 class D felony. For the purposes of this subsection,
+10 "physical injury" means physical pain, illness, or any
+11 impairment of physical condition including, but not limited
+12 to, bruising, lacerations, hematomas, welts, or permanent or
+13 temporary disfigurement and impairment of any bodily
+14 function or organ. The term "serious physical injury" means
+15 a physical injury that creates a substantial risk of death
+16 or that causes serious disfigurement or protracted loss or
+17 impairment of the function of any part of the body.
+18 2. Notwithstanding any other provision of law to the
+19 contrary, any person found guilty of a violation of
+20 subsection 1 of section 304.050 shall be subject to the
+21 following fines:
+22 (1) For a first offense, a fine of at least five
+23 hundred dollars but not more than one thousand dollars;
+24 (2) For a second offense within a five-year period, a
+25 fine of at least one thousand dollars but not more than two
+26 thousand dollars; and
+27 (3) For a third or subsequent offense within a five-
+28 year period, a fine of at least one thousand five hundred
+29 dollars but not more than three thousand dollars.
+
+SB 619 8
+30 No court shall suspend any portion of the fines established
+31 under this subsection.
+32 3. No violation of subsection 1 of section 304.050
+33 shall be disposed of through the state fine collection
+34 center or by payment of a fine without an appearance in open
+35 court. The defendant shall appear in person or by attorney
+36 for disposition.
+37 4. The [driver's] driver license of any person found
+38 guilty of a first violation of subsection 1 of section
+39 304.050 may be suspended by the director of revenue, with
+40 such suspension at the discretion of the court. The
+41 director of revenue shall suspend the [driver's] driver
+42 license of any person found guilty of a violation of
+43 subsection 1 of section 304.050, as follows:
+44 (1) For a second offense within a five-year period,
+45 ninety days; and
+46 (2) For a third or subsequent offense within a five-
+47 year period, one hundred eighty days.
+48 Such suspensions shall be mandatory and shall be in addition
+49 to any other [driver's] driver license suspension or
+50 revocation required or authorized under chapter 302.
+51 5. The fines and suspensions required under
+52 subsections 2 and 4 of this section shall apply to all
+53 violations of subsection 1 of section 304.050, including
+54 violations resulting in injury or death of a child, and
+55 shall be in addition to the penalties listed under
+56 subsection 1 of this section.
+

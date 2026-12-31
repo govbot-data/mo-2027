@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - 1490S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST REGULAR SESSION
+SENATE BILL NO. 366
+104TH GENERA L ASSEMBLY
+INTRODUCED BY SENATOR JONES.
+1490S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 407.932, RSMo, and to enact in lieu thereof one new section relating to tobacco
+products.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Section 407.932, RSMo, is repealed and one new
+2 section enacted in lieu thereof, to be known as section 407.932,
+3 to read as follows:
+1 407.932. [Nothing in sections 407.925 to 407.932 shall
+2 prohibit local political subdivisions from enacting more
+3 stringent ordinances or rules.] 1. The state preempts the
+4 field of regulating the sale of tobacco products, the sale
+5 of alternative nicotine products, and the sale of vapor
+6 products including, but not limited to, local ordinances
+7 dealing with ingredients, setting the age to sell or
+8 purchase over twenty-one years of age, licensing bans, and
+9 product bans, and the provisions of sections 407.924 to
+10 407.934 shall supersede any local laws, ordinances, orders,
+11 rules, or regulations enacted by a county, municipality, or
+12 other political subdivision to regulate the sale of tobacco
+13 products, alternative nicotine products, or vapor products.
+14 2. This section shall not prohibit counties,
+15 municipalities, or other political subdivisions from
+16 enforcing ordinances or regulations that set the age to sell
+17 or purchase tobacco products, alternative nicotine products,
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 366 2
+18 and vapor products to individuals under twenty-one years of
+19 age.
+20 3. This section shall not apply to any local laws,
+21 ordinances, orders, rules, or regulations enacted by a
+22 county, municipality, or other political subdivision prior
+23 to January 1, 2027.
+✓
