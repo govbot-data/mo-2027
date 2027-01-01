@@ -72,6 +72,7 @@
     "text_extraction_latest_update": "2026-12-31T13:12:47.186465Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
     "text_extraction_from_content_update": "2026-12-31T13:11:31Z",
-    "content_latest_update": "2026-12-31T13:11:31Z"
+    "content_latest_update": "2026-12-31T13:11:31Z",
+    "substance_rebuild": "mo/2027:2027-01-01-mo-map-text"
   }
 }
