@@ -1,0 +1,136 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 788
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE JUSTUS.
+1639H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal section 276.511, RSMo, and to enact in lieu thereof two new sections relating to
+grain dealers.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Section 276.511, RSMo, is repealed and two new sections enacted in lieu
+2 thereof, to be known as sections 276.503 and 276.511, to read as follows:
+276.503. 1. As used in this section, the following terms shall mean:
+2 (1) "Failure", any of the following involving a licensed or unlicensed grain
+3 dealer:
+4 (a) An inability to financially satisfy claimants;
+5 (b) A public declaration of insolvency;
+6 (c) A revocation of a license with unpaid grain dealer obligations;
+7 (d) A refusal to pay for priced grain if a good-faith dispute does not exist;
+8 (e) A failure to apply for a license renewal without first settling all outstanding
+9 unpaid grain obligations;
+10 (f) A denial of a license renewal application; or
+11 (g) A voluntary surrender of a dealer license without first settling all outstanding
+12 unpaid grain obligations;
+13 (2) "Grain or grain-related assets", any of the following if a failed grain dealer is
+14 involved:
+15 (a) All grain owned or stored, including grain in transit shipped by the failed
+16 grain dealer but not yet paid for;
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 788 2
+17 (b) Grain held on storage in the name of or for the account of the grain dealer at
+18 any other warehouse;
+19 (c) Proceeds from the sale of grain due or to become due;
+20 (d) The equity less any secured financing directly associated therewith in assets
+21 in hedging or speculative margin accounts held by commodity exchanges or agents
+22 representing the exchanges, and any moneys due or to become due less any secured
+23 financing directly associated therewith from any transactions on the exchanges; or
+24 (e) Any other unencumbered funds, property, or equity in funds or property,
+25 wherever located, that can be directly traced to the sale of grain by the failed grain
+26 dealer, provided both that the funds, property, or equity in funds or property shall not
+27 be considered to be encumbered unless the encumbrance results from good and valuable
+28 considerations advanced by a secured party on a good-faith basis and that the
+29 encumbrance is not the result of the taking of funds, property, or equity in funds or
+30 property as additional collateral for an antecedent debt.
+31 2. A lien shall exist on all grain and grain-related assets of a failed grain dealer in
+32 favor of any of the following:
+33 (1) Sellers who possess written evidence disclosing an unpaid grain obligation of
+34 the dealer;
+35 (2) Sellers who possess valid credit sales contracts that have a final price
+36 established but unpaid; or
+37 (3) Sellers who possess valid credit sales contracts that do not have final prices
+38 established and are unpaid.
+39 3. The lien shall secure all claims described in subsection 2 of this section, shall
+40 arise at the time of commencement of the grain dealer's obligation, and shall terminate
+41 when the liability of the grain dealer to the claimant is discharged, except that the
+42 priority of each lien among the respective claimants shall not be related to the date the
+43 claim arises. The lien claims of all claimants shall be considered to be assigned by
+44 operation of this section to the department of agriculture, and in the event of a failure
+45 and subsequent liquidation, the lien shall transfer over to assets or the proceeds of assets
+46 either received or liquidated by the department of agriculture.
+47 4. In the event that any adversary proceeding is commenced to recover grain or
+48 grain-related assets upon which the lien imposed in this section is imposed and the
+49 department declines to enter the proceeding, the director, upon application to him or
+50 her by any claimant, shall assign to the claimant the applicable lien to permit the
+51 claimant to pursue his or her lien in the adversary proceeding to the extent the action
+52 will not delay the resolution of the proceeding, the prompt liquidation of the assets, or
+53 the ultimate distribution of the assets to all claimants.
+
+HB 788 3
+276.511. 1. For the purpose of regulation, all dealers shall be classified according to
+2 their type of business operation.
+3 2. Dealers that meet the requirements set forth below may be classified as class I
+4 dealers:
+5 (1) Each class I grain dealer must have and maintain a net worth equal to the greater
+6 of fifty thousand dollars or [two] five percent of grain purchases;
+7 (2) Each class I grain dealer shall be open for business every business day for a period
+8 of not less than six hours between the hours of 8:00 a.m. and 6:00 p.m., except as provided in
+9 subdivision (3) of this subsection. The dealer shall keep conspicuously posted on the door of
+10 the public entrance to his office a notice showing the hours during which the business will be
+11 kept open, except when such business is kept open continuously from 9:00 a.m. to 4:00 p.m.;
+12 (3) In case the dealer's office is not to be kept open as required by subdivision (2) of
+13 this subsection, the notice posted as prescribed in that subdivision shall state the period during
+14 which the business is to be closed and the name of an accessible person, with the address
+15 where he is to be found, and the telephone number, if any, of whom shall be authorized to pay
+16 for grain sold to such dealer business.
+17 3. Dealers also licensed as warehousemen under chapter 411 or under the United
+18 States Warehouse Act that do not meet the requirements of class I dealers are class II dealers.
+19 (1) Each class II grain dealer shall be open for business every business day for a
+20 period of not less than six hours between the hours of 8:00 a.m. and 6:00 p.m., except as
+21 provided in subdivision (2) of this subsection. The dealer shall keep conspicuously posted on
+22 the door of the public entrance to his office a notice showing the hours during which the
+23 business will be kept open, except when such business is kept open continuously from 9:00
+24 a.m. to 4:00 p.m.;
+25 (2) In case the dealer's office is not to be kept open as required by subdivision (1) of
+26 this subsection, the notice posted as prescribed in that subdivision shall state the period during
+27 which the business is to be closed and the name of an accessible person, with the address
+28 where he is to be found, and the telephone number, if any, of whom shall be authorized to pay
+29 for grain sold to such dealer business.
+30 4. Dealers using physical facilities, in which bulk grain may be stored or held, in the
+31 operation of their dealer business, maintaining an office, and not licensed as a warehouseman
+32 under chapter 411, or the United States Warehouse Act, may be classified by the director as
+33 class III grain dealers.
+34 (1) Each class III grain dealer shall be open for business every business day for a
+35 period of not less than six hours between the hours of 8:00 a.m. and 6:00 p.m., except as
+36 provided in subdivision (2) of this subsection. The dealer shall keep conspicuously posted on
+37 the door of the public entrance to his office a notice showing the hours during which the
+
+HB 788 4
+38 business will be kept open, except when such business is kept open continuously from 9:00
+39 a.m. to 4:00 p.m.;
+40 (2) In case the dealer's office is not to be kept open as required by subdivision (1) of
+41 this subsection, the notice posted as prescribed in that subdivision shall state the period during
+42 which the business is to be closed and the name of an accessible person, with the address
+43 where he is to be found, and the telephone number, if any, of whom shall be authorized to pay
+44 for grain sold to such dealer business.
+45 5. Dealers primarily engaged in the trucking or transportation business, who
+46 incidental to or as a part of such business buy or sell grain, may be classified by the director
+47 as class IV dealers.
+48 6. Notwithstanding subdivision (18) of subsection 4 of section 276.401 to the
+49 contrary, dealers whose grain transactions are only comprised of sales of grain from their own
+50 farming operations may apply for a class V grain dealers license.
+51 7. All dealers who are not class I, II, III, IV or V dealers are class VI dealers.
+52 8. The director may establish, by rule or regulation, additional requirements for the
+53 regulation of all classes of grain dealers. Such rules and regulations shall not be inconsistent
+54 with the provisions of sections 276.401 to 276.582.
+�

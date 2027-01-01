@@ -1,0 +1,501 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 789
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GALLICK.
+2037H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 375.015, 375.017, 375.018, 375.020, and 375.022, RSMo, and to enact in
+lieu thereof six new sections relating to insurance producer licensure requirements,
+with penalty provisions.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 375.015, 375.017, 375.018, 375.020, and 375.022, RSMo, are
+2 repealed and six new sections enacted in lieu thereof, to be known as sections 375.015,
+3 375.017, 375.018, 375.020, 375.022, and 375.080, to read as follows:
+375.015. 1. An individual applying for a resident insurance producer license shall
+2 make application to the director on the uniform application and declare under penalty of
+3 refusal, suspension or revocation of the license that the statements made in the application are
+4 true, correct and complete to the best of the knowledge and belief of the applicant. Before
+5 approving the application, the director shall find that the individual:
+6 (1) Is at least eighteen years of age;
+7 (2) Has not committed any act that is a ground for denial, suspension or revocation set
+8 forth in section 375.141;
+9 (3) Has paid a license fee in the sum of one hundred dollars; [and]
+10 (4) Has successfully passed the examinations for the lines of authority for which the
+11 person has applied; and
+12 (5) Has submitted fingerprints to the Missouri state highway patrol for the
+13 purpose of conducting a state and federal fingerprint-based criminal history
+14 background check under section 375.080.
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 789 2
+15 2. A business entity acting as an insurance producer is required to obtain an insurance
+16 producer license. Application shall be made using the uniform business entity application.
+17 Before approving the application, the director shall find that:
+18 (1) The business entity has paid a license fee in the sum of one hundred dollars;
+19 (2) The business entity has designated a licensed individual insurance producer to be
+20 responsible for compliance with the insurance laws, rules and regulations of this state by the
+21 business entity; and
+22 (3) Neither the business entity nor any of its officers, directors or owners has
+23 committed any act that is a ground for denial, suspension or revocation set forth in section
+24 375.141.
+25 3. The director may require any documents reasonably necessary to verify the
+26 information contained in an application.
+27 4. In addition to designating a licensed individual insurance producer to be
+28 responsible for compliance with the insurance laws, rules and regulations of this state, the
+29 application shall contain a list of all insurance producers employed by or acting in behalf of or
+30 through the business entity and to whom the business entity pays any salary or commission
+31 for the solicitation, negotiation or procurement of any insurance contract.
+32 5. Within twenty working days after the change of any information submitted on the
+33 application or upon termination of any insurance producer, the business entity shall notify the
+34 director of the change or termination. No fee shall be charged for any such change or
+35 termination.
+36 6. If the director has taken no action within twenty-five working days of receipt of an
+37 application, the application shall be deemed approved and the applicant may act as a licensed
+38 insurance producer, unless the applicant has indicated a conviction for a felony or a crime
+39 involving moral turpitude. For the purposes of this subsection, an application shall not be
+40 considered received by the director until the results of the state and federal fingerprint-
+41 based criminal history background check under section 375.080 are received by the
+42 director, or his or her designee.
+43 7. An individual who is licensed as an insurance producer in another state that
+44 does not require an insurance producer to submit to a fingerprint-based criminal
+45 history background check as a condition for licensure and who moves to this state
+46 seeking to be licensed as a resident insurance producer shall submit fingerprints to the
+47 Missouri state highway patrol for the purpose of conducting a state and federal
+48 fingerprint-based criminal history background check under section 375.080.
+375.017. 1. Unless denied licensure pursuant to section 375.141, a nonresident
+2 person shall receive a nonresident producer license if:
+
+HB 789 3
+3 (1) The person is currently licensed as a resident and in good standing in his or her
+4 home state;
+5 (2) The person has submitted the proper request for licensure and has paid the fees
+6 prescribed by the director;
+7 (3) The person has submitted or transmitted to the director the application for
+8 licensure that the person submitted to his or her home state, or in lieu of the same, a
+9 completed uniform application or the uniform business entity application; and
+10 (4) The home state of the person awards nonresident producer licenses to residents of
+11 this state on the same basis.
+12 2. In the event that an applicant for a nonresident producer license is a
+13 nonresident and is not licensed as an insurance producer in the state in which he or she
+14 resides, the applicant shall submit fingerprints to the Missouri state highway patrol for
+15 the purpose of conducting a state and federal fingerprint-based criminal history
+16 background check under section 375.080.
+17 3. The director may verify the licensing status of the nonresident producer through
+18 the producer database maintained by the National Association of Insurance Commissioners,
+19 its affiliates or subsidiaries or through any other method the director deems appropriate.
+20 [3.] 4. A nonresident producer who moves from one state to another state or a resident
+21 producer who moves from this state to another state shall file a change of address within thirty
+22 days of the change of legal residence.
+23 [4.] 5. Notwithstanding any other provision of this chapter, a person licensed as a
+24 surplus lines licensee or producer in his or her home state shall receive a nonresident surplus
+25 lines license pursuant to subsection 1 of this section. Except as provided in subsection 1 of
+26 this section, nothing in this section otherwise amends or supercedes any provision of chapter
+27 384.
+28 [5.] 6. Notwithstanding any other provision of this chapter, a person licensed as a
+29 limited line credit insurance producer or other type of limited lines producer in his or her
+30 home state shall receive a nonresident limited lines producer license, pursuant to subsection 1
+31 of this section, granting the same scope of authority as granted under the license issued by the
+32 home state of the producer. For the purposes of this subsection, limited line insurance is any
+33 authority granted by the home state which restricts the authority of the license to less than the
+34 total authority prescribed in the associated major lines pursuant to subdivisions (1) to (6) of
+35 subsection 1 of section 375.018.
+36 [6.] 7. A satisfaction by the nonresident producer of the continuing education
+37 requirements of his or her home state for licensed insurance producers shall constitute
+38 satisfaction of the continuing education requirements of this state if the home state of the
+39 nonresident producer recognizes the satisfaction of its continuing education requirements
+
+HB 789 4
+40 imposed upon producers from this state on the same basis. This subsection shall also apply to
+41 surplus lines licensees licensed pursuant to chapter 384.
+42 [7.] 8. The director shall not assess a greater fee for an insurance producer license or
+43 related service to a person not residing in the state solely on the fact that the person does not
+44 reside in this state. The director shall waive any license application requirements for a
+45 nonresident license applicant with a valid license from his or her home state, except the
+46 requirements imposed by subsection 1 of this section, if the applicant's home state awards
+47 nonresident licenses to residents of this state on the same basis.
+375.018. 1. Unless denied licensure pursuant to section 375.141, persons who have
+2 met the requirements of sections 375.014, 375.015 and 375.016 shall be issued an insurance
+3 producer license for a term of two years. An insurance producer may qualify for a license in
+4 one or more of the following lines of authority:
+5 (1) Life insurance coverage on human lives including benefits of endowment and
+6 annuities, and may include benefits in the event of death or dismemberment by accident and
+7 benefits for disability income;
+8 (2) Accident and health or sickness insurance coverage for sickness, bodily injury or
+9 accidental death and may include benefits for disability income;
+10 (3) Property insurance coverage for the direct or consequential loss or damage to
+11 property of every kind;
+12 (4) Casualty insurance coverage against legal liability, including that for death, injury
+13 or disability or damage to real or personal property;
+14 (5) Variable life and variable annuity products insurance coverage provided under
+15 variable life insurance contracts and variable annuities;
+16 (6) Personal lines property and casualty insurance coverage sold to individuals and
+17 families for primarily noncommercial purposes;
+18 (7) Credit-limited line credit insurance;
+19 (8) Any other line of insurance permitted under state laws or regulations.
+20 2. Any insurance producer who is certified by the Federal Crop Insurance
+21 Corporation on September 28, 1995, to write federal crop insurance shall not be required to
+22 have a property license for the purpose of writing federal crop insurance.
+23 3. The biennial renewal fee for a producer's license is one hundred dollars for each
+24 license. A producer's license shall be renewed biennially on the birth date of the producer and
+25 continue in effect until refused, revoked, or suspended by the director in accordance with
+26 section 375.141.
+27 4. An individual insurance producer who allows his or her license to expire may,
+28 within twelve months from the due date of the renewal fee, reinstate the same license without
+29 the necessity of passing a written examination and submitting to a state and federal
+
+HB 789 5
+30 fingerprint-based criminal history background check under section 375.080. The
+31 insurance producer seeking relicensing pursuant to this subsection shall provide proof that the
+32 continuing education requirements have been met and shall pay a penalty of twenty-five
+33 dollars per month that the license was expired in addition to the requisite renewal fees that
+34 would have been paid had the license been renewed in a timely manner. Nothing in this
+35 subsection shall require the director to relicense any insurance producer determined to have
+36 violated the provisions of section 375.141.
+37 5. A business entity insurance producer that allows the license to expire may, within
+38 twelve months of the due date of the renewal, reinstate the license by paying the license fee
+39 that would have been paid had the license been renewed in a timely manner plus a penalty of
+40 twenty-five dollars per month that the license was expired.
+41 6. The license shall contain the name, address, identification number of the insurance
+42 producer, the date of issuance, the lines of authority, the expiration date and any other
+43 information the director deems necessary.
+44 7. Insurance producers shall inform the director by any means acceptable to the
+45 director of a change of address within thirty days of the change. Failure to timely inform the
+46 director of a change in legal name or address may result in a forfeiture not to exceed the sum
+47 of ten dollars per month.
+48 8. In order to assist the director in the performance of his or her duties, the director
+49 may contract with nongovernmental entities, including the National Association of Insurance
+50 Commissioners or any affiliates or subsidiaries that the organization oversees or through any
+51 other method the director deems appropriate, to perform any ministerial functions, including
+52 the collection of fees, related to producer licensing that the director may deem appropriate.
+53 9. Any bank or trust company in the sale or issuance of insurance products or services
+54 shall be subject to the insurance laws of this state and rules adopted by the department of
+55 commerce and insurance.
+56 10. A licensed insurance producer who is unable to comply with license renewal
+57 procedures due to military service or some other extenuating circumstance, such as a long-
+58 term medical disability, may request a waiver of those procedures. The producer may also
+59 request a waiver of any other fine or sanction imposed for failure to comply with renewal
+60 procedures.
+61 11. The director may promulgate rules using the authority granted under section
+62 [375.045] 374.045 to assist in the implementation of this section, including prorating
+63 licensure periods so that all renewals after January 1, 2022, shall occur biennially on a
+64 licensee's birth date.
+375.020. 1. Beginning January 1, 2008, each insurance producer, unless exempt
+2 pursuant to section 375.016, licensed to sell insurance in this state shall successfully complete
+
+HB 789 6
+3 courses of study as required by this section. Any person licensed to act as an insurance
+4 producer shall, during each two years, attend courses or programs of instruction or attend
+5 seminars equivalent to a minimum of [sixteen] twenty-four hours of instruction. Of the
+6 [sixteen] twenty-four hours' training required in this subsection, the hours need not be
+7 divided equally among the lines of authority in which the producer has qualified. The courses
+8 or programs attended by the producer during each two-year period shall include instruction on
+9 Missouri law, products offered in any line of authority in which the producer is qualified,
+10 producers' duties and obligations to the department, and business ethics, including sales
+11 suitability. Course credit shall be given to members of the general assembly as determined by
+12 the department.
+13 2. Subject to approval by the director, the courses or programs of instruction which
+14 shall be deemed to meet the director's standards for continuing educational requirements shall
+15 include, but not be limited to, the following:
+16 (1) American College Courses (CLU, ChFC);
+17 (2) Life Underwriters Training Council (LUTC);
+18 (3) Certified Insurance Counselor (CIC);
+19 (4) Chartered Property and Casualty Underwriter (CPCU);
+20 (5) Insurance Institute of America (IIA);
+21 (6) Any other professional financial designation approved by the director by rule;
+22 (7) An insurance-related course taught by an accredited college or university or
+23 qualified instructor who has taught a course of insurance law at such institution;
+24 (8) A course or program of instruction or seminar developed or sponsored by any
+25 authorized insurer, recognized producer association or insurance trade association, or any
+26 other entity engaged in the business of providing education courses to producers. A local
+27 producer group may also be approved if the instructor receives no compensation for services.
+28 3. A person teaching any approved course of instruction or lecturing at any approved
+29 seminar shall qualify for the same number of classroom hours as would be granted to a person
+30 taking and successfully completing such course, seminar or program.
+31 4. Excess hours accumulated during any two-year period may be carried forward to
+32 the two-year period immediately following the two-year period in which the course, program
+33 or seminar was held.
+34 5. For good cause shown, the director may grant an extension of time during which
+35 the educational requirements imposed by this section may be completed, but such extension
+36 of time shall not exceed the period of one calendar year. The director may grant an individual
+37 waiver of the mandatory continuing education requirement upon a showing by the licensee
+38 that it is not feasible for the licensee to satisfy the requirements prior to the renewal date.
+39 Waivers may be granted for reasons including, but not limited to:
+
+HB 789 7
+40 (1) Serious physical injury or illness;
+41 (2) Active duty in the armed services for an extended period of time;
+42 (3) Residence outside the United States; or
+43 (4) The licensee is at least seventy years of age.
+44 6. Every person subject to the provisions of this section shall furnish in a form
+45 satisfactory to the director, written certification as to the courses, programs or seminars of
+46 instruction taken and successfully completed by such person. Every provider of continuing
+47 education courses authorized in this state shall, within thirty working days of a licensed
+48 producer completing its approved course, provide certification to the director of the
+49 completion in a format prescribed by the director.
+50 7. The provisions of this section shall not apply to those natural persons holding
+51 licenses for any kind or kinds of insurance for which an examination is not required by the
+52 law of this state, nor shall they apply to any limited lines insurance producer license or
+53 restricted license as the director may exempt.
+54 8. The provisions of this section shall not apply to a life insurance producer who is
+55 limited by the terms of a written agreement with the insurer to transact only specific life
+56 insurance policies having an initial face amount of twenty thousand dollars or less, or
+57 annuities having an initial face amount of twenty thousand dollars or less, that are designated
+58 by the purchaser for the payment of funeral or burial expenses. The director may require the
+59 insurer entering into the written agreements with the insurance producers pursuant to this
+60 subsection to certify as to the representations of the insurance producers.
+61 9. Rules and regulations necessary to implement and administer this section shall be
+62 promulgated by the director, including, but not limited to, rules and regulations regarding the
+63 following:
+64 (1) Course content and hour credits: the insurance advisory board established by
+65 section 375.019 shall be utilized by the director to assist him in determining acceptable
+66 content of courses, programs and seminars to include classroom equivalency;
+67 (2) Filing fees for course approval: every applicant seeking approval by the director
+68 of a continuing education course under this section shall pay to the director a filing fee of fifty
+69 dollars per course. Fees shall be waived for state and local insurance producer groups. Such
+70 fee shall accompany any application form required by the director. Courses shall be approved
+71 for a period of no more than one year. Applicants holding courses intended to be offered for a
+72 longer period must reapply for approval. Courses approved by the director prior to August
+73 28, 1993, for which continuous certification is sought should be resubmitted for approval
+74 sixty days before the anniversary date of the previous approval.
+75 10. All funds received pursuant to the provisions of this section shall be transmitted
+76 by the director to the department of revenue for deposit in the state treasury to the credit of the
+
+HB 789 8
+77 insurance dedicated fund. All expenditures necessitated by this section shall be paid from
+78 funds appropriated from the insurance dedicated fund by the legislature.
+375.022. [1. An insurer authorized to transact the business of insurance in this state
+2 shall maintain a register of appointed insurance producers who are authorized to sell, solicit
+3 or negotiate contracts of insurance on behalf of the insurer. Within thirty days of an insurer
+4 authorizing an insurance producer to transact the business of insurance on its behalf, the
+5 insurer shall enter the name and license number of the insurance producer in the company
+6 register of appointed insurance producers. No fee shall be charged for adding a producer to or
+7 terminating a producer from the register.
+8 2. An insurance producer shall not act on behalf of an insurer unless the insurance
+9 producer is listed on the company register of appointed insurance producers authorized to sell,
+10 solicit or negotiate contracts of insurance on behalf of the insurer.
+11 3. The company register of appointed insurance producers shall be open to inspection
+12 and examination by the director during regular business hours of the insurer.
+13 4. The company register of appointed insurance producers may be maintained
+14 electronically.
+15 5. An insurer that terminates the appointment, employment, contract or other
+16 insurance business relationship with an insurance producer for one of the reasons set forth in
+17 section 375.141 shall, within thirty days following the effective date of the termination, notify
+18 the director of the reason for termination. The insurer shall also update its company register
+19 of appointed insurance producers by entering the effective date of the termination within
+20 thirty days after the termination.
+21 6. An insurer that terminates the appointment, employment, contract or other
+22 insurance business relationship with an insurance producer for any reason not set forth in
+23 section 375.141 shall update its company register of appointed insurance producers by
+24 entering the effective date of the termination within thirty days after the termination.
+25 7. The insurer shall promptly notify the director if, upon further review or
+26 investigation, the insurer discovers additional information that would have been reportable to
+27 the director in accordance with subsection 1 of this section had the insurer then known of its
+28 existence.
+29 8. Any information filed by an insurance company or obtained by the director
+30 pursuant to this section and any document, record or statement required by the director
+31 pursuant to the provisions of this section shall be deemed confidential and absolutely
+32 privileged. There shall be no liability on the part of, and no cause of action shall arise against,
+33 any insurer, its producers or its authorized investigative sources or the director or the
+34 director's authorized representatives in connection with any written notice required by the
+
+HB 789 9
+35 section made by them in good faith. The director shall, upon written request by the producer,
+36 furnish to the producer a copy of all information obtained pursuant to this section.
+37 9. The director is authorized to use the documents, materials or other information in
+38 the furtherance of any regulatory or legal action brought as a part of the duties of the director.
+39 10. Neither the director nor any person who received documents, materials or other
+40 information while acting under the authority of the director shall be permitted or required to
+41 testify in any private civil action concerning any confidential documents, materials, or
+42 information subject to subsection 1 of this section.
+43 11. In order to assist in the performance of the duties of the director pursuant to this
+44 section, the director:
+45 (1) May share documents, materials or other information, including the confidential
+46 and privileged documents, materials or information subject to subsection 5 of this section,
+47 with other state, federal, and international regulatory agencies, with the National Association
+48 of Insurance Commissioners, its affiliates or subsidiaries, and with state, federal, and
+49 international law enforcement authorities, provided that the recipient agrees to maintain the
+50 confidentiality and privileged status of the document, material or other information; and
+51 (2) May receive documents, materials or information, including otherwise
+52 confidential and privileged documents, materials or information, from the National
+53 Association of Insurance Commissioners, its affiliates or subsidiaries and from regulatory
+54 and law enforcement officials of other foreign or domestic jurisdictions, and shall maintain as
+55 confidential or privileged any document, material or information received with notice or the
+56 understanding that it is confidential or privileged under the laws of the jurisdiction that is the
+57 source of the document, material or information.
+58 12. No waiver of any applicable privilege or claim of confidentiality in the
+59 documents, materials, or information shall occur as a result of disclosure to the director
+60 pursuant to this section or as a result of sharing as authorized in subsection 7 of this section.
+61 13. Nothing in this chapter shall prohibit the director from releasing final, adjudicated
+62 actions including for cause terminations that are open to public inspection pursuant to chapter
+63 610 to a database or other clearinghouse service maintained by the National Association of
+64 Insurance Commissioners, its affiliates or subsidiaries of the National Association of
+65 Insurance Commissioners or any other like database or clearinghouse as deemed appropriate
+66 by the director.
+67 14. If the director suspends, revokes, or refuses to issue or renew a license pursuant to
+68 section 375.141, he or she shall provide public notice.]
+69 1. An individual insurance producer who acts as an agent of an insurer shall be
+70 appointed by such insurer. An insurance producer who is not acting as an agent of an
+71 insurer need not be appointed. A business entity is not required to be appointed.
+
+HB 789 10
+72 2. (1) An appointing insurer shall submit notices of appointment to the director
+73 on a monthly batch basis. The appointing insurer shall electronically submit a
+74 consolidated monthly batch filing in a format prescribed by the director within forty-
+75 five days following the calendar month in which:
+76 (a) The agency contract was executed;
+77 (b) The first insurance application was submitted by the insurance producer; or
+78 (c) The appointment was otherwise made effective by the insurer.
+79 (2) An appointment submitted in accordance with subdivision (1) of this
+80 subsection shall take effect retroactively as of the requested effective date designated by
+81 the insurer in the batch filing, provided that the insurance producer held a valid license
+82 in the applicable line of authority on that date.
+83 (3) An insurer shall not pay or distribute any commission, service fee, brokerage,
+84 or other valuable consideration to an insurance producer for business transacted prior
+85 to the electronic submission of the appointment batch filing required under this
+86 subsection.
+87 3. No individual transaction fee shall be assessed or collected for notices of
+88 appointment submitted under subsection 2 of this section. The director may by rule
+89 establish a reasonable, uniform, annual assessment on appointing insurers to cover the
+90 administrative costs of maintaining the electronic appointment registry.
+91 4. An insurer or authorized representative of the insurer that terminates the
+92 appointment, employment, contract, or other insurance business relationship with an
+93 insurance producer shall notify the director within thirty days following the effective
+94 date of the termination, using a format prescribed by the director, if the reason for
+95 termination is one of the reasons set forth under section 375.141, or the insurer has
+96 knowledge the insurance producer was found by a court, government body, or self-
+97 regulatory organization authorized by law to have engaged in any of the activities set
+98 forth under section 375.141. Upon request of the director, the insurer or authorized
+99 representative of the insurer shall provide additional information, documents, records,
+100 or other data pertaining to the termination or activity of the insurance producer.
+101 5. An insurer or authorized representative of the insurer that terminates the
+102 appointment, employment, contract, or other insurance business relationship with an
+103 insurance producer for any reason not set forth under section 375.141 shall notify the
+104 director within thirty days following the effective date of the termination using a format
+105 prescribed by the director. Upon request of the director, the insurer shall provide
+106 additional information, documents, records, or other data pertaining to the termination.
+107 6. The insurer or the authorized representative of the insurer shall promptly
+108 notify the director using a format prescribed by the director if, upon further review or
+
+HB 789 11
+109 investigation, the insurer or authorized representative of the insurer discovers
+110 additional information that would have been reportable to the director under
+111 subsection 4 of this section had the insurer known of its existence.
+112 7. Within fifteen days after making the notification required by this section, the
+113 insurer shall mail a copy of the notification to the insurance producer at the insurance
+114 producer's last known address. If the insurance producer is terminated for any of the
+115 reasons set forth under section 375.141, the insurer shall provide a copy of the
+116 notification to the insurance producer at the insurance producer's last known address
+117 by certified mail or by overnight delivery using a nationally recognized carrier.
+118 8. Within thirty days after the insurance producer has received the original or
+119 additional notification, the insurance producer may file written comments concerning
+120 the substance of the notification with the director. The insurance producer, using the
+121 notification methods under subsection 7 of this section, shall simultaneously send a copy
+122 of the comments to the reporting insurer, and the comments shall become a part of the
+123 director's record and accompany every copy of a report distributed or disclosed for any
+124 reason about the insurance producer, as permitted under subsection 11 of this section.
+125 9. (1) In the absence of actual malice, an insurer, an authorized representative of
+126 an insurer, an insurance producer, the director, or an organization of which the director
+127 is a member that compiles the information and makes it available to other
+128 commissioners or regulatory or law enforcement agencies shall not be subject to civil
+129 liability. A civil cause of action of any nature shall not arise against any of such entities
+130 or their respective agents or employees as a result of any statement or information
+131 required by or provided under this section, or any information relating to any statement
+132 that may be requested in writing by the director from an insurer or insurance producer,
+133 or a statement by a terminating insurer or insurance producer to an insurer or
+134 insurance producer, limited solely and exclusively to whether a termination under
+135 subsection 4 of this section was reported to the director, provided that the propriety of
+136 any termination for cause under subsection 4 of this section is certified in writing by an
+137 officer or authorized representative of the insurer or insurance producer terminating
+138 the relationship.
+139 (2) In any action brought against a person that may have immunity under this
+140 section for making any statement required by this section or providing any information
+141 relating to any statement that may be requested by the director, the party bringing the
+142 action shall plead specifically in any allegation that this section does not apply because
+143 the person making the statement or providing the information did so with actual malice.
+144 This section shall not abrogate or modify any existing statutory or common law
+145 privileges or immunities.
+
+HB 789 12
+146 10. (1) Any document, material, or other information in the control or
+147 possession of the department that is furnished by an insurer, insurance producer, or an
+148 employee or agent of such insurer or insurance producer acting on behalf of the insurer
+149 or insurance producer, or obtained by the director in an investigation under this section,
+150 is considered a confidential record and shall not be subject to a subpoena, or subject to
+151 discovery, or admissible in evidence in any private civil action. However, the director is
+152 authorized to use such document, material, or other information in the furtherance of
+153 any regulatory or legal action brought as a part of the director's duties.
+154 (2) Neither the director nor any person who received any document, material, or
+155 other information while acting under the authority of the director shall be permitted or
+156 required to testify in any private civil action concerning any confidential document,
+157 material, or information subject to this section.
+158 11. The director may:
+159 (1) Share documents, materials, or other information, including the confidential
+160 and privileged documents, materials, or information subject to subsection 10 of this
+161 section, with other state, federal, and international regulatory agencies, with the
+162 National Association of Insurance Commissioners, its affiliates or subsidiaries, and with
+163 state, federal, and international law enforcement authorities, provided that the recipient
+164 agrees to maintain the confidentiality and privileged status of the document, material,
+165 or other information;
+166 (2) Receive documents, materials, or information, including otherwise
+167 confidential and privileged documents, materials, or information, from the National
+168 Association of Insurance Commissioners, its affiliates or subsidiaries, and from
+169 regulatory and law enforcement officials of other foreign or domestic jurisdictions,
+170 and shall maintain as confidential or privileged any document, material, or information
+171 received with notice or the understanding that it is confidential or privileged under the
+172 laws of the jurisdiction that is the source of the document, material, or information; and
+173 (3) Enter into agreements governing sharing and use of information consistent
+174 with this subsection.
+175 12. Any applicable privilege or claim of confidentiality in the documents,
+176 materials, or information shall not be waived as a result of such disclosure to the
+177 director or sharing of information received under this section.
+178 13. Nothing in chapter 375 shall prohibit the director from releasing information
+179 regarding final, adjudicated actions that are considered public records subject to
+180 examination under chapter 610 to a database, or other clearinghouse service maintained
+181 by the National Association of Insurance Commissioners, or to an affiliate or subsidiary
+182 of the National Association of Insurance Commissioners.
+
+HB 789 13
+183 14. An insurer, the authorized representative of the insurer, or an insurance
+184 producer that fails to report as required under this section, or who is found to have
+185 reported with actual malice by a court of competent jurisdiction, after notice and
+186 hearing, may have his or her license or certificate of authority suspended or revoked
+187 and may be subject to fines and penalties.
+188 15. The director may promulgate all necessary rules and regulations for the
+189 administration of this section. Any rule or portion of a rule, as that term is defined in
+190 section 536.010, that is created under the authority delegated in this section shall
+191 become effective only if it complies with and is subject to all of the provisions of chapter
+192 536 and, if applicable, section 536.028. This section and chapter 536 are nonseverable
+193 and if any of the powers vested with the general assembly pursuant to chapter 536 to
+194 review, to delay the effective date, or to disapprove and annul a rule are subsequently
+195 held unconstitutional, then the grant of rulemaking authority and any rule proposed or
+196 adopted after August 28, 2027, shall be invalid and void.
+375.080. 1. The department may require that fingerprint submissions be
+2 included as part of an application seeking a license for an insurance producer.
+3 2. If the department requires that fingerprint submissions be included as part of
+4 such applications, the department shall require applicants to submit fingerprints to the
+5 Missouri state highway patrol for the purpose of conducting a state and federal
+6 fingerprint-based criminal history background check.
+7 3. The fingerprints and any required fees shall be sent to the Missouri state
+8 highway patrol's central repository. The fingerprints shall be used for searching the
+9 state criminal records repository and shall also be forwarded to the Federal Bureau of
+10 Investigation for a federal criminal records search under section 43.540. The Missouri
+11 state highway patrol shall notify the department of any criminal history record
+12 information or lack of criminal history record information discovered about the
+13 individual. Notwithstanding the provisions of section 610.120 to the contrary, all
+14 records related to any criminal history information discovered shall be accessible and
+15 available to the department. Any records shared with and in the possession of the
+16 director under this subsection shall be confidential and closed from public inspection.
+17 4. For the purposes of this section, the term "insurance producer" or
+18 "producer" means an individual required to be licensed under the laws of this state to
+19 sell, solicit, or negotiate insurance.
+�

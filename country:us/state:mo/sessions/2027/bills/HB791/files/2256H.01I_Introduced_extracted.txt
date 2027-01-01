@@ -1,0 +1,632 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST REGULAR SESSION
+HOUSE BILL NO. 791
+104TH GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE GALLICK.
+2256H.01I JOSEPH ENGLER, Chief Clerk
+AN ACT
+To repeal sections 32.069, 32.087, 143.781, 143.811, 143.841, 144.190, 144.757, 148.062,
+and 173.790, RSMo, and to enact in lieu thereof eight new sections relating to tax
+administration.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Sections 32.069, 32.087, 143.781, 143.811, 143.841, 144.190, 144.757,
+2 148.062, and 173.790, RSMo, are repealed and eight new sections enacted in lieu thereof, to
+3 be known as sections 32.069, 32.087, 143.781, 143.841, 144.190, 144.757, 148.062, and
+4 173.790, to read as follows:
+32.069. 1. Notwithstanding any other provision of law to the contrary, interest shall
+2 be allowed and paid on any refund [or overpayment] at the rate determined by section 32.068
+3 only if the overpayment is not refunded within one hundred twenty days from the latest of the
+4 following dates:
+5 (1) The last day prescribed for filing a tax return or refund claim, without regard to
+6 any extension of time granted; or
+7 (2) [The date the return, payment, or claim is filed; or
+8 (3)] The date the taxpayer files for a credit or refund and provides accurate and
+9 complete documentation to support such claim.
+10 2. Notwithstanding any other provision of law to the contrary, interest shall be
+11 allowed and paid on any refund [or overpayment] at the rate determined by section 32.065
+12 only if the overpayment in the case of taxes imposed by sections 143.011 and 143.041 is not
+13 refunded within forty-five days from the [date the return or claim is filed. Before July 1,
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 791 2
+14 2019, such interest rate shall be determined by section 32.068. On and after July 1, 2019,
+15 such interest rate shall be determined by section 32.065.] latest of the following dates:
+16 (1) The last day prescribed for filing a tax return or refund claim, without
+17 regard to any extension of time granted; or
+18 (2) The date the taxpayer files for a credit or refund and provides accurate and
+19 complete documentation to support such claim.
+20 3. Notwithstanding any other provision of law to the contrary, if interest is
+21 required to be allowed and paid pursuant to this section, such interest shall begin to
+22 accrue on the first day of the applicable one-hundred-twenty-day period under
+23 subsection 1 of this section, or in the case of taxes imposed by sections 143.011 and
+24 143.041, the first day of the applicable forty-five-day period under subsection 2 of this
+25 section. If the refund is issued by check, interest shall cease accruing on a date,
+26 determined by the state agency administering the tax to be refunded, preceding the date
+27 of the refund check by not more than thirty days, regardless of whether such refund
+28 check is accepted by the taxpayer after tender of such check to the taxpayer.
+32.087. 1. Within ten days after the adoption of any ordinance or order in favor of
+2 adoption of any local sales tax authorized under the local sales tax law by the voters of a
+3 taxing entity, the governing body or official of such taxing entity shall forward to the director
+4 of revenue by [United States registered mail or certified mail] email a certified copy of the
+5 ordinance or order. The ordinance or order shall reflect the effective date thereof.
+6 2. Any local sales tax or use tax so adopted shall become effective on the first day of
+7 the second calendar quarter after the director of revenue receives notice of adoption of the
+8 local sales tax or use tax, except as provided in subsection 18 of this section, and shall be
+9 imposed on all transactions on which the Missouri state sales tax is imposed.
+10 3. Every retailer within the jurisdiction of one or more taxing entities which has
+11 imposed one or more local sales taxes under the local sales tax law shall add all taxes so
+12 imposed along with the tax imposed by the sales tax law of the state of Missouri to the sale
+13 price and, when added, the combined tax shall constitute a part of the price, and shall be a
+14 debt of the purchaser to the retailer until paid, and shall be recoverable at law in the same
+15 manner as the purchase price. The combined rate of the state sales tax and all local sales taxes
+16 shall be the sum of the rates, multiplying the combined rate times the amount of the sale.
+17 4. The brackets required to be established by the director of revenue under the
+18 provisions of section 144.285 shall be based upon the sum of the combined rate of the state
+19 sales tax and all local sales taxes imposed under the provisions of the local sales tax law.
+20 5. (1) The ordinance or order imposing a local sales tax under the local sales tax law
+21 shall impose a tax upon all transactions upon which the Missouri state sales tax is imposed to
+22 the extent and in the manner provided in sections 144.010 to 144.525, and the rules and
+
+HB 791 3
+23 regulations of the director of revenue issued pursuant thereto; except that the rate of the tax
+24 shall be the sum of the combined rate of the state sales tax or state highway use tax and all
+25 local sales taxes imposed under the provisions of the local sales tax law.
+26 (2) Notwithstanding any other provision of law to the contrary, local taxing
+27 jurisdictions, except those in which voters have approved a local use tax under section
+28 144.757, shall have placed on the ballot on or after the general election in November 2014,
+29 but no later than the general election in November 2022, whether to repeal application of the
+30 local sales tax to the titling of motor vehicles, trailers, boats, and outboard motors that are
+31 subject to state sales tax under section 144.020 and purchased from a source other than a
+32 licensed Missouri dealer. The ballot question presented to the local voters shall contain
+33 substantially the following language:
+34 Shall the _________ (local jurisdiction's name) discontinue
+35 applying and collecting the local sales tax on the titling of motor
+36 vehicles, trailers, boats, and outboard motors that were purchased
+37 from a source other than a licensed Missouri dealer?
+38 Approval of this measure will result in a reduction of local
+39 revenue to provide for vital services for _________ (local
+40 jurisdiction's name) and it will place Missouri dealers of motor
+41 vehicles, outboard motors, boats, and trailers at a competitive
+42 disadvantage to non-Missouri dealers of motor vehicles,
+43 outboard motors, boats, and trailers.
+44 YES NO
+45 If you are in favor of the question, place an "X" in the box
+46 opposite "YES". If you are opposed to the question, place an "X"
+47 in the box opposite "NO".
+48 (3) If the ballot question set forth in subdivision (2) of this subsection receives a
+49 majority of the votes cast in favor of the proposal, or if the local taxing jurisdiction fails to
+50 place the ballot question before the voters on or before the general election in November
+51 2022, the local taxing jurisdiction shall cease applying the local sales tax to the titling of
+52 motor vehicles, trailers, boats, and outboard motors that were purchased from a source other
+53 than a licensed Missouri dealer.
+54 (4) In addition to the requirement that the ballot question set forth in subdivision (2)
+55 of this subsection be placed before the voters, the governing body of any local taxing
+56 jurisdiction that had previously imposed a local use tax on the use of motor vehicles, trailers,
+57 boats, and outboard motors may, at any time, place a proposal on the ballot at any election to
+58 repeal application of the local sales tax to the titling of motor vehicles, trailers, boats, and
+59 outboard motors purchased from a source other than a licensed Missouri dealer. If a majority
+
+HB 791 4
+60 of the votes cast by the registered voters voting thereon are in favor of the proposal to repeal
+61 application of the local sales tax to such titling, then the local sales tax shall no longer be
+62 applied to the titling of motor vehicles, trailers, boats, and outboard motors purchased from a
+63 source other than a licensed Missouri dealer. If a majority of the votes cast by the registered
+64 voters voting thereon are opposed to the proposal to repeal application of the local sales tax to
+65 such titling, such application shall remain in effect.
+66 (5) In addition to the requirement that the ballot question set forth in subdivision (2)
+67 of this subsection be placed before the voters on or after the general election in November
+68 2014, and on or before the general election in November 2022, whenever the governing body
+69 of any local taxing jurisdiction imposing a local sales tax on the sale of motor vehicles,
+70 trailers, boats, and outboard motors receives a petition, signed by fifteen percent of the
+71 registered voters of such jurisdiction voting in the last gubernatorial election, and calling for a
+72 proposal to be placed on the ballot at any election to repeal application of the local sales tax to
+73 the titling of motor vehicles, trailers, boats, and outboard motors purchased from a source
+74 other than a licensed Missouri dealer, the governing body shall submit to the voters of such
+75 jurisdiction a proposal to repeal application of the local sales tax to such titling. If a majority
+76 of the votes cast by the registered voters voting thereon are in favor of the proposal to repeal
+77 application of the local sales tax to such titling, then the local sales tax shall no longer be
+78 applied to the titling of motor vehicles, trailers, boats, and outboard motors purchased from a
+79 source other than a licensed Missouri dealer. If a majority of the votes cast by the registered
+80 voters voting thereon are opposed to the proposal to repeal application of the local sales tax to
+81 such titling, such application shall remain in effect.
+82 (6) Nothing in this subsection shall be construed to authorize the voters of any
+83 jurisdiction to repeal application of any state sales or use tax.
+84 (7) If any local sales tax on the titling of motor vehicles, trailers, boats, and outboard
+85 motors purchased from a source other than a licensed Missouri dealer is repealed, such repeal
+86 shall take effect on the first day of the second calendar quarter after the election. If any local
+87 sales tax on the titling of motor vehicles, trailers, boats, and outboard motors purchased from
+88 a source other than a licensed Missouri dealer is required to cease to be applied or collected
+89 due to failure of a local taxing jurisdiction to hold an election pursuant to subdivision (2) of
+90 this subsection, such cessation shall take effect on March 1, 2023.
+91 (8) Notwithstanding any provision of law to the contrary, if any local sales tax on the
+92 titling of motor vehicles, trailers, boats, and outboard motors purchased from a source other
+93 than a licensed Missouri dealer is repealed after the general election in November 2014, or if
+94 the taxing jurisdiction failed to present the ballot to the voters at a general election on or
+95 before November 2022, then the governing body of such taxing jurisdiction may, at any
+96 election subsequent to the repeal or after the general election in November 2022, if the
+
+HB 791 5
+97 jurisdiction failed to present the ballot to the voters, place before the voters the issue of
+98 imposing a sales tax on the titling of motor vehicles, trailers, boats, and outboard motors that
+99 are subject to state sales tax under section 144.020 that were purchased from a source other
+100 than a licensed Missouri dealer. The ballot question presented to the local voters shall contain
+101 substantially the following language:
+102 Shall the _________ (local jurisdiction's name) apply and collect
+103 the local sales tax on the titling of motor vehicles, trailers, boats,
+104 and outboard motors that are subject to state sales tax under
+105 section 144.020 and purchased from a source other than a
+106 licensed Missouri dealer?
+107 Approval of this measure will result in an increase of local
+108 revenue to provide for vital services for _________ (local
+109 jurisdiction's name), and it will remove a competitive advantage
+110 that non-Missouri dealers of motor vehicles, outboard motors,
+111 boats, and trailers have over Missouri dealers of motor vehicles,
+112 outboard motors, boats, and trailers.
+113 YES NO
+114 If you are in favor of the question, place an "X" in the box
+115 opposite "YES". If you are opposed to the question, place an "X"
+116 in the box opposite "NO".
+117 (9) If any local sales tax on the titling of motor vehicles, trailers, boats, and outboard
+118 motors purchased from a source other than a licensed Missouri dealer is adopted, such tax
+119 shall take effect and be imposed on the first day of the second calendar quarter after the
+120 election.
+121 6. On and after the effective date of any local sales tax imposed under the provisions
+122 of the local sales tax law, the director of revenue shall perform all functions incident to the
+123 administration, collection, enforcement, and operation of the tax, and the director of revenue
+124 shall collect in addition to the sales tax for the state of Missouri all additional local sales taxes
+125 authorized under the authority of the local sales tax law. All local sales taxes imposed under
+126 the local sales tax law together with all taxes imposed under the sales tax law of the state of
+127 Missouri shall be collected together and reported upon such forms and under such
+128 administrative rules and regulations as may be prescribed by the director of revenue.
+129 7. All applicable provisions contained in sections 144.010 to 144.525 governing the
+130 state sales tax and section 32.057, the uniform confidentiality provision, shall apply to the
+131 collection of any local sales tax imposed under the local sales tax law except as modified by
+132 the local sales tax law.
+
+HB 791 6
+133 8. All exemptions granted to agencies of government, organizations, persons and to
+134 the sale of certain articles and items of tangible personal property and taxable services under
+135 the provisions of sections 144.010 to 144.525, as these sections now read and as they may
+136 hereafter be amended, it being the intent of this general assembly to ensure that the same sales
+137 tax exemptions granted from the state sales tax law also be granted under the local sales tax
+138 law, are hereby made applicable to the imposition and collection of all local sales taxes
+139 imposed under the local sales tax law.
+140 9. The same sales tax permit, exemption certificate and retail certificate required by
+141 sections 144.010 to 144.525 for the administration and collection of the state sales tax shall
+142 satisfy the requirements of the local sales tax law, and no additional permit or exemption
+143 certificate or retail certificate shall be required; except that the director of revenue may
+144 prescribe a form of exemption certificate for an exemption from any local sales tax imposed
+145 by the local sales tax law.
+146 10. All discounts allowed the retailer under the provisions of the state sales tax law
+147 for the collection of and for payment of taxes under the provisions of the state sales tax law
+148 are hereby allowed and made applicable to any local sales tax collected under the provisions
+149 of the local sales tax law.
+150 11. The penalties provided in section 32.057 and sections 144.010 to 144.525 for a
+151 violation of the provisions of those sections are hereby made applicable to violations of the
+152 provisions of the local sales tax law.
+153 12. (1) For the purposes of any local sales tax imposed by an ordinance or order
+154 under the local sales tax law, all sales, except the sale of motor vehicles, trailers, boats, and
+155 outboard motors required to be titled under the laws of the state of Missouri, shall be deemed
+156 to be consummated at the place of business of the retailer unless the tangible personal
+157 property sold is delivered by the retailer or his agent to an out-of-state destination. In the
+158 event a retailer has more than one place of business in this state which participates in the sale,
+159 the sale shall be deemed to be consummated at the place of business of the retailer where the
+160 initial order for the tangible personal property is taken, even though the order must be
+161 forwarded elsewhere for acceptance, approval of credit, shipment or billing. A sale by a
+162 retailer's agent or employee shall be deemed to be consummated at the place of business from
+163 which he works.
+164 (2) For the purposes of any local sales tax imposed by an ordinance or order under the
+165 local sales tax law, the sales tax upon the titling of all motor vehicles, trailers, boats, and
+166 outboard motors shall be imposed at the rate in effect at the location of the residence of the
+167 purchaser, and remitted to that local taxing entity, and not at the place of business of the
+168 retailer, or the place of business from which the retailer's agent or employee works.
+
+HB 791 7
+169 (3) For the purposes of any local tax imposed by an ordinance or under the local sales
+170 tax law on charges for mobile telecommunications services, all taxes of mobile
+171 telecommunications service shall be imposed as provided in the Mobile
+172 Telecommunications Sourcing Act, 4 U.S.C. Sections 116 [through 124] to 126, as amended.
+173 13. Local sales taxes shall not be imposed on the seller of motor vehicles, trailers,
+174 boats, and outboard motors required to be titled under the laws of the state of Missouri, but
+175 shall be collected from the purchaser by the director of revenue at the time application is
+176 made for a certificate of title, if the address of the applicant is within a taxing entity imposing
+177 a local sales tax under the local sales tax law.
+178 14. The director of revenue and any of his deputies, assistants and employees who
+179 have any duties or responsibilities in connection with the collection, deposit, transfer,
+180 transmittal, disbursement, safekeeping, accounting, or recording of funds which come into the
+181 hands of the director of revenue under the provisions of the local sales tax law shall enter a
+182 surety bond or bonds payable to any and all taxing entities in whose behalf such funds have
+183 been collected under the local sales tax law in the amount of one hundred thousand dollars for
+184 each such tax; but the director of revenue may enter into a blanket bond covering himself and
+185 all such deputies, assistants and employees. The cost of any premium for such bonds shall be
+186 paid by the director of revenue from the share of the collections under the sales tax law
+187 retained by the director of revenue for the benefit of the state.
+188 15. The director of revenue shall annually report on his management of each trust
+189 fund which is created under the local sales tax law and administration of each local sales tax
+190 imposed under the local sales tax law. He shall provide each taxing entity imposing one or
+191 more local sales taxes authorized by the local sales tax law with a detailed accounting of the
+192 source of all funds received by him for the taxing entity. Notwithstanding any other
+193 provisions of law, the state auditor shall annually audit each trust fund. A copy of the
+194 director's report and annual audit shall be forwarded to each taxing entity imposing one or
+195 more local sales taxes.
+196 16. Within the boundaries of any taxing entity where one or more local sales taxes
+197 have been imposed, if any person is delinquent in the payment of the amount required to be
+198 paid by him under the local sales tax law or in the event a determination has been made
+199 against him for taxes and penalty under the local sales tax law, the limitation for bringing suit
+200 for the collection of the delinquent tax and penalty shall be the same as that provided in
+201 sections 144.010 to 144.525. Where the director of revenue has determined that suit must be
+202 filed against any person for the collection of delinquent taxes due the state under the state
+203 sales tax law, and where such person is also delinquent in payment of taxes under the local
+204 sales tax law, the director of revenue shall notify the taxing entity in the event any person fails
+
+HB 791 8
+205 or refuses to pay the amount of any local sales tax due so that appropriate action may be taken
+206 by the taxing entity.
+207 17. Where property is seized by the director of revenue under the provisions of any
+208 law authorizing seizure of the property of a taxpayer who is delinquent in payment of the tax
+209 imposed by the state sales tax law, and where such taxpayer is also delinquent in payment of
+210 any tax imposed by the local sales tax law, the director of revenue shall permit the taxing
+211 entity to join in any sale of property to pay the delinquent taxes and penalties due the state and
+212 to the taxing entity under the local sales tax law. The proceeds from such sale shall first be
+213 applied to all sums due the state, and the remainder, if any, shall be applied to all sums due
+214 such taxing entity.
+215 18. If a local sales tax has been in effect for at least one year under the provisions of
+216 the local sales tax law and voters approve reimposition of the same local sales tax at the same
+217 rate at an election as provided for in the local sales tax law prior to the date such tax is due to
+218 expire, the tax so reimposed shall become effective the first day of the first calendar quarter
+219 after the director receives a certified copy of the ordinance, order or resolution accompanied
+220 by a map clearly showing the boundaries thereof and the results of such election, provided
+221 that such ordinance, order or resolution and all necessary accompanying materials are
+222 received by the director at least thirty days prior to the expiration of such tax. Any
+223 administrative cost or expense incurred by the state as a result of the provisions of this
+224 subsection shall be paid by the city or county reimposing such tax.
+143.781. 1. The director of revenue within the applicable period of limitations may
+2 credit an overpayment of income tax and interest on such overpayment against any liability in
+3 respect of any tax imposed by the tax laws of this state on the person who made the
+4 overpayment, and the balance shall be refunded if it exceeds one dollar. Overpayments shall
+5 be determined by taking into account any deposit made by a taxpayer under section 143.631,
+6 except a deposit which has been returned to a taxpayer pursuant to a written request. Unless
+7 directed otherwise by a taxpayer, the director of revenue may credit all or part of the
+8 overpayment of a taxpayer on a joint or combined return against the amount of tax due from
+9 his spouse.
+10 2. If the amount allowable as a credit for tax withheld from the taxpayer exceeds his
+11 tax to which the credit relates, the excess shall be considered an overpayment.
+12 3. If there has been an overpayment of tax required to be deducted and withheld under
+13 section 143.191, refund shall be made to the employer only to the extent that the amount of
+14 the overpayment was not deducted and withheld by the employer.
+15 4. The director of revenue may prescribe regulations providing for the crediting
+16 against the estimated income tax for any taxable year of the amount determined to be an
+17 overpayment of the income tax for a preceding taxable year.
+
+HB 791 9
+18 5. If any amount of income tax is assessed or collected after the expiration of the
+19 period of limitations properly applicable thereto, such amount shall be considered an
+20 overpayment.
+21 6. The provisions of sections 143.781 to 143.841 to the contrary notwithstanding, a
+22 refund, or any portion thereof, shall be transferred to the state agency to set off a debt due and
+23 owing to the state agency as provided in sections 143.782 to 143.788. When any action is
+24 taken pursuant to sections 143.782 to 143.788, the provisions of sections 143.782 to 143.788
+25 shall govern all aspects of any rights and entitlement to refunds covered by such action. If
+26 there is a final determination that the taxpayer is entitled to receive all or part of the setoff
+27 pursuant to the provisions of sections 143.782 to 143.788, the amount to which the taxpayer is
+28 entitled shall bear interest as provided in section [143.811] 32.069, beginning sixty days after
+29 such setoff.
+143.841. 1. Within sixty days after denial of the claim, the taxpayer may file with the
+2 director of revenue a written protest against such denial setting forth the grounds on which the
+3 protest is based. If a protest is filed, the director of revenue shall reconsider the denial.
+4 2. Within ninety days after the filing of a protest, notice of the director of revenue's
+5 determination shall be mailed to the taxpayer by certified or registered mail and such notice
+6 shall set forth briefly the director of revenue's findings of fact and the basis of decision in
+7 each case decided in whole or in part adversely to the taxpayer.
+8 3. The action of the director of revenue on the taxpayer's protest is final upon the
+9 expiration of thirty days from the date when he mails notice of his action to the taxpayer
+10 unless within this period the taxpayer seeks review of the director of revenue's determination
+11 by the administrative hearing commission.
+12 4. The administrative hearing commission shall hold all hearings under this section in
+13 the county in which the taxpayer resides, or if a corporation, in the county of its principal
+14 place of business in this state.
+15 5. A taxpayer which has made a deposit with the director of revenue under subsection
+16 2 of section 143.631, in lieu of seeking review by the administrative hearing commission of a
+17 determination by the director of revenue under section 143.641 or subsection 2 of section
+18 143.841, may, within the time permitted for filing an action in the administrative hearing
+19 commission seeking review of such action of the director of revenue, bring an action against
+20 the director of revenue by filing a petition for recovery of an overpayment in the circuit court
+21 of Cole County. Trial of the action in the circuit court shall be in the manner prescribed for
+22 nonjury civil proceedings, and, after determination of the issues, the court shall make such
+23 orders as may be just and equitable to refund to the taxpayer all or any part of the taxes paid
+24 for the tax periods at issue, with interest as prescribed in section [143.811] 32.069. The
+25 director of revenue may be represented by legal counsel from the department of revenue in
+
+HB 791 10
+26 such proceedings. Either party to the proceedings may appeal the determination of the circuit
+27 court.
+144.190. 1. If a tax has been incorrectly computed by reason of a clerical error or
+2 mistake on the part of the director of revenue, such fact shall be set forth in the records of the
+3 director of revenue, and the amount of the overpayment shall be credited on any taxes then
+4 due from the person legally obligated to remit the tax under chapter 144, and the balance shall
+5 be refunded to the person legally obligated to remit the tax, such person's administrators or
+6 executors, as provided for in section 144.200.
+7 2. If any tax, penalty or interest has been paid more than once, or has been
+8 erroneously or illegally collected, or has been erroneously or illegally computed, such sum
+9 shall be credited on any taxes then due from the person legally obligated to remit the tax
+10 under chapter 144, and the balance, with interest as determined by section 32.065, shall be
+11 refunded to the person legally obligated to remit the tax, but no such credit or refund shall be
+12 allowed unless duplicate copies of a claim for refund are filed within [ten] three years from
+13 date of overpayment.
+14 3. Every claim for refund must be in writing and signed by the applicant, and must
+15 state the specific grounds upon which the claim is founded. Any refund or any portion
+16 thereof which is erroneously made, and any credit or any portion thereof which is erroneously
+17 allowed, may be recovered in any action brought by the director of revenue against the person
+18 legally obligated to remit the tax. In the event that a tax has been illegally imposed against a
+19 person legally obligated to remit the tax, the director of revenue shall authorize the
+20 cancellation of the tax upon the director's record.
+21 4. Notwithstanding the provisions of section 32.057, a purchaser that originally paid
+22 sales or use tax to a vendor or seller may submit a refund claim directly to the director of
+23 revenue for such sales or use taxes paid to such vendor or seller and remitted to the director,
+24 provided no sum shall be refunded more than once, any such claim shall be subject to any
+25 offset, defense, or other claim the director otherwise would have against either the purchaser
+26 or vendor or seller, and such claim for refund is accompanied by either:
+27 (1) A notarized assignment of rights statement by the vendor or seller to the purchaser
+28 allowing the purchaser to seek the refund on behalf of the vendor or seller. An assignment of
+29 rights statement shall contain the Missouri sales or use tax registration number of the vendor
+30 or seller, a list of the transactions covered by the assignment, the tax periods and location for
+31 which the original sale was reported to the director of revenue by the vendor or seller, and a
+32 notarized statement signed by the vendor or seller affirming that the vendor or seller has not
+33 received a refund or credit, will not apply for a refund or credit of the tax collected on any
+34 transactions covered by the assignment, and authorizes the director to amend the seller's
+35 return to reflect the refund; or
+
+HB 791 11
+36 (2) In the event the vendor or seller fails or refuses to provide an assignment of rights
+37 statement within sixty days from the date of such purchaser's written request to the vendor or
+38 seller, or the purchaser is not able to locate the vendor or seller or the vendor or seller is no
+39 longer in business, the purchaser may provide the director a notarized statement confirming
+40 the efforts that have been made to obtain an assignment of rights from the vendor or seller.
+41 Such statement shall contain a list of the transactions covered by the assignment, the tax
+42 periods and location for which the original sale was reported to the director of revenue by the
+43 vendor or seller.
+44
+45 The director shall not require such vendor, seller, or purchaser to submit amended returns for
+46 refund claims submitted under the provisions of this subsection. Notwithstanding the
+47 provisions of section 32.057, if the seller is registered with the director for collection and
+48 remittance of sales tax, the director shall notify the seller at the seller's last known address of
+49 the claim for refund. If the seller objects to the refund within thirty days of the date of the
+50 notice, the director shall not pay the refund. If the seller agrees that the refund is warranted or
+51 fails to respond within thirty days, the director may issue the refund and amend the seller's
+52 return to reflect the refund. For purposes of section 32.069, the refund claim shall not be
+53 considered to have been filed until the seller agrees that the refund is warranted or thirty days
+54 after the date the director notified the seller and the seller failed to respond.
+55 5. Notwithstanding the provisions of section 32.057, when a vendor files a refund
+56 claim on behalf of a purchaser and such refund claim is denied by the director, notice of such
+57 denial and the reason for the denial shall be sent by the director to the vendor and each
+58 purchaser whose name and address is submitted with the refund claim form filed by the
+59 vendor. A purchaser shall be entitled to appeal the denial of the refund claim within sixty
+60 days of the date such notice of denial is mailed by the director as provided in section 144.261.
+61 The provisions of this subsection shall apply to all refund claims filed after August 28, 2012.
+62 The provisions of this subsection allowing a purchaser to appeal the director's decision to
+63 deny a refund claim shall also apply to any refund claim denied by the director on or after
+64 January 1, 2007, if an appeal of the denial of the refund claim is filed by the purchaser no later
+65 than September 28, 2012, and if such claim is based solely on the issue of the exemption of
+66 the electronic transmission or delivery of computer software.
+67 6. Notwithstanding the provisions of this section, the director of revenue shall
+68 authorize direct-pay agreements to purchasers which have annual purchases in excess of
+69 seven hundred fifty thousand dollars pursuant to rules and regulations adopted by the director
+70 of revenue. For the purposes of such direct-pay agreements, the taxes authorized under
+71 chapters 66, 67, 70, 92, 94, 162, 190, 238, 321, and 644 shall be remitted based upon the
+72 location of the place of business of the purchaser.
+
+HB 791 12
+73 7. Special rules applicable to error corrections requested by customers of mobile
+74 telecommunications service are as follows:
+75 (1) For purposes of this subsection, the terms "customer", "home service provider",
+76 "place of primary use", "electronic database", and "enhanced zip code" shall have the same
+77 meanings as defined in the Mobile Telecommunications Sourcing Act incorporated by
+78 reference in section 144.013;
+79 (2) Notwithstanding the provisions of this section, if a customer of mobile
+80 telecommunications services believes that the amount of tax, the assignment of place of
+81 primary use or the taxing jurisdiction included on a billing is erroneous, the customer shall
+82 notify the home service provider, in writing, within three years from the date of the billing
+83 statement. The customer shall include in such written notification the street address for the
+84 customer's place of primary use, the account name and number for which the customer seeks
+85 a correction of the tax assignment, a description of the error asserted by the customer and any
+86 other information the home service provider reasonably requires to process the request;
+87 (3) Within sixty days of receiving the customer's notice, the home service provider
+88 shall review its records and the electronic database or enhanced zip code to determine the
+89 customer's correct taxing jurisdiction. If the home service provider determines that the
+90 review shows that the amount of tax, assignment of place of primary use or taxing jurisdiction
+91 is in error, the home service provider shall correct the error and, at its election, either refund
+92 or credit the amount of tax erroneously collected to the customer for a period of up to three
+93 years from the last day of the home service provider's sixty-day review period. If the home
+94 service provider determines that the review shows that the amount of tax, the assignment of
+95 place of primary use or the taxing jurisdiction is correct, the home service provider shall
+96 provide a written explanation of its determination to the customer.
+97 8. For all refund claims submitted to the department of revenue on or after September
+98 1, 2003, notwithstanding any provision of this section to the contrary, if a person legally
+99 obligated to remit the tax levied under chapter 144 has received a refund of such taxes for a
+100 specific issue and submits a subsequent claim for refund of such taxes on the same issue for a
+101 tax period beginning on or after the date the original refund check issued to such person, no
+102 refund shall be allowed. This subsection shall not apply and a refund shall be allowed if the
+103 refund claim is filed by a purchaser under the provisions of subsection 4 of this section, the
+104 refund claim is for use tax remitted by the purchaser, or an additional refund claim is filed by
+105 a person legally obligated to remit the tax due to any of the following:
+106 (1) Receipt of additional information or an exemption certificate from the purchaser
+107 of the item at issue;
+108 (2) A decision of a court of competent jurisdiction or the administrative hearing
+109 commission; or
+
+HB 791 13
+110 (3) Changes in regulations or policy by the department of revenue.
+111 9. Notwithstanding any provision of law to the contrary, the director of revenue shall
+112 respond to a request for a binding letter ruling filed in accordance with section 536.021 within
+113 sixty days of receipt of such request. If the director of revenue fails to respond to such letter
+114 ruling request within sixty days of receipt by the director, the director of revenue shall be
+115 barred from pursuing collection of any assessment of sales or use tax with respect to the issue
+116 which is the subject of the letter ruling request. For purposes of this subsection, the term
+117 "letter ruling" means a written interpretation of law by the director to a specific set of facts
+118 provided by a specific taxpayer or his or her agent.
+119 10. If any tax was paid more than once, was incorrectly collected, or was incorrectly
+120 computed, such sum shall be credited on any taxes then due from the person legally obligated
+121 to remit the tax under chapter 144 against any deficiency or tax due discovered through an
+122 audit of the person by the department of revenue through adjustment during the same tax
+123 filing period for which the audit applied.
+144.757. 1. As used in sections 144.757 to 144.761, "taxing jurisdiction" shall
+2 include any county, municipality, or any other political subdivision authorized to impose a
+3 sales tax under section 94.850, 94.890, 190.040, 190.305, 190.335, 190.455, or 321.552 or
+4 any other statute authorizing the imposition of a sales tax for emergency services.
+5 2. (1) Notwithstanding any other provision of law to the contrary, any taxing
+6 jurisdiction may, by a majority vote of its governing body, impose a local use tax if a local
+7 sales tax is imposed as defined in section 32.085 or if a sales tax is imposed under section
+8 94.850 , 94.890, 190.040, 190.305, 190.335, 190.455, or 321.552 or any other statute
+9 authorizing the imposition of a sales tax for emergency services.
+10 (2) Such local use tax shall be imposed on the same property and services upon which
+11 the local sales tax or sales tax is imposed at a rate equal to the rate of the corresponding local
+12 sales tax or sales tax imposed by such taxing jurisdiction.
+13 (3) No such use tax shall be effective unless the governing body of the taxing
+14 jurisdiction submits to the voters thereof at a municipal, county, or state general, primary, or
+15 special election a proposal to authorize the governing body to impose a local use tax pursuant
+16 to sections 144.757 to 144.761.
+17 (4) The ballot of submission for a local use tax corresponding to a local sales tax, as
+18 defined in section 32.085, or a sales tax under section 94.850 or 94.890 shall contain
+19 substantially the following language:
+20 Shall the ______ (county or municipality's name) impose a local
+21 use tax at the same rate as the total local sales tax rate, provided
+22 that if the local sales tax rate is reduced or raised by voter
+
+HB 791 14
+23 approval, the local use tax rate shall also be reduced or raised by
+24 the same action?
+25 YES NO
+26 If you are in favor of the question, place an "X" in the box
+27 opposite "YES". If you are opposed to the question, place an
+28 "X" in the box opposite "NO".
+29 (5) The ballot of submission for a local use tax corresponding to a sales tax imposed
+30 under section 190.040, 190.305, 190.335, 190.455, or 321.552 or any other statute authorizing
+31 the imposition of a sales tax for emergency services shall contain substantially the following
+32 language:
+33 "Shall the ______ (insert taxing jurisdiction's name) impose a
+34 local use tax at the same rate as the _______ (insert name of the
+35 corresponding sales tax), provided that if the _______ (insert
+36 name of the corresponding sales tax) rate is reduced or raised by
+37 voter approval, the local use tax rate shall also be reduced or
+38 raised by the same action?"
+39
+40 If a majority of the votes cast on the proposal by the qualified voters voting thereon are in
+41 favor of the proposal, then the ordinance or order and any amendments thereto shall be in
+42 effect on the first day of the second calendar quarter [which begins at least forty-five days]
+43 after the director of revenue receives notice of adoption of the local use tax. If a majority of
+44 the votes cast by the qualified voters voting are opposed to the proposal, then the governing
+45 body of the taxing jurisdiction shall have no power to impose the local use tax as herein
+46 authorized unless and until the governing body of the taxing jurisdiction shall again have
+47 submitted another proposal to authorize the governing body of the taxing jurisdiction to
+48 impose the local use tax and such proposal is approved by a majority of the qualified voters
+49 voting thereon.
+50 3. The local use tax may be imposed at the same rate as any sales tax listed in
+51 subsection 1 of this section then currently in effect in the county or municipality upon all
+52 transactions which are subject to the taxes imposed pursuant to sections 144.600 to 144.745
+53 within the county or municipality adopting such tax; provided, however, that if any local sales
+54 tax is repealed or the rate thereof is reduced or raised by voter approval, the local use tax rate
+55 shall also be deemed to be repealed, reduced, or raised by the same action repealing, reducing,
+56 or raising such sales tax. A county or municipality collecting a local use tax corresponding to
+57 a sales tax imposed for an emergency service shall disburse a proportional share of such local
+58 use tax to such emergency service agency or department.
+
+HB 791 15
+59 4. For purposes of sections 144.757 to 144.761, the use tax may be referred to or
+60 described as the equivalent of a sales tax on purchases made from out-of-state sellers by in-
+61 state buyers and on certain intrabusiness transactions. Such a description shall not change the
+62 classification, form or subject of the use tax or the manner in which it is collected. The use
+63 tax shall not be described as a new tax or as not a new tax and shall not be advertised or
+64 promoted in a manner in violation of section 115.646.
+65 5. Notwithstanding any other provision of law to the contrary, a local use tax
+66 corresponding to a sales tax imposed under section 190.040, 190.305, 190.335, 190.455, or
+67 321.552 or any other statute authorizing the imposition of a sales tax for emergency services
+68 shall be collected, deposited, distributed, refunded, repealed, or otherwise administered as
+69 provided in the authorizing statute for the corresponding sales tax.
+148.062. Except as otherwise specifically provided in sections 148.010 to 148.060
+2 and sections 148.068 to 148.110, the franchise tax imposed under sections 148.010 to 148.110
+3 shall be administered as prescribed in section 32.069 and the following provisions of chapter
+4 143: subsection 1 of section 143.551, subsection 4 of section 143.551, sections 143.561,
+5 143.571, 143.601, 143.621, 143.631, 143.641, 143.651, 143.661, 143.671, 143.681, 143.691,
+6 143.721 and 143.731, subsection 1 of section 143.741, subsection 1 of section 143.751,
+7 subsection 2 of section 143.751, subsection 5 of section 143.751, sections 143.771 and
+8 143.791, [subsection 1 of section 143.811, subsection 2 of section 143.811, subsection 4 of
+9 section 143.811,] sections 143.831, 143.841, and 143.851, subsection 2 of section 143.861,
+10 subsection 3 of section 143.861, and sections 143.971 and 143.986.
+173.790. 1. The board shall enter into a contract with each individual qualifying for
+2 participation in the program at the time the individual declares a major or decides on a course
+3 of study, if a major is not declared at the institution at which the individual is enrolled. The
+4 written contract shall contain, but not be limited to, the following:
+5 (1) The terms and conditions under which the loan is made, and the requirements for
+6 repayment of the loan by the student;
+7 (2) A stipulation that[, the provisions of section 143.811 to the contrary
+8 notwithstanding,] no interest shall be assessed on any loan provided through the program
+9 while the student is enrolled full time, or enrolled part-time with the approval of the board,
+10 and meets the eligibility requirements pursuant to section 173.778;
+11 (3) The terms and conditions for qualifying for forgiveness of loan proceeds received
+12 through the program;
+13 (4) A provision that any financial obligations arising out of a contract entered into,
+14 and any obligations of the individual which are conditioned thereon, are contingent upon
+15 funds being appropriated to the fund and on the availability of a targeted high demand job;
+16 and
+
+HB 791 16
+17 (5) The amount of any penalties assessed, in the event repayment of the loan by the
+18 student is not made in accordance with the contract, or the student fails to maintain eligibility
+19 or other requirements of the program. All such penalties shall be deposited in the fund.
+20 2. Sections 173.775 to 173.796 shall not be construed to require the board to enter
+21 into contracts with individuals who otherwise qualify for the program when funds are not
+22 available for such purpose.
+[143.811. 1. Under regulations prescribed by the director of revenue,
+2 interest shall be allowed and paid at the rate determined by section 32.068 on
+3 any overpayment in respect of the tax imposed by sections 143.011 to 143.996;
+4 except that, where the overpayment resulted from the filing of an amendment
+5 of the tax by the taxpayer after the last day prescribed for the filing of the
+6 return, interest shall be allowed and paid at the rate of six percent per annum.
+7 With respect to the part of an overpayment attributable to a deposit made
+8 pursuant to subsection 2 of section 143.631, interest shall be paid thereon at
+9 the rate in section 32.068 from the date of the deposit to the date of refund.
+10 2. For purposes of this section:
+11 (1) Any return filed before the last day prescribed for the filing thereof
+12 shall be considered as filed on such last day determined without regard to any
+13 extension of time granted the taxpayer;
+14 (2) Any tax paid by the taxpayer before the last day prescribed for its
+15 payment, any income tax withheld from the taxpayer during any calendar year,
+16 and any amount paid by the taxpayer as estimated income tax for a tax year
+17 shall be deemed to have been paid by the taxpayer on the fifteenth day of the
+18 fourth month following the close of the taxpayer's tax year to which such
+19 amount constitutes a credit or payment.
+20 3. For purposes of this section with respect to any withholding tax:
+21 (1) If a return for any period ending with or within a calendar year is
+22 filed before April fifteenth of the succeeding calendar year, such return shall
+23 be considered filed April fifteenth of such succeeding calendar year; and
+24 (2) If a tax with respect to remuneration paid during any period ending
+25 with or within a calendar year is paid before April fifteenth of the succeeding
+26 calendar year, such tax shall be considered paid on April fifteenth of such
+27 succeeding calendar year.
+28 4. If any overpayment of tax imposed by sections 143.061 and 143.071
+29 is refunded within four months after the last date prescribed (or permitted by
+30 extension of time) for filing the return of such tax or within four months after
+31 the return was filed, whichever is later, no interest shall be allowed under this
+32 section on overpayment.
+33 5. If any overpayment of tax imposed by sections 143.011 and 143.041
+34 is refunded within forty-five days after the date the return or claim is filed, no
+35 interest shall be allowed under this section on overpayment.
+36 6. Any overpayment resulting from a carryback, including a net
+37 operating loss and a corporate capital loss, shall be deemed not to have been
+38 made prior to the close of the tax year in which the loss arises.
+39 7. Any overpayment resulting from a carryback of a tax credit,
+40 including but not limited to the tax credits provided in sections 253.557 and
+
+HB 791 17
+41 348.432, shall be deemed not to have been made prior to the close of the tax
+42 year in which the tax credit was authorized.]
+�
