@@ -73,6 +73,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Fiscal Note 0354H.01I.ORG",
+      "links": [
+        {
+          "url": "https://documents.house.mo.gov/billtracking/bills271/fiscal/fispdf/0354H.01I.ORG.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -93,6 +104,7 @@
     "logs_latest_update": "2026-12-31T08:40:57Z",
     "text_extraction_latest_update": "2026-12-31T09:43:23.879924Z",
     "text_extraction_from_logs_update": "2026-12-31T08:40:57Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2027-01-01T13:44:35Z"
   }
 }
